@@ -109,6 +109,10 @@ public class UnitController : MonoBehaviour
 
     [Header("공격 이동 (Attack Move)")]
     private bool isAttackMoving = false;
+    private TacticalState attackMoveOrder;
+
+    private TacticalState CurrentOrder => CompareTag("Player")
+        ? TacticalCommandManager.I.currentState : EnemyBot.enemyState;
     private Vector3 attackMoveTarget;
 
     [Header("참조")]
@@ -442,6 +446,7 @@ public class UnitController : MonoBehaviour
     // ⚔️ [신규] 공격 이동 명령 (EnemyTacticsManager에서 호출)
     public void SetStateToAttackMove(Vector3 target)
     {
+        attackMoveOrder = CurrentOrder;
         isAttackMoving = true;
         attackMoveTarget = target;
         isManualMove = false; // 봇 제어이므로 수동 조작 해제
@@ -525,8 +530,8 @@ public class UnitController : MonoBehaviour
         defense = baseDefense + defBonus + bonusDefenseBuff; 
         
         float rangeBase = (_linkedData != null) ? _linkedData.attackRange : attackRange;
-        float rangeBonus = 0f;
-        if (unitType == UnitType.Harpooner && UpgradeManager.I.IsAbilityActive("ENHANCED_HARPOON", myTag)) rangeBonus = 1.0f;
+        float rangeBonus = UpgradeManager.I.GetStatBonus(unitType, StatType.AttackRange, myTag);
+        if (unitType == UnitType.Harpooner && UpgradeManager.I.IsAbilityActive("ENHANCED_HARPOON", myTag)) rangeBonus += 1.0f;
         
         attackRange = (rangeBase * giantGrowthMultiplier) + rangeBonus;
 
@@ -789,6 +794,7 @@ public class UnitController : MonoBehaviour
              isSiege = (EnemyBot.enemyState == TacticalState.Siege);
         }
 
+        if (isAttackMoving && CurrentOrder != attackMoveOrder) isAttackMoving = false;
         if (isSiege)
         {
             // 1. 가장 가까운 아군 기지 찾기
@@ -1651,7 +1657,7 @@ public class UnitController : MonoBehaviour
                 if (col != null) baseCtrl = col.GetComponent<BaseController>();
             }
 
-            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag))
+            if (baseCtrl != null && baseCtrl.currentHP > 0 && baseCtrl.isConstructed && baseCtrl.CompareTag(gameObject.tag))
             {
                 baseCtrl.GarrisonUnit(this); // BaseController가 유닛 리스트에 넣고 SetActive(false) 함
                 return true; 
@@ -1982,7 +1988,7 @@ public class UnitController : MonoBehaviour
         foreach (var b in bases)
         {
             // 내 팀이고 + 건설 완료된 기지만
-            if (b.CompareTag(gameObject.tag) && b.isConstructed)
+            if (b.CompareTag(gameObject.tag) && b.isConstructed && b.currentHP > 0)
             {
                 float dst = Vector3.Distance(transform.position, b.transform.position);
                 if (dst < minDst)

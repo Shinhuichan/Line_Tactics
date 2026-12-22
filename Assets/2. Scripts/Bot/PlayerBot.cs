@@ -59,8 +59,8 @@ public class PlayerBot : MonoBehaviour
         InitializeStrategy();
 
         production.Initialize(this);
-        tactics.Initialize(this);
         scout.Initialize(this);
+        tactics.Initialize(this);
 
         FillProductionQueue();
     }
@@ -118,16 +118,16 @@ public class PlayerBot : MonoBehaviour
         
         // 종족 선택이 끝난 첫 프레임에만 전략과 생산 대기열을 구성한다.
         if (!initialized) InitializeMatch();
-        if (activeStrategy == null) return;
+        if (activeStrategy == null || Time.deltaTime <= 0f) return;
         gameTime += Time.deltaTime;
 
         scout.OnUpdate();
         tactics.OnUpdate();
         production.OnUpdate();
 
+        MonitorStrategyStatus();
         CheckAttackWaves();
         FillProductionQueue();
-        MonitorStrategyStatus();
 
         // 👷 [신규] 일꾼 자동 관리 (Bot 명령)
         ManageIdleWorkers();
@@ -149,7 +149,7 @@ public class PlayerBot : MonoBehaviour
             WorkerAbility worker = unit.GetComponent<WorkerAbility>();
             if (worker == null) continue;
 
-            if (worker.currentState == WorkerState.Idle)
+            if (worker.currentState == WorkerState.Idle && worker.CanReassign)
             {
                 bool needsMigration = false;
                 
@@ -213,8 +213,9 @@ public class PlayerBot : MonoBehaviour
 
     void SwitchStrategy(BotStrategyData newStrategy, string reason)
     {
-        if (newStrategy == null) return;
+        if (newStrategy == null || newStrategy == activeStrategy) return;
         activeStrategy = newStrategy;
+        retryProductionAt = 0f;
         production.ClearQueue();
         executionQueue.Clear();
         isOpeningFinished = false;
@@ -235,11 +236,14 @@ public class PlayerBot : MonoBehaviour
         {
             if (tactics.TryTriggerWave(nextWave))
             {
+                lastTacticalState = TacticalState.Attack;
                 currentWaveIndex++;
                 InitializeRuntimeBuildList(); 
             }
         }
     }
+
+    private float retryProductionAt;
 
     void FillProductionQueue()
     {
@@ -276,58 +280,46 @@ public class PlayerBot : MonoBehaviour
             if (production.GetQueueCount() < 2 && runtimeMidGameBuildList.Count > 0)
             {
                 // ⛺ [스마트 확장 체크]
-                int remainingIron = GetTotalRemainingIron();
+                if (gameTime < retryProductionAt) return;
+                int remainingIron = BotEconomy.RemainingIron(myTeamTag);
                 int currentIron = ResourceManager.I != null ? ResourceManager.I.currentIron : 0;
                 
                 UnitData outpostData = ConstructionManager.I.GetOutpostData(GameManager.I.playerRace);
                 int outpostCost = outpostData != null ? outpostData.ironCost : 300;
 
-                bool isCriticalEconomicSituation = (currentIron + remainingIron) <= outpostCost;
-
-                if (isCriticalEconomicSituation)
+                bool critical = currentIron + remainingIron <= outpostCost;
+                bool freeSpot = ConstructionManager.I.HasFreeSpot();
+                bool canExpand = freeSpot && outpostData != null && BotEconomy.HasBuilder(myTeamTag);
+                if (critical && canExpand)
                 {
-                    if (ConstructionManager.I.HasFreeSpot())
-                    {
-                        Debug.Log("🤖 [PlayerBot] Critical Economy! Forcing Expansion.");
-                        production.ClearQueue();
-                        BuildStep expansionStep = new BuildStep { stepType = BuildStepType.Expansion, weight = 1000f };
-                        production.EnqueueStep(expansionStep);
-                    }
-                    else
-                    {
-                        Debug.Log("🤖 [PlayerBot] No Land Left! All-In Attack Triggered!");
-                        if (TacticalCommandManager.I != null) 
-                            TacticalCommandManager.I.SetState(TacticalState.Attack);
-                    }
-                    return; 
+                    // 기존 대기열을 매 프레임 초기화하지 않는다.
+                    if (production.GetQueueCount() == 0)
+                        production.EnqueueStep(new BuildStep { stepType = BuildStepType.Expansion, weight = 1000f });
+                    else retryProductionAt = gameTime + 1f;
+                    return;
                 }
+                if (critical && !freeSpot && TacticalCommandManager.I.currentState == TacticalState.Defend)
+                    tactics.TryTriggerWave(new AttackWave());
 
-                List<BuildStep> candidates = new List<BuildStep>(runtimeMidGameBuildList);
-                float expansionWeight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost);
-                candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
+                var candidates = runtimeMidGameBuildList.FindAll(step => BotEconomy.IsCandidate(step, myTeamTag, canExpand));
+                if (canExpand)
+                    candidates.Add(new BuildStep { stepType = BuildStepType.Expansion,
+                        weight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost) });
+                if (candidates.Count == 0)
+                {
+                    retryProductionAt = gameTime + 1f;
+                    return;
+                }
 
                 BuildStep pickedStep = GetWeightedRandomStep(candidates);
                 UpdateWeightsForNextWave(pickedStep);
 
                 if (pickedStep.stepType == BuildStepType.Unit)
-                    for (int i = 0; i < pickedStep.count; i++) production.EnqueueStep(pickedStep);
+                    for (int i = 0; i < Mathf.Max(1, pickedStep.count); i++) production.EnqueueStep(pickedStep);
                 else
                     production.EnqueueStep(pickedStep);
             }
         }
-    }
-
-    int GetTotalRemainingIron()
-    {
-        int total = 0;
-        foreach (var baseCtrl in BaseController.activeBases)
-        {
-            if (baseCtrl != null && baseCtrl.isConstructed && baseCtrl.CompareTag(myTeamTag))
-            {
-                total += baseCtrl.GetSurroundingResourceAmount(ResourceType.Iron);
-            }
-        }
-        return total;
     }
 
     float CalculateExpansionWeight(int currentIron, int remainingIron, int outpostCost)
@@ -340,47 +332,20 @@ public class PlayerBot : MonoBehaviour
 
     void UpdateWeightsForNextWave(BuildStep pickedStep)
     {
-        if (pickedStep.stepType == BuildStepType.Expansion) return;
+        if (pickedStep.stepType == BuildStepType.Expansion || currentWaveIndex >= activeStrategy.attackWaves.Count) return;
+        var required = activeStrategy.attackWaves[currentWaveIndex].requiredUnits;
+        if (required == null || required.Count == 0) return;
+        var missing = new HashSet<UnitType>();
+        foreach (var req in required)
+            if (GetMyUnitCount(req.unitType) < req.count) missing.Add(req.unitType);
 
-        if (currentWaveIndex >= activeStrategy.attackWaves.Count) return;
-        AttackWave nextWave = activeStrategy.attackWaves[currentWaveIndex];
-        
-        bool isRequiredAndMissing = false;
-
-        if (pickedStep.stepType == BuildStepType.Unit)
+        if (pickedStep.stepType == BuildStepType.Unit && missing.Contains(pickedStep.unitType)) return;
+        for (int i = 0; i < runtimeMidGameBuildList.Count; i++)
         {
-            foreach (var req in nextWave.requiredUnits)
-            {
-                if (req.unitType == pickedStep.unitType)
-                {
-                    int currentCount = GetMyUnitCount(req.unitType);
-                    if (currentCount <= req.count) isRequiredAndMissing = true;
-                    break;
-                }
-            }
-        }
-
-        if (!isRequiredAndMissing)
-        {
-            HashSet<UnitType> missingTypes = new HashSet<UnitType>();
-            foreach(var req in nextWave.requiredUnits)
-            {
-                int currentCount = GetMyUnitCount(req.unitType);
-                if (currentCount < req.count) missingTypes.Add(req.unitType);
-            }
-
-            if (missingTypes.Count > 0)
-            {
-                for (int i = 0; i < runtimeMidGameBuildList.Count; i++)
-                {
-                    BuildStep step = runtimeMidGameBuildList[i];
-                    if (step.stepType == BuildStepType.Unit && missingTypes.Contains(step.unitType))
-                    {
-                        step.weight *= 1.25f; 
-                        runtimeMidGameBuildList[i] = step;
-                    }
-                }
-            }
+            var step = runtimeMidGameBuildList[i];
+            if (step.stepType != BuildStepType.Unit || !missing.Contains(step.unitType)) continue;
+            step.weight = Mathf.Clamp(step.weight * 1.25f, 1f, 100f);
+            runtimeMidGameBuildList[i] = step;
         }
     }
 

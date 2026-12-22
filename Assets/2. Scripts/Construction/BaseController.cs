@@ -75,7 +75,7 @@ public class BaseController : MonoBehaviour
         {
             foreach (var w in assignedWorkers)
             {
-                if (w.currentState == WorkerState.Repairing) return true;
+                if (w != null && w.currentState == WorkerState.Repairing && w.targetConstructionSite == this) return true;
             }
             return false;
         }
@@ -93,7 +93,7 @@ public class BaseController : MonoBehaviour
     void OnDestroy()
     {
         activeBases.Remove(this);
-        if (linkedSpot != null)
+        if (linkedSpot != null && linkedSpot.currentBuilding == this)
         {
             linkedSpot.FreeSpot();
         }
@@ -115,7 +115,7 @@ public class BaseController : MonoBehaviour
     {
         foreach (var baseCtrl in activeBases)
         {
-            if (baseCtrl == null) continue;
+            if (baseCtrl == null || baseCtrl.currentHP <= 0) continue;
             if (!baseCtrl.isConstructed) continue;
             if (!baseCtrl.CompareTag(teamTag)) continue;
 
@@ -134,7 +134,7 @@ public class BaseController : MonoBehaviour
 
         foreach (var baseCtrl in activeBases)
         {
-            if (baseCtrl == null) continue;
+            if (baseCtrl == null || baseCtrl.currentHP <= 0) continue;
             if (!baseCtrl.isConstructed) continue;
             if (!baseCtrl.CompareTag(teamTag)) continue;
 
@@ -210,9 +210,14 @@ public class BaseController : MonoBehaviour
 
         this.gameObject.tag = teamTag;
 
+        if (isOutpost && !isConstructed)
+        {
+            currentHP = maxHP * 0.1f;
+            currentProgress = 0f;
+        }
         if (isConstructed)
         {
-            currentHP = maxHP; 
+            currentHP = maxHP;
             currentProgress = 1f;
             if (hpSlider != null) hpSlider.maxValue = maxHP;
             UpdateUI();
@@ -236,8 +241,8 @@ public class BaseController : MonoBehaviour
         }
         else
         {
-            currentHP = maxHP * 0.1f; 
-            currentProgress = 0f;
+            // Initialize 이후 같은 프레임에 받은 피해나 작업 진척을 덮어쓰지 않는다.
+            if (linkedSpot == null) currentHP = maxHP * 0.1f;
             if (constructionSlider != null) 
             {
                 constructionSlider.gameObject.SetActive(true);
@@ -251,6 +256,12 @@ public class BaseController : MonoBehaviour
 
     void Update()
     {
+        if (GameManager.I != null && GameManager.I.IsGameOver) return;
+        if (garrisonedUnits.Count > 0)
+        {
+            var order = CompareTag("Player") ? TacticalCommandManager.I.currentState : EnemyBot.enemyState;
+            if (order != TacticalState.Siege) ReleaseAllGarrisoned();
+        }
         if (isConstructed)
         {
             HandleRaceTraits();
@@ -295,6 +306,8 @@ public class BaseController : MonoBehaviour
             {
                 unit.gameObject.SetActive(true);
                 unit.RecalculateStats();
+                var worker = unit.GetComponent<WorkerAbility>();
+                if (worker != null) worker.RecalculateWorkerStats();
                 unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
             }
         }
@@ -303,9 +316,9 @@ public class BaseController : MonoBehaviour
 
     public void Construct(float workAmount)
     {
-        if (isConstructed) return;
+        if (isConstructed || currentHP <= 0 || workAmount <= 0 || GameManager.I.IsGameOver) return;
 
-        float progressIncrease = workAmount / constructionTime;
+        float progressIncrease = constructionTime > 0 ? Mathf.Min(1f - currentProgress, workAmount / constructionTime) : 1f;
         currentProgress += progressIncrease;
 
         float hpIncrease = maxHP * progressIncrease;
@@ -338,7 +351,7 @@ public class BaseController : MonoBehaviour
 
     public void Repair(float amount)
     {
-        if (currentHP >= maxHP) return;
+        if (!isConstructed || amount <= 0 || currentHP <= 0 || currentHP >= maxHP || GameManager.I.IsGameOver) return;
 
         currentHP += amount;
         if (currentHP > maxHP) currentHP = maxHP;
@@ -369,7 +382,14 @@ public class BaseController : MonoBehaviour
             if (assignedWorkers[i] != null)
             {
                 assignedWorkers[i].assignedBase = null;
-                assignedWorkers[i].SetStateToIdle();
+                // 다른 부지에서 건설 중인 일꾼은 소속만 해제한다.
+                if (assignedWorkers[i].currentState != WorkerState.Building)
+                {
+                    var worker = assignedWorkers[i];
+                    worker.SetStateToIdle();
+                    if (worker.currentLoad > 0 && worker.CanReassign)
+                        worker.SetStateToMine(worker.targetResourceType);
+                }
             }
         }
         assignedWorkers.Clear();
@@ -447,7 +467,7 @@ public class BaseController : MonoBehaviour
 
         foreach (var baseCtrl in activeBases)
         {
-            if (baseCtrl == null) continue;
+            if (baseCtrl == null || baseCtrl.currentHP <= 0) continue;
             if (!baseCtrl.isConstructed) continue; // 건설 중인 기지는 제외
             if (!baseCtrl.CompareTag(teamTag)) continue;
 

@@ -153,6 +153,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (EnemyCommandManager.I == null || EnemyCommandManager.I.currentState == TacticalState.Siege) return false;
         // 1. 유닛 수량 충족 여부 확인
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)
         {
@@ -178,7 +179,8 @@ public class EnemyTacticsManager : MonoBehaviour
 
         // 🏳️ [신규] 공격 시작 전, 현재 전력과 후퇴 기준 저장
         initialWavePower = CalculateMyCombatPower();
-        currentRetreatThreshold = wave.retreatThreshold;
+        if (initialWavePower <= 0f) return false;
+        currentRetreatThreshold = Mathf.Clamp01(wave.retreatThreshold);
 
         LaunchAllOutAttack();
         return true;
@@ -220,7 +222,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
             // 현재 전력 비율이 설정된 임계값 이하라면 후퇴 (예: 100으로 시작, 0.5 설정 시 50 되면 후퇴)
             // 단, 전력이 아예 없으면(0) 무조건 후퇴
-            if (currentPower <= 0 || powerRatio <= currentRetreatThreshold)
+            if (currentPower <= 0 || (initialWavePower > 0 && powerRatio <= currentRetreatThreshold))
             {
                  Debug.Log($"🏳️ [EnemyBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
                  
@@ -230,6 +232,7 @@ public class EnemyTacticsManager : MonoBehaviour
             return;
         }
 
+        if (current == TacticalState.Siege) return;
         bool underAttack = IsBaseUnderAttack();
 
         if (underAttack)
@@ -265,7 +268,7 @@ public class EnemyTacticsManager : MonoBehaviour
             if (hit.CompareTag("Player")) 
             {
                 UnitController unit = hit.GetComponent<UnitController>();
-                if (unit != null && !unit.isDead)
+                if (unit != null && !unit.isDead && !unit.isStealthed)
                     power += GetUnitPower(unit);
             }
         }
@@ -286,14 +289,7 @@ public class EnemyTacticsManager : MonoBehaviour
         return total;
     }
 
-    float GetUnitPower(UnitController unit)
-    {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
-            return 0f;
-
-        float power = unit.currentHP * 0.1f + unit.attackDamage;
-        return power;
-    }
+    float GetUnitPower(UnitController unit) => BotCombatPower.Evaluate(unit);
 
     int CountMyUnit(UnitType type)
     {

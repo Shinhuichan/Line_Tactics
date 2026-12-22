@@ -25,12 +25,12 @@ public class WorkerCommandManager : MonoBehaviour
             if (worker.CompareTag("Player"))
             {
                 // 🏗️ 건설 중인 노동자는 열외
-                if (worker.currentState == WorkerState.Building) continue;
+                if (!worker.CanReassign) continue;
 
                 worker.SetStateToAttack();
             }
         }
-        ShowCommandMessage("모든 일꾼(건설자 제외): 공격 개시!");
+        ShowCommandMessage("모든 일꾼(건설·수리 중 제외): 공격 개시!");
     }
 
     // 내부 로직: 채집 명령
@@ -42,7 +42,7 @@ public class WorkerCommandManager : MonoBehaviour
             if (worker.CompareTag("Player"))
             {
                 // 🏗️ 건설 중인 노동자는 건드리지 않음
-                if (worker.currentState == WorkerState.Building) continue;
+                if (!worker.CanReassign) continue;
 
                 worker.SetStateToMine(type);
             }

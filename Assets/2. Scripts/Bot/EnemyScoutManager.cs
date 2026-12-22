@@ -20,6 +20,7 @@ public class EnemyScoutManager : MonoBehaviour
     public void Initialize(EnemyBot bot)
     {
         this.brain = bot;
+        AnalyzeBattlefield();
     }
 
     public void OnUpdate()
@@ -39,7 +40,7 @@ public class EnemyScoutManager : MonoBehaviour
         // 1. 유닛 분석
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag("Player") && !unit.isDead)
+            if (unit.CompareTag("Player") && !unit.isDead && !unit.isStealthed)
             {
                 enemyUnitCount++;
                 enemyTotalPower += CalculateUnitPower(unit);
@@ -49,12 +50,14 @@ public class EnemyScoutManager : MonoBehaviour
         // 2. 기지 분석
         BaseController[] allBases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
         
-        Vector3 myMainBasePos = transform.position; // 봇 위치
+        var home = BaseController.FindMainBase(brain.myTeamTag);
+        Vector3 myMainBasePos = home != null ? home.transform.position : transform.position; // 봇 위치
         float minDist = Mathf.Infinity;
         BaseController mainTarget = null;
 
         foreach (var baseCtrl in allBases)
         {
+            if (baseCtrl.currentHP <= 0) continue;
             if (baseCtrl.CompareTag("Enemy"))
             {
                 myBaseCount++;
@@ -84,17 +87,7 @@ public class EnemyScoutManager : MonoBehaviour
     }
 
     // ⚡ [수정] 성채 유닛(장궁병, 시체병)은 형세 판단에서 완전히 제외 (0점 처리)
-    float CalculateUnitPower(UnitController unit)
-    {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
-        {
-            return 0f; // 전력 계산에 포함하지 않음
-        }
-
-        float power = unit.currentHP * 0.1f + unit.attackDamage;
-        if (unit.attackCooldown > 0) power += (1.0f / unit.attackCooldown) * 10f;
-        return power;
-    }
+    float CalculateUnitPower(UnitController unit) => BotCombatPower.Evaluate(unit);
 
     UnitController GetNearestEnemyUnit(Vector3 fromPos)
     {
@@ -102,7 +95,7 @@ public class EnemyScoutManager : MonoBehaviour
         float minDst = Mathf.Infinity;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag("Player") && !unit.isDead)
+            if (unit.CompareTag("Player") && !unit.isDead && !unit.isStealthed)
             {
                 float d = Vector3.Distance(fromPos, unit.transform.position);
                 if (d < minDst)

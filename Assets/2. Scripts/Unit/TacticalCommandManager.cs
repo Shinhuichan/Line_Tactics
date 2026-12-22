@@ -86,12 +86,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex == index) return;
 
         currentRallyIndex = index;
-        // 봇은 이동 시 기본적으로 Defend(진형 유지 이동) 상태를 유지
-        if (currentState != TacticalState.Siege) 
-        {
-            currentState = TacticalState.Defend;
-        }
-        
+        // 집결지 갱신은 진행 중인 공격이나 농성을 취소하지 않는다.
         UpdateRallyPoint();
         Debug.Log($"🤖 Bot Command: Rally Point Moved to Index {index}");
     }

@@ -29,16 +29,18 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
 
     void Update()
     {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         // 철제 자동 회복 로직
         if (currentIron < maxIron)
         {
             timer += Time.deltaTime;
-            if (timer >= ironRegenInterval)
+            if (ironRegenInterval > 0f && timer >= ironRegenInterval)
             {
-                timer = 0f;
+                int ticks = Mathf.FloorToInt(timer / ironRegenInterval);
+                timer -= ticks * ironRegenInterval;
 
                 // 🏰 [신규] 농성 모드 시 자원 수급량 5배 증가
-                int amountToAdd = ironRegenAmount;
+                int amountToAdd = ticks * ironRegenAmount;
                 
                 if (TacticalCommandManager.I != null && 
                     TacticalCommandManager.I.currentState == TacticalState.Siege)
@@ -49,9 +51,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                     // Debug.Log("농성 보너스: 자원 수급 5배!");
                 }
 
-                currentIron += amountToAdd;
-                if (currentIron > maxIron) currentIron = maxIron;
-                UpdateUI();
+                AddResource(amountToAdd, 0);
             }
         }
     }
@@ -59,33 +59,40 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
     // 💰 구매 가능 여부 확인
     public bool CheckCost(int iron, int oil)
     {
-        return currentIron >= iron && currentOil >= oil;
+        return iron >= 0 && oil >= 0 && currentIron >= iron && currentOil >= oil;
     }
 
     // 💸 자원 소비
     public void SpendResource(int iron, int oil)
     {
+        if (!CheckCost(iron, oil)) return;
         currentIron -= iron;
         currentOil -= oil;
         UpdateUI();
     }
 
     // ➕ 자원 획득 (나중에 적 처치 보상 등으로 사용)
+    public int Deposit(ResourceType type, int amount)
+    {
+        if (type != ResourceType.Iron && type != ResourceType.Oil) return 0;
+        int room = type == ResourceType.Iron ? maxIron - currentIron : maxOil - currentOil;
+        int accepted = Mathf.Clamp(amount, 0, Mathf.Max(0, room));
+        if (accepted > 0)
+            AddResource(type == ResourceType.Iron ? accepted : 0, type == ResourceType.Oil ? accepted : 0);
+        return accepted;
+    }
+
     public void AddResource(int iron, int oil)
     {
-        currentIron += iron;
-        currentOil += oil;
+        if (iron < 0 || oil < 0) return;
+        currentIron += Mathf.Min(iron, Mathf.Max(0, maxIron - currentIron));
+        currentOil += Mathf.Min(oil, Mathf.Max(0, maxOil - currentOil));
 
         if (currentIron > maxIron) currentIron = maxIron;
         if (currentOil > maxOil) currentOil = maxOil;
 
         UpdateUI();
         
-        // 획득 연출 (선택사항)
-        if (FloatingTextManager.I != null && (iron > 0 || oil > 0))
-        {
-            // 화면 중앙 상단쯤에 텍스트 띄우기 등의 연출 가능
-        }
     }
 
     void UpdateUI()

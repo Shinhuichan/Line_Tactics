@@ -26,7 +26,7 @@ public class ResourceNode : MonoBehaviour
     // ⛏️ 채집 요청 함수 (실제 캔 양을 반환)
     public int Harvest(int amountToHarvest)
     {
-        if (currentAmount <= 0) return 0;
+        if (amountToHarvest <= 0 || currentAmount <= 0) return 0;
 
         int actualAmount = Mathf.Min(amountToHarvest, currentAmount);
         currentAmount -= actualAmount;

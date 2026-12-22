@@ -100,3 +100,68 @@ public class BotStrategyData : ScriptableObject
     public int idealWorkerCount = 15; 
     public ExpansionPolicy expansionPolicy = ExpansionPolicy.SafeExpand; 
 }
+
+// 정찰과 출격 판단에서 양측에 동일한 전력 산식을 적용한다.
+internal static class BotCombatPower
+{
+    internal static float Evaluate(UnitController unit)
+    {
+        if (unit == null || unit.isDead || unit.IsStaticUnit ||
+            unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) return 0f;
+        float power = unit.currentHP * 0.1f + unit.attackDamage;
+        if (unit.attackCooldown > 0f) power += 10f / unit.attackCooldown;
+        return power;
+    }
+}
+
+internal static class BotEconomy
+{
+    internal static int RemainingIron(string team)
+    {
+        var seen = new HashSet<ResourceNode>();
+        int total = 0;
+        foreach (var site in BaseController.activeBases)
+        {
+            if (site == null || !site.isConstructed || site.currentHP <= 0 || !site.CompareTag(team)) continue;
+            foreach (var hit in Physics2D.OverlapCircleAll(site.transform.position, site.resourceScanRange))
+            {
+                var node = hit.GetComponent<ResourceNode>();
+                if (node != null && node.resourceType == ResourceType.Iron && node.currentAmount > 0 && seen.Add(node))
+                    total += node.currentAmount;
+            }
+        }
+        return total;
+    }
+
+    internal static bool HasWorker(string team)
+    {
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && !unit.isDead && unit.CompareTag(team) &&
+                (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)) return true;
+        return false;
+    }
+
+    internal static bool HasBuilder(string team)
+    {
+        foreach (var unit in UnitController.activeUnits)
+        {
+            if (unit == null || unit.isDead || !unit.CompareTag(team)) continue;
+            if (unit.TryGetComponent(out WorkerAbility worker) && worker.CanReassign) return true;
+        }
+        return false;
+    }
+
+    internal static bool IsCandidate(BuildStep step, string team, bool canExpand)
+    {
+        if (step.stepType == BuildStepType.Expansion) return canExpand;
+        if (step.stepType == BuildStepType.Upgrade)
+            return UpgradeManager.I != null && UpgradeManager.I.IsResearchable(step.upgradeData, team);
+        if (step.unitType == UnitType.None || SpawnManager.I == null) return false;
+        var data = SpawnManager.I.GetUnitDataByType(step.unitType);
+        if (data == null) return false;
+        SpawnManager.I.GetPurchaseCost(data, team, out int iron, out int oil);
+        return team == "Player"
+            ? iron <= ResourceManager.I.maxIron && oil <= ResourceManager.I.maxOil
+            : iron <= EnemyResourceManager.I.maxIron && oil <= EnemyResourceManager.I.maxOil;
+    }
+}

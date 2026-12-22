@@ -14,6 +14,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         public Dictionary<UnitType, Dictionary<StatType, float>> activeStatBonuses = new Dictionary<UnitType, Dictionary<StatType, float>>();
         
         // ⏳ [신규] 연구 중인 항목 (UpgradeID -> 남은 시간)
+        public Dictionary<string, UpgradeData> pending = new Dictionary<string, UpgradeData>();
         public Dictionary<string, float> researchTimers = new Dictionary<string, float>();
 
         public FactionData()
@@ -39,6 +40,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     // 🕒 [신규] 연구 타이머 업데이트
     void Update()
     {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         foreach (var factionPair in factionDatabase)
         {
             string teamTag = factionPair.Key;
@@ -55,68 +57,54 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
                     {
                         // 연구 완료!
                         faction.researchTimers.Remove(id);
-                        CompleteResearch(id, teamTag);
+                        if (faction.pending.TryGetValue(id, out var purchased))
+                        {
+                            faction.pending.Remove(id);
+                            ApplyUpgrade(purchased, teamTag);
+                        }
                     }
                 }
             }
         }
     }
 
-    public void PurchaseUpgrade(UpgradeData data, string teamTag)
+    public void PurchaseUpgrade(UpgradeData data, string teamTag) =>
+        TryPurchaseUpgrade(data, teamTag);
+
+    public bool TryPurchaseUpgrade(UpgradeData data, string teamTag)
     {
-        if (data == null || GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
-        if (!factionDatabase.ContainsKey(teamTag)) return;
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver ||
+            !IsResearchable(data, teamTag)) return false;
 
-        // 1. 유효성 검사 (이미 완료, 연구 중, 선행 부족, 자원 부족)
-        if (IsUnlocked(data, teamTag)) return;
-        if (IsResearching(data, teamTag)) return; // 이미 연구 중
-
-        bool canAfford = false;
-        if (teamTag == "Player") canAfford = ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
-        else if (teamTag == "Enemy") canAfford = EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost);
-
-        if (!canAfford)
+        bool player = teamTag == "Player";
+        bool affordable = player
+            ? ResourceManager.I != null && ResourceManager.I.CheckCost(data.ironCost, data.oilCost)
+            : EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+        if (!affordable)
         {
-            if (teamTag == "Player") UIManager.I.ShowToast("자원이 부족합니다!");
-            return;
+            if (player && UIManager.I != null) UIManager.I.ShowToast("자원이 부족합니다!");
+            return false;
         }
 
-        if (!IsResearchable(data, teamTag))
-        {
-            if (teamTag == "Player") UIManager.I.ShowToast("선행 연구가 필요합니다.");
-            return;
-        }
+        if (player) ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        else EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
 
-        // 2. 자원 소비 (선불)
-        if (teamTag == "Player") ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-        else if (teamTag == "Enemy") EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-
-        // 3. 연구 시작 (타이머 등록)
         if (data.researchTime > 0)
         {
-            factionDatabase[teamTag].researchTimers[data.id] = data.researchTime;
-            if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({data.researchTime}s)");
+            var faction = factionDatabase[teamTag];
+            faction.pending[data.id] = data;
+            faction.researchTimers[data.id] = data.researchTime;
+            if (player && UIManager.I != null)
+                UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({data.researchTime}s)");
         }
-        else
-        {
-            // 즉시 완료
-            CompleteResearch(data.id, teamTag);
-        }
-    }
-
-    // 연구 완료 처리 (내부 호출)
-    private void CompleteResearch(string upgradeId, string teamTag)
-    {
-        UpgradeData data = allUpgrades.Find(u => u.id == upgradeId);
-        if (data == null) return;
-
-        ApplyUpgrade(data, teamTag);
+        else ApplyUpgrade(data, teamTag);
+        return true;
     }
 
     private void ApplyUpgrade(UpgradeData data, string teamTag)
     {
         FactionData faction = factionDatabase[teamTag];
-        faction.unlockedUpgradeIds.Add(data.id);
+        if (data == null || !faction.unlockedUpgradeIds.Add(data.id)) return;
 
         if (data.effectType == UpgradeEffectType.StatBoost)
         {
@@ -128,7 +116,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
                 faction.activeAbilityKeys.Add(data.specialAbilityKey);
         }
 
-        if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 완료!");
+        if (teamTag == "Player" && UIManager.I != null) UIManager.I.ShowToast($"{data.upgradeName} 완료!");
         OnUpgradeCompleted?.Invoke(teamTag);
     }
 
@@ -151,7 +139,9 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         if (data.targetType == UpgradeTargetType.AllUnits) return true;
         if (data.targetType == UpgradeTargetType.SpecificUnit && data.specificUnit == type) return true;
         
-        bool isRanged = (type == UnitType.Archer || type == UnitType.Mage || type == UnitType.Ballista || type == UnitType.BaseArcher);
+        var unit = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(type) : null;
+        if (unit == null) return false;
+        bool isRanged = unit.isRangedUnit;
         if (data.targetType == UpgradeTargetType.RangedUnits && isRanged) return true;
         if (data.targetType == UpgradeTargetType.MeleeUnits && !isRanged) return true;
 
@@ -162,6 +152,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
     public bool IsResearching(UpgradeData data, string teamTag)
     {
+        if (data == null || string.IsNullOrWhiteSpace(data.id) || teamTag == null) return false;
         if (factionDatabase.TryGetValue(teamTag, out FactionData faction))
         {
             return faction.researchTimers.ContainsKey(data.id);
@@ -189,6 +180,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
     public bool IsUnlocked(UpgradeData data, string teamTag)
     {
+        if (data == null || string.IsNullOrWhiteSpace(data.id) || teamTag == null) return false;
         if (factionDatabase.TryGetValue(teamTag, out FactionData faction))
             return faction.unlockedUpgradeIds.Contains(data.id);
         return false;
@@ -196,11 +188,25 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
     public bool IsResearchable(UpgradeData data, string teamTag)
     {
-        if (IsUnlocked(data, teamTag)) return false; 
-        foreach (var req in data.preRequisites)
+        if (data == null || GameManager.I == null || allUpgrades == null ||
+            string.IsNullOrWhiteSpace(data.id) || (teamTag != "Player" && teamTag != "Enemy") ||
+            data.ironCost < 0 || data.oilCost < 0 || data.researchTime < 0 ||
+            float.IsNaN(data.researchTime) || float.IsInfinity(data.researchTime) ||
+            IsUnlocked(data, teamTag) || IsResearching(data, teamTag)) return false;
+
+        var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        if (!data.isCommonUpgrade && data.raceRequirement != race) return false;
+        bool registered = false;
+        foreach (var item in allUpgrades)
         {
-            if (!IsUnlocked(req, teamTag)) return false; 
+            if (item == null || item.id != data.id || (!item.isCommonUpgrade && item.raceRequirement != race)) continue;
+            if (item != data) return false;
+            registered = true;
         }
+        if (!registered) return false;
+        if (data.preRequisites != null)
+            foreach (var req in data.preRequisites)
+                if (!IsUnlocked(req, teamTag)) return false;
         return true;
     }
 }

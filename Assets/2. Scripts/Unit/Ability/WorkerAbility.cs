@@ -90,7 +90,7 @@ public class WorkerAbility : UnitAbility
         foreach(var b in bases)
         {
             if (!b.CompareTag(owner.tag)) continue;
-            if (!b.isConstructed) continue; 
+            if (!b.isConstructed || b.currentHP <= 0) continue;
 
             float d = Vector3.Distance(transform.position, b.transform.position);
             if(d < minDst)
@@ -198,6 +198,7 @@ public class WorkerAbility : UnitAbility
 
     public override void OnUpdate()
     {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         switch (currentState)
         {
             case WorkerState.Idle:
@@ -224,7 +225,8 @@ public class WorkerAbility : UnitAbility
 
     public void SetStateToRepair(BaseController baseTarget)
     {
-        if (baseTarget == null) return;
+        if (baseTarget == null || !baseTarget.isConstructed || baseTarget.currentHP <= 0 ||
+            baseTarget != assignedBase || currentState == WorkerState.Building) return;
 
         targetConstructionSite = baseTarget; 
         currentState = WorkerState.Repairing;
@@ -233,10 +235,10 @@ public class WorkerAbility : UnitAbility
 
     void ProcessRepairing()
     {
-        if (targetConstructionSite == null || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
+        if (targetConstructionSite == null || targetConstructionSite.currentHP <= 0 || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
         {
             targetConstructionSite = null;
-            
+            SetStateToIdle();
             if (assignedBase != null)
             {
                 BaseTask task = assignedBase.currentTask;
@@ -323,7 +325,7 @@ public class WorkerAbility : UnitAbility
         foreach (var hit in hits)
         {
             ResourceNode node = hit.GetComponent<ResourceNode>();
-            if (node != null && node.resourceType == targetResourceType)
+            if (node != null && node.currentAmount > 0 && node.resourceType == targetResourceType)
             {
                 float d = Vector3.Distance(transform.position, node.transform.position);
                 if (d < closestDist)
@@ -352,7 +354,7 @@ public class WorkerAbility : UnitAbility
 
     void ProcessReturnToBase()
     {
-        BaseController targetBase = (assignedBase != null && assignedBase.isConstructed) ? assignedBase : FindNearestBase();
+        BaseController targetBase = (assignedBase != null && assignedBase.isConstructed && assignedBase.currentHP > 0) ? assignedBase : FindNearestBase();
 
         if (targetBase == null) return;
 
@@ -376,7 +378,7 @@ public class WorkerAbility : UnitAbility
         foreach (var b in bases)
         {
             if (!b.CompareTag(owner.gameObject.tag)) continue;
-            if (!b.isConstructed) continue; 
+            if (!b.isConstructed || b.currentHP <= 0) continue;
 
             float dst = GetDistanceToTargetEdge(b.transform);
             if (dst < minDst)
@@ -398,6 +400,18 @@ public class WorkerAbility : UnitAbility
             return Vector3.Distance(transform.position, closestPoint);
         }
         return Vector3.Distance(transform.position, target.position);
+    }
+
+    private int StorageRoom()
+    {
+        bool iron = targetResourceType == ResourceType.Iron;
+        if (owner.CompareTag("Player"))
+        {
+            var store = ResourceManager.I;
+            return iron ? store.maxIron - store.currentIron : store.maxOil - store.currentOil;
+        }
+        var enemy = EnemyResourceManager.I;
+        return iron ? enemy.maxIron - enemy.currentIron : enemy.maxOil - enemy.currentOil;
     }
 
     void ProcessMining()
@@ -423,12 +437,29 @@ public class WorkerAbility : UnitAbility
             return;
         }
 
-        miningTimer += Time.deltaTime;
-        if (miningTimer >= miningDuration)
+        if (targetNodeScript.resourceType != targetResourceType)
+        {
+            SetStateToMine(targetResourceType);
+            return;
+        }
+        if (GetDistanceToTargetEdge(targetNodeTransform) > interactionRange)
         {
             miningTimer = 0f;
+            currentState = WorkerState.MovingToResource;
+            return;
+        }
+        int room = StorageRoom();
+        if (room <= currentLoad)
+        {
+            if (currentLoad > 0) currentState = WorkerState.ReturningToBase;
+            return;
+        }
+        miningTimer += Time.deltaTime;
+        if (miningDuration > 0f && miningTimer >= miningDuration)
+        {
+            miningTimer = Mathf.Max(0f, miningTimer - miningDuration);
             int power = (targetResourceType == ResourceType.Iron) ? ironMiningPower : oilMiningPower;
-            int spaceLeft = currentMaxCapacity - currentLoad;
+            int spaceLeft = Mathf.Min(currentMaxCapacity, room) - currentLoad;
             int amountToMine = Mathf.Min(power, spaceLeft);
             int harvested = targetNodeScript.Harvest(amountToMine);
             
@@ -507,80 +538,41 @@ public class WorkerAbility : UnitAbility
 
     void DepositResource()
     {
-        if (owner.CompareTag("Player"))
-        {
-            if (ResourceManager.I != null) 
-            {
-                if(heldResourceType == ResourceType.Iron) ResourceManager.I.AddResource(currentLoad, 0);
-                else ResourceManager.I.AddResource(0, currentLoad);
-            }
-        }
+        int accepted = 0;
+        if (owner.CompareTag("Player") && ResourceManager.I != null)
+            accepted = ResourceManager.I.Deposit(heldResourceType, currentLoad);
         else if (owner.CompareTag("Enemy") && EnemyResourceManager.I != null)
-        {
-             if(heldResourceType == ResourceType.Iron) EnemyResourceManager.I.AddResource(currentLoad, 0);
-             else EnemyResourceManager.I.AddResource(0, currentLoad);
-        }
-        
-        ShowDepositText();
-        
-        currentLoad = 0; 
+            accepted = EnemyResourceManager.I.Deposit(heldResourceType, currentLoad);
 
-        if (pendingResourceType.HasValue)
-        {
-            ResourceType next = pendingResourceType.Value;
-            pendingResourceType = null; 
-            SetStateToMine(next);       
-            return;
-        }
-        
-        if (assignedBase == null)
-        {
-            SetStateToIdle();
-            return;
-        }
+        currentLoad -= accepted;
+        if (accepted > 0 && FloatingTextManager.I != null)
+            FloatingTextManager.I.ShowText(transform.position, $"+{accepted}", Color.cyan, 20);
 
-        BaseTask baseOrder = assignedBase.currentTask;
-        if (baseOrder == BaseTask.Idle)
-        {
-            SetStateToIdle(); 
-            return;
-        }
-
-        ResourceType nextType = (baseOrder == BaseTask.Iron) ? ResourceType.Iron : ResourceType.Oil;
-        SetStateToMine(nextType);
+        // 창고에 들어가지 못한 화물은 다음 납품까지 보존한다.
+        if (currentLoad > 0) return;
+        ResourceType next = pendingResourceType ?? targetResourceType;
+        pendingResourceType = null;
+        SetStateToMine(next);
     }
 
-    void ShowDepositText()
-    {
-        if (FloatingTextManager.I != null)
-             FloatingTextManager.I.ShowText(transform.position, $"+{currentLoad}", Color.cyan, 20);
-    }
-
-    // 🌟 [핵심 수정] 자원 채집 명령 설정
     public void SetStateToMine(ResourceType type)
     {
-        if (currentState == WorkerState.Building) return;
-
+        if (currentState == WorkerState.Building || currentState == WorkerState.Repairing) return;
         owner.isManualMove = true;
-
-        // 1. 이미 자원을 들고 있는데 다른 자원을 캐라고 할 경우 처리
+        if (assignedBase == null || assignedBase.currentHP <= 0)
+        {
+            var home = FindNearestBase();
+            if (home == null) { SetStateToIdle(); return; }
+            TransferBase(home);
+        }
+        targetResourceType = type;
         if (currentLoad > 0)
         {
-            if (heldResourceType != type)
-            {
-                pendingResourceType = type; 
-                currentState = WorkerState.ReturningToBase;
-                return;
-            }
+            pendingResourceType = type;
             currentState = WorkerState.ReturningToBase;
-            targetResourceType = type; 
             return;
         }
-
-        targetResourceType = type;
         pendingResourceType = null;
-
-        if (assignedBase == null) { SetStateToIdle(); return; }
 
         // 2. 현재 소속 기지 주변 검색 (Local Search)
         ResourceNode node = assignedBase.GetAvailableResource(type);
@@ -625,13 +617,18 @@ public class WorkerAbility : UnitAbility
     {
         if (currentState == WorkerState.Building) return;
 
-        owner.isManualMove = false; 
+        if (currentState == WorkerState.Repairing) return;
+        owner.isManualMove = false;
         currentState = WorkerState.Attack;
         pendingResourceType = null; 
     }
 
+    public bool CanReassign => isActiveAndEnabled && owner != null && !owner.isDead &&
+        !owner.isPetrified && currentState != WorkerState.Building && currentState != WorkerState.Repairing;
+
     public void SetStateToBuild(BaseController site)
     {
+        if (!CanReassign || site == null || site.isConstructed || site.currentHP <= 0 || !site.CompareTag(owner.tag)) return;
         targetConstructionSite = site;
         currentState = WorkerState.Building;
         owner.isManualMove = true; 
@@ -640,33 +637,17 @@ public class WorkerAbility : UnitAbility
     // 🏗️ [핵심 수정] 건설 완료 시 처리 로직 개선
     void ProcessBuilding()
     {
-        if (targetConstructionSite == null)
+        if (targetConstructionSite == null || targetConstructionSite.currentHP <= 0)
         {
-            currentState = WorkerState.Idle;
+            targetConstructionSite = null;
+            SetStateToIdle();
+            if (assignedBase != null && assignedBase.currentHP > 0) AutoMineFromBaseTask(assignedBase);
             return;
         }
 
         if (targetConstructionSite.isConstructed)
         {
-            // 1. 소속 변경
-            BaseController newBase = targetConstructionSite;
-            TransferBase(newBase);
-            targetConstructionSite = null;
-
-            // 2. 강제 채굴 시작 (기지 명령 따름)
-            // 우선순위: 기지 명령(Oil/Iron) -> Iron(기본)
-            ResourceType targetRes = (newBase.currentTask == BaseTask.Oil) ? ResourceType.Oil : ResourceType.Iron;
-            
-            Debug.Log($"✅ [Worker] Construction Finished at {newBase.name}. Starting mining {targetRes}.");
-            
-            // 3. 자원 찾기 및 상태 전환 (SetStateToMine 내부에서 전역 검색 Fallback 포함됨)
-            SetStateToMine(targetRes);
-
-            // 만약 SetStateToMine이 실패해서 Idle이 되었다면, Oil이라도 시도해본다.
-            if (currentState == WorkerState.Idle && targetRes == ResourceType.Iron)
-            {
-                SetStateToMine(ResourceType.Oil);
-            }
+            FinishBuilding();
             return;
         }
 
@@ -679,12 +660,22 @@ public class WorkerAbility : UnitAbility
         else
         {
             targetConstructionSite.Construct(Time.deltaTime);
+            if (targetConstructionSite != null && targetConstructionSite.isConstructed) FinishBuilding();
         }
+    }
+
+    private void FinishBuilding()
+    {
+        var site = targetConstructionSite;
+        targetConstructionSite = null;
+        SetStateToIdle();
+        TransferBase(site);
+        AutoMineFromBaseTask(site);
     }
 
     public void TransferBase(BaseController newBase)
     {
-        if (newBase == null) return;
+        if (newBase == null || !newBase.isConstructed || newBase.currentHP <= 0 || !newBase.CompareTag(owner.tag)) return;
 
         // 기존 기지 명부에서 제거
         if (assignedBase != null && assignedBase.assignedWorkers.Contains(this))
@@ -704,6 +695,8 @@ public class WorkerAbility : UnitAbility
 
     public void SetStateToIdle()
     {
+        pendingResourceType = null;
+        targetConstructionSite = null;
         currentState = WorkerState.Idle;
         owner.isManualMove = false;
     }

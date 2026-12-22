@@ -20,6 +20,7 @@ public class WorkerSlotUI : MonoBehaviour
     public Color disabledColor = Color.gray;
 
     private BaseController targetBase;
+    public BaseController TargetBase => targetBase;
 
     public void Setup(BaseController baseCtrl)
     {
@@ -47,6 +48,7 @@ public class WorkerSlotUI : MonoBehaviour
         btn.onClick.RemoveAllListeners();
         btn.onClick.AddListener(() => 
         {
+            if (targetBase == null) return;
             Debug.Log($"🖱️ [클릭] {targetBase.name}의 {btnName} 버튼 눌림!"); // 👈 클릭되면 이 로그가 떠야 함
             action.Invoke();
         });
@@ -93,7 +95,9 @@ public class WorkerSlotUI : MonoBehaviour
                 notSiege = false;
 
             // 최종 활성화 여부
-            bool canRepair = hpCondition && resourceCondition && notRepairing && notSiege;
+            bool canRepair = hpCondition && resourceCondition && notRepairing && notSiege &&
+                targetBase.currentHP > 0 && targetBase.isConstructed &&
+                targetBase.assignedWorkers.Exists(w => w != null && w.CanReassign && w.assignedBase == targetBase);
             
             repairBtn.interactable = canRepair;
             repairBtn.image.color = canRepair ? inactiveColor : disabledColor;

@@ -46,7 +46,8 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         List<BaseController> currentBases = GetConstructedPlayerBases();
 
         // 4. 기지 개수와 슬롯 개수가 다르면 -> 건물이 새로 지어졌거나 파괴됨 -> 리스트 재작성
-        if (currentBases.Count != activeSlots.Count)
+        if (currentBases.Count != activeSlots.Count ||
+            activeSlots.Exists(slot => slot == null || !currentBases.Contains(slot.TargetBase)))
         {
             RebuildSlotList(currentBases); // 최적화를 위해 리스트를 넘겨줌
         }
@@ -67,7 +68,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         BaseController[] bases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
         foreach (var b in bases)
         {
-            if (b.CompareTag("Player") && b.isConstructed)
+            if (b.CompareTag("Player") && b.isConstructed && b.currentHP > 0)
             {
                 list.Add(b);
             }
@@ -133,10 +134,14 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
 
     // --- 🎮 버튼 기능 구현 ---
 
+    private static bool CanManage(BaseController site) =>
+        site != null && site.isConstructed && site.currentHP > 0 && site.CompareTag("Player") &&
+        GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
+
     public void OnPlusClick(BaseController targetBase)
     {
+        if (!CanManage(targetBase)) return;
         WorkerAbility bestWorker = null;
-        float minDst = Mathf.Infinity;
         float bestScore = Mathf.Infinity;
 
         WorkerAbility[] allWorkers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
@@ -145,7 +150,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
             if (!w.CompareTag("Player")) continue;
             if (w.assignedBase == targetBase) continue; 
             // 🛠️ 수리 중인 인원은 제외 (중요 작업 중)
-            if (w.currentState == WorkerState.Repairing) continue;
+            if (!w.CanReassign) continue;
 
             float dist = Vector3.Distance(w.transform.position, targetBase.transform.position);
             
@@ -161,12 +166,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
 
         if (bestWorker != null)
         {
-            if (bestWorker.assignedBase != null)
-                bestWorker.assignedBase.assignedWorkers.Remove(bestWorker);
-
-            bestWorker.assignedBase = targetBase;
-            targetBase.assignedWorkers.Add(bestWorker);
-            
+            bestWorker.TransferBase(targetBase);
             ApplyTaskToWorker(bestWorker, targetBase.currentTask);
             
             CheckAndRefreshDashboard();
@@ -175,26 +175,15 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
 
     public void OnMinusClick(BaseController targetBase)
     {
+        if (!CanManage(targetBase)) return;
         if (targetBase.assignedWorkers.Count == 0) return;
 
         WorkerAbility workerToFire = null;
         foreach (var w in targetBase.assignedWorkers)
         {
-            // 🛠️ 수리 중인 인원은 해고 대상에서 제외
-            if (w.currentState == WorkerState.Repairing) continue;
-
-            if (w.currentLoad == 0) 
-            {
-                workerToFire = w;
-                break;
-            }
-        }
-        
-        // 만약 전원이 수리 중이거나 조건을 만족하는 사람이 없으면 강제로 첫 번째 (단, Repairing이 아닐 때)
-        if (workerToFire == null && targetBase.assignedWorkers.Count > 0)
-        {
-            if (targetBase.assignedWorkers[0].currentState != WorkerState.Repairing)
-                workerToFire = targetBase.assignedWorkers[0];
+            if (w == null || !w.CanReassign) continue;
+            workerToFire = w;
+            if (w.currentLoad == 0) break;
         }
 
         if (workerToFire != null)
@@ -208,12 +197,12 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
 
     public void OnTaskChange(BaseController targetBase, BaseTask newTask)
     {
+        if (!CanManage(targetBase)) return;
         targetBase.currentTask = newTask;
-        foreach (var w in targetBase.assignedWorkers)
+        // 채굴지가 멀면 TransferBase가 소속 목록을 바꾸므로 명령 시점의 명단을 사용한다.
+        foreach (var w in targetBase.assignedWorkers.ToArray())
         {
-            // 🛠️ 수리 중인 일꾼은 작업 변경 명령을 받지 않음 (임무 완수 보장)
-            if (w.currentState == WorkerState.Repairing) continue;
-            ApplyTaskToWorker(w, newTask);
+            if (w != null && w.CanReassign) ApplyTaskToWorker(w, newTask);
         }
         RefreshAllSlots();
     }
@@ -221,7 +210,8 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
     // 🛠️ [신규] 수리 버튼 클릭 핸들러
     public void OnRepairClick(BaseController targetBase)
     {
-        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (!CanManage(targetBase)) return;
+        if (targetBase.maxHP - targetBase.currentHP < 50f) return;
         // 1. 농성 체크
         if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege)
         {
@@ -245,7 +235,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         // 4-1. 소속 노동병 중에서 Idle 찾기
         foreach (var w in targetBase.assignedWorkers)
         {
-            if (w.currentState == WorkerState.Idle)
+            if (w != null && w.CanReassign && w.assignedBase == targetBase && w.currentState == WorkerState.Idle)
             {
                 bestWorker = w;
                 break;
@@ -257,7 +247,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         {
             foreach (var w in targetBase.assignedWorkers)
             {
-                if (w.currentState != WorkerState.Building && w.currentState != WorkerState.Repairing)
+                if (w != null && w.CanReassign && w.assignedBase == targetBase)
                 {
                     bestWorker = w;
                     break;
@@ -267,11 +257,12 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
 
         if (bestWorker != null)
         {
-            // 5. 비용 지불 (선불)
+            // 수리 명령을 수락한 경우에만 비용을 지불한다.
+            bestWorker.SetStateToRepair(targetBase);
+            if (bestWorker.currentState != WorkerState.Repairing) return;
             ResourceManager.I.SpendResource(5, 0);
 
-            // 6. 명령 하달
-            bestWorker.SetStateToRepair(targetBase);
+
 
             // 7. 피드백
             ShowMessage("수리 시작!");

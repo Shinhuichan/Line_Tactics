@@ -22,63 +22,7 @@ public class PlayerProductionManager : MonoBehaviour
         IdentifyMyWorkerType();
     }
 
-    private void OnEnable()
-    {
-        BaseController.OnConstructionFinished += OnBaseBuiltHandler;
-    }
-
-    private void OnDisable()
-    {
-        BaseController.OnConstructionFinished -= OnBaseBuiltHandler;
-    }
-
-    // 🛑 [문제 해결] 건설 완료 이벤트 핸들러
-    private void OnBaseBuiltHandler(BaseController builtBase)
-    {
-        if (brain == null || builtBase == null || !builtBase.CompareTag(brain.myTeamTag)) return;
-
-        // 코루틴으로 한 박자 늦게 명령을 내려서, WorkerAbility의 Idle 전환을 덮어씀
-        StartCoroutine(AssignWorkerToMineRoutine(builtBase));
-    }
-
-    // 🌟 [신규] 프레임 지연 명령 코루틴
-    IEnumerator AssignWorkerToMineRoutine(BaseController builtBase)
-    {
-        // WorkerAbility가 내부적으로 상태를 Idle로 바꿀 시간을 줌 (1프레임 대기)
-        yield return null; 
-
-        if (builtBase == null || GameManager.I.IsGameOver) yield break;
-        WorkerAbility builder = FindWorkerNearBase(builtBase);
-
-        if (builder != null)
-        {
-            ResourceType targetRes = ResourceType.Iron;
-            if (builtBase.currentTask == BaseTask.Oil) targetRes = ResourceType.Oil;
-
-            builder.SetStateToMine(targetRes);
-            Debug.Log($"🤖 [PlayerBot] Worker forced to mine {targetRes} at {builtBase.name} (Delayed)");
-        }
-    }
-
-    WorkerAbility FindWorkerNearBase(BaseController baseCtrl)
-    {
-        float searchRadius = 5.0f; // 범위 약간 넓힘
-        Collider2D[] hits = Physics2D.OverlapCircleAll(baseCtrl.transform.position, searchRadius);
-        
-        foreach(var hit in hits)
-        {
-            WorkerAbility w = hit.GetComponent<WorkerAbility>();
-            if (w != null && w.CompareTag(brain.myTeamTag))
-            {
-                // Idle 상태인 일꾼을 우선적으로 찾음 (방금 건설 끝내서 Idle이 되었을 테니까)
-                if (w.currentState == WorkerState.Idle) return w;
-            }
-        }
-        // Idle이 없으면 아무거나 리턴
-        return hits.Select(h => h.GetComponent<WorkerAbility>())
-                   .FirstOrDefault(w => w != null && w.CompareTag(brain.myTeamTag));
-    }
-
+    // 건설 후 작업 전환은 실제 건설자가 WorkerAbility에서 직접 처리한다.
     public void ClearQueue()
     {
         buildQueue.Clear();
@@ -120,8 +64,36 @@ public class PlayerProductionManager : MonoBehaviour
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 
 
+            if (reservedIron > ResourceManager.I.maxIron || reservedOil > ResourceManager.I.maxOil)
+            {
+                buildQueue.Dequeue();
+                return;
+            }
+
+            bool requiresBuilder = nextStep.stepType == BuildStepType.Expansion;
+            if (requiresBuilder && (ConstructionManager.I == null || !ConstructionManager.I.HasFreeSpot()))
+            {
+                buildQueue.Dequeue();
+                return;
+            }
+            bool needsOil = reservedOil > ResourceManager.I.currentOil;
+            bool workerOrder = nextStep.stepType == BuildStepType.Unit && (int)nextStep.unitType == myWorkerId;
+            if ((requiresBuilder || needsOil) && !workerOrder &&
+                TacticalCommandManager.I.currentState != TacticalState.Siege && !BotEconomy.HasWorker(teamTag) &&
+                (nextStep.stepType != BuildStepType.Upgrade || UpgradeManager.I.IsResearchable(nextStep.upgradeData, teamTag)))
+            {
+                // 건설 또는 기름 채굴에 필수인 일꾼이 전멸하면 기존 주문은 보존하고 일꾼부터 복구한다.
+                if (TryPurchaseUnit(myWorkerId)) spawnTimer = 0f;
+                return;
+            }
+
             if (nextStep.stepType == BuildStepType.Unit)
             {
+                if (!BotEconomy.IsCandidate(nextStep, teamTag, false))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
                 if (CanAffordUnit((int)nextStep.unitType))
                 {
                     if (TryPurchaseUnit((int)nextStep.unitType)) isSuccess = true;
@@ -140,15 +112,13 @@ public class PlayerProductionManager : MonoBehaviour
 
                     if (!UpgradeManager.I.IsResearchable(nextStep.upgradeData, teamTag))
                     {
-                         buildQueue.Dequeue(); 
-                         return;
+                        var prerequisites = nextStep.upgradeData.preRequisites;
+                        if (prerequisites != null && prerequisites.Exists(req => UpgradeManager.I.IsResearching(req, teamTag)))
+                            return;
+                        buildQueue.Dequeue();
+                        return;
                     }
-
-                    if (ResourceManager.I.CheckCost(nextStep.upgradeData.ironCost, nextStep.upgradeData.oilCost))
-                    {
-                        UpgradeManager.I.PurchaseUpgrade(nextStep.upgradeData, teamTag);
-                        isSuccess = true;
-                    }
+                    isSuccess = UpgradeManager.I.TryPurchaseUpgrade(nextStep.upgradeData, teamTag);
                 }
                 else
                 {
@@ -158,28 +128,16 @@ public class PlayerProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Expansion)
             {
-                if (ConstructionManager.I == null || GameManager.I == null) 
+                var construction = ConstructionManager.I;
+                if (construction.GetOutpostData(GameManager.I.playerRace) == null)
                 {
-                    buildQueue.Dequeue(); 
-                    return; 
+                    buildQueue.Dequeue();
+                    return;
                 }
-
-                UnitData outpostData = ConstructionManager.I.GetOutpostData(GameManager.I.playerRace);
-                if (outpostData != null)
+                if (ResourceManager.I.CheckCost(reservedIron, reservedOil) && BotEconomy.HasBuilder(teamTag))
                 {
-                    if (ResourceManager.I.CheckCost(outpostData.ironCost, outpostData.oilCost))
-                    {
-                        bool built = ConstructionManager.I.TryBuildPlayerOutpost(brain.Strategy.expansionPolicy);
-                        if (built) 
-                        {
-                            isSuccess = true;
-                            if (brain.tactics != null)
-                            {
-                                brain.tactics.ForceUpdateFrontline();
-                            }
-                        }
-                        else { buildQueue.Dequeue(); return; }
-                    }
+                    isSuccess = construction.TryBuildPlayerOutpost(brain.Strategy.expansionPolicy);
+                    if (isSuccess && brain.tactics != null) brain.tactics.ForceUpdateFrontline();
                 }
             }
 
@@ -191,7 +149,7 @@ public class PlayerProductionManager : MonoBehaviour
             }
         }
 
-        if (brain.IsOpeningFinished && NeedMoreWorkers())
+        if (brain.IsOpeningFinished && TacticalCommandManager.I.currentState != TacticalState.Siege && NeedMoreWorkers())
         {
             UnitData workerData = SpawnManager.I.GetUnitDataByType((UnitType)myWorkerId);
             if (workerData != null)
@@ -202,8 +160,8 @@ public class PlayerProductionManager : MonoBehaviour
                 bool hasSafeResources = false;
                 if (ResourceManager.I != null)
                 {
-                    bool safeIron = ResourceManager.I.currentIron >= (workerIron + reservedIron);
-                    bool safeOil = ResourceManager.I.currentOil >= (workerOil + reservedOil);
+                    bool safeIron = ResourceManager.I.currentIron >= ((long)workerIron + reservedIron);
+                    bool safeOil = ResourceManager.I.currentOil >= ((long)workerOil + reservedOil);
                     hasSafeResources = safeIron && safeOil;
                 }
 
@@ -289,6 +247,9 @@ public class PlayerProductionManager : MonoBehaviour
         economyTimer += Time.deltaTime;
         if (economyTimer < ECONOMY_CHECK_INTERVAL) return;
         economyTimer = 0f;
+        if (TacticalCommandManager.I.currentState == TacticalState.Siege) return;
+        if (ConstructionManager.I != null)
+            ConstructionManager.I.TryResumeAbandonedConstruction(brain.myTeamTag);
 
         ResourceType? missing = GetMissingResourceForNextItem();
         List<WorkerAbility> myWorkers = GetMyWorkers();
@@ -307,7 +268,7 @@ public class PlayerProductionManager : MonoBehaviour
         }
         else if (missing == ResourceType.Iron)
         {
-            if (oilMiners.Count > 1) 
+            if (oilMiners.Count > 1 || (oilMiners.Count == 1 && ironMiners.Count == 0))
             {
                 WorkerAbility worker = oilMiners[0];
                 worker.SetStateToMine(ResourceType.Iron);
@@ -329,7 +290,7 @@ public class PlayerProductionManager : MonoBehaviour
         WorkerAbility[] all = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach(var w in all)
         {
-            if (w.CompareTag(brain.myTeamTag) && !w.owner.isDead)
+            if (w.CompareTag(brain.myTeamTag) && w.CanReassign)
             {
                 list.Add(w);
             }

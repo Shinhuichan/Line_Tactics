@@ -34,6 +34,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     void InitializeTacticalMap()
     {
         tacticalPoints.Clear();
+        if (constructionSpots == null) constructionSpots = new List<ConstructionSpot>();
+        constructionSpots.RemoveAll(spot => spot == null);
         GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
         if (playerBase != null) tacticalPoints.Add(playerBase.transform);
 
@@ -71,7 +73,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
         if (data != null)
         {
-            buildButtonInfoText.text = $"{data.unitName}\n<size=70%>Fe:{data.ironCost}</size>";
+            string oil = data.oilCost > 0 ? $" Oil:{data.oilCost}" : "";
+            buildButtonInfoText.text = $"{data.unitName}\n<size=70%>Fe:{data.ironCost}{oil}</size>";
         }
     }
 
@@ -112,12 +115,14 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     public void OnBuildOutpostClick() 
     { 
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         if (TryResumeAbandonedConstruction("Player")) return;
         TryBuildOutpost("Player", Vector3.zero, false); 
     }
 
-    bool TryResumeAbandonedConstruction(string teamTag)
+    public bool TryResumeAbandonedConstruction(string teamTag)
     {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return false;
         foreach (var spot in constructionSpots)
         {
             if (spot.isOccupied && spot.currentBuilding != null && 
@@ -126,7 +131,10 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
                 BaseController targetBase = spot.currentBuilding;
                 if (IsAnyoneBuildingThis(targetBase)) continue;
 
-                DispatchWorker(targetBase, teamTag);
+                if (targetBase.currentHP <= 0) continue;
+                var builder = FindBuilder(targetBase.transform.position, teamTag);
+                if (builder == null) return false;
+                builder.SetStateToBuild(targetBase);
                 
                 if (FloatingTextManager.I != null)
                     FloatingTextManager.I.ShowText(targetBase.transform.position, "Resume Build!", Color.cyan, 30);
@@ -139,10 +147,10 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     bool IsAnyoneBuildingThis(BaseController target)
     {
-        WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
+        WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         foreach (var w in workers)
         {
-            if (w.currentState == WorkerState.Building && w.targetConstructionSite == target)
+            if (w.owner != null && !w.owner.isDead && w.currentState == WorkerState.Building && w.targetConstructionSite == target)
             {
                 return true;
             }
@@ -208,7 +216,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         UnitRace race = (teamTag == "Player") ? GameManager.I.playerRace : GameManager.I.enemyRace;
         UnitData data = GetOutpostData(race);
 
-        if (data == null)
+        if (data == null || data.hp <= 0f)
         {
             Debug.LogError($"[ConstructionManager] {race} Outpost Data missing!");
             return false;
@@ -219,49 +227,43 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
         if (bestSpot == null) return false;
 
-        bool canAfford = false;
-        
-        if (teamTag == "Player")
-        {
-            if (ResourceManager.I.CheckCost(data.ironCost, data.oilCost))
-            {
-                ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-                canAfford = true;
-            }
-        }
-        else 
-        {
-            if (EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost))
-            {
-                EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-                canAfford = true;
-            }
-        }
-
+        var builder = FindBuilder(bestSpot.transform.position, teamTag);
+        if (builder == null) return false;
+        bool canAfford = teamTag == "Player"
+            ? ResourceManager.I != null && ResourceManager.I.CheckCost(data.ironCost, data.oilCost)
+            : EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost);
         if (!canAfford) return false;
 
-        StartConstruction(bestSpot, teamTag, data); 
+        if (!StartConstruction(bestSpot, teamTag, data, builder)) return false;
+        if (teamTag == "Player") ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        else EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
         return true;
     }
 
-    void StartConstruction(ConstructionSpot spot, string teamTag, UnitData data)
+    bool StartConstruction(ConstructionSpot spot, string teamTag, UnitData data, WorkerAbility builder)
     {
         Quaternion rot = (teamTag == "Player") ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
         GameObject newObj = Instantiate(outpostPrefab, spot.transform.position, rot);
         
         BaseController newBase = newObj.GetComponent<BaseController>();
-        newObj.tag = teamTag;
-        
-        if (newBase != null && data != null)
+        if (newBase == null || !newBase.isActiveAndEnabled)
         {
-            newBase.isOutpost = true;
-            newBase.Initialize(data, teamTag);
+            Destroy(newObj);
+            return false;
         }
-        
+        newBase.isOutpost = true;
+        newBase.isConstructed = false;
+        newBase.Initialize(data, teamTag);
+        builder.SetStateToBuild(newBase);
+        if (builder.targetConstructionSite != newBase || builder.currentState != WorkerState.Building)
+        {
+            newObj.SetActive(false);
+            Destroy(newObj);
+            return false;
+        }
         spot.OccupySpot(newBase);
         newBase.linkedSpot = spot;
-
-        DispatchWorker(newBase, teamTag);
+        return true;
     }
 
     ConstructionSpot GetNearestFreeSpot(Vector3 fromPos)
@@ -283,17 +285,17 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return best;
     }
 
-    void DispatchWorker(BaseController targetBuilding, string teamTag)
+    WorkerAbility FindBuilder(Vector3 targetPos, string teamTag)
     {
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         WorkerAbility bestWorker = null;
         float minDst = Mathf.Infinity;
-        Vector3 targetPos = targetBuilding.transform.position;
+
 
         foreach (var w in workers)
         {
             if (!w.CompareTag(teamTag)) continue;
-            if (w.currentState == WorkerState.Building) continue;
+            if (!w.CanReassign) continue;
 
             float dst = Vector3.Distance(w.transform.position, targetPos);
             if (dst < minDst)
@@ -303,9 +305,6 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
             }
         }
 
-        if (bestWorker != null)
-        {
-            bestWorker.SetStateToBuild(targetBuilding);
-        }
+        return bestWorker;
     }
 }

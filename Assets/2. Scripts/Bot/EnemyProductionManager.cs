@@ -26,60 +26,7 @@ public class EnemyProductionManager : MonoBehaviour
         IdentifyMyWorkerType();
     }
 
-    private void OnEnable()
-    {
-        BaseController.OnConstructionFinished += OnBaseBuiltHandler;
-    }
-
-    private void OnDisable()
-    {
-        BaseController.OnConstructionFinished -= OnBaseBuiltHandler;
-    }
-
-    // 🛑 [문제 해결] 적군(Enemy) 일꾼도 건설 후 멈춤 방지
-    // PlayerProductionManager와 동일한 로직 적용
-    private void OnBaseBuiltHandler(BaseController builtBase)
-    {
-        if (brain == null || builtBase == null || !builtBase.CompareTag(brain.myTeamTag)) return;
-
-        StartCoroutine(AssignWorkerToMineRoutine(builtBase));
-    }
-
-    // 🌟 1프레임 지연 후 강제 채굴 명령
-    IEnumerator AssignWorkerToMineRoutine(BaseController builtBase)
-    {
-        yield return null; 
-
-        if (builtBase == null || GameManager.I.IsGameOver) yield break;
-        WorkerAbility builder = FindWorkerNearBase(builtBase);
-
-        if (builder != null)
-        {
-            ResourceType targetRes = ResourceType.Iron;
-            if (builtBase.currentTask == BaseTask.Oil) targetRes = ResourceType.Oil;
-
-            builder.SetStateToMine(targetRes);
-            Debug.Log($"🤖 [EnemyBot] Worker forced to mine {targetRes} at {builtBase.name} (Delayed Fix)");
-        }
-    }
-
-    WorkerAbility FindWorkerNearBase(BaseController baseCtrl)
-    {
-        float searchRadius = 5.0f;
-        Collider2D[] hits = Physics2D.OverlapCircleAll(baseCtrl.transform.position, searchRadius);
-        
-        foreach(var hit in hits)
-        {
-            WorkerAbility w = hit.GetComponent<WorkerAbility>();
-            if (w != null && w.CompareTag(brain.myTeamTag))
-            {
-                if (w.currentState == WorkerState.Idle) return w;
-            }
-        }
-        return hits.Select(h => h.GetComponent<WorkerAbility>())
-                   .FirstOrDefault(w => w != null && w.CompareTag(brain.myTeamTag));
-    }
-
+    // 건설 후 작업 전환은 실제 건설자가 WorkerAbility에서 직접 처리한다.
     public void ClearQueue()
     {
         buildQueue.Clear();
@@ -131,7 +78,6 @@ public class EnemyProductionManager : MonoBehaviour
         spawnTimer += Time.deltaTime;
         if (spawnTimer < SPAWN_INTERVAL) return;
 
-        bool queueSuccess = false;
         int reservedIron = 0; 
         int reservedOil = 0;
 
@@ -144,22 +90,38 @@ public class EnemyProductionManager : MonoBehaviour
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 
 
+            if (reservedIron > EnemyResourceManager.I.maxIron || reservedOil > EnemyResourceManager.I.maxOil)
+            {
+                buildQueue.Dequeue();
+                return;
+            }
+
+            bool requiresBuilder = nextStep.stepType == BuildStepType.Expansion;
+            if (requiresBuilder && (ConstructionManager.I == null || !ConstructionManager.I.HasFreeSpot()))
+            {
+                buildQueue.Dequeue();
+                return;
+            }
+            bool needsOil = reservedOil > EnemyResourceManager.I.currentOil;
+            bool workerOrder = nextStep.stepType == BuildStepType.Unit && (int)nextStep.unitType == myWorkerId;
+            if ((requiresBuilder || needsOil) && !workerOrder &&
+                EnemyCommandManager.I.currentState != TacticalState.Siege && !BotEconomy.HasWorker(teamTag) &&
+                (nextStep.stepType != BuildStepType.Upgrade || UpgradeManager.I.IsResearchable(nextStep.upgradeData, teamTag)))
+            {
+                // 건설 또는 기름 채굴에 필수인 일꾼이 전멸하면 기존 주문은 보존하고 일꾼부터 복구한다.
+                if (TryPurchaseUnit(myWorkerId)) spawnTimer = 0f;
+                return;
+            }
+
             if (nextStep.stepType == BuildStepType.Unit)
             {
-                if (nextStep.unitType == UnitType.BaseArcher || nextStep.unitType == UnitType.BaseCorpse)
+                if (!BotEconomy.IsCandidate(nextStep, teamTag, false))
                 {
-                    if (CanAffordUnit((int)nextStep.unitType))
-                    {
-                        if (TryPurchaseUnit((int)nextStep.unitType)) isSuccess = true;
-                    }
+                    buildQueue.Dequeue();
+                    return;
                 }
-                else
-                {
-                    if (CanAffordUnit((int)nextStep.unitType))
-                    {
-                        if (TryPurchaseUnit((int)nextStep.unitType)) isSuccess = true;
-                    }
-                }
+                if (CanAffordUnit((int)nextStep.unitType))
+                    isSuccess = TryPurchaseUnit((int)nextStep.unitType);
             }
             else if (nextStep.stepType == BuildStepType.Upgrade)
             {
@@ -173,21 +135,15 @@ public class EnemyProductionManager : MonoBehaviour
                         return;
                     }
 
-                    // 🛑 [수정] 선행 연구 미충족 시 큐에서 제거 (PlayerBot과 동일 로직)
-                    // 기존에는 이 체크가 없어서 큐가 막히거나 순서가 꼬임
                     if (!UpgradeManager.I.IsResearchable(nextStep.upgradeData, teamTag))
                     {
-                         buildQueue.Dequeue(); 
-                         return;
+                        var prerequisites = nextStep.upgradeData.preRequisites;
+                        if (prerequisites != null && prerequisites.Exists(req => UpgradeManager.I.IsResearching(req, teamTag)))
+                            return;
+                        buildQueue.Dequeue();
+                        return;
                     }
-
-                    // 2. 자원 확인 및 구매
-                    if (EnemyResourceManager.I.CheckCost(nextStep.upgradeData.ironCost, nextStep.upgradeData.oilCost))
-                    {
-                        // 위에서 IsResearchable을 확인했으므로 바로 구매
-                        UpgradeManager.I.PurchaseUpgrade(nextStep.upgradeData, teamTag);
-                        isSuccess = true;
-                    }
+                    isSuccess = UpgradeManager.I.TryPurchaseUpgrade(nextStep.upgradeData, teamTag);
                 }
                 else
                 {
@@ -197,29 +153,16 @@ public class EnemyProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Expansion)
             {
-                if (ConstructionManager.I == null || GameManager.I == null) 
+                var construction = ConstructionManager.I;
+                if (construction.GetOutpostData(GameManager.I.enemyRace) == null)
                 {
-                    buildQueue.Dequeue(); 
-                    return; 
+                    buildQueue.Dequeue();
+                    return;
                 }
-
-                UnitData enemyOutpostData = ConstructionManager.I.GetOutpostData(GameManager.I.enemyRace);
-                if (enemyOutpostData != null)
+                if (EnemyResourceManager.I.CheckCost(reservedIron, reservedOil) && BotEconomy.HasBuilder(teamTag))
                 {
-                    if (EnemyResourceManager.I.CheckCost(enemyOutpostData.ironCost, enemyOutpostData.oilCost))
-                    {
-                        bool built = ConstructionManager.I.TryBuildEnemyOutpost(brain.Strategy.expansionPolicy);
-                        if (built) 
-                        {
-                            isSuccess = true;
-                            // 🌟 확장 성공 시 전술 업데이트
-                            if (brain.tactics != null)
-                            {
-                                brain.tactics.ForceUpdateFrontline();
-                            }
-                        }
-                        else { buildQueue.Dequeue(); return; } 
-                    }
+                    isSuccess = construction.TryBuildEnemyOutpost(brain.Strategy.expansionPolicy);
+                    if (isSuccess && brain.tactics != null) brain.tactics.ForceUpdateFrontline();
                 }
             }
 
@@ -227,13 +170,12 @@ public class EnemyProductionManager : MonoBehaviour
             {
                 buildQueue.Dequeue();
                 spawnTimer = 0f;
-                queueSuccess = true;
                 return; 
             }
         }
 
         // ... (이하 일꾼 자동 생산 로직 기존과 동일) ...
-        if (brain.IsOpeningFinished && NeedMoreWorkers())
+        if (brain.IsOpeningFinished && EnemyCommandManager.I.currentState != TacticalState.Siege && NeedMoreWorkers())
         {
             UnitData workerData = SpawnManager.I.GetUnitDataByType((UnitType)myWorkerId);
             if (workerData != null)
@@ -244,8 +186,8 @@ public class EnemyProductionManager : MonoBehaviour
                 bool hasSafeResources = false;
                 if (EnemyResourceManager.I != null)
                 {
-                    bool safeIron = EnemyResourceManager.I.currentIron >= (workerIron + reservedIron);
-                    bool safeOil = EnemyResourceManager.I.currentOil >= (workerOil + reservedOil);
+                    bool safeIron = EnemyResourceManager.I.currentIron >= ((long)workerIron + reservedIron);
+                    bool safeOil = EnemyResourceManager.I.currentOil >= ((long)workerOil + reservedOil);
                     hasSafeResources = safeIron && safeOil;
                 }
 
@@ -293,6 +235,9 @@ public class EnemyProductionManager : MonoBehaviour
         economyTimer += Time.deltaTime;
         if (economyTimer < ECONOMY_CHECK_INTERVAL) return;
         economyTimer = 0f;
+        if (EnemyCommandManager.I.currentState == TacticalState.Siege) return;
+        if (ConstructionManager.I != null)
+            ConstructionManager.I.TryResumeAbandonedConstruction(brain.myTeamTag);
 
         ResourceType? missing = GetMissingResourceForNextItem();
         
@@ -312,7 +257,7 @@ public class EnemyProductionManager : MonoBehaviour
         }
         else if (missing == ResourceType.Iron)
         {
-            if (oilMiners.Count > 1) 
+            if (oilMiners.Count > 1 || (oilMiners.Count == 1 && ironMiners.Count == 0))
             {
                 WorkerAbility worker = oilMiners[0];
                 worker.SetStateToMine(ResourceType.Iron);
@@ -334,7 +279,7 @@ public class EnemyProductionManager : MonoBehaviour
         WorkerAbility[] all = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach(var w in all)
         {
-            if (w.CompareTag(brain.myTeamTag) && !w.owner.isDead)
+            if (w.CompareTag(brain.myTeamTag) && w.CanReassign)
             {
                 list.Add(w);
             }
@@ -375,7 +320,7 @@ public class EnemyProductionManager : MonoBehaviour
         int currentWorkers = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(gameObject.tag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
                 if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)
                     currentWorkers++;
