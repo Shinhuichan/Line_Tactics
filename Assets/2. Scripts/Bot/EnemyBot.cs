@@ -73,8 +73,11 @@ public class EnemyBot : MonoBehaviour
     }
 
     // (이하 Start, InitializeStrategy, Update 등 기존 로직 동일 유지)
-    void Start()
+    private bool initialized;
+
+    private void InitializeMatch()
     {
+        initialized = true;
         InitializeStrategy();
 
         production.Initialize(this);
@@ -136,6 +139,9 @@ public class EnemyBot : MonoBehaviour
     {
         if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         
+        // 종족 선택이 끝난 첫 프레임에만 전략과 생산 대기열을 구성한다.
+        if (!initialized) InitializeMatch();
+        if (activeStrategy == null) return;
         gameTime += Time.deltaTime;
 
         scout.OnUpdate();

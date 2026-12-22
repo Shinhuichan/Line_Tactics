@@ -40,7 +40,7 @@ public class EnemyProductionManager : MonoBehaviour
     // PlayerProductionManager와 동일한 로직 적용
     private void OnBaseBuiltHandler(BaseController builtBase)
     {
-        if (!builtBase.CompareTag(brain.myTeamTag)) return;
+        if (brain == null || builtBase == null || !builtBase.CompareTag(brain.myTeamTag)) return;
 
         StartCoroutine(AssignWorkerToMineRoutine(builtBase));
     }
@@ -50,6 +50,7 @@ public class EnemyProductionManager : MonoBehaviour
     {
         yield return null; 
 
+        if (builtBase == null || GameManager.I.IsGameOver) yield break;
         WorkerAbility builder = FindWorkerNearBase(builtBase);
 
         if (builder != null)
@@ -94,12 +95,8 @@ public class EnemyProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        myWorkerId = (int)UnitType.Worker;
-        if (brain.Strategy != null && brain.Strategy.openingBuildOrder.Count > 0)
-        {
-            if ((int)brain.Strategy.openingBuildOrder[0].unitType >= 100)
-                myWorkerId = (int)UnitType.Slave;
-        }
+        UnitRace race = brain.useDebugOverrides ? brain.debugRaceOverride : GameManager.I.enemyRace;
+        myWorkerId = (int)(race == UnitRace.Demonic ? UnitType.Slave : UnitType.Worker);
     }
 
     public void EnqueueStep(BuildStep step)
@@ -273,7 +270,7 @@ public class EnemyProductionManager : MonoBehaviour
             if (SpawnManager.I != null)
             {
                 UnitData data = SpawnManager.I.GetUnitDataByType(step.unitType);
-                if (data != null) { iron = data.ironCost; oil = data.oilCost; }
+                if (data != null) SpawnManager.I.GetPurchaseCost(data, "Enemy", out iron, out oil);
             }
         }
         else if (step.stepType == BuildStepType.Upgrade && step.upgradeData != null)
@@ -368,7 +365,8 @@ public class EnemyProductionManager : MonoBehaviour
         if (SpawnManager.I == null || EnemyResourceManager.I == null) return false;
         UnitData data = SpawnManager.I.GetUnitDataByType((UnitType)unitId);
         if (data == null) return false;
-        return EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+        SpawnManager.I.GetPurchaseCost(data, "Enemy", out int iron, out int oil);
+        return EnemyResourceManager.I.CheckCost(iron, oil);
     }
 
     bool NeedMoreWorkers()

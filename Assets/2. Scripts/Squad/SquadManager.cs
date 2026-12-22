@@ -173,7 +173,7 @@ public class SquadManager : SingletonBehaviour<SquadManager>
         // 아무도 없으면? 본진 위치 반환
         if (count == 0)
         {
-            GameObject mainBase = GameObject.FindGameObjectWithTag("Player");
+            GameObject mainBase = BaseController.FindMainBase("Player");
             return mainBase != null ? mainBase.transform.position : Vector3.zero;
         }
 

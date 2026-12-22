@@ -5,7 +5,7 @@ using TMPro; // 🌟 TMP 사용을 위해 추가
 
 public class GameManager : SingletonBehaviour<GameManager>
 {
-    protected override bool IsDontDestroy() => true;
+    protected override bool IsDontDestroy() => false;
 
     [Header("Game State")]
     public UnitRace playerRace;
@@ -31,6 +31,12 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     private void Update()
     {
+        if (isGameOver && Input.GetKeyDown(KeyCode.R))
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            return;
+        }
+
         // ⏱️ [신규] 게임이 시작되었고, 끝나지 않았을 때만 시간 흐름
         if (isGameStarted && !isGameOver)
         {
@@ -56,6 +62,9 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     public void SelectRaceAndStart(string raceName)
     {
+        if (isGameStarted || isGameOver) return;
+        if (raceName != "Humanic" && raceName != "Demonic" && raceName != "Random") return;
+
         // 1. 플레이어 종족
         if (raceName == "Random")
         {

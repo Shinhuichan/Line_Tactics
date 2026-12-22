@@ -153,7 +153,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     public bool TryBuildEnemyOutpost(ExpansionPolicy policy)
     {
         Vector3 searchOrigin = Vector3.zero;
-        GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
+        GameObject enemyBase = BaseController.FindMainBase("Enemy");
         
         if (enemyBase == null) return false;
 
@@ -176,7 +176,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     public bool TryBuildPlayerOutpost(ExpansionPolicy policy)
     {
         Vector3 searchOrigin = Vector3.zero;
-        GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
+        GameObject playerBase = BaseController.FindMainBase("Player");
         
         if (playerBase == null) return false;
 
@@ -200,7 +200,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     {
         if (GameManager.I == null) return false;
 
-        GameObject teamBase = GameObject.FindGameObjectWithTag(teamTag);
+        if (GameManager.I.IsGameOver || !GameManager.I.isGameStarted) return false;
+        if (outpostPrefab == null || outpostPrefab.GetComponent<BaseController>() == null) return false;
+        GameObject teamBase = BaseController.FindMainBase(teamTag);
         if (teamBase == null) return false;
 
         UnitRace race = (teamTag == "Player") ? GameManager.I.playerRace : GameManager.I.enemyRace;
@@ -252,6 +254,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         
         if (newBase != null && data != null)
         {
+            newBase.isOutpost = true;
             newBase.Initialize(data, teamTag);
         }
         

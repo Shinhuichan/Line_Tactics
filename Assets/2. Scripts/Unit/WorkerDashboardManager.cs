@@ -221,6 +221,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
     // 🛠️ [신규] 수리 버튼 클릭 핸들러
     public void OnRepairClick(BaseController targetBase)
     {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         // 1. 농성 체크
         if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege)
         {

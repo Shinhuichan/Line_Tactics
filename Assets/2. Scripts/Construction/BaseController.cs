@@ -99,6 +99,18 @@ public class BaseController : MonoBehaviour
         }
     }
 
+    // 병사, 전초기지와 본진이 같은 팀 태그를 공유한다.
+    public static GameObject FindMainBase(string teamTag)
+    {
+        foreach (var candidate in activeBases)
+        {
+            if (candidate != null && !candidate.isOutpost && candidate.currentHP > 0 &&
+                candidate.gameObject.activeInHierarchy && candidate.CompareTag(teamTag))
+                return candidate.gameObject;
+        }
+        return null;
+    }
+
     public static BaseController FindBaseWithResource(ResourceType type, string teamTag)
     {
         foreach (var baseCtrl in activeBases)
@@ -282,6 +294,7 @@ public class BaseController : MonoBehaviour
             if (unit != null)
             {
                 unit.gameObject.SetActive(true);
+                unit.RecalculateStats();
                 unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
             }
         }
@@ -338,6 +351,7 @@ public class BaseController : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
+        if (currentHP <= 0) return;
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();
@@ -361,6 +375,10 @@ public class BaseController : MonoBehaviour
         assignedWorkers.Clear();
 
         ReleaseAllGarrisoned(); 
+
+        if (!isOutpost && GameManager.I != null && GameManager.I.isGameStarted &&
+            (CompareTag("Player") || CompareTag("Enemy")))
+            GameManager.I.OnGameEnd(CompareTag("Enemy"));
 
         Debug.Log($"{gameObject.name} 파괴됨!");
         Destroy(gameObject);

@@ -36,11 +36,12 @@ public class UnitSpawnButton : MonoBehaviour, IPointerEnterHandler, IPointerExit
             {
                 gameObject.SetActive(true);
 
+                SpawnManager.I.GetPurchaseCost(data, "Player", out int iron, out int oil);
                 string costText = "";
-                if (data.oilCost > 0)
-                    costText = $"Fe:{data.ironCost} <color=red>Oil:{data.oilCost}</color>";
+                if (oil > 0)
+                    costText = $"Fe:{iron} <color=red>Oil:{oil}</color>";
                 else
-                    costText = $"Fe:{data.ironCost}";
+                    costText = $"Fe:{iron}";
 
                 if (infoText != null)
                     infoText.text = $"{data.unitName}\n<size=70%>{costText}</size>";

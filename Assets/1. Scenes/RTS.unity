@@ -7763,7 +7763,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5c5f62a9c3e740f4d8d422fbc76d13b8, type: 2}
   activeStrategy: {fileID: 0}
   myTeamTag: Player
-  useDebugOverrides: 1
+  useDebugOverrides: 0
   debugRaceOverride: 0
   forceSpecificStrategy: {fileID: 0}
   currentWaveIndex: 0
@@ -14289,7 +14289,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1824488455
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17207,7 +17207,7 @@ MonoBehaviour:
   activeStrategy: {fileID: 0}
   responsiveness: 0
   myTeamTag: Enemy
-  useDebugOverrides: 1
+  useDebugOverrides: 0
   debugRaceOverride: 1
   forceSpecificStrategy: {fileID: 0}
   currentWaveIndex: 0

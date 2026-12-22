@@ -18,6 +18,8 @@ public class BalloonAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isCrashUpgradeActive = false;
+        hasAppliedStatBonus = false;
     }
 
     public override void OnUpdate()
@@ -88,6 +90,7 @@ public class BalloonAbility : UnitAbility
         Explode(transform.position);
 
         // 연출 종료 후 진짜 사망 처리
+        transform.localScale = initialScale;
         owner.FinishDeath();
     }
 

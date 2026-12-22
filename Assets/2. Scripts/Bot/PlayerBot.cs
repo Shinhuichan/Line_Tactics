@@ -51,8 +51,11 @@ public class PlayerBot : MonoBehaviour
         scout = GetComponent<PlayerScoutManager>() ?? gameObject.AddComponent<PlayerScoutManager>();
     }
 
-    void Start()
+    private bool initialized;
+
+    private void InitializeMatch()
     {
+        initialized = true;
         InitializeStrategy();
 
         production.Initialize(this);
@@ -113,6 +116,9 @@ public class PlayerBot : MonoBehaviour
     {
         if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         
+        // 종족 선택이 끝난 첫 프레임에만 전략과 생산 대기열을 구성한다.
+        if (!initialized) InitializeMatch();
+        if (activeStrategy == null) return;
         gameTime += Time.deltaTime;
 
         scout.OnUpdate();

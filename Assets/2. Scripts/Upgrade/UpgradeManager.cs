@@ -64,6 +64,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
     public void PurchaseUpgrade(UpgradeData data, string teamTag)
     {
+        if (data == null || GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         if (!factionDatabase.ContainsKey(teamTag)) return;
 
         // 1. 유효성 검사 (이미 완료, 연구 중, 선행 부족, 자원 부족)

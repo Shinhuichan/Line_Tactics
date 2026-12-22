@@ -45,8 +45,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         if (data == null) return;
 
         // 비용 텍스트 생성
-        string ironStr = $"<color={colorIron}>철재: {data.ironCost}</color>";
-        string oilStr = data.oilCost > 0 ? $"   <color={colorOil}>기름: {data.oilCost}</color>" : "";
+        int iron = data.ironCost, oil = data.oilCost;
+        if (SpawnManager.I != null) SpawnManager.I.GetPurchaseCost(data, "Player", out iron, out oil);
+        string ironStr = $"<color={colorIron}>철재: {iron}</color>";
+        string oilStr = oil > 0 ? $"   <color={colorOil}>기름: {oil}</color>" : "";
         string costInfo = $"{ironStr}{oilStr}";
 
         // 스탯 텍스트 생성

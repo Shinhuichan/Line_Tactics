@@ -153,7 +153,7 @@ public class CavalryAbility : UnitAbility
     void StartRetreat()
     {
         isRetreating = true;
-        GameObject myBase = GameObject.FindGameObjectWithTag(owner.myBaseTag);
+        GameObject myBase = BaseController.FindMainBase(owner.myBaseTag);
         if (myBase != null) lockedRetreatDir = (myBase.transform.position - transform.position).normalized;
         else lockedRetreatDir = -transform.up; 
         

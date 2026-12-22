@@ -276,9 +276,21 @@ public class UnitController : MonoBehaviour
     }
 
     // 🌟 [수정] 활성화 시 리스트 등록
+    private UpgradeManager subscribedManager;
+    private float abilityHpMultiplier = 1f;
+    private SpriteRenderer stoneSprite;
+    private Color originalColor;
+    private Animator stoneAnimator;
+    private float originalAnimatorSpeed;
+    private RigidbodyType2D originalBodyType;
+    private Collider2D deathCollider;
+
     void OnEnable()
     {
         activeUnits.Add(this);
+        if (subscribedManager == null) subscribedManager = UpgradeManager.I;
+        if (subscribedManager != null)
+            subscribedManager.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
         // (기존 OnEnable 내용이 있다면 여기에 유지, 현재 보내주신 파일엔 없어서 추가함)
         if (hpSlider != null) hpSlider.gameObject.SetActive(true);
@@ -290,23 +302,51 @@ public class UnitController : MonoBehaviour
         activeUnits.Remove(this);
 
         // ✅ [수정] 핸들러 함수 해제
-        if (UpgradeManager.I != null)
-            UpgradeManager.I.OnUpgradeCompleted -= OnUpgradeCompletedHandler;
+        if (subscribedManager != null)
+            subscribedManager.OnUpgradeCompleted -= OnUpgradeCompletedHandler;
     }
 
     // 🌟 [신규] 이벤트 핸들러: 내 팀의 업그레이드일 때만 반응
     private void OnUpgradeCompletedHandler(string teamTag)
     {
         // 업그레이드를 완료한 진영이 나와 같은 태그(Player 또는 Enemy)일 때만 스탯 재계산
-        if (gameObject.CompareTag(teamTag))
+        if (!isDead && _linkedData != null && gameObject.CompareTag(teamTag))
         {
             RecalculateStats();
         }
     }
 
+    // 농성 해제 시에는 유지하고, 풀에서 새 병력으로 생성될 때만 초기화한다.
+    private void ResetForSpawn()
+    {
+        if (isPetrified)
+        {
+            if (stoneSprite != null) stoneSprite.color = originalColor;
+            if (stoneAnimator != null) stoneAnimator.speed = originalAnimatorSpeed;
+            if (rb != null) rb.bodyType = originalBodyType;
+        }
+        if (deathCollider != null) deathCollider.enabled = true;
+        deathCollider = null;
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+        currentVelocity = smoothDampVelocity = Vector2.zero;
+        isPetrified = isSleeping = isForcedMoving = isStunned = isUnhealable = false;
+        isSlowed = isPoisoned = isBurning = isShocked = false;
+        isManualMove = isAttackMoving = isStealthed = isGhost = false;
+        stunTimer = unhealableTimer = slowTimer = currentSlowIntensity = 0f;
+        burnTimer = burnTickTimer = currentBurnDps = poisonTickTimer = 0f;
+        shockTimer = shockTickTimer = aiThinkTimer = 0f;
+        trumpeterBuffVal = trumpeterBuffTimer = bonusDefenseBuff = 0f;
+        tempAttackSpeedBuffVal = tempAttackSpeedBuffTimer = 0f;
+        isSlaughterBuffActive = false;
+        abilityHpMultiplier = 1f;
+        currentShield = lastAttackTime = lastDamageTime = 0f;
+        if (shieldInstance != null) shieldInstance.SetActive(false);
+    }
+
     public void Initialize(UnitData data, string myTag)
     {
         // 🌟 [신규] 데이터 캐싱
+        ResetForSpawn();
         this._linkedData = data;
         this.unitType = data.type;
         this.unitRace = data.race;
@@ -374,6 +414,7 @@ public class UnitController : MonoBehaviour
         // 초기화 시점에는 체력을 가득 채움 (RecalculateStats 이후에 설정)
         this.currentHP = this.maxHP;
         if (hpSlider != null) hpSlider.value = currentHP;
+        UpdateHealthColor();
     }
 
     // ⚔️ [신규] 공격 이동 명령 (EnemyTacticsManager에서 호출)
@@ -458,7 +499,7 @@ public class UnitController : MonoBehaviour
         }
 
         // 3. 최종 스탯 계산
-        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier;
+        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier * abilityHpMultiplier;
         defense = baseDefense + defBonus + bonusDefenseBuff; 
         
         float rangeBase = (_linkedData != null) ? _linkedData.attackRange : attackRange;
@@ -474,7 +515,7 @@ public class UnitController : MonoBehaviour
         attackDamage = ((baseAttackDamage + atkBonus) * multiplierAttack) * finalDamageBuff * giantGrowthMultiplier;
 
         float slaughterSpeedMult = (HasTrumpeterBuff && isSlaughterBuffActive) ? 1.1f : 1.0f;
-        float totalCooldownMult = multiplierCooldown * skirmisherAtkSpdMult * (1.0f + tempAttackSpeedBuffVal);
+        float totalCooldownMult = multiplierCooldown * skirmisherAtkSpdMult * slaughterSpeedMult * (1.0f + tempAttackSpeedBuffVal);
         attackCooldown = baseAttackCooldown / totalCooldownMult;
 
         // UI 갱신
@@ -507,8 +548,11 @@ public class UnitController : MonoBehaviour
 
         // 1. 상태 이상 및 버프 관리
         HandleBurnStatus();
+        if (isDead) return;
         HandlePoisonStatus();
+        if (isDead) return;
         HandleShockStatus();
+        if (isDead) return;
         HandleSlowStatus();
         HandleStunStatus();
         HandleUnhealableStatus();
@@ -895,6 +939,8 @@ public class UnitController : MonoBehaviour
         SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
         if (sr != null)
         {
+            stoneSprite = sr;
+            originalColor = sr.color;
             sr.color = Color.gray; 
         }
 
@@ -902,6 +948,8 @@ public class UnitController : MonoBehaviour
         Animator anim = GetComponentInChildren<Animator>();
         if (anim != null)
         {
+            stoneAnimator = anim;
+            originalAnimatorSpeed = anim.speed;
             anim.speed = 0f; 
         }
 
@@ -910,6 +958,7 @@ public class UnitController : MonoBehaviour
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
+            originalBodyType = rb.bodyType;
             rb.bodyType = RigidbodyType2D.Kinematic; // 넉백 등 물리력 무시
         }
 
@@ -1699,7 +1748,7 @@ public class UnitController : MonoBehaviour
         // 3. 만약 주변에 아무도 없다면(혹은 노동병만 있다면)? 기지 앞으로 이동
         if (maxScore <= 0)
         {
-            GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+            GameObject myBase = BaseController.FindMainBase(myBaseTag);
             if (myBase != null)
             {
                 Vector3 forward = (myBaseTag == "Player") ? Vector3.up : Vector3.down;
@@ -1770,7 +1819,7 @@ public class UnitController : MonoBehaviour
     // 🛡️ [수정됨] 수비 로직: 기지 앞 거리 + 랜덤 X축
     void MoveToBase()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = BaseController.FindMainBase(myBaseTag);
 
         if (myBase != null)
         {
@@ -1812,7 +1861,7 @@ public class UnitController : MonoBehaviour
     // 🏰 [수정됨] 농성 로직: 기지 내부(Collider 안)로 숨기
     void MoveToSiege()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = BaseController.FindMainBase(myBaseTag);
         if (myBase != null)
         {
             // 1. 기지의 정중앙 찾기
@@ -2179,8 +2228,9 @@ public class UnitController : MonoBehaviour
             
             // 단, 체력바나 충돌체는 미리 꺼두는 게 깔끔함
             if (hpSlider != null) hpSlider.gameObject.SetActive(false);
-            Collider2D col = GetComponent<Collider2D>();
-            if (col != null) col.enabled = false;
+            if (!gameObject.activeSelf) return;
+            deathCollider = GetComponent<Collider2D>();
+            if (deathCollider != null) deathCollider.enabled = false;
             
             return; 
         }
@@ -2192,6 +2242,8 @@ public class UnitController : MonoBehaviour
     // 🌟 [수정] 최종 사망 처리
     public void FinishDeath()
     {
+        if (!gameObject.activeSelf) return;
+        isDead = true;
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(transform.position, "Dead", Color.gray, 20);
 
@@ -2274,6 +2326,7 @@ public class UnitController : MonoBehaviour
     {
         float ratio = currentHP / maxHP; // 현재 체력 비율 유지
         
+        abilityHpMultiplier *= hpMultiplier;
         maxHP *= hpMultiplier;
         currentHP = maxHP * ratio; // 비율에 맞춰 현재 체력도 증가
         

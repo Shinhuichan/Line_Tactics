@@ -27,8 +27,10 @@ public class UnitSelectionPopup : MonoBehaviour
         // Enum의 모든 값 가져오기 (Worker 등 제외하고 싶으면 필터링)
         foreach(UnitType type in System.Enum.GetValues(typeof(UnitType)))
         {
-            if (type == UnitType.Worker) continue; // 노동병 제외
-            if (type == UnitType.BaseArcher) continue; 
+            if (type == UnitType.None || type == UnitType.Worker || type == UnitType.Slave ||
+                type == UnitType.BaseArcher || type == UnitType.BaseCorpse) continue;
+            var data = SpawnManager.I.GetUnitDataByType(type);
+            if (data == null || data.race != GameManager.I.playerRace) continue;
 
             GameObject btnObj = Instantiate(buttonPrefab, buttonContainer);
             btnObj.GetComponentInChildren<TMPro.TextMeshProUGUI>().text = type.ToString();

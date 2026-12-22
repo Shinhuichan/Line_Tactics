@@ -44,7 +44,7 @@ public class PlayerTacticsManager : MonoBehaviour
         }
         else
         {
-            GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
+            GameObject enemyBase = BaseController.FindMainBase("Enemy");
             if (enemyBase != null) targetPos = enemyBase.transform.position;
         }
 

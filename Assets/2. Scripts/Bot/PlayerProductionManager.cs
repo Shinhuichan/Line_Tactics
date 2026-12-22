@@ -35,7 +35,7 @@ public class PlayerProductionManager : MonoBehaviour
     // 🛑 [문제 해결] 건설 완료 이벤트 핸들러
     private void OnBaseBuiltHandler(BaseController builtBase)
     {
-        if (!builtBase.CompareTag(brain.myTeamTag)) return;
+        if (brain == null || builtBase == null || !builtBase.CompareTag(brain.myTeamTag)) return;
 
         // 코루틴으로 한 박자 늦게 명령을 내려서, WorkerAbility의 Idle 전환을 덮어씀
         StartCoroutine(AssignWorkerToMineRoutine(builtBase));
@@ -47,6 +47,7 @@ public class PlayerProductionManager : MonoBehaviour
         // WorkerAbility가 내부적으로 상태를 Idle로 바꿀 시간을 줌 (1프레임 대기)
         yield return null; 
 
+        if (builtBase == null || GameManager.I.IsGameOver) yield break;
         WorkerAbility builder = FindWorkerNearBase(builtBase);
 
         if (builder != null)
@@ -92,12 +93,8 @@ public class PlayerProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        myWorkerId = (int)UnitType.Worker;
-        if (brain.Strategy != null && brain.Strategy.openingBuildOrder.Count > 0)
-        {
-            if ((int)brain.Strategy.openingBuildOrder[0].unitType >= 100)
-                myWorkerId = (int)UnitType.Slave;
-        }
+        UnitRace race = brain.useDebugOverrides ? brain.debugRaceOverride : GameManager.I.playerRace;
+        myWorkerId = (int)(race == UnitRace.Demonic ? UnitType.Slave : UnitType.Worker);
     }
 
     public void EnqueueStep(BuildStep step)
@@ -231,7 +228,7 @@ public class PlayerProductionManager : MonoBehaviour
             if (SpawnManager.I != null)
             {
                 UnitData data = SpawnManager.I.GetUnitDataByType(step.unitType);
-                if (data != null) { iron = data.ironCost; oil = data.oilCost; }
+                if (data != null) SpawnManager.I.GetPurchaseCost(data, "Player", out iron, out oil);
             }
         }
         else if (step.stepType == BuildStepType.Upgrade && step.upgradeData != null)
@@ -345,7 +342,8 @@ public class PlayerProductionManager : MonoBehaviour
         if (SpawnManager.I == null || ResourceManager.I == null) return false;
         UnitData data = SpawnManager.I.GetUnitDataByType((UnitType)unitId);
         if (data == null) return false;
-        return ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+        SpawnManager.I.GetPurchaseCost(data, "Player", out int iron, out int oil);
+        return ResourceManager.I.CheckCost(iron, oil);
     }
 
     bool NeedMoreWorkers()
