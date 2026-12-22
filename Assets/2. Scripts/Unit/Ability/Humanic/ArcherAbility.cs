@@ -23,7 +23,17 @@ public class ArcherAbility : UnitAbility
     private float fireCooldownTimer = 0f;
 
     // 🌟 [핵심] 시전 중일 때는 Busy 상태라고 알림 -> 이동/공격 중지됨
+    // 비활성화하면 Unity가 진행 중인 시전 코루틴을 중단한다.
+    void OnDisable() => isCastingFire = false;
+
     public override bool IsBusy => isCastingFire;
+
+    public override void Initialize(UnitController unit)
+    {
+        base.Initialize(unit);
+        isCastingFire = false;
+        fireCooldownTimer = 0f;
+    }
 
     public override void OnUpdate()
     {
@@ -50,6 +60,8 @@ public class ArcherAbility : UnitAbility
 
     IEnumerator CastFireArrow(GameObject target)
     {
+        var original = target.GetComponent<UnitController>();
+        int version = original != null ? original.SpawnVersion : 0;
         isCastingFire = true; 
 
         Vector3 dir = target.transform.position - transform.position;
@@ -58,7 +70,8 @@ public class ArcherAbility : UnitAbility
 
         yield return new WaitForSeconds(castTime);
 
-        if (target != null && target.activeInHierarchy)
+        if (target != null && target.activeInHierarchy && target.CompareTag(owner.enemyTag) &&
+            (original == null || (!original.isDead && original.SpawnVersion == version)))
         {
             UnitController enemy = target.GetComponent<UnitController>();
             if (enemy != null)
@@ -67,7 +80,7 @@ public class ArcherAbility : UnitAbility
                 enemy.TakeDamage(fireDamage);
                 
                 // 2. 🔥 [수정] 화상 적용 (인자 없이 호출 -> UnitController 상수가 적용됨)
-                enemy.ApplyBurn();
+                if (!enemy.isDead) enemy.ApplyBurn();
 
                 if (FloatingTextManager.I != null)
                     FloatingTextManager.I.ShowText(target.transform.position, "Fire!", new Color(1f, 0.5f, 0f), 35);

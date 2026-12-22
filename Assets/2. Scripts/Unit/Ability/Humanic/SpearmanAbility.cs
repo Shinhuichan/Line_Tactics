@@ -24,11 +24,16 @@ public class SpearmanAbility : UnitAbility
     public bool isCasting = false;
     private float cooldownTimer = 0f;
 
+    // 비활성화하면 Unity가 진행 중인 시전 코루틴을 중단한다.
+    void OnDisable() => isCasting = false;
+
     public override bool IsBusy => isCasting;
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isCasting = false;
+        cooldownTimer = 0f;
     }
 
     // 🌟 [복구] 기본 공격 시 넉백 적용

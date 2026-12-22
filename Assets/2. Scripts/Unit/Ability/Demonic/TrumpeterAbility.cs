@@ -17,6 +17,7 @@ public class TrumpeterAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        buffCooldownTimer = 0f;
     }
 
     public override void OnUpdate()

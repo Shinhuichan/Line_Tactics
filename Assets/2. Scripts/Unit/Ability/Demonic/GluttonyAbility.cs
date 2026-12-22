@@ -33,45 +33,22 @@ public class GluttonyAbility : UnitAbility
         // 1. 데미지 적용 및 실제 피해량 계산
         if (enemyUnit != null)
         {
-            float hpBefore = enemyUnit.currentHP;
-            
-            // 킬 각 계산 (방어력 무시한 단순 계산이므로 참고만 함)
-            if (enemyUnit.currentHP <= damage) isKill = true; 
-            
+            if (enemyUnit.isDead || enemyUnit.currentHP <= 0) return true;
+            float before = enemyUnit.currentHP;
             enemyUnit.TakeDamage(damage, false);
-            
-            // 🌟 [핵심] 실제 입힌 피해량 계산 (방어력 등으로 감소된 수치 반영)
-            // 죽어서 파괴되었을 경우 hpBefore 전체를 피해량으로 간주
-            if (enemyUnit == null || enemyUnit.gameObject == null) 
-            {
-                damageDealt = hpBefore;
-                isKill = true; // 확실한 확인
-            }
-            else
-            {
-                damageDealt = Mathf.Max(0, hpBefore - enemyUnit.currentHP);
-                if (enemyUnit.currentHP <= 0) isKill = true;
-            }
+            damageDealt = Mathf.Clamp(before - enemyUnit.currentHP, 0f, before);
+            isKill = enemyUnit.isDead || enemyUnit.currentHP <= 0f;
         }
         else if (enemyBase != null)
         {
-            float hpBefore = enemyBase.currentHP;
-            
-            if (enemyBase.currentHP <= damage) isKill = true;
-            
+            if (enemyBase.currentHP <= 0) return true;
+            float before = enemyBase.currentHP;
             enemyBase.TakeDamage(damage);
-            
-            if (enemyBase == null || enemyBase.gameObject == null)
-            {
-                damageDealt = hpBefore;
-            }
-            else
-            {
-                damageDealt = Mathf.Max(0, hpBefore - enemyBase.currentHP);
-            }
+            damageDealt = Mathf.Clamp(before - enemyBase.currentHP, 0f, before);
+            isKill = enemyBase.currentHP <= 0f;
         }
 
-        // 2. 🍖 [신규] 잡식(Omnivore) 능력 발동: 공격 흡혈
+        if (owner.isDead) return true;
         if (damageDealt > 0 && UpgradeManager.I != null)
         {
             if (UpgradeManager.I.IsAbilityActive(omnivoreUpgradeKey, owner.tag))
@@ -100,20 +77,9 @@ public class GluttonyAbility : UnitAbility
         if (owner.maxHP >= maxHpCap) return;
 
         // 1. 증가량 계산 (현재 최대 체력의 20%)
-        float increaseAmount = owner.maxHP * growthFactor;
+        float increaseAmount = Mathf.Min(owner.maxHP * growthFactor, maxHpCap - owner.maxHP);
+        owner.AddDevouredHp(increaseAmount);
 
-        // 2. 최대 체력 증가 & 현재 체력 회복
-        owner.maxHP += increaseAmount;
-        owner.currentHP += increaseAmount;
-
-        // 3. UI 갱신
-        if (owner.hpSlider != null)
-        {
-            owner.hpSlider.maxValue = owner.maxHP;
-            owner.hpSlider.value = owner.currentHP;
-        }
-
-        // 4. 피드백 (텍스트 및 이펙트)
         if (FloatingTextManager.I != null)
         {
             // 🌟 성장 회복량 표시

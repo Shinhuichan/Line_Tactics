@@ -21,6 +21,9 @@ public class AssassinAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isAbilityActive = false;
+        abilityTimer = cooldownTimer = 0f;
+        unit.SetOpacity(1f);
     }
 
     public override void OnUpdate()

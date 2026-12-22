@@ -20,9 +20,14 @@ public class GargoyleAbility : UnitAbility
     [SerializeField] private UnitController targetUnit; // 최적화를 위해 캐싱
     [SerializeField] private int currentStack = 0;
 
+    private int targetVersion;
+
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        currentStack = 0;
+        currentTarget = null;
+        targetUnit = null;
     }
 
     public override void OnUpdate()
@@ -31,6 +36,13 @@ public class GargoyleAbility : UnitAbility
         if (targetUnit != null)
         {
             // 죽었거나 비활성화되었다면 폭발
+            if (targetUnit.SpawnVersion != targetVersion)
+            {
+                currentTarget = null;
+                targetUnit = null;
+                currentStack = 0;
+                return;
+            }
             if (targetUnit.isDead || !targetUnit.gameObject.activeInHierarchy)
             {
                 TriggerCrystalShatter(targetUnit.transform.position);
@@ -46,11 +58,12 @@ public class GargoyleAbility : UnitAbility
     public override bool OnAttack(GameObject target)
     {
         // 1. 타겟 변경 확인 및 스택 관리
-        if (target != currentTarget)
+        if (target != currentTarget || (targetUnit != null && targetUnit.SpawnVersion != targetVersion))
         {
             // 타겟이 바뀌면 초기화
             currentTarget = target;
-            targetUnit = target.GetComponent<UnitController>(); // 캐싱
+            targetUnit = target.GetComponent<UnitController>();
+            targetVersion = targetUnit != null ? targetUnit.SpawnVersion : 0;
             currentStack = 0;
         }
         else

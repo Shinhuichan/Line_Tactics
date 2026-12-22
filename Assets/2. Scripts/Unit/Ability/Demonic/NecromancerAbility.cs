@@ -25,6 +25,7 @@ public class NecromancerAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        cooldownTimer = 0f;
         mySkeletons.Clear();
     }
 
@@ -44,7 +45,7 @@ public class NecromancerAbility : UnitAbility
     void TrySummonSkeleton()
     {
         // 죽은 해골 리스트에서 정리
-        mySkeletons.RemoveAll(s => s == null || s.GetComponent<UnitController>().isDead);
+        mySkeletons.RemoveAll(s => s == null || !s.BelongsTo(owner) || s.owner == null || s.owner.isDead);
 
         // 🌟 [핵심 수정] 현재 최대 소환 가능 수 계산
         int currentLimit = maxSkeletons;
@@ -67,9 +68,6 @@ public class NecromancerAbility : UnitAbility
         if (SpawnManager.I == null || PoolManager.I == null) return;
 
         UnitData skelData = SpawnManager.I.GetUnitDataByType(UnitType.Skeleton); 
-        if (skelData == null && SpawnManager.I.demonicUnits != null)
-            skelData = SpawnManager.I.demonicUnits.Find(u => u.type == UnitType.Skeleton);
-
         if (skelData != null)
         {
             Vector3 spawnPos = transform.position + (Vector3)Random.insideUnitCircle * summonRadius;
@@ -81,19 +79,19 @@ public class NecromancerAbility : UnitAbility
                 obj.transform.rotation = transform.rotation;
 
                 UnitController ctrl = obj.GetComponent<UnitController>();
-                if (ctrl != null)
+                if (ctrl == null)
                 {
-                    ctrl.Initialize(skelData, owner.tag);
-                    
-                    SkeletonAbility ability = obj.GetComponent<SkeletonAbility>();
-                    if (ability == null) ability = obj.AddComponent<SkeletonAbility>(); 
-                    
-                    ability.SetMaster(owner); 
-                    mySkeletons.Add(ability);
-
-                    if (FloatingTextManager.I != null)
-                        FloatingTextManager.I.ShowText(spawnPos, "Rise!", Color.gray, 20);
+                    PoolManager.I.Return(UnitType.Skeleton, obj);
+                    return;
                 }
+                var ability = obj.GetComponent<SkeletonAbility>();
+                if (ability == null) ability = obj.AddComponent<SkeletonAbility>();
+                ctrl.Initialize(skelData, owner.tag);
+                ability.SetMaster(owner);
+                mySkeletons.Add(ability);
+
+                if (FloatingTextManager.I != null)
+                    FloatingTextManager.I.ShowText(spawnPos, "Rise!", Color.gray, 20);
             }
         }
     }
@@ -180,7 +178,7 @@ public class NecromancerAbility : UnitAbility
     {
         foreach (var skel in mySkeletons)
         {
-            if (skel != null && skel.gameObject.activeInHierarchy)
+            if (skel != null && skel.BelongsTo(owner) && skel.owner != null && !skel.owner.isDead)
             {
                 skel.OnMasterDied();
             }

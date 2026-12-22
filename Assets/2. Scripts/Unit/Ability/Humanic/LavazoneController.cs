@@ -10,7 +10,7 @@ public class LavaZoneController : MonoBehaviour
     private string targetTag;
     private string targetBaseTag;
 
-    private HashSet<UnitController> victims = new HashSet<UnitController>();
+    private Dictionary<UnitController, int> victims = new Dictionary<UnitController, int>();
     private HashSet<BaseController> baseVictims = new HashSet<BaseController>();
 
     public void Initialize(float damage, float interval, float duration, string enemyTag, string baseTag)
@@ -41,9 +41,10 @@ public class LavaZoneController : MonoBehaviour
         {
             yield return new WaitForSeconds(tickInterval);
 
-            foreach (var victim in new List<UnitController>(victims))
+            foreach (var victim in new List<UnitController>(victims.Keys))
             {
-                if (victim != null && victim.gameObject.activeInHierarchy)
+                if (victim != null && victim.gameObject.activeInHierarchy && !victim.isDead &&
+                    victims.TryGetValue(victim, out int version) && version == victim.SpawnVersion)
                 {
                     victim.TakeDamage(damagePerTick, false); 
                     if (FloatingTextManager.I != null) 
@@ -63,7 +64,7 @@ public class LavaZoneController : MonoBehaviour
         if (other.CompareTag(targetTag) || other.CompareTag(targetBaseTag))
         {
             UnitController unit = other.GetComponent<UnitController>();
-            if (unit != null) victims.Add(unit);
+            if (unit != null) victims[unit] = unit.SpawnVersion;
             else {
                 BaseController baseCtrl = other.GetComponent<BaseController>();
                 if (baseCtrl != null) baseVictims.Add(baseCtrl);
@@ -76,10 +77,10 @@ public class LavaZoneController : MonoBehaviour
         if (other.CompareTag(targetTag) || other.CompareTag(targetBaseTag))
         {
             UnitController unit = other.GetComponent<UnitController>();
-            if (unit != null && victims.Contains(unit))
+            if (unit != null && victims.TryGetValue(unit, out int version) && version == unit.SpawnVersion)
             {
                 victims.Remove(unit);
-                if (unit.currentHP > 0) unit.ApplyBurn(); // 나갈 때 화상
+                if (!unit.isDead && unit.currentHP > 0) unit.ApplyBurn(); // 나갈 때 화상
             }
             else {
                 BaseController baseCtrl = other.GetComponent<BaseController>();
@@ -90,9 +91,9 @@ public class LavaZoneController : MonoBehaviour
 
     void OnDestroy()
     {
-        foreach (var unit in victims)
+        foreach (var unit in victims.Keys)
         {
-            if (unit != null && unit.gameObject.activeInHierarchy && unit.currentHP > 0)
+            if (unit != null && unit.gameObject.activeInHierarchy && !unit.isDead && unit.currentHP > 0 && victims[unit] == unit.SpawnVersion)
             {
                 unit.ApplyBurn();
             }

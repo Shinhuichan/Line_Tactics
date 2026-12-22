@@ -57,19 +57,28 @@ public class WorkerAbility : UnitAbility
     // 🤖 [신규] 스마트 기능 활성화 여부 (PlayerBot 등에서 강제로 켜고 싶을 때 사용)
     [Header("AI 설정")]
     public bool isBotMode = false;
+    private bool? initialBotMode;
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        if (assignedBase != null) assignedBase.assignedWorkers.Remove(this);
+        assignedBase = targetConstructionSite = targetRepairBase = null;
+        currentState = lastState = WorkerState.Idle;
+        currentLoad = 0;
+        miningTimer = repairTimer = 0f;
+        targetNodeTransform = null;
+        targetNodeScript = null;
+        pendingResourceType = null;
+        wasSiegeMode = false;
+        targetResourceType = ResourceType.Iron;
         currentMaxCapacity = 10; 
 
-        // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)
-        if (owner.CompareTag("Enemy"))
-        {
-            isBotMode = true;
-        }
+        if (!initialBotMode.HasValue) initialBotMode = isBotMode;
+        isBotMode = initialBotMode.Value || owner.CompareTag("Enemy");
 
         FindAndJoinNearestBase();
+        RecalculateWorkerStats();
     }
 
     void FindAndJoinNearestBase()

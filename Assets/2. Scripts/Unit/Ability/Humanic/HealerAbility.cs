@@ -13,6 +13,7 @@ public class HealerAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        lastHealTime = 0f;
     }
 
     public override void OnUpdate()
@@ -30,6 +31,7 @@ public class HealerAbility : UnitAbility
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, owner.attackRange);
 
         UnitController bestTarget = null;
+        bool canCure = UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(statusCureKey, owner.tag);
         float bestScore = -1.0f; // 점수제 (높을수록 좋음)
 
         foreach (Collider2D col in colliders)
@@ -39,15 +41,16 @@ public class HealerAbility : UnitAbility
             if (col.GetComponent<BaseController>() != null) continue;
 
             UnitController allyUnit = col.GetComponent<UnitController>();
-            if (allyUnit != null)
+            if (allyUnit != null && !allyUnit.isDead && !allyUnit.isPetrified)
             {
-                bool isHurt = allyUnit.currentHP < allyUnit.maxHP;
+                bool isHurt = !allyUnit.isUnhealable && allyUnit.currentHP < allyUnit.maxHP;
                 
                 // 😷 상태 이상 보유 여부 체크 (기절, 둔화 추가)
                 bool hasBadStatus = allyUnit.IsBurning || allyUnit.IsPoisoned || allyUnit.IsShocked || 
                     allyUnit.isStunned || allyUnit.IsSlowed || allyUnit.isSleeping; // 💤 수면 추가
 
                 // 아픈 곳도 없고 상태 이상도 없으면 패스
+                if (!canCure) hasBadStatus = false;
                 if (!isHurt && !hasBadStatus) continue;
 
                 // 점수 계산 (잃은 체력 비율 + 상태 이상 가산점)
@@ -74,11 +77,11 @@ public class HealerAbility : UnitAbility
             bool statusCured = false;
 
             // 🌟 상태 치유 업그레이드 확인
-            if (UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(statusCureKey, owner.tag))
+            if (canCure)
             {
                 // 하나라도 해제되면 보너스 힐 적용
                 if (bestTarget.IsBurning || bestTarget.IsPoisoned || bestTarget.IsShocked || 
-                    bestTarget.isStunned || bestTarget.IsSlowed)
+                    bestTarget.isStunned || bestTarget.IsSlowed || bestTarget.isSleeping)
                 {
                     bestTarget.CureBurn();
                     bestTarget.CurePoison();

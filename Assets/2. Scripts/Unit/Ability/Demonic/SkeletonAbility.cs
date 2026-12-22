@@ -12,11 +12,17 @@ public class SkeletonAbility : UnitAbility
     public GameObject forcedTarget;         
     public bool isBuffed = false;           
 
+    private int masterVersion;
+    private float destructionTime;
+    public bool BelongsTo(UnitController unit) =>
+        unit != null && masterUnit == unit && unit.SpawnVersion == masterVersion;
+
     private bool isMasterDead = false;
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        masterUnit = null;
         isMasterDead = false;
         forcedTarget = null;
         isBuffed = false;
@@ -25,13 +31,14 @@ public class SkeletonAbility : UnitAbility
     public void SetMaster(UnitController master)
     {
         masterUnit = master;
+        masterVersion = master.SpawnVersion;
         owner.isManualMove = true; 
     }
 
     public override void OnUpdate()
     {
         // 마스터 사망 처리
-        if (isMasterDead || masterUnit == null || masterUnit.isDead)
+        if (isMasterDead || !BelongsTo(masterUnit) || masterUnit.isDead)
         {
             if (!isMasterDead) OnMasterDied();
             owner.isManualMove = false; 
@@ -89,13 +96,20 @@ public class SkeletonAbility : UnitAbility
     public void OnMasterDied()
     {
         if (isMasterDead) return;
-        if (!gameObject.activeInHierarchy) return;
 
         isMasterDead = true;
         owner.isManualMove = false; 
         forcedTarget = null;
 
-        StartCoroutine(SelfDestructRoutine());
+        destructionTime = Time.time + lifeTimeAfterMasterDeath;
+        if (gameObject.activeInHierarchy) StartCoroutine(SelfDestructRoutine());
+    }
+
+    void OnEnable()
+    {
+        // 농성으로 중단된 소멸 타이머만 재개한다. 풀 반환 시에는 isDead가 참이다.
+        if (isMasterDead && owner != null && !owner.isDead)
+            StartCoroutine(SelfDestructRoutine());
     }
 
     IEnumerator SelfDestructRoutine()
@@ -103,7 +117,7 @@ public class SkeletonAbility : UnitAbility
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(transform.position, "3...", Color.red, 25);
 
-        yield return new WaitForSeconds(lifeTimeAfterMasterDeath);
+        yield return new WaitForSeconds(Mathf.Max(0f, destructionTime - Time.time));
         
         if (gameObject.activeInHierarchy)
         {

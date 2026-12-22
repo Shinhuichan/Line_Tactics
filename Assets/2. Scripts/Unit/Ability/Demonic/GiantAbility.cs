@@ -28,11 +28,15 @@ public class GiantAbility : UnitAbility
     private float baseSmashLength; // 📏 원본 사거리 저장용
 
     // 공격 중에는 이동 등 다른 행동 불가
+    // 비활성화하면 Unity가 진행 중인 시전 코루틴을 중단한다.
+    void OnDisable() => isAttacking = false;
+
     public override bool IsBusy => isAttacking;
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isAttacking = false;
 
         // 🛡️ [안전 장치] 풀링 사용 시 smashLength가 이미 늘어난 상태일 수 있으므로,
         // 최초 1회만 base값을 저장하거나, 로직에 따라 매번 초기화할 필요가 있음.

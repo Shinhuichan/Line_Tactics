@@ -39,6 +39,13 @@ public class MageAbility : UnitAbility
         }
     }
 
+    public override void Initialize(UnitController unit)
+    {
+        base.Initialize(unit);
+        isCastingLava = false;
+        lavaTimer = 0f;
+    }
+
     public override void OnUpdate()
     {
         if (lavaTimer > 0) lavaTimer -= Time.deltaTime;

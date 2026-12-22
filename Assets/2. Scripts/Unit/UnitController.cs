@@ -277,6 +277,23 @@ public class UnitController : MonoBehaviour
 
     // 🌟 [수정] 활성화 시 리스트 등록
     private UpgradeManager subscribedManager;
+    public int SpawnVersion { get; private set; }
+    private float devouredHp;
+
+    public void AddDevouredHp(float amount)
+    {
+        if (isDead || amount <= 0f) return;
+        devouredHp += amount;
+        maxHP += amount;
+        currentHP += amount;
+        if (hpSlider != null)
+        {
+            hpSlider.maxValue = maxHP;
+            hpSlider.value = currentHP;
+        }
+        UpdateHealthColor();
+    }
+
     private float abilityHpMultiplier = 1f;
     private SpriteRenderer stoneSprite;
     private Color originalColor;
@@ -299,6 +316,8 @@ public class UnitController : MonoBehaviour
 
     void OnDisable()
     {
+        // 비활성화로 강제 이동 코루틴이 중단된 경우에도 제어권을 반환한다.
+        isForcedMoving = false;
         activeUnits.Remove(this);
 
         // ✅ [수정] 핸들러 함수 해제
@@ -338,6 +357,7 @@ public class UnitController : MonoBehaviour
         trumpeterBuffVal = trumpeterBuffTimer = bonusDefenseBuff = 0f;
         tempAttackSpeedBuffVal = tempAttackSpeedBuffTimer = 0f;
         isSlaughterBuffActive = false;
+        devouredHp = 0f;
         abilityHpMultiplier = 1f;
         currentShield = lastAttackTime = lastDamageTime = 0f;
         if (shieldInstance != null) shieldInstance.SetActive(false);
@@ -347,6 +367,8 @@ public class UnitController : MonoBehaviour
     {
         // 🌟 [신규] 데이터 캐싱
         ResetForSpawn();
+        SpawnVersion++;
+        if (myAbility == null) myAbility = GetComponent<UnitAbility>();
         this._linkedData = data;
         this.unitType = data.type;
         this.unitRace = data.race;
@@ -499,7 +521,7 @@ public class UnitController : MonoBehaviour
         }
 
         // 3. 최종 스탯 계산
-        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier * abilityHpMultiplier;
+        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier * abilityHpMultiplier + devouredHp;
         defense = baseDefense + defBonus + bonusDefenseBuff; 
         
         float rangeBase = (_linkedData != null) ? _linkedData.attackRange : attackRange;
@@ -576,6 +598,7 @@ public class UnitController : MonoBehaviour
         if (myAbility != null)
         {
             myAbility.OnUpdate();
+            if (isDead || !gameObject.activeInHierarchy) return;
             if (myAbility.IsBusy) 
             {
                 StopMoving();
@@ -678,7 +701,7 @@ public class UnitController : MonoBehaviour
                 {
                     UnitController targetUnit = obj.GetComponent<UnitController>();
                     
-                    if (targetUnit != null && targetUnit.isStealthed) continue;
+                    if (targetUnit != null && (targetUnit.isDead || targetUnit.isStealthed)) continue;
 
                     // ✈️ [핵심] 암살자도 근거리(isRangedUnit == false)라면 공중 공격 불가
                     if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) continue;
@@ -706,6 +729,9 @@ public class UnitController : MonoBehaviour
         else 
         {
             float closestDistSqr = Mathf.Infinity;
+            var harpooner = myAbility as HarpoonerAbility;
+            var skeleton = myAbility as SkeletonAbility;
+            bool hasPreferred = false;
 
             foreach (Collider2D hit in hits)
             {
@@ -724,9 +750,14 @@ public class UnitController : MonoBehaviour
                         continue; 
                     }
 
+                    if (targetUnit != null && targetUnit.isDead) continue;
+                    if (skeleton != null && skeleton.forcedTarget == target) return target;
+                    bool preferred = harpooner != null && harpooner.Prefers(targetUnit);
+                    if (hasPreferred && !preferred) continue;
                     float distSqr = (target.transform.position - transform.position).sqrMagnitude;
-                    if (distSqr < closestDistSqr)
+                    if ((preferred && !hasPreferred) || distSqr < closestDistSqr)
                     {
+                        hasPreferred = preferred;
                         closestDistSqr = distSqr;
                         bestTarget = target;
                     }
@@ -1287,7 +1318,7 @@ public class UnitController : MonoBehaviour
             if (col.GetComponent<BaseController>() != null) continue;
 
             UnitController ally = col.GetComponent<UnitController>();
-            if (ally == null || ally.unitType == UnitType.BaseArcher) continue; // 성채 장궁병 제외
+            if (ally == null || ally.isDead || ally.IsStaticUnit || ally.isPetrified) continue;
 
             // 체력이 꽉 찼으면 패스
             if (ally.currentHP >= ally.maxHP) continue;
@@ -1500,7 +1531,7 @@ public class UnitController : MonoBehaviour
              isSiege = (EnemyBot.enemyState == TacticalState.Siege);
 
         // 노동병 로직
-        if (unitType == UnitType.Worker)
+        if (unitType == UnitType.Worker || unitType == UnitType.Slave)
         {
             if (!isSiege) return; 
         }
@@ -1989,7 +2020,7 @@ public class UnitController : MonoBehaviour
             if (allyUnit.IsStaticUnit) continue;
 
             // 기존 노동병 수동 이동 체크 로직 유지
-            if (allyUnit.unitType == UnitType.Worker && allyUnit.isManualMove) continue;
+            if ((allyUnit.unitType == UnitType.Worker || allyUnit.unitType == UnitType.Slave) && allyUnit.isManualMove) continue;
 
             // 🚫 [신규] 내가 나팔병(Trumpeter)이라면, 불필요한 대상을 따라가지 않음
             if (this.unitType == UnitType.Trumpeter)
@@ -2168,7 +2199,7 @@ public class UnitController : MonoBehaviour
         // 🛡️ 보호막 흡수 로직
         if (currentShield > 0)
         {
-            if (finalDamage <= currentShield)
+            if (finalDamage < currentShield)
             {
                 currentShield -= finalDamage;
                 finalDamage = 0;
@@ -2243,6 +2274,9 @@ public class UnitController : MonoBehaviour
     public void FinishDeath()
     {
         if (!gameObject.activeSelf) return;
+        // 석화 파괴는 일반 OnDie 연출을 건너뛰어도 소속 관계를 정리해야 한다.
+        if (!isDead && myAbility is WorkerAbility worker) worker.OnDie();
+        if (!isDead && myAbility is NecromancerAbility summoner) summoner.OnDie();
         isDead = true;
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(transform.position, "Dead", Color.gray, 20);
@@ -2284,7 +2318,7 @@ public class UnitController : MonoBehaviour
     public void ApplyKnockback(Vector3 direction, float force)
     {
         // 🛑 [버그 수정] 이미 죽었거나 비활성화된 상태면 넉백 코루틴 실행 불가
-        if (isDead || !gameObject.activeInHierarchy) return;
+        if (isDead || isMechanical || !gameObject.activeInHierarchy) return;
 
         StartCoroutine(KnockbackRoutine(direction, force));
     }

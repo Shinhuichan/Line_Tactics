@@ -16,7 +16,6 @@ public class CavalryAbility : UnitAbility
     public bool isRetreating = false; 
     public bool hasAttacked = false;  
     
-    private float originalSpeed; 
     private Vector3 lockedRetreatDir; 
     
     // 🛡️ [신규] 무한 질주 방지용 안전장치
@@ -28,7 +27,8 @@ public class CavalryAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
-        originalSpeed = unit.moveSpeed; 
+        isCharging = isRetreating = hasAttacked = false;
+        chargeDurationTimer = 0f;
     }
 
     public override void OnUpdate()
@@ -63,7 +63,7 @@ public class CavalryAbility : UnitAbility
     // 🌟 [핵심 수정] 돌진 중 이동 및 자체 충돌 체크 로직
     void ProcessCharge()
     {
-        float step = owner.moveSpeed * Time.deltaTime;
+        float step = owner.moveSpeed * chargeSpeedMultiplier * Time.deltaTime;
         
         // 1. 안전장치: 너무 오래 달리면 멈춤 (적을 놓쳤거나 죽었을 때)
         chargeDurationTimer += Time.deltaTime;
@@ -76,17 +76,11 @@ public class CavalryAbility : UnitAbility
 
         // 2. 이동 전에 앞에 적이 있는지 '직접' 확인 (IsBusy라 UnitController가 안 해줌)
         // 이동할 거리(step)보다 조금 더 길게 체크
-        RaycastHit2D hit = Physics2D.Raycast(transform.position, transform.up, step + 0.5f);
-        
-        if (hit.collider != null && hit.collider.gameObject != gameObject) // 나 자신 제외
+        GameObject target = FindChargeTarget(step + 0.5f);
+        if (target != null)
         {
-            // 적이나 기지를 들이받았는지 확인
-            if (hit.collider.CompareTag(owner.enemyTag) || hit.collider.CompareTag(owner.targetBaseTag))
-            {
-                // 💥 충돌! 수동으로 OnAttack 호출
-                OnAttack(hit.collider.gameObject);
-                return; // 충돌했으니 이동 스킵
-            }
+            OnAttack(target);
+            return;
         }
 
         // 3. 충돌 안 했으면 앞으로 이동
@@ -117,6 +111,7 @@ public class CavalryAbility : UnitAbility
             }
 
             StopCharge(); // 충돌 즉시 멈춤
+            if (owner.isDead) return true;
 
             // 치고 빠지기 확인
             if (UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(hitAndRunKey, owner.tag))
@@ -140,13 +135,11 @@ public class CavalryAbility : UnitAbility
         
         isCharging = true;
         chargeDurationTimer = 0f; // 타이머 초기화
-        owner.moveSpeed = originalSpeed * chargeSpeedMultiplier; 
     }
 
     void StopCharge()
     {
         isCharging = false;
-        owner.moveSpeed = originalSpeed; 
     }
 
     // ... (StartRetreat, ProcessRetreat, CheckEnemyInSight 등 기존 하단 로직은 그대로 유지) ...
@@ -163,14 +156,34 @@ public class CavalryAbility : UnitAbility
 
     void ProcessRetreat()
     {
-        transform.position += lockedRetreatDir * originalSpeed * Time.deltaTime;
+        transform.position += lockedRetreatDir * owner.moveSpeed * Time.deltaTime;
         float angle = Mathf.Atan2(lockedRetreatDir.y, lockedRetreatDir.x) * Mathf.Rad2Deg - 90f;
         transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.AngleAxis(angle, Vector3.forward), Time.deltaTime * 10f);
 
-        if (!CheckEnemyInSight())
+        if (lockedRetreatDir == Vector3.zero || !CheckEnemyInSight())
         {
             isRetreating = false; 
         }
+    }
+
+    private GameObject FindChargeTarget(float range)
+    {
+        // 거리순으로 검사해 자신과 아군의 충돌체를 건너뛴다.
+        foreach (var hit in Physics2D.RaycastAll(transform.position, transform.up, range))
+        {
+            var other = hit.collider;
+            if (!other.CompareTag(owner.enemyTag)) continue;
+            var unit = other.GetComponent<UnitController>();
+            if (unit != null)
+            {
+                if (!unit.isDead && !unit.isStealthed && !unit.isFlyingUnit)
+                    return other.gameObject;
+                continue;
+            }
+            var building = other.GetComponent<BaseController>();
+            if (building != null && building.currentHP > 0) return other.gameObject;
+        }
+        return null;
     }
 
     private bool CheckEnemyInSight()
@@ -183,7 +196,7 @@ public class CavalryAbility : UnitAbility
                 if (hit.CompareTag(owner.enemyTag) || hit.CompareTag(owner.targetBaseTag))
                 {
                     UnitController u = hit.GetComponent<UnitController>();
-                    if (u != null && !u.isStealthed) return true; 
+                    if (u != null && !u.isDead && !u.isStealthed && !u.isFlyingUnit) return true;
                     if (hit.GetComponent<BaseController>() != null) return true;
                 }
             }
@@ -191,16 +204,7 @@ public class CavalryAbility : UnitAbility
         }
         else
         {
-            RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, transform.up, detectionRange);
-            foreach (var hit in hits)
-            {
-                if (hit.collider.gameObject == gameObject) continue;
-                if (hit.collider.CompareTag(owner.enemyTag) || hit.collider.CompareTag(owner.targetBaseTag))
-                {
-                    return true; 
-                }
-            }
-            return false;
+            return FindChargeTarget(detectionRange) != null;
         }
     }
 }

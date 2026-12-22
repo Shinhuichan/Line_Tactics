@@ -21,10 +21,13 @@ public class SuccubusAbility : UnitAbility
 
     // 현재 노리고 있는 "가장 건강한" 타겟
     private GameObject priorityTarget;
+    private int targetVersion;
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        priorityTarget = null;
+        scanTimer = harvestTimer = 0f;
     }
 
     public override void OnUpdate()
@@ -102,7 +105,7 @@ public class SuccubusAbility : UnitAbility
 
             // 실제 입힌 피해량 계산 (방어력 등으로 깎인 수치 반영)
             // 적이 죽었을 경우(hpBefore -> 0 이하)도 포함
-            float actualDamage = Mathf.Max(0, hpBefore - enemy.currentHP);
+            float actualDamage = Mathf.Clamp(hpBefore - enemy.currentHP, 0f, hpBefore);
             totalDamageDealt += actualDamage;
 
             // (선택) 개별 타격 이펙트가 있다면 여기서 생성
@@ -156,11 +159,14 @@ public class SuccubusAbility : UnitAbility
         }
 
         priorityTarget = bestTarget;
+        if (bestTarget != null) targetVersion = bestTarget.GetComponent<UnitController>().SpawnVersion;
     }
 
     public override bool OnAttack(GameObject target)
     {
-        if (priorityTarget != null && target != priorityTarget)
+        if (priorityTarget != null && target != priorityTarget && priorityTarget.activeInHierarchy &&
+            priorityTarget.CompareTag(owner.enemyTag) && priorityTarget.TryGetComponent(out UnitController candidate) &&
+            candidate.SpawnVersion == targetVersion && !candidate.isDead && !candidate.isStealthed && (owner.isRangedUnit || !candidate.isFlyingUnit))
         {
             float dist = Vector3.Distance(transform.position, priorityTarget.transform.position);
             if (dist <= owner.attackRange)

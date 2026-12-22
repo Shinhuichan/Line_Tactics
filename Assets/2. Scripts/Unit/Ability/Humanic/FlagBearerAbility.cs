@@ -14,13 +14,15 @@ public class FlagBearerAbility : UnitAbility
     public GameObject protectionPrefab; 
 
     private List<UnitController> buffedUnits = new List<UnitController>();
-    private Dictionary<int, float> shieldTimers = new Dictionary<int, float>();
+    private readonly Dictionary<UnitController, int> versions = new Dictionary<UnitController, int>();
+    private readonly Dictionary<UnitController, float> shieldTimers = new Dictionary<UnitController, float>();
 
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
         buffedUnits.Clear();
         shieldTimers.Clear();
+        versions.Clear();
     }
 
     public override void OnUpdate()
@@ -51,8 +53,14 @@ public class FlagBearerAbility : UnitAbility
                 if (ally != null && ally.currentHP > 0)
                 {
                     // 🚫 [수정] 노동병(Worker)은 전투 유닛이 아니므로 버프/보호 대상에서 완전히 제외
-                    if (ally.unitType == UnitType.Worker) continue;
+                    if (ally.unitType == UnitType.Worker || ally.unitType == UnitType.Slave) continue;
 
+                    if (!versions.TryGetValue(ally, out int version) || version != ally.SpawnVersion)
+                    {
+                        buffedUnits.Remove(ally);
+                        shieldTimers.Remove(ally);
+                        versions[ally] = ally.SpawnVersion;
+                    }
                     currentFrameUnits.Add(ally);
                     
                     if (!buffedUnits.Contains(ally))
@@ -74,7 +82,7 @@ public class FlagBearerAbility : UnitAbility
             UnitController u = buffedUnits[i];
             if (u == null || !u.gameObject.activeInHierarchy || !currentFrameUnits.Contains(u))
             {
-                if (u != null && u.gameObject.activeInHierarchy)
+                if (u != null && !u.isDead && versions.TryGetValue(u, out int applied) && applied == u.SpawnVersion)
                 {
                     u.RemoveBonusDefense(defenseBonus);
                 }
@@ -85,10 +93,10 @@ public class FlagBearerAbility : UnitAbility
 
     void TryApplyShield(UnitController ally)
     {
-        int id = ally.gameObject.GetInstanceID();
+
         float lastTime = 0f;
 
-        if (shieldTimers.TryGetValue(id, out lastTime))
+        if (shieldTimers.TryGetValue(ally, out lastTime))
         {
             if (Time.time < lastTime + shieldCooldown) return;
         }
@@ -97,19 +105,20 @@ public class FlagBearerAbility : UnitAbility
         
         ally.ApplyShield(shieldAmount, protectionPrefab);
 
-        shieldTimers[id] = Time.time;
+        shieldTimers[ally] = Time.time;
     }
 
     void OnDisable()
     {
         foreach (var u in buffedUnits)
         {
-            if (u != null && u.gameObject.activeInHierarchy)
+            if (u != null && !u.isDead && versions.TryGetValue(u, out int applied) && applied == u.SpawnVersion)
             {
                 u.RemoveBonusDefense(defenseBonus);
             }
         }
         buffedUnits.Clear();
         shieldTimers.Clear();
+        versions.Clear();
     }
 }
