@@ -40,6 +40,8 @@ public class ArenaUI : MonoBehaviour
     public static void OpenRecords() { if (instance != null && instance.canvas != null) instance.ShowRecords(); }
     public static void OpenArchive() { if (instance != null && instance.canvas != null) instance.stats.Show(instance.canvas); }
 
+    public static void Redraw() { if (instance != null) instance.shown = ""; }
+
     private void Update()
     {
         var game = GameManager.I;

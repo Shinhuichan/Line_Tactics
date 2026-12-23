@@ -12,6 +12,7 @@ public class LobbyUI : MonoBehaviour
     private Canvas canvas;
     private RectTransform root;
     private string shown = "";
+    private static int edits; // 설정을 바꾸면 눌린 버튼이 남지 않도록 다시 그린다(Enter가 두 번 먹는 것을 막는다)
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Hook()
@@ -56,7 +57,12 @@ public class LobbyUI : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Alpha1)) Go(Screens.Watch);
             if (Input.GetKeyDown(KeyCode.Alpha2)) Go(Screens.Solo);
         }
-        string key = Current + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        if (!GameSettings.MenuOpen && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)))
+        {
+            if (Current == Screens.Home) { Go(Screens.Mode); return; }
+            if (Current == Screens.Watch) { StartWatch(); return; }
+        }
+        string key = Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -92,11 +98,13 @@ public class LobbyUI : MonoBehaviour
 
         if (Current == Screens.Watch)
         {
-            var side = Column(1330f, 300f, 420f, 470f);
+            var side = Column(1330f, 260f, 420f, 610f);
             Ltk.Text(side, 20f, 14f, 380f, 40f, "BOT 대 BOT", 30f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(side, 20f, 70f, 380f, 130f, Summary(), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Button(side, 30f, 230f, 360f, 100f, "관전 시작", Ltk.Gold, Ltk.Ink, StartWatch, 36f);
-            Ltk.Button(side, 30f, 350f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+            Ltk.Button(side, 30f, 350f, 360f, 64f, "양 편 설정 바꾸기", Ltk.Card, Ltk.Ink, SwapSides, 24f);
+            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족·전략 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
+            Ltk.Button(side, 30f, 510f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
             return;
         }
 
@@ -126,6 +134,23 @@ public class LobbyUI : MonoBehaviour
     }
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
+
+    private static void SwapSides()
+    {
+        (Arena.MyRace, Arena.EnemyRace) = (Arena.EnemyRace, Arena.MyRace);
+        (Arena.Plan[0], Arena.Plan[1]) = (Arena.Plan[1], Arena.Plan[0]);
+        (Arena.Levels[0], Arena.Levels[1]) = (Arena.Levels[1], Arena.Levels[0]);
+        ArenaUI.Redraw();
+        edits++;
+    }
+
+    private static void Randomize()
+    {
+        Arena.MyRace = Arena.EnemyRace = -1;
+        Arena.Plan[0] = Arena.Plan[1] = -1;
+        ArenaUI.Redraw();
+        edits++;
+    }
 
     private static void StartWatch()
     {

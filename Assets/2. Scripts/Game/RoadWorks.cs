@@ -100,8 +100,8 @@ public static class RoadWorks
         if (pool == null || pool == installed) return;
         installed = pool;
         data[0] = Make(UnitRace.Humanic, UnitType.Palisade, "목책", "적의 지상 유닛이 길목을 지나지 못합니다. 부숴야 지나갑니다.", 1100f, 10f, 0f, 0f);
-        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", "길목의 적을 멀리서 쏩니다. 공중 유닛도 공격합니다.", 550f, 5f, 18f, TURRET_RANGE);
-        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", "길목에 있는 엔젤릭 유닛의 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
+        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", $"범위 {TURRET_RANGE} 안의 적을 쏩니다. 공중 유닛도 공격합니다.", 550f, 5f, 18f, TURRET_RANGE);
+        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", $"범위 {SHRINE_RADIUS} 안의 엔젤릭 유닛 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
         Angelic.Register(pool, UnitType.Palisade, UnitType.Archer);
         Angelic.Register(pool, UnitType.Turret, UnitType.Archer);
         Angelic.Register(pool, UnitType.Shrine, UnitType.Archer);

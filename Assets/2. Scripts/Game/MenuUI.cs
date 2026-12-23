@@ -13,6 +13,7 @@ public class MenuUI : MonoBehaviour
     private Canvas canvas;
     private RectTransform shade, window, body, cornerBar;
     private Page page;
+    private int armed; // 1 다시 시작, 2 종료: 한 번 더 누르면 실행
     private float timeBefore = 1f;
     private int tab;               // 0 휴머닉, 1 데모닉, 2 엔젤릭, 3 업그레이드
     private int upgradeRace, upgradeTab;
@@ -96,6 +97,7 @@ public class MenuUI : MonoBehaviour
     {
         if (page == Page.None) return;
         page = Page.None;
+        armed = 0;
         Save();
         if (shade != null) Destroy(shade.gameObject);
         Time.timeScale = timeBefore;
@@ -324,20 +326,23 @@ public class MenuUI : MonoBehaviour
         Section(right, 160f, "단축키", Ltk.Purple);
         string[,] keys =
         {
-            { "F / C / V", "버티기, 전진, 후퇴" }, { "G", "갈래 바꾸기" }, { "Q / E", "위쪽, 아래쪽 버티기" },
-            { "Space / Tab", "일시정지, 배속" }, { "W S", "카메라 이동" }, { "B / N", "본진, 마지막 경보" },
-            { "I / Esc", "백과사전, 설정" }, { "F9", "봇 대 봇" },
+            { "F / Shift+F", "맨 앞 거점, 모든 거점 버티기" }, { "C / V", "전진, 후퇴" }, { "G", "갈래 바꾸기" },
+            { "Q / E", "위쪽, 아래쪽 버티기" }, { "R / T", "길목 건물, 성채 유닛" }, { "Space / Tab", "일시정지, 배속" },
+            { "W S / X", "카메라 이동, 중앙 보기" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
+            { "Backspace", "생산 예약 취소" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };
         for (int i = 0; i < keys.GetLength(0); i++)
         {
-            var cap = Ltk.Box(right, 24f, 222f + i * 44f, 170f, 38f, Ltk.Shade);
-            Ltk.Text(cap.transform, 6f, 3f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(right, 212f, 225f + i * 44f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
+            var cap = Ltk.Box(right, 24f, 218f + i * 37f, 170f, 34f, Ltk.Shade);
+            Ltk.Text(cap.transform, 6f, 1f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
         }
         Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); Apply(); Draw(); });
         if (GameManager.I != null && GameManager.I.isGameStarted)
-            Ltk.Button(right, 236f, 600f, 204f, 58f, "처음부터 다시", Ltk.Orange, Ltk.Cream, () => { Arena.Running = false; Close(); GameManager.I.RestartGame(); });
-        Ltk.Button(right, 448f, 600f, 204f, 58f, "게임 종료", Ltk.Red, Ltk.Cream, () => { Save(); Quit(); });
+            Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
+                   () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });
+        Ltk.Button(right, 448f, 600f, 204f, 58f, armed == 2 ? "한 번 더: 종료" : "게임 종료", Ltk.Red, Ltk.Cream,
+                   () => { if (armed != 2) { armed = 2; Draw(); return; } Save(); Quit(); });
     }
 
     private static void Section(Transform parent, float y, string title, Color color)

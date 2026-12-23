@@ -500,6 +500,9 @@ public class UILayout : MonoBehaviour
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
             tag.text = b.isOutpost && ConstructionManager.IsCenter(b.transform.position) ? BaseNames.Of(b) + " · 자원 2배" : BaseNames.Of(b);
+            // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 적지 않는다.
+            if (b.isConstructed && b.CompareTag("Player"))
+                tag.text += $"\n<size=75%>철 {b.GetSurroundingResourceAmount(ResourceType.Iron)} · 기름 {b.GetSurroundingResourceAmount(ResourceType.Oil)} · 일꾼 {b.assignedWorkers.Count}</size>";
             tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
         }
     }

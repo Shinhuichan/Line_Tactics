@@ -59,6 +59,8 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         lastAlertY = null;
         works.Clear();
+        stocked.Clear();
+        workHp.Clear();
         decayStage = 0;
         baseWarned = leaveArmed = false;
         found.Clear();
@@ -131,6 +133,7 @@ public class GameHUD : MonoBehaviour
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
+            if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
             // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴
             for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
                 if (Input.GetKeyDown(KeyCode.Alpha5 + i)) OrderSquad(i, shift);
@@ -187,6 +190,7 @@ public class GameHUD : MonoBehaviour
         ReportScouting();
         ReportBases();
         ReportWorks();
+        ReportDepletion();
         ReportPopulation();
         ReportMatchup();
 
@@ -258,6 +262,8 @@ public class GameHUD : MonoBehaviour
 
     private readonly Dictionary<RoadWorks.Segment, bool> works = new Dictionary<RoadWorks.Segment, bool>(); // 값: 완성됨
 
+    private readonly Dictionary<RoadWorks.Segment, (float hp, float quiet)> workHp = new Dictionary<RoadWorks.Segment, (float, float)>();
+
     private void ReportWorks()
     {
         foreach (var seg in RoadWorks.Segments)
@@ -272,8 +278,32 @@ public class GameHUD : MonoBehaviour
                 continue;
             }
             bool now = !seg.work.UnderConstruction;
+            float hp = seg.work.currentHP;
+            if (now && workHp.TryGetValue(seg, out var last) && hp < last.hp - 0.5f && playTime >= last.quiet)
+            {
+                AddAlert($"⚠ {place}이(가) 공격받고 있습니다", seg.at.y);
+                workHp[seg] = (hp, playTime + 15f);
+            }
+            else workHp[seg] = (hp, workHp.TryGetValue(seg, out var keep) ? keep.quiet : 0f);
             if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y); Signals.Raise(Signals.Kind.Done, seg.at); }
             works[seg] = now;
+        }
+    }
+
+    private readonly Dictionary<BaseController, int> stocked = new Dictionary<BaseController, int>(); // 비트 1 철, 2 기름
+
+    private void ReportDepletion()
+    {
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
+            int now = (b.GetSurroundingResourceAmount(ResourceType.Iron) > 0 ? 1 : 0) | (b.GetSurroundingResourceAmount(ResourceType.Oil) > 0 ? 2 : 0);
+            if (stocked.TryGetValue(b, out int before))
+            {
+                if ((before & 1) != 0 && (now & 1) == 0) AddAlert($"{BaseNames.Of(b)}의 철이 바닥났습니다", b.transform.position.y);
+                if ((before & 2) != 0 && (now & 2) == 0) AddAlert($"{BaseNames.Of(b)}의 기름이 바닥났습니다", b.transform.position.y);
+            }
+            stocked[b] = now;
         }
     }
 
@@ -707,8 +737,14 @@ public class GameHUD : MonoBehaviour
             GUI.Label(new Rect(leftX, y, 270f, 30f), left, numbers && l > r ? best : cell);
             GUI.Label(new Rect(rightX, y, 270f, 30f), right, numbers && r > l ? best : cell);
             GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
-            y += 31f;
+            y += 29f;
         }
+        string HomeHealth(string tag)
+        {
+            var home = BaseController.activeBases.Find(x => x != null && !x.isOutpost && x.CompareTag(tag));
+            return home == null || home.currentHP <= 0f ? "0%" : $"{Mathf.CeilToInt(100f * home.currentHP / home.maxHP)}%";
+        }
+        Row("남은 본진 체력", HomeHealth("Player"), HomeHealth("Enemy"));
         Row("획득한 철", $"{a.iron}", $"{b.iron}");
         Row("획득한 기름", $"{a.oil}", $"{b.oil}");
         Row("생산한 병력", $"{a.army}", $"{b.army}");
