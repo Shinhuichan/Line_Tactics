@@ -405,25 +405,21 @@ public class GameHUD : MonoBehaviour
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}", cell);
 
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
-        Color old = GUI.color;
-        GUI.color = new Color(0.55f, 0.75f, 1f);
-        GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), $"내 편 · {RaceName(GameManager.I.playerRace)}", head);
-        GUI.color = new Color(1f, 0.6f, 0.55f);
-        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"적 · {RaceName(GameManager.I.enemyRace)}", head);
-        GUI.color = old;
+        // 글자색은 스타일에서 정한다. 테마의 어두운 글자에 GUI.color를 곱하면 색이 보이지 않는다.
+        GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), $"내 편 · {RaceName(GameManager.I.playerRace)}", Tinted(head, new Color(0.05f, 0.3f, 0.75f)));
+        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"적 · {RaceName(GameManager.I.enemyRace)}", Tinted(head, new Color(0.75f, 0.1f, 0.08f)));
+        var best = Tinted(cell, new Color(0.8f, 0.36f, 0f));
+        best.fontStyle = FontStyle.Bold;
 
         var a = MatchStats.Sides[0];
         var b = MatchStats.Sides[1];
         float y = box.y + 126f;
-        // 두 편 가운데 더 큰 수치는 금색으로 눈에 띄게 한다.
+        // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
         void Row(string name, string left, string right)
         {
             bool numbers = int.TryParse(left, out int l) & int.TryParse(right, out int r);
-            GUI.color = numbers && l > r ? Ltk.Gold : old;
-            GUI.Label(new Rect(leftX, y, 270f, 30f), left, cell);
-            GUI.color = numbers && r > l ? Ltk.Gold : old;
-            GUI.Label(new Rect(rightX, y, 270f, 30f), right, cell);
-            GUI.color = old;
+            GUI.Label(new Rect(leftX, y, 270f, 30f), left, numbers && l > r ? best : cell);
+            GUI.Label(new Rect(rightX, y, 270f, 30f), right, numbers && r > l ? best : cell);
             GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
             y += 33f;
         }
@@ -443,6 +439,13 @@ public class GameHUD : MonoBehaviour
         Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);
 
         if (GUI.Button(new Rect(box.x + 230f, box.yMax - 62f, 300f, 46f), "다시 시작 (R)")) GameManager.I.RestartGame();
+    }
+
+    private static GUIStyle Tinted(GUIStyle style, Color color)
+    {
+        var made = new GUIStyle(style);
+        made.normal.textColor = made.hover.textColor = color;
+        return made;
     }
 
     private static string RaceName(UnitRace race) =>
