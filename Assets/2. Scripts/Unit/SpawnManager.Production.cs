@@ -82,6 +82,7 @@ public partial class SpawnManager
 
     private static bool Refuse(bool isPlayer, string message)
     {
+        if (isPlayer) Signals.Raise(Signals.Kind.Refuse, Vector3.zero);
         if (isPlayer && UIManager.I != null) UIManager.I.ShowToast(message);
         return false;
     }

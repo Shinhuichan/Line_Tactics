@@ -36,6 +36,27 @@ namespace LineTacticsArt
             { UnitType.Slave, new UnitSheet("Slave", 4.0f, 1.1f, 0.5f, 1.0f) },
         };
 
+        /// <summary>UnitType 에 아직 없는 유닛. 같은 이름을 UnitType 에 추가하면 그림이 자동으로 붙는다.</summary>
+        public static readonly Dictionary<string, UnitSheet> ByName = new Dictionary<string, UnitSheet>
+        {
+            { "AngelServant", new UnitSheet("AngelServant", 4.2f, 1.1f, 0.5f, 1.0f) },
+            { "Warden", new UnitSheet("Warden", 4.6f, 1.25f, 0.5f, 1.0f) },
+            { "Radiant", new UnitSheet("Radiant", 4.6f, 1.25f, 0.5f, 1.0f) },
+            { "Bulwark", new UnitSheet("Bulwark", 5.0f, 1.3f, 0.5f, 1.0f) },
+            { "Phantom", new UnitSheet("Phantom", 4.6f, 1.25f, 0.5f, 1.0f) },
+            { "SkyBlade", new UnitSheet("SkyBlade", 6.0f, 1.85f, 0.5f, 1.0f) },
+            { "Ark", new UnitSheet("Ark", 7.4f, 1.9f, 0.5f, 1.1f) },
+            { "Seraph", new UnitSheet("Seraph", 6.8f, 1.9f, 0.5f, 1.1f) },
+            { "Choir", new UnitSheet("Choir", 4.6f, 1.25f, 0.5f, 1.0f) },
+            { "Guardian", new UnitSheet("Guardian", 5.0f, 1.4f, 0.5f, 1.0f) },
+            { "Sentinel", new UnitSheet("Sentinel", 6.24f, 1.3f, 0.5f, 1.0f) },
+        };
+
+        public static bool Find(UnitType type, out UnitSheet sheet) =>
+            Units.TryGetValue(type, out sheet) || ByName.TryGetValue(type.ToString(), out sheet);
+
+        public static readonly PropSheet CastleAngelic = new PropSheet("Castle_Angelic", 9.2f, 1.9f);
+        public static readonly PropSheet HutAngelic = new PropSheet("Hut_Angelic", 6.6f, 1.2f);
         public static readonly PropSheet CastleHumanic = new PropSheet("Castle_Humanic", 8.4f, 1.35f);
         public static readonly PropSheet CastleDemonic = new PropSheet("Castle_Demonic", 8.8f, 1.65f);
         public static readonly PropSheet HutHumanic = new PropSheet("Hut_Humanic", 6.6f, 1.2f);

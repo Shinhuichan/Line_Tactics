@@ -40,6 +40,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             currentRallyIndex++;
             currentState = TacticalState.Defend; // 이동 시 기본 상태는 Defend
             UpdateRallyPoint();
+            Announce();
             ShowMessage("전군 전진!");
         }
         else
@@ -56,6 +57,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             currentRallyIndex--;
             currentState = TacticalState.Defend;
             UpdateRallyPoint();
+            Announce();
             ShowMessage("전군 후퇴!");
         }
     }
@@ -130,6 +132,11 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
         currentState = newState;
         UpdateUI();
+    }
+
+    private void Announce()
+    {
+        if (currentRallyPoint != null) Signals.Raise(Signals.Kind.Command, currentRallyPoint.position);
     }
 
     void UpdateRallyPoint()

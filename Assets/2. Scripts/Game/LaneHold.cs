@@ -36,6 +36,7 @@ public static class LaneHold
         bool on = !((!left || held[LaneMap.LEFT]) && (!right || held[LaneMap.RIGHT]));
         if (left) held[LaneMap.LEFT] = on;
         if (right) held[LaneMap.RIGHT] = on;
+        Signals.Raise(Signals.Kind.Command, b.transform.position);
         return true;
     }
 

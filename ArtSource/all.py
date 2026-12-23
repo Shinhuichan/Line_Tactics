@@ -3,11 +3,11 @@ import sys,os,importlib
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import units, kit
 from PIL import Image
-for m in('humanic','mounts','demonic'):
+for m in('humanic','mounts','demonic','angelic'):
     try: units.UN.update(importlib.import_module(m).UNITS)
     except ModuleNotFoundError as e:
         if e.name!=m: raise
-GROW=dict(Ballista=1.7,Balloon=1.3,BaseCorpse=1.2,Bomber=1.2,Cavalry=1.2,Corpse=1.2,FlagBearer=1.2,Harpooner=1.45,Mage=1.3,Medusa=1.4,Spearman=1.15)
+GROW=dict(Sentinel=1.3,Ballista=1.7,Balloon=1.3,BaseCorpse=1.2,Bomber=1.2,Cavalry=1.2,Corpse=1.2,FlagBearer=1.2,Harpooner=1.45,Mage=1.3,Medusa=1.4,Spearman=1.15)
 BASE={k:(c.size,c.ortho,getattr(c,'lw',c.ortho)) for k,c in units.UN.items()}
 def grown(n,_done={}):
     c=units.UN[n]

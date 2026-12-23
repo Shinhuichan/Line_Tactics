@@ -1,0 +1,184 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 명령 소리와 깃발·화살표, 경보음, 타격음, 거점이 부서질 때의 흔들림. M으로 소리를 끄고 켠다.
+// 소리 파일 없이 짧은 파형을 만들어 쓴다.
+public class Feedback : MonoBehaviour
+{
+    private AudioSource audioSource;
+    private AudioClip command, alert, refuse, crash, hit;
+    private Sprite flag, chevron;
+    private SpriteRenderer rallyFlag;
+    private float nextHit, shake;
+    private bool muted;
+
+    private class Mark { public SpriteRenderer renderer; public float age, life; public bool bounce; public Vector3 at; }
+    private readonly List<Mark> marks = new List<Mark>();
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        var go = new GameObject("[Feedback]", typeof(Feedback));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    private void Awake()
+    {
+        audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;
+        command = Tone("command", 0.12f, 660f, 990f, 0f);
+        alert = Tone("alert", 0.35f, 520f, 390f, 0f);
+        refuse = Tone("refuse", 0.18f, 200f, 150f, 0f);
+        crash = Tone("crash", 0.7f, 120f, 45f, 0.8f);
+        hit = Tone("hit", 0.06f, 300f, 90f, 0.6f);
+        flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
+        chevron = Draw(32, (x, y) => Mathf.Abs(y - (24 - Mathf.Abs(x - 16))) <= 3, new Vector2(0.5f, 0.5f));
+        Signals.Raised += OnSignal;
+    }
+
+    private void OnDestroy() => Signals.Raised -= OnSignal;
+
+    private static AudioClip Tone(string name, float seconds, float from, float to, float noise)
+    {
+        const int rate = 22050;
+        var data = new float[(int)(rate * seconds)];
+        var random = new System.Random(7);
+        float phase = 0f;
+        for (int i = 0; i < data.Length; i++)
+        {
+            float t = i / (float)data.Length;
+            phase += Mathf.Lerp(from, to, t) / rate;
+            float wave = Mathf.Sin(phase * 2f * Mathf.PI);
+            float grain = (float)(random.NextDouble() * 2.0 - 1.0);
+            data[i] = Mathf.Lerp(wave, grain, noise) * (1f - t) * Mathf.Min(1f, i / 120f);
+        }
+        var clip = AudioClip.Create(name, data.Length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    // 흰 도형에 어두운 테두리를 두른 작은 그림
+    private static Sprite Draw(int size, System.Func<int, int, bool> inside, Vector2 pivot)
+    {
+        var texture = new Texture2D(size, size, TextureFormat.RGBA32, false);
+        for (int y = 0; y < size; y++)
+            for (int x = 0; x < size; x++)
+            {
+                bool fill = inside(x, y);
+                bool edge = !fill && (inside(x - 2, y) || inside(x + 2, y) || inside(x, y - 2) || inside(x, y + 2));
+                texture.SetPixel(x, y, fill ? Color.white : edge ? new Color(0.1f, 0.1f, 0.12f, 1f) : Color.clear);
+            }
+        texture.Apply();
+        return Sprite.Create(texture, new Rect(0, 0, size, size), pivot, size / 2f);
+    }
+
+    private SpriteRenderer Spawn(Sprite sprite, Vector3 at, Color color)
+    {
+        var renderer = new GameObject("Mark").AddComponent<SpriteRenderer>();
+        renderer.transform.SetParent(transform, false);
+        renderer.transform.position = at;
+        renderer.sprite = sprite;
+        renderer.color = color;
+        renderer.sortingOrder = 90;
+        return renderer;
+    }
+
+    private void Play(AudioClip clip, float volume)
+    {
+        if (!muted && audioSource != null && clip != null) audioSource.PlayOneShot(clip, volume);
+    }
+
+    private void OnSignal(Signals.Kind kind, Vector3 position, Vector3? from)
+    {
+        switch (kind)
+        {
+            case Signals.Kind.Command:
+                Play(command, 0.5f);
+                marks.Add(new Mark { renderer = Spawn(flag, position, new Color(1f, 0.85f, 0.25f)), life = 1.6f, bounce = true, at = position });
+                if (from.HasValue) Arrows(from.Value, position);
+                break;
+            case Signals.Kind.Alert: Play(alert, 0.6f); break;
+            case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
+            case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = 0.6f; break;
+            case Signals.Kind.Hit:
+                if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
+                nextHit = Time.unscaledTime + 0.12f;
+                Play(hit, 0.18f);
+                break;
+        }
+    }
+
+    private static bool OnScreen(Vector3 position)
+    {
+        if (Camera.main == null) return false;
+        Vector3 view = Camera.main.WorldToViewportPoint(position);
+        return view.x > 0f && view.x < 1f && view.y > 0f && view.y < 1f;
+    }
+
+    private void Arrows(Vector3 from, Vector3 to)
+    {
+        Vector3 d = to - from;
+        if (d.magnitude < 4f) return;
+        var turn = Quaternion.Euler(0f, 0f, -Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg);
+        int count = Mathf.Min(8, (int)(d.magnitude / 3f));
+        for (int i = 1; i <= count; i++)
+        {
+            var renderer = Spawn(chevron, from + d * (i / (count + 1f)), new Color(1f, 0.85f, 0.25f));
+            renderer.transform.rotation = turn;
+            marks.Add(new Mark { renderer = renderer, life = 0.7f + 0.1f * i });
+        }
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.M)) muted = !muted;
+
+        for (int i = marks.Count - 1; i >= 0; i--)
+        {
+            var mark = marks[i];
+            mark.age += Time.unscaledDeltaTime;
+            if (mark.age >= mark.life)
+            {
+                if (mark.renderer != null) Destroy(mark.renderer.gameObject);
+                marks.RemoveAt(i);
+                continue;
+            }
+            var color = mark.renderer.color;
+            color.a = Mathf.Clamp01((mark.life - mark.age) * 3f);
+            mark.renderer.color = color;
+            if (mark.bounce) mark.renderer.transform.position = mark.at + Vector3.up * Mathf.Abs(Mathf.Sin(mark.age * 9f)) * (1.6f - mark.age);
+        }
+
+        // 생산 집결지에는 깃발을 계속 세워 둔다.
+        var rally = ProductionRally.Target;
+        if (rally != null && rallyFlag == null) rallyFlag = Spawn(flag, rally.transform.position, new Color(0.45f, 0.8f, 1f));
+        if (rallyFlag != null)
+        {
+            rallyFlag.enabled = rally != null;
+            if (rally != null) rallyFlag.transform.position = rally.transform.position + new Vector3(2f, 0.5f, 0f);
+        }
+    }
+
+    // 카메라는 그리기 직전에만 흔들고 프레임이 끝나면 되돌린다. 스크롤 위치는 바뀌지 않는다.
+    private void LateUpdate()
+    {
+        if (shake <= 0f || Camera.main == null) return;
+        shake -= Time.unscaledDeltaTime;
+        StartCoroutine(Shake(Camera.main.transform, (Vector3)(Random.insideUnitCircle * shake)));
+    }
+
+    private static IEnumerator Shake(Transform camera, Vector3 offset)
+    {
+        camera.position += offset;
+        yield return new WaitForEndOfFrame();
+        if (camera != null) camera.position -= offset;
+    }
+}

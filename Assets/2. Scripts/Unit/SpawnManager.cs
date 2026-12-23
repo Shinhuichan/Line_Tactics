@@ -46,6 +46,8 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     {
         ArmySquads.Reset();
         LaneHold.Reset();
+        ProductionRally.Reset();
+        Difficulty.Reset();
         FindSpawnPoints();
     }
 

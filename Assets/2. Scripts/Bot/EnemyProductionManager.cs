@@ -132,7 +132,7 @@ public class EnemyProductionManager : MonoBehaviour
     private void ProcessProductionQueue()
     {
         spawnTimer += Time.deltaTime;
-        if (spawnTimer < SPAWN_INTERVAL) return;
+        if (spawnTimer < SPAWN_INTERVAL || !Difficulty.Ready) return; // 난이도별 행동 간격
 
         bool queueSuccess = false;
         int reservedIron = 0; 
@@ -179,7 +179,7 @@ public class EnemyProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Upgrade)
             {
-                if (nextStep.upgradeData != null)
+                if (nextStep.upgradeData != null && Difficulty.Researches)
                 {
                     // 1. 이미 완료했거나 연구 중이면 패스
                     if (UpgradeManager.I.IsUnlocked(nextStep.upgradeData, teamTag) ||
@@ -243,6 +243,7 @@ public class EnemyProductionManager : MonoBehaviour
             {
                 buildQueue.Dequeue();
                 spawnTimer = 0f;
+                Difficulty.Used();
                 queueSuccess = true;
                 return; 
             }
@@ -270,6 +271,7 @@ public class EnemyProductionManager : MonoBehaviour
                     if (TryPurchaseUnit(myWorkerId))
                     {
                         spawnTimer = 0f;
+                        Difficulty.Used();
                     }
                 }
             }
