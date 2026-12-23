@@ -25,6 +25,8 @@ public static class ArmySquads
         public BaseController target; // Hold로 들어갈 거점
         public Vector3 point;         // Advance, Retreat의 목적지
         public int lane, step;
+        public int choice = -1;       // 이 분대만의 갈래(-1이면 G 키로 고른 갈래를 따른다)
+        public bool viaHome;          // 갈래를 바꾸려고 본진 갈림목으로 돌아가는 중
     }
 
     private static Slot[] slots = NewSlots();
@@ -88,6 +90,7 @@ public static class ArmySquads
     {
         var slot = Get(index);
         if (slot == null) return;
+        slot.viaHome = false;
         if (slot.order == Order.Hold && order != Order.Hold) Release(index);
         if (order == Order.None) { slot.order = order; slot.target = null; return; }
         if (!Center(index, out var center)) return;
@@ -110,7 +113,20 @@ public static class ArmySquads
 
         bool moving = slot.order == Order.Advance || slot.order == Order.Retreat;
         int side = LaneMap.LaneOf(center.x);
-        if (side < 0) side = lane >= 0 ? lane : moving ? slot.lane : TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : 0;
+        if (side < 0) side = slot.choice >= 0 ? slot.choice : lane >= 0 ? lane : moving ? slot.lane : TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : 0;
+        // 다른 갈래로 전진하라면 길을 따라 본진 갈림목까지 돌아간 뒤 그쪽으로 나간다.
+        else if (order == Order.Advance && slot.choice >= 0 && side != slot.choice && center.y > -LaneMap.END + 8f)
+        {
+            slot.order = Order.Retreat;
+            slot.viaHome = true;
+            slot.lane = slot.choice;
+            slot.step = 0;
+            slot.point = Point(slot.choice, 0);
+            slot.target = null;
+            Announce(index, center, slot.point);
+            return;
+        }
+        else if (order == Order.Advance && slot.choice >= 0) side = slot.choice;
         int step;
         if (order == Order.Advance)
         {
@@ -130,6 +146,40 @@ public static class ArmySquads
         slot.point = Point(side, slot.step);
         slot.target = null;
         Announce(index, center, slot.point);
+    }
+
+    public static int Lane(int index)
+    {
+        var slot = Get(index);
+        return slot != null && slot.choice >= 0 ? slot.choice : TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : 0;
+    }
+
+    // 이 분대의 갈래를 바꾼다. 전진하던 중이면 바로 새 갈래로 향한다.
+    public static void SwitchLane(int index)
+    {
+        var slot = Get(index);
+        if (slot == null) return;
+        slot.choice = 1 - Lane(index);
+        if (slot.order == Order.Advance || slot.viaHome) SetOrder(index, Order.Advance);
+    }
+
+    // 본진 갈림목에 대부분 모였으면 새 갈래로 전진시킨다.
+    public static void Tick()
+    {
+        for (int i = 0; i < COUNT; i++)
+        {
+            var slot = slots[i];
+            if (!slot.viaHome) continue;
+            int total = 0, home = 0;
+            foreach (var u in All())
+                if (IsArmy(u) && u.squadSlot == i)
+                {
+                    total++;
+                    if (u.transform.position.y < -LaneMap.END + 9f) home++;
+                }
+            if (total == 0) slot.viaHome = false;
+            else if (home * 10 >= total * 6) SetOrder(i, Order.Advance);
+        }
     }
 
     private static bool Center(int index, out Vector3 center)

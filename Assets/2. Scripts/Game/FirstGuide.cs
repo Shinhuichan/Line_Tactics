@@ -12,7 +12,7 @@ public static class FirstGuide
         "병사를 생산해 보세요",
         "대기 병력 아이콘을 분대 칸에 끌어 놓아 보세요",
         "거점을 하나 확장해 보세요",
-        "자원이 두 배인 중앙 거점을 지어 보세요 (거점은 가까운 순서로 지어집니다)",
+        "자원이 두 배인 중앙 거점을 지어 보세요",
         "Q 또는 E를 눌러 맨 앞 거점에서 버티기를 해 보세요",
         "C를 눌러 분대를 전진시켜 보세요",
     };
@@ -67,10 +67,14 @@ public static class FirstGuide
         int step = Current();
         if (step < 0) { Off(); return 0f; }
         float left = (width - 820f) * 0.5f;
-        GUI.Box(new Rect(left, top, 610f, 40f), "");
-        GUI.Label(new Rect(left + 12f, top + 6f, 590f, 30f), $"{step + 1}/{steps.Length}  {steps[step]}");
+        // 글꼴이나 화면에 따라 한 줄에 안 들어가면 줄을 바꿔 상자를 키운다. 글자는 자르지 않는다.
+        var words = new GUIStyle(GUI.skin.label) { wordWrap = true };
+        string text = $"{step + 1}/{steps.Length}  {steps[step]}";
+        float height = Mathf.Max(40f, words.CalcHeight(new GUIContent(text), 590f) + 10f);
+        GUI.Box(new Rect(left, top, 610f, height), "");
+        GUI.Label(new Rect(left + 12f, top + 5f, 590f, height - 8f), text, words);
         if (GUI.Button(new Rect(left + 616f, top, 110f, 40f), "건너뛰기")) done[step] = true;
         if (GUI.Button(new Rect(left + 732f, top, 88f, 40f), "끄기")) Off();
-        return 46f;
+        return height + 6f;
     }
 }

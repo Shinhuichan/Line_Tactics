@@ -126,7 +126,7 @@ public partial class UnitController
 
         // 진형 전체도 길을 따라간다.
         int side0 = key >= 4 && members[0].botLane == LaneMap.RIGHT ? 1 : -1;
-        if (key < 4 && TacticalCommandManager.I != null) side0 = TacticalCommandManager.I.currentLane == LaneMap.RIGHT ? 1 : -1;
+        if (key < 4) side0 = ArmySquads.Get(key).lane == LaneMap.RIGHT ? 1 : -1; // 분대마다 고른 갈래
         Vector3 next = members.Exists(u => !u.isFlyingUnit) ? RoadPath.Next(march.anchor, goal, side0) : goal;
         Vector3 to = next - march.anchor;
         to.z = 0f;
