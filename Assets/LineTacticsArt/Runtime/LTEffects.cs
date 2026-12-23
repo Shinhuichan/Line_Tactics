@@ -204,7 +204,8 @@ namespace LineTacticsArt
 
         void Spawn(Look look, Vector3 at)
         {
-            if (effects.Count >= 90) return;
+            // 효과는 안개 덮개보다 위에 그려지므로, 안 보이는 자리의 것은 만들지 않는다.
+            if (effects.Count >= 90 || View.Fogged(at)) return;
             if (look.sprite == "spark")
             {
                 // 같은 자리의 타격은 0.12초에 한 번만 보여 준다.
@@ -261,6 +262,7 @@ namespace LineTacticsArt
                 var unit = units[i];
                 if (unit == null || unit.isDead || !unit.isActiveAndEnabled) continue;
                 if (unit.isStealthed && !unit.CompareTag("Player")) continue;
+                if (View.Fogged(unit.transform.position)) continue;
 
                 active.Clear();
                 if (unit.isStunned) { active.Add(("stun", White)); active.Add(("stun", White)); active.Add(("stun", White)); }

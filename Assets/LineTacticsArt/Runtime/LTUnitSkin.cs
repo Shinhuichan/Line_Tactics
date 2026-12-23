@@ -372,7 +372,7 @@ namespace LineTacticsArt
             LeavePost();
             // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
             if (!ready || quitting || unit == null || !unit.isDead || !gameObject.scene.isLoaded) return;
-            if (unit.unitType == UnitType.Bomber || body == null) return;
+            if (unit.unitType == UnitType.Bomber || body == null || View.Fogged(transform.position)) return;
 
             var corpse = new GameObject("LTCorpse");
             corpse.transform.SetPositionAndRotation(body.transform.position, body.transform.rotation);
