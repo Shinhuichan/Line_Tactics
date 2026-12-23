@@ -338,7 +338,7 @@ public class GameHUD : MonoBehaviour
         float w = 820f, x = (width - w) * 0.5f;
         GUI.Box(new Rect(x, 4, w, 56), "");
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {Difficulty.Name(Difficulty.Current)}");
+        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {Difficulty.Label}");
 
         float total = myPower + enemyPower;
         float share = total > 0 ? myPower / total : 0.5f;

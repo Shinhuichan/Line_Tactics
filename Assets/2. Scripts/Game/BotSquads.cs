@@ -95,7 +95,8 @@ public static class BotSquads
             else { squad.task = Task.Hold; squad.target = Front(team, squad.lane); }
             squad.size = 0;
             squad.hunting = hunting;
-            if (hunting && squad.task == Task.Attack) squad.target = Workers(team) ?? squad.target;
+            // 병력이 적을 때는 깊이 들어가지 않고 가까운 목표부터 친다.
+            if (hunting && squad.task == Task.Attack && army >= 16) squad.target = Workers(team) ?? squad.target;
         }
 
         int order = 0;
@@ -175,11 +176,14 @@ public static class BotSquads
         return best != null ? best : home;
     }
 
+    // 일꾼이 셋 이상인 확장 거점은 수비가 센 본진보다 먼저 노린다.
+    private static int Prey(BaseController b) => b.assignedWorkers.Count + (b.isOutpost && b.assignedWorkers.Count >= 3 ? 100 : 0);
+
     private static BaseController Workers(int team)
     {
         BaseController best = null;
         foreach (var b in BaseController.activeBases)
-            if (b != null && !b.CompareTag(team == 1 ? "Enemy" : "Player") && FogOfWar.Knows(team, b) && (best == null || b.assignedWorkers.Count > best.assignedWorkers.Count))
+            if (b != null && !b.CompareTag(team == 1 ? "Enemy" : "Player") && FogOfWar.Knows(team, b) && (best == null || Prey(b) > Prey(best)))
                 best = b;
         return best;
     }

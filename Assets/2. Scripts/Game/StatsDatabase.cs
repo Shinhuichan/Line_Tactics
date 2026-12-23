@@ -85,7 +85,7 @@ public static class StatsDatabase
             var match = new MatchRow
             {
                 when = DateTime.Now.ToString("yyyy-MM-dd HH:mm"),
-                difficulty = Difficulty.Name(Difficulty.Current),
+                difficulty = Difficulty.Label,
                 seconds = seconds,
                 mine = Add(data, 0, mine, Arena.Enabled ? BOT : PLAYED, playerWon, seconds),
                 enemy = Add(data, 1, enemy, BOT, !playerWon, seconds),

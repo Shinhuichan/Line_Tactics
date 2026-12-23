@@ -41,6 +41,8 @@ public class FogView : MonoBehaviour
         {
             foreach (var go in hidden) if (go != null) Show(go, true);
             hidden.Clear();
+            foreach (var go in barless) if (go != null) Show(go, true);
+            barless.Clear();
             shown = me;
             drawn = -1;
         }
@@ -57,7 +59,13 @@ public class FogView : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
             if (u != null) Apply(u.gameObject, !u.CompareTag(other) || FogOfWar.Sees(me, u.transform.position)); // 재사용된 유닛은 다시 보이게
         foreach (var b in BaseController.activeBases)
-            if (b != null) Apply(b.gameObject, !b.CompareTag(other) || FogOfWar.Knows(me, b));
+        {
+            if (b == null) continue;
+            bool known = !b.CompareTag(other) || FogOfWar.Knows(me, b);
+            Apply(b.gameObject, known);
+            // 알고는 있지만 지금 안 보이는 적 거점은 건물만 남기고 체력바는 감춘다.
+            if (known) Bars(b.gameObject, !b.CompareTag(other) || FogOfWar.Sees(me, b.transform.position));
+        }
 
         if (drawn == FogOfWar.Version) return;
         drawn = FogOfWar.Version;
@@ -82,6 +90,16 @@ public class FogView : MonoBehaviour
             hidden.Add(go);
             Show(go, false);
         }
+    }
+
+    private readonly HashSet<GameObject> barless = new HashSet<GameObject>();
+
+    private void Bars(GameObject go, bool visible)
+    {
+        if (visible && !barless.Remove(go)) return;
+        if (!visible) barless.Add(go);
+        go.GetComponentsInChildren(true, canvases);
+        foreach (var c in canvases) c.enabled = visible;
     }
 
     private static readonly List<Renderer> renderers = new List<Renderer>();

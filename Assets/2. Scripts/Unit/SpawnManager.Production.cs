@@ -65,7 +65,7 @@ public partial class SpawnManager
 
     public bool IsPopulationFull(string teamTag, UnitType type)
     {
-        if (teamTag == "Enemy" && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit)
+        if ((teamTag == "Enemy" || Arena.Enabled) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
             return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
     }
@@ -134,6 +134,7 @@ public partial class SpawnManager
         if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         MatchSeconds += Time.deltaTime;
         UnitController.TickRising();
+        WorkerShelter.Tick();
         Produce(playerOrders, "Player");
         Produce(enemyOrders, "Enemy");
     }

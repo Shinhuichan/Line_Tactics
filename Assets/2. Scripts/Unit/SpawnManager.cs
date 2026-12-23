@@ -52,6 +52,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         UnitController.ResetRising();
         LaneHold.Reset();
         ProductionRally.Reset();
+        WorkerShelter.Reset();
         Difficulty.Reset();
         StrategyDirector.ResetAll();
         FindSpawnPoints();

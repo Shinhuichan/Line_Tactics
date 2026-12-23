@@ -51,7 +51,7 @@ public class PlayerTacticsManager : MonoBehaviour
         BaseController bestBase = null;
         float minDst = Mathf.Infinity;
         // 공격 중이 아닐 때 기지가 습격받으면 그곳으로 병력을 돌린다.
-        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Defend)
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Defend && Difficulty.Defends(0))
             bestBase = BotHelpers.FindThreatenedBase(brain.myTeamTag);
         if (bestBase != null) minDst = -1f;
 
@@ -168,7 +168,7 @@ public class PlayerTacticsManager : MonoBehaviour
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
                     !UnitKinds.IsWorker(u.unitType)) army++;
-            if (army < wave.requiredArmy) return false;
+            if (army < Difficulty.AttackArmy(0, wave.requiredArmy)) return false;
         }
 
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)

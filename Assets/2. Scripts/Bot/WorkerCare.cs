@@ -1,17 +1,16 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 봇의 일꾼 살림: 죽은 만큼 다시 뽑고, 거점이 늘면 더 뽑고, 거점마다 나눠 배치하고, 습격을 받으면 대피시킨다.
+// 봇의 일꾼 살림: 죽은 만큼 다시 뽑고, 거점이 늘면 더 뽑고, 거점마다 나눠 배치한다. 대피는 Game/WorkerShelter.cs.
 // 직접 조작하는 플레이어에게는 쓰지 않는다(일꾼은 직접 뽑는다).
 public class WorkerCare
 {
     public const int MAIN_WORKERS = 12, OUTPOST_WORKERS = 8, RICH_OUTPOST_WORKERS = 12, MAX_WORKERS = 40;
-    private const float DANGER = 7f, SAVE_AFTER = 15f;
+    private const float SAVE_AFTER = 15f;
 
     private readonly string team;
     private float careTimer, lastBought;
     private readonly List<WorkerAbility> workers = new List<WorkerAbility>();
-    private readonly HashSet<WorkerAbility> fled = new HashSet<WorkerAbility>();
 
     public int Target { get; private set; }
     public int Count { get; private set; } // 살아 있는 일꾼과 예약 중인 일꾼
@@ -118,41 +117,18 @@ public class WorkerCare
         return !underAttack && (crisis || (!affordable && Time.time - lastBought > SAVE_AFTER));
     }
 
-    // 1초마다: 습격받는 일꾼은 대피시키고, 거점 사이의 인원을 맞춘다.
+    // 1초마다 거점 사이의 인원을 맞춘다.
     public void Manage(int planned)
     {
         careTimer += Time.deltaTime;
         if (careTimer < 1f || SpawnManager.I == null) return;
         careTimer = 0f;
         Census();
-        Evacuate();
         Balance(planned);
     }
 
     private static bool Busy(WorkerAbility w) =>
         w.currentState == WorkerState.Building || w.currentState == WorkerState.Repairing || w.currentState == WorkerState.Attack;
-
-    // 적 전투 병력이 다가온 거점의 일꾼은 안전한 거점으로 옮기고, 적이 물러가면 다시 나눠진다.
-    private void Evacuate()
-    {
-        fled.RemoveWhere(w => w == null || w.owner.isDead);
-        foreach (var w in workers)
-        {
-            var home = w.assignedBase;
-            if (home == null || Busy(w) || !Threatened(w.transform.position, DANGER)) continue;
-            BaseController safe = null;
-            float near = float.MaxValue;
-            foreach (var b in BaseController.activeBases)
-            {
-                if (!Mine(b) || b == home || !Productive(b) || Threatened(b.transform.position, 9f)) continue;
-                float d = (b.transform.position - w.transform.position).sqrMagnitude;
-                if (d < near) { near = d; safe = b; }
-            }
-            if (safe == null) continue;
-            Send(w, safe);
-            fled.Add(w);
-        }
-    }
 
     private void Balance(int planned)
     {
@@ -160,7 +136,7 @@ public class WorkerCare
         int total = 0;
         foreach (var b in BaseController.activeBases)
         {
-            if (!Mine(b) || !Productive(b) || Threatened(b.transform.position, 9f)) continue;
+            if (!Mine(b) || !Productive(b) || WorkerShelter.Pushed(b) || WorkerShelter.Holding(b) || Threatened(b.transform.position, 9f)) continue;
             bases.Add(b);
             total += Quota(b, MainQuota(planned));
         }
@@ -184,7 +160,7 @@ public class WorkerCare
         foreach (var w in workers)
         {
             if (move <= 0) break;
-            if (w.assignedBase != most || Busy(w)) continue;
+            if (w.assignedBase != most || Busy(w) || w.shelter != null || w.evacuatedFrom != null) continue;
             Send(w, least);
             move--;
         }

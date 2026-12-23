@@ -65,6 +65,7 @@ public class WorkerAbility : UnitAbility
         currentLoad = 0;
         pendingResourceType = null;
         targetConstructionSite = null;
+        shelter = evacuatedFrom = null;
         currentMaxCapacity = 10; 
 
         // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)
@@ -197,8 +198,21 @@ public class WorkerAbility : UnitAbility
         else currentMaxCapacity = oilCap;
     }
 
+    // 버티기와 대피(Game/WorkerShelter.cs)
+    [System.NonSerialized] public BaseController shelter, evacuatedFrom;
+
+    // 들어갈 거점으로 걸어가서 안으로 숨는다. 나오면 하던 일을 다시 한다.
+    private void ProcessShelter()
+    {
+        owner.isManualMove = true;
+        if (Vector3.Distance(transform.position, shelter.transform.position) > 1.6f) { MoveTowards(shelter.transform.position); return; }
+        currentState = WorkerState.Idle;
+        shelter.GarrisonUnit(owner);
+    }
+
     public override void OnUpdate()
     {
+        if (shelter != null && currentState != WorkerState.Building) { ProcessShelter(); return; }
         switch (currentState)
         {
             case WorkerState.Idle:

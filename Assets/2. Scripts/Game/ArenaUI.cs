@@ -63,6 +63,7 @@ public class ArenaUI : MonoBehaviour
         Arena.Plan[1] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan1", -1), -1, 9);
         Arena.Games = Mathf.Max(1, PlayerPrefs.GetInt("lt.arena.games", 1));
         Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
+        for (int t = 0; t < 2; t++) Arena.Levels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.level" + t, 1), 0, 2);
     }
 
     private static void SaveChoices()
@@ -73,6 +74,7 @@ public class ArenaUI : MonoBehaviour
         PlayerPrefs.SetInt("lt.arena.plan1", Arena.Plan[1]);
         PlayerPrefs.SetInt("lt.arena.games", Arena.Games);
         PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
+        for (int t = 0; t < 2; t++) PlayerPrefs.SetInt("lt.arena.level" + t, (int)Arena.Levels[t]);
         PlayerPrefs.Save();
     }
 
@@ -154,7 +156,7 @@ public class ArenaUI : MonoBehaviour
             int side = team;
             string picked = Arena.Plan[team] < 0 ? "무작위" : $"{Arena.Plan[team] + 1}번";
             Color color = team == 0 ? Ltk.Blue : Ltk.Red;
-            Ltk.Button(panel, 12f + team * 270f, 76f, 262f, 40f, $"{(team == 0 ? "내 편" : "적")} 전략: {picked}",
+            Ltk.Button(panel, 12f + team * 270f, 76f, 262f, 40f, $"{(team == 0 ? "내 편" : "적")} {picked} · {Difficulty.Name(Arena.Levels[team])}",
                        lobbyTeam == team ? color : Ltk.Card, lobbyTeam == team ? Ltk.Cream : Ltk.Ink,
                        () => { lobbyTeam = side; DrawLobby(); }, 22f);
         }
@@ -165,17 +167,24 @@ public class ArenaUI : MonoBehaviour
         {
             int plan = i;
             bool on = Arena.Plan[lobbyTeam] == i;
-            var row = Ltk.Button(panel, 12f, 150f + (i + 1) * 53f, 532f, 51f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            var row = Ltk.Button(panel, 12f, 150f + (i + 1) * 49f, 532f, 48f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                  () => { Arena.Plan[lobbyTeam] = plan; DrawLobby(); }).transform;
-            if (i < 0) { Ltk.Text(row, 10f, 8f, 512f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
+            if (i < 0) { Ltk.Text(row, 10f, 7f, 512f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
             for (int r = 0; r < 3; r++)
             {
                 var strategy = books[r][i];
-                Ltk.Text(row, 4f + r * 178f, 1f, 168f, 26f, strategy.name, 20f, Ltk.Ink, TextAlignmentOptions.Center);
-                Ltk.Text(row, 4f + r * 178f, 26f, 168f, 24f, strategy.finisher, 20f, FinisherColor(strategy.finisher), TextAlignmentOptions.Center);
+                Ltk.Text(row, 4f + r * 178f, 0f, 168f, 25f, strategy.name, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+                Ltk.Text(row, 4f + r * 178f, 24f, 168f, 24f, strategy.finisher, 20f, FinisherColor(strategy.finisher), TextAlignmentOptions.Center);
             }
         }
 
+        Ltk.Text(panel, 16f, 697f, 120f, 34f, (lobbyTeam == 0 ? "내 편" : "적") + " 난이도", 20f, Ltk.Ink);
+        for (int i = 0; i < 3; i++)
+        {
+            var level = (Difficulty.Level)i;
+            Ltk.Button(panel, 140f + i * 135f, 694f, 129f, 38f, Difficulty.Name(level), Arena.Levels[lobbyTeam] == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.Levels[lobbyTeam] = level; DrawLobby(); }, 20f);
+        }
         Ltk.Text(panel, 16f, 740f, 100f, 34f, "적 종족", 20f, Ltk.Ink);
         string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)

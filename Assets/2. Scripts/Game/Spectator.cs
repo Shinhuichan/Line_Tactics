@@ -229,7 +229,7 @@ public class Spectator : MonoBehaviour
         var units = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag(tag) && !u.IsStaticUnit).ToList();
         var workers = units.Where(u => UnitKinds.IsWorker(u.unitType)).ToList();
         int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
-        int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count);
+        int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count(u => u != null && !UnitKinds.IsWorker(u.unitType)));
         var total = MatchStats.Sides[team];
         var strategy = team == 0 ? FindFirstObjectByType<PlayerBot>()?.Strategy : FindFirstObjectByType<EnemyBot>()?.Strategy;
         int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;

@@ -43,7 +43,7 @@ public class MatchLog : MonoBehaviour
             if (!File.Exists(FilePath)) File.WriteAllText(FilePath, "\uFEFF시각,난이도,내 종족,내 조작,적 전략,승자,경기 초\n");
             string mine = auto ? "봇:" + StrategyDirector.PlayerPlanName : "직접";
             int seconds = SpawnManager.I != null ? (int)SpawnManager.I.MatchSeconds : 0;
-            File.AppendAllText(FilePath, $"{DateTime.Now:yyyy-MM-dd HH:mm},{Difficulty.Name(Difficulty.Current)},{game.playerRace},{mine}," +
+            File.AppendAllText(FilePath, $"{DateTime.Now:yyyy-MM-dd HH:mm},{Difficulty.Label},{game.playerRace},{mine}," +
                                          $"{StrategyDirector.EnemyPlanName},{(game.PlayerWon ? "나" : "적")},{seconds}\n");
             Debug.Log($"경기 기록: {FilePath}");
         }

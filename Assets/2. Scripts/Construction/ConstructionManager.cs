@@ -182,7 +182,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
         
         if (enemyBase == null) return false;
-        if (BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Enemy")) >= Difficulty.MaxOutposts) return false;
+        if (BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Enemy")) >= Difficulty.MaxOutposts(1)) return false;
 
         switch (policy)
         {
@@ -202,6 +202,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     public bool TryBuildPlayerOutpost(ExpansionPolicy policy)
     {
+        // 봇 대 봇 관전에서는 내 편 봇도 난이도의 확장 한도를 지킨다.
+        if (Arena.Enabled && BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Player")) >= Difficulty.MaxOutposts(0)) return false;
         Vector3 searchOrigin = Vector3.zero;
         GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
         

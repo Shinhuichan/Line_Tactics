@@ -99,8 +99,8 @@ public class EnemyProductionManager : MonoBehaviour
         workerTimer += Time.deltaTime;
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
-        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, Difficulty.Ready, out bool bought);
-        if (bought) { Difficulty.Used(); }
+        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, Difficulty.Ready(1), out bool bought);
+        if (bought) { Difficulty.Used(1); }
     }
 
     public void OnUpdate()
@@ -146,7 +146,7 @@ public class EnemyProductionManager : MonoBehaviour
     private void ProcessProductionQueue()
     {
         spawnTimer += Time.deltaTime;
-        if (spawnTimer < Difficulty.Interval || !Difficulty.Ready) return; // 난이도별 행동 간격 2/1/0.5초
+        if (spawnTimer < Difficulty.Interval(1) || !Difficulty.Ready(1)) return; // 난이도별 행동 간격 2/1/0.5초
 
         bool queueSuccess = false;
         int reservedIron = 0; 
@@ -194,7 +194,7 @@ public class EnemyProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Upgrade)
             {
-                if (nextStep.upgradeData != null && Difficulty.Researches)
+                if (nextStep.upgradeData != null && Difficulty.Researches(1))
                 {
                     // 1. 이미 완료했거나 연구 중이면 패스
                     if (UpgradeManager.I.IsUnlocked(nextStep.upgradeData, teamTag) ||
@@ -258,7 +258,7 @@ public class EnemyProductionManager : MonoBehaviour
             {
                 buildQueue.Dequeue();
                 spawnTimer = 0f;
-                Difficulty.Used();
+                Difficulty.Used(1);
                 queueSuccess = true;
                 return; 
             }

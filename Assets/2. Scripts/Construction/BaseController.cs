@@ -322,6 +322,7 @@ public class BaseController : MonoBehaviour
         for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
         {
             UnitController unit = garrisonedUnits[i];
+            if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
             bool stays = unit != null && (CompareTag("Player") ? LaneHold.IsHeld(unit.holdLane) : StrategyDirector.IsHeld(unit.holdLane));
             if (CompareTag("Player") && unit != null && ArmySquads.Get(unit.squadSlot) is { order: ArmySquads.Order.Hold }) stays = true;
             if (stays) continue;
@@ -582,7 +583,8 @@ public class BaseController : MonoBehaviour
 
     private void OnMouseEnter()
     {
-        if (FogView.Active && !FogOfWar.Knows(0, this)) return;
+        // 적 거점의 체력, 주둔, 일꾼 수는 지금 보고 있을 때만 알려 준다.
+        if (FogView.Active && (!FogOfWar.Knows(0, this) || (CompareTag("Enemy") && !FogOfWar.Sees(0, transform.position)))) return;
         if (UnitInfoPanel.I != null && icon != null)
         {
             UnitInfoPanel.I.ShowBaseInfo(this);

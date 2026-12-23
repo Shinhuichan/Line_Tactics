@@ -4,6 +4,7 @@ public static class Arena
     public static int EnemyRace = -1;   // -1 무작위
     public static bool Enabled;
     public static readonly int[] Plan = { -1, -1 };   // 0 = 내 편, 1 = 적. -1이면 무작위
+    public static readonly Difficulty.Level[] Levels = { Difficulty.Level.Normal, Difficulty.Level.Normal };
     public static int Games = 1;
     public static float Speed = 4f;
 

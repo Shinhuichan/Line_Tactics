@@ -123,7 +123,7 @@ public class PlayerProductionManager : MonoBehaviour
     private void ProcessProductionQueue()
     {
         spawnTimer += Time.deltaTime;
-        if (spawnTimer < SPAWN_INTERVAL) return;
+        if (spawnTimer < (brain.autoPlay ? Difficulty.Interval(0) : SPAWN_INTERVAL)) return;
 
         int reservedIron = 0;
         int reservedOil = 0;
@@ -161,7 +161,7 @@ public class PlayerProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Upgrade)
             {
-                if (nextStep.upgradeData != null)
+                if (nextStep.upgradeData != null && (!brain.autoPlay || Difficulty.Researches(0)))
                 {
                     if (UpgradeManager.I.IsUnlocked(nextStep.upgradeData, teamTag) ||
                         UpgradeManager.I.IsResearching(nextStep.upgradeData, teamTag))

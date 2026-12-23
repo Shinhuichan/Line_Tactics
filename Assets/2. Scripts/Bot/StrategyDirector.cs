@@ -54,7 +54,7 @@ public class StrategyDirector : MonoBehaviour
     private int team, phase;
     private float airTimer, holdTimer, watchTimer, lastSwitch;
 
-    private Difficulty.Level Level => team == 1 ? Difficulty.Current : Difficulty.Level.Normal;
+    private Difficulty.Level Level => Difficulty.Of(team);
     private string MyTag => team == 1 ? "Enemy" : "Player";
 
     public BotStrategyData Begin(IStrategyBot bot, UnitRace myRace)
@@ -226,7 +226,7 @@ public class StrategyDirector : MonoBehaviour
                     if (u == null || Vector3.Distance(u.transform.position, front.transform.position) > 10f) continue;
                     if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
                 }
-                foreach (var u in front.garrisonedUnits) mine += Power(u);
+                foreach (var u in front.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
                 hold = held[team, lane] ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
             }
             held[team, lane] = hold;
