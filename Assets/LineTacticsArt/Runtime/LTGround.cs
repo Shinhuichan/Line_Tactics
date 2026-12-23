@@ -8,7 +8,8 @@ namespace LineTacticsArt
     {
         const float GrassTile = 8f;                 // 무늬 한 장의 월드 크기
         const float RoadWidth = 12f;
-        static readonly Vector2 Area = new Vector2(120f, 150f); // 카메라가 갈 수 있는 범위를 덮는다
+        const float RoadLength = 150f;
+        static readonly Vector2 Area = new Vector2(160f, 260f); // 카메라를 돌린 가로 화면까지 덮는다
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void Hook()
@@ -29,7 +30,7 @@ namespace LineTacticsArt
             float z = field.transform.position.z;
             bool grass = Lay(root.transform, "grass", GrassTile, Area, z, old);
             if (!grass) return;
-            Lay(root.transform, "road", RoadWidth, new Vector2(RoadWidth, Area.y), z - 0.01f, old);
+            Lay(root.transform, "road", RoadWidth, new Vector2(RoadWidth, RoadLength), z - 0.01f, old);
             old.enabled = false;
         }
 

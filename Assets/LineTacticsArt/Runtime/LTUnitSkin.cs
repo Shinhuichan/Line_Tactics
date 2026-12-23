@@ -82,8 +82,8 @@ namespace LineTacticsArt
 
         /// <summary>머리 위 표시를 놓을 자리.</summary>
         public Vector3 Head => body != null && body.enabled
-            ? body.transform.position + Vector3.up * (1.9f * body.transform.localScale.y * transform.lossyScale.y)
-            : transform.position + Vector3.up * 1.2f;
+            ? body.transform.position + View.Up * (1.9f * body.transform.localScale.y * transform.lossyScale.y)
+            : transform.position + View.Up * 1.2f;
 
         SpriteRenderer NewRenderer(string objectName)
         {
@@ -221,7 +221,7 @@ namespace LineTacticsArt
                 // 화면에서 바라보는 방향: 0 = 아래(S), 반시계 방향으로 45도씩
                 Vector3 forward = transform.up;
                 float degrees = Mathf.Atan2(forward.y, forward.x) * Mathf.Rad2Deg;
-                direction = Mathf.RoundToInt(Mathf.Repeat(degrees + 90f, 360f) / 45f) % Library.Directions;
+                direction = Mathf.RoundToInt(Mathf.Repeat(degrees - View.Roll + 90f, 360f) / 45f) % Library.Directions;
             }
 
             int n = Library.Frames[(int)current];
@@ -261,10 +261,10 @@ namespace LineTacticsArt
 
             Vector3 parent = transform.lossyScale;
             Vector3 local = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
-            Vector3 feet = transform.position + Vector3.down * (0.4f * world);
+            Vector3 feet = transform.position - View.Up * (0.4f * world);
 
             // 같은 정렬 순서 안에서는 깊이(z)로 앞뒤를 정한다. 화면 아래쪽일수록 앞, 공중 유닛은 더 앞.
-            float depth = feet.y * 0.002f - (unit.isFlyingUnit ? 0.3f : 0f);
+            float depth = View.Depth(feet) - (unit.isFlyingUnit ? 0.3f : 0f);
             feet.z = transform.position.z + depth;
 
             bool onBuilding = IsDefender && ManPost(ref feet);
@@ -276,18 +276,22 @@ namespace LineTacticsArt
             }
 
             Transform b = body.transform;
-            b.SetPositionAndRotation(feet, Quaternion.identity);
+            b.SetPositionAndRotation(feet, View.Rotation);
             b.localScale = local;
             body.sortingOrder = 1;
 
             Transform r = ring.transform;
-            r.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.5f), Quaternion.identity);
+            r.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.5f), View.Rotation);
             r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
             ring.sortingOrder = 1;
             ring.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
             if (onBuilding) ring.enabled = false; // 건물의 고리가 이미 팀을 알려 준다.
             if (onBuilding && bars != null)
-                bars.transform.position = new Vector3(feet.x, feet.y + 0.4f * world + barHeight, bars.transform.position.z);
+                {
+                Vector3 bar = feet + View.Up * (0.4f * world + barHeight);
+                bar.z = bars.transform.position.z;
+                bars.transform.position = bar;
+            }
         }
 
         // ───────── 성채 유닛: 건물 위에 세우기 ─────────
@@ -318,7 +322,7 @@ namespace LineTacticsArt
             Vector3 spot = Spot(prop.Sheet.name, slot);
             // 38도 카메라로 구운 그림이므로 모형 좌표를 같은 각도로 화면에 옮긴다.
             float up = spot.y * Mathf.Sin(Library.Elevation * Mathf.Deg2Rad) + spot.z * Mathf.Cos(Library.Elevation * Mathf.Deg2Rad);
-            feet = prop.Ground + new Vector3(spot.x, up, 0f) * prop.ModelScale;
+            feet = prop.Ground + (View.Right * spot.x + View.Up * up) * prop.ModelScale;
             feet.z = prop.Ground.z - 0.02f + up * 0.001f; // 건물보다 앞, 아래쪽일수록 더 앞
             return true;
         }
@@ -371,7 +375,7 @@ namespace LineTacticsArt
             if (unit.unitType == UnitType.Bomber || body == null) return;
 
             var corpse = new GameObject("LTCorpse");
-            corpse.transform.position = body.transform.position;
+            corpse.transform.SetPositionAndRotation(body.transform.position, body.transform.rotation);
             corpse.transform.localScale = body.transform.lossyScale;
             var renderer = corpse.AddComponent<SpriteRenderer>();
             renderer.sprite = body.sprite;

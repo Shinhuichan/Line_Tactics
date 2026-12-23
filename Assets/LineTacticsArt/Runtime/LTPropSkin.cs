@@ -66,9 +66,9 @@ namespace LineTacticsArt
             float world = worldPerModel / (sheet.ortho * 0.85f);
             Vector3 parent = transform.lossyScale;
             Transform t = body.transform;
-            Vector3 ground = transform.position + Vector3.up * (offset * 0.4f);
-            ground.z += ground.y * 0.002f;
-            t.SetPositionAndRotation(ground, Quaternion.identity);
+            Vector3 ground = transform.position + View.Up * (offset * 0.4f);
+            ground.z += View.Depth(ground);
+            t.SetPositionAndRotation(ground, View.Rotation);
             Ground = ground;
             ModelScale = world;
             t.localScale = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
@@ -78,7 +78,7 @@ namespace LineTacticsArt
             {
                 float ringScale = worldPerModel * 1.12f / Mathf.Max(0.001f, team.sprite.bounds.size.x);
                 Transform r = team.transform;
-                r.SetPositionAndRotation(ground + Vector3.forward * 0.5f, Quaternion.identity);
+                r.SetPositionAndRotation(ground + Vector3.forward * 0.5f, View.Rotation);
                 r.localScale = new Vector3(ringScale / Mathf.Max(0.001f, parent.x), ringScale * 0.6f / Mathf.Max(0.001f, parent.y), 1f);
                 team.sortingOrder = 1;
                 team.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);

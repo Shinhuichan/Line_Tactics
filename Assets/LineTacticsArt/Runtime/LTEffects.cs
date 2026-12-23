@@ -218,7 +218,7 @@ namespace LineTacticsArt
             var renderer = Rent();
             renderer.sprite = sprite;
             renderer.sortingOrder = look.move == Move.Ground ? 1 : 80;
-            if (look.move != Move.Ground) at += Vector3.up * 0.4f;
+            if (look.move != Move.Ground) at += View.Up * 0.4f;
             else at.z = 0.4f; // 유닛보다 뒤
             float life = look.sprite == "spark" ? 0.18f : look.move == Move.Rise ? 0.8f : 0.45f;
             effects.Add(new Effect { renderer = renderer, look = look, at = at, life = life });
@@ -241,7 +241,8 @@ namespace LineTacticsArt
                     : Mathf.Lerp(0.45f, 1f, Mathf.Min(1f, t * 3.5f));
                 float height = e.look.move == Move.Ground ? 0.55f : 1f; // 바닥의 고리는 납작하게
                 var transform_ = e.renderer.transform;
-                transform_.position = e.at + (e.look.move == Move.Rise ? Vector3.up * (1.1f * t) : Vector3.zero);
+                transform_.position = e.at + (e.look.move == Move.Rise ? View.Up * (1.1f * t) : Vector3.zero);
+                transform_.rotation = View.Rotation;
                 transform_.localScale = new Vector3(e.look.size * grow, e.look.size * grow * height, 1f);
                 var color = e.look.color;
                 color.a *= Mathf.Clamp01((1f - t) * 2.5f);
@@ -274,7 +275,7 @@ namespace LineTacticsArt
                 if (!statuses.TryGetValue(unit, out var status)) statuses[unit] = status = new Status();
                 status.seen = true;
                 if (status.skin == null) status.skin = unit.GetComponent<UnitSkin>();
-                Draw(status, status.skin != null ? status.skin.Head : unit.transform.position + Vector3.up * 1.2f);
+                Draw(status, status.skin != null ? status.skin.Head : unit.transform.position + View.Up * 1.2f);
             }
 
             gone.Clear();
@@ -313,17 +314,17 @@ namespace LineTacticsArt
                 if (active[i].sprite == "stun")
                 {
                     float a = Time.time * 5f + star++ * Mathf.PI * 2f / Mathf.Max(1, stars);
-                    at = head + new Vector3(Mathf.Cos(a) * 0.55f, Mathf.Sin(a) * 0.2f, 0f);
+                    at = head + View.Right * (Mathf.Cos(a) * 0.55f) + View.Up * (Mathf.Sin(a) * 0.2f);
                     size = 0.42f;
                 }
                 else
                 {
-                    at = head + new Vector3((row - (inRow - 1) * 0.5f) * 0.6f,
-                        (stars > 0 ? 0.55f : 0.15f) + Mathf.Sin(Time.time * 3f + row) * 0.08f, 0f);
+                    at = head + View.Right * ((row - (inRow - 1) * 0.5f) * 0.6f)
+                        + View.Up * ((stars > 0 ? 0.55f : 0.15f) + Mathf.Sin(Time.time * 3f + row) * 0.08f);
                     size = 0.6f;
                     row++;
                 }
-                renderer.transform.position = at;
+                renderer.transform.SetPositionAndRotation(at, View.Rotation);
                 renderer.transform.localScale = new Vector3(size, size, 1f);
             }
         }
