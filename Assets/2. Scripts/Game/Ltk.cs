@@ -113,12 +113,12 @@ public static class Ltk
         var text = Area(parent, x, y, width, height, "LtkText").gameObject.AddComponent<TextMeshProUGUI>();
         if (Font != null) text.font = Font;
         // 창의 글씨 크기는 제목, 본문, 작은 글씨 세 가지로 맞춘다.
-        size = size >= 30f ? 34f : size >= 19f ? 21f : 17f;
+        size = size >= 30f ? 36f : size >= 19f ? 24f : 20f;
         text.text = value;
         text.fontSize = size;
         text.enableAutoSizing = true;
         text.fontSizeMax = size;
-        text.fontSizeMin = 11f;
+        text.fontSizeMin = 15f;
         text.color = color;
         text.alignment = align;
         text.overflowMode = TextOverflowModes.Ellipsis;

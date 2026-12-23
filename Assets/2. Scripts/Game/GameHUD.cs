@@ -328,6 +328,8 @@ public class GameHUD : MonoBehaviour
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
         if (!GameManager.I.isGameStarted) { DrawDifficulty(width); return; }
 
+        if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
+
         DrawSituation(width);
         DrawSpeedBar(width);
         DrawAlerts();

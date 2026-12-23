@@ -109,7 +109,7 @@ public class StrategyDirector : MonoBehaviour
         attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
-        if (airTimer >= 20f && Level == Difficulty.Level.Hard)
+        if (airTimer >= (Level == Difficulty.Level.Hard ? 10f : 20f) && Level != Difficulty.Level.Easy)
         {
             airTimer = 0f;
             AnswerAir();
@@ -185,7 +185,7 @@ public class StrategyDirector : MonoBehaviour
         split[team] = Level == Difficulty.Level.Hard && army >= 20;
         if (Level == Difficulty.Level.Normal) attackLane[team] = 1 - attackLane[team];
         // 말려 죽이기는 상대 병력이 적은 갈래로 돌아간다.
-        if (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy)
+        if (Level == Difficulty.Level.Hard || (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy))
         {
             int left = 0, right = 0;
             foreach (var u in UnitController.activeUnits)
@@ -195,7 +195,7 @@ public class StrategyDirector : MonoBehaviour
                 if (side == LaneMap.LEFT) left++; else if (side == LaneMap.RIGHT) right++;
             }
             attackLane[team] = left <= right ? LaneMap.LEFT : LaneMap.RIGHT;
-            split[team] = false;
+            if (plan.finisher == "말려 죽이기") split[team] = false;
         }
         foreach (var u in UnitController.activeUnits)
             if (u != null && u.CompareTag(MyTag)) u.botLane = -1;
@@ -267,7 +267,7 @@ public class StrategyDirector : MonoBehaviour
     private void AnswerAir()
     {
         CountOpponent(out _, out _, out int flying);
-        if (flying < 2 || brain.Queued > 4) return;
+        if (flying < (Level == Difficulty.Level.Hard ? 1 : 2) || brain.Queued > 4) return;
         var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant : UnitType.Archer;
         brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
     }

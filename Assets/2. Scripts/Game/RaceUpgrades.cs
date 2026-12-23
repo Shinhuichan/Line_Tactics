@@ -4,6 +4,19 @@ using UnityEngine;
 // 기본 강화 3단계(세 종족)와 엔젤릭의 업그레이드. 설계 문서 7장, 8장의 값.
 public static class RaceUpgrades
 {
+    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째 능력" };
+    private static readonly HashSet<string> second = new HashSet<string>();
+
+    // 업그레이드 창과 백과사전의 탭: 0 기본·종족, 1 유닛 능력, 2 두 번째 능력
+    public static int Tab(UpgradeData d)
+    {
+        if (second.Contains(d.id)) return 2;
+        if (d.isCommonUpgrade) return 0;
+        if (d.id != null && d.id.StartsWith("lt.") && !unitAbility.Contains(d.id)) return 0;
+        return 1;
+    }
+    private static readonly HashSet<string> unitAbility = new HashSet<string>(); // 엔젤릭의 첫 번째 능력
+
     public static void Install(UpgradeManager m)
     {
         Add(m, "HUMAN_ATK_1", "단조 무기 1", "모든 유닛의 공격력 +8%", UnitRace.Humanic, 75, 25, null, null, false);
@@ -90,6 +103,11 @@ public static class RaceUpgrades
     private static void Add(UpgradeManager m, string key, string title, string about, UnitRace race, int iron, int oil,
                             string before, string unit, bool needsOutpost)
     {
+        if (unit != null)
+        {
+            if (race != UnitRace.Angelic || before != null || key == "LIGHT_FOUNDATION" || key == "LAST_BARRIER") second.Add("lt." + key);
+            else unitAbility.Add("lt." + key);
+        }
         if (Find(m, key) != null) return;
         var d = ScriptableObject.CreateInstance<UpgradeData>();
         d.name = "Upgrade_" + key;

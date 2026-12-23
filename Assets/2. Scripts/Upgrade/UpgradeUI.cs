@@ -53,18 +53,8 @@ public class UpgradeUI : SingletonBehaviour<UpgradeUI>
         if (uiPanel != null) uiPanel.SetActive(false);
     }
 
-    private Vector2? contentSize;
-
-    // 업그레이드가 18개를 넘으면 목록 전체를 줄여 한 화면에 담는다.
-    private void Fit(int count)
-    {
-        var rect = contentParent as RectTransform;
-        if (rect == null) return;
-        if (contentSize == null) contentSize = rect.sizeDelta;
-        float scale = count > 18 ? (count > 32 ? 0.58f : 0.72f) : 1f;
-        rect.localScale = new Vector3(scale, scale, 1f);
-        rect.sizeDelta = contentSize.Value + new Vector2(1250f, 785f) * (1f / scale - 1f);
-    }
+    public static System.Func<UpgradeData, bool> Filter; // Game/UpgradeTabs.cs가 탭별로 거른다
+    public void Rebuild() => GenerateSlots();
 
     void GenerateSlots()
     {
@@ -90,7 +80,7 @@ public class UpgradeUI : SingletonBehaviour<UpgradeUI>
             // 🧬 필터링: 공용이거나 OR 내 종족과 일치하는 것만
             bool isCompatible = data.isCommonUpgrade || (data.raceRequirement == myRace);
 
-            if (isCompatible)
+            if (isCompatible && (Filter == null || Filter(data)))
             {
                 if (upgradeSlotPrefab != null)
                 {
@@ -104,6 +94,5 @@ public class UpgradeUI : SingletonBehaviour<UpgradeUI>
                 }
             }
         }
-        Fit(createdSlots.Count);
     }
 }

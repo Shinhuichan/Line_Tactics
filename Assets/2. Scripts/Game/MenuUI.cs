@@ -11,11 +11,11 @@ public class MenuUI : MonoBehaviour
 
     private static MenuUI instance;
     private Canvas canvas;
-    private RectTransform shade, window, body;
+    private RectTransform shade, window, body, cornerBar;
     private Page page;
     private float timeBefore = 1f;
     private int tab;               // 0 휴머닉, 1 데모닉, 2 엔젤릭, 3 업그레이드
-    private int upgradeRace;
+    private int upgradeRace, upgradeTab;
     private UnitData chosen;
     private const float W = 1400f, H = 860f;
 
@@ -50,7 +50,7 @@ public class MenuUI : MonoBehaviour
         for (int i = 0; i < 30 && UILayout.TmpFont == null; i++) yield return null;
         canvas = Ltk.Canvas(transform, "LtkMenu", 1000);
         var root = canvas.transform;
-        var corner = Ltk.Area(root, 0f, 0f, 0f, 0f);
+        var corner = cornerBar = Ltk.Area(root, 0f, 0f, 0f, 0f);
         corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(1f, 1f);
         corner.anchoredPosition = new Vector2(-10f, -56f);
         corner.sizeDelta = new Vector2(306f, 40f);
@@ -62,6 +62,7 @@ public class MenuUI : MonoBehaviour
 
     private void Update()
     {
+        if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen);
         if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
     }
 
@@ -258,21 +259,25 @@ public class MenuUI : MonoBehaviour
             Ltk.Button(body, i * 162f, 58f, 154f, 40f, heads[i], upgradeRace == i ? (i == 0 ? Ltk.Blue : i == 1 ? Ltk.Red : Ltk.Orange) : Ltk.Card,
                        upgradeRace == i ? Ltk.Cream : Ltk.Ink, () => { upgradeRace = race; Draw(); });
         }
+        for (int i = 0; i < 3; i++)
+        {
+            int index = i;
+            Ltk.Button(body, 530f + i * 200f, 58f, 192f, 40f, RaceUpgrades.TabNames[i], upgradeTab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { upgradeTab = index; Draw(); });
+        }
         var list = new List<UpgradeData>();
         foreach (var u in UpgradeManager.I.allUpgrades)
-            if (u != null && (u.isCommonUpgrade || u.raceRequirement == (UnitRace)upgradeRace)) list.Add(u);
+            if (u != null && (u.isCommonUpgrade || u.raceRequirement == (UnitRace)upgradeRace) && RaceUpgrades.Tab(u) == upgradeTab)
+                list.Add(u);
 
-        const int columns = 4;
-        int rows = Mathf.Max(1, (list.Count + columns - 1) / columns);
-        float h = Mathf.Min(96f, 644f / rows);
-        for (int i = 0; i < list.Count; i++)
+        for (int i = 0; i < list.Count && i < 16; i++)
         {
             var u = list[i];
-            var card = Ltk.Box(body, (i % columns) * 343f, 106f + (i / columns) * h, 338f, h - 3f, Ltk.Card).transform;
-            Icon(card, 6f, 4f, 34f, u.icon);
-            Ltk.Text(card, 46f, 2f, 170f, 22f, u.upgradeName, 19f, Ltk.Ink);
-            Ltk.Text(card, 218f, 2f, 114f, 22f, $"{u.ironCost}/{u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 16f, Ltk.Purple, TextAlignmentOptions.Right);
-            var text = Ltk.Text(card, 46f, 24f, 286f, h - 29f, (u.description ?? "").Replace("\\n", "\n"), 16f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            var card = Ltk.Box(body, (i % 4) * 343f, 110f + (i / 4) * 160f, 338f, 154f, Ltk.Card).transform;
+            Icon(card, 10f, 10f, 48f, u.icon);
+            Ltk.Text(card, 66f, 8f, 262f, 30f, u.upgradeName, 24f, Ltk.Ink);
+            Ltk.Text(card, 66f, 38f, 262f, 24f, $"철 {u.ironCost} 기름 {u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 18f, Ltk.Purple);
+            var text = Ltk.Text(card, 12f, 68f, 314f, 80f, (u.description ?? "").Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
             text.textWrappingMode = TextWrappingModes.Normal;
         }
     }

@@ -532,7 +532,7 @@ public class UILayout : MonoBehaviour
             if (font != null && text.font != font) text.font = font;
             bool inButton = text.GetComponentInParent<Button>(true) != null;
             float size = FONT_NORMAL;
-            if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = FONT_SMALL;
+            if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = name == "Txt_Name" ? 26f : name == "Txt_Cost" ? 23f : 22f;
             else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL;
             else if (name.Contains("Title") || name == "Txt_Timer" || name == "Iron" || name == "Oil" ||
                      name == "Txt_Iron" || name == "Txt_Oil") size = FONT_LARGE;

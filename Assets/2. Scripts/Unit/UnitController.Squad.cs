@@ -50,12 +50,48 @@ public partial class UnitController
         var slot = SquadOrder();
         if (slot == null) return false;
 
-        if (slot.order == ArmySquads.Order.Attack) { MoveToEnemy(); return true; }
+        if (slot.order == ArmySquads.Order.Attack)
+        {
+            var target = NearestForSquad();
+            if (target == null || !MarchInFormation(target.transform.position, slot.order)) MoveToEnemy();
+            return true;
+        }
 
-        if (slot.order == ArmySquads.Order.Move) { Guard(slot.target); return true; }
+        // 거점에 거의 다 오면 진형을 풀고 각자 자리를 잡는다.
+        bool far = Vector3.Distance(transform.position, slot.target.transform.position) > 8f;
+        if (slot.order == ArmySquads.Order.Move)
+        {
+            if (!far || !MarchInFormation(slot.target.transform.position, slot.order)) Guard(slot.target);
+            return true;
+        }
 
-        MoveToRallyPoint(slot.target.transform);
+        if (!far || !MarchInFormation(slot.target.transform.position, slot.order)) MoveToRallyPoint(slot.target.transform);
         return true;
+    }
+
+    // 분대 전체가 같은 목표를 향하도록, 분대의 중심에서 가장 가까운 적을 고른다.
+    private GameObject NearestForSquad()
+    {
+        Vector3 sum = Vector3.zero;
+        int n = 0;
+        foreach (var u in activeUnits)
+            if (u.squadSlot == squadSlot && ArmySquads.IsArmy(u)) { sum += u.transform.position; n++; }
+        Vector3 center = n > 0 ? sum / n : transform.position;
+        GameObject best = null;
+        float bestDistance = float.MaxValue;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || u.isStealthed || !CanHit(u)) continue;
+            float d = (u.transform.position - center).sqrMagnitude;
+            if (d < bestDistance) { bestDistance = d; best = u.gameObject; }
+        }
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.CompareTag(targetBaseTag)) continue;
+            float d = (b.transform.position - center).sqrMagnitude;
+            if (d < bestDistance) { bestDistance = d; best = b.gameObject; }
+        }
+        return best;
     }
 
     // 거점에서 대기하며 가까이 온 적만 상대한다.
