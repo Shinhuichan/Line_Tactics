@@ -147,7 +147,7 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"⚠ {threatened.baseName} 이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
+                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
                 baseAlertCooldown = 15f;
             }
         }
@@ -203,6 +203,8 @@ public class GameHUD : MonoBehaviour
     private void CloseWindows()
     {
         helpOpen = false;
+        var squads = FindFirstObjectByType<SquadPanel>();
+        if (squads != null) squads.CancelPick();
         var upgrade = FindFirstObjectByType<UpgradeUI>();
         if (upgrade != null) upgrade.CloseUI();
     }
@@ -325,11 +327,13 @@ public class GameHUD : MonoBehaviour
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 280, 640, 390),
+        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 480),
             "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 농성\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +
+            "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
+            "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
             "F1 봇 상태 보기   F2 이 도움말\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +

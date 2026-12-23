@@ -45,7 +45,7 @@ public enum UnitType
     Slave = 113
 }
 
-public class UnitController : MonoBehaviour
+public partial class UnitController : MonoBehaviour
 {
     // 📋 [신규] 맵에 존재하는 모든 유닛을 관리하는 정적 리스트 (최적화용)
     public static List<UnitController> activeUnits = new List<UnitController>();
@@ -308,6 +308,7 @@ public class UnitController : MonoBehaviour
         isManualMove = false;
         isAttackMoving = false;
         assignedSquad = null;
+        squadSlot = -1;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;
 
@@ -651,6 +652,7 @@ public class UnitController : MonoBehaviour
         // 공격 가능 여부 체크
         bool canAttack = true;
         if (isSiegeMode && !isRangedUnit && !IsStaticUnit) canAttack = false;
+        if (IsRetreating()) canAttack = false;
 
         GameObject validTarget = null;
         
@@ -1603,6 +1605,9 @@ public class UnitController : MonoBehaviour
                 return;
             }
         }
+
+        // 분대 명령이 있으면 전체 명령보다 먼저 따른다.
+        if (DriveSquad()) return;
 
         // 2. [추가] 공격(Attack) 상태일 때 전역 추적 로직 추가
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.

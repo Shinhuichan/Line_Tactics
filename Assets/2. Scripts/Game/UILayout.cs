@@ -117,6 +117,7 @@ public class UILayout : MonoBehaviour
         LayoutUnitInfo();
         LayoutResource();
         BuildQueueBar();
+        BuildSquadPanel();
         OpenCamera();
         RefreshDynamic();
     }
@@ -182,11 +183,11 @@ public class UILayout : MonoBehaviour
 
         if (ui.TryGetValue("DashBoardUI", out dashboard))
         {
-            Place(dashboard, MARGIN, 7f, DASHBOARD_WIDTH, DASHBOARD_MIN_HEIGHT, true);
+            Place(dashboard, MARGIN, SIDE_Y, DASHBOARD_WIDTH, DASHBOARD_MIN_HEIGHT, true); // 아래 자리는 분대 창이 쓴다
             ui.TryGetValue("SimpleUI_IG", out workerRows);
         }
         // Command_Btn은 일꾼 현황 위에 뜨게 한다.
-        if (ui.TryGetValue("Command_Btn", out var command)) Place(command, MARGIN, BAR_HEIGHT + 80f, 200f, 200f, true);
+        if (ui.TryGetValue("Command_Btn", out var command)) Place(command, MARGIN + DASHBOARD_WIDTH + 10f, SIDE_Y, 200f, 200f, true);
     }
 
     private SpawnSlot MakeSlot(UnitSpawnButton unit, RectTransform button)
@@ -351,6 +352,16 @@ public class UILayout : MonoBehaviour
         Place(holder, 200f, SIDE_Y, 400f, 160f);
         Place(info, 0f, 0f, 400f, 160f);
         info.localScale = Vector3.one;
+
+        // "이름 :" 꼬리표가 좁아 두 줄로 터졌다. 꼬리표는 없애고 이름 칸을 넓힌다.
+        var nameRow = info.Find("Area_Data/Area_Name");
+        if (nameRow != null)
+        {
+            var caption = nameRow.Find("Title");
+            if (caption != null) caption.gameObject.SetActive(false);
+            var nameText = nameRow.Find("Txt_Name") as RectTransform;
+            if (nameText != null) nameText.sizeDelta = new Vector2(220f, 28f);
+        }
     }
 
     private void LayoutResource()
@@ -429,6 +440,44 @@ public class UILayout : MonoBehaviour
         population.fontSize = FONT_NORMAL;
     }
 
+    private void BuildSquadPanel()
+    {
+        if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null || FindFirstObjectByType<SquadPanel>() != null) return;
+        var root = (RectTransform)new GameObject("SquadPanel", typeof(RectTransform)).transform;
+        root.SetParent(bar.parent, false);
+        root.SetSiblingIndex(bar.GetSiblingIndex() + 1);
+        Place(root, MARGIN, 7f, SquadPanel.WIDTH, SquadPanel.HEIGHT, true);
+        Track(root);
+        root.gameObject.AddComponent<SquadPanel>().Build(font);
+    }
+
+    // 거점 위에 "아래 움막"처럼 이름표를 붙여 일꾼 창의 줄과 맞춰 볼 수 있게 한다.
+    private void TagBases()
+    {
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null) continue;
+            var existing = b.transform.Find("NameTag");
+            var tag = existing != null ? existing.GetComponent<TextMeshPro>() : null;
+            if (tag == null)
+            {
+                tag = new GameObject("NameTag").AddComponent<TextMeshPro>();
+                tag.transform.SetParent(b.transform, false);
+                var scale = b.transform.lossyScale;
+                tag.transform.localScale = new Vector3(1f / Mathf.Max(0.01f, scale.x), 1f / Mathf.Max(0.01f, scale.y), 1f);
+                tag.transform.position = b.transform.position + Vector3.down * (b.isOutpost ? 2.2f : 3.6f);
+                if (font != null) tag.font = font;
+                tag.fontSize = 12f;
+                tag.transform.rotation = Quaternion.identity;
+                tag.alignment = TextAlignmentOptions.Center;
+                tag.textWrappingMode = TextWrappingModes.NoWrap;
+                tag.GetComponent<MeshRenderer>().sortingOrder = 100;
+            }
+            tag.text = BaseNames.Of(b);
+            tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
+        }
+    }
+
     private void RefreshQueue()
     {
         if (SpawnManager.I == null) return;
@@ -465,7 +514,7 @@ public class UILayout : MonoBehaviour
             string name = text.name;
             // 떠오르는 숫자와 안내 문구는 저마다 크기를 정해 쓰므로 그대로 둔다.
             if (name.Contains("Floating") || (text.transform.parent != null && text.transform.parent.name.Contains("Floating"))) continue;
-            if (name == "CostLabel" || name == "CountLabel" || name == "TimeLabel" || name == "QueueText" || name == "PopulationText") continue;
+            if (name == "SquadText" || name == "NameTag" || name == "CostLabel" || name == "CountLabel" || name == "TimeLabel" || name == "QueueText" || name == "PopulationText") continue;
 
             if (font != null && text.font != font) text.font = font;
             bool inButton = text.GetComponentInParent<Button>(true) != null;
@@ -478,11 +527,16 @@ public class UILayout : MonoBehaviour
             text.enableAutoSizing = true;
             text.fontSizeMin = 11f;
             text.fontSizeMax = size;
-            if (inButton)
-            {
-                text.margin = new Vector4(3f, 2f, 3f, 2f);
-                if (!text.text.Contains("\n")) text.textWrappingMode = TextWrappingModes.NoWrap;
-            }
+            if (text.text.EndsWith("\n")) text.text = text.text.TrimEnd();
+            if (inButton) text.margin = new Vector4(3f, 2f, 3f, 2f);
+
+            // 설명문처럼 긴 글만 줄을 바꾸고, 한 줄짜리는 줄바꿈 없이 칸에 맞게 줄인다.
+            // 어느 쪽이든 가장 작은 크기로도 안 들어가면 …으로 잘라 칸 밖으로 나가지 않게 한다.
+            if (text.GetComponentInParent<ScrollRect>(true) != null) continue;
+            bool longText = name.Contains("Description") || name.Contains("Introduce") || name.Contains("Stat") ||
+                            name.Contains("Tooltip") || text.text.Contains("\n");
+            if (!longText) text.textWrappingMode = TextWrappingModes.NoWrap;
+            text.overflowMode = TextOverflowModes.Ellipsis;
         }
     }
 
@@ -523,6 +577,7 @@ public class UILayout : MonoBehaviour
         }
 
         StyleTexts();
+        TagBases();
 
         if (started && !lookedAtHome && scroller != null)
         {

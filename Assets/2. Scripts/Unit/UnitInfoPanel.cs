@@ -20,10 +20,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     public TextMeshProUGUI costText; 
 
     [Header("디자인 설정 (Hex Color)")]
-    private string colorLabel = "#A0A0A0"; 
+    private string colorLabel = "#6b5d4f"; 
     private string colorValue = "#000000ff"; 
-    private string colorIron  = "#C0C0C0"; 
-    private string colorOil   = "#ff0000ff"; 
+    private string colorIron  = "#4a4a55"; 
+    private string colorOil   = "#8a3ab9"; 
 
     private Coroutine fadeCoroutine;
 
@@ -109,30 +109,30 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 1. 상태 표시 (건설중 / 완료)
         if (!baseCtrl.isConstructed)
         {
-            sb.AppendLine($"<color=orange>Constructing...</color>");
-            sb.AppendLine($"Progress: <color=white>{(baseCtrl.currentProgress * 100):F0}%</color>");
+            sb.AppendLine($"<color=#c25a00>건설 중</color>");
+            sb.AppendLine($"진행: <color=#24222c>{(baseCtrl.currentProgress * 100):F0}%</color>");
         }
         else
         {
             // 2. 체력 표시
-            sb.Append(FormatStat("HP", baseCtrl.currentHP, $" / {baseCtrl.maxHP}"));
+            sb.Append(FormatStat("체력", Mathf.RoundToInt(baseCtrl.currentHP), $" / {Mathf.RoundToInt(baseCtrl.maxHP)}"));
             sb.AppendLine();
 
             // 3. 작업 상태 or 주둔 병력
             if (baseCtrl.garrisonedUnits.Count > 0)
             {
-                 sb.AppendLine($"<color=#FFA500>Garrison: {baseCtrl.garrisonedUnits.Count} units</color>");
+                 sb.AppendLine($"<color=#c25a00>주둔: {baseCtrl.garrisonedUnits.Count}명</color>");
             }
             else
             {
-                sb.AppendLine($"State: {baseCtrl.currentTask}");
+                sb.AppendLine($"작업: {(baseCtrl.currentTask == BaseTask.Iron ? "철재" : baseCtrl.currentTask == BaseTask.Oil ? "기름" : "대기")}");
             }
         }
         
         // 4. 할당된 일꾼 수
-        sb.AppendLine($"Workers: <color=white>{baseCtrl.assignedWorkers.Count}</color>");
+        sb.AppendLine($"일꾼: <color=#24222c>{baseCtrl.assignedWorkers.Count}</color>");
 
-        ShowGenericInfo(baseCtrl.baseName, baseCtrl.icon, sb.ToString(), "");
+        ShowGenericInfo(BaseNames.Of(baseCtrl), baseCtrl.icon, sb.ToString(), "");
     }
 
 

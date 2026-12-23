@@ -24,7 +24,17 @@ public class WorkerSlotUI : MonoBehaviour
     public void Setup(BaseController baseCtrl)
     {
         targetBase = baseCtrl;
-        baseNameText.text = baseCtrl.isOutpost ? "Outpost" : "Main Base";
+        baseNameText.text = BaseNames.Of(baseCtrl);
+        // 이름을 누르면 그 거점을 비춘다.
+        baseNameText.raycastTarget = true;
+        var jump = baseNameText.GetComponent<Button>();
+        if (jump == null) jump = baseNameText.gameObject.AddComponent<Button>();
+        jump.onClick.RemoveAllListeners();
+        jump.onClick.AddListener(() =>
+        {
+            var view = FindFirstObjectByType<VerticalScrollCamera>();
+            if (view != null && targetBase != null) view.JumpTo(targetBase.transform.position.y);
+        });
         
         // 🛠️ [디버그] 버튼 연결 시 로그 출력
         // Debug.Log($"[UI] 슬롯 생성됨: {baseCtrl.name}");
