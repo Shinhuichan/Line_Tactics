@@ -780,6 +780,8 @@ public partial class UnitController : MonoBehaviour
                     }
 
                     float distSqr = (target.transform.position - transform.position).sqrMagnitude;
+                    // 노포병은 사거리 안의 비행 유닛부터 쏜다.
+                    if (unitType == UnitType.Ballista && targetUnit != null && targetUnit.isFlyingUnit) distSqr *= 0.05f;
                     if (distSqr < closestDistSqr)
                     {
                         closestDistSqr = distSqr;

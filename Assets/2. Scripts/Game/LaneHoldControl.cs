@@ -51,10 +51,13 @@ public class LaneHoldControl : MonoBehaviour
     private void Update()
     {
         if (GameManager.I == null || GameManager.I.IsGameOver || GameSettings.MenuOpen) return;
-        if (Input.GetKeyDown(KeyCode.Q)) Press(LaneHold.Front(LaneMap.LEFT));
-        if (Input.GetKeyDown(KeyCode.E)) Press(LaneHold.Front(LaneMap.RIGHT));
-        if (Input.GetMouseButtonDown(0)) Click(false);
-        if (Input.GetMouseButtonDown(1)) Click(true);
+        if (!Spectator.Locked)
+        {
+            if (Input.GetKeyDown(KeyCode.Q)) Press(LaneHold.Front(LaneMap.LEFT));
+            if (Input.GetKeyDown(KeyCode.E)) Press(LaneHold.Front(LaneMap.RIGHT));
+            if (Input.GetMouseButtonDown(0)) Click(false);
+            if (Input.GetMouseButtonDown(1)) Click(true);
+        }
 
         timer += Time.unscaledDeltaTime;
         if (timer < 0.25f) return;

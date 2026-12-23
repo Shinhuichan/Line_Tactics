@@ -387,7 +387,8 @@ public class StrategyDirector : MonoBehaviour
     {
         CountOpponent(out _, out _, out int flying);
         if (flying < (Level == Difficulty.Level.Hard ? 1 : 2) || brain.Queued > 4) return;
-        var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant : UnitType.Archer;
+        var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant
+                 : flying >= 3 && Random.value < 0.35f ? UnitType.Ballista : UnitType.Archer; // 비행이 많으면 노포병도 섞는다
         brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
     }
 }

@@ -98,12 +98,15 @@ public class GameHUD : MonoBehaviour
         _ = TimeManager.I; // 배속(Tab, 1~3)과 일시정지(Space)를 켠다.
         playTime += Time.deltaTime;
 
-        if (Input.GetKeyDown(KeyCode.F)) OrderHold();
-        if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
-        if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
-        if (Input.GetKeyDown(KeyCode.G)) OrderLane();
-        if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
-        if (Input.GetKeyDown(KeyCode.Backspace)) CancelLastOrder();
+        if (!Spectator.Locked) // 관전 중에는 명령 단축키를 받지 않는다
+        {
+            if (Input.GetKeyDown(KeyCode.F)) OrderHold();
+            if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
+            if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
+            if (Input.GetKeyDown(KeyCode.G)) OrderLane();
+            if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
+            if (Input.GetKeyDown(KeyCode.Backspace)) CancelLastOrder();
+        }
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
         slowTimer += Time.unscaledDeltaTime;
@@ -403,6 +406,7 @@ public class GameHUD : MonoBehaviour
         var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
         var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
+        if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline, title);
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
 

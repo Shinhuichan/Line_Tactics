@@ -20,6 +20,14 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         UpdateUI();
     }
 
+    // 직접 플레이 중에 다른 창으로 넘어가면 멈춘다. 돌아와서 Space로 계속한다.
+    void OnApplicationFocus(bool focused)
+    {
+        if (focused || Arena.Enabled || Time.timeScale == 0f) return;
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        TogglePause();
+    }
+
     void Update()
     {
         // 시작 전과 결과 화면에서는 단축키로 시간이 움직이면 안 된다.
@@ -32,6 +40,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         if (Input.GetKeyDown(KeyCode.Alpha1)) SetSpeed(0);
         if (Input.GetKeyDown(KeyCode.Alpha2)) SetSpeed(1);
         if (Input.GetKeyDown(KeyCode.Alpha3)) SetSpeed(2);
+        if (Input.GetKeyDown(KeyCode.Alpha4) && Spectator.Locked) SetSpeed(3); // 관전은 10배속까지
     }
 
     public void TogglePause()

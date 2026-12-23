@@ -10,9 +10,11 @@ using UnityEngine.SceneManagement;
 public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
+    // 봇 대 봇 경기 중에는 어느 편에도 명령할 수 없다. 정보 창으로 보기만 한다.
+    public static bool Locked => Arena.Enabled && GameManager.I != null && GameManager.I.isGameStarted;
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
-    private enum View { Free, Whole, Follow }
+    private enum View { Free, Whole, Follow, MyMain, EnemyMain } // 뒤의 둘: 한 편의 본대 따라보기
 
     private Camera view;
     private VerticalScrollCamera scroller;
@@ -105,6 +107,10 @@ public class Spectator : MonoBehaviour
             size = 16f;
         }
 
+        // C, V: 내 편, 적 편의 가장 큰 분대를 따라본다
+        if (Input.GetKeyDown(KeyCode.C)) { mode = View.MyMain; size = Mathf.Min(size, 16f); }
+        if (Input.GetKeyDown(KeyCode.V)) { mode = View.EnemyMain; size = Mathf.Min(size, 16f); }
+
         float wheel = Input.mouseScrollDelta.y;
         if (Mathf.Abs(wheel) > 0.01f)
         {
@@ -126,6 +132,7 @@ public class Spectator : MonoBehaviour
         Vector3 goal = focus;
         if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
         else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
+        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, out var force)) goal = focus = force;
         focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
         focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
 
@@ -133,6 +140,22 @@ public class Spectator : MonoBehaviour
         view.orthographicSize = Mathf.Lerp(view.orthographicSize, goalSize, ease);
         var at = view.transform.position;
         view.transform.position = Vector3.Lerp(at, new Vector3(goal.x, goal.y, at.z), ease);
+    }
+
+    private static bool MainForce(int team, out Vector3 where)
+    {
+        where = Vector3.zero;
+        int best = -1, most = 0;
+        for (int i = 0; i < BotSquads.COUNT; i++)
+            if (BotSquads.Get(team, i).size > most) { most = BotSquads.Get(team, i).size; best = i; }
+        if (best < 0) return false;
+        string tag = team == 1 ? "Enemy" : "Player";
+        int n = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.botSquad == best && u.CompareTag(tag)) { where += u.transform.position; n++; }
+        if (n == 0) return false;
+        where /= n;
+        return true;
     }
 
     // 서로 가장 많이 얽혀 있는 곳
@@ -169,7 +192,7 @@ public class Spectator : MonoBehaviour
             body[team].fontSizeMin = 15f;
             body[team].fontSizeMax = 20f;
         }
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "Z·X 본진   F5 전체   F6 싸움 따라가기   F7 정보창   F8 시야 바꾸기   휠 확대   WASD·오른쪽 끌기 이동",
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "관전(보기 전용)   Z·X 본진   C·V 본대   F5 전체   F6 싸움   F7 정보창   F8 시야   휠·WASD",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
@@ -207,8 +230,13 @@ public class Spectator : MonoBehaviour
         var workers = units.Where(u => UnitKinds.IsWorker(u.unitType)).ToList();
         int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
         int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count);
+        var total = MatchStats.Sides[team];
+        var strategy = team == 0 ? FindFirstObjectByType<PlayerBot>()?.Strategy : FindFirstObjectByType<EnemyBot>()?.Strategy;
+        int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;
         text.AppendLine($"철 {iron}   기름 {oil}");
-        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}");
+        text.AppendLine($"누적 {total.iron} / {total.oil}");
+        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
+        text.AppendLine($"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}");
         if (hidden > 0) text.AppendLine($"숨은 병력 {hidden}");
         text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
 
@@ -227,7 +255,7 @@ public class Spectator : MonoBehaviour
             text.AppendLine($"{Name(g.Key)} {g.Count()}");
 
         var orders = SpawnManager.I.Orders(tag);
-        if (orders.Count > 0) text.AppendLine($"\n<b>생산</b>  {string.Join(", ", orders.Take(4).Select(o => Name(o.data.type)))}");
+        if (orders.Count > 0) text.AppendLine($"\n<b>생산</b>  {string.Join(", ", orders.Take(4).Select(o => Name(o.data.type)))} ({Mathf.CeilToInt(orders[0].remaining)}초)");
 
         var done = UpgradeManager.I.allUpgrades.Where(u => u != null && UpgradeManager.I.IsUnlocked(u, tag)).ToList();
         text.AppendLine($"\n<b>연구 {done.Count}</b>  {string.Join(", ", done.Skip(Mathf.Max(0, done.Count - 4)).Select(u => u.upgradeName))}");

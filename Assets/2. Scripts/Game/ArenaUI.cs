@@ -28,6 +28,7 @@ public class ArenaUI : MonoBehaviour
     {
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
         stats = gameObject.AddComponent<StatsUI>();
+        LoadChoices();
         lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 864f);
         score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
@@ -47,6 +48,32 @@ public class ArenaUI : MonoBehaviour
         score.gameObject.SetActive(watching && !GameSettings.WindowOpen);
         if (inLobby) { if (shown.Length == 0) DrawLobby(); return; }
         if (watching && timer <= 0f) { timer = 0.5f; DrawScore(); }
+    }
+
+    private static bool loaded;
+
+    // 로비에서 고른 봇 대 봇 설정은 게임을 껐다 켜도 남는다.
+    private static void LoadChoices()
+    {
+        if (loaded) return;
+        loaded = true;
+        Arena.Enabled = PlayerPrefs.GetInt("lt.arena", 0) == 1;
+        Arena.EnemyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.race", -1), -1, 2);
+        Arena.Plan[0] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan0", -1), -1, 9);
+        Arena.Plan[1] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan1", -1), -1, 9);
+        Arena.Games = Mathf.Max(1, PlayerPrefs.GetInt("lt.arena.games", 1));
+        Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
+    }
+
+    private static void SaveChoices()
+    {
+        PlayerPrefs.SetInt("lt.arena", Arena.Enabled ? 1 : 0);
+        PlayerPrefs.SetInt("lt.arena.race", Arena.EnemyRace);
+        PlayerPrefs.SetInt("lt.arena.plan0", Arena.Plan[0]);
+        PlayerPrefs.SetInt("lt.arena.plan1", Arena.Plan[1]);
+        PlayerPrefs.SetInt("lt.arena.games", Arena.Games);
+        PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
+        PlayerPrefs.Save();
     }
 
     private RectTransform records;
@@ -110,6 +137,7 @@ public class ArenaUI : MonoBehaviour
 
     private void DrawLobby()
     {
+        SaveChoices(); // 고를 때마다 다시 그리므로 여기서 저장한다
         shown = "lobby";
         Ltk.Clear(lobby);
         var panel = Ltk.Box(lobby, 0f, 0f, 556f, Arena.Enabled ? 862f : 78f, Ltk.Paper).transform;

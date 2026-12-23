@@ -29,7 +29,7 @@ public class MatchLog : MonoBehaviour
         if (game == null || !game.isGameStarted) return;
         var bot = FindFirstObjectByType<PlayerBot>();
 
-        if (Input.GetKeyDown(KeyCode.F9) && bot != null)
+        if (Input.GetKeyDown(KeyCode.F9) && bot != null && !Spectator.Locked)
         {
             bot.autoPlay = !bot.autoPlay;
             if (UIManager.I != null) UIManager.I.ShowToast(bot.autoPlay ? "봇 대 봇: 켬" : "봇 대 봇: 끔");
