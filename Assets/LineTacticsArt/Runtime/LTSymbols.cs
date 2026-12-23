@@ -51,6 +51,7 @@ namespace LineTacticsArt
             if (Time.unscaledTime < next) return;
             next = Time.unscaledTime + 0.5f;
             Buildings();
+            Upgrades();
             foreach (var rect in FindObjectsByType<RectTransform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 Decorate(rect);
         }
@@ -66,6 +67,21 @@ namespace LineTacticsArt
                 if (!portraits.TryGetValue(name, out var portrait))
                     portraits[name] = portrait = Resources.Load<Sprite>("LTArt/Icons/" + name);
                 if (portrait != null) building.icon = portrait;
+            }
+        }
+
+        // 코드로 만든 업그레이드(id 가 lt. 로 시작)는 데이터 파일이 없어서 실행 중에 아이콘을 넣는다.
+        void Upgrades()
+        {
+            var manager = UpgradeManager.I;
+            if (manager == null || manager.allUpgrades == null) return;
+            foreach (var data in manager.allUpgrades)
+            {
+                if (data == null || data.id == null || !data.id.StartsWith("lt.")) continue;
+                string name = "Upgrade_" + data.specialAbilityKey;
+                if (!portraits.TryGetValue(name, out var icon))
+                    portraits[name] = icon = Resources.Load<Sprite>("LTArt/Icons/" + name);
+                if (icon != null) data.icon = icon;
             }
         }
 
