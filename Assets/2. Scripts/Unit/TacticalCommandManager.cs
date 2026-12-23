@@ -125,7 +125,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             {
                 case TacticalState.Defend: stateStr = "<color=green>이동/대기</color>"; break;
                 case TacticalState.Siege: stateStr = "<color=orange>농성 중</color>"; break;
-                case TacticalState.Attack: stateStr = "<color=red>공격(Bot)</color>"; break;
+                case TacticalState.Attack: stateStr = "<color=red>총공격</color>"; break;
             }
 
             statusText.text = $"목표: {locName}\n상태: {stateStr}";

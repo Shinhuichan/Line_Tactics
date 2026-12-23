@@ -8,5 +8,6 @@
 - 끄기: `Runtime/LTArtBootstrap.cs`의 `Art.Enabled`를 `false`로 바꾸거나 이 폴더를 지웁니다.
 - 크기 조절: 같은 파일의 `Art.WorldPerModelUnit` (전체), `Runtime/LTArtTable.cs` (유닛별).
 - 아이콘: 메뉴 `LineTactics Art > 새 아이콘 적용`을 누르면 UnitData/UpgradeData의 아이콘이 바뀝니다. 누르기 전에는 바뀌지 않습니다.
+- UI: 화면의 판, 버튼, 제목 띠, GameHUD 를 실행 중에 카툰 모양으로 바꿉니다. 끄려면 `Runtime/LTUITheme.cs` 의 `LTUITheme.Enabled` 를 `false` 로 둡니다.
 - 팀 구분: 발밑 고리 색으로 표시합니다. 유닛 색은 종족 색입니다.
 - `.meta` 파일은 Unity에서 처음 열 때 생깁니다. 생긴 뒤 함께 커밋해 주세요.
