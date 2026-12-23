@@ -25,15 +25,9 @@ public class GameHUD : MonoBehaviour
     private float baseAlertCooldown = 0f;
     private bool enemyWasAttacking = false;
 
-    // IMGUI는 Layout과 그 뒤 이벤트의 컨트롤 개수가 같아야 하므로, 화면 구성은 Layout 때 한 번만 정한다.
-    private ProductionMode shownMode;
-    private bool shownMixEmpty;
-    private bool shownHasBot;
-
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Create()
     {
-        MatchSettings.Load();
         var go = new GameObject("GameHUD");
         DontDestroyOnLoad(go);
         go.AddComponent<GameHUD>();
@@ -154,12 +148,7 @@ public class GameHUD : MonoBehaviour
     // ───────── 명령 ─────────
     private void TakeCommand()
     {
-        if (MatchSettings.autoTactics)
-        {
-            MatchSettings.autoTactics = false;
-            MatchSettings.Save();
-            AddAlert("직접 지휘로 바꿨습니다");
-        }
+        if (bot != null) bot.autoPlay = false; // 시험용 자동 플레이 중에 명령하면 직접 지휘로 바꾼다.
     }
 
     private void OrderAttack()
@@ -203,46 +192,13 @@ public class GameHUD : MonoBehaviour
         GUI.skin.label.fontSize = 17;
         GUI.skin.box.fontSize = 18;
         float width = Screen.width / scale;
-        if (Event.current.type == EventType.Layout)
-        {
-            shownMode = MatchSettings.production;
-            shownMixEmpty = System.Array.TrueForAll(MatchSettings.mixWeights, w => w == 0);
-            shownHasBot = bot != null;
-        }
-
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) { DrawSetup(width); return; }
+        if (!GameManager.I.isGameStarted) return;
 
         DrawSituation(width);
         DrawCommandPanel(width);
         DrawAlerts();
         if (helpOpen) DrawHelp(width);
-    }
-
-    private void DrawSetup(float width)
-    {
-        GUILayout.BeginArea(new Rect(width - PANEL_WIDTH - 10, 10, PANEL_WIDTH, 330), GUI.skin.box);
-        GUILayout.Label("경기 설정");
-        DrawSettings();
-        GUILayout.Label("종족 버튼을 누르면 시작합니다.");
-        GUILayout.EndArea();
-    }
-
-    private void DrawSettings()
-    {
-        GUI.changed = false;
-        GUILayout.Label("난이도 (적 수입)");
-        MatchSettings.difficulty = (Difficulty)GUILayout.Toolbar((int)MatchSettings.difficulty, new[] { "쉬움", "보통", "어려움" });
-        GUILayout.Label("유닛 생산");
-        var mode = (ProductionMode)GUILayout.Toolbar((int)MatchSettings.production, new[] { "전략 자동", "내 비율", "직접" });
-        if (mode != MatchSettings.production)
-        {
-            MatchSettings.production = mode;
-            if (bot != null && bot.production != null) bot.production.ClearQueue();
-        }
-        MatchSettings.autoTactics = GUILayout.Toggle(MatchSettings.autoTactics, " 전술 자동 (공격과 후퇴)");
-        MatchSettings.autoWorkers = GUILayout.Toggle(MatchSettings.autoWorkers, " 일꾼 자동 관리");
-        if (GUI.changed) MatchSettings.Save();
     }
 
     private void DrawCommandPanel(float width)
@@ -254,7 +210,7 @@ public class GameHUD : MonoBehaviour
             return;
         }
 
-        GUILayout.BeginArea(new Rect(x, 120, PANEL_WIDTH, 740));
+        GUILayout.BeginArea(new Rect(x, 120, PANEL_WIDTH, 220));
         GUILayout.BeginVertical(GUI.skin.box);
 
         if (GUILayout.Button("총공격 (F)", GUILayout.Height(38))) OrderAttack();
@@ -271,47 +227,9 @@ public class GameHUD : MonoBehaviour
         if (GUILayout.Button("x4")) TimeManager.I.SetSpeed(2);
         GUILayout.EndHorizontal();
 
-        DrawSettings();
-        if (shownMode == ProductionMode.Strategy && shownHasBot) DrawStrategies();
-        if (shownMode == ProductionMode.CustomMix) DrawMix();
-
         if (GUILayout.Button("도움말 (F2)")) helpOpen = !helpOpen;
         GUILayout.EndVertical();
         GUILayout.EndArea();
-    }
-
-    private void DrawStrategies()
-    {
-        GUILayout.Label("전략");
-        if (GUILayout.Toggle(MatchSettings.strategyIndex < 0, " 자동 전환") && MatchSettings.strategyIndex >= 0) bot.ChooseStrategy(-1);
-        var pool = bot.CurrentPool;
-        for (int i = 0; i < pool.Count; i++)
-        {
-            string mark = bot.Strategy == pool[i] ? "▶ " : "";
-            if (GUILayout.Button(mark + pool[i].name)) bot.ChooseStrategy(i);
-        }
-    }
-
-    private void DrawMix()
-    {
-        if (SpawnManager.I == null) return;
-        GUI.changed = false;
-        GUILayout.Label("병종 비율 (0 = 안 뽑음)");
-        if (shownMixEmpty)
-            GUILayout.Label("+ 를 눌러야 생산을 시작합니다.");
-        var list = GameManager.I.playerRace == UnitRace.Demonic ? SpawnManager.I.demonicUnits : SpawnManager.I.humanicUnits;
-        foreach (var data in list)
-        {
-            if (data == null || data.type == UnitType.Worker || data.type == UnitType.Slave) continue;
-            int i = (int)data.type;
-            GUILayout.BeginHorizontal();
-            GUILayout.Label(data.unitName, GUILayout.Width(170));
-            if (GUILayout.Button("-", GUILayout.Width(30))) MatchSettings.mixWeights[i] = Mathf.Max(0, MatchSettings.mixWeights[i] - 1);
-            GUILayout.Label(MatchSettings.mixWeights[i].ToString(), GUILayout.Width(24));
-            if (GUILayout.Button("+", GUILayout.Width(30))) MatchSettings.mixWeights[i] = Mathf.Min(5, MatchSettings.mixWeights[i] + 1);
-            GUILayout.EndHorizontal();
-        }
-        if (GUI.changed) MatchSettings.Save();
     }
 
     private void DrawSituation(float width)
@@ -357,8 +275,7 @@ public class GameHUD : MonoBehaviour
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "H 지휘 패널   F1 봇 상태 보기   F2 이 도움말\n\n" +
-            "명령 키를 누르면 직접 지휘로 바뀝니다.\n" +
-            "패널의 '전술 자동'을 켜면 다시 맡길 수 있습니다.\n" +
+            "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
     }
 
@@ -374,7 +291,6 @@ public class GameHUD : MonoBehaviour
         GUILayout.Label($"처치한 적  {killed}");
         GUILayout.Label($"잃은 유닛  {lost}");
         GUILayout.Space(10);
-        DrawSettings();
         if (GUILayout.Button("다시 시작 (R)", GUILayout.Height(40))) GameManager.I.RestartGame();
         GUILayout.EndArea();
     }

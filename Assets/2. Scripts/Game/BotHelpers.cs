@@ -8,40 +8,6 @@ public static class BotHelpers
         u.unitType != UnitType.Worker && u.unitType != UnitType.Slave &&
         u.unitType != UnitType.BaseArcher && u.unitType != UnitType.BaseCorpse;
 
-    // 적 조합에 맞춰 생산 가중치를 조정한 복사본을 돌려준다.
-    public static List<BuildStep> ApplyCounterWeights(List<BuildStep> source, string myTag)
-    {
-        int enemies = 0, flying = 0, ranged = 0;
-        foreach (var u in UnitController.activeUnits)
-        {
-            if (u == null || u.isDead || u.CompareTag(myTag) || !IsCombat(u)) continue;
-            enemies++;
-            if (u.isFlyingUnit) flying++;
-            else if (u.isRangedUnit) ranged++;
-        }
-
-        var result = new List<BuildStep>(source);
-        if (enemies == 0 || SpawnManager.I == null) return result;
-        bool manyRanged = enemies >= 6 && ranged * 2 > enemies;
-
-        for (int i = 0; i < result.Count; i++)
-        {
-            BuildStep step = result[i];
-            if (step.stepType != BuildStepType.Unit) continue;
-            UnitData data = SpawnManager.I.GetUnitDataByType(step.unitType);
-            if (data == null) continue;
-
-            float weight = step.weight <= 0 ? 1f : step.weight;
-            // 근접 유닛은 공중을 때릴 수 없으므로 공중 유닛이 보이면 원거리를 늘린다.
-            if (flying > 0 && data.isRangedUnit) weight *= 1f + 0.4f * Mathf.Min(flying, 5);
-            // 적 원거리가 많으면 빠르게 파고드는 근접 유닛을 늘린다.
-            if (manyRanged && !data.isRangedUnit && data.moveSpeed >= 3f) weight *= 1.5f;
-            step.weight = weight;
-            result[i] = step;
-        }
-        return result;
-    }
-
     // 적이 근처에 온 아군 기지 중 가장 위험한 곳. 없으면 null.
     public static BaseController FindThreatenedBase(string myTag, float radius = 12f)
     {

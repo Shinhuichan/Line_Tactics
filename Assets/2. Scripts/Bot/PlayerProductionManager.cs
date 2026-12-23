@@ -86,97 +86,8 @@ public class PlayerProductionManager : MonoBehaviour
 
     public void OnUpdate()
     {
-        if (MatchSettings.production == ProductionMode.Strategy) ProcessProductionQueue();
-        else if (MatchSettings.production == ProductionMode.CustomMix) ProcessCustomMix();
-        if (MatchSettings.autoWorkers) ProcessEconomyBalancing();
-    }
-
-    // 내 비율 모드에는 전략의 확장 순서가 없으므로, 2분 30초마다 확장 하나를 목표로 한다.
-    // true면 이번 차례에는 확장을 지었거나 확장 비용을 모으는 중이라 유닛을 뽑지 않는다.
-    private bool HandleAutoExpansion()
-    {
-        if (ConstructionManager.I == null || brain.Strategy == null || !ConstructionManager.I.HasFreeSpot()) return false;
-
-        int bases = 0;
-        foreach (var b in BaseController.activeBases)
-            if (b != null && b.CompareTag(brain.myTeamTag)) bases++;
-        if (bases >= Mathf.Min(3, 1 + (int)(brain.gameTime / 150f))) return false;
-
-        // 병력이 너무 적거나 습격받는 중이면 병력이 먼저다.
-        if (CountMyArmy() < 8 || BotHelpers.FindThreatenedBase(brain.myTeamTag) != null) return false;
-
-        UnitData outpost = ConstructionManager.I.GetOutpostData(GameManager.I.playerRace);
-        if (outpost == null) return false;
-        customWanted = UnitType.None;
-        if (ResourceManager.I.CheckCost(outpost.ironCost, outpost.oilCost) &&
-            ConstructionManager.I.TryBuildPlayerOutpost(brain.Strategy.expansionPolicy))
-            spawnTimer = 0f;
-        return true;
-    }
-
-    private const int MIX_PRIORITY_WORKERS = 8;
-
-    private int CountMyWorkers()
-    {
-        int count = 0;
-        foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) &&
-                (u.unitType == UnitType.Worker || u.unitType == UnitType.Slave)) count++;
-        return count;
-    }
-
-    private int CountMyArmy()
-    {
-        int count = 0;
-        foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) &&
-                u.unitType != UnitType.Worker && u.unitType != UnitType.Slave &&
-                u.unitType != UnitType.BaseArcher && u.unitType != UnitType.BaseCorpse) count++;
-        return count;
-    }
-
-    private UnitType customWanted = UnitType.None; // 일꾼을 기름/철 중 어디에 보낼지 판단하는 데 쓴다.
-
-    // 플레이어가 정한 비율대로 생산한다. 가장 모자란 병종이 살 수 있을 때까지 기다린다.
-    private void ProcessCustomMix()
-    {
-        spawnTimer += Time.deltaTime;
-        if (spawnTimer < SPAWN_INTERVAL || SpawnManager.I == null) return;
-
-        if (MatchSettings.autoWorkers && HandleAutoExpansion()) return;
-
-        if (MatchSettings.autoWorkers && NeedMoreWorkers())
-        {
-            if (TryPurchaseUnit(myWorkerId)) { spawnTimer = 0f; return; }
-            // 값싼 유닛만 계속 뽑으면 일꾼 값이 모이지 않으므로, 급하지 않으면 일꾼 값을 먼저 모은다.
-            if (CountMyWorkers() < MIX_PRIORITY_WORKERS && CountMyArmy() >= 6 &&
-                BotHelpers.FindThreatenedBase(brain.myTeamTag) == null)
-            {
-                customWanted = (UnitType)myWorkerId;
-                return;
-            }
-        }
-
-        UnitType best = UnitType.None;
-        float bestRatio = float.MaxValue;
-        for (int i = 0; i < MatchSettings.mixWeights.Length; i++)
-        {
-            int weight = MatchSettings.mixWeights[i];
-            if (weight <= 0) continue;
-            UnitType type = (UnitType)i;
-            UnitData data = SpawnManager.I.GetUnitDataByType(type);
-            if (data == null || data.race != GameManager.I.playerRace) continue;
-            if (BotHelpers.IsNeverAffordable(type, brain.myTeamTag)) continue;
-
-            int count = 0;
-            foreach (var u in UnitController.activeUnits)
-                if (u != null && !u.isDead && u.unitType == type && u.CompareTag(brain.myTeamTag)) count++;
-            float ratio = (count + 1f) / weight;
-            if (ratio < bestRatio) { bestRatio = ratio; best = type; }
-        }
-
-        customWanted = best;
-        if (best != UnitType.None && TryPurchaseUnit((int)best)) spawnTimer = 0f;
+        ProcessProductionQueue();
+        ProcessEconomyBalancing();
     }
 
     void IdentifyMyWorkerType()
@@ -356,13 +267,12 @@ public class PlayerProductionManager : MonoBehaviour
 
     public ResourceType? GetMissingResourceForNextItem()
     {
-        BuildStep next;
-        if (MatchSettings.production == ProductionMode.CustomMix && customWanted != UnitType.None)
-            next = new BuildStep { stepType = BuildStepType.Unit, unitType = customWanted };
-        else if (buildQueue.Count > 0) next = buildQueue.Peek();
-        else return null;
+        if (buildQueue.Count == 0) return null;
+
+        BuildStep next = buildQueue.Peek();
         int ironCost = 0;
         int oilCost = 0;
+
         CalculateStepCost(next, out ironCost, out oilCost);
 
         if (ResourceManager.I != null)

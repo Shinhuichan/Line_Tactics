@@ -18,6 +18,8 @@ public class PlayerBot : MonoBehaviour
     public string myTeamTag = "Player";
 
     [Header("🛠️ Developer & Tester Options")]
+    [Tooltip("켜면 플레이어 쪽도 봇이 생산과 지휘를 합니다. 시험용입니다.")]
+    public bool autoPlay = false;
     public bool useDebugOverrides = false;
     public UnitRace debugRaceOverride = UnitRace.Humanic; 
     public BotStrategyData forceSpecificStrategy;
@@ -63,7 +65,7 @@ public class PlayerBot : MonoBehaviour
         tactics.Initialize(this);
         scout.Initialize(this);
 
-        FillProductionQueue();
+        if (autoPlay) FillProductionQueue();
     }
 
     void InitializeStrategy()
@@ -87,11 +89,7 @@ public class PlayerBot : MonoBehaviour
         }
         else
         {
-            if (targetPool != null && MatchSettings.strategyIndex >= 0 && MatchSettings.strategyIndex < targetPool.Count)
-            {
-                activeStrategy = targetPool[MatchSettings.strategyIndex];
-            }
-            else if (targetPool != null && targetPool.Count > 0)
+            if (targetPool != null && targetPool.Count > 0)
             {
                 int rnd = Random.Range(0, targetPool.Count);
                 activeStrategy = targetPool[rnd];
@@ -103,17 +101,6 @@ public class PlayerBot : MonoBehaviour
             }
         }
         InitializeRuntimeBuildList();
-    }
-
-    public List<BotStrategyData> CurrentPool =>
-        GameManager.I != null && GameManager.I.playerRace == UnitRace.Demonic ? demonicStrategyPool : humanicStrategyPool;
-
-    // HUD에서 전략을 고른다. -1이면 지금 전략을 유지하되 자동 전환을 다시 허용한다.
-    public void ChooseStrategy(int index)
-    {
-        MatchSettings.strategyIndex = index;
-        if (isInitialized && index >= 0 && index < CurrentPool.Count)
-            SwitchStrategy(CurrentPool[index], "Player Choice");
     }
 
     void InitializeRuntimeBuildList()
@@ -136,24 +123,23 @@ public class PlayerBot : MonoBehaviour
         gameTime += Time.deltaTime;
 
         scout.OnUpdate();
-        if (MatchSettings.autoTactics) tactics.OnUpdate();
-        else tactics.OnManualUpdate();
+        // 플레이어는 직접 조작한다. 봇 대 봇 시험 때만 autoPlay를 켠다.
+        if (!autoPlay)
+        {
+            tactics.OnManualUpdate();
+            ManageIdleWorkers(); // 자원이 바닥난 일꾼을 가까운 기지로 옮기는 편의만 남긴다.
+            return;
+        }
+
+        tactics.OnUpdate();
         production.OnUpdate();
 
-        // 전략의 웨이브는 특정 병종을 요구하므로, 내 비율/직접 생산에서는 전력 비교로 공격 시점을 정한다.
-        if (MatchSettings.autoTactics)
-        {
-            if (MatchSettings.production == ProductionMode.Strategy) CheckAttackWaves();
-            else tactics.CheckPowerAttack();
-        }
-        if (MatchSettings.production == ProductionMode.Strategy)
-        {
-            FillProductionQueue();
-            if (MatchSettings.strategyIndex < 0) MonitorStrategyStatus();
-        }
+        CheckAttackWaves();
+        FillProductionQueue();
+        MonitorStrategyStatus();
 
         // 👷 [신규] 일꾼 자동 관리 (Bot 명령)
-        if (MatchSettings.autoWorkers) ManageIdleWorkers();
+        ManageIdleWorkers();
     }
 
     // 👷 [신규] 일꾼 스마트 관리 로직 (EnemyBot과 동일)
@@ -345,7 +331,7 @@ public class PlayerBot : MonoBehaviour
                     return; 
                 }
 
-                List<BuildStep> candidates = BotHelpers.ApplyCounterWeights(runtimeMidGameBuildList, myTeamTag);
+                List<BuildStep> candidates = new List<BuildStep>(runtimeMidGameBuildList);
                 float expansionWeight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost);
                 candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
 

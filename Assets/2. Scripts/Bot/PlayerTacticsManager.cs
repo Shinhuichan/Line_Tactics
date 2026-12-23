@@ -113,35 +113,6 @@ public class PlayerTacticsManager : MonoBehaviour
     }
 
     private float manualOrderTimer = 0f;
-    private float powerAttackCooldown = 0f;
-    private const int MIN_ATTACK_ARMY = 18;
-    private const int FULL_ATTACK_ARMY = 35;
-
-    // 병력이 충분하고 적보다 앞서면(또는 아주 많이 모이면) 총공격을 보낸다.
-    public void CheckPowerAttack()
-    {
-        powerAttackCooldown -= Time.deltaTime;
-        if (powerAttackCooldown > 0f || TacticalCommandManager.I == null ||
-            TacticalCommandManager.I.currentState != TacticalState.Defend) return;
-        powerAttackCooldown = 1f;
-
-        int army = 0, enemyArmy = 0;
-        float enemyPower = 0f;
-        foreach (var u in UnitController.activeUnits)
-        {
-            if (u.isDead || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave ||
-                u.unitType == UnitType.BaseArcher || u.unitType == UnitType.BaseCorpse) continue;
-            if (u.CompareTag(brain.myTeamTag)) army++;
-            else { enemyArmy++; enemyPower += GetUnitPower(u); }
-        }
-        if (army < MIN_ATTACK_ARMY) return;
-        if (army < FULL_ATTACK_ARMY && enemyArmy > 0 && CalculateMyCombatPower() < enemyPower * 1.3f) return;
-
-        AttackWave wave = new AttackWave();
-        wave.retreatThreshold = 0.35f;
-        if (TryTriggerWave(wave)) powerAttackCooldown = 45f;
-    }
-
     // 직접 지휘 중에는 총공격 상태일 때만 새로 나온 병력에게도 공격 명령을 이어 준다.
     public void OnManualUpdate()
     {
@@ -183,7 +154,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
     public void ForceUpdateFrontline()
     {
-        if (!MatchSettings.autoTactics) return;
+        if (!brain.autoPlay) return;
         UpdateFrontline();
         Debug.Log("⚔️ [PlayerTactics] Frontline Synced via Construction Event.");
     }
