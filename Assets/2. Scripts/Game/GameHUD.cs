@@ -128,6 +128,17 @@ public class GameHUD : MonoBehaviour
             float power = u.currentHP * 0.1f + u.attackDamage;
             if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
         }
+        // 거점 안에 있는 병력도 센다.
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null) continue;
+            foreach (var u in b.garrisonedUnits)
+            {
+                if (u == null || u.isDead || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
+                float power = u.currentHP * 0.1f + u.attackDamage;
+                if (b.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
+            }
+        }
 
         myOutposts = enemyOutposts = 0;
         myBaseHp = enemyBaseHp = 0f;

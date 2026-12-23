@@ -33,11 +33,20 @@ public static class ArmySquads
                u.unitType != UnitType.Worker && u.unitType != UnitType.Slave;
     }
 
+    // 전장에 있는 병력과 거점 안에 들어가 있는 병력. 버티는 중에도 분대 인원은 그대로다.
+    public static IEnumerable<UnitController> All()
+    {
+        foreach (var u in UnitController.activeUnits) yield return u;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag("Player"))
+                foreach (var u in b.garrisonedUnits) yield return u;
+    }
+
     // 분대(-1이면 대기 병력)에 있는 종류별 인원
     public static void CountByType(int index, SortedDictionary<UnitType, int> result)
     {
         result.Clear();
-        foreach (var u in UnitController.activeUnits)
+        foreach (var u in All())
         {
             if (!IsArmy(u) || u.squadSlot != index) continue;
             result.TryGetValue(u.unitType, out int n);
@@ -49,7 +58,7 @@ public static class ArmySquads
     public static int Assign(int index, UnitType type)
     {
         int moved = 0;
-        foreach (var u in UnitController.activeUnits)
+        foreach (var u in All())
             if (IsArmy(u) && u.squadSlot < 0 && u.unitType == type) { u.squadSlot = index; moved++; }
         return moved;
     }
@@ -57,7 +66,7 @@ public static class ArmySquads
     // 분대에서 한 명을 대기 병력으로 뺀다.
     public static void RemoveOne(int index, UnitType type)
     {
-        foreach (var u in UnitController.activeUnits)
+        foreach (var u in All())
             if (IsArmy(u) && u.squadSlot == index && u.unitType == type) { u.squadSlot = -1; return; }
     }
 

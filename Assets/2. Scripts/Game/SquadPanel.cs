@@ -226,8 +226,9 @@ public class SquadPanel : MonoBehaviour
             card.size = total;
 
             float hp = 0f, max = 0f;
-            foreach (var u in UnitController.activeUnits)
-                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; }
+            int held = 0;
+            foreach (var u in ArmySquads.All())
+                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holdLane >= 0) held++; }
             card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
             // 끌거나 고른 것이 있으면 놓을 수 있는 칸을 밝힌다.
             card.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);
@@ -238,6 +239,7 @@ public class SquadPanel : MonoBehaviour
                           : slot.order == ArmySquads.Order.Move && slot.target != null ? BaseNames.Of(slot.target) + "(으)로"
                           : slot.order == ArmySquads.Order.Retreat && slot.target != null ? "후퇴: " + BaseNames.Of(slot.target)
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
+            if (held > 0) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             if (awaiting == i) status = "거점을 누르세요";
             card.status.text = status;
             card.status.color = awaiting == i || slot.order == ArmySquads.Order.Attack ? Alert : Ink;
