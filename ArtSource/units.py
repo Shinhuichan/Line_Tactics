@@ -31,7 +31,7 @@ class Unit:
         if anim=='idle': P['off']=V(0,0,.018*S(w)-.03)
         elif anim=='walk':
             for k,ph,x in(('fL',0,-1),('fR',pi,1)):
-                q=w+ph; P[k]=V(x*s.hw,s.step*C(q),max(0,.2*S(q)))
+                q=w+ph; P[k]=V(x*s.hw,s.step*C(q),max(0,-.2*S(q)))
             P['off']=V(0,0,-.05+.05*abs(S(w))); P['lean']=s.lean0+.14; P['twist']=.22*C(w); P['roll']=.05*C(w)
         elif anim=='death':
             P['fall']=float(kf(u,(0,0),(.15,-.12),(.55,1.42),(.66,1.34),(.75,pi/2-.08))); P['lean']=float(kf(u,(0,s.lean0),(.2,-.3),(.6,.05)))

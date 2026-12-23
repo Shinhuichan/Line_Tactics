@@ -19,7 +19,7 @@ namespace LineTacticsArt
             { UnitType.Balloon, new UnitSheet("Balloon", 8.32f, 2.0f, 0.5f, 1.0f) },
             { UnitType.FlagBearer, new UnitSheet("FlagBearer", 5.52f, 1.3f, 0.5f, 1.0f) },
             { UnitType.Spearman, new UnitSheet("Spearman", 5.75f, 1.15f, 0.5f, 1.0f) },
-            { UnitType.Ballista, new UnitSheet("Ballista", 8.1f, 1.05f, 0.5f, 1.0f) },
+            { UnitType.Ballista, new UnitSheet("Ballista", 9.1929f, 1.05f, 0.5f, 1.0f) },
             { UnitType.Skirmisher, new UnitSheet("Skirmisher", 3.6f, 0.85f, 0.35f, 1.0f) },
             { UnitType.Bomber, new UnitSheet("Bomber", 5.76f, 1.1f, 0.35f, 1.0f) },
             { UnitType.Corpse, new UnitSheet("Corpse", 5.52f, 1.0f, 0.35f, 1.0f) },
