@@ -1,0 +1,46 @@
+using System.Collections.Generic;
+
+namespace LineTacticsArt
+{
+    /// <summary>UnitType 과 스프라이트 시트의 대응표. prefabScale 은 프리팹의 원래 크기.</summary>
+    public static class Table
+    {
+        public static readonly Dictionary<UnitType, UnitSheet> Units = new Dictionary<UnitType, UnitSheet>
+        {
+            { UnitType.Swordsman, new UnitSheet("Swordman", 5.25f, 1.15f, 0.5f, 1.0f) },
+            { UnitType.Archer, new UnitSheet("Archer", 4.0f, 1.1f, 0.5f, 1.0f) },
+            { UnitType.Shielder, new UnitSheet("Shielder", 4.2f, 1.1f, 0.5f, 1.0f) },
+            { UnitType.Cavalry, new UnitSheet("Cavalry", 6.9534f, 1.25f, 0.5f, 1.0f) },
+            { UnitType.Worker, new UnitSheet("Worker", 4.0f, 1.1f, 0.5f, 1.0f) },
+            { UnitType.Healer, new UnitSheet("Healer", 4.2f, 1.1f, 0.5f, 1.0f) },
+            { UnitType.Mage, new UnitSheet("Mage", 5.98f, 1.2f, 0.5f, 1.0f) },
+            { UnitType.Assassin, new UnitSheet("Assassin", 4.0f, 1.1f, 0.5f, 1.0f) },
+            { UnitType.BaseArcher, new UnitSheet("BaseArcher", 4.4f, 1.2f, 0.5f, 1.0f) },
+            { UnitType.Balloon, new UnitSheet("Balloon", 8.32f, 2.0f, 0.5f, 1.0f) },
+            { UnitType.FlagBearer, new UnitSheet("FlagBearer", 5.52f, 1.3f, 0.5f, 1.0f) },
+            { UnitType.Spearman, new UnitSheet("Spearman", 5.75f, 1.15f, 0.5f, 1.0f) },
+            { UnitType.Ballista, new UnitSheet("Ballista", 8.1f, 1.05f, 0.5f, 1.0f) },
+            { UnitType.Skirmisher, new UnitSheet("Skirmisher", 3.6f, 0.85f, 0.35f, 1.0f) },
+            { UnitType.Bomber, new UnitSheet("Bomber", 5.76f, 1.1f, 0.35f, 1.0f) },
+            { UnitType.Corpse, new UnitSheet("Corpse", 5.52f, 1.0f, 0.35f, 1.0f) },
+            { UnitType.Gluttony, new UnitSheet("Gluttony", 5.6f, 1.2f, 0.4f, 1.1f) },
+            { UnitType.Harpooner, new UnitSheet("Harpooner", 8.1333f, 1.1f, 0.35f, 1.0f) },
+            { UnitType.Succubus, new UnitSheet("Succubus", 6.0f, 1.55f, 0.35f, 1.0f) },
+            { UnitType.Necromancer, new UnitSheet("Necromancer", 4.8f, 1.15f, 0.35f, 1.0f) },
+            { UnitType.Skeleton, new UnitSheet("Skeleton", 4.2f, 0.8f, 0.2f, 0.85f) },
+            { UnitType.Medusa, new UnitSheet("Medusa", 6.72f, 1.15f, 0.35f, 1.0f) },
+            { UnitType.Trumpeter, new UnitSheet("Trumpeter", 5.0f, 1.1f, 0.35f, 1.0f) },
+            { UnitType.Gargoyle, new UnitSheet("Gargoyle", 6.2f, 1.6f, 0.35f, 1.0f) },
+            { UnitType.Giant, new UnitSheet("Giant", 8.4f, 1.75f, 1.0f, 1.15f) },
+            { UnitType.BaseCorpse, new UnitSheet("BaseCorpse", 5.76f, 1.2f, 0.35f, 1.0f) },
+            { UnitType.Slave, new UnitSheet("Slave", 4.0f, 1.1f, 0.5f, 1.0f) },
+        };
+
+        public static readonly PropSheet CastleHumanic = new PropSheet("Castle_Humanic", 8.4f, 1.35f);
+        public static readonly PropSheet CastleDemonic = new PropSheet("Castle_Demonic", 8.8f, 1.65f);
+        public static readonly PropSheet HutHumanic = new PropSheet("Hut_Humanic", 6.6f, 1.2f);
+        public static readonly PropSheet HutDemonic = new PropSheet("Hut_Demonic", 6.6f, 1.15f);
+        public static readonly PropSheet Iron = new PropSheet("Resource_Iron", 4.8f, 0.8f);
+        public static readonly PropSheet Oil = new PropSheet("Resource_Oil", 5.4f, 1.0f);
+    }
+}

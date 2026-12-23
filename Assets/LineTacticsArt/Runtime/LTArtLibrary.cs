@@ -1,0 +1,70 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace LineTacticsArt
+{
+    public enum Anim { Idle, Walk, Attack, Special, Death }
+
+    /// <summary>Resources/LTArt 의 스프라이트 시트를 불러와 잘라 쓰는 곳.</summary>
+    public static class Library
+    {
+        public const int Directions = 8;           // S, SE, E, NE, N, NW, W, SW
+        public const float Elevation = 38f;        // 굽기에 사용한 카메라 각도
+        public static readonly int[] Frames = { 8, 8, 10, 10, 10 };
+        public static readonly float[] Fps = { 8f, 12f, 16f, 12f, 12f };
+
+        static readonly Dictionary<string, Sprite[]> cache = new Dictionary<string, Sprite[]>();
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void Reset() { cache.Clear(); }
+
+        /// <summary>rows x columns 시트를 잘라 [row * columns + column] 배열로 돌려준다. 없으면 null.</summary>
+        static Sprite[] Sheet(string path, int rows, int columns, float ortho, float centerZ)
+        {
+            if (cache.TryGetValue(path, out Sprite[] sprites)) return sprites;
+
+            Texture2D tex = Resources.Load<Texture2D>(path);
+            if (tex != null)
+            {
+                int w = tex.width / columns;
+                int h = tex.height / rows;
+                // 발밑(바닥 원점)이 pivot 이 되도록 계산
+                Vector2 pivot = new Vector2(0.5f, 0.5f - centerZ * Mathf.Cos(Elevation * Mathf.Deg2Rad) / ortho);
+                float pixelsPerUnit = w / ortho;    // 스프라이트 1 유닛 = 모형 1 유닛
+                sprites = new Sprite[rows * columns];
+                for (int r = 0; r < rows; r++)
+                    for (int c = 0; c < columns; c++)
+                        sprites[r * columns + c] = Sprite.Create(tex, new Rect(c * w, tex.height - (r + 1) * h, w, h),
+                            pivot, pixelsPerUnit, 0, SpriteMeshType.FullRect);
+            }
+            cache[path] = sprites;
+            return sprites;
+        }
+
+        public static Sprite Unit(UnitSheet sheet, Anim anim, int direction, int frame)
+        {
+            int n = Frames[(int)anim];
+            Sprite[] s = Sheet($"LTArt/Units/{sheet.name}_{anim.ToString().ToLowerInvariant()}", Directions, n, sheet.ortho, sheet.centerZ);
+            return s == null ? null : s[direction * n + Mathf.Clamp(frame, 0, n - 1)];
+        }
+
+        public static Sprite Building(PropSheet sheet, int frame)
+        {
+            Sprite[] s = Sheet($"LTArt/Buildings/{sheet.name}_idle", 1, 8, sheet.ortho, sheet.centerZ);
+            return s == null ? null : s[frame % 8];
+        }
+    }
+
+    public struct UnitSheet
+    {
+        public string name; public float ortho, centerZ, prefabScale, worldScale;
+        public UnitSheet(string n, float o, float z, float prefab, float world = 1f)
+        { name = n; ortho = o; centerZ = z; prefabScale = prefab; worldScale = world; }
+    }
+
+    public struct PropSheet
+    {
+        public string name; public float ortho, centerZ;
+        public PropSheet(string n, float o, float z) { name = n; ortho = o; centerZ = z; }
+    }
+}

@@ -1,0 +1,322 @@
+using System.Reflection;
+using UnityEngine;
+
+namespace LineTacticsArt
+{
+    /// <summary>UnitController 의 상태를 읽어 방향별 애니메이션을 재생한다. 게임 상태는 바꾸지 않는다.</summary>
+    public sealed class UnitSkin : MonoBehaviour
+    {
+        static readonly FieldInfo lastAttackField =
+            typeof(UnitController).GetField("lastAttackTime", BindingFlags.Instance | BindingFlags.NonPublic);
+
+        static Sprite ringSprite;
+        static bool quitting;
+
+        UnitController unit;
+        SpriteRenderer original, body, ring;
+        UnitSheet sheet;
+        WorkerAbility worker;
+        ShielderAbility shielder;
+        SpearmanAbility spearman;
+        MageAbility mage;
+        ArcherAbility archer;
+        CavalryAbility cavalry;
+        SwordsmanAbility swordsman;
+
+        Anim current = Anim.Idle;
+        float started, holdUntil, lastAttack, movingUntil, lastScale;
+        bool wasStealthed, wasFury, ready;
+        Vector3 lastPosition;
+        int direction;
+        UnitType builtFor;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            quitting = false;
+            Application.quitting -= OnQuit;
+            Application.quitting += OnQuit;
+        }
+
+        static void OnQuit() { quitting = true; }
+
+        void Build()
+        {
+            unit = GetComponent<UnitController>();
+            if (unit == null || !Table.Units.TryGetValue(unit.unitType, out sheet)) return;
+            builtFor = unit.unitType;
+
+            if (original == null) original = GetComponent<SpriteRenderer>();
+            worker = GetComponent<WorkerAbility>();
+            shielder = GetComponent<ShielderAbility>();
+            spearman = GetComponent<SpearmanAbility>();
+            mage = GetComponent<MageAbility>();
+            archer = GetComponent<ArcherAbility>();
+            cavalry = GetComponent<CavalryAbility>();
+            swordsman = GetComponent<SwordsmanAbility>();
+
+            if (body == null)
+            {
+                body = NewRenderer("LTSkin");
+                ring = NewRenderer("LTTeamRing");
+                ring.sprite = Ring();
+                // 체력바가 그림에 가려지지 않게 한다.
+                var bars = GetComponentInChildren<Canvas>(true);
+                if (bars != null) bars.sortingOrder = 2;
+            }
+            ready = true;
+            ResetState();
+        }
+
+        SpriteRenderer NewRenderer(string objectName)
+        {
+            var child = new GameObject(objectName);
+            child.transform.SetParent(transform, false);
+            return child.AddComponent<SpriteRenderer>();
+        }
+
+        void OnEnable() { if (ready) ResetState(); }
+
+        void ResetState()
+        {
+            current = Anim.Idle;
+            started = Time.time + Random.value;
+            holdUntil = 0f;
+            lastAttack = ReadLastAttack();
+            lastPosition = transform.position;
+            lastScale = transform.localScale.x;
+            wasStealthed = wasFury = false;
+        }
+
+        float ReadLastAttack() => lastAttackField != null && unit != null ? (float)lastAttackField.GetValue(unit) : 0f;
+
+        bool Upgraded(string key) => UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(key, gameObject.tag);
+
+        void Play(Anim anim, float seconds)
+        {
+            current = anim;
+            started = Time.time;
+            holdUntil = Time.time + seconds;
+        }
+
+        float Length(Anim anim) => Library.Frames[(int)anim] / Library.Fps[(int)anim];
+
+        /// <summary>업그레이드를 마치면 공격 대신 특수 동작을 쓰는 유닛들.</summary>
+        Anim AttackAnim()
+        {
+            switch (unit.unitType)
+            {
+                case UnitType.Medusa: return Upgraded("VIPER_VENOM") ? Anim.Special : Anim.Attack;
+                case UnitType.Trumpeter: return Upgraded("SLAUGHTER_HORN") ? Anim.Special : Anim.Attack;
+                case UnitType.Skirmisher: return Upgraded("SKIRMISHER_FRENZY") ? Anim.Special : Anim.Attack;
+                case UnitType.Harpooner: return Upgraded("ENHANCED_HARPOON") ? Anim.Special : Anim.Attack;
+                case UnitType.Ballista: return Upgraded("ELECTRIC_ARROW") ? Anim.Special : Anim.Attack;
+                case UnitType.Bomber: return Upgraded("KAMIKAZE") ? Anim.Special : Anim.Attack;
+                case UnitType.Succubus: return Upgraded("Harvest") || Upgraded("HARVEST") ? Anim.Special : Anim.Attack;
+                default: return Anim.Attack;
+            }
+        }
+
+        void Choose()
+        {
+            float now = Time.time;
+            Vector3 position = transform.position;
+            if ((position - lastPosition).sqrMagnitude > 0.0001f * Time.deltaTime) movingUntil = now + 0.15f;
+            lastPosition = position;
+            bool moving = now < movingUntil;
+
+            // 죽었지만 능력이 연출 중이라 아직 남아 있는 경우 (자폭병, 열기구)
+            if (unit.isDead)
+            {
+                Anim dying = unit.unitType == UnitType.Bomber ? AttackAnim()
+                           : unit.unitType == UnitType.Balloon ? Anim.Special : Anim.Death;
+                if (current != dying) Play(dying, 99f);
+                return;
+            }
+
+            float attackTime = ReadLastAttack();
+            if (attackTime > lastAttack)
+            {
+                lastAttack = attackTime;
+                if (unit.unitType != UnitType.Bomber)
+                    Play(AttackAnim(), Mathf.Clamp(unit.attackCooldown, 0.25f, 0.9f));
+            }
+
+            // 한 번만 보여 주는 특수 동작
+            if (unit.isStealthed && !wasStealthed) Play(Anim.Special, Length(Anim.Special));
+            wasStealthed = unit.isStealthed;
+
+            bool fury = swordsman != null && swordsman.isFuryActive;
+            if (fury && !wasFury) Play(Anim.Special, Length(Anim.Special));
+            wasFury = fury;
+
+            float scale = transform.localScale.x;
+            if (unit.unitType == UnitType.Giant && scale > lastScale + 0.01f && scale < 1.45f && lastScale < 1.45f)
+                Play(Anim.Special, Length(Anim.Special));
+            lastScale = scale;
+
+            // 시전 중에는 계속 특수 동작
+            bool casting = (spearman != null && spearman.isCasting) || (mage != null && mage.isCastingLava)
+                || (archer != null && archer.isCastingFire) || (shielder != null && (shielder.isSwitching || shielder.isStanceOn && !moving))
+                || (cavalry != null && cavalry.isRetreating);
+            if (casting)
+            {
+                if (current != Anim.Special) Play(Anim.Special, 0.1f);
+                holdUntil = Mathf.Max(holdUntil, now + 0.05f);
+            }
+
+            if (now < holdUntil) return;
+
+            Anim next = moving ? Anim.Walk : Anim.Idle;
+            if (!moving && IsBusyWorking()) next = Anim.Attack;
+            if (next != current) { current = next; started = now; }
+        }
+
+        bool IsBusyWorking()
+        {
+            if (worker != null)
+            {
+                string state = worker.currentState.ToString();
+                return state == "Mining" || state.Contains("Build") || state.Contains("Construct") || state.Contains("Repair");
+            }
+            // 기수병과 치유병은 공격 시각이 없으므로, 근처에 대상이 있으면 지원 동작을 반복한다.
+            if (unit.unitType != UnitType.FlagBearer && unit.unitType != UnitType.Healer) return false;
+            var units = UnitController.activeUnits;
+            for (int i = 0; i < units.Count; i++)
+            {
+                UnitController other = units[i];
+                if (other == null || other == unit || !other.CompareTag(gameObject.tag)) continue;
+                if ((other.transform.position - transform.position).sqrMagnitude > 9f) continue;
+                if (unit.unitType == UnitType.FlagBearer || other.currentHP < other.maxHP) return true;
+            }
+            return false;
+        }
+
+        void LateUpdate()
+        {
+            if (!ready || builtFor != unit.unitType) Build();
+            if (!ready) return;
+
+            if (!unit.isPetrified)
+            {
+                Choose();
+                // 화면에서 바라보는 방향: 0 = 아래(S), 반시계 방향으로 45도씩
+                Vector3 forward = transform.up;
+                float degrees = Mathf.Atan2(forward.y, forward.x) * Mathf.Rad2Deg;
+                direction = Mathf.RoundToInt(Mathf.Repeat(degrees + 90f, 360f) / 45f) % Library.Directions;
+            }
+
+            int n = Library.Frames[(int)current];
+            int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current]);
+            if (current == Anim.Idle || current == Anim.Walk) frame %= n;
+            else if (current == Anim.Attack && (worker != null || unit.unitType == UnitType.FlagBearer || unit.unitType == UnitType.Healer)) frame %= n;
+            else if (shielder != null && current == Anim.Special) frame = Mathf.Min(frame, 7);
+            else frame = Mathf.Min(frame, n - 1);
+            if (unit.isPetrified) frame = 0;
+
+            Sprite sprite = Library.Unit(sheet, current, direction, frame);
+            if (original != null) original.enabled = sprite == null;   // 시트가 없으면 원래 모습 유지
+            body.enabled = ring.enabled = sprite != null;
+            if (sprite == null) return;
+            body.sprite = sprite;
+
+            Place();
+
+            Color tint = Color.white;
+            if (unit.isPetrified) tint = new Color(0.55f, 0.55f, 0.6f);
+            else if (unit.isSleeping) tint = new Color(0.65f, 0.65f, 1f);
+            else if (unit.isPoisoned) tint = new Color(0.75f, 1f, 0.7f);
+            if (swordsman != null && swordsman.isFuryActive) tint = new Color(1f, 0.72f, 0.66f);
+            if (unit.isStealthed) tint.a = 0.4f;
+            body.color = tint;
+        }
+
+        /// <summary>부모가 회전해도 그림은 똑바로 서 있게 하고, 크기를 맞춘다.</summary>
+        void Place()
+        {
+            float current_ = transform.localScale.x;
+            // 거인병은 업그레이드 시 코드가 크기를 1, 1.25, 1.5 로 덮어쓴다.
+            float growth = unit.unitType == UnitType.Giant
+                ? (Mathf.Approximately(current_, 1.5f) && !Upgraded("GIANT_GROWTH_2") ? 1f : current_)
+                : current_ / sheet.prefabScale;
+            float world = Art.WorldPerModelUnit * sheet.worldScale * growth;
+
+            Vector3 parent = transform.lossyScale;
+            Vector3 local = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
+            Vector3 feet = transform.position + Vector3.down * (0.4f * world);
+
+            // 같은 정렬 순서 안에서는 깊이(z)로 앞뒤를 정한다. 화면 아래쪽일수록 앞, 공중 유닛은 더 앞.
+            float depth = feet.y * 0.002f - (unit.isFlyingUnit ? 0.3f : 0f);
+            feet.z = transform.position.z + depth;
+
+            Transform b = body.transform;
+            b.SetPositionAndRotation(feet, Quaternion.identity);
+            b.localScale = local;
+            body.sortingOrder = 1;
+
+            Transform r = ring.transform;
+            r.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.5f), Quaternion.identity);
+            r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
+            ring.sortingOrder = 1;
+            ring.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+        }
+
+        void OnDisable()
+        {
+            // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
+            if (!ready || quitting || unit == null || !unit.isDead || !gameObject.scene.isLoaded) return;
+            if (unit.unitType == UnitType.Bomber || body == null) return;
+
+            var corpse = new GameObject("LTCorpse");
+            corpse.transform.position = body.transform.position;
+            corpse.transform.localScale = body.transform.lossyScale;
+            var renderer = corpse.AddComponent<SpriteRenderer>();
+            renderer.sprite = body.sprite;
+            renderer.sortingOrder = body.sortingOrder - 1;
+            corpse.AddComponent<Corpse>().Init(sheet, direction);
+        }
+
+        static Sprite Ring()
+        {
+            if (ringSprite != null) return ringSprite;
+            const int size = 64;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = (x + 0.5f) / size * 2f - 1f;
+                    float dy = (y + 0.5f) / size * 2f - 1f;
+                    float d = Mathf.Sqrt(dx * dx + dy * dy);
+                    tex.SetPixel(x, y, new Color(1f, 1f, 1f, d > 0.74f && d < 0.96f ? 1f : 0f));
+                }
+            tex.Apply();
+            // 지름 1.1 모형 유닛. 타원 모양은 세로 배율로 만든다.
+            ringSprite = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size / 1.1f);
+            return ringSprite;
+        }
+    }
+
+    /// <summary>사망 동작을 한 번 재생하고 서서히 사라진다.</summary>
+    public sealed class Corpse : MonoBehaviour
+    {
+        UnitSheet sheet;
+        int direction;
+        float born;
+        SpriteRenderer body;
+
+        public void Init(UnitSheet s, int d)
+        {
+            sheet = s; direction = d; born = Time.time;
+            body = GetComponent<SpriteRenderer>();
+        }
+
+        void Update()
+        {
+            float age = Time.time - born;
+            Sprite sprite = Library.Unit(sheet, Anim.Death, direction, Mathf.FloorToInt(age * Library.Fps[(int)Anim.Death]));
+            if (sprite != null) body.sprite = sprite;
+            if (age > 2f) body.color = new Color(1f, 1f, 1f, 1f - (age - 2f));
+            if (age > 3f) Destroy(gameObject);
+        }
+    }
+}
