@@ -85,7 +85,7 @@ public class LaneHoldControl : MonoBehaviour
         bool on = ProductionRally.Toggle(b);
         if (on) Signals.Raise(Signals.Kind.Command, b.transform.position);
         if (FloatingTextManager.I != null)
-            FloatingTextManager.I.ShowText(b.transform.position, on ? "대기 병력 집결지" : "집결지 해제 (전체 명령 따름)", Color.white, 32);
+            FloatingTextManager.I.ShowText(b.transform.position, on ? "병력과 일꾼 집결지" : "집결지 해제 (전체 명령 따름)", Color.white, 32);
         Tag();
     }
 

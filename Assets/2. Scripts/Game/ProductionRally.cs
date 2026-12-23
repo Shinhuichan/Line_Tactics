@@ -1,4 +1,4 @@
-﻿// 새로 생산된 병력과 대기 병력이 가서 기다릴 아군 거점. 없으면 아래 전술 창의 전체 명령을 따른다.
+﻿// 새로 생산된 병력과 대기 병력이 가서 기다릴 아군 거점. 새 일꾼도 그곳에 배치된다. 없으면 아래 전술 창의 전체 명령을 따른다.
 public static class ProductionRally
 {
     private static BaseController target;
