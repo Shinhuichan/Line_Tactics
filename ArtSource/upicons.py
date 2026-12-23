@@ -115,4 +115,4 @@ def main():
     sheet=Image.new('RGB',(12*132,((len(made)+11)//12)*132),(232,222,196))
     for i,p in enumerate(made): sheet.paste(Image.open(p).resize((128,128)),((i%12)*132+2,(i//12)*132+2))
     sheet.save('/mnt/project-files/art-samples/ui/upgrades.png'); print(len(rows),len(made))
-main()
+if __name__=="__main__": main()
