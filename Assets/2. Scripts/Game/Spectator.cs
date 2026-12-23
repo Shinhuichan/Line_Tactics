@@ -235,7 +235,8 @@ public class Spectator : MonoBehaviour
         int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;
         text.AppendLine($"철 {iron}   기름 {oil}");
         text.AppendLine($"누적 {total.iron} / {total.oil}");
-        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
+        int rich = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position));
+        text.AppendLine($"거점 {bases}(중앙 {rich})   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
         text.AppendLine($"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}");
         if (hidden > 0) text.AppendLine($"숨은 병력 {hidden}");
         text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");

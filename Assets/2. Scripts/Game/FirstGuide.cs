@@ -5,13 +5,14 @@ public static class FirstGuide
 {
     private const string KEY = "lt.guide";
     public static bool Advanced; // 이번 경기에서 전진 명령을 내렸는가
-    private static readonly bool[] done = new bool[6];
+    private static readonly bool[] done = new bool[7];
     private static readonly string[] steps =
     {
         "일꾼을 1명 더 생산해 보세요 (아래 생산 버튼)",
         "병사를 생산해 보세요",
         "대기 병력 아이콘을 분대 칸에 끌어 놓아 보세요",
         "거점을 하나 확장해 보세요",
+        "자원이 두 배인 중앙 거점을 지어 보세요 (거점은 가까운 순서로 지어집니다)",
         "Q 또는 E를 눌러 맨 앞 거점에서 버티기를 해 보세요",
         "C를 눌러 분대를 전진시켜 보세요",
     };
@@ -37,7 +38,8 @@ public static class FirstGuide
                     if (u != null && u.CompareTag("Player") && u.squadSlot >= 0) return true;
                 return false;
             case 3: return BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag("Player"));
-            case 4: return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
+            case 4: return BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag("Player") && ConstructionManager.IsCenter(b.transform.position));
+            case 5: return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
             default: return Advanced;
         }
     }

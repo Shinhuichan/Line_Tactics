@@ -138,7 +138,7 @@ public class LaneHoldControl : MonoBehaviour
                 if (u != null && UnitKinds.IsWorker(u.unitType)) hidden++;
             inside -= hidden;
             string workers = hidden > 0 ? $" · 일꾼 {hidden}" : "";
-            tag.text = on ? $"버티는 중 · {inside}명{workers}" : left || right ? $"누르면 버티기 ({keys}){workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
+            tag.text = on ? $"버티는 중(무적) · {inside}명{workers}" : left || right ? $"누르면 버티기 ({keys}){workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
             if (ProductionRally.Target == b) tag.text = tag.text.Length > 0 ? "[집결지] " + tag.text : "[집결지]";
             if (Spectator.Active) tag.text = ""; // 관전 중에는 누를 수 없는 안내를 띄우지 않는다.
             tag.color = on ? new Color32(255, 190, 60, 255) : new Color32(235, 235, 235, 200);

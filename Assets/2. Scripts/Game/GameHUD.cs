@@ -117,6 +117,9 @@ public class GameHUD : MonoBehaviour
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
+            // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴
+            for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
+                if (Input.GetKeyDown(KeyCode.Alpha5 + i)) OrderSquad(i, shift);
         }
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
@@ -178,11 +181,19 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
+                AddAlert($"⚠ {(threatened.isOutpost && ConstructionManager.IsCenter(threatened.transform.position) ? "중앙 " : "")}{BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
                 baseAlertCooldown = 15f;
             }
         }
 
+    }
+
+    private void OrderSquad(int index, bool retreat)
+    {
+        TakeCommand();
+        ArmySquads.SetOrder(index, retreat ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);
+        AddAlert($"분대 {index + 1} {(retreat ? "후퇴" : "전진")}");
+        if (!retreat) FirstGuide.Advanced = true;
     }
 
     private void CancelAllOrders()
@@ -223,7 +234,7 @@ public class GameHUD : MonoBehaviour
             if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
             if (!watched.TryGetValue(b, out var w))
                 watched[b] = w = new Watched { name = BaseNames.Of(b), mine = mine, built = b.isConstructed, y = b.transform.position.y, at = b.transform.position };
-            if (mine && !w.built && b.isConstructed) AddAlert($"{w.name} 완공", w.y);
+            if (mine && !w.built && b.isConstructed) AddAlert(ConstructionManager.IsCenter(w.at) ? $"중앙 거점 {w.name} 확보: 이곳 자원은 2배입니다" : $"{w.name} 완공", w.y);
             w.built = b.isConstructed;
         }
     }
@@ -259,7 +270,7 @@ public class GameHUD : MonoBehaviour
         if (!FogView.Active) return;
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.CompareTag("Enemy") && FogOfWar.Knows(0, b) && found.Add(b))
-                AddAlert($"정찰: {BaseNames.Of(b)} 발견 (N으로 이동)", b.transform.position.y);
+                AddAlert($"정찰: {BaseNames.Of(b)} 발견{(ConstructionManager.IsCenter(b.transform.position) ? " (자원 2배 중앙)" : "")} (N으로 이동)", b.transform.position.y);
     }
 
     private void WarnDecay()
@@ -401,8 +412,16 @@ public class GameHUD : MonoBehaviour
         DrawSpeedBar(width);
         guideHeight = !Spectator.Active && !helpOpen ? FirstGuide.Draw(width, 66f) : 0f;
         DrawAlerts();
-        if (Time.timeScale == 0f && !helpOpen) GUI.Box(new Rect((width - 420f) * 0.5f, 440f, 420f, 44f), "일시정지 (Space로 계속)");
+        if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
         if (helpOpen) DrawHelp(width);
+    }
+
+    private void DrawPause(float width)
+    {
+        float left = (width - 420f) * 0.5f;
+        GUI.Box(new Rect(left, 440f, 420f, 44f), "일시정지 (Space로 계속)");
+        if (GUI.Button(new Rect(left, 490f, 206f, 46f), "계속하기")) TimeManager.I.TogglePause();
+        if (GUI.Button(new Rect(left + 214f, 490f, 206f, 46f), "로비로")) { TimeManager.I.TogglePause(); BackToLobby(); }
     }
 
     // 명령 버튼은 아래쪽 전술 창에 있고, 여기에는 시간 조절과 도움말만 둔다.
@@ -472,6 +491,7 @@ public class GameHUD : MonoBehaviour
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
+            "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
@@ -531,6 +551,7 @@ public class GameHUD : MonoBehaviour
         Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
         Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
+        Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");
         Row("잃은 거점", $"{a.outpostsLost}", $"{b.outpostsLost}");
         Row("완료한 연구", $"{Research("Player")}", $"{Research("Enemy")}");
         Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);

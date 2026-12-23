@@ -8,6 +8,7 @@ public class MatchStats : MonoBehaviour
     public class Side
     {
         public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost;
+        public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
         public float damage;
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
@@ -90,11 +91,18 @@ public class MatchStats : MonoBehaviour
         table[name] = count + 1;
     }
 
+    private float lastSample;
+
     private void Update()
     {
         timer -= Time.unscaledDeltaTime;
         if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         timer = 0.5f;
+        float passed = lastSample > 0f && Time.time > lastSample ? Time.time - lastSample : 0f;
+        lastSample = Time.time;
+        foreach (var tag in new[] { "Player", "Enemy" })
+            if (BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)))
+                Of(tag).centerSeconds += passed;
         var army = new int[2];
         foreach (var u in UnitController.activeUnits)
             if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsWorker(u.unitType))

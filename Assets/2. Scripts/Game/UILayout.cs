@@ -489,7 +489,7 @@ public class UILayout : MonoBehaviour
                 tag.textWrappingMode = TextWrappingModes.NoWrap;
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
-            tag.text = BaseNames.Of(b);
+            tag.text = b.isOutpost && ConstructionManager.IsCenter(b.transform.position) ? BaseNames.Of(b) + " · 자원 2배" : BaseNames.Of(b);
             tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
         }
     }
