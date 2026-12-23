@@ -57,10 +57,9 @@ public partial class UnitController
         }
 
         Vector3 goal = squad.target.transform.position;
-        bool far = Vector3.Distance(transform.position, goal) > 8f;
         var march = squad.task == BotSquads.Task.Retreat ? ArmySquads.Order.Retreat :
                     squad.task == BotSquads.Task.Attack ? ArmySquads.Order.Advance : ArmySquads.Order.Hold;
-        if (far && MarchInFormation(goal, march)) return true;
+        if (MarchInFormation(goal, march)) return true;
 
         if (squad.task == BotSquads.Task.Attack)
         {

@@ -9,7 +9,9 @@ public class MatchStats : MonoBehaviour
     {
         public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost;
         public float damage;
-        public readonly Dictionary<string, int> produced = new Dictionary<string, int>();
+        public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
+        public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
+        public readonly Dictionary<string, int> died = new Dictionary<string, int>();
 
         // 가장 많이 뽑은 병과
         public string Favorite()
@@ -66,19 +68,26 @@ public class MatchStats : MonoBehaviour
     {
         if (u == null || u.isDecoy) return;
         var side = Of(u.tag);
+        Count(side.made, u);
         if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
         side.army++;
-        string name = u.LinkedData != null ? u.LinkedData.unitName : u.unitType.ToString();
-        side.produced.TryGetValue(name, out int count);
-        side.produced[name] = count + 1;
+        Count(side.produced, u);
     }
 
     private static void Died(UnitController u)
     {
         if (u == null || u.isDecoy) return;
         var side = Of(u.tag);
+        Count(side.died, u);
         if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else side.lostArmy++;
         Sides[u.CompareTag("Enemy") ? 0 : 1].kills++;
+    }
+
+    private static void Count(Dictionary<string, int> table, UnitController u)
+    {
+        string name = u.LinkedData != null ? u.LinkedData.unitName : u.unitType.ToString();
+        table.TryGetValue(name, out int count);
+        table[name] = count + 1;
     }
 
     private void Update()

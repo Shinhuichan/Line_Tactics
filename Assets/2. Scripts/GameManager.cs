@@ -122,6 +122,8 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (isGameOver) return;
         isGameOver = true;
         PlayerWon = isPlayerWin;
+        int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
+        StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds);
         Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
         Debug.Log(isPlayerWin ? "승리!" : "패배...");

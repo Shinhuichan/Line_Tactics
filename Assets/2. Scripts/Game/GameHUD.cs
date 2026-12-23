@@ -436,7 +436,14 @@ public class GameHUD : MonoBehaviour
         Row("완료한 연구", $"{Research("Player")}", $"{Research("Enemy")}");
         Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);
 
-        if (GUI.Button(new Rect(box.x + 230f, box.yMax - 62f, 300f, 46f), "다시 시작 (R)")) GameManager.I.RestartGame();
+        // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
+        string again = Arena.HasNext ? "다음 판 (R)" : "다시 시작 (R)";
+        if (GUI.Button(new Rect(box.x + 110f, box.yMax - 62f, 260f, 46f), again)) GameManager.I.RestartGame();
+        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 62f, 260f, 46f), "로비로"))
+        {
+            Arena.Running = false; // 남은 판을 이어서 시작하지 않는다
+            GameManager.I.RestartGame();
+        }
     }
 
     private static GUIStyle Tinted(GUIStyle style, Color color)

@@ -635,7 +635,7 @@ public partial class UnitController : MonoBehaviour
         // A. 특수 유닛 이동 (전투 안 함)
         if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter || unitType == UnitType.Choir)
         {
-            if (!isManualMove) 
+            if (!isManualMove && !FollowFormation()) 
             {
                 if (unitType == UnitType.FlagBearer) MoveToBestBuffPosition();
                 else MoveToAlly(); 
@@ -660,7 +660,7 @@ public partial class UnitController : MonoBehaviour
         // 치유병 로직
         if (unitType == UnitType.Healer)
         {
-            if (!isManualMove) ProcessHealerMove();
+            if (!isManualMove && !FollowFormation()) ProcessHealerMove();
             return;
         }
 

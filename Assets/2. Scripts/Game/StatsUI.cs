@@ -1,0 +1,147 @@
+using System.Linq;
+using TMPro;
+using UnityEngine;
+
+// 로비의 기록실 창: 종족별 요약, 유닛별 기록, 최근 경기.
+public class StatsUI : MonoBehaviour
+{
+    private static readonly string[] TABS = { "종족 요약", "유닛 기록", "최근 경기" };
+    private static readonly string[] WHO = { "전체", "직접 조작", "봇" };
+    private RectTransform root;
+    private int tab, who;
+    private string note = "";
+
+    public bool Open => root != null;
+
+    public void Show(Canvas canvas)
+    {
+        Hide();
+        GameSettings.MenuOpen = true;
+        var dim = Ltk.Box(canvas.transform, 0f, 0f, 0f, 0f, new Color(0.08f, 0.07f, 0.1f, 0.75f), false);
+        root = (RectTransform)dim.transform;
+        root.anchorMin = Vector2.zero; root.anchorMax = Vector2.one;
+        root.pivot = new Vector2(0.5f, 0.5f);
+        root.anchoredPosition = root.sizeDelta = Vector2.zero;
+
+        var window = (RectTransform)Ltk.Box(root, 0f, 0f, 1400f, 860f, Ltk.Paper).transform;
+        window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
+        window.anchoredPosition = Vector2.zero;
+        Ltk.Text(window, 30f, 18f, 220f, 50f, "기록실", 36f, Ltk.Ink);
+        for (int i = 0; i < 3; i++)
+        {
+            int value = i;
+            Ltk.Button(window, 260f + i * 180f, 20f, 170f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; Show(canvas); }, 22f);
+        }
+        if (tab != 2)
+            for (int i = 0; i < 3; i++)
+            {
+                int value = i;
+                Ltk.Button(window, 830f + i * 130f, 20f, 122f, 50f, WHO[i], who == i ? Ltk.Gold : Ltk.Shade, Ltk.Ink, () => { who = value; Show(canvas); }, 22f);
+            }
+        Ltk.Button(window, 1250f, 20f, 120f, 50f, "닫기", Ltk.Card, Ltk.Ink, Hide);
+
+        var data = StatsDatabase.Load();
+        if (tab == 2) Matches(window, data);
+        else
+        {
+            string control = who == 0 ? null : who == 1 ? StatsDatabase.PLAYED : StatsDatabase.BOT;
+            string[] races = { "휴머닉", "데모닉", "엔젤릭" };
+            Color[] colors = { Ltk.Blue, Ltk.Red, Ltk.Orange };
+            for (int r = 0; r < 3; r++)
+            {
+                float x = 30f + r * 453f;
+                var head = Ltk.Box(window, x, 88f, 440f, 44f, colors[r]);
+                Ltk.Text(head.transform, 8f, 5f, 424f, 34f, races[r], 24f, Ltk.Cream, TextAlignmentOptions.Center);
+                var total = StatsDatabase.Total(data, races[r], control);
+                var card = Ltk.Box(window, x, 138f, 440f, 640f, Ltk.Card).transform;
+                if (total.games == 0) Ltk.Text(card, 10f, 280f, 420f, 40f, "아직 기록이 없습니다", 24f, Ltk.Purple, TextAlignmentOptions.Center);
+                else if (tab == 0) Summary(card, total);
+                else Units(card, total);
+            }
+        }
+
+        Ltk.Button(window, 30f, 798f, 240f, 46f, "CSV로 내보내기", Ltk.Card, Ltk.Ink, () =>
+        {
+            string folder = StatsDatabase.Export();
+            note = folder != null ? "저장한 곳: " + folder : "저장하지 못했습니다. 열어 둔 CSV 파일을 닫아 주세요.";
+            Show(canvas);
+        }, 22f);
+        Ltk.Text(window, 290f, 804f, 1080f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
+    }
+
+    public void Hide()
+    {
+        if (root == null) return;
+        Destroy(root.gameObject);
+        root = null;
+        GameSettings.MenuOpen = false;
+    }
+
+    private static void Row(Transform card, float y, string name, string value)
+    {
+        Ltk.Text(card, 18f, y, 220f, 32f, name, 24f, Ltk.Ink);
+        Ltk.Text(card, 222f, y, 200f, 32f, value, 24f, Ltk.Ink, TextAlignmentOptions.Right);
+    }
+
+    private static void Summary(Transform card, StatsDatabase.RaceRow t)
+    {
+        long average = t.seconds / t.games;
+        string[,] rows =
+        {
+            { "전적", $"{t.wins}승 {t.losses}패 ({Mathf.RoundToInt(100f * t.wins / t.games)}%)" },
+            { "평균 경기 시간", $"{average / 60:00}:{average % 60:00}" },
+            { "획득한 철", $"{t.iron:N0}" },
+            { "획득한 기름", $"{t.oil:N0}" },
+            { "생산한 병력", $"{t.army:N0}" },
+            { "생산한 일꾼", $"{t.workers:N0}" },
+            { "처치한 유닛", $"{t.kills:N0}" },
+            { "사망한 병력", $"{t.lostArmy:N0}" },
+            { "사망한 일꾼", $"{t.lostWorkers:N0}" },
+            { "가한 피해", $"{t.damage:N0}" },
+            { "지은 거점", $"{t.outpostsBuilt:N0}" },
+            { "잃은 거점", $"{t.outpostsLost:N0}" },
+            { "한 판 최대 병력", $"{t.peakArmy:N0}" },
+        };
+        for (int i = 0; i < rows.GetLength(0); i++) Row(card, 14f + i * 46f, rows[i, 0], rows[i, 1]);
+    }
+
+    private static void Units(Transform card, StatsDatabase.RaceRow t)
+    {
+        Ltk.Text(card, 18f, 8f, 180f, 30f, "내 유닛", 24f, Ltk.Purple);
+        Ltk.Text(card, 200f, 8f, 100f, 30f, "생산", 24f, Ltk.Purple, TextAlignmentOptions.Right);
+        Ltk.Text(card, 320f, 8f, 100f, 30f, "사망", 24f, Ltk.Purple, TextAlignmentOptions.Right);
+        float y = 44f;
+        foreach (var u in t.units.Where(u => u.produced > 0 || u.died > 0).OrderByDescending(u => u.produced).Take(10))
+        {
+            Ltk.Text(card, 18f, y, 180f, 30f, u.name, 24f, Ltk.Ink);
+            Ltk.Text(card, 200f, y, 100f, 30f, $"{u.produced:N0}", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Text(card, 320f, y, 100f, 30f, $"{u.died:N0}", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            y += 34f;
+        }
+        Ltk.Text(card, 18f, 396f, 400f, 30f, "가장 많이 처치한 상대 유닛", 24f, Ltk.Purple);
+        y = 432f;
+        foreach (var u in t.units.Where(u => u.defeated > 0).OrderByDescending(u => u.defeated).Take(6))
+        {
+            Row(card, y, u.name, $"{u.defeated:N0}");
+            y += 34f;
+        }
+    }
+
+    private static void Matches(Transform window, StatsDatabase.Data data)
+    {
+        float[] x = { 30f, 270f, 370f, 620f, 870f, 1000f, 1120f, 1240f };
+        string[] head = { "날짜", "난이도", "내 편", "적", "결과", "시간", "처치", "손실" };
+        for (int i = 0; i < head.Length; i++) Ltk.Text(window, x[i], 90f, 230f, 30f, head[i], 24f, Ltk.Purple);
+        if (data.matches.Count == 0) { Ltk.Text(window, 30f, 380f, 1340f, 40f, "아직 기록이 없습니다", 24f, Ltk.Ink, TextAlignmentOptions.Center); return; }
+        int row = 0;
+        for (int i = data.matches.Count - 1; i >= 0 && row < 17; i--, row++)
+        {
+            var m = data.matches[i];
+            var line = Ltk.Box(window, 20f, 126f + row * 39f, 1360f, 36f, row % 2 == 0 ? Ltk.Card : Ltk.Shade).transform;
+            string[] cells = { m.when, m.difficulty, $"{m.mine.race} ({m.mine.control})", $"{m.enemy.race} (봇)", m.mine.won ? "승리" : "패배",
+                               $"{m.seconds / 60:00}:{m.seconds % 60:00}", $"{m.mine.kills}", $"{m.mine.lostArmy}" };
+            float[] width = { 230f, 95f, 240f, 240f, 110f, 110f, 110f, 110f };
+            for (int c = 0; c < cells.Length; c++) Ltk.Text(line, x[c] - 20f, 2f, width[c], 32f, cells[c], 20f, Ltk.Ink);
+        }
+    }
+}

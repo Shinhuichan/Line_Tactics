@@ -27,6 +27,7 @@ public class ArenaUI : MonoBehaviour
     private void Start()
     {
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
+        stats = gameObject.AddComponent<StatsUI>();
         lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 864f);
         score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
@@ -40,6 +41,7 @@ public class ArenaUI : MonoBehaviour
         timer -= Time.unscaledDeltaTime;
         bool inLobby = !game.isGameStarted;
         if (records != null && (Input.GetKeyDown(KeyCode.Escape) || !inLobby)) HideRecords();
+        if (stats.Open && (Input.GetKeyDown(KeyCode.Escape) || !inLobby)) stats.Hide();
         bool watching = !inLobby && Arena.Enabled && (Arena.Running || Arena.Played > 0);
         lobby.gameObject.SetActive(inLobby);
         score.gameObject.SetActive(watching && !GameSettings.WindowOpen);
@@ -48,6 +50,7 @@ public class ArenaUI : MonoBehaviour
     }
 
     private RectTransform records;
+    private StatsUI stats;
 
     // 지금까지의 경기 기록으로 만든 전략별 승률표
     private void ShowRecords()
@@ -110,8 +113,9 @@ public class ArenaUI : MonoBehaviour
         shown = "lobby";
         Ltk.Clear(lobby);
         var panel = Ltk.Box(lobby, 0f, 0f, 556f, Arena.Enabled ? 862f : 78f, Ltk.Paper).transform;
-        Ltk.Button(panel, 362f, 12f, 182f, 54f, "전략 전적표", Ltk.Card, Ltk.Ink, ShowRecords, 22f);
-        Ltk.Button(panel, 12f, 12f, 342f, 54f, Arena.Enabled ? "봇 대 봇 관전: 켬" : "봇 대 봇 관전: 끔",
+        Ltk.Button(panel, 274f, 12f, 156f, 54f, "전략 전적표", Ltk.Card, Ltk.Ink, ShowRecords, 22f);
+        Ltk.Button(panel, 438f, 12f, 106f, 54f, "기록실", Ltk.Card, Ltk.Ink, () => stats.Show(canvas), 22f);
+        Ltk.Button(panel, 12f, 12f, 254f, 54f, Arena.Enabled ? "봇 대 봇 관전: 켬" : "봇 대 봇 관전: 끔",
                    Arena.Enabled ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                    () => { Arena.Enabled = !Arena.Enabled; Arena.Running = false; DrawLobby(); }, 24f);
         if (!Arena.Enabled) return;

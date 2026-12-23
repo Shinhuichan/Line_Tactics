@@ -58,7 +58,7 @@ public class CavalryAbility : UnitAbility
             return; 
         }
 
-        if (CheckEnemyInSight())
+        if (!owner.IsMarching && CheckEnemyInSight())
         {
             StartCharge();
         }

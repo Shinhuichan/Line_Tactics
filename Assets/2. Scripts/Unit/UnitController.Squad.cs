@@ -59,7 +59,7 @@ public partial class UnitController
         if (slot == null) return false;
 
         // 거점에 거의 다 오면 진형을 풀고 각자 자리를 잡는다.
-        if (Vector3.Distance(transform.position, slot.point) > 8f && MarchInFormation(slot.point, slot.order)) return true;
+        if (MarchInFormation(slot.point, slot.order)) return true;
         if (slot.order == ArmySquads.Order.Advance && EngageNearby()) return true;
         MoveToPost(slot.point);
         return true;
