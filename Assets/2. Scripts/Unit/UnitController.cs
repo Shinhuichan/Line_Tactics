@@ -1645,8 +1645,8 @@ public partial class UnitController : MonoBehaviour
             return;
         }
 
-        // 3. 방어(Defend) 상태일 때 감지 범위 내 교전 (기존 유지)
-        if (HasEnemyInDetectRange()) 
+        // 3. 감지 범위 안의 적과는 알아서 싸운다. 후퇴 중에는 지나친다.
+        if (!IsRetreating() && HasEnemyInDetectRange())
         {
             GameObject target = FindEnemyInDetectRange();
             if (target != null) 
@@ -1657,8 +1657,10 @@ public partial class UnitController : MonoBehaviour
             return; 
         }
 
-        // 4. 일반 이동 (진형 유지) - Defend 상태일 때 적용됨 (기존 유지)
-        MoveToRallyPoint(rallyPoint);
+        // 4. 지금 정해진 거점 자리로 이동한다.
+        var enemyHere = rallyPoint.GetComponent<BaseController>();
+        if (enemyHere != null && !enemyHere.CompareTag(tag)) MoveToPost(rallyPoint.position);
+        else MoveToRallyPoint(rallyPoint);
     }
 
     // 🌟 [신규] 건물 진입 시도 함수
@@ -1863,17 +1865,13 @@ public partial class UnitController : MonoBehaviour
     }
 
     // 🔍 [수정] 타겟팅 로직 (디버그 로그 포함)
+    // 전장 전체의 적을 쫓지 않는다. 범위 안에 적이 있으면 상대하고, 없으면 상대 본진 자리로 이동한다.
     void MoveToEnemy()
     {
-        GameObject target = FindNearestTarget(enemyTag);
-        if (target != null)
-        {
-            MoveToPosition(target.transform.position); // 🌟 변경
-        }
-        else
-        {
-            StopMoving();
-        }
+        if (EngageNearby()) return;
+        var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(enemyTag));
+        if (home != null) MoveToPosition(home.transform.position);
+        else StopMoving();
     }
 
     // 🛡️ [수정됨] 수비 로직: 기지 앞 거리 + 랜덤 X축

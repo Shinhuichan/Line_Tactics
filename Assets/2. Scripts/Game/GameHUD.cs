@@ -96,7 +96,7 @@ public class GameHUD : MonoBehaviour
         _ = TimeManager.I; // 배속(Tab, 1~3)과 일시정지(Space)를 켠다.
         playTime += Time.deltaTime;
 
-        if (Input.GetKeyDown(KeyCode.F)) OrderAttack();
+        if (Input.GetKeyDown(KeyCode.F)) OrderHold();
         if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
         if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
         if (Input.GetKeyDown(KeyCode.G)) OrderLane();
@@ -222,7 +222,7 @@ public class GameHUD : MonoBehaviour
 
     private bool CloseWindows()
     {
-        bool closed = helpOpen || SquadPanel.IsPicking;
+        bool closed = helpOpen;
         helpOpen = false;
         var squads = FindFirstObjectByType<SquadPanel>();
         if (squads != null) squads.CancelPick();
@@ -241,16 +241,14 @@ public class GameHUD : MonoBehaviour
         if (bot != null) bot.autoPlay = false; // 시험용 자동 플레이 중에 명령하면 직접 지휘로 바꾼다.
     }
 
-    public void OrderAttack()
+    // 지금 고른 갈래의 맨 앞 거점에서 버티기를 켜거나 끈다.
+    public void OrderHold()
     {
-        if (bot == null) return;
+        if (TacticalCommandManager.I == null) return;
         TakeCommand();
-        bot.tactics.OrderAllOutAttack();
-        // 가장 나중에 내린 명령이 이긴다. 총공격은 분대에 내린 명령을 거둔다.
-        for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, ArmySquads.Order.None);
-        AddAlert("전군 총공격!");
-        foreach (var b in BaseController.activeBases)
-            if (b != null && !b.isOutpost && b.CompareTag("Enemy")) Signals.Raise(Signals.Kind.Command, b.transform.position);
+        int lane = TacticalCommandManager.I.currentLane;
+        if (LaneHold.Toggle(LaneHold.Front(lane)))
+            AddAlert(LaneHold.IsHeld(lane) ? $"{LaneMap.Name(lane)} 갈래 버티기" : $"{LaneMap.Name(lane)} 갈래 버티기 해제");
     }
 
     private void OrderAdvance()
@@ -375,7 +373,7 @@ public class GameHUD : MonoBehaviour
     private void DrawHelp(float width)
     {
         GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 540),
-            "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 갈래 바꾸기\n" +
+            "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +

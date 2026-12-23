@@ -65,7 +65,7 @@ public class LaneHoldControl : MonoBehaviour
     // 왼쪽: 버티기, 오른쪽: 생산 집결지
     private void Click(bool rally)
     {
-        if (Camera.main == null || SquadPanel.IsPicking) return;
+        if (Camera.main == null) return;
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 
         Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);

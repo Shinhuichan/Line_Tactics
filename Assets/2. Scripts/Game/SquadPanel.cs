@@ -38,11 +38,8 @@ public class SquadPanel : MonoBehaviour
     private TMP_FontAsset font;
     private TextMeshProUGUI reserveTitle;
     private UnitType? picked;   // 눌러서 고른 대기 병력
-    private int awaiting = -1;  // 이동할 거점을 고르는 중인 분대
     private static SquadPanel current;
-    private static int pickFrame = -1;
     // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
-    public static bool IsPicking => pickFrame == Time.frameCount || (current != null && current.awaiting >= 0);
     private Image ghost;
     private float timer;
 
@@ -111,16 +108,15 @@ public class SquadPanel : MonoBehaviour
                 });
             }
             card.status = Text(root, 4f, 43f, CARD - 8f, 24f, 15f);
-            Command(root, 4f, "이동", () => awaiting = index);
-            Command(root, 63f, "공격", () => { awaiting = -1; ArmySquads.SetOrder(index, ArmySquads.Order.Attack); });
-            Command(root, 122f, "후퇴", () => { awaiting = -1; ArmySquads.SetOrder(index, ArmySquads.Order.Retreat); });
+            Command(root, 4f, "전진", () => ArmySquads.SetOrder(index, ArmySquads.Order.Advance));
+            Command(root, 63f, "후퇴", () => ArmySquads.SetOrder(index, ArmySquads.Order.Retreat));
+            Command(root, 122f, "버티기", () => ArmySquads.SetOrder(index, ArmySquads.Order.Hold));
         }
         Refresh();
     }
 
     public void CancelPick()
     {
-        awaiting = -1;
         picked = null;
     }
 
@@ -180,32 +176,10 @@ public class SquadPanel : MonoBehaviour
     {
         current = this;
         if (ghost != null && !Input.GetMouseButton(0)) EndDrag(); // 칸 밖에 놓는 등 어떤 경우에도 남지 않게
-        if (awaiting >= 0) { pickFrame = Time.frameCount; PickBase(); }
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;
         timer = 0f;
         Refresh();
-    }
-
-    // "이동"을 누른 뒤 지도에서 아군 거점을 누른다.
-    private void PickBase()
-    {
-        if (Input.GetMouseButtonDown(1)) { awaiting = -1; return; }
-        if (!Input.GetMouseButtonDown(0) || Camera.main == null) return;
-        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
-
-        Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        BaseController best = null;
-        float bestDistance = 8f;
-        foreach (var b in BaseController.activeBases)
-        {
-            if (b == null || !b.CompareTag("Player")) continue;
-            float distance = Vector2.Distance(point, b.transform.position);
-            if (distance < bestDistance) { best = b; bestDistance = distance; }
-        }
-        if (best == null) return;
-        ArmySquads.SetOrder(awaiting, ArmySquads.Order.Move, best);
-        awaiting = -1;
     }
 
     private void Refresh()
@@ -237,14 +211,13 @@ public class SquadPanel : MonoBehaviour
             card.title.text = total > 0 ? $"분대 {i + 1} · {total}명" : $"분대 {i + 1}";
 
             var slot = ArmySquads.Get(i);
-            string status = slot.order == ArmySquads.Order.Attack ? "공격 중"
-                          : slot.order == ArmySquads.Order.Move && slot.target != null ? BaseNames.Of(slot.target) + "(으)로"
-                          : slot.order == ArmySquads.Order.Retreat && slot.target != null ? "후퇴: " + BaseNames.Of(slot.target)
+            string status = slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
+                          : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
+                          : slot.order == ArmySquads.Order.Hold ? "버티는 중"
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
-            if (held > 0) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
-            if (awaiting == i) status = "거점을 누르세요";
+            if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             card.status.text = status;
-            card.status.color = awaiting == i || slot.order == ArmySquads.Order.Attack ? Alert : Ink;
+            card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }
     }
 

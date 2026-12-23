@@ -15,6 +15,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     public int currentRallyIndex = 0; // 0 = 내 기지
     public Transform currentRallyPoint; // 실제 목표 Transform
     public int currentLane = 0; // 0 = 왼쪽, 1 = 오른쪽
+    [System.NonSerialized] public bool retreating; // 마지막 명령이 후퇴면 도착할 때까지 싸움을 피한다
 
     [Header("UI 연결")]
     public TextMeshProUGUI statusText; 
@@ -38,6 +39,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex < ConstructionManager.I.tacticalPoints.Count - 1)
         {
             currentRallyIndex++;
+            retreating = false;
             currentState = TacticalState.Defend; // 이동 시 기본 상태는 Defend
             UpdateRallyPoint();
             Announce();
@@ -55,6 +57,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex > 0)
         {
             currentRallyIndex--;
+            retreating = true;
             currentState = TacticalState.Defend;
             UpdateRallyPoint();
             Announce();
@@ -115,6 +118,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex == index) return;
 
         currentRallyIndex = index;
+        retreating = false;
         // 봇은 이동 시 기본적으로 Defend(진형 유지 이동) 상태를 유지
         if (currentState != TacticalState.Siege) 
         {
@@ -166,7 +170,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             {
                 case TacticalState.Defend: stateStr = "<color=green>이동/대기</color>"; break;
                 case TacticalState.Siege: stateStr = "<color=orange>농성 중</color>"; break;
-                case TacticalState.Attack: stateStr = "<color=red>총공격</color>"; break;
+                case TacticalState.Attack: stateStr = "<color=red>진격</color>"; break;
             }
 
             statusText.text = $"목표: {locName}\n상태: {stateStr}";

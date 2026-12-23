@@ -323,6 +323,7 @@ public class BaseController : MonoBehaviour
         {
             UnitController unit = garrisonedUnits[i];
             bool stays = unit != null && (CompareTag("Player") ? LaneHold.IsHeld(unit.holdLane) : StrategyDirector.IsHeld(unit.holdLane));
+            if (CompareTag("Player") && unit != null && ArmySquads.Get(unit.squadSlot) is { order: ArmySquads.Order.Hold }) stays = true;
             if (stays) continue;
             garrisonedUnits.RemoveAt(i);
             if (unit != null) Release(unit);
@@ -336,6 +337,17 @@ public class BaseController : MonoBehaviour
         unit.MarkSortie();
         unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
         unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
+    }
+
+    public void ReleaseWhere(System.Predicate<UnitController> leaves)
+    {
+        for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
+        {
+            UnitController unit = garrisonedUnits[i];
+            if (unit == null || !leaves(unit)) continue;
+            garrisonedUnits.RemoveAt(i);
+            Release(unit);
+        }
     }
 
     public void ReleaseAllGarrisoned()

@@ -312,16 +312,16 @@ public class UILayout : MonoBehaviour
                 });
             }
 
-            if (panel.Find("Btn_Attack") == null)
+            if (panel.Find("Btn_Hold") == null)
             {
-                var go = new GameObject("Btn_Attack", typeof(RectTransform), typeof(Image), typeof(Button));
+                var go = new GameObject("Btn_Hold", typeof(RectTransform), typeof(Image), typeof(Button));
                 go.transform.SetParent(panel, false);
                 go.transform.SetSiblingIndex(row.GetSiblingIndex());
                 ((RectTransform)go.transform).sizeDelta = new Vector2(390f, 42f);
                 go.GetComponent<Button>().onClick.AddListener(() =>
                 {
                     var hud = FindFirstObjectByType<GameHUD>();
-                    if (hud != null) hud.OrderAttack();
+                    if (hud != null) hud.OrderHold();
                 });
 
                 var label = new GameObject("Text", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
@@ -331,7 +331,7 @@ public class UILayout : MonoBehaviour
                 area.anchorMax = Vector2.one;
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
-                label.text = "총공격 (F)";
+                label.text = "버티기 (F)";
                 label.fontSize = 24f;
                 label.alignment = TextAlignmentOptions.Center;
                 label.color = new Color32(36, 34, 44, 255);
@@ -615,8 +615,7 @@ public class UILayout : MonoBehaviour
     private void RefreshCommands()
     {
         if (TacticalCommandManager.I == null) return;
-        var state = TacticalCommandManager.I.currentState;
-        Command("Btn_Attack", state == TacticalState.Attack, "총공격 (F)", "총공격 중 (F)");
+        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), "버티기 (F)", "버티는 중 (F)");
         string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} (G)";
         Command("Btn_Siege", false, lane, lane);
     }

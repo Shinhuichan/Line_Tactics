@@ -59,15 +59,14 @@ public partial class UnitController
         Vector3 goal = squad.target.transform.position;
         bool far = Vector3.Distance(transform.position, goal) > 8f;
         var march = squad.task == BotSquads.Task.Retreat ? ArmySquads.Order.Retreat :
-                    squad.task == BotSquads.Task.Attack ? ArmySquads.Order.Attack : ArmySquads.Order.Move;
+                    squad.task == BotSquads.Task.Attack ? ArmySquads.Order.Advance : ArmySquads.Order.Hold;
         if (far && MarchInFormation(goal, march)) return true;
 
         if (squad.task == BotSquads.Task.Attack)
         {
             var near = FindEnemyInDetectRange();
             if (near != null) MoveToPosition(near.transform.position);
-            else if (far) MoveToPosition(goal);
-            else MoveToEnemy();
+            else MoveToPosition(goal); // 정한 거점까지만 간다. 싸움은 범위 안의 적과.
             return true;
         }
         if (squad.task == BotSquads.Task.Retreat) MoveToRallyPoint(squad.target.transform);

@@ -8,15 +8,21 @@ public partial class UnitController
     [System.NonSerialized] public int holdLane = -1;
     [System.NonSerialized] public int botLane = -1;   // 적 봇이 공격할 때 지나는 갈래
 
-    // 방향별 버티기: 가장 가까운 아군 거점으로 가서 들어간다.
+    // 버티기: 분대 명령이면 정해 둔 거점으로, 갈래 버티기면 가장 가까운 아군 거점으로 가서 들어간다.
     private bool CheckLaneHold()
     {
-        if (ArmySquads.IsArmy(this)) holdLane = LaneHold.Resolve(holdLane, transform.position.x);
-        else if (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType))
-            holdLane = StrategyDirector.Resolve(holdLane, transform.position.x);
-        else return false;
-        if (holdLane < 0) return false;
-        BaseController shelter = FindNearestBase();
+        var order = SquadOrder();
+        BaseController shelter = null;
+        if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
+        else
+        {
+            if (ArmySquads.IsArmy(this)) holdLane = LaneHold.Resolve(holdLane, transform.position.x);
+            else if (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType))
+                holdLane = StrategyDirector.Resolve(holdLane, transform.position.x);
+            else return false;
+            if (holdLane < 0) return false;
+            shelter = FindNearestBase();
+        }
         if (shelter == null) return false;
         isAttackMoving = false;
         if (!TryEnterGarrison(shelter.transform.position, shelter.transform))
@@ -28,8 +34,8 @@ public partial class UnitController
     {
         var slot = squadSlot >= 0 && CompareTag("Player") ? ArmySquads.Get(squadSlot) : null;
         if (slot == null || slot.order == ArmySquads.Order.None) return null;
-        // 목적지 거점이 부서졌으면 명령을 거둔다.
-        if (slot.order != ArmySquads.Order.Attack && slot.target == null) { slot.order = ArmySquads.Order.None; return null; }
+        // 버티던 거점이 부서졌으면 명령을 거둔다.
+        if (slot.order == ArmySquads.Order.Hold && slot.target == null) { slot.order = ArmySquads.Order.None; return null; }
         return slot;
     }
 
@@ -37,8 +43,10 @@ public partial class UnitController
     private bool IsRetreating()
     {
         var slot = SquadOrder();
-        return slot != null && slot.order == ArmySquads.Order.Retreat &&
-               Vector3.Distance(transform.position, slot.target.transform.position) > 6f;
+        if (slot != null) return slot.order == ArmySquads.Order.Retreat && Vector3.Distance(transform.position, slot.point) > 6f;
+        var command = TacticalCommandManager.I;
+        return command != null && command.retreating && ArmySquads.IsArmy(this) && !Rallying() && command.currentRallyPoint != null &&
+               Vector3.Distance(transform.position, command.currentRallyPoint.position) > 6f;
     }
 
     // 집결지가 정해지면 대기 병력은 전체 명령 대신 거기서 기다린다.
@@ -50,64 +58,36 @@ public partial class UnitController
         var slot = SquadOrder();
         if (slot == null) return false;
 
-        if (slot.order == ArmySquads.Order.Attack)
-        {
-            var target = NearestForSquad();
-            if (target == null || !MarchInFormation(target.transform.position, slot.order)) MoveToEnemy();
-            return true;
-        }
-
         // 거점에 거의 다 오면 진형을 풀고 각자 자리를 잡는다.
-        bool far = Vector3.Distance(transform.position, slot.target.transform.position) > 8f;
-        if (slot.order == ArmySquads.Order.Move)
-        {
-            if (!far || !MarchInFormation(slot.target.transform.position, slot.order)) Guard(slot.target);
-            return true;
-        }
-
-        if (!far || !MarchInFormation(slot.target.transform.position, slot.order)) MoveToRallyPoint(slot.target.transform);
+        if (Vector3.Distance(transform.position, slot.point) > 8f && MarchInFormation(slot.point, slot.order)) return true;
+        if (slot.order == ArmySquads.Order.Advance && EngageNearby()) return true;
+        MoveToPost(slot.point);
         return true;
     }
 
-    // 분대 전체가 같은 목표를 향하도록, 분대의 중심에서 가장 가까운 적을 고른다.
-    private GameObject NearestForSquad()
+    // 감지 범위 안의 적에게 다가간다.
+    private bool EngageNearby()
     {
-        Vector3 sum = Vector3.zero;
-        int n = 0;
-        foreach (var u in activeUnits)
-            if (u.squadSlot == squadSlot && ArmySquads.IsArmy(u)) { sum += u.transform.position; n++; }
-        Vector3 center = n > 0 ? sum / n : transform.position;
-        GameObject best = null;
-        float bestDistance = float.MaxValue;
-        foreach (var u in activeUnits)
-        {
-            if (u == null || u.isDead || !u.CompareTag(enemyTag) || u.isStealthed || !CanHit(u)) continue;
-            float d = (u.transform.position - center).sqrMagnitude;
-            if (d < bestDistance) { bestDistance = d; best = u.gameObject; }
-        }
-        foreach (var b in BaseController.activeBases)
-        {
-            if (b == null || !b.CompareTag(targetBaseTag)) continue;
-            float d = (b.transform.position - center).sqrMagnitude;
-            if (d < bestDistance) { bestDistance = d; best = b.gameObject; }
-        }
-        return best;
+        var target = FindEnemyInDetectRange();
+        if (target == null) return false;
+        RotateTowards(target.transform.position);
+        MoveToPosition(target.transform.position);
+        return true;
+    }
+
+    // 거점 자리에서 각자 설 곳. 아군 거점이면 수비 위치, 빈 자리나 적 거점이면 그 앞이다.
+    private void MoveToPost(Vector3 point)
+    {
+        var post = BaseController.activeBases.Find(b => b != null && b.CompareTag(tag) && (b.transform.position - point).sqrMagnitude < 9f);
+        if (post != null) { MoveToRallyPoint(post.transform); return; }
+        Vector3 spot = point + new Vector3(randomOffsetX, (CompareTag("Player") ? -1f : 1f) * (isRangedUnit ? 3f : 1.5f), 0f);
+        if ((spot - transform.position).sqrMagnitude <= 0.25f) StopMoving();
+        else MoveToPosition(spot);
     }
 
     // 거점에서 대기하며 가까이 온 적만 상대한다.
     private void Guard(BaseController post)
     {
-        if (HasEnemyInDetectRange())
-        {
-            GameObject target = FindEnemyInDetectRange();
-            if (target != null)
-            {
-                RotateTowards(target.transform.position);
-                transform.Translate(Vector3.up * moveSpeed * Time.deltaTime);
-            }
-            return;
-        }
-
-        MoveToRallyPoint(post.transform);
+        if (!EngageNearby()) MoveToRallyPoint(post.transform);
     }
 }
