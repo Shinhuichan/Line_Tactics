@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_Assassination
   upgradeName: "\uC554\uC0B4"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: d7ff745305c9467458310b6cfb0e71cf, type: 3}
   description: "\uC554\uC0B4\uBCD1\uC758 \uC740\uC2E0 \uB2A5\uB825\uC758 \uC9C0\uC18D
     \uC2DC\uAC04, \uD30C\uAD34\uB825\uC744 \uAC15\uD654\uD569\uB2C8\uB2E4."
+  raceRequirement: 0
+  isCommonUpgrade: 0
   ironCost: 30
   oilCost: 60
   researchTime: 5
@@ -24,6 +26,6 @@ MonoBehaviour:
   targetType: 0
   specificUnit: 9
   effectType: 1
+  specialAbilityKey: ASSASSINATION
   statType: 0
   value: 0
-  specialAbilityKey: ASSASSINATION

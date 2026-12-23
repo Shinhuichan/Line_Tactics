@@ -14,10 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_HitAndRun
   upgradeName: "\uCE58\uACE0\uBE60\uC9C0\uAE30"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: ccd80e8b48979874e81f31b0b54b0f00, type: 3}
   description: "\uAE30\uB9C8\uBCD1\uC740 \uCC28\uC9D5\uACF5\uACA9 \uD6C4, \uC774\uC81C
     \uB4A4\uB85C \uBE60\uC84C\uB2E4\uAC00 \uB2E4\uC2DC \uCC28\uC9D5\uACF5\uACA9\uC744
     \uC218\uD589\uD569\uB2C8\uB2E4."
+  raceRequirement: 0
+  isCommonUpgrade: 0
   ironCost: 45
   oilCost: 50
   researchTime: 5
@@ -25,6 +27,6 @@ MonoBehaviour:
   targetType: 3
   specificUnit: 3
   effectType: 1
+  specialAbilityKey: HIT_AND_RUN
   statType: 0
   value: 0
-  specialAbilityKey: HIT_AND_RUN

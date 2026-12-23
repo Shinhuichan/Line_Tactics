@@ -16,10 +16,12 @@ MonoBehaviour:
   type: 8
   race: 0
   description: 
-  icon: {fileID: -563332752, guid: 8e72892133560e74ca42951c47672f5e, type: 3}
+  icon: {fileID: 21300000, guid: 95fb5c02ffa7ba24daf9e9642bd0d539, type: 3}
+  worldSprite: {fileID: 0}
   isRangedUnit: 1
   isFlyingUnit: 0
   isMechanical: 0
+  constructionTime: 10
   ironCost: 255
   oilCost: 0
   hp: 100000

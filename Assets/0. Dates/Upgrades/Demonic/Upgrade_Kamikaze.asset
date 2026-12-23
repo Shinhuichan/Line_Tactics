@@ -14,10 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_Kamikaze
   upgradeName: "\uC2E0\uD48D"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 1763c22f7637cff4f99b2a32d2e998e4, type: 3}
   description: "\uC790\uD3ED\uBCD1\uC758 \uACF5\uACA9\uC740 \uC774\uC81C \uC804\uD669\uC744
     \uAC15\uB825\uD558\uAC8C \uB4A4\uBC14\uAFC9\uB2C8\uB2E4. \uAC15\uB825\uD55C \uB109\uBC31\uACFC
     \uAE30\uC808 \uC0C1\uD0DC\uB97C \uC90D\uB2C8\uB2E4."
+  raceRequirement: 1
+  isCommonUpgrade: 0
   ironCost: 25
   oilCost: 45
   researchTime: 0
@@ -25,8 +27,6 @@ MonoBehaviour:
   targetType: 3
   specificUnit: 101
   effectType: 1
+  specialAbilityKey: KAMIKAZE
   statType: 0
   value: 0
-  specialAbilityKey: KAMIKAZE
-  isCommonUpgrade: 0
-  raceRequirement: 1

@@ -16,7 +16,7 @@ MonoBehaviour:
   type: 0
   race: 1
   description: 
-  icon: {fileID: 1482288809, guid: 4872990144f95a14d94ca751d86590b5, type: 3}
+  icon: {fileID: 21300000, guid: a84e16b12fe99264892981d39e506c5d, type: 3}
   worldSprite: {fileID: 0}
   isRangedUnit: 0
   isFlyingUnit: 0

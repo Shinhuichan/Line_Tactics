@@ -14,11 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_SlaughterHorn
   upgradeName: "\uC0B4\uC721\uC758 \uB098\uD314"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 41fa304bfbc93fc4799afd42c48a043a, type: 3}
   description: "\uB098\uD314\uBCD1\uC758 \uB098\uD314\uC18C\uB9AC\uB294 \uC544\uAD70
     \uC720\uB2DB\uC758 \uC0B4\uB959\uC744 \uADF9\uB300\uD654\uC2DC\uD0B5\uB2C8\uB2E4.\n\uC774\uC81C
     \uACF5\uACA9\uB825\uBFD0\uB9CC\uC774 \uC544\uB2C8\uB77C \uACF5\uACA9\uC18D\uB3C4\uB3C4
     \uAC15\uD654\uD574\uC90D\uB2C8\uB2E4. "
+  raceRequirement: 1
+  isCommonUpgrade: 0
   ironCost: 75
   oilCost: 25
   researchTime: 0
@@ -26,8 +28,6 @@ MonoBehaviour:
   targetType: 3
   specificUnit: 109
   effectType: 1
+  specialAbilityKey: SLAUGHTER_HORN
   statType: 0
   value: 0
-  specialAbilityKey: SLAUGHTER_HORN
-  isCommonUpgrade: 0
-  raceRequirement: 1

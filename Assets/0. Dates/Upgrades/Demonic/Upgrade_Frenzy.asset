@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: 'UP_Frenzy '
   upgradeName: "\uAD11\uB780"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 682e9f214282c674b9fcd3f7dac45983, type: 3}
   description: "\uCC99\uD6C4\uBCD1\uC758 \uACF5\uACA9\uC18D\uB3C4\uC640 \uC774\uB3D9\uC18D\uB3C4\uB97C
     \uAE09\uACA9\uD788 \uC0C1\uC2B9\uC2DC\uD0B5\uB2C8\uB2E4."
+  raceRequirement: 1
+  isCommonUpgrade: 0
   ironCost: 50
   oilCost: 30
   researchTime: 0
@@ -24,8 +26,6 @@ MonoBehaviour:
   targetType: 3
   specificUnit: 100
   effectType: 1
+  specialAbilityKey: SKIRMISHER_FRENZY
   statType: 0
   value: 0
-  specialAbilityKey: SKIRMISHER_FRENZY
-  isCommonUpgrade: 0
-  raceRequirement: 1

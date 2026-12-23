@@ -20,10 +20,12 @@ MonoBehaviour:
     \uC5F0\uAD6C \uC2DC \uC801\uC744 \uACF5\uACA9\uD574 \uCCB4\uB825\uC744 \uD68C\uBCF5\uD558\uB294
     \uD761\uD608 \uB2A5\uB825\uC744 \uC5BB\uC5B4, \uC804\uC7A5\uC5D0\uC11C \uB048\uC9C8\uAE30\uAC8C
     \uC0B4\uC544\uB0A8\uC544 \uC801\uC744 \uC555\uB3C4\uD569\uB2C8\uB2E4."
-  icon: {fileID: -918717546, guid: e8f3f1a40b9f82343b3b3733dbef507a, type: 3}
+  icon: {fileID: 21300000, guid: 7f5c3f6d96c353a4da48634271a6347a, type: 3}
+  worldSprite: {fileID: 0}
   isRangedUnit: 0
   isFlyingUnit: 0
   isMechanical: 0
+  constructionTime: 10
   ironCost: 175
   oilCost: 10
   hp: 320
