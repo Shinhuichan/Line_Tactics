@@ -117,7 +117,7 @@ public static class StrategyBook
 
     public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : Humanic;
 
-    // 쉬움과 어려움이 고르는 전략. 모의 대전(전략별 8판)에서 약했던 셋과 강했던 넷이다.
+    // 쉬움과 어려움이 고르는 전략. 보통 난이도 모의 대전(종족·전략마다 4판)에서 약했던 셋과 강했던 넷이다.
     public static int[] Pool(UnitRace race, Difficulty.Level level)
     {
         bool demonic = race == UnitRace.Demonic;
