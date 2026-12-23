@@ -10,12 +10,23 @@ public partial class UnitController
     private Vector3 barrierFrom;
     private bool hasBarrierFrom;
 
+    private float callTimer;
+
     public bool UnderConstruction => roadWork != null && workAge < RoadWorks.BUILD_SECONDS;
+
+    // 일꾼이 공사 자리에서 일한 시간만큼 지어진다.
+    public void Construct(float seconds)
+    {
+        if (!UnderConstruction) return;
+        workAge += seconds;
+        currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * seconds);
+    }
 
     public void BeginWork(RoadWorks.Segment seg)
     {
         roadWork = seg;
         workAge = 0f;
+        callTimer = 1f;
         currentHP = maxHP * 0.3f;
     }
 
@@ -30,8 +41,14 @@ public partial class UnitController
     {
         if (UnderConstruction)
         {
-            workAge += Time.deltaTime;
-            currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * Time.deltaTime);
+            // 일꾼이 와서 지어야 올라간다. 보낸 일꾼이 죽거나 다른 일을 받으면 다른 일꾼을 부른다.
+            callTimer -= Time.deltaTime;
+            if (callTimer <= 0f)
+            {
+                callTimer = 1f;
+                var builder = roadWork.builder;
+                if (builder == null || !builder.gameObject.activeInHierarchy || !builder.Builds(this)) RoadWorks.Call(roadWork, tag);
+            }
             return;
         }
         if (currentHP < maxHP && Time.time - lastDamageTime > 8f) currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.01f * Time.deltaTime);

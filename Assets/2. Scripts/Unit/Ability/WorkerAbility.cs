@@ -65,6 +65,7 @@ public class WorkerAbility : UnitAbility
         currentLoad = 0;
         pendingResourceType = null;
         targetConstructionSite = null;
+        EndRoadJob();
         shelter = evacuatedFrom = null;
         currentMaxCapacity = 10; 
 
@@ -165,6 +166,7 @@ public class WorkerAbility : UnitAbility
             }
         }
         targetConstructionSite = null;
+        EndRoadJob();
         currentState = WorkerState.Idle;
         return false; 
     }
@@ -258,6 +260,7 @@ public class WorkerAbility : UnitAbility
     {
         if (baseTarget == null) return;
 
+        EndRoadJob();
         targetConstructionSite = baseTarget; 
         currentState = WorkerState.Repairing;
         owner.isManualMove = true; 
@@ -673,6 +676,7 @@ public class WorkerAbility : UnitAbility
 
     public void SetStateToBuild(BaseController site)
     {
+        EndRoadJob();
         targetConstructionSite = site;
         currentState = WorkerState.Building;
         owner.isManualMove = true; 
@@ -681,6 +685,7 @@ public class WorkerAbility : UnitAbility
     // 🏗️ [핵심 수정] 건설 완료 시 처리 로직 개선
     void ProcessBuilding()
     {
+        if (roadTarget != null) { ProcessRoadJob(); return; }
         if (targetConstructionSite == null)
         {
             SetStateToIdle();
@@ -722,6 +727,64 @@ public class WorkerAbility : UnitAbility
         else
         {
             targetConstructionSite.Construct(Time.deltaTime);
+        }
+    }
+
+    // 길목 건물 공사: 자리까지 가서 짓고, 끝나면 하던 곳으로 돌아간다.
+    private UnitController roadTarget;
+    private RoadWorks.Segment roadJob;
+    private Vector3 jobHome;
+    private WorkerState jobFrom;
+    private ResourceType jobResource;
+    private bool goingBack;
+
+    public bool Builds(UnitController work) => roadTarget == work && !goingBack && currentState == WorkerState.Building;
+    public bool Free => currentState != WorkerState.Building && currentState != WorkerState.Repairing &&
+                        currentState != WorkerState.Attack && shelter == null;
+
+    public void StartRoadJob(RoadWorks.Segment seg, UnitController work)
+    {
+        jobHome = transform.position;
+        jobFrom = currentState;
+        jobResource = targetResourceType;
+        roadJob = seg;
+        roadTarget = work;
+        goingBack = false;
+        targetConstructionSite = null;
+        currentState = WorkerState.Building;
+        owner.isManualMove = true;
+    }
+
+    private void EndRoadJob()
+    {
+        roadTarget = null;
+        roadJob = null;
+        goingBack = false;
+    }
+
+    private void ProcessRoadJob()
+    {
+        if (!goingBack)
+        {
+            // 다 지었거나, 부서졌거나, 헐렸으면 돌아간다.
+            if (roadJob.work != roadTarget || !roadJob.Occupied || !roadTarget.UnderConstruction) goingBack = true;
+            else if (Vector3.Distance(transform.position, roadJob.at) > 1.8f) MoveTowards(roadJob.at);
+            else { owner.StopMoving(); roadTarget.Construct(Time.deltaTime); }
+            return;
+        }
+        // 캐던 일꾼은 하던 자원으로, 쉬던 일꾼은 서 있던 자리로 돌아간다.
+        if (jobFrom == WorkerState.MovingToResource || jobFrom == WorkerState.Mining || jobFrom == WorkerState.ReturningToBase)
+        {
+            EndRoadJob();
+            currentState = WorkerState.Idle;
+            SetStateToMine(jobResource);
+        }
+        else if (Vector3.Distance(transform.position, jobHome) > 1f) MoveTowards(jobHome);
+        else
+        {
+            EndRoadJob();
+            owner.StopMoving();
+            SetStateToIdle();
         }
     }
 

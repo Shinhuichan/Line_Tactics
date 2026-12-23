@@ -684,6 +684,18 @@ public partial class UnitController : MonoBehaviour
         
         if (canAttack) validTarget = FindBestTarget(); 
 
+        // 사거리에는 건물뿐인데 근처에 적 유닛이 있으면 유닛부터 쫓아간다.
+        if (validTarget != null && !IsStaticUnit && !isManualMove && IsBuilding(validTarget))
+        {
+            var near = FindEnemyInDetectRange();
+            if (near != null && !IsBuilding(near) && !Walled(near.transform.position))
+            {
+                RotateTowards(near.transform.position);
+                MoveToPosition(near.transform.position);
+                return;
+            }
+        }
+
         // C. 최종 행동 실행 (공격 vs 이동)
         if (validTarget != null)
         {
@@ -728,6 +740,17 @@ public partial class UnitController : MonoBehaviour
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, attackRange);
         GameObject bestTarget = null;
+        GameObject building = null; // 사거리에 적 유닛이 없을 때만 친다
+        float buildingDistance = float.MaxValue;
+        foreach (Collider2D hit in hits)
+        {
+            GameObject obj = hit.gameObject;
+            if (obj == gameObject || !(obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag)) || !IsBuilding(obj)) continue;
+            var work = obj.GetComponent<UnitController>();
+            if (work != null && !CanHit(work)) continue;
+            float d = (obj.transform.position - transform.position).sqrMagnitude;
+            if (d < buildingDistance) { buildingDistance = d; building = obj; }
+        }
 
         if (unitType == UnitType.Assassin)
         {
@@ -736,7 +759,7 @@ public partial class UnitController : MonoBehaviour
 
             foreach (Collider2D hit in hits)
             {
-                if (hit.gameObject == gameObject) continue;
+                if (hit.gameObject == gameObject || IsBuilding(hit.gameObject)) continue;
                 GameObject obj = hit.gameObject;
 
                 if (obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag))
@@ -775,7 +798,7 @@ public partial class UnitController : MonoBehaviour
 
             foreach (Collider2D hit in hits)
             {
-                if (hit.gameObject == gameObject) continue;
+                if (hit.gameObject == gameObject || IsBuilding(hit.gameObject)) continue;
                 GameObject target = hit.gameObject;
                 
                 if (target.CompareTag(enemyTag) || target.CompareTag(targetBaseTag))
@@ -801,7 +824,28 @@ public partial class UnitController : MonoBehaviour
                 }
             }
         }
-        return bestTarget;
+        return bestTarget != null ? bestTarget : building;
+    }
+
+    // 본진, 거점, 길목 건물은 건물이다.
+    private static bool IsBuilding(GameObject target)
+    {
+        var unit = target.GetComponent<UnitController>();
+        return unit != null ? UnitKinds.IsWork(unit.unitType) : target.GetComponent<BaseController>() != null;
+    }
+
+    // 사이에 적 목책이 서 있어 걸어갈 수 없는가
+    private bool Walled(Vector3 target)
+    {
+        if (isFlyingUnit) return false;
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!seg.Occupied || seg.work.unitType != UnitType.Palisade || seg.work.UnderConstruction || seg.work.CompareTag(tag)) continue;
+            Vector3 mine = transform.position - seg.at, theirs = target - seg.at;
+            float a = mine.x * seg.along.x + mine.y * seg.along.y, b = theirs.x * seg.along.x + theirs.y * seg.along.y;
+            if (a * b < 0f && Mathf.Abs(a) < 9f && Mathf.Abs(b) < 9f) return true;
+        }
+        return false;
     }
 
     // 🏰 [신규] 농성 상태 확인 및 처리 함수
@@ -1507,6 +1551,7 @@ public partial class UnitController : MonoBehaviour
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, detectRange);
         GameObject nearest = null;
         float minDistanceSqr = Mathf.Infinity;
+        bool unitFound = false; // 유닛이 하나라도 있으면 건물보다 먼저다
 
         foreach (var col in colliders)
         {
@@ -1523,6 +1568,9 @@ public partial class UnitController : MonoBehaviour
                 }
 
                 float distSqr = (col.transform.position - transform.position).sqrMagnitude;
+                bool isUnit = !IsBuilding(col.gameObject);
+                if (unitFound && !isUnit) continue;
+                if (isUnit && !unitFound) { unitFound = true; minDistanceSqr = Mathf.Infinity; }
                 if (distSqr < minDistanceSqr)
                 {
                     minDistanceSqr = distSqr;

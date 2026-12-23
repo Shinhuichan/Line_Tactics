@@ -19,6 +19,7 @@ public static class RoadWorks
         public Vector3 along;      // 길을 따라가는 방향(길이 1)
         public int lane;
         public UnitController work;
+        public WorkerAbility builder;
         public bool Occupied => work != null && !work.isDead && work.gameObject.activeSelf && work.roadWork == this;
     }
 
@@ -125,6 +126,7 @@ public static class RoadWorks
         if (GameManager.I == null || PoolManager.I == null || seg == null || !CanBuild(team, seg) || !Affordable(team)) return false;
         var unitData = DataOf(Race(team));
         if (unitData == null) return false;
+        if (Worker(team, seg.at) == null) return false; // 지으러 보낼 일꾼이 있어야 한다
         var go = PoolManager.I.Get(unitData.type);
         if (go == null) return false;
         if (team == "Enemy") EnemyResourceManager.I.SpendResource(PRICE, 0);
@@ -135,8 +137,35 @@ public static class RoadWorks
         unit.Initialize(unitData, team);
         unit.BeginWork(seg);
         seg.work = unit;
+        seg.builder = null;
+        Call(seg, team);
         MatchStats.Of(team).works++;
         return true;
+    }
+
+    // 손이 빈 일꾼 가운데 가장 가까운 일꾼
+    public static WorkerAbility Worker(string team, Vector3 at)
+    {
+        WorkerAbility best = null;
+        float nearest = float.MaxValue;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.gameObject.activeInHierarchy || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            var worker = u.GetComponent<WorkerAbility>();
+            if (worker == null || !worker.Free) continue;
+            float d = (u.transform.position - at).sqrMagnitude;
+            if (d < nearest) { nearest = d; best = worker; }
+        }
+        return best;
+    }
+
+    // 공사 중인 건물에 일꾼을 보낸다.
+    public static void Call(Segment seg, string team)
+    {
+        var worker = Worker(team, seg.at);
+        if (worker == null) return;
+        seg.builder = worker;
+        worker.StartRoadJob(seg, seg.work);
     }
 
     public static void BeginPlacing()
@@ -166,6 +195,8 @@ public static class RoadWorks
         {
             if (Vector2.Distance(point, seg.at) > 4f) continue;
             if (seg.Occupied && seg.work.CompareTag("Player")) { Demolish(seg); Placing = false; return true; }
+            if (CanBuild("Player", seg) && Affordable("Player") && Worker("Player", seg.at) == null && UIManager.I != null)
+                UIManager.I.ShowToast("지으러 보낼 일꾼이 없습니다");
             if (!Build("Player", seg)) continue;
             Placing = keep && Affordable("Player");
             return true;
