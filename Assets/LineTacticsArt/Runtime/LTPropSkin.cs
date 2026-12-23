@@ -8,7 +8,8 @@ namespace LineTacticsArt
         SpriteRenderer original, body, team;
         BaseController building;
         PropSheet sheet;
-        float worldPerModel, offset;
+        float worldPerModel, offset, startScale;
+        ResourceNode node;
 
         /// <summary>성채 유닛을 세울 때 쓰는, 그림의 바닥 중심과 모형 1 유닛의 월드 크기.</summary>
         public Vector3 Ground { get; private set; }
@@ -18,11 +19,10 @@ namespace LineTacticsArt
         void Start()
         {
             building = GetComponent<BaseController>();
-            var node = GetComponent<ResourceNode>();
+            node = GetComponent<ResourceNode>();
+            startScale = Mathf.Max(0.001f, transform.lossyScale.x);
             original = GetComponentInChildren<SpriteRenderer>();
             if (original == null) { enabled = false; return; }
-
-            if (node != null) sheet = node.resourceType == ResourceType.Iron ? Table.Iron : Table.Oil;
 
             // 원래 그림의 가로 폭을 기준으로 크기를 정한다.
             float width = original.bounds.size.x;
@@ -43,6 +43,8 @@ namespace LineTacticsArt
             offset = -original.bounds.extents.y;
         }
 
+        internal static bool IsBig(ResourceNode node) => Mathf.Abs(node.transform.position.y) < 3f;
+
         void LateUpdate()
         {
             if (building != null)
@@ -55,6 +57,16 @@ namespace LineTacticsArt
                 }
             }
 
+            float grown = 1f;
+            if (node != null)
+            {
+                // 가운데 거점의 대형 자원지(LaneMap 이 매장량과 크기를 키운다)는 전용 그림을 쓴다.
+                bool big = IsBig(node);
+                if (node.resourceType == ResourceType.Iron) sheet = big ? Table.IronBig : Table.Iron;
+                else sheet = big ? Table.OilBig : Table.Oil;
+                grown = transform.lossyScale.x / startScale; // 그림을 붙인 뒤에 커진 만큼
+            }
+
             Sprite sprite = Library.Building(sheet, Mathf.FloorToInt(Time.time * 8f));
             original.enabled = sprite == null;
             body.enabled = sprite != null;
@@ -63,10 +75,10 @@ namespace LineTacticsArt
             body.sprite = sprite;
 
             // 그림의 바닥 원반은 칸 너비의 약 85% 를 차지한다.
-            float world = worldPerModel / (sheet.ortho * 0.85f);
+            float world = worldPerModel * grown / (sheet.ortho * 0.85f);
             Vector3 parent = transform.lossyScale;
             Transform t = body.transform;
-            Vector3 ground = transform.position + View.Up * (offset * 0.4f);
+            Vector3 ground = transform.position + View.Up * (offset * 0.4f * grown);
             ground.z += View.Depth(ground);
             t.SetPositionAndRotation(ground, View.Rotation);
             Ground = ground;

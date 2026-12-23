@@ -13,7 +13,7 @@ namespace LineTacticsArt
         sealed class Zone { public Vector2 center; public SpriteRenderer ring; }
 
         readonly List<Zone> zones = new List<Zone>();
-        Sprite zoneSprite, ringSprite, ironIcon, oilIcon;
+        Sprite zoneSprite, ringSprite, ironIcon, oilIcon, bigIronIcon, bigOilIcon;
         GameObject lobby;
         RaceSelectionUI race;
         float next;
@@ -46,6 +46,8 @@ namespace LineTacticsArt
             ringSprite = Load("Zone/ring", ZoneDiameter);
             ironIcon = Load("World/Resource_Iron", 2.56f);
             oilIcon = Load("World/Resource_Oil", 2.56f);
+            bigIronIcon = Load("World/Resource_Iron_Big", 2.56f);
+            bigOilIcon = Load("World/Resource_Oil_Big", 2.56f);
             BuildLobby();
         }
 
@@ -86,7 +88,8 @@ namespace LineTacticsArt
         {
             foreach (var node in FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
             {
-                Sprite icon = node.resourceType == ResourceType.Iron ? ironIcon : oilIcon;
+                bool big = PropSkin.IsBig(node);
+                Sprite icon = node.resourceType == ResourceType.Iron ? (big ? bigIronIcon : ironIcon) : (big ? bigOilIcon : oilIcon);
                 if (icon != null) node.icon = icon;
             }
         }
