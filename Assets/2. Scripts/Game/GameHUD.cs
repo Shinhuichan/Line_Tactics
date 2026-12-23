@@ -8,8 +8,6 @@ public class GameHUD : MonoBehaviour
 
     private PlayerBot bot;
     private bool helpOpen = false;
-    private float workerCheck;
-    private int workerWarned = int.MaxValue; // 마지막으로 알린 일꾼 수
     private bool debugOpen = false;
     private float scale = 1f;
     private float playTime = 0f;
@@ -51,7 +49,6 @@ public class GameHUD : MonoBehaviour
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         career = null;
-        workerWarned = int.MaxValue;
         playTime = 0f;
         bot = null;
         alerts.Clear();
@@ -79,31 +76,9 @@ public class GameHUD : MonoBehaviour
 
     private static bool Playing => GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
 
-    // 직접 조작할 때는 일꾼을 저절로 뽑지 않는 대신, 일꾼이 크게 모자라면 알려 준다.
-    private void WarnWorkerShortage()
-    {
-        if (!Playing || Arena.Enabled || SpawnManager.I == null) return;
-        workerCheck += Time.deltaTime;
-        if (workerCheck < 2f || playTime < 90f) return;
-        workerCheck = 0f;
-
-        int recommended = WorkerCare.Recommended("Player", WorkerCare.MAIN_WORKERS);
-        int count = 0;
-        foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && u.CompareTag("Player") && UnitKinds.IsWorker(u.unitType)) count++;
-        foreach (var order in SpawnManager.I.Orders("Player"))
-            if (UnitKinds.IsWorker(order.data.type)) count++;
-
-        if (count >= recommended / 2) { workerWarned = int.MaxValue; return; }
-        if (count >= workerWarned) return; // 더 줄었을 때만 다시 알린다
-        workerWarned = count;
-        AddAlert($"⚠ 일꾼 {count}명 (권장 {recommended}명). 일꾼을 더 뽑으세요");
-    }
-
     private void Update()
     {
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
-        WarnWorkerShortage();
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.F1))
         {
