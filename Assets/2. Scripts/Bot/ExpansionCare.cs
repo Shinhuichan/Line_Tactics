@@ -48,6 +48,6 @@ public static class ExpansionCare
             else build.TryBuildPlayerOutpost(policy);
             return false;
         }
-        return army >= ESCORT;
+        return owned == 0 || army >= ESCORT; // 첫 거점은 병력이 없어도 값을 먼저 모은다
     }
 }
