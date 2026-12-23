@@ -24,7 +24,7 @@ public class ArenaRunner : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !Arena.Enabled) return;
+        if (game == null || !Arena.Enabled || GameSettings.MenuOpen) return;
 
         if (!game.isGameStarted)
         {

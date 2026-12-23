@@ -172,7 +172,7 @@ public class EnemyTacticsManager : MonoBehaviour
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
                     u.unitType != UnitType.Worker && u.unitType != UnitType.Slave) army++;
-            if (army < wave.requiredArmy) return false;
+            if (army < Difficulty.AttackArmy(wave.requiredArmy)) return false;
         }
 
         // 1. 유닛 수량 충족 여부 확인

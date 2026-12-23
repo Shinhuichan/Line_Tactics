@@ -93,7 +93,7 @@ public class Feedback : MonoBehaviour
 
     private void Play(AudioClip clip, float volume)
     {
-        if (!muted && audioSource != null && clip != null) audioSource.PlayOneShot(clip, volume);
+        if (!muted && GameSettings.Sound && audioSource != null && clip != null) audioSource.PlayOneShot(clip, volume * GameSettings.Volume * 1.25f);
     }
 
     private void OnSignal(Signals.Kind kind, Vector3 position, Vector3? from)
@@ -107,7 +107,7 @@ public class Feedback : MonoBehaviour
                 break;
             case Signals.Kind.Alert: Play(alert, 0.6f); break;
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
-            case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = 0.6f; break;
+            case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
                 nextHit = Time.unscaledTime + 0.12f;

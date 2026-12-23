@@ -23,7 +23,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
     void Update()
     {
         // 시작 전과 결과 화면에서는 단축키로 시간이 움직이면 안 된다.
-        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver || GameSettings.MenuOpen) return;
         // 단축키 입력 (Space: 일시정지 토글, Tab: 배속 변경)
         if (Input.GetKeyDown(KeyCode.Space)) TogglePause();
         if (Input.GetKeyDown(KeyCode.Tab)) CycleSpeed();

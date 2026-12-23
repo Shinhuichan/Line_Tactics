@@ -1,0 +1,131 @@
+﻿using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+// 봇 대 봇 화면: 로비 왼쪽의 전략 고르기 판과, 경기 중 위쪽의 대결 현황판.
+public class ArenaUI : MonoBehaviour
+{
+    private Canvas canvas;
+    private RectTransform lobby, score;
+    private string shown = "";
+    private float timer;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        var go = new GameObject("[ArenaUI]", typeof(ArenaUI));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    private void Start()
+    {
+        canvas = Ltk.Canvas(transform, "LtkArena", 400);
+        lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 860f);
+        score = Ltk.Area(canvas.transform, 0f, 0f, 760f, 104f);
+        score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
+        score.anchoredPosition = new Vector2(0f, -112f);
+    }
+
+    private void Update()
+    {
+        var game = GameManager.I;
+        if (game == null || canvas == null) return;
+        timer -= Time.unscaledDeltaTime;
+        bool inLobby = !game.isGameStarted;
+        bool watching = !inLobby && Arena.Enabled && (Arena.Running || Arena.Played > 0);
+        lobby.gameObject.SetActive(inLobby);
+        score.gameObject.SetActive(watching);
+        if (inLobby) { if (shown.Length == 0) DrawLobby(); return; }
+        if (watching && timer <= 0f) { timer = 0.5f; DrawScore(); }
+    }
+
+    private static Color FinisherColor(string finisher) =>
+        finisher == "속결" ? Ltk.Red : finisher == "한 방" ? Ltk.Orange : finisher == "조이기" ? Ltk.Green : Ltk.Purple;
+
+    private void DrawLobby()
+    {
+        shown = "lobby";
+        Ltk.Clear(lobby);
+        var panel = Ltk.Box(lobby, 0f, 0f, 556f, Arena.Enabled ? 812f : 78f, Ltk.Paper).transform;
+        Ltk.Button(panel, 12f, 12f, 532f, 54f, Arena.Enabled ? "봇 대 봇 관전: 켬" : "봇 대 봇 관전: 끔",
+                   Arena.Enabled ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                   () => { Arena.Enabled = !Arena.Enabled; Arena.Running = false; DrawLobby(); }, 24f);
+        if (!Arena.Enabled) return;
+
+        for (int team = 0; team < 2; team++)
+        {
+            int side = team;
+            float x = 12f + team * 270f;
+            var head = Ltk.Box(panel, x, 76f, 262f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
+            Ltk.Text(head.transform, 8f, 4f, 246f, 32f, team == 0 ? "내 편 전략" : "적 전략", 22f, Ltk.Cream, TextAlignmentOptions.Center);
+            for (int i = -1; i < StrategyBook.Humanic.Length; i++)
+            {
+                int plan = i;
+                bool on = Arena.Plan[team] == i;
+                var row = Ltk.Button(panel, x, 120f + (i + 1) * 70f, 262f, 66f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                     () => { Arena.Plan[side] = plan; DrawLobby(); }).transform;
+                if (i < 0) { Ltk.Text(row, 10f, 14f, 242f, 38f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
+                Line(row, 5f, StrategyBook.Humanic[i]);
+                Line(row, 34f, StrategyBook.Demonic[i]);
+            }
+        }
+
+        Ltk.Text(panel, 16f, 686f, 532f, 24f, "윗줄은 휴머닉, 아랫줄은 데모닉일 때의 전략입니다", 16f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 16f, 720f, 70f, 36f, "판 수", 20f, Ltk.Ink);
+        int[] games = { 1, 5, 10, 30 };
+        for (int i = 0; i < games.Length; i++)
+        {
+            int value = games[i];
+            Ltk.Button(panel, 90f + i * 114f, 716f, 108f, 40f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.Games = value; DrawLobby(); }, 19f);
+        }
+        Ltk.Text(panel, 16f, 766f, 70f, 36f, "배속", 20f, Ltk.Ink);
+        for (int i = 0; i < 4; i++)
+        {
+            float value = 1 << i;
+            Ltk.Button(panel, 90f + i * 114f, 762f, 108f, 40f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.Speed = value; DrawLobby(); }, 19f);
+        }
+    }
+
+    private static void Line(Transform row, float y, StrategyBook.Plan plan)
+    {
+        var chip = Ltk.Box(row, 8f, y + 2f, 62f, 24f, FinisherColor(plan.finisher));
+        Ltk.Text(chip.transform, 2f, 0f, 58f, 24f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(row, 76f, y, 178f, 28f, plan.name, 18f, Ltk.Ink);
+    }
+
+    private void DrawScore()
+    {
+        int phase = StrategyBook.PhaseAt(SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f);
+        string key = $"{StrategyDirector.PlayerPlanName}|{StrategyDirector.EnemyPlanName}|{phase}|{Arena.MyWins}|{Arena.EnemyWins}|{Arena.Played}|{Arena.Games}";
+        if (shown == key) return;
+        shown = key;
+        Ltk.Clear(score);
+        Side(0f, "내 편", StrategyDirector.PlayerPlanName, Ltk.Blue, phase);
+        Side(460f, "적", StrategyDirector.EnemyPlanName, Ltk.Red, phase);
+        var middle = Ltk.Box(score, 306f, 0f, 148f, 104f, Ltk.Paper).transform;
+        Ltk.Text(middle, 6f, 8f, 136f, 52f, $"{Arena.MyWins} : {Arena.EnemyWins}", 42f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(middle, 6f, 66f, 136f, 28f, $"{Arena.Played} / {Arena.Games}판", 18f, Ltk.Purple, TextAlignmentOptions.Center);
+    }
+
+    private void Side(float x, string who, string plan, Color color, int phase)
+    {
+        var card = Ltk.Box(score, x, 0f, 300f, 104f, color).transform;
+        Ltk.Text(card, 12f, 6f, 276f, 22f, who, 16f, Ltk.Cream);
+        Ltk.Text(card, 12f, 30f, 276f, 34f, plan, 24f, Ltk.Cream);
+        string[] names = { "초반", "중반", "후반" };
+        for (int i = 0; i < 3; i++)
+        {
+            var step = Ltk.Box(card, 12f + i * 94f, 70f, 88f, 26f, i == phase ? Ltk.Gold : i < phase ? Ltk.Shade : Ltk.Card);
+            Ltk.Text(step.transform, 2f, 1f, 84f, 24f, names[i], 15f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+    }
+}

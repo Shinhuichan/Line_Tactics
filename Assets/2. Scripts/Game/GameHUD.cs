@@ -94,7 +94,12 @@ public class GameHUD : MonoBehaviour
             foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = debugOpen;
         }
 
-        if (Input.GetKeyDown(KeyCode.Escape)) CloseWindows();
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (GameSettings.MenuOpen) MenuUI.CloseMenu();
+            else if (!CloseWindows()) MenuUI.ToggleSettings();
+        }
+        if (GameSettings.MenuOpen) return;
 
         if (!Playing) return;
         if (bot == null) bot = FindFirstObjectByType<PlayerBot>();
@@ -214,13 +219,19 @@ public class GameHUD : MonoBehaviour
             if (b != null && !b.isOutpost && b.CompareTag("Player")) { LookAt(b.transform.position.y); return; }
     }
 
-    private void CloseWindows()
+    private bool CloseWindows()
     {
+        bool closed = helpOpen || SquadPanel.IsPicking;
         helpOpen = false;
         var squads = FindFirstObjectByType<SquadPanel>();
         if (squads != null) squads.CancelPick();
         var upgrade = FindFirstObjectByType<UpgradeUI>();
-        if (upgrade != null) upgrade.CloseUI();
+        if (upgrade != null && upgrade.uiPanel != null && upgrade.uiPanel.activeSelf)
+        {
+            upgrade.CloseUI();
+            closed = true;
+        }
+        return closed;
     }
 
     // ───────── 명령 ─────────
@@ -289,51 +300,6 @@ public class GameHUD : MonoBehaviour
     }
 
     // ───────── 화면 ─────────
-    // 로비 왼쪽: 봇 대 봇 설정. 켠 뒤 종족을 누르면 내 편도 봇이 조작한다.
-    private void DrawArenaSetup()
-    {
-        var box = new Rect(24, 140, 380, Arena.Enabled ? 330 : 64);
-        GUI.Box(box, "");
-        if (GUI.Button(new Rect(36, 150, 356, 44), Arena.Enabled ? "봇 대 봇: 켬" : "봇 대 봇: 끔"))
-        {
-            Arena.Enabled = !Arena.Enabled;
-            Arena.Running = false;
-        }
-        if (!Arena.Enabled) return;
-
-        PlanRow(208, "내 편", 0);
-        PlanRow(262, "적", 1);
-        Choice(316, "판 수", $"{Arena.Games}판", () => Arena.Games = Arena.Games == 1 ? 5 : Arena.Games == 5 ? 10 : Arena.Games == 10 ? 30 : 1);
-        Choice(370, "배속", $"{(int)Arena.Speed}배", () => Arena.Speed = Arena.Speed >= 8f ? 1f : Arena.Speed * 2f);
-        GUI.Label(new Rect(36, 428, 360, 30), "이제 종족을 누르면 시작합니다");
-    }
-
-    private void Choice(float y, string label, string value, System.Action next)
-    {
-        GUI.Label(new Rect(40, y + 8, 90, 30), label);
-        if (GUI.Button(new Rect(132, y, 260, 44), value)) next();
-    }
-
-    // 전략은 번호로 고른다. 종족에 따라 이름이 달라 둘 다 보여 준다.
-    private void PlanRow(float y, string label, int team)
-    {
-        int pick = Arena.Plan[team];
-        string name = pick < 0 ? "무작위" : $"{StrategyBook.Humanic[pick].name} / {StrategyBook.Demonic[pick].name}";
-        GUI.skin.button.fontSize = 15;
-        Choice(y, label, name, () => Arena.Plan[team] = pick >= 6 ? -1 : pick + 1);
-        GUI.skin.button.fontSize = 20;
-    }
-
-    // 봇 대 봇 중에는 위쪽에 전략과 전적을 보여 준다.
-    private void DrawArenaScore(float width)
-    {
-        if (!Arena.Enabled || !Arena.Running && Arena.Played == 0) return;
-        var rect = new Rect((width - 640) * 0.5f, 130, 640, 66);
-        GUI.Box(rect, "");
-        GUI.Label(new Rect(rect.x + 12, rect.y + 4, 620, 28), $"{StrategyDirector.PlayerPlanName}  vs  {StrategyDirector.EnemyPlanName}");
-        GUI.Label(new Rect(rect.x + 12, rect.y + 34, 620, 28), $"봇 대 봇 {Arena.Played}/{Arena.Games}판 끝   내 편 {Arena.MyWins}승 : 적 {Arena.EnemyWins}승");
-    }
-
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
     private void DrawDifficulty(float width)
     {
@@ -349,7 +315,7 @@ public class GameHUD : MonoBehaviour
 
     private void OnGUI()
     {
-        if (GameManager.I == null) return;
+        if (GameManager.I == null || GameSettings.MenuOpen) return; // 창이 열려 있으면 그 위에 그리지 않는다
         // UILayout의 캔버스와 같은 비율을 써서 좁은 화면에서도 서로 어긋나지 않게 한다.
         scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
@@ -359,9 +325,8 @@ public class GameHUD : MonoBehaviour
         GUI.skin.box.fontSize = 20;
         GUI.skin.label.wordWrap = false;
         float width = Screen.width / scale;
-        DrawArenaScore(width);
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); DrawArenaSetup(); return; }
+        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); return; }
 
         DrawSituation(width);
         DrawSpeedBar(width);
@@ -413,7 +378,7 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow == null) upgradeWindow = FindFirstObjectByType<UpgradeUI>();
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
-        float y = 116f;
+        float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 222f : 116f; // 대결 현황판 아래
         foreach (var alert in alerts)
         {
             if (Time.unscaledTime - alert.time > 8f) continue;
@@ -437,7 +402,7 @@ public class GameHUD : MonoBehaviour
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
-            "F1 봇 상태 보기   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
+            "I 백과사전   F1 봇 상태   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
             "아군 거점 오른쪽 클릭: 생산 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");

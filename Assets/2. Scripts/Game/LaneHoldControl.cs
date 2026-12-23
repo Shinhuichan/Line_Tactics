@@ -50,7 +50,7 @@ public class LaneHoldControl : MonoBehaviour
 
     private void Update()
     {
-        if (GameManager.I == null || GameManager.I.IsGameOver) return;
+        if (GameManager.I == null || GameManager.I.IsGameOver || GameSettings.MenuOpen) return;
         if (Input.GetKeyDown(KeyCode.Q)) Press(LaneHold.Front(LaneMap.LEFT));
         if (Input.GetKeyDown(KeyCode.E)) Press(LaneHold.Front(LaneMap.RIGHT));
         if (Input.GetMouseButtonDown(0)) Click(false);

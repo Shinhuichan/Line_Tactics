@@ -50,8 +50,23 @@ public partial class SpawnManager
         return Mathf.Min(cap, GameRules.MAX_POPULATION);
     }
 
+    // 살아 있거나 안에 들어가 있거나 예약 중인 전투 병력의 인구
+    private int ArmyPopulation(string teamTag)
+    {
+        int used = UsedPopulation(teamTag);
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && !unit.isDead && unit.CompareTag(teamTag) && IsWorker(unit.unitType)) used -= GameRules.Population(unit.unitType);
+        foreach (var order in Orders(teamTag))
+            if (IsWorker(order.data.type)) used -= GameRules.Population(order.data.type);
+        return used;
+    }
+
+    private static bool IsWorker(UnitType type) => type == UnitType.Worker || type == UnitType.Slave;
+
     public bool IsPopulationFull(string teamTag, UnitType type)
     {
+        if (teamTag == "Enemy" && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit)
+            return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
     }
 

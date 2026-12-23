@@ -43,7 +43,7 @@ public class VerticalScrollCamera : MonoBehaviour
         // 시작 시 현재 카메라 위치를 목표 지점으로 설정 (튀는 현상 방지)
         _targetPosition = transform.position;
 
-        if (confineCursor)
+        if (confineCursor && GameSettings.ConfineCursor)
         {
             Cursor.lockState = CursorLockMode.Confined; // 마우스가 게임 창 밖으로 나가지 않음
         }
@@ -51,6 +51,7 @@ public class VerticalScrollCamera : MonoBehaviour
 
     void Update()
     {
+        if (GameSettings.MenuOpen) return;
         HandleInput();
         MoveCamera();
     }
@@ -63,29 +64,29 @@ public class VerticalScrollCamera : MonoBehaviour
         float vInput = Input.GetAxisRaw("Vertical"); // -1, 0, 1
         if (vInput != 0)
         {
-            moveY += vInput * keyboardSpeed;
+            moveY += vInput * keyboardSpeed * GameSettings.CameraSpeed;
         }
 
         // 2. 마우스 엣지 스크롤 (화면 가장자리)
-        if (useEdgeScrolling)
+        if (useEdgeScrolling && GameSettings.EdgeScroll)
         {
             Vector3 mousePos = Input.mousePosition;
             
             // 화면 상단 (위로 이동)
             if (mousePos.y >= Screen.height - edgeThickness)
             {
-                moveY += edgeScrollSpeed;
+                moveY += edgeScrollSpeed * GameSettings.CameraSpeed;
             }
             // 화면 하단 (아래로 이동)
             else if (mousePos.y <= edgeThickness)
             {
-                moveY -= edgeScrollSpeed;
+                moveY -= edgeScrollSpeed * GameSettings.CameraSpeed;
             }
         }
 
         // 3. 목표 위치 갱신 (프레임 보정 적용)
         // X, Z는 현재 위치 고정, Y만 변경
-        _targetPosition += Vector3.up * moveY * Time.deltaTime;
+        _targetPosition += Vector3.up * moveY * Time.unscaledDeltaTime; // 배속과 일시정지에 영향받지 않는다
 
         // 4. 맵 밖으로 나가지 않게 가두기 (Clamp)
         _targetPosition.y = Mathf.Clamp(_targetPosition.y, minY, maxY);
@@ -97,7 +98,8 @@ public class VerticalScrollCamera : MonoBehaviour
     {
         // 🌟 [핵심] 목표 지점까지 부드럽게 감속하며 이동 (SmoothDamp)
         // Lerp보다 훨씬 자연스러운 관성 효과를 줍니다.
-        transform.position = Vector3.SmoothDamp(transform.position, _targetPosition, ref _currentVelocity, smoothTime);
+        transform.position = Vector3.SmoothDamp(transform.position, _targetPosition, ref _currentVelocity, smoothTime,
+                                                Mathf.Infinity, Time.unscaledDeltaTime);
     }
 
     // 🎨 에디터에서 이동 가능 범위를 눈으로 보여주는 기능

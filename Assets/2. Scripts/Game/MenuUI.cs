@@ -1,0 +1,367 @@
+﻿using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+// 백과사전(I)과 환경설정(Esc). 열려 있는 동안 게임은 멈춘다.
+public class MenuUI : MonoBehaviour
+{
+    private enum Page { None, Codex, Settings }
+
+    private static MenuUI instance;
+    private Canvas canvas;
+    private RectTransform shade, window, body;
+    private Page page;
+    private float timeBefore = 1f;
+    private int tab;               // 0 휴머닉, 1 데모닉, 2 업그레이드
+    private UnitData chosen;
+    private const float W = 1400f, H = 860f;
+
+    private class Entry { public UnitData data; public string kind; }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        var go = new GameObject("[Menu]", typeof(MenuUI));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    public static void ToggleSettings() { if (instance != null) instance.Toggle(Page.Settings); }
+    public static void CloseMenu() { if (instance != null) instance.Close(); }
+
+    private void Awake()
+    {
+        instance = this;
+        GameSettings.MenuOpen = false;
+        Load();
+    }
+
+    private void Start()
+    {
+        canvas = Ltk.Canvas(transform, "LtkMenu", 1000);
+        var root = canvas.transform;
+        var corner = Ltk.Area(root, 0f, 0f, 0f, 0f);
+        corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(1f, 1f);
+        corner.anchoredPosition = new Vector2(-10f, -56f);
+        corner.sizeDelta = new Vector2(306f, 40f);
+        Ltk.Button(corner, 0f, 0f, 160f, 40f, "백과사전 (I)", Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), 18f);
+        Ltk.Button(corner, 166f, 0f, 140f, 40f, "설정 (Esc)", Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), 18f);
+    }
+
+    private void OnDestroy() => GameSettings.MenuOpen = false;
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
+    }
+
+    private void Toggle(Page next)
+    {
+        if (page == next) { Close(); return; }
+        if (page == Page.None)
+        {
+            timeBefore = Time.timeScale;
+            Time.timeScale = 0f;
+            GameSettings.MenuOpen = true;
+        }
+        page = next;
+        Build();
+    }
+
+    private void Close()
+    {
+        if (page == Page.None) return;
+        page = Page.None;
+        Save();
+        if (shade != null) Destroy(shade.gameObject);
+        Time.timeScale = timeBefore;
+        GameSettings.MenuOpen = false;
+    }
+
+    private void Build()
+    {
+        if (shade != null) Destroy(shade.gameObject);
+        var dim = Ltk.Box(canvas.transform, 0f, 0f, 0f, 0f, new Color(0.08f, 0.07f, 0.1f, 0.72f), false);
+        shade = dim.rectTransform;
+        shade.anchorMin = Vector2.zero;
+        shade.anchorMax = Vector2.one;
+        shade.pivot = new Vector2(0.5f, 0.5f);
+        shade.anchoredPosition = Vector2.zero;
+        shade.sizeDelta = Vector2.zero;
+
+        window = Ltk.Box(shade, 0f, 0f, W, H, Ltk.Paper).rectTransform;
+        window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
+        window.anchoredPosition = Vector2.zero;
+
+        var head = Ltk.Box(window, 16f, 14f, W - 32f, 66f, page == Page.Codex ? Ltk.Blue : Ltk.Purple);
+        Ltk.Text(head.transform, 24f, 8f, 500f, 50f, page == Page.Codex ? "백과사전" : "환경설정", 34f, Ltk.Cream);
+        Ltk.Button(head.transform, W - 32f - 150f, 10f, 134f, 46f, "닫기", Ltk.Cream, Ltk.Ink, Close);
+        body = Ltk.Area(window, 16f, 92f, W - 32f, H - 108f);
+        Draw();
+    }
+
+    private void Draw()
+    {
+        Ltk.Clear(body);
+        if (page == Page.Codex) DrawCodex();
+        else DrawSettings();
+    }
+
+    // ───────── 백과사전 ─────────
+    private List<Entry> Entries(UnitRace race)
+    {
+        var list = new List<Entry>();
+        var build = ConstructionManager.I;
+        var spawn = SpawnManager.I;
+        bool demonic = race == UnitRace.Demonic;
+        if (spawn != null)
+        {
+            var units = demonic ? spawn.demonicUnits : spawn.humanicUnits;
+            if (units != null)
+                foreach (var u in units)
+                    if (u != null && list.Find(e => e.data == u) == null) list.Add(new Entry { data = u, kind = "유닛" });
+        }
+        if (build != null)
+        {
+            Add(list, demonic ? build.demonicMainBaseData : build.humanicMainBaseData, "본진");
+            Add(list, demonic ? build.demonicOutpostData : build.humanicOutpostData, "확장 거점");
+        }
+        if (spawn != null && spawn.baseDefenseUnits != null)
+            foreach (var u in spawn.baseDefenseUnits)
+                if (u != null && u.race == race && list.Find(e => e.data == u) == null) Add(list, u, "거점 방어");
+        return list;
+    }
+
+    private static void Add(List<Entry> list, UnitData data, string kind)
+    {
+        if (data != null) list.Add(new Entry { data = data, kind = kind });
+    }
+
+    private void DrawCodex()
+    {
+        string[] tabs = { "휴머닉", "데모닉", "업그레이드" };
+        for (int i = 0; i < tabs.Length; i++)
+        {
+            int index = i;
+            Ltk.Button(body, i * 186f, 0f, 178f, 48f, tabs[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { tab = index; chosen = null; Draw(); });
+        }
+        if (tab == 2) { DrawUpgrades(); return; }
+
+        var entries = Entries(tab == 1 ? UnitRace.Demonic : UnitRace.Humanic);
+        if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
+        var current = entries.Find(e => e.data == chosen) ?? entries[0];
+        chosen = current.data;
+
+        for (int i = 0; i < entries.Count && i < 25; i++)
+        {
+            var entry = entries[i];
+            float x = (i % 5) * 132f, y = 60f + (i / 5) * 138f;
+            var button = Ltk.Button(body, x, y, 124f, 130f, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                    () => { chosen = entry.data; Draw(); });
+            Icon(button.transform, 22f, 8f, 80f, entry.data.icon);
+            Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+        Detail(current, entries);
+    }
+
+    private static void Icon(Transform parent, float x, float y, float size, Sprite sprite)
+    {
+        var image = Ltk.Box(parent, x, y, size, size, sprite != null ? Color.white : (Color)Ltk.Shade, false);
+        image.name = "LtkIcon";
+        if (sprite != null) image.sprite = sprite;
+        image.preserveAspect = true;
+        image.raycastTarget = false;
+    }
+
+    private void Detail(Entry entry, List<Entry> all)
+    {
+        var d = entry.data;
+        var card = Ltk.Box(body, 676f, 60f, 692f, 690f, Ltk.Card).transform;
+        Icon(card, 22f, 22f, 150f, d.icon);
+        Ltk.Text(card, 190f, 22f, 480f, 48f, d.unitName, 34f, Ltk.Ink);
+
+        var tags = new List<(string, Color)> { (entry.kind, Ltk.Purple) };
+        if (entry.kind == "유닛" || entry.kind == "거점 방어")
+        {
+            tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
+            if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
+            tags.Add(d.isRangedUnit ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
+        }
+        for (int i = 0; i < tags.Count; i++)
+        {
+            var chip = Ltk.Box(card, 190f + i * 118f, 78f, 110f, 34f, tags[i].Item2);
+            Ltk.Text(chip.transform, 4f, 2f, 102f, 30f, tags[i].Item1, 17f, Ltk.Cream, TextAlignmentOptions.Center);
+        }
+
+        bool building = entry.kind == "본진" || entry.kind == "확장 거점";
+        string cost = entry.kind == "본진" ? "처음부터 있음" : $"철 {d.ironCost}   기름 {d.oilCost}";
+        string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
+        Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
+
+        var about = Ltk.Text(card, 22f, 188f, 648f, 110f,
+                             string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+        about.textWrappingMode = TextWrappingModes.Normal;
+
+        // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
+        float y = 314f;
+        Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
+        Bar(card, ref y, "방어력", d.defense, Max(all, building, u => u.defense), Ltk.Blue, $"{d.defense:0}");
+        if (building) return;
+        Bar(card, ref y, "공격력", d.attackDamage, Max(all, false, u => u.attackDamage), Ltk.Red, $"{d.attackDamage:0}");
+        Bar(card, ref y, "공격 간격", d.attackCooldown, Max(all, false, u => u.attackCooldown), Ltk.Orange, $"{d.attackCooldown:0.0}초");
+        Bar(card, ref y, "초당 피해", Dps(d), Max(all, false, Dps), Ltk.Red, $"{Dps(d):0.0}");
+        Bar(card, ref y, "사거리", d.attackRange, Max(all, false, u => u.attackRange), Ltk.Purple, $"{d.attackRange:0.0}");
+        Bar(card, ref y, "이동 속도", d.moveSpeed, Max(all, false, u => u.moveSpeed), Ltk.Gold, $"{d.moveSpeed:0.00}");
+    }
+
+    private static float Dps(UnitData d) => d.attackCooldown > 0f ? d.attackDamage / d.attackCooldown : 0f;
+
+    private static float Max(List<Entry> all, bool buildings, System.Func<UnitData, float> value)
+    {
+        float max = 0.001f;
+        foreach (var e in all)
+            if ((e.kind == "본진" || e.kind == "확장 거점") == buildings) max = Mathf.Max(max, value(e.data));
+        return max;
+    }
+
+    private static void Bar(Transform card, ref float y, string label, float value, float max, Color color, string shown)
+    {
+        Ltk.Text(card, 22f, y, 130f, 34f, label, 20f, Ltk.Ink);
+        Ltk.Box(card, 160f, y + 6f, 400f, 22f, Ltk.Shade);
+        float width = 400f * Mathf.Clamp01(value / max);
+        if (width > 4f) Ltk.Box(card, 160f, y + 6f, Mathf.Max(30f, width), 22f, color);
+        Ltk.Text(card, 574f, y, 100f, 34f, shown, 20f, Ltk.Ink, TextAlignmentOptions.Right);
+        y += 48f;
+    }
+
+    private void DrawUpgrades()
+    {
+        if (UpgradeManager.I == null || UpgradeManager.I.allUpgrades == null) return;
+        var columns = new[] { new List<UpgradeData>(), new List<UpgradeData>(), new List<UpgradeData>() };
+        foreach (var u in UpgradeManager.I.allUpgrades)
+            if (u != null) columns[u.isCommonUpgrade ? 0 : u.raceRequirement == UnitRace.Demonic ? 2 : 1].Add(u);
+        string[] heads = { "공통", "휴머닉", "데모닉" };
+        for (int c = 0; c < 3; c++)
+        {
+            float x = c * 458f;
+            var head = Ltk.Box(body, x, 58f, 450f, 40f, c == 0 ? Ltk.Purple : c == 1 ? Ltk.Blue : Ltk.Red);
+            Ltk.Text(head.transform, 12f, 4f, 420f, 32f, heads[c], 22f, Ltk.Cream, TextAlignmentOptions.Center);
+            float h = Mathf.Min(96f, 642f / Mathf.Max(1, columns[c].Count));
+            for (int i = 0; i < columns[c].Count; i++)
+            {
+                var u = columns[c][i];
+                var card = Ltk.Box(body, x, 106f + i * h, 450f, h - 3f, Ltk.Card).transform;
+                Icon(card, 8f, 6f, Mathf.Min(48f, h - 14f), u.icon);
+                Ltk.Text(card, 66f, 3f, 180f, 26f, u.upgradeName, 19f, Ltk.Ink);
+                Ltk.Text(card, 246f, 3f, 194f, 26f, $"철 {u.ironCost} 기름 {u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 15f, Ltk.Purple, TextAlignmentOptions.Right);
+                var text = Ltk.Text(card, 66f, 29f, 374f, h - 36f, (u.description ?? "").Replace("\\n", "\n"), 16f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+                text.textWrappingMode = TextWrappingModes.Normal;
+            }
+        }
+    }
+
+    // ───────── 환경설정 ─────────
+    private void DrawSettings()
+    {
+        var left = Ltk.Box(body, 0f, 0f, 678f, 750f, Ltk.Card).transform;
+        Section(left, 18f, "소리", Ltk.Orange);
+        Toggle(left, 80f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
+        Stepper(left, 148f, "음량", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
+                d => GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f));
+        Section(left, 236f, "카메라", Ltk.Blue);
+        Stepper(left, 298f, "이동 속도", $"{GameSettings.CameraSpeed:0.00}배", (GameSettings.CameraSpeed - 0.5f) / 1.5f,
+                d => GameSettings.CameraSpeed = Mathf.Clamp(GameSettings.CameraSpeed + d * 0.25f, 0.5f, 2f));
+        Toggle(left, 366f, "화면 가장자리 이동", GameSettings.EdgeScroll, v => GameSettings.EdgeScroll = v);
+        Toggle(left, 434f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
+        Toggle(left, 502f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
+        Section(left, 590f, "화면", Ltk.Green);
+        Toggle(left, 652f, "전체 화면", Screen.fullScreen, v => Screen.fullScreen = v);
+
+        var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
+        Section(right, 18f, "적 난이도", Ltk.Red);
+        for (int i = 0; i < 3; i++)
+        {
+            var level = (Difficulty.Level)i;
+            Ltk.Button(right, 24f + i * 212f, 80f, 204f, 54f, Difficulty.Name(level),
+                       Difficulty.Current == level ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { Difficulty.Current = level; Draw(); }, 22f);
+        }
+        Section(right, 160f, "단축키", Ltk.Purple);
+        string[,] keys =
+        {
+            { "F / C / V", "총공격, 전진, 후퇴" }, { "G", "갈래 바꾸기" }, { "Q / E", "왼쪽, 오른쪽 버티기" },
+            { "Space / Tab", "일시정지, 배속" }, { "W S", "카메라 이동" }, { "B / N", "본진, 마지막 경보" },
+            { "I / Esc", "백과사전, 설정" }, { "F9", "봇 대 봇" },
+        };
+        for (int i = 0; i < keys.GetLength(0); i++)
+        {
+            var cap = Ltk.Box(right, 24f, 222f + i * 44f, 170f, 38f, Ltk.Shade);
+            Ltk.Text(cap.transform, 6f, 3f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(right, 212f, 225f + i * 44f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
+        }
+        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); Apply(); Draw(); });
+        if (GameManager.I != null && GameManager.I.isGameStarted)
+            Ltk.Button(right, 236f, 600f, 204f, 58f, "처음부터 다시", Ltk.Orange, Ltk.Cream, () => { Arena.Running = false; Close(); GameManager.I.RestartGame(); });
+        Ltk.Button(right, 448f, 600f, 204f, 58f, "게임 종료", Ltk.Red, Ltk.Cream, () => { Save(); Application.Quit(); });
+    }
+
+    private static void Section(Transform parent, float y, string title, Color color)
+    {
+        var bar = Ltk.Box(parent, 18f, y, 642f, 46f, color);
+        Ltk.Text(bar.transform, 16f, 6f, 600f, 34f, title, 24f, Ltk.Cream);
+    }
+
+    private void Toggle(Transform parent, float y, string label, bool on, System.Action<bool> set)
+    {
+        Ltk.Text(parent, 32f, y + 10f, 360f, 36f, label, 22f, Ltk.Ink);
+        Ltk.Button(parent, 500f, y, 150f, 56f, on ? "켬" : "끔", on ? Ltk.Green : Ltk.Shade, on ? Ltk.Cream : Ltk.Ink,
+                   () => { set(!on); Apply(); Draw(); }, 22f);
+    }
+
+    private void Stepper(Transform parent, float y, string label, string shown, float fill, System.Action<int> step)
+    {
+        Ltk.Text(parent, 32f, y + 10f, 180f, 36f, label, 22f, Ltk.Ink);
+        Ltk.Button(parent, 220f, y, 62f, 56f, "-", Ltk.Paper, Ltk.Ink, () => { step(-1); Apply(); Draw(); }, 30f);
+        Ltk.Box(parent, 292f, y + 17f, 190f, 22f, Ltk.Shade);
+        if (fill > 0.02f) Ltk.Box(parent, 292f, y + 17f, Mathf.Max(30f, 190f * fill), 22f, Ltk.Gold);
+        Ltk.Button(parent, 492f, y, 62f, 56f, "+", Ltk.Paper, Ltk.Ink, () => { step(1); Apply(); Draw(); }, 30f);
+        Ltk.Text(parent, 562f, y + 10f, 92f, 36f, shown, 20f, Ltk.Ink, TextAlignmentOptions.Right);
+    }
+
+    // ───────── 저장 ─────────
+    private static void Load()
+    {
+        GameSettings.Volume = PlayerPrefs.GetFloat("lt.volume", 0.8f);
+        GameSettings.CameraSpeed = PlayerPrefs.GetFloat("lt.camera", 1f);
+        GameSettings.Sound = PlayerPrefs.GetInt("lt.sound", 1) == 1;
+        GameSettings.EdgeScroll = PlayerPrefs.GetInt("lt.edge", 1) == 1;
+        GameSettings.ScreenShake = PlayerPrefs.GetInt("lt.shake", 1) == 1;
+        GameSettings.ConfineCursor = PlayerPrefs.GetInt("lt.confine", 1) == 1;
+        Difficulty.Current = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.difficulty", 1), 0, 2);
+        Apply();
+    }
+
+    private static void Save()
+    {
+        PlayerPrefs.SetFloat("lt.volume", GameSettings.Volume);
+        PlayerPrefs.SetFloat("lt.camera", GameSettings.CameraSpeed);
+        PlayerPrefs.SetInt("lt.sound", GameSettings.Sound ? 1 : 0);
+        PlayerPrefs.SetInt("lt.edge", GameSettings.EdgeScroll ? 1 : 0);
+        PlayerPrefs.SetInt("lt.shake", GameSettings.ScreenShake ? 1 : 0);
+        PlayerPrefs.SetInt("lt.confine", GameSettings.ConfineCursor ? 1 : 0);
+        PlayerPrefs.SetInt("lt.difficulty", (int)Difficulty.Current);
+        PlayerPrefs.Save();
+    }
+
+    private static void Apply()
+    {
+        Cursor.lockState = GameSettings.ConfineCursor ? CursorLockMode.Confined : CursorLockMode.None;
+    }
+}
