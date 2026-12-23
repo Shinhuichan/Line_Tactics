@@ -15,3 +15,13 @@
 - 엔젤릭: 그림만 준비돼 있습니다. `UnitType` 에 `AngelServant, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel` 이름을 추가하면 자동으로 붙습니다(초상은 `Icons/Unit_<이름>`). 종족이 Angelic 인 성채와 움막은 전용 그림을 씁니다.
 - 팀 구분: 발밑 고리 색으로 표시합니다. 유닛 색은 종족 색입니다.
 - `.meta` 파일은 Unity에서 처음 열 때 생깁니다. 생긴 뒤 함께 커밋해 주세요.
+
+## 건물 프로필과 단추 그림
+
+`Runtime/LTSymbols.cs` 가 실행 중에 붙입니다. 메뉴를 누르지 않아도 게임 화면에는 나옵니다.
+
+- 성채와 움막의 프로필: `Resources/LTArt/Icons/Building_*.png`
+- 명령, 종족, 업그레이드 단추와 자원 표시, 깃발과 화살표: `Resources/LTArt/Symbols/`
+- 굽는 스크립트: `ArtSource/uiicons.py`
+
+`LineTactics Art > 새 아이콘 적용` 은 건물 데이터의 아이콘도 바꿉니다. 이전 버전은 데모닉 움막에 검사 그림을 잘못 넣었는데, 다시 누르면 바로잡힙니다.
