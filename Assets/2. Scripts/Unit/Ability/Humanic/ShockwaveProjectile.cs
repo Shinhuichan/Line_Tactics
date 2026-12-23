@@ -11,7 +11,7 @@ public class ShockwaveProjectile : MonoBehaviour
     private string targetBaseTag;
 
     private Vector3 startPos;
-    private HashSet<int> hitTargets = new HashSet<int>();
+    private HashSet<EntityId> hitTargets = new HashSet<EntityId>();
 
     public void Initialize(float dmg, float spd, float dist, float knockback, string enemyTag, string baseTag)
     {
@@ -56,8 +56,8 @@ public class ShockwaveProjectile : MonoBehaviour
     {
         if (other.CompareTag(targetTag) || other.CompareTag(targetBaseTag))
         {
-            if (hitTargets.Contains(other.gameObject.GetInstanceID())) return;
-            hitTargets.Add(other.gameObject.GetInstanceID());
+            if (hitTargets.Contains(other.gameObject.GetEntityId())) return;
+            hitTargets.Add(other.gameObject.GetEntityId());
 
             UnitController enemyUnit = other.GetComponent<UnitController>();
             if (enemyUnit != null)
