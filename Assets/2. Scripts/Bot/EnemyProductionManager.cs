@@ -20,7 +20,7 @@ public class EnemyProductionManager : MonoBehaviour
 
     private WorkerCare care;
     private float workerTimer;
-    private bool savingForWorker;
+    private bool savingForWorker, savingForBase;
     public WorkerCare Workers => care;
 
     public void Initialize(EnemyBot bot)
@@ -99,7 +99,10 @@ public class EnemyProductionManager : MonoBehaviour
         workerTimer += Time.deltaTime;
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
-        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, Difficulty.Ready(1), out bool bought);
+        savingForBase = ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
+        // 거점 값을 모으는 동안에는 기본 인원이 찬 일꾼 생산도 잠시 미룬다.
+        bool mayHire = Difficulty.Ready(1) && (!savingForBase || care.Count < WorkerCare.CORE_WORKERS);
+        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
         if (bought) { Difficulty.Used(1); }
     }
 
@@ -155,7 +158,7 @@ public class EnemyProductionManager : MonoBehaviour
         if (buildQueue.Count > 0)
         {
             BuildStep nextStep = buildQueue.Peek();
-            if (savingForWorker && nextStep.stepType != BuildStepType.Expansion) return;
+            if ((savingForWorker || savingForBase) && nextStep.stepType != BuildStepType.Expansion) return;
             
             CalculateStepCost(nextStep, out reservedIron, out reservedOil);
 

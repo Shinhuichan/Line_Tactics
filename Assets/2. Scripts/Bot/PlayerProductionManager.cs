@@ -17,7 +17,7 @@ public class PlayerProductionManager : MonoBehaviour
 
     private WorkerCare care;
     private float workerTimer;
-    private bool savingForWorker;
+    private bool savingForWorker, savingForBase;
     public WorkerCare Workers => care;
 
     public void Initialize(PlayerBot bot)
@@ -99,7 +99,9 @@ public class PlayerProductionManager : MonoBehaviour
         workerTimer += Time.deltaTime;
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
-        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, true, out bool bought);
+        savingForBase = brain.autoPlay && ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
+        bool mayHire = !savingForBase || care.Count < WorkerCare.CORE_WORKERS;
+        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
         if (bought) {  }
     }
 
@@ -135,7 +137,7 @@ public class PlayerProductionManager : MonoBehaviour
         if (buildQueue.Count > 0)
         {
             BuildStep nextStep = buildQueue.Peek();
-            if (savingForWorker && nextStep.stepType != BuildStepType.Expansion) return;
+            if ((savingForWorker || savingForBase) && nextStep.stepType != BuildStepType.Expansion) return;
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 
 

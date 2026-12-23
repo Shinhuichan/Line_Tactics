@@ -6,7 +6,11 @@ public partial class UnitController
 {
     public float maxShield;
     public bool isDecoy;                 // 잔영무사의 분신
-    public int wings;                    // 방주의 빛날개
+    public int wings;                    // 살아 있는 빛날개 수
+    private readonly System.Collections.Generic.List<UnitController> wingUnits = new System.Collections.Generic.List<UnitController>();
+    private UnitController ark;          // 빛날개가 따르는 방주
+    private int life, arkLife, arkSlot;         // 풀에서 다시 꺼낸 방주를 옛 빛날개가 따라가지 않게
+    private bool wingsMade;
     public bool Cocooned => cocoonTimer > 0f;
 
     private float baseShield, blinkTimer, rayTimer, decoyTimer, decoyLife, wingTimer, wingDamage, cocoonTimer, auraTimer;
@@ -25,7 +29,7 @@ public partial class UnitController
         blinkTimer = 0f; rayTimer = 0f; rayStacks = 0; rayTarget = null;
         decoyTimer = 4f; decoyLife = 0f; decoy = null;
         cocoonTimer = 0f; auraTimer = 0f; wingTimer = 0f; wingDamage = 0f;
-        wings = data.type == UnitType.Ark ? (Has("ARK_WINGS") ? 8 : 6) : 0;
+        wings = 0; wingUnits.Clear(); wingsMade = false; ark = null; life++;
     }
 
     // 기본 강화 3단계: 공격은 전 종족, 방어는 휴머닉, 체력은 데모닉, 보호막은 엔젤릭
@@ -88,6 +92,7 @@ public partial class UnitController
     private bool TickAngel()
     {
         if (unitRace != UnitRace.Angelic) return false;
+        if (unitType == UnitType.ArkWing) { TickWingUnit(); return true; }
 
         if (cocoonTimer > 0f)
         {
@@ -212,12 +217,67 @@ public partial class UnitController
                 u.currentShield = Mathf.Min(u.maxShield, u.currentShield + amount);
     }
 
+    // 방주는 직접 쏘지 않고 빛날개를 만들어 내보낸다. 빛날개는 따로 움직이는 유닛이라 방주가 잠들어도 싸운다.
     private void TickWings()
     {
         int max = Has("ARK_WINGS") ? 8 : 6;
-        if (wings >= max) { wingTimer = 0f; return; }
-        wingTimer += Time.deltaTime;
-        if (wingTimer >= (Has("ARK_REPAIR") ? 5f : 8f)) { wingTimer = 0f; wings++; }
+        wingUnits.RemoveAll(w => w == null || w.isDead || !w.gameObject.activeSelf || w.ark != this);
+        if (!wingsMade)
+        {
+            wingsMade = true;
+            for (int i = 0; i < max; i++) MakeWing();
+        }
+        else if (wingUnits.Count >= max) wingTimer = 0f;
+        else
+        {
+            wingTimer += Time.deltaTime;
+            if (wingTimer >= (Has("ARK_REPAIR") ? 5f : 8f)) { wingTimer = 0f; MakeWing(); }
+        }
+        wings = wingUnits.Count;
+    }
+
+    private void MakeWing()
+    {
+        if (PoolManager.I == null || Angelic.Wing == null) return;
+        var go = PoolManager.I.Get(UnitType.ArkWing);
+        if (go == null) return;
+        float angle = wingUnits.Count * 0.785f;
+        go.transform.position = transform.position + new Vector3((float)System.Math.Cos(angle), (float)System.Math.Sin(angle), 0f);
+        var wing = go.GetComponent<UnitController>();
+        wing.Initialize(Angelic.Wing, tag);
+        wing.ark = this;
+        wing.arkLife = life;
+        wing.arkSlot = wingUnits.Count;
+        wingUnits.Add(wing);
+    }
+
+    private void TickWingUnit()
+    {
+        if (ark == null || ark.isDead || ark.life != arkLife) { FinishDeath(); return; }
+        const float LEASH = 7f; // 방주에서 이보다 멀리 쫓아가지 않는다
+        Vector3 home = ark.transform.position;
+        UnitController foe = null;
+        float near = float.MaxValue;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || !CanHit(u) || !FogOfWar.Sees(tag, u.transform.position) ||
+                (u.transform.position - home).sqrMagnitude > LEASH * LEASH) continue;
+            float d = (u.transform.position - transform.position).sqrMagnitude;
+            if (d < near) { near = d; foe = u; }
+        }
+        GameObject target = foe != null ? foe.gameObject : null;
+        if (target == null)
+            foreach (var b in BaseController.activeBases)
+                if (b != null && !b.CompareTag(tag) && (b.transform.position - transform.position).sqrMagnitude <= attackRange * attackRange) { target = b.gameObject; break; }
+
+        if (target != null && Vector3.Distance(target.transform.position, transform.position) <= attackRange + 0.5f)
+        {
+            AttemptAttack(target);
+            return;
+        }
+        float spin = Time.time * 1.5f + (arkSlot % 8) * 0.785f;
+        Vector3 goal = target != null ? target.transform.position : home + new Vector3((float)System.Math.Cos(spin), (float)System.Math.Sin(spin), 0f) * 1.2f;
+        transform.position = Vector3.MoveTowards(transform.position, goal, moveSpeed * Time.deltaTime);
     }
 
     private void AngelStrike(UnitController target)
@@ -237,7 +297,6 @@ public partial class UnitController
             rayStacks = Mathf.Min(3, (int)((Time.time - rayTimer) / step));
             damage *= 1f + 0.5f * rayStacks;
         }
-        else if (unitType == UnitType.Ark) damage *= Mathf.Max(1, wings);
         else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
 
         bool alive = !target.isDead;
@@ -273,11 +332,6 @@ public partial class UnitController
         if (unitType == UnitType.Bulwark) damage = Mathf.Min(damage, Has("IRON_VOW") ? 10f : 15f);
         if (unitType == UnitType.SkyBlade && Has("SWORD_FLIGHT") && rb.linearVelocity.sqrMagnitude > 0.1f) damage *= 0.5f;
         if (Has("DOCTRINE_SOLITUDE") && AlliesWithin(2f) == 0) damage *= (50f + defense) / (60f + defense);
-        if (unitType == UnitType.Ark)
-        {
-            wingDamage += damage;
-            while (wingDamage >= 60f && wings > 1) { wingDamage -= 60f; wings--; }
-        }
         return damage;
     }
 

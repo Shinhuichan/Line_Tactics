@@ -7,7 +7,8 @@ public class WorkerCare
 {
     public const int MAIN_WORKERS = 12, OUTPOST_WORKERS = 8, RICH_OUTPOST_WORKERS = 12, MAX_WORKERS = 40;
     private const float SAVE_AFTER = 15f;
-    private const int CORE_WORKERS = 10, CORE_ARMY = 6;
+    public const int CORE_WORKERS = 10;
+    private const int CORE_ARMY = 6;
 
     private readonly string team;
     private float careTimer, lastBought;

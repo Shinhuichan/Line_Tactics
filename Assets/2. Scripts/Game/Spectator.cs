@@ -32,7 +32,7 @@ public class Spectator : MonoBehaviour
     private void OnDisable() => UnitController.OnDied -= Count;
     private void Count(UnitController u)
     {
-        if (u != null && !u.IsStaticUnit && !u.isDecoy) lost[u.CompareTag("Enemy") ? 1 : 0]++;
+        if (u != null && !u.IsStaticUnit && !u.isDecoy && !UnitKinds.IsDrone(u.unitType)) lost[u.CompareTag("Enemy") ? 1 : 0]++;
     }
     private readonly Dictionary<UnitType, string> names = new Dictionary<UnitType, string>();
 

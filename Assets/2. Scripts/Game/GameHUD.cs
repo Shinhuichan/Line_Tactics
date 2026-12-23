@@ -145,7 +145,7 @@ public class GameHUD : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
         {
             if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
-                UnitKinds.IsCastle(u.unitType)) continue;
+                UnitKinds.IsCastle(u.unitType) || UnitKinds.IsDrone(u.unitType)) continue;
             // 안개: 상대는 본 병력만 센다.
             if (FogView.Active && u.CompareTag("Enemy") && !FogOfWar.Remembers(0, u)) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;

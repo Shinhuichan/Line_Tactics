@@ -41,7 +41,7 @@ public enum UnitType
     Giant = 111,
     BaseCorpse = 112,
     // 엔젤릭 (그림 시트가 이름으로 연결된다)
-    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel,
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing,
 
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
@@ -670,7 +670,7 @@ public partial class UnitController : MonoBehaviour
 
         // 공격 가능 여부 체크
         bool canAttack = true;
-        if (isSiegeMode && !isRangedUnit && !IsStaticUnit) canAttack = false;
+        if (isSiegeMode && !isRangedUnit && !IsStaticUnit && !(FindNearestBase() is { Sallying: true })) canAttack = false;
         if (IsRetreating()) canAttack = false;
 
         GameObject validTarget = null;
@@ -823,6 +823,8 @@ public partial class UnitController : MonoBehaviour
         {
             // 1. 가장 가까운 아군 기지 찾기
             BaseController nearestBase = FindNearestBase();
+
+            if (nearestBase != null && nearestBase.Sallying) return false; // 이길 만하면 숨지 않는다
 
             if (nearestBase != null)
             {
@@ -1696,7 +1698,7 @@ public partial class UnitController : MonoBehaviour
                 if (col != null) baseCtrl = col.GetComponent<BaseController>();
             }
 
-            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag))
+            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag) && !baseCtrl.Sallying)
             {
                 baseCtrl.GarrisonUnit(this); // BaseController가 유닛 리스트에 넣고 SetActive(false) 함
                 return true; 
@@ -2185,7 +2187,7 @@ public partial class UnitController : MonoBehaviour
 
     void AttemptAttack(GameObject target)
     {
-        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir) return; // 🛑 공격 불가
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir || unitType == UnitType.Ark) return; // 🛑 공격 불가
         if (unitType == UnitType.Shielder) return;
 
         if (!target.activeInHierarchy) return;

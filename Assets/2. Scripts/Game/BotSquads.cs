@@ -44,7 +44,7 @@ public static class BotSquads
     }
 
     private static bool Fights(UnitController u) =>
-        !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsWorker(u.unitType);
+        !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType);
 
     private static int Role(UnitController u)
     {

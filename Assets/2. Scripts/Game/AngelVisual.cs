@@ -66,17 +66,14 @@ public class AngelVisual : MonoBehaviour
                        : unit.isDecoy ? new Color(0.8f, 0.6f, 1f, 0.6f)
                        : new Color(0.45f, 0.8f, 1f, 0.55f * ratio);
 
-            if (unit.unitType != UnitType.Ark) continue;
-            while (look.wings.Count < unit.wings) look.wings.Add(Make(unit.transform, dot, 4));
-            for (int i = 0; i < look.wings.Count; i++)
-            {
-                var wing = look.wings[i];
-                wing.enabled = i < unit.wings;
-                float angle = Time.time * 2f + i * Mathf.PI * 2f / Mathf.Max(1, unit.wings);
-                wing.transform.position = unit.transform.position + new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0f) * 1.1f;
-                wing.transform.localScale = Vector3.one * 0.22f;
-                wing.color = new Color(1f, 0.92f, 0.55f, 1f);
-            }
+            if (unit.unitType != UnitType.ArkWing) continue;
+            // 빛날개 유닛: 본뜬 틀의 그림은 감추고 작은 빛 조각으로 그린다.
+            if (look.wings.Count == 0) look.wings.Add(Make(unit.transform, dot, 4));
+            foreach (var r in unit.GetComponentsInChildren<SpriteRenderer>())
+                if (r != look.wings[0] && r != look.bubble) r.enabled = false;
+            look.wings[0].enabled = true;
+            look.wings[0].transform.localScale = Vector3.one * 0.3f;
+            look.wings[0].color = unit.CompareTag("Player") ? new Color(1f, 0.92f, 0.55f, 1f) : new Color(1f, 0.6f, 0.45f, 1f);
         }
     }
 }

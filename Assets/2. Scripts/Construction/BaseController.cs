@@ -251,10 +251,50 @@ public class BaseController : MonoBehaviour
             HandleRaceTraits();
         }
 
+        sallyTimer -= Time.deltaTime;
+        if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
+        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType));
+
         if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
         {
             ReleaseUnheld();
         }
+    }
+
+    // 버티기 중이라도 이길 만한 적이 오면 숨지 않고 나가서 싸운다.
+    public bool Sallying { get; private set; }
+    private float sallyTimer;
+    private const float SALLY_RANGE = 10f, SALLY_CHASE = 13f;
+
+    public void JudgeSally()
+    {
+        float range = Sallying ? SALLY_CHASE : SALLY_RANGE; // 나간 뒤에는 조금 멀어져도 다시 숨지 않는다
+        float theirs = 0f, mine = 0f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
+                (u.transform.position - transform.position).sqrMagnitude > range * range) continue;
+            if (!u.CompareTag(tag)) { if (!u.IsStaticUnit) theirs += u.currentHP * 0.1f + u.attackDamage; }
+            else mine += u.IsStaticUnit ? u.attackDamage : u.currentHP * 0.1f + u.attackDamage; // 성채 유닛은 화력만
+        }
+        foreach (var u in garrisonedUnits)
+            if (u != null && !u.isDead && !UnitKinds.IsWorker(u.unitType)) mine += u.currentHP * 0.1f + u.attackDamage;
+        // 비슷하거나 앞서면 나가고, 한번 나간 뒤에는 확실히 밀릴 때만 다시 들어간다.
+        Sallying = theirs > 0f && mine >= theirs * (Sallying ? 0.8f : 1.05f);
+    }
+
+    public UnitController NearestInvader(UnitController hunter)
+    {
+        UnitController best = null;
+        float near = SALLY_CHASE * SALLY_CHASE;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || !hunter.CanHit(u) ||
+                (u.transform.position - transform.position).sqrMagnitude > SALLY_CHASE * SALLY_CHASE) continue;
+            float d = (u.transform.position - hunter.transform.position).sqrMagnitude;
+            if (best == null || d < near) { best = u; near = d; }
+        }
+        return best;
     }
 
     private float builderTimer;

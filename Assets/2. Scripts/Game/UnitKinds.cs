@@ -2,6 +2,7 @@
 public static class UnitKinds
 {
     public static bool IsWorker(UnitType t) => t == UnitType.Worker || t == UnitType.Slave || t == UnitType.AngelServant;
+    public static bool IsDrone(UnitType t) => t == UnitType.ArkWing; // 방주를 따라다니는 빛날개
     public static bool IsCastle(UnitType t) => t == UnitType.BaseArcher || t == UnitType.BaseCorpse || t == UnitType.Sentinel;
     public static UnitType Worker(UnitRace race) =>
         race == UnitRace.Demonic ? UnitType.Slave : race == UnitRace.Angelic ? UnitType.AngelServant : UnitType.Worker;

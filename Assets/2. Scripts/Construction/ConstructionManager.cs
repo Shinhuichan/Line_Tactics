@@ -142,6 +142,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         TryBuildOutpost("Player", Vector3.zero, false); 
     }
 
+    public void ResumeAbandoned(string teamTag) => TryResumeAbandonedConstruction(teamTag);
+
     bool TryResumeAbandonedConstruction(string teamTag)
     {
         foreach (var spot in constructionSpots)

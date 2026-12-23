@@ -24,6 +24,15 @@ public partial class UnitController
             shelter = FindNearestBase();
         }
         if (shelter == null) return false;
+        if (shelter.Sallying)
+        {
+            // 이길 만한 적: 사거리 안이면 평소처럼 싸우고, 아니면 다가간다.
+            var foe = shelter.NearestInvader(this);
+            if (foe == null || unitType == UnitType.Healer || Vector3.Distance(foe.transform.position, transform.position) <= attackRange) return false;
+            RotateTowards(foe.transform.position);
+            MoveToPosition(foe.transform.position);
+            return true;
+        }
         isAttackMoving = false;
         if (!TryEnterGarrison(shelter.transform.position, shelter.transform))
             MoveToHideInPoint(shelter.transform.position);

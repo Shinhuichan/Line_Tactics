@@ -5,7 +5,7 @@ using UnityEngine;
 public static class Angelic
 {
     public static readonly List<UnitData> Units = new List<UnitData>();
-    public static UnitData Sentinel, MainBase, Outpost;
+    public static UnitData Sentinel, MainBase, Outpost, Wing;
     private static PoolManager installedPool;
 
     // 이름, 유닛, 체력, 보호막, 공격력, 간격, 사거리, 방어, 속도, 철, 기름, 원거리, 비행, 본뜰 유닛, 설명
@@ -39,8 +39,9 @@ public static class Angelic
         Units.Add(Make("수호자", UnitType.Guardian, 200, 150, 10, 1.5f, 2f, 20, 1.25f, 220, 100, true, false, "주변 아군의 보호막을 전투 중에도 초당 8씩 채웁니다."));
         Units.Add(Make("성벽기사", UnitType.Bulwark, 280, 150, 45, 1.6f, 0.5f, 30, 1.0f, 260, 40, false, false, "아무리 강한 한 방도 15까지만 받습니다. 작은 공격 여럿에는 약합니다."));
         Units.Add(Make("천검사", UnitType.SkyBlade, 240, 140, 45, 0.8f, 0.75f, 10, 3.0f, 300, 150, false, true, "비행 적만 공격합니다. 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾습니다."));
-        Units.Add(Make("방주", UnitType.Ark, 250, 150, 6, 1.0f, 5f, 15, 0.75f, 450, 220, true, true, "빛날개 6개로 공격합니다. 잃은 빛날개는 8초마다 하나씩 다시 만듭니다."));
+        Units.Add(Make("방주", UnitType.Ark, 250, 150, 6, 1.0f, 5f, 15, 0.75f, 450, 220, true, true, "빛날개 6개를 따로 내보내 공격합니다. 방주가 잠들어도 싸우며, 잃은 날개는 8초마다 다시 만듭니다."));
         Units.Add(Make("세라핌", UnitType.Seraph, 700, 500, 70, 2.0f, 1f, 25, 1.0f, 450, 200, false, true, "쓰러지면 빛의 고치가 되고, 6초를 버티면 한 번 되살아납니다."));
+        Wing = Make("빛날개", UnitType.ArkWing, 60, 0, 6, 1.0f, 5f, 0, 2.5f, 0, 0, true, true, "방주를 따라다니며 따로 공격합니다.");
         Sentinel = Make("성소 파수꾼", UnitType.Sentinel, 150, 100, 30, 1.2f, 9f, 10, 0f, 300, 0, true, false, "성채를 지키는 원거리 수호병입니다. 살 때마다 비싸집니다.");
     }
 
@@ -77,6 +78,7 @@ public static class Angelic
 
         foreach (var unit in Units) Register(pool, unit.type, Source(unit));
         Register(pool, UnitType.Sentinel, UnitType.BaseArcher);
+        Register(pool, UnitType.ArkWing, UnitType.Balloon);
         if (UpgradeManager.I != null) RaceUpgrades.Install(UpgradeManager.I);
     }
 

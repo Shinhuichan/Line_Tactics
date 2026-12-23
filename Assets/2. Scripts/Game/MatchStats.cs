@@ -67,7 +67,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Spawned(UnitController u)
     {
-        if (u == null || u.isDecoy) return;
+        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.made, u);
         if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
@@ -77,7 +77,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Died(UnitController u)
     {
-        if (u == null || u.isDecoy) return;
+        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.died, u);
         if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else side.lostArmy++;
@@ -105,7 +105,7 @@ public class MatchStats : MonoBehaviour
                 Of(tag).centerSeconds += passed;
         var army = new int[2];
         foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsWorker(u.unitType))
+            if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType))
                 army[u.CompareTag("Enemy") ? 1 : 0]++;
         for (int i = 0; i < 2; i++) Sides[i].peakArmy = Mathf.Max(Sides[i].peakArmy, army[i]);
         foreach (var b in BaseController.activeBases)
