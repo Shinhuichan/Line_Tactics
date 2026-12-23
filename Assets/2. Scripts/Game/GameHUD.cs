@@ -548,20 +548,32 @@ public class GameHUD : MonoBehaviour
         if (data != null) GUI.Box(new Rect((Screen.width / scale - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
     }
 
+    // 길목 건물에 마우스를 올리면 유닛과 같은 정보창에 보여 준다. 따로 뜨는 상자는 없다.
+    private UnitController tipped;
+
     private void DrawWorkTip()
     {
-        if (Camera.main == null) return;
+        if (Camera.main == null || UnitInfoPanel.I == null || Event.current.type != EventType.Repaint) return;
         Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        Vector3 up = Camera.main.transform.up;
+        UnitController hovered = null;
         foreach (var seg in RoadWorks.Segments)
         {
-            if (!seg.Occupied || Vector2.Distance(point, seg.at) > 3f) continue;
+            if (!seg.Occupied) continue;
             var w = seg.work;
-            bool mine = w.CompareTag("Player");
-            if (!mine && FogView.Active && !FogOfWar.Sees(0, seg.at)) continue;
-            string name = w.unitType == UnitType.Palisade ? "목책" : w.unitType == UnitType.Turret ? "포탑" : "신전";
-            var at = Event.current.mousePosition;
-            GUI.Box(new Rect(at.x + 16f, at.y + 16f, 260f, 36f), $"{(mine ? "아군" : "적")} {name}  {Mathf.CeilToInt(w.currentHP)}/{Mathf.CeilToInt(w.maxHP)}");
+            Vector3 rel = point - seg.at;
+            rel.z = 0f;
+            // 목책은 길을 가로지르는 긴 모양, 나머지는 건물 몸통 둘레
+            bool over = w.unitType == UnitType.Palisade
+                ? Mathf.Abs(Vector3.Dot(rel, seg.along)) < 1.3f && Mathf.Abs(rel.x * -seg.along.y + rel.y * seg.along.x) < 4.2f
+                : (rel - up * 1.4f).magnitude < 2.4f;
+            if (!over || (!w.CompareTag("Player") && FogView.Active && !FogOfWar.Sees(0, seg.at))) continue;
+            hovered = w;
+            break;
         }
+        if (hovered != null) UnitInfoPanel.I.ShowDynamicUnitInfo(hovered);
+        else if (tipped != null) UnitInfoPanel.I.HideInfo();
+        tipped = hovered;
     }
 
     private void DrawPause(float width)

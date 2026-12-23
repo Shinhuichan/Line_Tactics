@@ -19,7 +19,7 @@ namespace LineTacticsArt
         static void Reset() { cache.Clear(); }
 
         /// <summary>rows x columns 시트를 잘라 [row * columns + column] 배열로 돌려준다. 없으면 null.</summary>
-        static Sprite[] Sheet(string path, int rows, int columns, float ortho, float centerZ)
+        internal static Sprite[] Sheet(string path, int rows, int columns, float ortho, float centerZ)
         {
             if (cache.TryGetValue(path, out Sprite[] sprites)) return sprites;
 
