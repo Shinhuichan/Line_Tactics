@@ -747,7 +747,8 @@ public partial class UnitController : MonoBehaviour
                 GameObject globalTarget = FindNearestTarget(enemyTag);
                 UnitController globalUnit = globalTarget != null ? globalTarget.GetComponent<UnitController>() : null;
                 
-                if (globalUnit != null && globalUnit.isRangedUnit) return null; 
+                // 먼 원거리 적을 먼저 노리되, 이미 몸이 맞닿은 근접 적은 때린다(안 그러면 겹친 채 제자리에서 떤다).
+                if (globalUnit != null && globalUnit.isRangedUnit && (meleeInReach.transform.position - transform.position).sqrMagnitude > 1f) return null;
                 
                 bestTarget = meleeInReach;
             }
@@ -2465,6 +2466,8 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [신규] 통합 이동 함수 (모든 이동은 이 함수를 통함)
     public void MoveToPosition(Vector3 targetPos)
     {
+        // 다 온 자리에서는 멈춘다. 한 걸음보다 가까우면 지나쳤다 돌아오기를 되풀이한다.
+        if (((Vector2)(targetPos - transform.position)).sqrMagnitude < 0.04f) { StopMoving(); return; }
         targetPos = Route(targetPos);
         Vector2 targetDir = (targetPos - transform.position).normalized;
         

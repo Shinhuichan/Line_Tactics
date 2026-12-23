@@ -14,6 +14,8 @@ public partial class UnitController
         public float pace;
         public bool engaged, started;
         public ArmySquads.Order order;
+        public Vector3 assigned;
+        public readonly Dictionary<UnitController, int> ranks = new Dictionary<UnitController, int>();
         public readonly Dictionary<UnitController, Vector2> offsets = new Dictionary<UnitController, Vector2>();
     }
 
@@ -88,10 +90,20 @@ public partial class UnitController
         march.forward = to.sqrMagnitude > 0.01f ? to.normalized : Vector3.up;
 
         // 자리 배정: 근접이 앞줄, 원거리가 뒷줄
-        // 같은 줄에서는 지금 서 있는 좌우 순서를 지켜 서로 가로지르지 않게 한다.
-        Vector3 across = new Vector3(march.forward.y, -march.forward.x, 0f);
-        members.Sort((a, b) => a.isRangedUnit != b.isRangedUnit ? a.isRangedUnit.CompareTo(b.isRangedUnit)
-            : Vector3.Dot(a.transform.position, across).CompareTo(Vector3.Dot(b.transform.position, across)));
+        // 매번 지금 위치로 다시 줄을 세우면 겹친 유닛들이 자리를 맞바꾸며 떨기 때문에,
+        // 구성원이 바뀌거나 진행 방향이 크게 꺾일 때만 새로 배정한다.
+        bool keep = march.ranks.Count == members.Count && Vector3.Dot(march.forward, march.assigned) > 0.5f &&
+                    members.TrueForAll(march.ranks.ContainsKey);
+        if (keep) members.Sort((a, b) => march.ranks[a].CompareTo(march.ranks[b]));
+        else
+        {
+            Vector3 across = new Vector3(march.forward.y, -march.forward.x, 0f);
+            members.Sort((a, b) => a.isRangedUnit != b.isRangedUnit ? a.isRangedUnit.CompareTo(b.isRangedUnit)
+                : Vector3.Dot(a.transform.position, across).CompareTo(Vector3.Dot(b.transform.position, across)));
+            march.ranks.Clear();
+            for (int i = 0; i < members.Count; i++) march.ranks[members[i]] = i;
+            march.assigned = march.forward;
+        }
         int melee = 0;
         while (melee < members.Count && !members[melee].isRangedUnit) melee++;
         march.offsets.Clear();

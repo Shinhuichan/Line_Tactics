@@ -20,11 +20,9 @@ public class GameHUD : MonoBehaviour
     private struct Alert { public string text; public float time; public float y; public bool hasPlace; }
     private readonly List<Alert> alerts = new List<Alert>();
     private float baseAlertCooldown = 0f;
-    private bool enemyWasAttacking = false;
     private float? lastAlertY;
     private int decayStage;
     private float idleCooldown, fullCooldown;
-    private readonly float[] laneCooldown = new float[2];
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -59,7 +57,6 @@ public class GameHUD : MonoBehaviour
         playTime = 0f;
         bot = null;
         alerts.Clear();
-        enemyWasAttacking = false;
         lastAlertY = null;
         decayStage = 0;
         HideDebugOverlay();
@@ -124,7 +121,6 @@ public class GameHUD : MonoBehaviour
 
     private void RefreshSituation()
     {
-        WatchLanes();
         myPower = enemyPower = 0f;
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
@@ -171,9 +167,6 @@ public class GameHUD : MonoBehaviour
             }
         }
 
-        bool attacking = EnemyCommandManager.I != null && EnemyCommandManager.I.currentState == TacticalState.Attack;
-        if (attacking && !enemyWasAttacking) AddAlert("⚠ 적이 총공격을 시작했습니다");
-        enemyWasAttacking = attacking;
     }
 
     private void CancelLastOrder()
@@ -273,30 +266,6 @@ public class GameHUD : MonoBehaviour
         if (TacticalCommandManager.I == null) return;
         TakeCommand();
         TacticalCommandManager.I.ToggleLane();
-    }
-
-    // 적 병력이 중앙선을 넘어 한쪽 갈래로 내려오면 알려 준다.
-    private void WatchLanes()
-    {
-        for (int lane = 0; lane < 2; lane++)
-        {
-            laneCooldown[lane] -= 0.5f;
-            if (laneCooldown[lane] > 0f) continue;
-            int count = 0;
-            float lowest = 0f;
-            foreach (var u in UnitController.activeUnits)
-            {
-                if (u == null || u.isDead || !u.CompareTag("Enemy") || u.IsStaticUnit) continue;
-                if (UnitKinds.IsWorker(u.unitType)) continue;
-                Vector3 p = u.transform.position;
-                if (p.y >= 0f || LaneMap.LaneOf(p.x) != lane) continue;
-                count++;
-                lowest = Mathf.Min(lowest, p.y);
-            }
-            if (count < 3) continue;
-            AddAlert($"⚠ 적 {count}명이 {LaneMap.Name(lane)} 갈래로 내려옵니다", lowest);
-            laneCooldown[lane] = 25f;
-        }
     }
 
     // ───────── 화면 ─────────
