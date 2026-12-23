@@ -45,6 +45,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     private void Start()
     {
         ArmySquads.Reset();
+        LaneHold.Reset();
         FindSpawnPoints();
     }
 

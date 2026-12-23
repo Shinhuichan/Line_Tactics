@@ -33,6 +33,11 @@ public partial class SpawnManager
         int used = 0;
         foreach (var unit in UnitController.activeUnits)
             if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
+        // 거점 안에 들어간 병력도 인구를 차지한다.
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag(teamTag))
+                foreach (var unit in b.garrisonedUnits)
+                    if (unit != null && !unit.isDead) used += GameRules.Population(unit.unitType);
         foreach (var order in Orders(teamTag)) used += GameRules.Population(order.data.type);
         return used;
     }

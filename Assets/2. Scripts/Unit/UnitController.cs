@@ -309,6 +309,7 @@ public partial class UnitController : MonoBehaviour
         isAttackMoving = false;
         assignedSquad = null;
         squadSlot = -1;
+        holdLane = -1;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;
 
@@ -597,6 +598,7 @@ public partial class UnitController : MonoBehaviour
 
         // 3. 농성(Siege) 명령 최우선 처리
         if (CheckAndProcessSiege()) return;
+        if (CheckLaneHold()) return;
 
         // 4. 스킬(Ability) 업데이트
         if (myAbility != null)

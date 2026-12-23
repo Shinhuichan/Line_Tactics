@@ -108,7 +108,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
         if (bestIndex != -1)
         {
-            TacticalCommandManager.I.SetRallyPointByIndex(bestIndex);
+            TacticalCommandManager.I.SetRallyPointAt(baseCtrl.transform.position);
         }
     }
 

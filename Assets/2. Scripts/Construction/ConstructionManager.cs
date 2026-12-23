@@ -31,8 +31,27 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         InitializeTacticalMap();
     }
 
+    private readonly List<Transform>[] lanes = { new List<Transform>(), new List<Transform>() };
+
+    // 전진/후퇴는 지금 고른 갈래의 지점들을 따라간다.
+    public void SelectLane(int lane)
+    {
+        tacticalPoints.Clear();
+        tacticalPoints.AddRange(lanes[lane]);
+    }
+
+    public int LaneOfPoint(Vector3 position, out int index)
+    {
+        for (int lane = 0; lane < 2; lane++)
+            for (int i = 0; i < lanes[lane].Count; i++)
+                if (lanes[lane][i] != null && Vector3.Distance(lanes[lane][i].position, position) < 5f) { index = i; return lane; }
+        index = -1;
+        return -1;
+    }
+
     void InitializeTacticalMap()
     {
+        LaneMap.Apply(constructionSpots);
         tacticalPoints.Clear();
         GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
         if (playerBase != null) tacticalPoints.Add(playerBase.transform);
@@ -44,10 +63,16 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
                 .ToList();
         }
 
-        foreach (var spot in constructionSpots) tacticalPoints.Add(spot.transform);
-
         GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
-        if (enemyBase != null) tacticalPoints.Add(enemyBase.transform);
+        for (int lane = 0; lane < 2; lane++)
+        {
+            lanes[lane].Clear();
+            if (playerBase != null) lanes[lane].Add(playerBase.transform);
+            foreach (var spot in constructionSpots)
+                if (LaneMap.LaneOf(spot.transform.position.x) != 1 - lane) lanes[lane].Add(spot.transform);
+            if (enemyBase != null) lanes[lane].Add(enemyBase.transform);
+        }
+        SelectLane(LaneMap.LEFT);
     }
 
     public UnitData GetOutpostData(UnitRace race)
@@ -213,7 +238,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         }
 
         Vector3 origin = useSearchOrigin ? searchOrigin : teamBase.transform.position;
-        ConstructionSpot bestSpot = GetNearestFreeSpot(origin);
+        // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
+        int lane = !useSearchOrigin && TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : -1;
+        ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);
 
         if (bestSpot == null) return false;
 
@@ -261,21 +288,25 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         DispatchWorker(newBase, teamTag);
     }
 
-    ConstructionSpot GetNearestFreeSpot(Vector3 fromPos)
+    ConstructionSpot GetNearestFreeSpot(Vector3 fromPos, int lane)
     {
+        int ties = 0;
         ConstructionSpot best = null;
         float minDst = Mathf.Infinity;
 
         foreach (var spot in constructionSpots)
         {
             if (spot.isOccupied) continue;
+            if (lane >= 0 && LaneMap.LaneOf(spot.transform.position.x) != lane) continue;
 
             float dst = Vector3.Distance(fromPos, spot.transform.position);
-            if (dst < minDst)
+            if (dst < minDst - 0.5f)
             {
                 minDst = dst;
                 best = spot;
+                ties = 1;
             }
+            else if (dst < minDst + 0.5f && Random.Range(0, ++ties) == 0) best = spot;
         }
         return best;
     }

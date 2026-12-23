@@ -5,6 +5,22 @@ public partial class UnitController
 {
     [System.NonSerialized] public int squadSlot = -1;
 
+    [System.NonSerialized] public int holdLane = -1;
+
+    // 방향별 버티기: 가장 가까운 아군 거점으로 가서 들어간다.
+    private bool CheckLaneHold()
+    {
+        if (!ArmySquads.IsArmy(this)) return false;
+        holdLane = LaneHold.Resolve(holdLane, transform.position.x);
+        if (holdLane < 0) return false;
+        BaseController shelter = FindNearestBase();
+        if (shelter == null) return false;
+        isAttackMoving = false;
+        if (!TryEnterGarrison(shelter.transform.position, shelter.transform))
+            MoveToHideInPoint(shelter.transform.position);
+        return true;
+    }
+
     private ArmySquads.Slot SquadOrder()
     {
         var slot = squadSlot >= 0 && CompareTag("Player") ? ArmySquads.Get(squadSlot) : null;

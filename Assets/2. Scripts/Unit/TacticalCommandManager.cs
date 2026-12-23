@@ -14,6 +14,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     [Header("집결지 제어 (Rally Point)")]
     public int currentRallyIndex = 0; // 0 = 내 기지
     public Transform currentRallyPoint; // 실제 목표 Transform
+    public int currentLane = 0; // 0 = 왼쪽, 1 = 오른쪽
 
     [Header("UI 연결")]
     public TextMeshProUGUI statusText; 
@@ -57,6 +58,32 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             UpdateRallyPoint();
             ShowMessage("전군 후퇴!");
         }
+    }
+
+    // [UI 버튼] 전진, 후퇴, 확장 건설이 향할 갈래를 바꾼다.
+    public void ToggleLane()
+    {
+        if (ConstructionManager.I == null) return;
+        currentLane = 1 - currentLane;
+        ConstructionManager.I.SelectLane(currentLane);
+        UpdateRallyPoint();
+        ShowMessage($"{LaneMap.Name(currentLane)} 갈래");
+    }
+
+    public void SetRallyPointAt(Vector3 position)
+    {
+        if (ConstructionManager.I == null) return;
+        int lane = ConstructionManager.I.LaneOfPoint(position, out int index);
+        if (lane < 0) return;
+        // 본진처럼 두 갈래에 모두 있는 지점이면 지금 갈래를 유지한다.
+        if (Mathf.Abs(position.x) <= LaneMap.CENTER) lane = currentLane;
+        if (lane != currentLane)
+        {
+            currentLane = lane;
+            ConstructionManager.I.SelectLane(lane);
+            currentRallyIndex = -1;
+        }
+        SetRallyPointByIndex(index);
     }
 
     // 🏰 [UI 버튼] 농성 토글
@@ -118,9 +145,14 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (statusText != null)
         {
-            string locName = (currentRallyPoint != null) ? currentRallyPoint.name : "Unknown";
-            if (locName == "MyBase") locName = "아군 본진";
-            else if (locName == "EnemyBase") locName = "적 본진";
+            string locName = "Unknown";
+            if (currentRallyPoint != null)
+            {
+                string raw = currentRallyPoint.name;
+                float y = currentRallyPoint.position.y;
+                locName = raw == "MyBase" ? "아군 본진" : raw == "EnemyBase" ? "적 본진"
+                        : LaneMap.Name(currentLane) + (y < -9f ? " 아래" : y > 9f ? " 위" : " 중앙");
+            }
             
             string stateStr = "";
             switch (currentState)

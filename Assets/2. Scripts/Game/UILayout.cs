@@ -29,6 +29,7 @@ public class UILayout : MonoBehaviour
     private RectTransform workerRows, dashboard;
     private TMP_FontAsset font;
     public static Font HudFont { get; private set; } // IMGUI 화면도 같은 글꼴을 쓴다
+    public static TMP_FontAsset TmpFont { get; private set; }
     private readonly HashSet<TMP_Text> styled = new HashSet<TMP_Text>();
     private readonly List<QueueSlot> queue = new List<QueueSlot>();
     private TextMeshProUGUI population;
@@ -109,6 +110,7 @@ public class UILayout : MonoBehaviour
             if (buttonText != null) anyText = buttonText;
         }
         font = anyText != null ? anyText.font : null;
+        TmpFont = font;
         if (font != null && font.sourceFontFile != null) HudFont = font.sourceFontFile;
 
         LayoutBottomBar();
@@ -298,7 +300,17 @@ public class UILayout : MonoBehaviour
 
             Label("Btn_Retreat", "후퇴 (V)");
             Label("Btn_Advance", "전진 (C)");
-            Label("Btn_Siege", "농성 (G)");
+            // 전체 버티기 단추는 갈래 고르기로 쓴다. 버티기는 거점을 눌러서 한다.
+            Label("Btn_Siege", "갈래: 왼쪽 (G)");
+            var lane = ui.TryGetValue("Btn_Siege", out var siege) ? siege.GetComponent<Button>() : null;
+            if (lane != null)
+            {
+                lane.onClick = new Button.ButtonClickedEvent(); // 씬에 연결된 전체 농성을 뗀다
+                lane.onClick.AddListener(() =>
+                {
+                    if (TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleLane();
+                });
+            }
 
             if (panel.Find("Btn_Attack") == null)
             {
@@ -599,7 +611,8 @@ public class UILayout : MonoBehaviour
         if (TacticalCommandManager.I == null) return;
         var state = TacticalCommandManager.I.currentState;
         Command("Btn_Attack", state == TacticalState.Attack, "총공격 (F)", "총공격 중 (F)");
-        Command("Btn_Siege", state == TacticalState.Siege, "농성 (G)", "해제 (G)");
+        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} (G)";
+        Command("Btn_Siege", false, lane, lane);
     }
 
     private void Command(string button, bool active, string normal, string running)

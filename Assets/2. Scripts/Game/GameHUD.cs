@@ -24,6 +24,7 @@ public class GameHUD : MonoBehaviour
     private float? lastAlertY;
     private int decayStage;
     private float idleCooldown, fullCooldown;
+    private readonly float[] laneCooldown = new float[2];
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -102,7 +103,7 @@ public class GameHUD : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F)) OrderAttack();
         if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
         if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
-        if (Input.GetKeyDown(KeyCode.G)) OrderSiege();
+        if (Input.GetKeyDown(KeyCode.G)) OrderLane();
         if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
         if (Input.GetKeyDown(KeyCode.Backspace)) CancelLastOrder();
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
@@ -117,6 +118,7 @@ public class GameHUD : MonoBehaviour
 
     private void RefreshSituation()
     {
+        WatchLanes();
         myPower = enemyPower = 0f;
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
@@ -239,11 +241,35 @@ public class GameHUD : MonoBehaviour
         TacticalCommandManager.I.OrderRetreat();
     }
 
-    private void OrderSiege()
+    private void OrderLane()
     {
         if (TacticalCommandManager.I == null) return;
         TakeCommand();
-        TacticalCommandManager.I.ToggleSiegeMode();
+        TacticalCommandManager.I.ToggleLane();
+    }
+
+    // 적 병력이 중앙선을 넘어 한쪽 갈래로 내려오면 알려 준다.
+    private void WatchLanes()
+    {
+        for (int lane = 0; lane < 2; lane++)
+        {
+            laneCooldown[lane] -= 0.5f;
+            if (laneCooldown[lane] > 0f) continue;
+            int count = 0;
+            float lowest = 0f;
+            foreach (var u in UnitController.activeUnits)
+            {
+                if (u == null || u.isDead || !u.CompareTag("Enemy") || u.IsStaticUnit) continue;
+                if (u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
+                Vector3 p = u.transform.position;
+                if (p.y >= 0f || LaneMap.LaneOf(p.x) != lane) continue;
+                count++;
+                lowest = Mathf.Min(lowest, p.y);
+            }
+            if (count < 3) continue;
+            AddAlert($"⚠ 적 {count}명이 {LaneMap.Name(lane)} 갈래로 내려옵니다", lowest);
+            laneCooldown[lane] = 25f;
+        }
     }
 
     // ───────── 화면 ─────────
@@ -327,8 +353,9 @@ public class GameHUD : MonoBehaviour
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 480),
-            "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 농성\n" +
+        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 510),
+            "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 갈래 바꾸기\n" +
+            "Q/E 또는 맨 앞 거점 누르기: 왼쪽/오른쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +

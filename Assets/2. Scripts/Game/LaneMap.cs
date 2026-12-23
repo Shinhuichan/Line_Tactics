@@ -1,0 +1,58 @@
+﻿using System.Collections.Generic;
+using UnityEngine;
+
+// 두 갈래 맵. 씬의 가운데 한 줄에 있던 거점 자리 3곳을 좌우로 나눠 6곳으로 만든다.
+// 씬 파일은 고치지 않고 시작할 때 옮긴다. 거점마다 겹쳐 있던 자원 두 묶음을 좌우에 하나씩 나눠
+// 맵 전체 매장량은 그대로다.
+public static class LaneMap
+{
+    public const float LANE_X = 12f;
+    public const float CENTER = 3f;     // 이 안쪽은 어느 갈래도 아니다(본진 앞)
+    public const int LEFT = 0, RIGHT = 1;
+
+    public static int LaneOf(float x) => x < -CENTER ? LEFT : x > CENTER ? RIGHT : -1;
+    public static string Name(int lane) => lane == LEFT ? "왼쪽" : "오른쪽";
+
+    public static void Apply(List<ConstructionSpot> spots)
+    {
+        if (spots == null) return;
+        var centers = spots.FindAll(s => s != null && Mathf.Abs(s.transform.position.x) <= CENTER);
+        if (centers.Count == 0) return;
+        var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);
+
+        foreach (var spot in centers)
+        {
+            Vector3 at = spot.transform.position;
+
+            var groups = new List<Transform>();
+            foreach (var node in nodes)
+            {
+                var group = node.transform.parent;
+                if (group != null && !groups.Contains(group) &&
+                    Vector3.Distance(node.transform.position, at) < 8f) groups.Add(group);
+            }
+
+            var right = Object.Instantiate(spot.gameObject, at + Vector3.right * LANE_X, spot.transform.rotation).GetComponent<ConstructionSpot>();
+            right.name = spot.name + "_R";
+            spot.name += "_L";
+            spot.transform.position = at + Vector3.left * LANE_X;
+            spots.Add(right);
+
+            if (groups.Count == 0) continue;
+            var other = groups.Count > 1 ? groups[1] : Object.Instantiate(groups[0].gameObject).transform;
+            Move(groups[0], -LANE_X, false, at.x);
+            Move(other, LANE_X, true, at.x);
+        }
+    }
+
+    // 오른쪽 자원은 거점의 바깥쪽에 오도록 좌우를 뒤집는다.
+    private static void Move(Transform group, float offset, bool mirror, float centerX)
+    {
+        foreach (Transform node in group)
+        {
+            Vector3 p = node.position;
+            float local = p.x - centerX;
+            node.position = new Vector3(centerX + offset + (mirror ? -local : local), p.y, p.z);
+        }
+    }
+}

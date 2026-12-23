@@ -39,6 +39,10 @@ public class SquadPanel : MonoBehaviour
     private TextMeshProUGUI reserveTitle;
     private UnitType? picked;   // 눌러서 고른 대기 병력
     private int awaiting = -1;  // 이동할 거점을 고르는 중인 분대
+    private static SquadPanel current;
+    private static int pickFrame = -1;
+    // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
+    public static bool IsPicking => pickFrame == Time.frameCount || (current != null && current.awaiting >= 0);
     private Image ghost;
     private float timer;
 
@@ -173,7 +177,8 @@ public class SquadPanel : MonoBehaviour
 
     private void Update()
     {
-        if (awaiting >= 0) PickBase();
+        current = this;
+        if (awaiting >= 0) { pickFrame = Time.frameCount; PickBase(); }
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;
         timer = 0f;

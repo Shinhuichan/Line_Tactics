@@ -40,8 +40,9 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                 // 🏰 [신규] 농성 모드 시 자원 수급량 5배 증가
                 int amountToAdd = ironRegenAmount;
                 
-                if (TacticalCommandManager.I != null && 
-                    TacticalCommandManager.I.currentState == TacticalState.Siege)
+                // 방향별 버티기는 양쪽을 다 걸었을 때만 (한쪽만 걸고 다른 쪽에서 싸우며 벌 수 없게)
+                if (LaneHold.Both || (TacticalCommandManager.I != null && 
+                    TacticalCommandManager.I.currentState == TacticalState.Siege))
                 {
                     amountToAdd *= 5;
                     

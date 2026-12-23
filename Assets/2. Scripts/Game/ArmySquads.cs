@@ -75,17 +75,19 @@ public static class ArmySquads
     // 지나온 길(분대 아래쪽)에 있는 아군 거점 중 적에게 가장 가까운 곳. 없으면 본진.
     public static BaseController RetreatPoint(int index)
     {
-        float sum = 0f;
+        float sum = 0f, side = 0f;
         int n = 0;
         foreach (var u in UnitController.activeUnits)
-            if (IsArmy(u) && u.squadSlot == index) { sum += u.transform.position.y; n++; }
+            if (IsArmy(u) && u.squadSlot == index) { sum += u.transform.position.y; side += u.transform.position.x; n++; }
 
         BaseController home = null, behind = null;
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.CompareTag("Player")) continue;
             if (!b.isOutpost) home = b;
-            if (n > 0 && b.transform.position.y < sum / n - 5f &&
+            // 다른 갈래의 거점으로는 돌아가지 않는다.
+            int lane = LaneMap.LaneOf(b.transform.position.x);
+            if (n > 0 && lane >= 0 && lane == (side < 0f ? LaneMap.LEFT : LaneMap.RIGHT) && b.transform.position.y < sum / n - 5f &&
                 (behind == null || b.transform.position.y > behind.transform.position.y)) behind = b;
         }
         return behind != null ? behind : home;

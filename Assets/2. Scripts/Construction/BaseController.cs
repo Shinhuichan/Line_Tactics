@@ -248,7 +248,8 @@ public class BaseController : MonoBehaviour
 
         if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
         {
-            ReleaseAllGarrisoned();
+            if (CompareTag("Player")) ReleaseUnheld();
+            else ReleaseAllGarrisoned();
         }
     }
 
@@ -287,17 +288,32 @@ public class BaseController : MonoBehaviour
         }
     }
 
+    // 버티기가 풀린 갈래의 병력만 내보낸다.
+    private void ReleaseUnheld()
+    {
+        for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
+        {
+            UnitController unit = garrisonedUnits[i];
+            if (unit != null && LaneHold.IsHeld(unit.holdLane)) continue;
+            garrisonedUnits.RemoveAt(i);
+            if (unit != null) Release(unit);
+        }
+    }
+
+    private void Release(UnitController unit)
+    {
+        unit.holdLane = -1;
+        unit.gameObject.SetActive(true);
+        unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
+        unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
+    }
+
     public void ReleaseAllGarrisoned()
     {
         for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
         {
             UnitController unit = garrisonedUnits[i];
-            if (unit != null)
-            {
-                unit.gameObject.SetActive(true);
-                unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
-                unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
-            }
+            if (unit != null) Release(unit);
         }
         garrisonedUnits.Clear();
     }
