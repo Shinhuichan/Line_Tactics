@@ -315,6 +315,7 @@ public partial class UnitController : MonoBehaviour
         squadSlot = -1;
         holdLane = -1;
         botLane = -1;
+        botSquad = -1;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;
 
@@ -674,6 +675,10 @@ public partial class UnitController : MonoBehaviour
             RotateTowards(validTarget.transform.position);
             AttemptAttack(validTarget);
             StopMoving(); 
+        }
+        else if (!isManualMove && !IsStaticUnit && DriveBotSquad())
+        {
+            // 봇 분대의 명령을 따른다.
         }
         else if (isAttackMoving) // 🌟 [추가] 공격 이동 상태 확인
         {
@@ -1692,7 +1697,7 @@ public partial class UnitController : MonoBehaviour
     void MoveToHideInPoint(Vector3 targetPos)
     {
         RotateTowards(targetPos);
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+        transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
     }
 
     // 🚩 [핵심] 기수병 최적 위치 이동 로직
@@ -1712,7 +1717,7 @@ public partial class UnitController : MonoBehaviour
         if (dist > 0.5f)
         {
             RotateTowards(currentBestBuffPos);
-            transform.position = Vector3.MoveTowards(transform.position, currentBestBuffPos, moveSpeed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, Route(currentBestBuffPos), moveSpeed * Time.deltaTime);
         }
     }
 
@@ -1871,7 +1876,7 @@ public partial class UnitController : MonoBehaviour
             if (dist > 0.1f)
             {
                 RotateTowards(targetPos);
-                transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+                transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
             }
             else
             {
@@ -1906,7 +1911,7 @@ public partial class UnitController : MonoBehaviour
             if (dist > 0.2f)
             {
                 RotateTowards(targetPos);
-                transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+                transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
             }
             else
             {
@@ -2300,7 +2305,7 @@ public partial class UnitController : MonoBehaviour
         // 1. 이동
         // (둔화, 버프 등이 반영된 moveSpeed 사용)
         float step = moveSpeed * Time.deltaTime;
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, step);
+        transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), step);
 
         // 2. 회전 (목표 방향 바라보기)
         Vector3 dir = targetPos - transform.position;
@@ -2446,6 +2451,7 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [신규] 통합 이동 함수 (모든 이동은 이 함수를 통함)
     public void MoveToPosition(Vector3 targetPos)
     {
+        targetPos = Route(targetPos);
         Vector2 targetDir = (targetPos - transform.position).normalized;
         
         // 🚀 [수정] 겹침 허용 -> 분리(Separation) 벡터 계산 안 함 (항상 0)

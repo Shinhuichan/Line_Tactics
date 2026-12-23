@@ -1,0 +1,42 @@
+﻿using UnityEngine;
+
+// 봇 분대의 명령에 따른 이동, 그리고 길 따라 걷기
+public partial class UnitController
+{
+    [System.NonSerialized] public int botSquad = -1;
+
+    // 지상 유닛이 target으로 갈 때 지금 향할 지점
+    private Vector3 Route(Vector3 target)
+    {
+        if (isFlyingUnit) return target;
+        int lane = botLane;
+        if (lane < 0 && CompareTag("Player") && TacticalCommandManager.I != null) lane = TacticalCommandManager.I.currentLane;
+        return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1);
+    }
+
+    private bool DriveBotSquad()
+    {
+        if (botSquad < 0 || !BotSquads.Enabled) return false;
+        var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
+        if (squad.task == BotSquads.Task.None || squad.target == null) return false;
+        if (isAttackMoving) CancelAttackMove();
+
+        Vector3 goal = squad.target.transform.position;
+        bool far = Vector3.Distance(transform.position, goal) > 8f;
+        var march = squad.task == BotSquads.Task.Retreat ? ArmySquads.Order.Retreat :
+                    squad.task == BotSquads.Task.Attack ? ArmySquads.Order.Attack : ArmySquads.Order.Move;
+        if (far && MarchInFormation(goal, march)) return true;
+
+        if (squad.task == BotSquads.Task.Attack)
+        {
+            var near = FindEnemyInDetectRange();
+            if (near != null) MoveToPosition(near.transform.position);
+            else if (far) MoveToPosition(goal);
+            else MoveToEnemy();
+            return true;
+        }
+        if (squad.task == BotSquads.Task.Retreat) MoveToRallyPoint(squad.target.transform);
+        else Guard(squad.target);
+        return true;
+    }
+}

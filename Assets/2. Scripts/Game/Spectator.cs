@@ -1,0 +1,265 @@
+﻿using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 봇 대 봇 관전: 지도 전체를 자유롭게 보고, 두 편의 자원, 병력, 분대, 연구, 생산을 모두 본다.
+// F5 전체 보기, F6 싸움 따라가기, F7 정보창 숨기기. 휠로 확대, WASD나 오른쪽 끌기로 이동.
+public class Spectator : MonoBehaviour
+{
+    public static bool Active { get; private set; }
+
+    private const float FULL_SIZE = 50f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
+    private enum View { Free, Whole, Follow }
+
+    private Camera view;
+    private VerticalScrollCamera scroller;
+    private View mode = View.Whole;
+    private float size = FULL_SIZE, homeSize, timer;
+    private Vector3 focus, lastMouse;
+    private Canvas canvas;
+    private readonly TextMeshProUGUI[] body = new TextMeshProUGUI[2];
+    private TextMeshProUGUI hint;
+    private readonly LineRenderer[] arrows = new LineRenderer[2 * BotSquads.COUNT];
+    private bool panels = true;
+    private readonly int[] lost = new int[2];
+
+    private void OnEnable() => UnitController.OnDied += Count;
+    private void OnDisable() => UnitController.OnDied -= Count;
+    private void Count(UnitController u)
+    {
+        if (u != null && !u.IsStaticUnit && !u.isDecoy) lost[u.CompareTag("Enemy") ? 1 : 0]++;
+    }
+    private readonly Dictionary<UnitType, string> names = new Dictionary<UnitType, string>();
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        Active = false;
+        var go = new GameObject("[Spectator]", typeof(Spectator));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    private void Update()
+    {
+        var game = GameManager.I;
+        bool watching = game != null && game.isGameStarted && Arena.Enabled && (Arena.Running || Arena.Played > 0);
+        if (watching != Active) Switch(watching);
+        if (!Active || view == null) return;
+
+        if (canvas != null) canvas.enabled = panels && !GameSettings.MenuOpen && !GameSettings.WindowOpen && !game.IsGameOver;
+        if (GameSettings.MenuOpen) return;
+
+        Steer();
+        timer -= Time.unscaledDeltaTime;
+        if (timer <= 0f && Ltk.Font != null) { timer = 0.5f; Draw(); }
+        DrawArrows();
+    }
+
+    private void Switch(bool on)
+    {
+        if (on)
+        {
+            view = Camera.main;
+            if (view == null || !view.orthographic) return;
+            scroller = view.GetComponent<VerticalScrollCamera>();
+            if (scroller != null) scroller.enabled = false;
+            homeSize = view.orthographicSize;
+            focus = Vector3.zero;
+            size = FULL_SIZE;
+            mode = View.Whole;
+        }
+        else
+        {
+            if (view != null) view.orthographicSize = homeSize;
+            if (scroller != null) scroller.enabled = true;
+            if (canvas != null) canvas.enabled = false;
+            foreach (var line in arrows) if (line != null) line.enabled = false;
+        }
+        Active = on;
+    }
+
+    private void Steer()
+    {
+        if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
+        if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
+        if (Input.GetKeyDown(KeyCode.F7)) panels = !panels;
+
+        // 1, 2: 내 본진, 적 본진으로 바로 가기
+        for (int team = 0; team < 2; team++)
+        {
+            if (!Input.GetKeyDown(team == 0 ? KeyCode.Alpha1 : KeyCode.Alpha2)) continue;
+            var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(team == 0 ? "Player" : "Enemy"));
+            if (home == null) continue;
+            mode = View.Free;
+            focus = home.transform.position;
+            size = 16f;
+        }
+
+        float wheel = Input.mouseScrollDelta.y;
+        if (Mathf.Abs(wheel) > 0.01f)
+        {
+            if (mode == View.Whole) mode = View.Free;
+            size = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
+        }
+
+        Vector3 move = new Vector3(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"), 0f) * size * 1.4f * Time.unscaledDeltaTime;
+        if (Input.GetMouseButtonDown(1)) lastMouse = Input.mousePosition;
+        if (Input.GetMouseButton(1))
+        {
+            move -= (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
+            lastMouse = Input.mousePosition;
+        }
+        if (move.sqrMagnitude > 0.0001f) { mode = View.Free; focus += move; }
+
+        float goalSize = size;
+        Vector3 goal = focus;
+        if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
+        else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
+        focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
+        focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
+
+        float ease = 1f - Mathf.Exp(-8f * Time.unscaledDeltaTime);
+        view.orthographicSize = Mathf.Lerp(view.orthographicSize, goalSize, ease);
+        var at = view.transform.position;
+        view.transform.position = Vector3.Lerp(at, new Vector3(goal.x, goal.y, at.z), ease);
+    }
+
+    // 서로 가장 많이 얽혀 있는 곳
+    private static bool Battle(out Vector3 where)
+    {
+        where = Vector3.zero;
+        int best = 0;
+        var enemies = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag("Enemy")).ToList();
+        var mine = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag("Player")).ToList();
+        foreach (var a in mine)
+        {
+            int near = 0;
+            foreach (var b in enemies)
+                if ((a.transform.position - b.transform.position).sqrMagnitude < 100f) near++;
+            if (near > best) { best = near; where = a.transform.position; }
+        }
+        return best > 0;
+    }
+
+    private void Build()
+    {
+        canvas = Ltk.Canvas(transform, "LtkSpectator", 390);
+        for (int team = 0; team < 2; team++)
+        {
+            var box = Ltk.Box(canvas.transform, 0f, 0f, 340f, 620f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
+            box.raycastTarget = false;
+            var rect = (RectTransform)box.transform;
+            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
+            rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
+            var head = Ltk.Box(rect, 10f, 10f, 320f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
+            Ltk.Text(head.transform, 8f, 4f, 304f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            body[team] = Ltk.Text(rect, 16f, 60f, 308f, 548f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            body[team].enableAutoSizing = true;
+        }
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "1·2 본진   F5 전체 보기   F6 싸움 따라가기   F7 정보창   휠 확대   WASD·오른쪽 끌기 이동",
+                        20f, Ltk.Cream, TextAlignmentOptions.Center);
+        var at = hint.rectTransform;
+        at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
+        at.anchoredPosition = new Vector2(0f, 10f);
+    }
+
+    private void Draw()
+    {
+        if (canvas == null) Build();
+        for (int team = 0; team < 2; team++) body[team].text = Describe(team);
+    }
+
+    private string Name(UnitType type)
+    {
+        if (names.TryGetValue(type, out var known)) return known;
+        var spawn = SpawnManager.I;
+        var lists = new[] { spawn.humanicUnits, spawn.demonicUnits, spawn.angelicUnits };
+        foreach (var list in lists)
+            if (list != null)
+                foreach (var data in list)
+                    if (data != null) names[data.type] = data.unitName;
+        return names.TryGetValue(type, out known) ? known : type.ToString();
+    }
+
+    private string Describe(int team)
+    {
+        string tag = team == 0 ? "Player" : "Enemy";
+        var text = new StringBuilder();
+        var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        text.AppendLine($"{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")} · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
+        int iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
+        int oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
+
+        var units = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag(tag) && !u.IsStaticUnit).ToList();
+        var workers = units.Where(u => UnitKinds.IsWorker(u.unitType)).ToList();
+        int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
+        int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count);
+        text.AppendLine($"철 {iron}   기름 {oil}");
+        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}   숨은 병력 {hidden}");
+        text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
+
+        text.AppendLine("\n<b>분대</b>");
+        for (int i = 0; i < BotSquads.COUNT; i++)
+        {
+            var squad = BotSquads.Get(team, i);
+            string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
+                          squad.task == BotSquads.Task.Retreat ? "후퇴" : "대기";
+            string where = squad.target != null ? BaseNames.Of(squad.target) : "";
+            text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}: {task} {where}" : $"{BotSquads.Names[i]}: 없음");
+        }
+
+        text.AppendLine("\n<b>병력</b>");
+        foreach (var g in units.Where(u => !UnitKinds.IsWorker(u.unitType)).GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).Take(7))
+            text.AppendLine($"{Name(g.Key)} {g.Count()}");
+
+        var orders = SpawnManager.I.Orders(tag);
+        if (orders.Count > 0) text.AppendLine($"\n<b>생산</b>  {string.Join(", ", orders.Take(4).Select(o => Name(o.data.type)))}");
+
+        var done = UpgradeManager.I.allUpgrades.Where(u => u != null && UpgradeManager.I.IsUnlocked(u, tag)).ToList();
+        text.AppendLine($"\n<b>연구 {done.Count}</b>  {string.Join(", ", done.Skip(Mathf.Max(0, done.Count - 4)).Select(u => u.upgradeName))}");
+        return text.ToString();
+    }
+
+    // 분대가 어디로 가는지 화살표(선)로 보여 준다.
+    private void DrawArrows()
+    {
+        for (int i = 0; i < arrows.Length; i++)
+        {
+            int team = i / BotSquads.COUNT, index = i % BotSquads.COUNT;
+            var squad = BotSquads.Get(team, index);
+            Vector3 sum = Vector3.zero;
+            int n = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.botSquad == index && u.CompareTag(team == 1 ? "Enemy" : "Player")) { sum += u.transform.position; n++; }
+            bool show = panels && n > 0 && squad.target != null && squad.task != BotSquads.Task.Hold;
+            if (arrows[i] == null)
+            {
+                if (!show) continue;
+                var line = new GameObject("SquadArrow", typeof(LineRenderer)).GetComponent<LineRenderer>();
+                line.transform.SetParent(transform, false);
+                line.material = new Material(Shader.Find("Sprites/Default"));
+                line.sortingOrder = 50;
+                line.positionCount = 2;
+                Color color = team == 0 ? Ltk.Blue : Ltk.Red;
+                color.a = 0.6f;
+                line.startColor = line.endColor = color;
+                arrows[i] = line;
+            }
+            arrows[i].enabled = show;
+            if (!show) continue;
+            arrows[i].startWidth = 0.8f;
+            arrows[i].endWidth = 0.1f;
+            arrows[i].SetPosition(0, sum / n);
+            arrows[i].SetPosition(1, squad.target.transform.position);
+        }
+    }
+}

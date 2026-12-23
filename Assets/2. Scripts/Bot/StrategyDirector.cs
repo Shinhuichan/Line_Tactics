@@ -31,6 +31,7 @@ public class StrategyDirector : MonoBehaviour
 
     public static void ResetAll()
     {
+        BotSquads.Reset();
         for (int team = 0; team < 2; team++)
         {
             attacking[team] = split[team] = false;
@@ -118,6 +119,7 @@ public class StrategyDirector : MonoBehaviour
         {
             judgeTimer = 0f;
             JudgeBattle();
+            if (Level != Difficulty.Level.Easy) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team]);
         }
 
         bool attackNow = brain.State == TacticalState.Attack;

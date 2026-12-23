@@ -17,8 +17,18 @@ public partial class UnitController
         public readonly Dictionary<UnitController, Vector2> offsets = new Dictionary<UnitController, Vector2>();
     }
 
-    private static readonly March[] marches = { new March(), new March(), new March(), new March() };
+    private static readonly March[] marches = NewMarches();
     private static readonly List<UnitController> members = new List<UnitController>();
+
+    private static March[] NewMarches()
+    {
+        var made = new March[10]; // 플레이어 분대 4개, 두 봇의 분대 3개씩
+        for (int i = 0; i < made.Length; i++) made[i] = new March();
+        return made;
+    }
+
+    private int MarchKey() => squadSlot >= 0 && CompareTag("Player") ? squadSlot
+        : botSquad >= 0 ? 4 + (CompareTag("Enemy") ? BotSquads.COUNT : 0) + botSquad : -1;
 
     private bool Marches() => unitType != UnitType.Healer && unitType != UnitType.FlagBearer &&
                               unitType != UnitType.Trumpeter && unitType != UnitType.Choir;
@@ -26,9 +36,10 @@ public partial class UnitController
     // 진형을 갖춰 goal로 간다. 적과 붙었으면 false를 돌려 각자 싸우게 한다.
     private bool MarchInFormation(Vector3 goal, ArmySquads.Order order)
     {
-        if (!Marches()) return false;
-        var march = marches[squadSlot];
-        if (march.frame != Time.frameCount) Plan(march, squadSlot, goal, order);
+        int key = MarchKey();
+        if (!Marches() || key < 0) return false;
+        var march = marches[key];
+        if (march.frame != Time.frameCount) Plan(march, key, goal, order);
         if (march.engaged || !march.offsets.TryGetValue(this, out var offset)) return false;
 
         Vector3 side = new Vector3(march.forward.y, -march.forward.x, 0f);
@@ -44,7 +55,7 @@ public partial class UnitController
         return true;
     }
 
-    private static void Plan(March march, int slot, Vector3 goal, ArmySquads.Order order)
+    private static void Plan(March march, int key, Vector3 goal, ArmySquads.Order order)
     {
         march.frame = Time.frameCount;
         members.Clear();
@@ -52,7 +63,7 @@ public partial class UnitController
         march.pace = float.MaxValue;
         foreach (var u in activeUnits)
         {
-            if (u == null || u.squadSlot != slot || !ArmySquads.IsArmy(u) || !u.Marches()) continue;
+            if (u == null || u.isDead || u.isDecoy || u.IsStaticUnit || UnitKinds.IsWorker(u.unitType) || !u.Marches() || u.MarchKey() != key) continue;
             members.Add(u);
             sum += u.transform.position;
             if (u.moveSpeed > 0.1f) march.pace = Mathf.Min(march.pace, u.moveSpeed);
@@ -68,6 +79,10 @@ public partial class UnitController
         march.order = order;
         march.lastFrame = march.frame;
 
+        // 진형 전체도 길을 따라간다.
+        int side0 = key >= 4 && members[0].botLane == LaneMap.RIGHT ? 1 : -1;
+        if (key < 4 && TacticalCommandManager.I != null) side0 = TacticalCommandManager.I.currentLane == LaneMap.RIGHT ? 1 : -1;
+        if (members.Exists(u => !u.isFlyingUnit)) goal = RoadPath.Next(march.anchor, goal, side0);
         Vector3 to = goal - march.anchor;
         to.z = 0f;
         march.forward = to.sqrMagnitude > 0.01f ? to.normalized : Vector3.up;

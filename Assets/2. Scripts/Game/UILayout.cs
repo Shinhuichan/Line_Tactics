@@ -579,9 +579,10 @@ public class UILayout : MonoBehaviour
         foreach (var group in inGameOnly)
         {
             if (group == null) continue;
-            group.alpha = started ? 1f : 0f;
-            group.blocksRaycasts = started;
-            group.interactable = started;
+            bool shown = started && !Spectator.Active; // 관전 중에는 조작 창을 치운다
+            group.alpha = shown ? 1f : 0f;
+            group.blocksRaycasts = shown;
+            group.interactable = shown;
         }
 
         // 확장 기지가 늘면 일꾼 현황 줄이 창 밖으로 나가므로 창을 위로 키운다.
