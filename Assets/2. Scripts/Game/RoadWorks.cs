@@ -172,11 +172,14 @@ public static class RoadWorks
     }
 
     // 배치 상태에서 내 건물을 누르면 헐고 값의 절반을 돌려받는다.
+    public static Segment Demolished; // 내가 헌 곳은 '잃었다'고 알리지 않는다
+
     public static void Demolish(Segment seg)
     {
         if (seg == null || !seg.Occupied) return;
         var work = seg.work;
         seg.work = null;
+        Demolished = seg;
         if (work.CompareTag("Player")) ResourceManager.I.AddResource(PRICE / 2, 0);
         work.FinishDeath();
     }

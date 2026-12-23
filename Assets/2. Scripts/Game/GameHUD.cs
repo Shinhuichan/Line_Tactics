@@ -267,7 +267,8 @@ public class GameHUD : MonoBehaviour
             string place = $"{LaneMap.Name(seg.lane)} 길목 {RoadWorks.NameOf(GameManager.I.playerRace)}";
             if (!mine)
             {
-                if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y); }
+                if (RoadWorks.Demolished == seg) { RoadWorks.Demolished = null; works.Remove(seg); }
+                else if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y); }
                 continue;
             }
             bool now = !seg.work.UnderConstruction;
