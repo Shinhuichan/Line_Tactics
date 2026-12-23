@@ -7,7 +7,7 @@ public class MatchStats : MonoBehaviour
 {
     public class Side
     {
-        public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost, castles, works;
+        public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost, castles, works, razed;
         public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
         public float damage;
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
@@ -77,6 +77,8 @@ public class MatchStats : MonoBehaviour
 
     private static void Died(UnitController u)
     {
+        // 상대가 부순 길목 건물만 센다(직접 헌 것은 맞은 적이 없다).
+        if (u != null && UnitKinds.IsWork(u.unitType) && u.currentHP <= 0f) Sides[u.CompareTag("Enemy") ? 0 : 1].razed++;
         if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.died, u);

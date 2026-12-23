@@ -208,8 +208,9 @@ public class SquadPanel : MonoBehaviour
 
             float hp = 0f, max = 0f;
             int held = 0;
+            bool fighting = false;
             foreach (var u in ArmySquads.All())
-                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; }
+                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; }
             card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
             // 끌거나 고른 것이 있으면 놓을 수 있는 칸을 밝힌다.
             card.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);
@@ -225,6 +226,7 @@ public class SquadPanel : MonoBehaviour
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             int joining = UnitController.Joining(i);
             if (joining > 0) status += $" (합류 {joining})";
+            if (fighting) card.title.text += " · 교전";
             card.status.text = status;
             card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }

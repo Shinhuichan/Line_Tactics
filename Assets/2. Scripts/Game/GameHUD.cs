@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
@@ -65,6 +65,9 @@ public class GameHUD : MonoBehaviour
         Clean = false;
         stocked.Clear();
         workHp.Clear();
+        waiting.Clear();
+        workNames.Clear();
+        places.Clear();
         decayStage = 0;
         baseWarned = leaveArmed = false;
         found.Clear();
@@ -90,7 +93,13 @@ public class GameHUD : MonoBehaviour
         if (text.Contains("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
         alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, x = x, hasPlace = y.HasValue });
         if (alerts.Count > 6) alerts.RemoveAt(0);
-        if (y.HasValue) { lastAlertY = y; lastAlertX = x; }
+        if (y.HasValue)
+        {
+            lastAlertY = y; lastAlertX = x;
+            places.Add(new Vector2(x, y.Value));
+            if (places.Count > 5) places.RemoveAt(0);
+            back = 0;
+        }
     }
 
     private static bool Playing => GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
@@ -139,6 +148,14 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
+            if (Input.GetKeyDown(KeyCode.Alpha9) && (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)))
+            {
+                int next = 1 - ArmySquads.Lane(0);
+                for (int i = 0; i < ArmySquads.COUNT; i++)
+                    if (ArmySquads.Lane(i) != next) ArmySquads.SwitchLane(i);
+                AddAlert($"모든 분대: {LaneMap.Name(next)} 갈래");
+            }
+            else
             // 9: 모든 분대 전진, 0: 모든 분대 후퇴
             if (Input.GetKeyDown(KeyCode.Alpha9) || Input.GetKeyDown(KeyCode.Alpha0))
             {
@@ -160,7 +177,14 @@ public class GameHUD : MonoBehaviour
                     else OrderSquad(i, shift);
                 }
         }
-        if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value, lastAlertX);
+        if (Input.GetKeyDown(KeyCode.N) && places.Count > 0)
+        {
+            var spot = places[places.Count - 1 - back % places.Count];
+            LookAt(spot.y, spot.x);
+            back++; // 거듭 누르면 그 전 알림 자리
+        }
+        if (Input.GetKeyDown(KeyCode.Comma)) NextWork();
+        if (Input.GetKeyDown(KeyCode.Period)) LookAtIdleWorker();
 
         slowTimer += Time.unscaledDeltaTime;
         if (slowTimer >= 0.5f)
@@ -229,6 +253,34 @@ public class GameHUD : MonoBehaviour
 
     }
 
+    private readonly List<Vector2> places = new List<Vector2>();
+    private int back, workTurn, idleTurn;
+
+    // , 키: 내 길목 건물을 돌아가며 비춘다. 공사 중인 것이 먼저다.
+    private void NextWork()
+    {
+        var mine = RoadWorks.Segments.FindAll(s => s.Occupied && s.work.CompareTag("Player"));
+        if (mine.Count == 0) { AddAlert("아군 길목 건물이 없습니다"); return; }
+        mine.Sort((p, q) => q.work.UnderConstruction.CompareTo(p.work.UnderConstruction));
+        var seg = mine[workTurn++ % mine.Count];
+        LookAt(seg.at.y, seg.at.x);
+    }
+
+    // . 키: 쉬는 일꾼을 돌아가며 비춘다.
+    private void LookAtIdleWorker()
+    {
+        var idle = new List<UnitController>();
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag("Player") || !UnitKinds.IsWorker(u.unitType)) continue;
+            var worker = u.GetComponent<WorkerAbility>();
+            if (worker != null && worker.currentState == WorkerState.Idle) idle.Add(u);
+        }
+        if (idle.Count == 0) { AddAlert("쉬는 일꾼이 없습니다"); return; }
+        var at = idle[idleTurn++ % idle.Count].transform.position;
+        LookAt(at.y, at.x);
+    }
+
     private void LookAtSquad(int index)
     {
         Vector3 sum = Vector3.zero;
@@ -295,13 +347,18 @@ public class GameHUD : MonoBehaviour
 
     private readonly Dictionary<RoadWorks.Segment, (float hp, float quiet)> workHp = new Dictionary<RoadWorks.Segment, (float, float)>();
 
+    private readonly HashSet<RoadWorks.Segment> waiting = new HashSet<RoadWorks.Segment>();
+
+    private readonly Dictionary<RoadWorks.Segment, string> workNames = new Dictionary<RoadWorks.Segment, string>();
+
     private void ReportWorks()
     {
         foreach (var seg in RoadWorks.Segments)
         {
             bool mine = seg.Occupied && seg.work.CompareTag("Player");
             bool had = works.TryGetValue(seg, out bool done);
-            string place = $"{LaneMap.Name(seg.lane)} 길목 {RoadWorks.NameOf(GameManager.I.playerRace)}";
+            if (mine) workNames[seg] = BaseNames.Of(seg.work, RoadWorks.NameOf(GameManager.I.playerRace));
+            workNames.TryGetValue(seg, out string place); // 부서진 뒤에도 같은 이름으로 알린다
             if (!mine)
             {
                 if (RoadWorks.Demolished == seg) { RoadWorks.Demolished = null; works.Remove(seg); }
@@ -318,6 +375,9 @@ public class GameHUD : MonoBehaviour
             else workHp[seg] = (hp, workHp.TryGetValue(seg, out var keep) ? keep.quiet : 0f);
             if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y, seg.at.x); Signals.Raise(Signals.Kind.Done, seg.at); }
             works[seg] = now;
+            bool stalled = !now && !seg.work.HasBuilder;
+            if (stalled && waiting.Add(seg)) AddAlert($"⚠ {place}을(를) 지을 일꾼이 없습니다", seg.at.y, seg.at.x);
+            else if (!stalled) waiting.Remove(seg);
         }
     }
 
@@ -754,8 +814,10 @@ public class GameHUD : MonoBehaviour
         float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f + guideHeight; // 대결 현황판이나 첫 게임 안내 아래
         // 지도를 덜 가리도록 최신 세 줄만 6초 동안 보여 준다.
         int older = alerts.FindAll(a => Time.unscaledTime - a.time <= 6f).Count - 3;
-        foreach (var alert in alerts)
+        int closed = -1;
+        for (int i = 0; i < alerts.Count; i++)
         {
+            var alert = alerts[i];
             if (Time.unscaledTime - alert.time > 6f || older-- > 0) continue;
             // 글자가 잘리지 않게 길이에 맞춰 넓히고, 화면보다 길면 두 줄로 접는다.
             float screen = Screen.width / scale;
@@ -764,34 +826,45 @@ public class GameHUD : MonoBehaviour
             float wide = new GUIStyle(style) { wordWrap = false }.CalcSize(content).x + 32f;
             float w = Mathf.Min(screen - 40f, Mathf.Max(600f, wide));
             float h = Mathf.Max(36f, style.CalcHeight(content, w) + 6f);
-            if (GUI.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style) && alert.hasPlace) LookAt(alert.y, alert.x);
+            if (GUI.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style))
+            {
+                if (alert.hasPlace) LookAt(alert.y, alert.x);
+                closed = i; // 누른 알림은 닫는다
+            }
             y += h + 4f;
         }
+        if (closed >= 0) alerts.RemoveAt(closed);
     }
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 210, 640, 610),
+        string help =
             "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "거점 위 버튼: 그 거점만 버티기   Q/E: 맨 앞   Shift+F: 모두\n" +
             "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +
             "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
-            "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
+            "Space 일시정지   Tab 배속 (Shift: 거꾸로)   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
             "화면 가장자리로도 카메라 이동\n" +
-            "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +
+            "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   Backspace 취소   Shift+Backspace 모두 취소\n" +
             "I 백과사전   F1 봇 상태   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
             "아군 거점 오른쪽 클릭: 병력과 일꾼의 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
-            "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
-        if (GUI.Button(new Rect((width - 320f) * 0.5f, 762f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
+            "길목 건물은 일꾼이 가서 짓고, 적은 건물보다 유닛을 먼저 칩니다.\n" +
+            "N 알림 자리(거듭: 이전)   , 길목 건물   . 쉬는 일꾼   Ctrl+9 분대 갈래 모두\n" +
+            "근접 유닛은 공중 유닛을 공격할 수 없습니다.";
+        var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
+        float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
+        float top = Mathf.Max(8f, (Screen.height / scale - tall - 60f) * 0.5f);
+        GUI.Box(new Rect((width - 720f) * 0.5f, top, 720f, tall), help, sheet);
+        if (GUI.Button(new Rect((width - 320f) * 0.5f, top + tall + 8f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
     }
 
     private void DrawResult(float width)
@@ -828,7 +901,7 @@ public class GameHUD : MonoBehaviour
             GUI.Label(new Rect(leftX, y, 270f, 30f), left, numbers && l > r ? best : cell);
             GUI.Label(new Rect(rightX, y, 270f, 30f), right, numbers && r > l ? best : cell);
             GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
-            y += 29f;
+            y += 27.5f;
         }
         string HomeHealth(string tag)
         {
@@ -847,6 +920,7 @@ public class GameHUD : MonoBehaviour
         Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
         Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
         Row("지은 길목 건물", $"{a.works}", $"{b.works}");
+        Row("부순 길목 건물", $"{a.razed}", $"{b.razed}");
         Row("배치한 성채 유닛", $"{a.castles}", $"{b.castles}");
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
         Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");

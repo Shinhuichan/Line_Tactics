@@ -155,6 +155,8 @@ public class MenuUI : MonoBehaviour
         if (spawn != null && spawn.baseDefenseUnits != null)
             foreach (var u in spawn.baseDefenseUnits)
                 if (u != null && u.race == race && list.Find(e => e.data == u) == null) Add(list, u, "거점 방어");
+        RoadWorks.EnsureData();
+        Add(list, RoadWorks.DataOf(race), "길목 건물");
         return list;
     }
 
@@ -220,7 +222,7 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(chip.transform, 4f, 2f, 102f, 30f, tags[i].Item1, 17f, Ltk.Cream, TextAlignmentOptions.Center);
         }
 
-        bool building = entry.kind == "본진" || entry.kind == "확장 거점";
+        bool building = entry.kind == "본진" || entry.kind == "확장 거점" || entry.kind == "길목 건물";
         string cost = entry.kind == "본진" ? "처음부터 있음" : $"철 {d.ironCost}   기름 {d.oilCost}";
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
@@ -248,7 +250,7 @@ public class MenuUI : MonoBehaviour
     {
         float max = 0.001f;
         foreach (var e in all)
-            if ((e.kind == "본진" || e.kind == "확장 거점") == buildings) max = Mathf.Max(max, value(e.data));
+            if ((e.kind == "본진" || e.kind == "확장 거점" || e.kind == "길목 건물") == buildings) max = Mathf.Max(max, value(e.data));
         return max;
     }
 

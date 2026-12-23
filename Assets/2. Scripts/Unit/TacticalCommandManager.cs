@@ -152,6 +152,14 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         UpdateUI();
     }
 
+    // 집결지에 거점이 있으면 그 건물 이름으로 부른다.
+    private static string BaseAt(Vector3 point)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag("Player") && Vector2.Distance(b.transform.position, point) < 3f) return BaseNames.Of(b);
+        return null;
+    }
+
     void UpdateUI()
     {
         if (statusText != null)
@@ -160,9 +168,8 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             if (currentRallyPoint != null)
             {
                 string raw = currentRallyPoint.name;
-                float y = currentRallyPoint.position.y;
                 locName = raw == "MyBase" ? "아군 본진" : raw == "EnemyBase" ? "적 본진"
-                        : LaneMap.Name(currentLane) + (y < -9f ? " 아래" : y > 9f ? " 위" : " 중앙");
+                        : BaseAt(currentRallyPoint.position) ?? LaneMap.Name(currentLane) + " 갈래";
             }
             
             string stateStr = "";

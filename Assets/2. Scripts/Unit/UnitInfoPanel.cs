@@ -140,7 +140,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 4. 할당된 일꾼 수
         sb.AppendLine($"일꾼: <color=#24222c>{baseCtrl.assignedWorkers.Count}</color>");
 
-        ShowGenericInfo(BaseNames.Of(baseCtrl), baseCtrl.icon, sb.ToString(), "");
+        ShowGenericInfo(BaseNames.Plain(baseCtrl), baseCtrl.icon, sb.ToString(), "");
     }
 
 
@@ -234,7 +234,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         sb.Append(FormatStat("체력", Mathf.CeilToInt(unit.currentHP), $" / {Mathf.CeilToInt(unit.maxHP)}"));
         sb.Append("   ");
         sb.AppendLine(FormatStat("방어", unit.defense));
-        if (unit.UnderConstruction) sb.AppendLine("<color=#c25a00>짓는 중</color>");
+        if (unit.UnderConstruction) sb.AppendLine($"<color=#c25a00>건설 {unit.BuildPercent}% · {(unit.BeingBuilt ? "짓는 중" : unit.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림")}</color>");
         if (unit.unitType == UnitType.Palisade)
             sb.Append("적 지상 유닛이 지나가지 못함\n<color=#6b5d4f>공중 유닛은 넘어감</color>");
         else if (unit.unitType == UnitType.Turret)
@@ -248,7 +248,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
             sb.Append($"범위 {RoadWorks.SHRINE_RADIUS} 안의 아군 보호막\n초당 {RoadWorks.SHRINE_RATE} 회복");
 
         string bottom = unit.CompareTag("Player") ? $"<color={colorIron}>철재: {data.ironCost}</color>   R 누른 뒤 클릭: 철거" : "적의 건물";
-        ShowGenericInfo((unit.CompareTag("Player") ? "아군 " : "적 ") + data.unitName, data.icon, sb.ToString(), bottom);
+        ShowGenericInfo(data.unitName, data.icon, sb.ToString(), bottom);
     }
 
     // 건물 설명은 글이 길어서 칸에 맞게 줄인다. 유닛을 볼 때는 원래대로 돌린다.

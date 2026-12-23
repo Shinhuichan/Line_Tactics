@@ -61,7 +61,8 @@ public class TimeManager : SingletonBehaviour<TimeManager>
     {
         if (Time.timeScale == 0) Time.timeScale = previousTimeScale; // 일시정지 해제
 
-        speedIndex = (speedIndex + 1) % speeds.Length;
+        bool down = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+        speedIndex = (speedIndex + (down ? speeds.Length - 1 : 1)) % speeds.Length;
         Time.timeScale = speeds[speedIndex];
         previousTimeScale = Time.timeScale;
         UpdateUI();

@@ -46,6 +46,8 @@ public class RoadWorkVisual : MonoBehaviour
         return count;
     }
 
+    private static bool NoWorker() => GameManager.I != null && GameManager.I.isGameStarted && RoadWorks.Worker("Player", Vector3.zero) == null;
+
     private static string Shortfall()
     {
         int have = ResourceManager.I != null ? ResourceManager.I.currentIron : 0;
@@ -58,10 +60,10 @@ public class RoadWorkVisual : MonoBehaviour
         if (button == null) return;
         // 버튼은 종족을 고르기 전에 만들어지므로 이름은 여기서 맞춘다.
         var label = button.GetComponentInChildren<TMPro.TMP_Text>();
-        if (label != null && GameManager.I != null) label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)} (R)\n철 {RoadWorks.PRICE}" + (Mine() > 0 ? $" · {Mine()}채" : "") + Shortfall();
+        if (label != null && GameManager.I != null) label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)} (R)\n" + (NoWorker() ? "일꾼 없음" : $"철 {RoadWorks.PRICE}" + (Mine() > 0 ? $" · {Mine()}채" : "") + Shortfall());
         var group = button.GetComponent<CanvasGroup>();
         if (group == null) group = button.AddComponent<CanvasGroup>();
-        group.alpha = RoadWorks.Affordable("Player") ? 1f : 0.5f;
+        group.alpha = RoadWorks.Affordable("Player") && !NoWorker() ? 1f : 0.5f;
     }
 
     private void LateUpdate()

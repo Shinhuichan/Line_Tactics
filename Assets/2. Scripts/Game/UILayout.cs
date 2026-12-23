@@ -504,7 +504,16 @@ public class UILayout : MonoBehaviour
         root.gameObject.AddComponent<SquadPanel>().Build(font);
     }
 
-    // 거점 위에 "아래 움막"처럼 이름표를 붙여 일꾼 창의 줄과 맞춰 볼 수 있게 한다.
+    // 이 거점 일꾼 가운데 길목 공사에 나간 수
+    private static string Building(BaseController b)
+    {
+        int away = 0;
+        foreach (var w in b.assignedWorkers)
+            if (w != null && w.currentState == WorkerState.Building && w.targetConstructionSite == null) away++;
+        return away > 0 ? $" (공사 {away})" : "";
+    }
+
+    // 거점 위에 "움막 1"처럼 이름표를 붙여 일꾼 창의 줄과 맞춰 볼 수 있게 한다.
     private void TagBases()
     {
         foreach (var b in BaseController.activeBases)
@@ -526,10 +535,12 @@ public class UILayout : MonoBehaviour
                 tag.textWrappingMode = TextWrappingModes.NoWrap;
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
-            tag.text = b.isOutpost && ConstructionManager.IsCenter(b.transform.position) ? BaseNames.Of(b) + " · 자원 2배" : BaseNames.Of(b);
+            tag.text = BaseNames.Of(b);
+            bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
+            if (rich && !(b.isConstructed && b.CompareTag("Player"))) tag.text += "\n<size=75%>자원 2배</size>";
             // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 적지 않는다.
             if (b.isConstructed && b.CompareTag("Player"))
-                tag.text += $"\n<size=75%>철 {b.GetSurroundingResourceAmount(ResourceType.Iron)} · 기름 {b.GetSurroundingResourceAmount(ResourceType.Oil)} · 일꾼 {b.assignedWorkers.Count}</size>";
+                tag.text += $"\n<size=75%>철 {b.GetSurroundingResourceAmount(ResourceType.Iron)} · 기름 {b.GetSurroundingResourceAmount(ResourceType.Oil)} · 일꾼 {b.assignedWorkers.Count}{Building(b)}{(rich ? " · 자원 2배" : "")}</size>";
             tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
         }
     }

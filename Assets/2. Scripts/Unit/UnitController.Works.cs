@@ -14,11 +14,19 @@ public partial class UnitController
 
     public bool UnderConstruction => roadWork != null && workAge < RoadWorks.BUILD_SECONDS;
 
+    public int BuildPercent => Mathf.Clamp(Mathf.FloorToInt(100f * workAge / RoadWorks.BUILD_SECONDS), 0, 99);
+    // 보낸 일꾼이 아직 일하는 중인지, 방금까지 자리에서 짓고 있었는지
+    public bool HasBuilder => roadWork != null && roadWork.builder != null && roadWork.builder.gameObject.activeInHierarchy && roadWork.builder.Builds(this);
+    public bool BeingBuilt => Time.time - builtAt < 0.3f;
+    private float builtAt = -1f;
+    public bool RecentlyHit => lastDamageTime > 0f && Time.time - lastDamageTime < 2f;
+
     // 일꾼이 공사 자리에서 일한 시간만큼 지어진다.
     public void Construct(float seconds)
     {
         if (!UnderConstruction) return;
         workAge += seconds;
+        builtAt = Time.time;
         currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * seconds);
     }
 
@@ -27,6 +35,7 @@ public partial class UnitController
         roadWork = seg;
         workAge = 0f;
         callTimer = 1f;
+        builtAt = -1f;
         currentHP = maxHP * 0.3f;
     }
 
