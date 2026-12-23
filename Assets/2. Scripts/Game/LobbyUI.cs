@@ -117,13 +117,21 @@ public class LobbyUI : MonoBehaviour
             Ltk.Button(panel, 60f, 385f, 480f, 80f, "기록실", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
             Ltk.Button(panel, 60f, 480f, 480f, 80f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
             Ltk.Button(panel, 60f, 575f, 480f, 80f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
-            Ltk.Text(panel, 20f, 662f, 560f, 30f, $"저장된 경기 {StatsDatabase.Load().matches.Count}판", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 20f, 662f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
         Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 400f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
         Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    private static string LastMatch()
+    {
+        var matches = StatsDatabase.Load().matches;
+        if (matches.Count == 0) return "아직 저장된 경기가 없습니다";
+        var m = matches[matches.Count - 1];
+        return $"최근: {m.mine.race} {(m.mine.won ? "승" : "패")} (상대 {m.enemy.race}, {m.seconds / 60}분) · 총 {matches.Count}판";
     }
 
     private static void Mode(Transform panel, float y, string name, string about, Color color, UnityEngine.Events.UnityAction click)
