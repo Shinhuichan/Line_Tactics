@@ -1,0 +1,90 @@
+using UnityEngine;
+
+// 설계 문서 2장(생산)과 5장(장기전)에서 정한 수치. 수치를 바꿀 때는 여기만 고치면 된다.
+public static class GameRules
+{
+    public const int QUEUE_LIMIT = 10;
+    public const int BASE_POPULATION = 45;
+    public const int OUTPOST_POPULATION = 15;
+    public const int MAX_POPULATION = 120;
+    public const float SIEGE_DECAY_START = 20f * 60f;   // 20분
+    public const float SIEGE_DECAY_PER_MINUTE = 0.2f;   // 1분마다 성채가 받는 피해 +20%
+
+    public static float BuildSeconds(UnitType type)
+    {
+        switch (type)
+        {
+            case UnitType.Worker: return 8f;
+            case UnitType.Swordsman:
+            case UnitType.Spearman:
+            case UnitType.Archer: return 10f;
+            case UnitType.Assassin:
+            case UnitType.Healer:
+            case UnitType.FlagBearer: return 11f;
+            case UnitType.Shielder: return 12f;
+            case UnitType.Cavalry:
+            case UnitType.Mage: return 13f;
+            case UnitType.Balloon: return 14f;
+            case UnitType.Ballista: return 18f;
+            case UnitType.Skirmisher: return 2f;
+            case UnitType.Bomber: return 3f;
+            case UnitType.Harpooner: return 5f;
+            case UnitType.Trumpeter: return 6f;
+            case UnitType.Slave: return 8f;
+            case UnitType.Gluttony: return 15f;
+            case UnitType.Corpse: return 16f;
+            case UnitType.Gargoyle:
+            case UnitType.Succubus: return 18f;
+            case UnitType.Necromancer: return 22f;
+            case UnitType.Medusa: return 24f;
+            case UnitType.Giant: return 30f;
+            default: return 0f; // 성채 유닛과 소환물은 즉시
+        }
+    }
+
+    public static int Population(UnitType type)
+    {
+        switch (type)
+        {
+            case UnitType.Worker:
+            case UnitType.Slave:
+            case UnitType.Skirmisher:
+            case UnitType.Bomber: return 1;
+            case UnitType.Swordsman:
+            case UnitType.Spearman:
+            case UnitType.Archer:
+            case UnitType.Assassin:
+            case UnitType.Healer:
+            case UnitType.FlagBearer:
+            case UnitType.Harpooner:
+            case UnitType.Trumpeter:
+            case UnitType.Gluttony:
+            case UnitType.Corpse: return 2;
+            case UnitType.Shielder:
+            case UnitType.Cavalry:
+            case UnitType.Mage:
+            case UnitType.Balloon:
+            case UnitType.Gargoyle:
+            case UnitType.Succubus:
+            case UnitType.Necromancer:
+            case UnitType.Medusa: return 3;
+            case UnitType.Ballista: return 4;
+            case UnitType.Giant: return 8;
+            default: return 0;
+        }
+    }
+
+    // 철과 기름 합계 100 이하 30초, 200 이하 45초, 그 이상 60초. 채굴 숙련 I, II만 30초, 60초로 따로 정했다.
+    public static float ResearchSeconds(UpgradeData data)
+    {
+        if (data.name == "Upgrade_Mining_1") return 30f;
+        if (data.name == "Upgrade_Mining_2") return 60f;
+        int total = data.ironCost + data.oilCost;
+        return total <= 100 ? 30f : total <= 200 ? 45f : 60f;
+    }
+
+    public static float CastleDamageMultiplier(float matchSeconds)
+    {
+        return 1f + Mathf.Max(0f, matchSeconds - SIEGE_DECAY_START) / 60f * SIEGE_DECAY_PER_MINUTE;
+    }
+}

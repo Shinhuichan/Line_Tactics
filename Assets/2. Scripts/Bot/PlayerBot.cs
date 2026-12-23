@@ -421,6 +421,7 @@ public class PlayerBot : MonoBehaviour
             if (unit != null && !unit.isDead && unit.CompareTag(myTeamTag) && unit.unitType == type)
                 count++;
         }
+        if (SpawnManager.I != null) count += SpawnManager.I.QueuedCount(myTeamTag, type); // 예약한 것도 센다
         return count;
     }
 

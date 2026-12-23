@@ -119,6 +119,8 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (statusText != null)
         {
             string locName = (currentRallyPoint != null) ? currentRallyPoint.name : "Unknown";
+            if (locName == "MyBase") locName = "아군 본진";
+            else if (locName == "EnemyBase") locName = "적 본진";
             
             string stateStr = "";
             switch (currentState)

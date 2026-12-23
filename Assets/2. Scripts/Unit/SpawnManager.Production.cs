@@ -1,0 +1,123 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// 생산 예약(대기열)과 인구. 플레이어와 봇이 같은 규칙을 쓴다.
+public partial class SpawnManager
+{
+    public class Order
+    {
+        public UnitData data;
+        public float total, remaining;
+        public int iron, oil;
+        public float Progress => total > 0f ? 1f - remaining / total : 1f;
+    }
+
+    private readonly List<Order> playerOrders = new List<Order>();
+    private readonly List<Order> enemyOrders = new List<Order>();
+
+    public float MatchSeconds { get; private set; }
+
+    public IReadOnlyList<Order> Orders(string teamTag) => teamTag == "Player" ? playerOrders : enemyOrders;
+
+    public int QueuedCount(string teamTag, UnitType type)
+    {
+        int count = 0;
+        foreach (var order in Orders(teamTag))
+            if (order.data.type == type) count++;
+        return count;
+    }
+
+    // 살아 있는 유닛과 예약 중인 유닛을 모두 센다.
+    public int UsedPopulation(string teamTag)
+    {
+        int used = 0;
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
+        foreach (var order in Orders(teamTag)) used += GameRules.Population(order.data.type);
+        return used;
+    }
+
+    public int PopulationCap(string teamTag)
+    {
+        int cap = GameRules.BASE_POPULATION;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.CompareTag(teamTag)) cap += GameRules.OUTPOST_POPULATION;
+        return Mathf.Min(cap, GameRules.MAX_POPULATION);
+    }
+
+    public bool IsPopulationFull(string teamTag, UnitType type)
+    {
+        return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
+    }
+
+    private bool Reserve(UnitData data, string teamTag)
+    {
+        bool isPlayer = teamTag == "Player";
+        var orders = isPlayer ? playerOrders : enemyOrders;
+
+        if (orders.Count >= GameRules.QUEUE_LIMIT) return Refuse(isPlayer, $"예약은 {GameRules.QUEUE_LIMIT}칸까지입니다");
+        if (IsPopulationFull(teamTag, data.type)) return Refuse(isPlayer, "인구가 가득 찼습니다. 확장 기지를 지으세요");
+
+        if (isPlayer)
+        {
+            if (ResourceManager.I == null) return false;
+            if (!ResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return Refuse(true, "자원이 부족합니다");
+            ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        }
+        else
+        {
+            if (EnemyResourceManager.I == null || !EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return false;
+            EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        }
+
+        float seconds = GameRules.BuildSeconds(data.type);
+        orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
+        return true;
+    }
+
+    private static bool Refuse(bool isPlayer, string message)
+    {
+        if (isPlayer && UIManager.I != null) UIManager.I.ShowToast(message);
+        return false;
+    }
+
+    // 예약을 취소하면 낸 자원을 돌려준다.
+    public void CancelOrder(string teamTag, int index)
+    {
+        var orders = teamTag == "Player" ? playerOrders : enemyOrders;
+        if (index < 0 || index >= orders.Count) return;
+        var order = orders[index];
+        orders.RemoveAt(index);
+        if (teamTag == "Player") ResourceManager.I.AddResource(order.iron, order.oil);
+        else EnemyResourceManager.I.AddResource(order.iron, order.oil);
+    }
+
+    private void Update()
+    {
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        MatchSeconds += Time.deltaTime;
+        Produce(playerOrders, "Player");
+        Produce(enemyOrders, "Enemy");
+    }
+
+    // 대기열의 맨 앞 하나만 만든다.
+    private void Produce(List<Order> orders, string teamTag)
+    {
+        if (orders.Count == 0) return;
+        orders[0].remaining -= Time.deltaTime;
+        if (orders[0].remaining > 0f) return;
+
+        if (playerSpawnPoint == null || enemySpawnPoint == null) FindSpawnPoints();
+        Transform point = teamTag == "Player" ? playerSpawnPoint : enemySpawnPoint;
+        if (point == null || PoolManager.I == null) return;
+
+        var order = orders[0];
+        orders.RemoveAt(0);
+        GameObject unitObj = PoolManager.I.Get(order.data.type);
+        if (unitObj == null) return;
+        unitObj.transform.position = point.position;
+        unitObj.transform.rotation = teamTag == "Player" ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
+        UnitController unit = unitObj.GetComponent<UnitController>();
+        if (unit != null) unit.Initialize(order.data, teamTag);
+    }
+}

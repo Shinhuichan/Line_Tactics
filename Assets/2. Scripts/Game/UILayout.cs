@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -11,6 +12,10 @@ public class UILayout : MonoBehaviour
     public static bool Enabled = true;
     public static readonly Vector2 Reference = new Vector2(1920f, 1080f);
 
+    // 글자 크기는 세 가지만 쓴다.
+    private const float FONT_SMALL = 15f, FONT_NORMAL = 20f, FONT_LARGE = 26f;
+    private const float QUEUE_Y = BAR_HEIGHT + 8f, QUEUE_SLOT = 52f;
+    private const float SIDE_Y = QUEUE_Y + QUEUE_SLOT + 10f;
     private const float MARGIN = 10f;
     private const float BAR_HEIGHT = 220f;
     private const float CELL = 100f, GAP = 5f;
@@ -23,6 +28,12 @@ public class UILayout : MonoBehaviour
     private readonly List<CanvasGroup> inGameOnly = new List<CanvasGroup>();
     private RectTransform workerRows, dashboard;
     private TMP_FontAsset font;
+    public static Font HudFont { get; private set; } // IMGUI 화면도 같은 글꼴을 쓴다
+    private readonly HashSet<TMP_Text> styled = new HashSet<TMP_Text>();
+    private readonly List<QueueSlot> queue = new List<QueueSlot>();
+    private TextMeshProUGUI population;
+    private VerticalScrollCamera scroller;
+    private bool lookedAtHome;
     private float timer;
 
     private class SpawnSlot
@@ -31,7 +42,39 @@ public class UILayout : MonoBehaviour
         public TextMeshProUGUI label;
         public Image icon;
         public TextMeshProUGUI count;
+        public TextMeshProUGUI time;
         public RectTransform saving; // 자원이 얼마나 모였는지 보여 주는 막대
+    }
+
+    private class QueueSlot
+    {
+        public Image background, icon;
+        public TextMeshProUGUI text;
+        public RectTransform fill;
+    }
+
+    // 생산 버튼: 오른쪽 클릭은 그 유닛 예약 하나 취소, Shift+클릭은 5개 예약.
+    private class CardInput : MonoBehaviour, IPointerClickHandler
+    {
+        public UnitSpawnButton unit;
+
+        public void OnPointerClick(PointerEventData e)
+        {
+            if (SpawnManager.I == null || unit == null) return;
+            if (e.button == PointerEventData.InputButton.Left)
+            {
+                bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+                if (!shift) return; // 한 번 누른 것은 버튼이 처리한다
+                for (int i = 0; i < 4; i++) SpawnManager.I.SpawnUnit(unit.unitIndex);
+            }
+            else if (e.button == PointerEventData.InputButton.Right)
+            {
+                var data = SpawnManager.I.GetUnitData(unit.unitIndex);
+                var orders = SpawnManager.I.Orders("Player");
+                for (int i = orders.Count - 1; i >= 0; i--)
+                    if (orders[i].data == data) { SpawnManager.I.CancelOrder("Player", i); return; }
+            }
+        }
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -66,11 +109,15 @@ public class UILayout : MonoBehaviour
             if (buttonText != null) anyText = buttonText;
         }
         font = anyText != null ? anyText.font : null;
+        if (font != null && font.sourceFontFile != null) HudFont = font.sourceFontFile;
 
         LayoutBottomBar();
         LayoutTactical();
         LayoutSideButtons();
         LayoutUnitInfo();
+        LayoutResource();
+        BuildQueueBar();
+        OpenCamera();
         RefreshDynamic();
     }
 
@@ -173,7 +220,7 @@ public class UILayout : MonoBehaviour
         slot.label.alignment = TextAlignmentOptions.Center;
         slot.label.enableAutoSizing = true;
         slot.label.fontSizeMin = 9f;
-        slot.label.fontSizeMax = 15f;
+        slot.label.fontSizeMax = FONT_SMALL;
         slot.label.color = new Color32(36, 34, 44, 255);
         slot.label.raycastTarget = false;
 
@@ -183,7 +230,22 @@ public class UILayout : MonoBehaviour
         badge.anchoredPosition = new Vector2(-5f, -3f);
         badge.sizeDelta = new Vector2(46f, 22f);
         slot.count.alignment = TextAlignmentOptions.Right;
-        slot.count.fontSize = 17f;
+        slot.count.fontSize = FONT_SMALL;
+
+        slot.time = ChildText(button, "TimeLabel");
+        var corner = (RectTransform)slot.time.transform;
+        corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(0f, 1f);
+        corner.anchoredPosition = new Vector2(5f, -3f);
+        corner.sizeDelta = new Vector2(46f, 22f);
+        slot.time.alignment = TextAlignmentOptions.Left;
+        slot.time.fontSize = FONT_SMALL;
+
+        if (unit != null)
+        {
+            var input = button.GetComponent<CardInput>();
+            if (input == null) input = button.gameObject.AddComponent<CardInput>();
+            input.unit = unit;
+        }
 
         var bar = button.Find("SavingFill");
         if (bar == null)
@@ -278,17 +340,148 @@ public class UILayout : MonoBehaviour
         if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null) return;
         var outpost = bar.parent.Find("Btn_Outpost") as RectTransform;
         var upgrade = bar.parent.Find("Btn_Upgrade") as RectTransform;
-        if (outpost != null) { Place(outpost, MARGIN, BAR_HEIGHT + MARGIN, 180f, 70f); Track(outpost); }
-        if (upgrade != null) { Place(upgrade, MARGIN, BAR_HEIGHT + MARGIN + 76f, 180f, 70f); Track(upgrade); }
+        if (outpost != null) { Place(outpost, MARGIN, SIDE_Y, 180f, 70f); Track(outpost); }
+        if (upgrade != null) { Place(upgrade, MARGIN, SIDE_Y + 76f, 180f, 70f); Track(upgrade); }
     }
 
     // 유닛 정보 창은 원래 화면 아래로 벗어나 있었다. 생산 버튼 바로 위에 둔다.
     private void LayoutUnitInfo()
     {
         if (!ui.TryGetValue("UnitInfoPanel", out var holder) || !ui.TryGetValue("UnitInfoUI", out var info)) return;
-        Place(holder, 200f, BAR_HEIGHT + MARGIN, 400f, 160f);
+        Place(holder, 200f, SIDE_Y, 400f, 160f);
         Place(info, 0f, 0f, 400f, 160f);
         info.localScale = Vector3.one;
+    }
+
+    private void LayoutResource()
+    {
+        if (!ui.TryGetValue("ResourceUI", out var panel)) return;
+        panel.anchoredPosition = new Vector2(MARGIN, -MARGIN);
+        foreach (var name in new[] { "Area_Iron", "Area_Oil" })
+        {
+            var row = ui.TryGetValue(name, out var area) ? area.GetComponent<HorizontalLayoutGroup>() : null;
+            if (row != null) row.padding = new RectOffset(14, 0, 0, 0);
+        }
+    }
+
+    // 본진이 하단 바에 가려지지 않게 카메라가 바 높이만큼 더 내려갈 수 있게 한다.
+    private void OpenCamera()
+    {
+        if (scroller != null) return;
+        scroller = FindFirstObjectByType<VerticalScrollCamera>();
+        if (scroller == null) return;
+        var view = scroller.GetComponent<Camera>();
+        if (view == null || !view.orthographic) return;
+        float canvasHeight = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
+        scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_SLOT) / canvasHeight;
+    }
+
+    private void BuildQueueBar()
+    {
+        if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null || queue.Count > 0) return;
+
+        var root = (RectTransform)new GameObject("QueueBar", typeof(RectTransform)).transform;
+        root.SetParent(bar.parent, false);
+        root.SetSiblingIndex(bar.GetSiblingIndex() + 1); // 업그레이드 창보다는 뒤에 있어야 한다
+        Place(root, MARGIN, QUEUE_Y, 760f, QUEUE_SLOT);
+        Track(root);
+
+        for (int i = 0; i < GameRules.QUEUE_LIMIT; i++)
+        {
+            int index = i;
+            var go = new GameObject("QueueSlot" + i, typeof(RectTransform), typeof(Image), typeof(Button));
+            go.transform.SetParent(root, false);
+            Place((RectTransform)go.transform, i * (QUEUE_SLOT + 4f), 0f, QUEUE_SLOT, QUEUE_SLOT);
+            go.GetComponent<Button>().onClick.AddListener(() =>
+            {
+                if (SpawnManager.I != null) SpawnManager.I.CancelOrder("Player", index);
+            });
+
+            var slot = new QueueSlot { background = go.GetComponent<Image>() };
+            var icon = new GameObject("QueueIcon", typeof(RectTransform), typeof(Image));
+            icon.transform.SetParent(go.transform, false);
+            Place((RectTransform)icon.transform, 5f, 7f, QUEUE_SLOT - 10f, QUEUE_SLOT - 10f);
+            slot.icon = icon.GetComponent<Image>();
+            slot.icon.preserveAspect = true;
+            slot.icon.raycastTarget = false;
+
+            slot.text = ChildText(go.transform, "QueueText");
+            Place((RectTransform)slot.text.transform, 0f, 0f, QUEUE_SLOT, 22f);
+            slot.text.alignment = TextAlignmentOptions.Center;
+            slot.text.fontSize = FONT_SMALL;
+
+            var fill = new GameObject("QueueFill", typeof(RectTransform), typeof(Image));
+            fill.transform.SetParent(go.transform, false);
+            slot.fill = (RectTransform)fill.transform;
+            Place(slot.fill, 0f, 0f, 0f, 0f);
+            var paint = fill.GetComponent<Image>();
+            paint.color = new Color32(70, 170, 80, 255);
+            paint.raycastTarget = false;
+            queue.Add(slot);
+        }
+
+        var box = new GameObject("PopulationBox", typeof(RectTransform), typeof(Image));
+        box.transform.SetParent(root, false);
+        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 180f, 40f);
+        population = ChildText(box.transform, "PopulationText");
+        Place((RectTransform)population.transform, 0f, 0f, 180f, 40f);
+        population.alignment = TextAlignmentOptions.Center;
+        population.fontSize = FONT_NORMAL;
+    }
+
+    private void RefreshQueue()
+    {
+        if (SpawnManager.I == null) return;
+        var orders = SpawnManager.I.Orders("Player");
+        for (int i = 0; i < queue.Count; i++)
+        {
+            var slot = queue[i];
+            bool filled = i < orders.Count;
+            var order = filled ? orders[i] : null;
+            slot.background.color = filled ? Color.white : new Color(1f, 1f, 1f, 0.35f);
+            slot.icon.enabled = filled && order.data.icon != null;
+            if (slot.icon.enabled) slot.icon.sprite = order.data.icon;
+            slot.text.text = !filled ? "" : i == 0 ? $"{Mathf.CeilToInt(order.remaining)}초" : order.data.icon == null ? order.data.unitName : "";
+            slot.fill.sizeDelta = new Vector2(filled && i == 0 ? QUEUE_SLOT * order.Progress : 0f, 5f);
+        }
+
+        if (population != null)
+        {
+            int used = SpawnManager.I.UsedPopulation("Player"), cap = SpawnManager.I.PopulationCap("Player");
+            population.text = $"인구 {used} / {cap}";
+            population.color = used >= cap ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
+        }
+    }
+
+    // 화면의 모든 글자를 같은 글꼴, 세 가지 크기로 맞추고 칸을 넘치면 줄인다.
+    private void StyleTexts()
+    {
+        foreach (var text in FindObjectsByType<TextMeshProUGUI>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (styled.Contains(text)) continue;
+            styled.Add(text);
+            var canvas = text.GetComponentInParent<Canvas>(true);
+            if (canvas == null || canvas.rootCanvas.renderMode == RenderMode.WorldSpace) continue;
+            string name = text.name;
+            if (name == "CostLabel" || name == "CountLabel" || name == "TimeLabel" || name == "QueueText" || name == "PopulationText") continue;
+
+            if (font != null && text.font != font) text.font = font;
+            bool inButton = text.GetComponentInParent<Button>(true) != null;
+            float size = FONT_NORMAL;
+            if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = FONT_SMALL;
+            else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL;
+            else if (name.Contains("Title") || name == "Txt_Timer" || name == "Iron" || name == "Oil" ||
+                     name == "Txt_Iron" || name == "Txt_Oil") size = FONT_LARGE;
+
+            text.enableAutoSizing = true;
+            text.fontSizeMin = 11f;
+            text.fontSizeMax = size;
+            if (inButton)
+            {
+                text.margin = new Vector4(3f, 2f, 3f, 2f);
+                if (!text.text.Contains("\n")) text.textWrappingMode = TextWrappingModes.NoWrap;
+            }
+        }
     }
 
     // 종족을 고르기 전에는 전투용 UI를 숨긴다. 오브젝트를 끄지 않아 기존 스크립트는 그대로 돈다.
@@ -327,8 +520,17 @@ public class UILayout : MonoBehaviour
             dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, Mathf.Max(DASHBOARD_MIN_HEIGHT, 60f + rows * DASHBOARD_ROW));
         }
 
+        StyleTexts();
+
+        if (started && !lookedAtHome && scroller != null)
+        {
+            lookedAtHome = true;
+            scroller.JumpTo(scroller.minY);
+        }
+
         if (started)
         {
+            RefreshQueue();
             RefreshSlots();
             RefreshCommands();
         }
@@ -379,7 +581,10 @@ public class UILayout : MonoBehaviour
             int alive = 0;
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.unitType == data.type && u.CompareTag("Player")) alive++;
-            slot.count.text = alive > 0 ? $"×{alive}" : "";
+            int waiting = SpawnManager.I.QueuedCount("Player", data.type);
+            slot.count.text = waiting > 0 ? $"×{alive}<color=#1d7a2f>+{waiting}</color>" : alive > 0 ? $"×{alive}" : "";
+            float seconds = GameRules.BuildSeconds(data.type);
+            slot.time.text = seconds > 0f ? $"{seconds}초" : "";
 
             float ratio = iron > 0 ? Mathf.Clamp01((float)ResourceManager.I.currentIron / iron) : 1f;
             if (oil > 0) ratio = Mathf.Min(ratio, Mathf.Clamp01((float)ResourceManager.I.currentOil / oil));

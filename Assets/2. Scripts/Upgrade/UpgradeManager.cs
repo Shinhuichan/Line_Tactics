@@ -91,10 +91,11 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         else if (teamTag == "Enemy") EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
 
         // 3. 연구 시작 (타이머 등록)
-        if (data.researchTime > 0)
+        float seconds = GameRules.ResearchSeconds(data);
+        if (seconds > 0)
         {
-            factionDatabase[teamTag].researchTimers[data.id] = data.researchTime;
-            if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({data.researchTime}s)");
+            factionDatabase[teamTag].researchTimers[data.id] = seconds;
+            if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({seconds}초)");
         }
         else
         {
@@ -166,6 +167,12 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
             return faction.researchTimers.ContainsKey(data.id);
         }
         return false;
+    }
+
+    public float ResearchRemaining(UpgradeData data, string teamTag)
+    {
+        return factionDatabase.TryGetValue(teamTag, out FactionData faction) &&
+               faction.researchTimers.TryGetValue(data.id, out float left) ? left : 0f;
     }
 
     public float GetStatBonus(UnitType type, StatType stat, string teamTag)

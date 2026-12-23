@@ -27,7 +27,7 @@ MonoBehaviour:
   icon: {fileID: 21300000, guid: 60429a4a9b530284392a31ce60261237, type: 3}
   worldSprite: {fileID: 0}
   isRangedUnit: 0
-  isFlyingUnit: 1
+  isFlyingUnit: 0
   isMechanical: 0
   constructionTime: 10
   ironCost: 150

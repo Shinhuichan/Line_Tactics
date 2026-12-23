@@ -22,6 +22,8 @@ public class GameHUD : MonoBehaviour
     private float baseAlertCooldown = 0f;
     private bool enemyWasAttacking = false;
     private float? lastAlertY;
+    private int decayStage;
+    private float idleCooldown, fullCooldown;
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -58,6 +60,7 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         enemyWasAttacking = false;
         lastAlertY = null;
+        decayStage = 0;
         HideDebugOverlay();
     }
 
@@ -101,6 +104,7 @@ public class GameHUD : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
         if (Input.GetKeyDown(KeyCode.G)) OrderSiege();
         if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
+        if (Input.GetKeyDown(KeyCode.Backspace)) CancelLastOrder();
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
         slowTimer += Time.unscaledDeltaTime;
@@ -134,6 +138,9 @@ public class GameHUD : MonoBehaviour
             else { enemyBaseHp = b.currentHP; enemyBaseMax = b.maxHP; }
         }
 
+        WarnDecay();
+        WarnEconomy();
+
         baseAlertCooldown -= 0.5f;
         if (baseAlertCooldown <= 0f)
         {
@@ -148,6 +155,37 @@ public class GameHUD : MonoBehaviour
         bool attacking = EnemyCommandManager.I != null && EnemyCommandManager.I.currentState == TacticalState.Attack;
         if (attacking && !enemyWasAttacking) AddAlert("⚠ 적이 총공격을 시작했습니다");
         enemyWasAttacking = attacking;
+    }
+
+    private void CancelLastOrder()
+    {
+        if (SpawnManager.I != null) SpawnManager.I.CancelOrder("Player", SpawnManager.I.Orders("Player").Count - 1);
+    }
+
+    private void WarnDecay()
+    {
+        if (SpawnManager.I == null) return;
+        float time = SpawnManager.I.MatchSeconds;
+        if (decayStage == 0 && time >= GameRules.SIEGE_DECAY_START - 60f) { decayStage = 1; AddAlert("1분 뒤부터 양쪽 성채가 약해집니다"); }
+        if (decayStage == 1 && time >= GameRules.SIEGE_DECAY_START) { decayStage = 2; AddAlert("⚠ 장기전: 성채가 받는 피해가 점점 커집니다"); }
+    }
+
+    private void WarnEconomy()
+    {
+        idleCooldown -= 0.5f;
+        fullCooldown -= 0.5f;
+        if (idleCooldown <= 0f)
+        {
+            int idle = 0;
+            foreach (var w in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
+                if (w.CompareTag("Player") && w.currentState == WorkerState.Idle) idle++;
+            if (idle > 0) { AddAlert($"쉬고 있는 일꾼이 {idle}명 있습니다"); idleCooldown = 30f; }
+        }
+        if (fullCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.currentIron >= ResourceManager.I.maxIron)
+        {
+            AddAlert("철재 창고가 가득 찼습니다");
+            fullCooldown = 45f;
+        }
     }
 
     private void LookAt(float y)
@@ -213,9 +251,11 @@ public class GameHUD : MonoBehaviour
         // UILayout의 캔버스와 같은 비율을 써서 좁은 화면에서도 서로 어긋나지 않게 한다.
         scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
-        GUI.skin.button.fontSize = 17;
-        GUI.skin.label.fontSize = 17;
-        GUI.skin.box.fontSize = 18;
+        if (UILayout.HudFont != null) GUI.skin.font = UILayout.HudFont;
+        GUI.skin.button.fontSize = 20;
+        GUI.skin.label.fontSize = 20;
+        GUI.skin.box.fontSize = 20;
+        GUI.skin.label.wordWrap = false;
         float width = Screen.width / scale;
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
         if (!GameManager.I.isGameStarted) return;
@@ -243,20 +283,20 @@ public class GameHUD : MonoBehaviour
 
     private void DrawSituation(float width)
     {
-        float w = 620f, x = (width - w) * 0.5f;
-        GUI.Box(new Rect(x, 6, w, 76), "");
+        float w = 680f, x = (width - w) * 0.5f;
+        GUI.Box(new Rect(x, 6, w, 100), "");
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        GUI.Label(new Rect(x + 12, 10, w, 26), $"{m:00}:{s:00}   아군 본진 {Percent(myBaseHp, myBaseMax)}%  확장 {myOutposts}   |   적 본진 {Percent(enemyBaseHp, enemyBaseMax)}%  확장 {enemyOutposts}");
+        GUI.Label(new Rect(x + 14, 14, w - 20, 30), $"{m:00}:{s:00}   아군 본진 {Percent(myBaseHp, myBaseMax)}%  확장 {myOutposts}   |   적 본진 {Percent(enemyBaseHp, enemyBaseMax)}%  확장 {enemyOutposts}");
 
         float total = myPower + enemyPower;
         float share = total > 0 ? myPower / total : 0.5f;
         Color old = GUI.color;
         GUI.color = new Color(0.3f, 0.6f, 1f);
-        GUI.DrawTexture(new Rect(x + 12, 44, (w - 24) * share, 12), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(x + 12, 50, (w - 24) * share, 12), Texture2D.whiteTexture);
         GUI.color = new Color(1f, 0.35f, 0.3f);
-        GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 44, (w - 24) * (1f - share), 12), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 50, (w - 24) * (1f - share), 12), Texture2D.whiteTexture);
         GUI.color = old;
-        GUI.Label(new Rect(x + 12, 56, w, 24), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}");
+        GUI.Label(new Rect(x + 14, 68, w - 20, 30), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}");
     }
 
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
@@ -269,26 +309,27 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow == null) upgradeWindow = FindFirstObjectByType<UpgradeUI>();
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
-        float y = 90f;
+        float y = 116f;
         foreach (var alert in alerts)
         {
             if (Time.unscaledTime - alert.time > 8f) continue;
-            var rect = new Rect((Screen.width / scale - 460f) * 0.5f, y, 460f, 30f);
+            var rect = new Rect((Screen.width / scale - 600f) * 0.5f, y, 600f, 36f);
             if (GUI.Button(rect, alert.text) && alert.hasPlace)
             {
                 LookAt(alert.y);
             }
-            y += 33f;
+            y += 40f;
         }
     }
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 520) * 0.5f, 300, 520, 320),
+        GUI.Box(new Rect((width - 640) * 0.5f, 280, 640, 390),
             "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 농성\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +
+            "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
             "F1 봇 상태 보기   F2 이 도움말\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
@@ -297,7 +338,7 @@ public class GameHUD : MonoBehaviour
     private void DrawResult(float width)
     {
         bool win = GameManager.I.PlayerWon;
-        var rect = new Rect((width - 420) * 0.5f, 300, 420, 340);
+        var rect = new Rect((width - 480) * 0.5f, 280, 480, 380);
         GUILayout.BeginArea(rect, GUI.skin.box);
         GUILayout.Label(win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다");
         GUILayout.Space(10);

@@ -47,7 +47,9 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 비용 텍스트 생성
         string ironStr = $"<color={colorIron}>철재: {data.ironCost}</color>";
         string oilStr = data.oilCost > 0 ? $"   <color={colorOil}>기름: {data.oilCost}</color>" : "";
-        string costInfo = $"{ironStr}{oilStr}";
+        float seconds = GameRules.BuildSeconds(data.type);
+        string timeStr = seconds > 0 ? $"   {seconds}초 · 인구 {GameRules.Population(data.type)}" : "   즉시 · 인구 0";
+        string costInfo = $"{ironStr}{oilStr}{timeStr}";
 
         // 스탯 텍스트 생성
         StringBuilder sb = new StringBuilder();

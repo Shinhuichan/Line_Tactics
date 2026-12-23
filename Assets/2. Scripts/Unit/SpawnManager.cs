@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class SpawnManager : SingletonBehaviour<SpawnManager>
+public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 {
     protected override bool IsDontDestroy() => false;
 
@@ -294,40 +294,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         UnitData data = GetUnitData(index);
         if (data == null) return;
 
-        if (isEnemy)
-        {
-            if (EnemyResourceManager.I != null)
-            {
-                if (!EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return;
-                EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-            }
-        }
-        else
-        {
-            if (playerRM != null)
-            {
-                if (!playerRM.CheckCost(data.ironCost, data.oilCost))
-                {
-                    if (FloatingTextManager.I != null) 
-                        FloatingTextManager.I.ShowText(spawnPos.position + Vector3.up, "자원 부족!", Color.red, 30);
-                    return;
-                }
-                playerRM.SpendResource(data.ironCost, data.oilCost);
-            }
-        }
-
-        if (PoolManager.I != null)
-        {
-            GameObject unitObj = PoolManager.I.Get(data.type);
-            if (unitObj != null)
-            {
-                unitObj.transform.position = spawnPos.position;
-                unitObj.transform.rotation = isEnemy ? Quaternion.Euler(0, 0, 180) : Quaternion.identity;
-
-                UnitController unit = unitObj.GetComponent<UnitController>();
-                if (unit != null) unit.Initialize(data, tag);
-            }
-        }
+        Reserve(data, tag); // 바로 나오지 않고 생산 시간이 지난 뒤에 나온다
     }
 
     public void SpawnUnitFree(int unitTypeIndex)
@@ -436,25 +403,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
             return true;
         }
 
-        if (EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost))
-        {
-            EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-
-            if (PoolManager.I != null)
-            {
-                GameObject unitObj = PoolManager.I.Get(data.type);
-                if (unitObj != null)
-                {
-                    unitObj.transform.position = enemySpawnPoint.position;
-                    unitObj.transform.rotation = Quaternion.Euler(0, 0, 180);
-
-                    UnitController unit = unitObj.GetComponent<UnitController>();
-                    if (unit != null) unit.Initialize(data, "Enemy");
-                    return true;
-                }
-            }
-        }
-        return false;
+        return Reserve(data, "Enemy");
     }
 
     // 🤖 [신규] PlayerBot 전용 소환 함수 (UnitType으로 소환)
@@ -487,25 +436,6 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         }
 
         // 4. 일반 유닛 처리
-        if (ResourceManager.I.CheckCost(data.ironCost, data.oilCost))
-        {
-            ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-
-            if (PoolManager.I != null)
-            {
-                GameObject unitObj = PoolManager.I.Get(data.type);
-                if (unitObj != null)
-                {
-                    unitObj.transform.position = playerSpawnPoint.position;
-                    // Player는 기본 회전 (Identity)
-                    unitObj.transform.rotation = Quaternion.identity;
-
-                    UnitController unit = unitObj.GetComponent<UnitController>();
-                    if (unit != null) unit.Initialize(data, "Player");
-                    return true;
-                }
-            }
-        }
-        return false;
+        return Reserve(data, "Player");
     }
 }

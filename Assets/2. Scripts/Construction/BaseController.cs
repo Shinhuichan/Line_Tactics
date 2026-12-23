@@ -354,6 +354,8 @@ public class BaseController : MonoBehaviour
     {
         if (isDestroyed) return;
 
+        // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
+        if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();

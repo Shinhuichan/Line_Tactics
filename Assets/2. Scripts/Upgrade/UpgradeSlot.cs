@@ -74,7 +74,7 @@ public class UpgradeSlot : MonoBehaviour
             if (completeCheck) completeCheck.SetActive(false);
             if (lockCover) lockCover.SetActive(false);
             if (researchingCover) researchingCover.SetActive(true);
-            if (costText) costText.text = "연구 중...";
+            if (costText) costText.text = $"연구 중 {Mathf.CeilToInt(UpgradeManager.I.ResearchRemaining(_data, myTag))}초";
             return;
         }
         

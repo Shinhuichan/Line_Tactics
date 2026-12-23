@@ -125,6 +125,13 @@ public class PlayerProductionManager : MonoBehaviour
 
             if (nextStep.stepType == BuildStepType.Unit)
             {
+                // 인구가 가득 찼으면 건너뛴다. 그러지 않으면 뒤의 확장과 연구가 막힌다.
+                if (SpawnManager.I != null && SpawnManager.I.IsPopulationFull(teamTag, nextStep.unitType))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
+
                 if (BotHelpers.IsNeverAffordable(nextStep.unitType, teamTag))
                 {
                     buildQueue.Dequeue();
@@ -365,6 +372,11 @@ public class PlayerProductionManager : MonoBehaviour
                 if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)
                     currentWorkers++;
             }
+        }
+        if (SpawnManager.I != null)
+        {
+            string team = brain.myTeamTag;
+            currentWorkers += SpawnManager.I.QueuedCount(team, UnitType.Worker) + SpawnManager.I.QueuedCount(team, UnitType.Slave);
         }
         return currentWorkers < brain.Strategy.idealWorkerCount;
     }
