@@ -15,11 +15,17 @@ public class PlayerProductionManager : MonoBehaviour
     private float economyTimer = 0f;
     private const float ECONOMY_CHECK_INTERVAL = 1.0f; 
 
+    private WorkerCare care;
+    private float workerTimer;
+    private bool savingForWorker;
+    public WorkerCare Workers => care;
+
     public void Initialize(PlayerBot bot)
     {
         this.brain = bot;
         buildQueue.Clear();
         IdentifyMyWorkerType();
+        care = null;
     }
 
     private void OnEnable()
@@ -84,8 +90,22 @@ public class PlayerProductionManager : MonoBehaviour
         Debug.Log("[PlayerProduction] 🧹 Build Queue Cleared! (Strategy Switch)");
     }
 
+    // 일꾼은 전략의 생산 순서와 따로, 병력보다 먼저 챙긴다.
+    private void CareForWorkers()
+    {
+        if (brain.Strategy == null) return;
+        if (care == null) care = new WorkerCare(brain.myTeamTag);
+        care.Manage(brain.Strategy.idealWorkerCount);
+        workerTimer += Time.deltaTime;
+        if (workerTimer < 0.5f) return;
+        workerTimer = 0f;
+        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, true, out bool bought);
+        if (bought) {  }
+    }
+
     public void OnUpdate()
     {
+        CareForWorkers();
         ProcessProductionQueue();
         ProcessEconomyBalancing();
     }
@@ -115,6 +135,7 @@ public class PlayerProductionManager : MonoBehaviour
         if (buildQueue.Count > 0)
         {
             BuildStep nextStep = buildQueue.Peek();
+            if (savingForWorker && nextStep.stepType != BuildStepType.Expansion) return;
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 
 
@@ -202,31 +223,6 @@ public class PlayerProductionManager : MonoBehaviour
             }
         }
 
-        if (brain.IsOpeningFinished && NeedMoreWorkers())
-        {
-            UnitData workerData = SpawnManager.I.GetUnitDataByType((UnitType)myWorkerId);
-            if (workerData != null)
-            {
-                int workerIron = workerData.ironCost;
-                int workerOil = workerData.oilCost;
-
-                bool hasSafeResources = false;
-                if (ResourceManager.I != null)
-                {
-                    bool safeIron = ResourceManager.I.currentIron >= (workerIron + reservedIron);
-                    bool safeOil = ResourceManager.I.currentOil >= (workerOil + reservedOil);
-                    hasSafeResources = safeIron && safeOil;
-                }
-
-                if (hasSafeResources && buildQueue.Count < 3)
-                {
-                    if (TryPurchaseUnit(myWorkerId))
-                    {
-                        spawnTimer = 0f;
-                    }
-                }
-            }
-        }
     }
 
     void CalculateStepCost(BuildStep step, out int iron, out int oil)
@@ -354,26 +350,6 @@ public class PlayerProductionManager : MonoBehaviour
         UnitData data = SpawnManager.I.GetUnitDataByType((UnitType)unitId);
         if (data == null) return false;
         return ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
-    }
-
-    bool NeedMoreWorkers()
-    {
-        if (brain.Strategy == null) return false;
-        int currentWorkers = 0;
-        foreach (var unit in UnitController.activeUnits)
-        {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
-            {
-                if (UnitKinds.IsWorker(unit.unitType))
-                    currentWorkers++;
-            }
-        }
-        if (SpawnManager.I != null)
-        {
-            string team = brain.myTeamTag;
-            currentWorkers += SpawnManager.I.QueuedCount(team, UnitType.Worker) + SpawnManager.I.QueuedCount(team, UnitType.Slave);
-        }
-        return currentWorkers < brain.Strategy.idealWorkerCount;
     }
 
     public bool TryPurchaseUnit(int unitId)

@@ -97,6 +97,20 @@ public partial class SpawnManager
         return true;
     }
 
+    // 봇 일꾼 예약: 지금 만드는 것 바로 다음 순서에 넣는다. 예약 칸이 가득하면 맨 뒤 병력을 취소한다.
+    public bool ReserveWorkerFirst(UnitData data, string teamTag)
+    {
+        var orders = teamTag == "Player" ? playerOrders : enemyOrders;
+        if (orders.Count >= GameRules.QUEUE_LIMIT && !IsWorker(orders[orders.Count - 1].data.type)) CancelOrder(teamTag, orders.Count - 1);
+        if (!Reserve(data, teamTag)) return false;
+        var order = orders[orders.Count - 1];
+        orders.RemoveAt(orders.Count - 1);
+        int at = Mathf.Min(1, orders.Count);
+        while (at < orders.Count && IsWorker(orders[at].data.type)) at++;
+        orders.Insert(at, order);
+        return true;
+    }
+
     private static bool Refuse(bool isPlayer, string message)
     {
         if (isPlayer) Signals.Raise(Signals.Kind.Refuse, Vector3.zero);
