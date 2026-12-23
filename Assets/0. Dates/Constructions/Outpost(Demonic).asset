@@ -16,7 +16,7 @@ MonoBehaviour:
   type: 0
   race: 1
   description: 
-  icon: {fileID: 21300000, guid: a84e16b12fe99264892981d39e506c5d, type: 3}
+  icon: {fileID: 21300000, guid: 9604d69f83f8a5c468915393a86fbdf9, type: 3}
   worldSprite: {fileID: 0}
   isRangedUnit: 0
   isFlyingUnit: 0
@@ -25,6 +25,7 @@ MonoBehaviour:
   ironCost: 300
   oilCost: 0
   hp: 4000
+  shield: 0
   defense: 25
   moveSpeed: 0
   attackRange: 0

@@ -29,6 +29,7 @@ MonoBehaviour:
   ironCost: 50
   oilCost: 125
   hp: 75
+  shield: 0
   defense: 0
   moveSpeed: 0.75
   attackRange: 3.5

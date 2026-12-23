@@ -23,6 +23,8 @@ MonoBehaviour:
   researchTime: 0
   preRequisites:
   - {fileID: 11400000, guid: 271161bb4e52ff34a9aa255f2b50781b, type: 2}
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 111
   effectType: 1

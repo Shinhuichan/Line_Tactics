@@ -26,6 +26,8 @@ MonoBehaviour:
   oilCost: 25
   researchTime: 0
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 110
   effectType: 1
