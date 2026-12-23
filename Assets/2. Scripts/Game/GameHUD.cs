@@ -2,14 +2,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// 씬을 고치지 않고 실행 중에 만들어지는 지휘 패널, 전황 표시, 알림, 결과 화면.
+// 씬을 고치지 않고 실행 중에 만들어지는 전황 표시, 시간 조절, 알림, 결과 화면.
 public class GameHUD : MonoBehaviour
 {
-    private const float HEIGHT = 1080f;
-    private const float PANEL_WIDTH = 290f;
 
     private PlayerBot bot;
-    private bool panelOpen = true;
     private bool helpOpen = false;
     private bool debugOpen = false;
     private float scale = 1f;
@@ -24,6 +21,8 @@ public class GameHUD : MonoBehaviour
     private readonly List<Alert> alerts = new List<Alert>();
     private float baseAlertCooldown = 0f;
     private bool enemyWasAttacking = false;
+    private float? lastAlertY;
+    private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Create()
@@ -58,6 +57,7 @@ public class GameHUD : MonoBehaviour
         bot = null;
         alerts.Clear();
         enemyWasAttacking = false;
+        lastAlertY = null;
         HideDebugOverlay();
     }
 
@@ -75,19 +75,21 @@ public class GameHUD : MonoBehaviour
     {
         alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, hasPlace = y.HasValue });
         if (alerts.Count > 6) alerts.RemoveAt(0);
+        if (y.HasValue) lastAlertY = y;
     }
 
     private static bool Playing => GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.H)) panelOpen = !panelOpen;
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.F1))
         {
             debugOpen = !debugOpen;
             foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = debugOpen;
         }
+
+        if (Input.GetKeyDown(KeyCode.Escape)) CloseWindows();
 
         if (!Playing) return;
         if (bot == null) bot = FindFirstObjectByType<PlayerBot>();
@@ -98,6 +100,8 @@ public class GameHUD : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
         if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
         if (Input.GetKeyDown(KeyCode.G)) OrderSiege();
+        if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
+        if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
         slowTimer += Time.unscaledDeltaTime;
         if (slowTimer >= 0.5f)
@@ -110,12 +114,13 @@ public class GameHUD : MonoBehaviour
     private void RefreshSituation()
     {
         myPower = enemyPower = 0f;
+        myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
         {
             if (u == null || u.isDead || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave ||
                 u.unitType == UnitType.BaseArcher || u.unitType == UnitType.BaseCorpse) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;
-            if (u.CompareTag("Player")) myPower += power; else enemyPower += power;
+            if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
         }
 
         myOutposts = enemyOutposts = 0;
@@ -145,13 +150,32 @@ public class GameHUD : MonoBehaviour
         enemyWasAttacking = attacking;
     }
 
+    private void LookAt(float y)
+    {
+        var cam = FindFirstObjectByType<VerticalScrollCamera>();
+        if (cam != null) cam.JumpTo(y);
+    }
+
+    private void LookAtHome()
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost && b.CompareTag("Player")) { LookAt(b.transform.position.y); return; }
+    }
+
+    private void CloseWindows()
+    {
+        helpOpen = false;
+        var upgrade = FindFirstObjectByType<UpgradeUI>();
+        if (upgrade != null) upgrade.CloseUI();
+    }
+
     // ───────── 명령 ─────────
     private void TakeCommand()
     {
         if (bot != null) bot.autoPlay = false; // 시험용 자동 플레이 중에 명령하면 직접 지휘로 바꾼다.
     }
 
-    private void OrderAttack()
+    public void OrderAttack()
     {
         if (bot == null) return;
         TakeCommand();
@@ -186,7 +210,8 @@ public class GameHUD : MonoBehaviour
     private void OnGUI()
     {
         if (GameManager.I == null) return;
-        scale = Screen.height / HEIGHT;
+        // UILayout의 캔버스와 같은 비율을 써서 좁은 화면에서도 서로 어긋나지 않게 한다.
+        scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
         GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
         GUI.skin.button.fontSize = 17;
         GUI.skin.label.fontSize = 17;
@@ -196,40 +221,24 @@ public class GameHUD : MonoBehaviour
         if (!GameManager.I.isGameStarted) return;
 
         DrawSituation(width);
-        DrawCommandPanel(width);
+        DrawSpeedBar(width);
         DrawAlerts();
         if (helpOpen) DrawHelp(width);
     }
 
-    private void DrawCommandPanel(float width)
+    // 명령 버튼은 아래쪽 전술 창에 있고, 여기에는 시간 조절과 도움말만 둔다.
+    private void DrawSpeedBar(float width)
     {
-        float x = width - PANEL_WIDTH - 10;
-        if (!panelOpen)
+        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "?" };
+        for (int i = 0; i < labels.Length; i++)
         {
-            if (GUI.Button(new Rect(width - 130, 120, 120, 34), "지휘 (H)")) panelOpen = true;
-            return;
+            bool current = i >= 1 && i <= 3 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
+            var rect = new Rect(width - 10f - (labels.Length - i) * 62f, 10f, 58f, 38f);
+            if (!GUI.Button(rect, current ? $"[{labels[i]}]" : labels[i])) continue;
+            if (i == 0) TimeManager.I.TogglePause();
+            else if (i == 4) helpOpen = !helpOpen;
+            else TimeManager.I.SetSpeed(i - 1);
         }
-
-        GUILayout.BeginArea(new Rect(x, 120, PANEL_WIDTH, 220));
-        GUILayout.BeginVertical(GUI.skin.box);
-
-        if (GUILayout.Button("총공격 (F)", GUILayout.Height(38))) OrderAttack();
-        GUILayout.BeginHorizontal();
-        if (GUILayout.Button("전진 (C)")) OrderAdvance();
-        if (GUILayout.Button("후퇴 (V)")) OrderRetreat();
-        if (GUILayout.Button("농성 (G)")) OrderSiege();
-        GUILayout.EndHorizontal();
-
-        GUILayout.BeginHorizontal();
-        if (GUILayout.Button(Time.timeScale == 0 ? "재개" : "정지")) TimeManager.I.TogglePause();
-        if (GUILayout.Button("x1")) TimeManager.I.SetSpeed(0);
-        if (GUILayout.Button("x2")) TimeManager.I.SetSpeed(1);
-        if (GUILayout.Button("x4")) TimeManager.I.SetSpeed(2);
-        GUILayout.EndHorizontal();
-
-        if (GUILayout.Button("도움말 (F2)")) helpOpen = !helpOpen;
-        GUILayout.EndVertical();
-        GUILayout.EndArea();
     }
 
     private void DrawSituation(float width)
@@ -247,13 +256,19 @@ public class GameHUD : MonoBehaviour
         GUI.color = new Color(1f, 0.35f, 0.3f);
         GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 44, (w - 24) * (1f - share), 12), Texture2D.whiteTexture);
         GUI.color = old;
-        GUI.Label(new Rect(x + 12, 56, w, 24), $"병력 {(int)myPower} : {(int)enemyPower}");
+        GUI.Label(new Rect(x + 12, 56, w, 24), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}");
     }
 
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
 
+    private UpgradeUI upgradeWindow;
+
     private void DrawAlerts()
     {
+        // 업그레이드 창이 열려 있으면 알림이 창을 가리지 않게 숨긴다.
+        if (upgradeWindow == null) upgradeWindow = FindFirstObjectByType<UpgradeUI>();
+        if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
+
         float y = 90f;
         foreach (var alert in alerts)
         {
@@ -261,8 +276,7 @@ public class GameHUD : MonoBehaviour
             var rect = new Rect((Screen.width / scale - 460f) * 0.5f, y, 460f, 30f);
             if (GUI.Button(rect, alert.text) && alert.hasPlace)
             {
-                var cam = FindFirstObjectByType<VerticalScrollCamera>();
-                if (cam != null) cam.JumpTo(alert.y);
+                LookAt(alert.y);
             }
             y += 33f;
         }
@@ -270,11 +284,12 @@ public class GameHUD : MonoBehaviour
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 520) * 0.5f, 320, 520, 290),
+        GUI.Box(new Rect((width - 520) * 0.5f, 300, 520, 320),
             "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 농성\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
-            "H 지휘 패널   F1 봇 상태 보기   F2 이 도움말\n\n" +
+            "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +
+            "F1 봇 상태 보기   F2 이 도움말\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
     }

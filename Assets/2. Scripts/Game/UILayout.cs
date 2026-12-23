@@ -1,0 +1,393 @@
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+// 씬을 고치지 않고 실행할 때 화면 배치를 다시 잡는다. 기준 해상도는 1920x1080이고,
+// 화면이 더 작으면 전체를 줄이고 더 넓으면 남는 폭을 가운데에 둔다. Enabled를 끄면 원래 배치로 돌아간다.
+public class UILayout : MonoBehaviour
+{
+    public static bool Enabled = true;
+    public static readonly Vector2 Reference = new Vector2(1920f, 1080f);
+
+    private const float MARGIN = 10f;
+    private const float BAR_HEIGHT = 220f;
+    private const float CELL = 100f, GAP = 5f;
+    private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
+    private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
+    private const float DASHBOARD_WIDTH = 560f, DASHBOARD_MIN_HEIGHT = 200f, DASHBOARD_ROW = 52f;
+
+    private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
+    private readonly List<SpawnSlot> slots = new List<SpawnSlot>();
+    private readonly List<CanvasGroup> inGameOnly = new List<CanvasGroup>();
+    private RectTransform workerRows, dashboard;
+    private TMP_FontAsset font;
+    private float timer;
+
+    private class SpawnSlot
+    {
+        public UnitSpawnButton unit;    // null이면 성채 방어 유닛 버튼
+        public TextMeshProUGUI label;
+        public Image icon;
+        public TextMeshProUGUI count;
+        public RectTransform saving; // 자원이 얼마나 모였는지 보여 주는 막대
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
+        Create();
+    }
+
+    private static void OnSceneLoaded(Scene scene, LoadSceneMode mode) => Create();
+
+    private static void Create()
+    {
+        if (Enabled && FindFirstObjectByType<UILayout>() == null) new GameObject("UILayout").AddComponent<UILayout>();
+    }
+
+    private void Start() => Apply();
+
+    public void Apply()
+    {
+        ScaleCanvases();
+
+        ui.Clear();
+        foreach (var rect in FindObjectsByType<RectTransform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            if (!ui.ContainsKey(rect.name)) ui.Add(rect.name, rect);
+
+        var anyText = FindFirstObjectByType<TextMeshProUGUI>(FindObjectsInactive.Include);
+        if (ui.TryGetValue("Btn_Advance", out var advance))
+        {
+            var buttonText = advance.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (buttonText != null) anyText = buttonText;
+        }
+        font = anyText != null ? anyText.font : null;
+
+        LayoutBottomBar();
+        LayoutTactical();
+        LayoutSideButtons();
+        LayoutUnitInfo();
+        RefreshDynamic();
+    }
+
+    private void ScaleCanvases()
+    {
+        foreach (var scaler in FindObjectsByType<CanvasScaler>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            var canvas = scaler.GetComponent<Canvas>();
+            if (canvas == null || canvas.renderMode == RenderMode.WorldSpace) continue;
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = Reference;
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
+        }
+    }
+
+    // 왼쪽 아래를 기준으로 놓는다. rightSide면 오른쪽 아래가 기준이다.
+    private static void Place(RectTransform rect, float x, float y, float width, float height, bool rightSide = false)
+    {
+        Vector2 corner = new Vector2(rightSide ? 1f : 0f, 0f);
+        rect.anchorMin = rect.anchorMax = rect.pivot = corner;
+        rect.anchoredPosition = new Vector2(rightSide ? -x : x, y);
+        rect.sizeDelta = new Vector2(width, height);
+    }
+
+    private void LayoutBottomBar()
+    {
+        if (!ui.TryGetValue("MasterUI", out var bar)) return;
+        var row = bar.GetComponent<HorizontalLayoutGroup>();
+        if (row != null) row.enabled = false; // 가운데 정렬은 좁은 화면에서 양쪽이 잘린다
+        Track(bar);
+
+        if (ui.TryGetValue("Btn_SpawnList", out var list))
+        {
+            Place(list, MARGIN, 7f, COLUMNS * CELL + (COLUMNS - 1) * GAP, 2 * CELL + GAP);
+            var grid = list.GetComponent<GridLayoutGroup>();
+            if (grid != null)
+            {
+                grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+                grid.constraintCount = COLUMNS;
+                grid.cellSize = new Vector2(CELL, CELL);
+                grid.spacing = new Vector2(GAP, GAP);
+                grid.childAlignment = TextAnchor.UpperLeft;
+            }
+
+            var buttons = new List<UnitSpawnButton>(list.GetComponentsInChildren<UnitSpawnButton>(true));
+            buttons.Sort((a, b) => a.unitIndex.CompareTo(b.unitIndex));
+            slots.Clear();
+            for (int i = 0; i < buttons.Count; i++)
+            {
+                buttons[i].transform.SetSiblingIndex(i);
+                slots.Add(MakeSlot(buttons[i], (RectTransform)buttons[i].transform));
+            }
+
+            // 따로 떠 있던 성채 방어 유닛 버튼을 유닛 목록의 마지막 칸으로 넣는다.
+            if (ui.TryGetValue("Btn_BaseUnit", out var defense))
+            {
+                defense.SetParent(list, false);
+                defense.SetAsLastSibling();
+                slots.Add(MakeSlot(null, defense));
+            }
+        }
+
+        if (ui.TryGetValue("DashBoardUI", out dashboard))
+        {
+            Place(dashboard, MARGIN, 7f, DASHBOARD_WIDTH, DASHBOARD_MIN_HEIGHT, true);
+            ui.TryGetValue("SimpleUI_IG", out workerRows);
+        }
+        // Command_Btn은 일꾼 현황 위에 뜨게 한다.
+        if (ui.TryGetValue("Command_Btn", out var command)) Place(command, MARGIN, BAR_HEIGHT + 80f, 200f, 200f, true);
+    }
+
+    private SpawnSlot MakeSlot(UnitSpawnButton unit, RectTransform button)
+    {
+        var slot = new SpawnSlot { unit = unit };
+        var portrait = button.Find("Img_Potrait");
+        if (portrait != null)
+        {
+            slot.icon = portrait.GetComponent<Image>();
+            var rect = (RectTransform)portrait;
+            rect.anchorMin = new Vector2(0f, 0f);
+            rect.anchorMax = new Vector2(1f, 1f);
+            rect.offsetMin = new Vector2(8f, 34f); // 아래 34px는 이름과 가격 자리
+            rect.offsetMax = new Vector2(-8f, -4f);
+            if (slot.icon != null) slot.icon.preserveAspect = true;
+        }
+
+        var existing = button.Find("CostLabel");
+        var go = existing != null ? existing.gameObject : new GameObject("CostLabel", typeof(RectTransform));
+        go.transform.SetParent(button, false);
+        var area = (RectTransform)go.transform;
+        area.anchorMin = new Vector2(0f, 0f);
+        area.anchorMax = new Vector2(1f, 0f);
+        area.pivot = new Vector2(0.5f, 0f);
+        area.anchoredPosition = new Vector2(0f, 3f);
+        area.sizeDelta = new Vector2(-6f, 32f);
+
+        slot.label = go.GetComponent<TextMeshProUGUI>();
+        if (slot.label == null) slot.label = go.AddComponent<TextMeshProUGUI>();
+        if (font != null) slot.label.font = font;
+        slot.label.alignment = TextAlignmentOptions.Center;
+        slot.label.enableAutoSizing = true;
+        slot.label.fontSizeMin = 9f;
+        slot.label.fontSizeMax = 15f;
+        slot.label.color = new Color32(36, 34, 44, 255);
+        slot.label.raycastTarget = false;
+
+        slot.count = ChildText(button, "CountLabel");
+        var badge = (RectTransform)slot.count.transform;
+        badge.anchorMin = badge.anchorMax = badge.pivot = new Vector2(1f, 1f);
+        badge.anchoredPosition = new Vector2(-5f, -3f);
+        badge.sizeDelta = new Vector2(46f, 22f);
+        slot.count.alignment = TextAlignmentOptions.Right;
+        slot.count.fontSize = 17f;
+
+        var bar = button.Find("SavingFill");
+        if (bar == null)
+        {
+            var made = new GameObject("SavingFill", typeof(RectTransform), typeof(Image));
+            made.transform.SetParent(button, false);
+            bar = made.transform;
+            var image = made.GetComponent<Image>();
+            image.color = new Color32(70, 170, 80, 255);
+            image.raycastTarget = false;
+        }
+        slot.saving = (RectTransform)bar;
+        slot.saving.anchorMin = slot.saving.anchorMax = Vector2.zero;
+        slot.saving.pivot = Vector2.zero;
+        slot.saving.offsetMin = slot.saving.offsetMax = Vector2.zero;
+
+        if (button.GetComponent<UniversalHover>() == null) button.gameObject.AddComponent<UniversalHover>();
+        return slot;
+    }
+
+    private TextMeshProUGUI ChildText(Transform parent, string name)
+    {
+        var existing = parent.Find(name);
+        if (existing != null) return existing.GetComponent<TextMeshProUGUI>();
+        var text = new GameObject(name, typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+        text.transform.SetParent(parent, false);
+        if (font != null) text.font = font;
+        text.color = new Color32(36, 34, 44, 255);
+        text.raycastTarget = false;
+        return text;
+    }
+
+    private void LayoutTactical()
+    {
+        if (!ui.TryGetValue("TacticalUI", out var panel)) return;
+        Place(panel, TACTICAL_X, 5f, TACTICAL_WIDTH, BAR_HEIGHT - 10f);
+
+        if (ui.TryGetValue("Txt_Status", out var status))
+        {
+            status.sizeDelta = new Vector2(status.sizeDelta.x, 56f);
+            var text = status.GetComponent<TextMeshProUGUI>();
+            if (text != null) { text.enableAutoSizing = true; text.fontSizeMin = 10f; text.fontSizeMax = 24f; }
+        }
+
+        if (ui.TryGetValue("Btn_Horizontal", out var row))
+        {
+            var group = row.GetComponent<HorizontalLayoutGroup>();
+            if (group != null) group.padding = new RectOffset(0, 0, 0, 0);
+
+            Label("Btn_Retreat", "후퇴 (V)");
+            Label("Btn_Advance", "전진 (C)");
+            Label("Btn_Siege", "농성 (G)");
+
+            if (panel.Find("Btn_Attack") == null)
+            {
+                var go = new GameObject("Btn_Attack", typeof(RectTransform), typeof(Image), typeof(Button));
+                go.transform.SetParent(panel, false);
+                go.transform.SetSiblingIndex(row.GetSiblingIndex());
+                ((RectTransform)go.transform).sizeDelta = new Vector2(390f, 42f);
+                go.GetComponent<Button>().onClick.AddListener(() =>
+                {
+                    var hud = FindFirstObjectByType<GameHUD>();
+                    if (hud != null) hud.OrderAttack();
+                });
+
+                var label = new GameObject("Text", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+                label.transform.SetParent(go.transform, false);
+                var area = (RectTransform)label.transform;
+                area.anchorMin = Vector2.zero;
+                area.anchorMax = Vector2.one;
+                area.offsetMin = area.offsetMax = Vector2.zero;
+                if (font != null) label.font = font;
+                label.text = "총공격 (F)";
+                label.fontSize = 24f;
+                label.alignment = TextAlignmentOptions.Center;
+                label.color = new Color32(36, 34, 44, 255);
+                label.raycastTarget = false;
+            }
+        }
+    }
+
+    private void Label(string button, string text)
+    {
+        if (!ui.TryGetValue(button, out var rect)) return;
+        var label = rect.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (label != null) label.text = text;
+    }
+
+    private void LayoutSideButtons()
+    {
+        // 업그레이드 창 안에도 Btn_Upgrade라는 이름이 있어서, 하단 바와 같은 부모에서만 찾는다.
+        if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null) return;
+        var outpost = bar.parent.Find("Btn_Outpost") as RectTransform;
+        var upgrade = bar.parent.Find("Btn_Upgrade") as RectTransform;
+        if (outpost != null) { Place(outpost, MARGIN, BAR_HEIGHT + MARGIN, 180f, 70f); Track(outpost); }
+        if (upgrade != null) { Place(upgrade, MARGIN, BAR_HEIGHT + MARGIN + 76f, 180f, 70f); Track(upgrade); }
+    }
+
+    // 유닛 정보 창은 원래 화면 아래로 벗어나 있었다. 생산 버튼 바로 위에 둔다.
+    private void LayoutUnitInfo()
+    {
+        if (!ui.TryGetValue("UnitInfoPanel", out var holder) || !ui.TryGetValue("UnitInfoUI", out var info)) return;
+        Place(holder, 200f, BAR_HEIGHT + MARGIN, 400f, 160f);
+        Place(info, 0f, 0f, 400f, 160f);
+        info.localScale = Vector3.one;
+    }
+
+    // 종족을 고르기 전에는 전투용 UI를 숨긴다. 오브젝트를 끄지 않아 기존 스크립트는 그대로 돈다.
+    private void Track(RectTransform rect)
+    {
+        var group = rect.GetComponent<CanvasGroup>();
+        if (group == null) group = rect.gameObject.AddComponent<CanvasGroup>();
+        inGameOnly.Add(group);
+    }
+
+    private void Update()
+    {
+        timer += Time.unscaledDeltaTime;
+        if (timer < 0.2f) return;
+        timer = 0f;
+        RefreshDynamic();
+    }
+
+    private void RefreshDynamic()
+    {
+        bool started = GameManager.I != null && GameManager.I.isGameStarted;
+        foreach (var group in inGameOnly)
+        {
+            if (group == null) continue;
+            group.alpha = started ? 1f : 0f;
+            group.blocksRaycasts = started;
+            group.interactable = started;
+        }
+
+        // 확장 기지가 늘면 일꾼 현황 줄이 창 밖으로 나가므로 창을 위로 키운다.
+        if (dashboard != null && workerRows != null)
+        {
+            int rows = 0;
+            for (int i = 0; i < workerRows.childCount; i++)
+                if (workerRows.GetChild(i).gameObject.activeSelf) rows++;
+            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, Mathf.Max(DASHBOARD_MIN_HEIGHT, 60f + rows * DASHBOARD_ROW));
+        }
+
+        if (started)
+        {
+            RefreshSlots();
+            RefreshCommands();
+        }
+    }
+
+    // 지금 내려진 명령은 빨간 글씨로 알려 준다.
+    private void RefreshCommands()
+    {
+        if (TacticalCommandManager.I == null) return;
+        var state = TacticalCommandManager.I.currentState;
+        Command("Btn_Attack", state == TacticalState.Attack, "총공격 (F)", "총공격 중 (F)");
+        Command("Btn_Siege", state == TacticalState.Siege, "농성 (G)", "해제 (G)");
+    }
+
+    private void Command(string button, bool active, string normal, string running)
+    {
+        if (!ui.TryGetValue(button, out var rect) || rect == null)
+        {
+            var found = ui.TryGetValue("TacticalUI", out var panel) ? panel.Find(button) : null;
+            if (found == null) return;
+            rect = ui[button] = (RectTransform)found;
+        }
+        var label = rect.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (label == null) return;
+        label.text = active ? running : normal;
+        label.color = active ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
+    }
+
+    private void RefreshSlots()
+    {
+        if (SpawnManager.I == null || ResourceManager.I == null) return;
+        foreach (var slot in slots)
+        {
+            if (slot.label == null) continue;
+            UnitData data = slot.unit != null ? SpawnManager.I.GetUnitData(slot.unit.unitIndex)
+                                              : SpawnManager.I.GetBaseDefenseData("Player");
+            if (data == null) continue;
+
+            // 방어 유닛은 살 때마다 비싸지므로 지금 가격을 보여 준다.
+            int iron = data.ironCost, oil = data.oilCost;
+            if (slot.unit == null && SpawnManager.I.playerDefIronCost > 0)
+            {
+                iron = SpawnManager.I.playerDefIronCost;
+                oil = SpawnManager.I.playerDefOilCost;
+            }
+
+            slot.label.text = oil > 0 ? $"{data.unitName}\n철{iron} <color=#8a3ab9>기름{oil}</color>" : $"{data.unitName}\n철{iron}";
+            int alive = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.unitType == data.type && u.CompareTag("Player")) alive++;
+            slot.count.text = alive > 0 ? $"×{alive}" : "";
+
+            float ratio = iron > 0 ? Mathf.Clamp01((float)ResourceManager.I.currentIron / iron) : 1f;
+            if (oil > 0) ratio = Mathf.Min(ratio, Mathf.Clamp01((float)ResourceManager.I.currentOil / oil));
+            slot.saving.anchorMax = new Vector2(ratio, 0f);
+            slot.saving.sizeDelta = new Vector2(0f, ratio < 1f ? 5f : 0f); // 살 수 있으면 막대를 숨긴다
+
+            if (slot.icon != null)
+                slot.icon.color = ResourceManager.I.CheckCost(iron, oil) ? Color.white : new Color(0.45f, 0.45f, 0.45f, 0.8f);
+        }
+    }
+}
