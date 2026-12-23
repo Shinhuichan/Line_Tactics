@@ -140,7 +140,12 @@ public class PlayerBot : MonoBehaviour
         else tactics.OnManualUpdate();
         production.OnUpdate();
 
-        if (MatchSettings.autoTactics) CheckAttackWaves();
+        // 전략의 웨이브는 특정 병종을 요구하므로, 내 비율/직접 생산에서는 전력 비교로 공격 시점을 정한다.
+        if (MatchSettings.autoTactics)
+        {
+            if (MatchSettings.production == ProductionMode.Strategy) CheckAttackWaves();
+            else tactics.CheckPowerAttack();
+        }
         if (MatchSettings.production == ProductionMode.Strategy)
         {
             FillProductionQueue();
