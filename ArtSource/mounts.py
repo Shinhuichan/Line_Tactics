@@ -52,7 +52,7 @@ class Cavalry(Rig):
         for i,m in enumerate(s.mane): q=i/4; p=nb*(1-q)+nt*q+R@V(0,-.17,.07); sc.put(m,p,R@frame(V(0,-1,.6+.15*S(w*2-i)*gal)))
         t0=c((0,-.72,1.05)); s.tail.set([t0+V(.10*S(w-j*4)*j,-.45*j*(1+.3*gal),.05-.6*j*j+.35*j*gal*j) for j in np.linspace(0,1,8)]); sc.put(s.tail,V(0,0,0))
         for i,(x,y) in enumerate([(-.22,.38),(.22,.38),(-.22,-.48),(.22,-.48)]):
-            a=c((x,y,.86)); ph=w+(0,.5,pi,pi+.5)[i]; f=V(x*1.15,y+.34*C(ph)*gal,.10+max(0,.30*S(ph))*gal)
+            a=c((x,y,.86)); ph=w+(0,.5,pi,pi+.5)[i]; f=V(x*1.15,y+.34*C(ph)*gal,.10+max(0,-.30*S(ph))*gal)
             if anim=='attack' and i<2: f=V(x*1.15,y+.20*max(rear,0)*2,.10+rear*1.6+max(lunge,0)*.0)
             if hop>0: f=V(x*1.2,y+(.3 if i<2 else -.3)*min(1,hop*2),.25)
             if anim=='death': f=V(x*1.6,y+.25*S(i*2),.12+.3*(i%2)*min(fall,1))
@@ -90,7 +90,7 @@ class Ballista(Rig):
         top=V(0,0,.92-.45*fall); R=Rx(pitch-.35*fall)
         for i,(x,y) in enumerate([(-.55,.42),(.55,.42),(0,-.62)]): f=V(x*(1+.4*fall),y,.06); sc.put(s.legs[i],f,frame(top-f)); 
         sc.put(s.piv,top)
-        for i,(g,x) in enumerate(zip(s.wh,(-1,1))): g.put(sc,V(x*(.52+.5*fall),-.05+.3*fall*x,.34-.24*fall),Rz(.2*fall*x)@Ry(x*fall*1.3)@Rx(w*2 if anim=='walk' else 0))
+        for i,(g,x) in enumerate(zip(s.wh,(-1,1))): g.put(sc,V(x*(.52+.5*fall),-.05+.3*fall*x,.34-.24*fall),Rz(.2*fall*x)@Ry(x*fall*1.3)@Rx(-w/3 if anim=='walk' else 0))
         o=top+R@V(0,.02,.14); s.stock.put(sc,o,R); front=o+R@V(0,.66,0)
         tips=[]
         for i,x in enumerate((-1,1)):
@@ -103,7 +103,7 @@ class Ballista(Rig):
         if anim in('attack','special') and .55<u<.92: hands[1]=nock+V(.08,-.02,.05)
         if anim=='death': man=V(-.4*fall,-1.05-.35*fall,.55-.4*fall); hands=[man+V(-.55,0,.6*fall),man+V(.55,0,.6*fall)]
         s.upright()
-        s.man.set(man,hands,feet=[V(-.18-.2*fall,-1.05+step+.5*fall,.06),V(.18+.2*fall,-1.05-step+.5*fall,.06)],lean=.25-1.2*fall)
+        s.man.set(man,hands,feet=[V(-.18-.2*fall,-1.05+step+.5*fall,.06+(.14*max(0,-S(w)) if anim=='walk' else 0)),V(.18+.2*fall,-1.05-step+.5*fall,.06+(.14*max(0,S(w)) if anim=='walk' else 0))],lean=.25-1.2*fall)
         f=(u-.36)/.16 if anim=='attack' else (u-.52)/.2 if anim=='special' else -1
         s.fly.put(sc,V(0,.9+1.6*f,1.12),I3,vis=0<=f<1)
         for i,t in enumerate(s.spark):
@@ -182,7 +182,7 @@ class Skeleton(Rig):
         hp=V(.25*k,.55+.3*k,.90-.64*k); R=Rz(.7*k)@Rx(-.1*jaw)@Ry(.5*k); s.head.put(sc,hp,R); s.jaw.put(sc,hp+R@V(0,.10,-.20),R@Rx(-jaw*.7))
         for i,o in enumerate(s.tail): q=i/7; sc.put(o,V(.10*S(w*2-i*.7)*q+.2*k*q,-.55-.45*q-.2*k*q,(.70+.40*q*q)*(1-k)+.06*k))
         for i,(x,y) in enumerate([(-.2,.24),(.2,.24),(-.2,-.44),(.2,-.44)]):
-            a=V(x*(1+1.2*k),y*(1+.4*k),.55+dz); ph=w+(0,.6,pi,pi+.6)[i]; f=V(x*1.2*(1+2*k),y+.30*C(ph)*gal,.07+max(0,.24*S(ph))*gal)
+            a=V(x*(1+1.2*k),y*(1+.4*k),.55+dz); ph=w+(0,.6,pi,pi+.6)[i]; f=V(x*1.2*(1+2*k),y+.30*C(ph)*gal,.07+max(0,-.24*S(ph))*gal)
             if z>0: f=V(x*1.2,y+(.3 if i<2 else -.3)*min(1,z*3),.2)
             f[2]-=(bob-crouch); kn,f=ik(a,f,.3,.3,(0,-1,0) if i<2 else (0,1,0)); o=s.legs[i]; sc.seg(o[0],a,kn); sc.seg(o[1],kn,f); sc.put(o[2],f); sc.put(o[3],kn)
         s.upright(); sc.put(s.aur,V(0,0,0),scale=.7+.15*S(w),vis=anim!='death')

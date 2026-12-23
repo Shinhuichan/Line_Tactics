@@ -7,7 +7,7 @@ for m in('humanic','mounts','demonic'):
     try: units.UN.update(importlib.import_module(m).UNITS)
     except ModuleNotFoundError as e:
         if e.name!=m: raise
-GROW=dict(Ballista=1.5,Balloon=1.3,BaseCorpse=1.2,Bomber=1.2,Cavalry=1.2,Corpse=1.2,FlagBearer=1.2,Harpooner=1.45,Mage=1.3,Medusa=1.4,Spearman=1.15)
+GROW=dict(Ballista=1.7,Balloon=1.3,BaseCorpse=1.2,Bomber=1.2,Cavalry=1.2,Corpse=1.2,FlagBearer=1.2,Harpooner=1.45,Mage=1.3,Medusa=1.4,Spearman=1.15)
 BASE={k:(c.size,c.ortho,getattr(c,'lw',c.ortho)) for k,c in units.UN.items()}
 def grown(n,_done={}):
     c=units.UN[n]
