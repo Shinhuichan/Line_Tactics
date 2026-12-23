@@ -74,7 +74,7 @@ def lobby():
     for n,a,f,di,cx,gy,k in sorted(heroes,key=lambda h:h[5]):
         img,c=unit(n,a,f,di,640,'u_'+n); foot=.5+c.cz*C(38*pi/180)/c.ortho
         world=c.ortho*78*k; put(img,cx,gy,world/img.width,foot)
-    put(Image.open('hero/sanctum.png').convert('RGBA'),960,446,.45,.81)
+    put(Image.open('hero/sanctum.png').convert('RGBA'),960,456,.34,.81)
     for n,di,cx,gy,k in(('Radiant','SE',1100,890,.98),('Warden','SW',1210,985,1.02),('Bulwark','SE',735,985,1.04),('Seraph','S',955,1055,1.0)):
         c=getattr(angelic,n); path=f'hero/u_{n}_l.png'
         if not os.path.exists(path):
@@ -82,8 +82,8 @@ def lobby():
         put(Image.open(path).convert('RGBA'),cx,gy,c.ortho*80*k/640,.5+c.cz*C(38*pi/180)/c.ortho)
     font=lambda s:ImageFont.truetype('/home/user/line_tactics/Assets/Resource/YogiUDDae/Jalnan2/Jalnan2TTF.ttf',s)
     d=ImageDraw.Draw(im); f=font(122)
-    d.text((960,110),'LINE TACTICS',font=f,anchor='mm',fill=(36,34,44),stroke_width=18,stroke_fill=(36,34,44))
-    d.text((960,102),'LINE TACTICS',font=f,anchor='mm',fill=(255,214,96),stroke_width=9,stroke_fill=(36,34,44))
+    d.text((960,200),'LINE TACTICS',font=f,anchor='mm',fill=(36,34,44),stroke_width=18,stroke_fill=(36,34,44))
+    d.text((960,192),'LINE TACTICS',font=f,anchor='mm',fill=(255,214,96),stroke_width=9,stroke_fill=(36,34,44))
     im.convert('RGB').save(f'{RES}/World/lobby.png')
 if __name__=='__main__':
     for a in sys.argv[1:]: globals()[a]()
