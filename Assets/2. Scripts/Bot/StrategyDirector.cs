@@ -76,7 +76,11 @@ public class StrategyDirector : MonoBehaviour
     }
 
     // 직접 지휘로 넘어갈 때 봇이 정한 갈래를 버린다.
-    public void Stop() => attacking[team] = false;
+    public void Stop()
+    {
+        attacking[team] = false;
+        BotSquads.Release(team); // 직접 조작으로 돌아오면 분대 명령을 거둔다.
+    }
 
     public void Tick(float gameTime)
     {

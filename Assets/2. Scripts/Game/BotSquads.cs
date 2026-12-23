@@ -36,6 +36,11 @@ public static class BotSquads
         foreach (var s in squads) { s.task = Task.None; s.target = null; s.size = 0; }
     }
 
+    public static void Release(int team)
+    {
+        for (int i = 0; i < COUNT; i++) { squads[team, i].task = Task.None; squads[team, i].size = 0; }
+    }
+
     private static bool Fights(UnitController u) =>
         !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsWorker(u.unitType);
 
