@@ -243,6 +243,7 @@ public class BaseController : MonoBehaviour
 
     void Update()
     {
+        UpdateUI(); // 체력, 최대 체력이 바뀌어도 막대의 길이와 색이 늘 맞게
         TickShield();
         if (!isConstructed) CallBuilder();
         if (isConstructed)

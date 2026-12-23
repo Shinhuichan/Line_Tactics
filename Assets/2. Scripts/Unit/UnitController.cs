@@ -1525,6 +1525,14 @@ public partial class UnitController : MonoBehaviour
     void LateUpdate()
     {
         if (!isDead) KeepOnRoad();
+        // 체력이 바뀌는 길이 여러 곳(재사용, 회복, 강화)이라, 막대의 길이와 색은 여기서 한 번에 맞춘다.
+        // 다시 꺼내 쓴 유닛이 가득 찬 체력인데도 빨간 막대로 남는 일이 있었다.
+        if (!isDead && hpSlider != null)
+        {
+            hpSlider.maxValue = maxHP;
+            hpSlider.value = currentHP;
+            UpdateHealthColor();
+        }
         // 체력바 회전 고정
         if (hpSlider != null)
         {
