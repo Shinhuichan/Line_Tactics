@@ -13,7 +13,7 @@ PAL={
  'steel':('#c3cedb','#c9c9c9'),'steel2':('#7d8a9c','#8a8a8a'),'gold':('#f0b83c','#a9a9a9'),'leather':('#8f5a34','#77777a'),
  'wood':('#a8713f','#8b8b8b'),'demon':('#6b4a78','#55555a'),'demon2':('#8a5f98','#66666b'),'red':('#d8413a','#d8413a'),
  'horn':('#efe0bd','#d9d6cc'),'bone':('#f0e6cc','#e9e6dc'),'hair':('#2a2430','#2a2a2d'),'eye':('#15131a','#15131a'),
- 'glow':('#fff3c4','#ffffff'),'fur':('#6f4c3b','#6a6866'),'fur2':('#553729','#55534f'),'stone':('#a9b0bb','#b4b4b2'),
+ 'glow':('#fff3c4','#ffffff'),'ivory':('#f6f0df','#eeeeee'),'aqua':('#63dcdc','#bbbbbb'),'fur':('#6f4c3b','#6a6866'),'fur2':('#553729','#55534f'),'stone':('#a9b0bb','#b4b4b2'),
  'stone2':('#8790a0','#929290'),'roof':('#35609f','#6f7074'),'dark':('#201a26','#1c1b1e'),'fire':('#ff8a24','#ff8a24'),
  'fire2':('#ffd84a','#ffd84a'),'grass':('#7fa650','#a8a89e'),'dirt':('#b08d63','#b5afa2'),'smoke':('#e7e3da','#e2e0da'),
  'rage':('#ff4b2e','#ff4b2e'),'rope':('#c9a873','#a5a5a0'),'iron':('#5b6473','#606063'),
