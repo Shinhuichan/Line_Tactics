@@ -73,7 +73,10 @@ public partial class UnitController
         march.forward = to.sqrMagnitude > 0.01f ? to.normalized : Vector3.up;
 
         // 자리 배정: 근접이 앞줄, 원거리가 뒷줄
-        members.Sort((a, b) => a.isRangedUnit != b.isRangedUnit ? a.isRangedUnit.CompareTo(b.isRangedUnit) : a.GetInstanceID().CompareTo(b.GetInstanceID()));
+        // 같은 줄에서는 지금 서 있는 좌우 순서를 지켜 서로 가로지르지 않게 한다.
+        Vector3 across = new Vector3(march.forward.y, -march.forward.x, 0f);
+        members.Sort((a, b) => a.isRangedUnit != b.isRangedUnit ? a.isRangedUnit.CompareTo(b.isRangedUnit)
+            : Vector3.Dot(a.transform.position, across).CompareTo(Vector3.Dot(b.transform.position, across)));
         int melee = 0;
         while (melee < members.Count && !members[melee].isRangedUnit) melee++;
         march.offsets.Clear();

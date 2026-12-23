@@ -9,6 +9,8 @@ public interface IStrategyBot
     int Queued { get; }
     void Enqueue(BuildStep step);
     void SwitchStrategy(BotStrategyData data, string reason);
+    void Retreat();   // 공격을 거두고 돌아온다
+    bool Advance();   // 지금 밀고 나간다
 }
 
 // 전략을 고르고 단계에 따라 바꾼다.
@@ -32,9 +34,16 @@ public class StrategyDirector : MonoBehaviour
         for (int team = 0; team < 2; team++)
         {
             attacking[team] = split[team] = false;
+            regroupUntil[team] = 0f;
             held[team, 0] = held[team, 1] = false;
         }
     }
+
+    private static readonly float[] regroupUntil = new float[2];
+    public static bool Regrouping(int side) => Time.time < regroupUntil[side];
+
+    private float judgeTimer;
+    private int losing;
 
     public static bool IsHeld(int lane) => lane >= 0 && lane < 2 && held[1, lane];
 
@@ -104,6 +113,13 @@ public class StrategyDirector : MonoBehaviour
             DecideHold();
         }
 
+        judgeTimer += Time.deltaTime;
+        if (judgeTimer >= 1f)
+        {
+            judgeTimer = 0f;
+            JudgeBattle();
+        }
+
         bool attackNow = brain.State == TacticalState.Attack;
         if (attackNow && !attacking[team]) ChooseLanes();
         attacking[team] = attackNow;
@@ -114,6 +130,56 @@ public class StrategyDirector : MonoBehaviour
             airTimer = 0f;
             AnswerAir();
         }
+    }
+
+    // 싸움터의 전력을 보고, 불리하면 물러나 다시 모이고 크게 앞서면 밀고 나간다. (쉬움은 하지 않는다)
+    private void JudgeBattle()
+    {
+        if (Level == Difficulty.Level.Easy) return;
+        bool hard = Level == Difficulty.Level.Hard;
+
+        Vector3 front = Vector3.zero;
+        int fighting = 0, army = 0;
+        float mine = 0f, theirs = 0f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            float power = Power(u);
+            if (power <= 0f) continue;
+            if (!u.CompareTag(MyTag)) { theirs += power; continue; }
+            mine += power;
+            army++;
+            if (brain.State == TacticalState.Attack && u.HasEnemyInDetectRange()) { front += u.transform.position; fighting++; }
+        }
+
+        if (brain.State == TacticalState.Attack)
+        {
+            if (fighting == 0) { losing = 0; return; }
+            front /= fighting;
+            float here = 0f, there = 0f;
+            foreach (var u in UnitController.activeUnits)
+            {
+                if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType)) continue;
+                if (Vector3.Distance(u.transform.position, front) > 12f) continue;
+                float power = u.currentHP * 0.1f + u.attackDamage;
+                if (u.CompareTag(MyTag)) here += power; else there += power;
+            }
+            // 거의 부순 본진 앞에서는 물러나지 않는다.
+            foreach (var b in BaseController.activeBases)
+                if (b != null && !b.isOutpost && !b.CompareTag(MyTag) && b.currentHP < b.maxHP * 0.3f &&
+                    Vector3.Distance(b.transform.position, front) < 16f) { losing = 0; return; }
+            losing = there > here * (hard ? 1.6f : 1.9f) ? losing + 1 : 0;
+            if (losing < 2) return;
+            losing = 0;
+            regroupUntil[team] = Time.time + (hard ? 15f : 20f);
+            brain.Retreat();
+            return;
+        }
+
+        losing = 0;
+        if (brain.State != TacticalState.Defend) return;
+        // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
+        if (Regrouping(team) && mine > theirs * 1.3f && army >= 6) regroupUntil[team] = 0f;
+        if (!Regrouping(team) && army >= 12 && mine > theirs * (hard ? 1.8f : 2.2f)) brain.Advance();
     }
 
     // 그 갈래에서 상대에게 가장 가까운 내 거점. 없으면 본진.

@@ -388,6 +388,8 @@ public class UILayout : MonoBehaviour
     }
 
     // 본진이 하단 바에 가려지지 않게 카메라가 바 높이만큼 더 내려갈 수 있게 한다.
+    private const float TOP_HUD = 240f;
+
     private void OpenCamera()
     {
         if (scroller != null) return;
@@ -397,6 +399,8 @@ public class UILayout : MonoBehaviour
         if (view == null || !view.orthographic) return;
         float canvasHeight = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
         scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_SLOT) / canvasHeight;
+        // 위쪽도 정보창 높이만큼 더 올라가서 적 본진이 창 아래로 보이게 한다.
+        scroller.maxY += view.orthographicSize * 2f * TOP_HUD / canvasHeight;
     }
 
     private void BuildQueueBar()

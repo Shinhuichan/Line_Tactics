@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public class PlayerTacticsManager : MonoBehaviour
@@ -161,6 +161,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (StrategyDirector.Regrouping(0)) return false;
         if (wave.requiredArmy > 0)
         {
             int army = 0;

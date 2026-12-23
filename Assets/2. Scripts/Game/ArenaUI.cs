@@ -28,9 +28,9 @@ public class ArenaUI : MonoBehaviour
     {
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
         lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 864f);
-        score = Ltk.Area(canvas.transform, 0f, 0f, 760f, 104f);
+        score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
-        score.anchoredPosition = new Vector2(0f, -112f);
+        score.anchoredPosition = new Vector2(0f, -64f);
     }
 
     private void Update()
@@ -174,22 +174,20 @@ public class ArenaUI : MonoBehaviour
         shown = key;
         Ltk.Clear(score);
         Side(0f, "내 편", StrategyDirector.PlayerPlanName, Ltk.Blue, phase);
-        Side(460f, "적", StrategyDirector.EnemyPlanName, Ltk.Red, phase);
-        var middle = Ltk.Box(score, 306f, 0f, 148f, 104f, Ltk.Paper).transform;
-        Ltk.Text(middle, 6f, 8f, 136f, 52f, $"{Arena.MyWins} : {Arena.EnemyWins}", 42f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(middle, 6f, 66f, 136f, 28f, $"{Arena.Played} / {Arena.Games}판", 18f, Ltk.Purple, TextAlignmentOptions.Center);
+        Side(490f, "적", StrategyDirector.EnemyPlanName, Ltk.Red, phase);
+        var middle = Ltk.Box(score, 336f, 0f, 148f, 44f, Ltk.Paper).transform;
+        Ltk.Text(middle, 4f, 6f, 70f, 32f, $"{Arena.MyWins} : {Arena.EnemyWins}", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(middle, 76f, 8f, 68f, 28f, $"{Arena.Played}/{Arena.Games}판", 18f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
+    // 전장을 가리지 않도록 한 줄로 보여준다.
     private void Side(float x, string who, string plan, Color color, int phase)
     {
-        var card = Ltk.Box(score, x, 0f, 300f, 104f, color).transform;
-        Ltk.Text(card, 12f, 6f, 276f, 22f, who, 16f, Ltk.Cream);
-        Ltk.Text(card, 12f, 30f, 276f, 34f, plan, 24f, Ltk.Cream);
         string[] names = { "초반", "중반", "후반" };
-        for (int i = 0; i < 3; i++)
-        {
-            var step = Ltk.Box(card, 12f + i * 94f, 70f, 88f, 26f, i == phase ? Ltk.Gold : i < phase ? Ltk.Shade : Ltk.Card);
-            Ltk.Text(step.transform, 2f, 1f, 84f, 24f, names[i], 15f, Ltk.Ink, TextAlignmentOptions.Center);
-        }
+        var card = Ltk.Box(score, x, 0f, 330f, 44f, color).transform;
+        Ltk.Text(card, 10f, 9f, 50f, 28f, who, 18f, Ltk.Cream);
+        Ltk.Text(card, 64f, 6f, 190f, 32f, plan, 24f, Ltk.Cream);
+        var step = Ltk.Box(card, 258f, 8f, 64f, 28f, Ltk.Gold);
+        Ltk.Text(step.transform, 2f, 2f, 60f, 24f, names[Mathf.Clamp(phase, 0, 2)], 16f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 }

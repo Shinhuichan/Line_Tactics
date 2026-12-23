@@ -12,6 +12,8 @@ public class EnemyBot : MonoBehaviour, IStrategyBot
     public TacticalState State => tactics.currentState;
     public int Queued => production.GetQueueCount();
     public void Enqueue(BuildStep step) => production.EnqueueStep(step);
+    public void Retreat() => tactics.Retreat();
+    public bool Advance() => tactics.TryTriggerWave(new AttackWave());
 
     [HideInInspector] public EnemyProductionManager production;
     [HideInInspector] public EnemyTacticsManager tactics;

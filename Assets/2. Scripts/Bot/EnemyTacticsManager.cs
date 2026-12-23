@@ -165,7 +165,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
-        if (!Difficulty.Ready) return false;
+        if (!Difficulty.Ready || StrategyDirector.Regrouping(1)) return false;
         if (wave.requiredArmy > 0)
         {
             int army = 0;
@@ -205,6 +205,14 @@ public class EnemyTacticsManager : MonoBehaviour
         LaunchAllOutAttack();
         Difficulty.Used();
         return true;
+    }
+
+    public void Retreat()
+    {
+        if (EnemyCommandManager.I != null) EnemyCommandManager.I.SetState(TacticalState.Defend);
+        // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && unit.CompareTag(brain.myTeamTag)) unit.CancelAttackMove();
     }
 
     void LaunchAllOutAttack()

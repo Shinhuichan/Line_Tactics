@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -352,22 +352,22 @@ public class GameHUD : MonoBehaviour
         }
     }
 
+    // 전장(특히 적 본진)을 덜 가리도록 낮게 그린다.
     private void DrawSituation(float width)
     {
-        float w = 680f, x = (width - w) * 0.5f;
-        GUI.Box(new Rect(x, 6, w, 100), "");
+        float w = 820f, x = (width - w) * 0.5f;
+        GUI.Box(new Rect(x, 4, w, 56), "");
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        GUI.Label(new Rect(x + 14, 14, w - 20, 30), $"{m:00}:{s:00}   아군 본진 {Percent(myBaseHp, myBaseMax)}%  확장 {myOutposts}   |   적 본진 {Percent(enemyBaseHp, enemyBaseMax)}%  확장 {enemyOutposts}");
+        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {Percent(enemyBaseHp, enemyBaseMax)}%  |  확장 {myOutposts} : {enemyOutposts}  |  병력 {myArmy} : {enemyArmy}  |  {Difficulty.Name(Difficulty.Current)}");
 
         float total = myPower + enemyPower;
         float share = total > 0 ? myPower / total : 0.5f;
         Color old = GUI.color;
         GUI.color = new Color(0.3f, 0.6f, 1f);
-        GUI.DrawTexture(new Rect(x + 12, 50, (w - 24) * share, 12), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(x + 12, 44, (w - 24) * share, 8), Texture2D.whiteTexture);
         GUI.color = new Color(1f, 0.35f, 0.3f);
-        GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 50, (w - 24) * (1f - share), 12), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 44, (w - 24) * (1f - share), 8), Texture2D.whiteTexture);
         GUI.color = old;
-        GUI.Label(new Rect(x + 14, 68, w - 20, 30), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}   |   {Difficulty.Name(Difficulty.Current)}");
     }
 
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
@@ -380,7 +380,7 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow == null) upgradeWindow = FindFirstObjectByType<UpgradeUI>();
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
-        float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 222f : 116f; // 대결 현황판 아래
+        float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f; // 대결 현황판 아래
         foreach (var alert in alerts)
         {
             if (Time.unscaledTime - alert.time > 8f) continue;
