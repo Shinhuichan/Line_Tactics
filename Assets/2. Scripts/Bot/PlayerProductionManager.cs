@@ -92,8 +92,7 @@ public class PlayerProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        bool demonic = GameManager.I != null && GameManager.I.playerRace == UnitRace.Demonic;
-        myWorkerId = (int)(demonic ? UnitType.Slave : UnitType.Worker);
+        myWorkerId = (int)UnitKinds.Worker(GameManager.I != null ? GameManager.I.playerRace : UnitRace.Humanic);
     }
 
     public void EnqueueStep(BuildStep step)
@@ -365,7 +364,7 @@ public class PlayerProductionManager : MonoBehaviour
         {
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)
+                if (UnitKinds.IsWorker(unit.unitType))
                     currentWorkers++;
             }
         }

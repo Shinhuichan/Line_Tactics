@@ -13,6 +13,7 @@ public class SkeletonAbility : UnitAbility
     public bool isBuffed = false;           
 
     private bool isMasterDead = false;
+    [System.NonSerialized] public bool independent; // 교리와 뼈의 성벽으로 일어난 해골병
 
     public override void Initialize(UnitController unit)
     {
@@ -20,6 +21,7 @@ public class SkeletonAbility : UnitAbility
         isMasterDead = false;
         forcedTarget = null;
         isBuffed = false;
+        independent = false;
     }
 
     public void SetMaster(UnitController master)
@@ -30,6 +32,8 @@ public class SkeletonAbility : UnitAbility
 
     public override void OnUpdate()
     {
+        if (independent) return;
+
         // 마스터 사망 처리
         if (isMasterDead || masterUnit == null || masterUnit.isDead)
         {

@@ -30,7 +30,7 @@ public static class ArmySquads
     public static bool IsArmy(UnitController u)
     {
         return u != null && !u.isDead && u.CompareTag("Player") && !u.IsStaticUnit &&
-               u.unitType != UnitType.Worker && u.unitType != UnitType.Slave;
+               !UnitKinds.IsWorker(u.unitType);
     }
 
     // 전장에 있는 병력과 거점 안에 들어가 있는 병력. 버티는 중에도 분대 인원은 그대로다.

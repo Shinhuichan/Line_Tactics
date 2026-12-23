@@ -166,7 +166,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
         {
             if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag)) continue;
             
-            if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave) continue;
+            if (!UnitKinds.IsWorker(unit.unitType)) continue;
 
             WorkerAbility worker = unit.GetComponent<WorkerAbility>();
             if (worker == null) continue;

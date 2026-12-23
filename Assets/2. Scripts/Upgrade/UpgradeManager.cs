@@ -130,6 +130,8 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
         if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 완료!");
         OnUpgradeCompleted?.Invoke(teamTag);
+        foreach (var unit in UnitController.activeUnits.ToArray())
+            if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) unit.RecalculateStats();
     }
 
     private void ApplyStatBoost(UpgradeData data, FactionData faction)
@@ -151,7 +153,8 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         if (data.targetType == UpgradeTargetType.AllUnits) return true;
         if (data.targetType == UpgradeTargetType.SpecificUnit && data.specificUnit == type) return true;
         
-        bool isRanged = (type == UnitType.Archer || type == UnitType.Mage || type == UnitType.Ballista || type == UnitType.BaseArcher);
+        bool isRanged = (type == UnitType.Archer || type == UnitType.Mage || type == UnitType.Ballista || type == UnitType.BaseArcher ||
+                         type == UnitType.Radiant || type == UnitType.Ark || type == UnitType.Sentinel);
         if (data.targetType == UpgradeTargetType.RangedUnits && isRanged) return true;
         if (data.targetType == UpgradeTargetType.MeleeUnits && !isRanged) return true;
 
@@ -203,6 +206,11 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     public bool IsResearchable(UpgradeData data, string teamTag)
     {
         if (IsUnlocked(data, teamTag)) return false; 
+        if (data.excludes != null)
+            foreach (var other in data.excludes)
+                if (IsUnlocked(other, teamTag) || IsResearching(other, teamTag)) return false;
+        if (data.needsOutpost &&
+            !BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(teamTag))) return false;
         foreach (var req in data.preRequisites)
         {
             if (!IsUnlocked(req, teamTag)) return false; 

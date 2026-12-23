@@ -38,6 +38,7 @@ public class UnitData : ScriptableObject
 
     [Header("전투 스탯")]
     public float hp;
+    public float shield; // 엔젤릭 보호막
     public float defense; 
     public float moveSpeed;
     public float attackRange; 

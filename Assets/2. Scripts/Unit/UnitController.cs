@@ -40,6 +40,9 @@ public enum UnitType
     Gargoyle = 110,
     Giant = 111,
     BaseCorpse = 112,
+    // 엔젤릭 (그림 시트가 이름으로 연결된다)
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel,
+
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
     Slave = 113
@@ -303,6 +306,7 @@ public partial class UnitController : MonoBehaviour
         bonusDefenseBuff = 0f;
         currentShield = 0f;
         UpdateShieldVisual(false);
+        ResetDoctrine();
 
         // 명령
         isManualMove = false;
@@ -408,10 +412,7 @@ public partial class UnitController : MonoBehaviour
             myTransform.rotation = Quaternion.Euler(0, 0, 180);
         }
 
-        if (unitRace == UnitRace.Angelic && racialShieldPrefab != null)
-        {
-            ApplyShield(maxHP * 0.2f, racialShieldPrefab);
-        }
+        ResetAngel(data);
 
         // 초기 승수 리셋
         multiplierAttack = 1.0f;
@@ -438,6 +439,7 @@ public partial class UnitController : MonoBehaviour
         
         // 초기화 시점에는 체력을 가득 채움 (RecalculateStats 이후에 설정)
         this.currentHP = this.maxHP;
+        currentShield = maxShield;
         if (hpSlider != null) hpSlider.value = currentHP;
         OnSpawned?.Invoke(this);
     }
@@ -549,6 +551,8 @@ public partial class UnitController : MonoBehaviour
         float totalCooldownMult = multiplierCooldown * skirmisherAtkSpdMult * (1.0f + tempAttackSpeedBuffVal);
         attackCooldown = baseAttackCooldown / (totalCooldownMult * slaughterSpeedMult);
 
+        ApplyRaceUpgrades();
+
         // UI 갱신
         if (hpSlider != null) hpSlider.maxValue = maxHP;
 
@@ -596,6 +600,8 @@ public partial class UnitController : MonoBehaviour
 
         // 2. 종족 특성
         HandleRaceTraits();
+        if (TickAngel()) return;
+        TickSecond();
 
         // 3. 농성(Siege) 명령 최우선 처리
         if (CheckAndProcessSiege()) return;
@@ -621,7 +627,7 @@ public partial class UnitController : MonoBehaviour
     void ProcessMainBehavior()
     {
         // A. 특수 유닛 이동 (전투 안 함)
-        if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter)
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter || unitType == UnitType.Choir)
         {
             if (!isManualMove) 
             {
@@ -719,7 +725,7 @@ public partial class UnitController : MonoBehaviour
                     if (targetUnit != null && targetUnit.isStealthed) continue;
 
                     // ✈️ [핵심] 암살자도 근거리(isRangedUnit == false)라면 공중 공격 불가
-                    if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) continue;
+                    if (targetUnit != null && !CanHit(targetUnit)) continue;
 
                     if (targetUnit != null)
                     {
@@ -757,7 +763,7 @@ public partial class UnitController : MonoBehaviour
                     if (targetUnit != null && targetUnit.isStealthed) continue;
 
                     // ✈️ [핵심] 근거리 유닛은 비행 유닛 완전 무시
-                    if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) 
+                    if (targetUnit != null && !CanHit(targetUnit)) 
                     {
                         continue; 
                     }
@@ -848,29 +854,7 @@ public partial class UnitController : MonoBehaviour
                 break;
 
             case UnitRace.Angelic:
-                // 🛡️ 천상의 보호막 (Divine Barrier)
-                // 1. 마지막으로 맞은 지 5초가 지났는지 확인
-                if (Time.time - lastDamageTime >= OUT_OF_COMBAT_TIME)
-                {
-                    float maxShield = maxHP * 0.2f; // 최대 보호막 = 체력의 20%
-
-                    // 2. 보호막이 최대치보다 적으면 재생
-                    if (currentShield < maxShield)
-                    {
-                        // 초당 일정량 회복
-                        float regen = SHIELD_REGEN_RATE * Time.deltaTime;
-                        currentShield += regen;
-
-                        // 최대치 초과 방지
-                        if (currentShield > maxShield) currentShield = maxShield;
-
-                        // 3. 시각 효과 켜기 (재생 시작되면 다시 보여야 함)
-                        if (racialShieldPrefab != null)
-                        {
-                            UpdateShieldVisual(true, racialShieldPrefab);
-                        }
-                    }
-                }
+                RegenShield();
                 break;
         }
     }
@@ -1034,6 +1018,7 @@ public partial class UnitController : MonoBehaviour
 
         isSleeping = false;
         // (선택) 수면 이펙트 제거
+        PassNightmare();
     }
 
     // =========================================================
@@ -1485,7 +1470,7 @@ public partial class UnitController : MonoBehaviour
                     // 1. 은신 체크
                     if (targetUnit.isStealthed) continue;
                     // ✈️ [핵심] 근거리는 공중 유닛 무시
-                    if (!this.isRangedUnit && targetUnit.isFlyingUnit) continue;
+                    if (!CanHit(targetUnit)) continue;
                 }
 
                 float distSqr = (col.transform.position - transform.position).sqrMagnitude;
@@ -2029,13 +2014,13 @@ public partial class UnitController : MonoBehaviour
             if (allyUnit.IsStaticUnit) continue;
 
             // 기존 노동병 수동 이동 체크 로직 유지
-            if (allyUnit.unitType == UnitType.Worker && allyUnit.isManualMove) continue;
+            if (UnitKinds.IsWorker(allyUnit.unitType) && allyUnit.isManualMove) continue;
 
             // 🚫 [신규] 내가 나팔병(Trumpeter)이라면, 불필요한 대상을 따라가지 않음
             if (this.unitType == UnitType.Trumpeter)
             {
                 if (allyUnit.unitType == UnitType.Trumpeter) continue;
-                if (allyUnit.unitType == UnitType.Worker || allyUnit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(allyUnit.unitType)) continue;
                 if (allyUnit.unitType == UnitType.BaseCorpse) continue; // 🌟 추가됨
             }
 
@@ -2104,7 +2089,7 @@ public partial class UnitController : MonoBehaviour
                 // 1. 은신 체크
                 if (targetUnit.isStealthed) continue;
                 // ✈️ [핵심] 근거리는 공중 유닛 무시
-                if (!this.isRangedUnit && targetUnit.isFlyingUnit) continue;
+                if (!CanHit(targetUnit)) continue;
             }
 
             float distSqr = (enemy.transform.position - currentPos).sqrMagnitude;
@@ -2145,13 +2130,13 @@ public partial class UnitController : MonoBehaviour
 
     void AttemptAttack(GameObject target)
     {
-        if (unitType == UnitType.FlagBearer) return; // 🛑 공격 불가
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir) return; // 🛑 공격 불가
         if (unitType == UnitType.Shielder) return;
 
         UnitController targetUnit = target.GetComponent<UnitController>();
-        if (!isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) return; 
+        if (targetUnit != null && !CanHit(targetUnit)) return; 
 
-        if (Time.time - lastAttackTime >= attackCooldown)
+        if (Time.time - lastAttackTime >= DoctrineCooldown())
         {
             lastAttackTime = Time.time;
             bool abilityHandled = false;
@@ -2160,13 +2145,14 @@ public partial class UnitController : MonoBehaviour
             if (!abilityHandled)
             {
                 UnitController enemyUnit = target.GetComponent<UnitController>();
-                if (enemyUnit != null) enemyUnit.TakeDamage(attackDamage, false);
+                if (enemyUnit != null) AngelStrike(enemyUnit);
                 else
                 {
                     BaseController enemyBase = target.GetComponent<BaseController>();
                     if (enemyBase != null) enemyBase.TakeDamage(attackDamage);
                 }
             }
+            AfterStrike(target);
         }
     }
 
@@ -2206,6 +2192,10 @@ public partial class UnitController : MonoBehaviour
             finalDamage *= damageMultiplier;
         }
 
+        finalDamage = AngelGuard(finalDamage);
+        finalDamage = DoctrineGuard(finalDamage);
+        finalDamage = SecondGuard(finalDamage);
+
         // 🛡️ 보호막 흡수 로직
         if (currentShield > 0)
         {
@@ -2243,7 +2233,7 @@ public partial class UnitController : MonoBehaviour
         if (hpSlider != null) hpSlider.value = currentHP;
         UpdateHealthColor();
 
-        if (currentHP <= 0) Die();
+        if (currentHP <= 0 && !TryRescue() && !TryCocoon()) Die();
     }
 
     void UpdateHealthColor()
@@ -2282,7 +2272,7 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [수정] 최종 사망 처리
     public void FinishDeath()
     {
-        if (gameObject.activeInHierarchy) OnDied?.Invoke(this);
+        if (gameObject.activeInHierarchy) { OnDied?.Invoke(this); OnFallen(); }
         // 자폭이나 석화는 Die()를 거치지 않는다. 사망 표시가 없으면 같은 유닛이 풀에 두 번 반납될 수 있다.
         isDead = true;
 
@@ -2346,7 +2336,7 @@ public partial class UnitController : MonoBehaviour
             if (targetUnit != null && targetUnit.isStealthed) continue;
 
             // 🛑 2. [신규] 근거리 유닛은 공중 유닛 공격 불가!
-            if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) continue;
+            if (targetUnit != null && !CanHit(targetUnit)) continue;
 
             if (prioritizeRanged)
             {
@@ -2425,7 +2415,7 @@ public partial class UnitController : MonoBehaviour
     // 이동 로직에서 이들을 한 번에 걸러내기 위함입니다.
     public bool IsStaticUnit 
     {
-        get { return unitType == UnitType.BaseArcher || unitType == UnitType.BaseCorpse; }
+        get { return UnitKinds.IsCastle(unitType); }
     }
 
     // ==================================================================================
@@ -2468,7 +2458,7 @@ public partial class UnitController : MonoBehaviour
 
         Vector2 finalDirection = (targetDir + (separation * separationWeight)).normalized;
 
-        rb.linearVelocity = finalDirection * moveSpeed;
+        rb.linearVelocity = finalDirection * moveSpeed * DoctrineSpeed();
         RotateTowards(targetPos);
     }
 

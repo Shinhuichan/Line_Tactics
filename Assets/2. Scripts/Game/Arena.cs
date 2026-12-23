@@ -1,6 +1,7 @@
 ﻿// 봇 대 봇 설정과 전적. 로비에서 정하고, 다시 시작해도 유지된다.
 public static class Arena
 {
+    public static int EnemyRace = -1;   // -1 무작위
     public static bool Enabled;
     public static readonly int[] Plan = { -1, -1 };   // 0 = 내 편, 1 = 적. -1이면 무작위
     public static int Games = 1;

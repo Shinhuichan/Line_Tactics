@@ -9,6 +9,10 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     // 0:기본보병, 1:기본원거리, 2:탱커 ... 순서로 Inspector에서 할당해야 함
     public List<UnitData> humanicUnits; 
     public List<UnitData> demonicUnits;
+    [System.NonSerialized] public List<UnitData> angelicUnits = new List<UnitData>(); // Game/Angelic.cs가 채운다
+
+    public List<UnitData> UnitsOf(UnitRace race) =>
+        race == UnitRace.Demonic ? demonicUnits : race == UnitRace.Angelic ? angelicUnits : humanicUnits;
 
     [Header("방어 유닛 데이터 리스트")]
     // 0: Humanic (BaseArcher), 1: Demonic (BaseCorpse) 순서로 Inspector에서 넣어주세요.
@@ -45,6 +49,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     private void Start()
     {
         ArmySquads.Reset();
+        UnitController.ResetRising();
         LaneHold.Reset();
         ProductionRally.Reset();
         Difficulty.Reset();
@@ -101,14 +106,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         UnitRace race = (teamTag == "Player") ? GameManager.I.playerRace : GameManager.I.enemyRace;
 
-        // 리스트 순서: 0=Humanic, 1=Demonic
-        int index = (race == UnitRace.Humanic) ? 0 : 1;
-        
-        if (baseDefenseUnits != null && index < baseDefenseUnits.Count)
-        {
-            return baseDefenseUnits[index];
-        }
-        return null;
+        return baseDefenseUnits != null ? baseDefenseUnits.Find(u => u != null && u.race == race) : null;
     }
 
     // ⚔️ [수정] 방어 유닛 소환
@@ -199,7 +197,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         CheckAndRefreshCosts();
 
         UnitRace race = GameManager.I.playerRace;
-        List<UnitData> targetList = (race == UnitRace.Humanic) ? humanicUnits : demonicUnits;
+        List<UnitData> targetList = UnitsOf(race);
 
         if (targetList == null) return null;
 
@@ -211,7 +209,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 🌟 [수정] Issue 1 해결: 인덱스가 리스트 크기보다 '크거나 같으면' 무조건 방어 유닛 반환
         // 예: 유닛이 4개(0~3)일 때, 버튼 인덱스가 4, 5, 99 등등이면 방어 유닛으로 처리
-        if (listIndex >= targetList.Count)
+        if (listIndex >= targetList.Count && race != UnitRace.Angelic) // 엔젤릭은 남는 칸을 비워 둔다
         {
             return GetBaseDefenseData("Player"); 
         }
@@ -230,6 +228,9 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 2. 데모닉 리스트 검색
         data = demonicUnits.Find(u => u.type == type);
+        if (data != null) return data;
+
+        data = angelicUnits.Find(u => u.type == type);
         if (data != null) return data;
 
         // 3. 성채 리스트 검색 (🌟 수정: baseArcherData -> baseDefenseUnits)
@@ -276,7 +277,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 🌟 [핵심 수정] 만약 방어 유닛(BaseArcher/BaseCorpse)이라면 전용 함수 호출
         // (그래야 가격 1.5배 상승 로직이 적용됨)
-        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(data.type))
         {
             TrySpawnBaseDefense("Player");
             return; // 여기서 종료
@@ -400,7 +401,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         if (EnemyResourceManager.I == null) return false;
 
         // 성채 방어 유닛은 플레이어와 똑같이 살 때마다 비싸진다.
-        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(data.type))
         {
             CheckAndRefreshCosts();
             if (!EnemyResourceManager.I.CheckCost(enemyDefIronCost, enemyDefOilCost)) return false;
@@ -425,7 +426,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         if (ResourceManager.I == null) return false;
 
         // 3. 방어 타워 처리
-        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(data.type))
         {
             // 방어 타워는 별도 로직(가격 상승 등)이 있으므로 TrySpawnBaseDefense 활용
             // 다만 TrySpawnBaseDefense는 void 반환이므로, 여기서 비용 체크를 미리 하고 호출

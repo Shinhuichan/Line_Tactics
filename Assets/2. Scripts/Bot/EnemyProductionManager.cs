@@ -93,8 +93,7 @@ public class EnemyProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        bool demonic = GameManager.I != null && GameManager.I.enemyRace == UnitRace.Demonic;
-        myWorkerId = (int)(demonic ? UnitType.Slave : UnitType.Worker);
+        myWorkerId = (int)UnitKinds.Worker(GameManager.I != null ? GameManager.I.enemyRace : UnitRace.Humanic);
     }
 
     public void EnqueueStep(BuildStep step)
@@ -157,7 +156,7 @@ public class EnemyProductionManager : MonoBehaviour
                     return;
                 }
 
-                if (nextStep.unitType == UnitType.BaseArcher || nextStep.unitType == UnitType.BaseCorpse)
+                if (UnitKinds.IsCastle(nextStep.unitType))
                 {
                     if (CanAffordUnit((int)nextStep.unitType))
                     {
@@ -389,7 +388,7 @@ public class EnemyProductionManager : MonoBehaviour
         {
             if (unit.CompareTag(gameObject.tag) && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)
+                if (UnitKinds.IsWorker(unit.unitType))
                     currentWorkers++;
             }
         }

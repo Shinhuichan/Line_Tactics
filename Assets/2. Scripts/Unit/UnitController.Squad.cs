@@ -12,7 +12,7 @@ public partial class UnitController
     private bool CheckLaneHold()
     {
         if (ArmySquads.IsArmy(this)) holdLane = LaneHold.Resolve(holdLane, transform.position.x);
-        else if (CompareTag("Enemy") && !isDead && !IsStaticUnit && unitType != UnitType.Worker && unitType != UnitType.Slave)
+        else if (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType))
             holdLane = StrategyDirector.Resolve(holdLane, transform.position.x);
         else return false;
         if (holdLane < 0) return false;

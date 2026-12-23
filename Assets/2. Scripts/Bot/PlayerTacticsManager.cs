@@ -146,8 +146,8 @@ public class PlayerTacticsManager : MonoBehaviour
         foreach (var unit in UnitController.activeUnits)
         {
             if (unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
-            if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave ||
-                unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse) continue;
+            if (UnitKinds.IsWorker(unit.unitType) ||
+                UnitKinds.IsCastle(unit.unitType)) continue;
             unit.SetStateToAttackMove(target.transform.position);
         }
     }
@@ -166,7 +166,7 @@ public class PlayerTacticsManager : MonoBehaviour
             int army = 0;
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
-                    u.unitType != UnitType.Worker && u.unitType != UnitType.Slave) army++;
+                    !UnitKinds.IsWorker(u.unitType)) army++;
             if (army < wave.requiredArmy) return false;
         }
 
@@ -216,8 +216,8 @@ public class PlayerTacticsManager : MonoBehaviour
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
                 // 일꾼 및 고정형 유닛 제외
-                if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave && 
-                    unit.unitType != UnitType.BaseArcher && unit.unitType != UnitType.BaseCorpse)
+                if (!UnitKinds.IsWorker(unit.unitType) && 
+                    !UnitKinds.IsCastle(unit.unitType))
                 {
                     // Scout Manager가 분석한 적의 주요 위치(주로 적 기지)를 타겟으로 설정
                     Vector3 target = brain.scout.primaryTargetPos;
@@ -295,7 +295,7 @@ public class PlayerTacticsManager : MonoBehaviour
         {
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
             }
         }
@@ -304,7 +304,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;

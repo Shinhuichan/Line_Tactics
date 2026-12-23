@@ -90,6 +90,7 @@ public class NecromancerAbility : UnitAbility
                     
                     ability.SetMaster(owner); 
                     mySkeletons.Add(ability);
+                    if (UnitController.Researched("SKELETON_ARCHER", owner.tag) && mySkeletons.Count % 2 == 0) ctrl.BecomeArcher();
 
                     if (FloatingTextManager.I != null)
                         FloatingTextManager.I.ShowText(spawnPos, "Rise!", Color.gray, 20);

@@ -45,6 +45,7 @@ public class LavaZoneController : MonoBehaviour
             {
                 if (victim != null && victim.gameObject.activeInHierarchy)
                 {
+                    if (UnitController.Researched("SMOKE", victim.enemyTag)) victim.Smoke();
                     victim.TakeDamage(damagePerTick, false); 
                     if (FloatingTextManager.I != null) 
                         FloatingTextManager.I.ShowText(victim.transform.position, "Hot!", new Color(1f, 0.5f, 0f), 20);

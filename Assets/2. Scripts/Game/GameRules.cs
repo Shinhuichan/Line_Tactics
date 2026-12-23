@@ -15,6 +15,16 @@ public static class GameRules
         switch (type)
         {
             case UnitType.Worker: return 8f;
+            case UnitType.AngelServant: return 10f;
+            case UnitType.Warden: return 16f;
+            case UnitType.Radiant: return 17f;
+            case UnitType.Phantom: return 18f;
+            case UnitType.Choir: return 20f;
+            case UnitType.Guardian: return 21f;
+            case UnitType.Bulwark: return 22f;
+            case UnitType.SkyBlade: return 25f;
+            case UnitType.Ark: return 28f;
+            case UnitType.Seraph: return 30f;
             case UnitType.Swordsman:
             case UnitType.Spearman:
             case UnitType.Archer: return 10f;
@@ -46,6 +56,16 @@ public static class GameRules
     {
         switch (type)
         {
+            case UnitType.Choir: return 3;
+            case UnitType.Warden:
+            case UnitType.Radiant:
+            case UnitType.Phantom: return 3;
+            case UnitType.Guardian:
+            case UnitType.Bulwark:
+            case UnitType.SkyBlade: return 4;
+            case UnitType.Ark: return 6;
+            case UnitType.Seraph: return 8;
+            case UnitType.AngelServant:
             case UnitType.Worker:
             case UnitType.Slave:
             case UnitType.Skirmisher:

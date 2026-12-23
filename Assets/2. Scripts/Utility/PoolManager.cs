@@ -63,6 +63,18 @@ public class PoolManager : SingletonBehaviour<PoolManager>
         return obj;
     }
 
+    // 실행 중에 만든 유닛 틀을 더한다.
+    public void Register(UnitType type, GameObject prefab, int count)
+    {
+        if (_poolDict.ContainsKey(type)) return;
+        poolSetupList.Add(new PoolInfo { type = type, prefab = prefab, count = count });
+        _poolDict[type] = new Queue<GameObject>();
+        var group = new GameObject($"Pool_{type}");
+        group.transform.SetParent(transform);
+        _poolParents[type] = group.transform;
+        for (int i = 0; i < count; i++) CreateNewObject(type, prefab, group.transform);
+    }
+
     public GameObject Get(UnitType type)
     {
         if (!_poolDict.ContainsKey(type))

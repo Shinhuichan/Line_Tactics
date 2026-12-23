@@ -14,7 +14,8 @@ public class MenuUI : MonoBehaviour
     private RectTransform shade, window, body;
     private Page page;
     private float timeBefore = 1f;
-    private int tab;               // 0 휴머닉, 1 데모닉, 2 업그레이드
+    private int tab;               // 0 휴머닉, 1 데모닉, 2 엔젤릭, 3 업그레이드
+    private int upgradeRace;
     private UnitData chosen;
     private const float W = 1400f, H = 860f;
 
@@ -43,8 +44,10 @@ public class MenuUI : MonoBehaviour
         Load();
     }
 
-    private void Start()
+    private System.Collections.IEnumerator Start()
     {
+        // 게임 글꼴이 정해진 뒤에 글씨를 만든다. 그 전에 만들면 한글이 네모로 나온다.
+        for (int i = 0; i < 30 && UILayout.TmpFont == null; i++) yield return null;
         canvas = Ltk.Canvas(transform, "LtkMenu", 1000);
         var root = canvas.transform;
         var corner = Ltk.Area(root, 0f, 0f, 0f, 0f);
@@ -59,11 +62,12 @@ public class MenuUI : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
+        if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
     }
 
     private void Toggle(Page next)
     {
+        if (canvas == null) return;
         if (page == next) { Close(); return; }
         if (page == Page.None)
         {
@@ -120,18 +124,18 @@ public class MenuUI : MonoBehaviour
         var list = new List<Entry>();
         var build = ConstructionManager.I;
         var spawn = SpawnManager.I;
-        bool demonic = race == UnitRace.Demonic;
+        Angelic.Install();
         if (spawn != null)
         {
-            var units = demonic ? spawn.demonicUnits : spawn.humanicUnits;
+            var units = spawn.UnitsOf(race);
             if (units != null)
                 foreach (var u in units)
                     if (u != null && list.Find(e => e.data == u) == null) list.Add(new Entry { data = u, kind = "유닛" });
         }
         if (build != null)
         {
-            Add(list, demonic ? build.demonicMainBaseData : build.humanicMainBaseData, "본진");
-            Add(list, demonic ? build.demonicOutpostData : build.humanicOutpostData, "확장 거점");
+            Add(list, race == UnitRace.Angelic ? build.angelicMainBaseData : race == UnitRace.Demonic ? build.demonicMainBaseData : build.humanicMainBaseData, "본진");
+            Add(list, build.GetOutpostData(race), "확장 거점");
         }
         if (spawn != null && spawn.baseDefenseUnits != null)
             foreach (var u in spawn.baseDefenseUnits)
@@ -146,16 +150,16 @@ public class MenuUI : MonoBehaviour
 
     private void DrawCodex()
     {
-        string[] tabs = { "휴머닉", "데모닉", "업그레이드" };
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드" };
         for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
             Ltk.Button(body, i * 186f, 0f, 178f, 48f, tabs[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { tab = index; chosen = null; Draw(); });
         }
-        if (tab == 2) { DrawUpgrades(); return; }
+        if (tab == 3) { DrawUpgrades(); return; }
 
-        var entries = Entries(tab == 1 ? UnitRace.Demonic : UnitRace.Humanic);
+        var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
         var current = entries.Find(e => e.data == chosen) ?? entries[0];
         chosen = current.data;
@@ -193,7 +197,7 @@ public class MenuUI : MonoBehaviour
         {
             tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
-            tags.Add(d.isRangedUnit ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
+            tags.Add(d.type == UnitType.SkyBlade ? ("대공 전용", Ltk.Blue) : d.isRangedUnit ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
         }
         for (int i = 0; i < tags.Count; i++)
         {
@@ -213,6 +217,7 @@ public class MenuUI : MonoBehaviour
         // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
         float y = 314f;
         Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
+        if (d.shield > 0f) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
         Bar(card, ref y, "방어력", d.defense, Max(all, building, u => u.defense), Ltk.Blue, $"{d.defense:0}");
         if (building) return;
         Bar(card, ref y, "공격력", d.attackDamage, Max(all, false, u => u.attackDamage), Ltk.Red, $"{d.attackDamage:0}");
@@ -244,27 +249,31 @@ public class MenuUI : MonoBehaviour
 
     private void DrawUpgrades()
     {
+        Angelic.Install();
         if (UpgradeManager.I == null || UpgradeManager.I.allUpgrades == null) return;
-        var columns = new[] { new List<UpgradeData>(), new List<UpgradeData>(), new List<UpgradeData>() };
-        foreach (var u in UpgradeManager.I.allUpgrades)
-            if (u != null) columns[u.isCommonUpgrade ? 0 : u.raceRequirement == UnitRace.Demonic ? 2 : 1].Add(u);
-        string[] heads = { "공통", "휴머닉", "데모닉" };
-        for (int c = 0; c < 3; c++)
+        string[] heads = { "휴머닉", "데모닉", "엔젤릭" };
+        for (int i = 0; i < 3; i++)
         {
-            float x = c * 458f;
-            var head = Ltk.Box(body, x, 58f, 450f, 40f, c == 0 ? Ltk.Purple : c == 1 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 12f, 4f, 420f, 32f, heads[c], 22f, Ltk.Cream, TextAlignmentOptions.Center);
-            float h = Mathf.Min(96f, 642f / Mathf.Max(1, columns[c].Count));
-            for (int i = 0; i < columns[c].Count; i++)
-            {
-                var u = columns[c][i];
-                var card = Ltk.Box(body, x, 106f + i * h, 450f, h - 3f, Ltk.Card).transform;
-                Icon(card, 8f, 6f, Mathf.Min(48f, h - 14f), u.icon);
-                Ltk.Text(card, 66f, 3f, 180f, 26f, u.upgradeName, 19f, Ltk.Ink);
-                Ltk.Text(card, 246f, 3f, 194f, 26f, $"철 {u.ironCost} 기름 {u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 15f, Ltk.Purple, TextAlignmentOptions.Right);
-                var text = Ltk.Text(card, 66f, 29f, 374f, h - 36f, (u.description ?? "").Replace("\\n", "\n"), 16f, Ltk.Ink, TextAlignmentOptions.TopLeft);
-                text.textWrappingMode = TextWrappingModes.Normal;
-            }
+            int race = i;
+            Ltk.Button(body, i * 162f, 58f, 154f, 40f, heads[i], upgradeRace == i ? (i == 0 ? Ltk.Blue : i == 1 ? Ltk.Red : Ltk.Orange) : Ltk.Card,
+                       upgradeRace == i ? Ltk.Cream : Ltk.Ink, () => { upgradeRace = race; Draw(); });
+        }
+        var list = new List<UpgradeData>();
+        foreach (var u in UpgradeManager.I.allUpgrades)
+            if (u != null && (u.isCommonUpgrade || u.raceRequirement == (UnitRace)upgradeRace)) list.Add(u);
+
+        const int columns = 4;
+        int rows = Mathf.Max(1, (list.Count + columns - 1) / columns);
+        float h = Mathf.Min(96f, 644f / rows);
+        for (int i = 0; i < list.Count; i++)
+        {
+            var u = list[i];
+            var card = Ltk.Box(body, (i % columns) * 343f, 106f + (i / columns) * h, 338f, h - 3f, Ltk.Card).transform;
+            Icon(card, 6f, 4f, 34f, u.icon);
+            Ltk.Text(card, 46f, 2f, 170f, 22f, u.upgradeName, 19f, Ltk.Ink);
+            Ltk.Text(card, 218f, 2f, 114f, 22f, $"{u.ironCost}/{u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 16f, Ltk.Purple, TextAlignmentOptions.Right);
+            var text = Ltk.Text(card, 46f, 24f, 286f, h - 29f, (u.description ?? "").Replace("\\n", "\n"), 16f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            text.textWrappingMode = TextWrappingModes.Normal;
         }
     }
 

@@ -143,8 +143,8 @@ public class EnemyTacticsManager : MonoBehaviour
         {
             if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
             
-            if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
-            if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse) continue;
+            if (UnitKinds.IsWorker(unit.unitType)) continue;
+            if (UnitKinds.IsCastle(unit.unitType)) continue;
 
             float distToFront = Vector3.Distance(unit.transform.position, enemyFrontLinePos);
             
@@ -171,7 +171,7 @@ public class EnemyTacticsManager : MonoBehaviour
             int army = 0;
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
-                    u.unitType != UnitType.Worker && u.unitType != UnitType.Slave) army++;
+                    !UnitKinds.IsWorker(u.unitType)) army++;
             if (army < Difficulty.AttackArmy(wave.requiredArmy)) return false;
         }
 
@@ -219,8 +219,8 @@ public class EnemyTacticsManager : MonoBehaviour
         {
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
-                if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave && 
-                    unit.unitType != UnitType.BaseArcher && unit.unitType != UnitType.BaseCorpse)
+                if (!UnitKinds.IsWorker(unit.unitType) && 
+                    !UnitKinds.IsCastle(unit.unitType))
                 {
                     Vector3 target = brain.scout.primaryTargetPos;
                     unit.SetStateToAttackMove(target);
@@ -308,7 +308,7 @@ public class EnemyTacticsManager : MonoBehaviour
         {
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
             }
         }
@@ -317,7 +317,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;

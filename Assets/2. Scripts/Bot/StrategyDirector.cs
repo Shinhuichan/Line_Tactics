@@ -116,7 +116,7 @@ public class StrategyDirector : MonoBehaviour
     }
 
     private static float Power(UnitController u) =>
-        u == null || u.isDead || u.IsStaticUnit || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave
+        u == null || u.isDead || u.IsStaticUnit || u.isDecoy || UnitKinds.IsWorker(u.unitType)
             ? 0f : u.currentHP * 0.1f + u.attackDamage;
 
     // 맨 앞 거점 주변 전력이 상대의 절반 아래면 그 갈래만 버틴다. 상대가 물러나면 푼다.
@@ -203,7 +203,7 @@ public class StrategyDirector : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
         {
             if (u == null || u.isDead || u.CompareTag(MyTag) || u.IsStaticUnit) continue;
-            if (u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
+            if (UnitKinds.IsWorker(u.unitType)) continue;
             if (u.isFlyingUnit) flying++; else if (u.isRangedUnit) ranged++; else melee++;
         }
     }
@@ -227,7 +227,7 @@ public class StrategyDirector : MonoBehaviour
     {
         CountOpponent(out _, out _, out int flying);
         if (flying < 2 || brain.Queued > 4) return;
-        var type = race == UnitRace.Demonic ? UnitType.Medusa : UnitType.Archer;
+        var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant : UnitType.Archer;
         brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
     }
 }

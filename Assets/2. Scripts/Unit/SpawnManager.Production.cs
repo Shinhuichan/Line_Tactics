@@ -32,7 +32,7 @@ public partial class SpawnManager
     {
         int used = 0;
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
+            if (unit != null && !unit.isDead && !unit.isDecoy && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
         // 거점 안에 들어간 병력도 인구를 차지한다.
         foreach (var b in BaseController.activeBases)
             if (b != null && b.CompareTag(teamTag))
@@ -61,7 +61,7 @@ public partial class SpawnManager
         return used;
     }
 
-    private static bool IsWorker(UnitType type) => type == UnitType.Worker || type == UnitType.Slave;
+    private static bool IsWorker(UnitType type) => UnitKinds.IsWorker(type);
 
     public bool IsPopulationFull(string teamTag, UnitType type)
     {
@@ -91,6 +91,8 @@ public partial class SpawnManager
         }
 
         float seconds = GameRules.BuildSeconds(data.type);
+        if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
+        if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
         return true;
     }
@@ -117,6 +119,7 @@ public partial class SpawnManager
     {
         if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         MatchSeconds += Time.deltaTime;
+        UnitController.TickRising();
         Produce(playerOrders, "Player");
         Produce(enemyOrders, "Enemy");
     }

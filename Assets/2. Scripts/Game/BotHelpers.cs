@@ -5,8 +5,8 @@ using UnityEngine;
 public static class BotHelpers
 {
     static bool IsCombat(UnitController u) =>
-        u.unitType != UnitType.Worker && u.unitType != UnitType.Slave &&
-        u.unitType != UnitType.BaseArcher && u.unitType != UnitType.BaseCorpse;
+        !UnitKinds.IsWorker(u.unitType) &&
+        !UnitKinds.IsCastle(u.unitType);
 
     // 적이 근처에 온 아군 기지 중 가장 위험한 곳. 없으면 null.
     public static BaseController FindThreatenedBase(string myTag, float radius = 12f)
@@ -30,7 +30,7 @@ public static class BotHelpers
     // 성채 방어 유닛 가격은 1.5배씩 올라 창고 한도를 넘을 수 있다. 그러면 대기열에서 버려야 생산이 멈추지 않는다.
     public static bool IsNeverAffordable(UnitType type, string teamTag)
     {
-        if (type != UnitType.BaseArcher && type != UnitType.BaseCorpse) return false;
+        if (!UnitKinds.IsCastle(type)) return false;
         if (SpawnManager.I == null) return false;
         if (teamTag == "Player")
             return ResourceManager.I != null && (SpawnManager.I.playerDefIronCost > ResourceManager.I.maxIron || SpawnManager.I.playerDefOilCost > ResourceManager.I.maxOil);

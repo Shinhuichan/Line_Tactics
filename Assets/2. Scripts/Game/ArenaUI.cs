@@ -27,7 +27,7 @@ public class ArenaUI : MonoBehaviour
     private void Start()
     {
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
-        lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 860f);
+        lobby = Ltk.Area(canvas.transform, 20f, 136f, 556f, 864f);
         score = Ltk.Area(canvas.transform, 0f, 0f, 760f, 104f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
         score.anchoredPosition = new Vector2(0f, -112f);
@@ -36,7 +36,7 @@ public class ArenaUI : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || canvas == null) return;
+        if (game == null || canvas == null || Ltk.Font == null) return;
         timer -= Time.unscaledDeltaTime;
         bool inLobby = !game.isGameStarted;
         bool watching = !inLobby && Arena.Enabled && (Arena.Running || Arena.Played > 0);
@@ -53,7 +53,7 @@ public class ArenaUI : MonoBehaviour
     {
         shown = "lobby";
         Ltk.Clear(lobby);
-        var panel = Ltk.Box(lobby, 0f, 0f, 556f, Arena.Enabled ? 812f : 78f, Ltk.Paper).transform;
+        var panel = Ltk.Box(lobby, 0f, 0f, 556f, Arena.Enabled ? 862f : 78f, Ltk.Paper).transform;
         Ltk.Button(panel, 12f, 12f, 532f, 54f, Arena.Enabled ? "봇 대 봇 관전: 켬" : "봇 대 봇 관전: 끔",
                    Arena.Enabled ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                    () => { Arena.Enabled = !Arena.Enabled; Arena.Running = false; DrawLobby(); }, 24f);
@@ -69,37 +69,46 @@ public class ArenaUI : MonoBehaviour
             {
                 int plan = i;
                 bool on = Arena.Plan[team] == i;
-                var row = Ltk.Button(panel, x, 120f + (i + 1) * 70f, 262f, 66f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                var row = Ltk.Button(panel, x, 120f + (i + 1) * 74f, 262f, 71f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                      () => { Arena.Plan[side] = plan; DrawLobby(); }).transform;
-                if (i < 0) { Ltk.Text(row, 10f, 14f, 242f, 38f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
-                Line(row, 5f, StrategyBook.Humanic[i]);
-                Line(row, 34f, StrategyBook.Demonic[i]);
+                if (i < 0) { Ltk.Text(row, 10f, 16f, 242f, 38f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
+                Line(row, 3f, StrategyBook.Humanic[i]);
+                Line(row, 25f, StrategyBook.Demonic[i]);
+                Line(row, 47f, StrategyBook.Angelic[i]);
             }
         }
 
-        Ltk.Text(panel, 16f, 686f, 532f, 24f, "윗줄은 휴머닉, 아랫줄은 데모닉일 때의 전략입니다", 16f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 16f, 720f, 70f, 36f, "판 수", 20f, Ltk.Ink);
+        Ltk.Text(panel, 16f, 713f, 532f, 22f, "위부터 휴머닉, 데모닉, 엔젤릭일 때의 전략입니다", 16f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 16f, 740f, 100f, 34f, "적 종족", 20f, Ltk.Ink);
+        string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
+        for (int i = 0; i < 4; i++)
+        {
+            int value = i - 1;
+            Ltk.Button(panel, 90f + i * 114f, 737f, 108f, 36f, races[i], Arena.EnemyRace == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.EnemyRace = value; DrawLobby(); }, 19f);
+        }
+        Ltk.Text(panel, 16f, 779f, 70f, 34f, "판 수", 20f, Ltk.Ink);
         int[] games = { 1, 5, 10, 30 };
         for (int i = 0; i < games.Length; i++)
         {
             int value = games[i];
-            Ltk.Button(panel, 90f + i * 114f, 716f, 108f, 40f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 90f + i * 114f, 776f, 108f, 36f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Games = value; DrawLobby(); }, 19f);
         }
-        Ltk.Text(panel, 16f, 766f, 70f, 36f, "배속", 20f, Ltk.Ink);
+        Ltk.Text(panel, 16f, 818f, 70f, 34f, "배속", 20f, Ltk.Ink);
         for (int i = 0; i < 4; i++)
         {
             float value = 1 << i;
-            Ltk.Button(panel, 90f + i * 114f, 762f, 108f, 40f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 90f + i * 114f, 815f, 108f, 36f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Speed = value; DrawLobby(); }, 19f);
         }
     }
 
     private static void Line(Transform row, float y, StrategyBook.Plan plan)
     {
-        var chip = Ltk.Box(row, 8f, y + 2f, 62f, 24f, FinisherColor(plan.finisher));
-        Ltk.Text(chip.transform, 2f, 0f, 58f, 24f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(row, 76f, y, 178f, 28f, plan.name, 18f, Ltk.Ink);
+        var chip = Ltk.Box(row, 8f, y + 1f, 62f, 20f, FinisherColor(plan.finisher));
+        Ltk.Text(chip.transform, 2f, 0f, 58f, 20f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(row, 76f, y, 178f, 22f, plan.name, 18f, Ltk.Ink);
     }
 
     private void DrawScore()

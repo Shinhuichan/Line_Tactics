@@ -17,6 +17,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     [Header("확장 기지(Outpost) 데이터")]
     public UnitData humanicOutpostData; 
     public UnitData demonicOutpostData; 
+    [System.NonSerialized] public UnitData angelicMainBaseData, angelicOutpostData; // Game/Angelic.cs가 채운다
 
     [Header("UI 연결")]
     public TextMeshProUGUI buildButtonInfoText;
@@ -77,7 +78,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     public UnitData GetOutpostData(UnitRace race)
     {
-        return (race == UnitRace.Demonic) ? demonicOutpostData : humanicOutpostData;
+        return race == UnitRace.Angelic ? angelicOutpostData : race == UnitRace.Demonic ? demonicOutpostData : humanicOutpostData;
     }
 
     // 🌟 [신규] 맵에 남은 빈 부지가 있는지 확인
@@ -122,7 +123,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     private void ApplyBaseData(BaseController baseCtrl, UnitRace race, string teamTag)
     {
-        UnitData targetData = (race == UnitRace.Demonic) ? demonicMainBaseData : humanicMainBaseData;
+        UnitData targetData = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;
         
         if (targetData != null)
         {

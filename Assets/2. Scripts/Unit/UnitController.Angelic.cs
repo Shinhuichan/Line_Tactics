@@ -1,0 +1,304 @@
+﻿using System.Collections.Generic;
+using UnityEngine;
+
+// 엔젤릭의 보호막과 유닛별 고유 동작 (설계 문서 7장, 8장)
+public partial class UnitController
+{
+    public float maxShield;
+    public bool isDecoy;                 // 잔영무사의 분신
+    public int wings;                    // 방주의 빛날개
+    public bool Cocooned => cocoonTimer > 0f;
+
+    private float baseShield, blinkTimer, rayTimer, decoyTimer, decoyLife, wingTimer, wingDamage, cocoonTimer, auraTimer;
+    private int rayStacks;
+    private GameObject rayTarget;
+    private bool reborn, swapped, firstStrike;
+    private UnitController decoy;
+
+    private bool Has(string key) => UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(key, gameObject.tag);
+    private int Level(string key) => Has(key + "_3") ? 3 : Has(key + "_2") ? 2 : Has(key + "_1") ? 1 : 0;
+
+    private void ResetAngel(UnitData data)
+    {
+        baseShield = maxShield = data.shield;
+        isDecoy = reborn = swapped = firstStrike = false;
+        blinkTimer = 0f; rayTimer = 0f; rayStacks = 0; rayTarget = null;
+        decoyTimer = 4f; decoyLife = 0f; decoy = null;
+        cocoonTimer = 0f; auraTimer = 0f; wingTimer = 0f; wingDamage = 0f;
+        wings = data.type == UnitType.Ark ? (Has("ARK_WINGS") ? 8 : 6) : 0;
+    }
+
+    // 기본 강화 3단계: 공격은 전 종족, 방어는 휴머닉, 체력은 데모닉, 보호막은 엔젤릭
+    private void ApplyRaceUpgrades()
+    {
+        ApplySecondStats();
+        if (unitRace == UnitRace.Humanic)
+        {
+            attackDamage *= 1f + 0.08f * Level("HUMAN_ATK");
+            defense += 4f * Level("HUMAN_DEF");
+        }
+        else if (unitRace == UnitRace.Demonic)
+        {
+            attackDamage *= 1f + 0.08f * Level("DEMON_ATK");
+            maxHP *= 1f + 0.08f * Level("DEMON_HP");
+            if (Has("BLOOD_PACT")) maxHP *= 0.9f;
+        }
+        else
+        {
+            attackDamage *= 1f + 0.08f * Level("ANGEL_ATK");
+            maxShield = baseShield * (1f + 0.1f * Level("ANGEL_SHIELD"));
+            if (Has("RETURN_LIGHT") && IsRetreating()) moveSpeed *= 1.2f;
+        }
+    }
+
+    public bool CanHit(UnitController target)
+    {
+        if (target.isFlyingUnit) return isRangedUnit || unitType == UnitType.SkyBlade;
+        return unitType != UnitType.SkyBlade;
+    }
+
+    private int AlliesWithin(float radius)
+    {
+        int count = 0;
+        foreach (var u in activeUnits)
+            if (u != null && u != this && !u.isDead && u.CompareTag(tag) && !UnitKinds.IsWorker(u.unitType) &&
+                Vector3.Distance(u.transform.position, transform.position) <= radius) count++;
+        return count;
+    }
+
+    private void RegenShield()
+    {
+        if (currentShield >= maxShield) return;
+        float delay = Has("SHIELD_CYCLE") ? 3f : 5f;
+        bool returning = Has("RETURN_LIGHT") && IsRetreating();
+        if (!returning && Time.time - lastDamageTime < delay) return;
+
+        float rate = SHIELD_REGEN_RATE;
+        if (Has("SANCTUARY"))
+        {
+            var home = FindNearestBase();
+            if (home != null && Vector3.Distance(home.transform.position, transform.position) <= 6f) rate *= 2f;
+        }
+        if (Has("DOCTRINE_BOND") && AlliesWithin(2f) >= 2) rate *= 1.5f;
+        currentShield = Mathf.Min(maxShield, currentShield + rate * Time.deltaTime);
+    }
+
+    // true면 이번 프레임의 나머지 행동을 건너뛴다.
+    private bool TickAngel()
+    {
+        if (unitRace != UnitRace.Angelic) return false;
+
+        if (cocoonTimer > 0f)
+        {
+            cocoonTimer -= Time.deltaTime;
+            StopMoving();
+            if (Has("COCOON_WARMTH")) ShieldAllies(3f, 10f * Time.deltaTime);
+            if (cocoonTimer <= 0f)
+            {
+                currentHP = maxHP * (Has("SERAPH_FLAME") ? 1f : 0.5f);
+                currentShield = maxShield;
+                if (hpSlider != null) hpSlider.value = currentHP;
+                UpdateHealthColor();
+            }
+            return true;
+        }
+
+        if (isDecoy)
+        {
+            decoyLife -= Time.deltaTime;
+            if (decoyLife <= 0f) { FinishDeath(); return true; }
+            return false;
+        }
+
+        switch (unitType)
+        {
+            case UnitType.Warden: TickBlink(); break;
+            case UnitType.Phantom: TickPhantom(); break;
+            case UnitType.Choir: TickChoir(); break;
+            case UnitType.Guardian: ShieldAllies(3f, 8f * Time.deltaTime); break;
+            case UnitType.Ark: TickWings(); break;
+        }
+        return false;
+    }
+
+    private void Blink(Vector3 target)
+    {
+        Vector3 away = transform.position - target;
+        away = away.sqrMagnitude > 0.01f ? away.normalized : Vector3.down;
+        transform.position = target + away * Mathf.Max(0.4f, attackRange * 0.8f);
+    }
+
+    private void TickBlink()
+    {
+        blinkTimer -= Time.deltaTime;
+        if (blinkTimer > 0f || isManualMove || IsRetreating()) return;
+        UnitController best = null;
+        float bestDistance = 3f;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || u.isStealthed || !CanHit(u)) continue;
+            float d = Vector3.Distance(u.transform.position, transform.position);
+            if (d > attackRange + 0.3f && d < bestDistance) { best = u; bestDistance = d; }
+        }
+        if (best == null) return;
+        Blink(best.transform.position);
+        blinkTimer = Has("LEAP_SEAL") ? 5f : 8f;
+        if (Has("GUARD_BLINK")) currentShield = Mathf.Min(maxShield, currentShield + maxShield * 0.25f);
+    }
+
+    private void TickPhantom()
+    {
+        if (isStealthed && decoy == null) isStealthed = false;
+        if (decoy != null)
+        {
+            if (decoy.isDead || !decoy.gameObject.activeSelf || !decoy.isDecoy) { decoy = null; isStealthed = false; }
+            else if (Has("SHADOW_SWAP") && !swapped && currentHP < maxHP * 0.4f)
+            {
+                swapped = true;
+                var mine = transform.position;
+                transform.position = decoy.transform.position;
+                decoy.transform.position = mine;
+            }
+        }
+        decoyTimer -= Time.deltaTime;
+        if (decoyTimer > 0f || !HasEnemyInDetectRange() || IsRetreating() || PoolManager.I == null || _linkedData == null) return;
+        decoyTimer = 10f;
+
+        var go = PoolManager.I.Get(unitType);
+        if (go == null) return;
+        go.transform.position = transform.position + (CompareTag("Player") ? Vector3.up : Vector3.down) * 1.2f;
+        decoy = go.GetComponent<UnitController>();
+        decoy.Initialize(_linkedData, tag);
+        decoy.isDecoy = true;
+        decoy.decoyLife = Has("DEEP_SHADOW") ? 5f : 3f;
+        decoy.baseAttackDamage = 0f;
+        decoy.RecalculateStats();
+        isStealthed = true;
+        decoyStealth = decoy.decoyLife;
+
+        // 본체는 그 틈에 후열(원거리)로 파고든다.
+        UnitController back = null;
+        float bestDistance = 6f;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || !u.isRangedUnit || u.isFlyingUnit) continue;
+            float d = Vector3.Distance(u.transform.position, transform.position);
+            if (d < bestDistance) { back = u; bestDistance = d; }
+        }
+        if (back != null) Blink(back.transform.position);
+    }
+
+    private float decoyStealth;
+
+    private void TickChoir()
+    {
+        auraTimer -= Time.deltaTime;
+        if (auraTimer > 0f) return;
+        auraTimer = 0.3f;
+        float radius = Has("GRAND_CHORD") ? 4f : 3f;
+        float lasting = Has("AFTERGLOW") ? 5f : 0.5f;
+        foreach (var u in activeUnits)
+            if (u != null && u != this && !u.isDead && u.CompareTag(tag) &&
+                Vector3.Distance(u.transform.position, transform.position) <= radius)
+                u.ApplyTemporaryAttackSpeedBuff(0.2f, lasting);
+    }
+
+    private void ShieldAllies(float radius, float amount)
+    {
+        foreach (var u in activeUnits)
+            if (u != null && !u.isDead && u.CompareTag(tag) && u.currentShield < u.maxShield &&
+                Vector3.Distance(u.transform.position, transform.position) <= radius)
+                u.currentShield = Mathf.Min(u.maxShield, u.currentShield + amount);
+    }
+
+    private void TickWings()
+    {
+        int max = Has("ARK_WINGS") ? 8 : 6;
+        if (wings >= max) { wingTimer = 0f; return; }
+        wingTimer += Time.deltaTime;
+        if (wingTimer >= (Has("ARK_REPAIR") ? 5f : 8f)) { wingTimer = 0f; wings++; }
+    }
+
+    private void AngelStrike(UnitController target)
+    {
+        float damage = attackDamage;
+        if (unitType == UnitType.Radiant)
+        {
+            float step = Has("FOCUS_LIGHT") ? 1f : 2f;
+            if (rayTarget != target.gameObject || Time.time - rayLast > 2f)
+            {
+                rayStacks = Has("LINGERING_LIGHT") ? rayStacks / 2 : 0;
+                rayTarget = target.gameObject;
+                rayTimer = Time.time;
+                rayTimer -= rayStacks * step;
+            }
+            rayLast = Time.time;
+            rayStacks = Mathf.Min(3, (int)((Time.time - rayTimer) / step));
+            damage *= 1f + 0.5f * rayStacks;
+        }
+        else if (unitType == UnitType.Ark) damage *= Mathf.Max(1, wings);
+        else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
+
+        bool alive = !target.isDead;
+        target.TakeDamage(damage, false);
+
+        // 천검사: 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾는다.
+        if (unitType != UnitType.SkyBlade || !alive || !target.isDead) return;
+        currentShield = maxShield;
+        if (Has("CHASING_BLADE")) firstStrike = true;
+        UnitController next = null;
+        float best = 8f;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || !u.isFlyingUnit) continue;
+            float d = Vector3.Distance(u.transform.position, transform.position);
+            if (d < best) { best = d; next = u; }
+        }
+        if (next != null) Blink(next.transform.position);
+    }
+
+    private float rayLast;
+
+    // 방어력을 적용한 뒤, 보호막이 받기 전의 마지막 조정
+    private float AngelGuard(float damage)
+    {
+        if (unitRace != UnitRace.Angelic) return damage;
+        if (cocoonTimer > 0f)
+        {
+            cocoonHp -= damage;
+            if (cocoonHp <= 0f) { cocoonTimer = 0f; Die(); }
+            return 0f;
+        }
+        if (unitType == UnitType.Bulwark) damage = Mathf.Min(damage, Has("IRON_VOW") ? 10f : 15f);
+        if (unitType == UnitType.SkyBlade && Has("SWORD_FLIGHT") && rb.linearVelocity.sqrMagnitude > 0.1f) damage *= 0.5f;
+        if (Has("DOCTRINE_SOLITUDE") && AlliesWithin(2f) == 0) damage *= (50f + defense) / (60f + defense);
+        if (unitType == UnitType.Ark)
+        {
+            wingDamage += damage;
+            while (wingDamage >= 60f && wings > 1) { wingDamage -= 60f; wings--; }
+        }
+        return damage;
+    }
+
+    private float cocoonHp;
+
+    private bool TryCocoon()
+    {
+        if (unitRace != UnitRace.Angelic) return false;
+        if (unitType == UnitType.Seraph && !reborn)
+        {
+            reborn = true;
+            cocoonTimer = 6f;
+            cocoonHp = 300f;
+            currentHP = 1f;
+            currentShield = 0f;
+            return true;
+        }
+        if (unitType == UnitType.Guardian && Has("LAST_BARRIER"))
+            foreach (var u in activeUnits)
+                if (u != null && u != this && !u.isDead && u.CompareTag(tag) &&
+                    Vector3.Distance(u.transform.position, transform.position) <= 3f)
+                    u.currentShield = Mathf.Min(u.maxShield, u.currentShield + u.maxShield * 0.5f);
+        return false;
+    }
+}

@@ -69,11 +69,12 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     public void SelectRaceAndStart(string raceName)
     {
+        Angelic.Install();
+
         // 1. 플레이어 종족
         if (raceName == "Random")
         {
-            int rnd = Random.Range(0, 2);
-            playerRace = (rnd == 0) ? UnitRace.Humanic : UnitRace.Demonic;
+            playerRace = (UnitRace)Random.Range(0, 3);
         }
         else
         {
@@ -84,7 +85,9 @@ public class GameManager : SingletonBehaviour<GameManager>
         }
 
         // 2. 적 종족 (반대 종족 or 랜덤)
-        enemyRace = (playerRace == UnitRace.Humanic) ? UnitRace.Demonic : UnitRace.Humanic;
+        // 봇 대 봇에서 적 종족을 고르면 그 종족, 아니면 나머지 둘 중 하나
+        enemyRace = Arena.Enabled && Arena.EnemyRace >= 0 ? (UnitRace)Arena.EnemyRace
+                  : (UnitRace)(((int)playerRace + 1 + Random.Range(0, 2)) % 3);
 
         StartGame();
     }

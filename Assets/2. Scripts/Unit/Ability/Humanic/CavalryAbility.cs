@@ -107,7 +107,9 @@ public class CavalryAbility : UnitAbility
             UnitController enemyUnit = target.GetComponent<UnitController>();
             if (enemyUnit != null)
             {
-                enemyUnit.TakeDamage(finalDamage);
+                var at = enemyUnit.transform.position;
+                    enemyUnit.TakeDamage(finalDamage);
+                    owner.Pierce(at, finalDamage);
                 Vector3 pushDir = (target.transform.position - transform.position).normalized;
                 enemyUnit.ApplyKnockback(pushDir, knockbackDistance);
                 

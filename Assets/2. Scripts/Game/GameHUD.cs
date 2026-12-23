@@ -129,8 +129,8 @@ public class GameHUD : MonoBehaviour
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave ||
-                u.unitType == UnitType.BaseArcher || u.unitType == UnitType.BaseCorpse) continue;
+            if (u == null || u.isDead || UnitKinds.IsWorker(u.unitType) ||
+                UnitKinds.IsCastle(u.unitType)) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;
             if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
         }
@@ -140,7 +140,7 @@ public class GameHUD : MonoBehaviour
             if (b == null) continue;
             foreach (var u in b.garrisonedUnits)
             {
-                if (u == null || u.isDead || u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
+                if (u == null || u.isDead || UnitKinds.IsWorker(u.unitType)) continue;
                 float power = u.currentHP * 0.1f + u.attackDamage;
                 if (b.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
             }
@@ -287,7 +287,7 @@ public class GameHUD : MonoBehaviour
             foreach (var u in UnitController.activeUnits)
             {
                 if (u == null || u.isDead || !u.CompareTag("Enemy") || u.IsStaticUnit) continue;
-                if (u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(u.unitType)) continue;
                 Vector3 p = u.transform.position;
                 if (p.y >= 0f || LaneMap.LaneOf(p.x) != lane) continue;
                 count++;

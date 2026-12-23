@@ -419,7 +419,7 @@ public class WorkerAbility : UnitAbility
         }
 
         miningTimer += Time.deltaTime;
-        if (miningTimer >= miningDuration)
+        if (miningTimer >= miningDuration * (UnitController.Researched("WHIP", tag) ? 0.8f : 1f))
         {
             miningTimer = 0f;
             int power = (targetResourceType == ResourceType.Iron) ? ironMiningPower : oilMiningPower;

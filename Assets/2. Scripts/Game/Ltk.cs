@@ -19,6 +19,21 @@ public static class Ltk
     public static readonly Color Orange = new Color32(214, 120, 40, 255);
 
     private static Sprite round, flat;
+    private static TMP_FontAsset gameFont;
+
+    // 화면의 다른 글씨와 같은 글꼴. 배치 코드보다 먼저 불려도 게임 버튼에서 찾아 온다.
+    public static TMP_FontAsset Font
+    {
+        get
+        {
+            if (UILayout.TmpFont != null) return UILayout.TmpFont;
+            if (gameFont != null) return gameFont;
+            var button = GameObject.Find("Btn_Advance");
+            var label = button != null ? button.GetComponentInChildren<TextMeshProUGUI>(true) : null;
+            if (label != null) gameFont = label.font;
+            return gameFont;
+        }
+    }
 
     // 둥근 모서리에 어두운 테두리를 두른 늘림 그림
     public static Sprite Round
@@ -96,7 +111,9 @@ public static class Ltk
                                        float size, Color color, TextAlignmentOptions align = TextAlignmentOptions.Left)
     {
         var text = Area(parent, x, y, width, height, "LtkText").gameObject.AddComponent<TextMeshProUGUI>();
-        if (UILayout.TmpFont != null) text.font = UILayout.TmpFont;
+        if (Font != null) text.font = Font;
+        // 창의 글씨 크기는 제목, 본문, 작은 글씨 세 가지로 맞춘다.
+        size = size >= 30f ? 34f : size >= 19f ? 21f : 17f;
         text.text = value;
         text.fontSize = size;
         text.enableAutoSizing = true;

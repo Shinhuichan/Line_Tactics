@@ -115,12 +115,53 @@ public static class StrategyBook
             new Phase("Gluttony:5,Giant:3,Harpooner:2,Corpse:3", "GiantGrowth_1", 730f, 11, 0.2f)),
     };
 
-    public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : Humanic;
+    public static readonly Plan[] Angelic =
+    {
+        new Plan("성전의 창", "속결", Counter.Ranged, 8, 6f, true,
+            "AngelServant:2,Warden:3",
+            new Phase("Warden:8", "LEAP_SEAL", 150f, 4, 0.25f),
+            new Phase("Warden:8,Choir:2", "LEAP_SEAL,ANGEL_ATK_1", 330f, 6, 0.3f),
+            new Phase("Warden:7,Phantom:4,Choir:2", "GUARD_BLINK,ANGEL_ATK_2", 730f, 8, 0.2f)),
+        new Plan("잔영 사냥", "말려 죽이기", Counter.Melee, 11, 11f, false,
+            "AngelServant:4,Sentinel:1,Warden:2,AngelServant:2",
+            new Phase("Warden:4,Phantom:3", "DEEP_SHADOW", 270f, 4, 0.55f),
+            new Phase("Phantom:7,Warden:3", "DEEP_SHADOW,SHADOW_SWAP", 360f, 6, 0.55f),
+            new Phase("Phantom:8,Warden:4,Choir:2", "RETURN_LIGHT,ANGEL_ATK_1", 735f, 9, 0.45f)),
+        new Plan("빛의 성벽", "조이기", Counter.AntiAir, 12, 15f, false,
+            "AngelServant:4,Sentinel:1,Warden:2,AngelServant:2",
+            new Phase("Bulwark:3,Radiant:3", "IRON_VOW", 9999f, 99, 0.5f),
+            new Phase("Bulwark:4,Radiant:4,Guardian:2", "IRON_VOW,ANGEL_SHIELD_1", 500f, 10, 0.35f),
+            new Phase("Bulwark:5,Radiant:6,Guardian:2", "FOCUS_LIGHT,ANGEL_SHIELD_2", 740f, 12, 0.3f)),
+        new Plan("광휘 포열", "한 방", Counter.Melee, 11, 10f, false,
+            "AngelServant:4,Warden:2,AngelServant:2,Radiant:2",
+            new Phase("Radiant:5,Warden:3", "FOCUS_LIGHT", 9999f, 99, 0.5f),
+            new Phase("Radiant:8,Warden:3,Choir:2", "FOCUS_LIGHT,GRAND_CHORD", 480f, 10, 0.3f),
+            new Phase("Radiant:9,Warden:4,Choir:2,Guardian:1", "LINGERING_LIGHT,ANGEL_ATK_2", 730f, 13, 0.2f)),
+        new Plan("하늘의 성가", "한 방", Counter.Ranged, 13, 16f, false,
+            "AngelServant:4,Sentinel:1,Warden:2,AngelServant:3",
+            new Phase("Warden:4,Radiant:3", "SHIELD_CYCLE", 9999f, 99, 0.5f),
+            new Phase("Ark:3,Warden:4,Radiant:3", "ARK_WINGS", 540f, 8, 0.35f),
+            new Phase("Ark:4,Seraph:1,Warden:4,Choir:2", "ARK_REPAIR,ANGEL_ATK_2", 760f, 10, 0.25f)),
+        new Plan("천검의 제공권", "조이기", Counter.Flying, 11, 12f, false,
+            "AngelServant:4,Warden:2,Radiant:2,AngelServant:2",
+            new Phase("Radiant:5,Warden:3", "ANGEL_ATK_1", 9999f, 99, 0.5f),
+            new Phase("SkyBlade:3,Radiant:4,Warden:4", "CHASING_BLADE", 420f, 8, 0.35f),
+            new Phase("Ark:3,SkyBlade:2,Radiant:4,Warden:4", "SWORD_FLIGHT,ARK_WINGS", 740f, 11, 0.25f)),
+        new Plan("세라핌 강림", "한 방", Counter.Melee, 14, 20f, false,
+            "AngelServant:5,Sentinel:1,Warden:2,AngelServant:3",
+            new Phase("Warden:5,Radiant:3", "SHIELD_CYCLE", 9999f, 99, 0.5f),
+            new Phase("Bulwark:4,Guardian:2,Radiant:4", "SHIELD_CYCLE,ANGEL_SHIELD_1", 600f, 10, 0.3f),
+            new Phase("Seraph:3,Bulwark:4,Guardian:2,Radiant:4", "SERAPH_FLAME,COCOON_WARMTH", 780f, 11, 0.2f)),
+    };
+
+    public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : race == UnitRace.Angelic ? Angelic : Humanic;
 
     // 쉬움과 어려움이 고르는 전략. 보통 난이도 모의 대전(종족·전략마다 4판)에서 약했던 셋과 강했던 넷이다.
     public static int[] Pool(UnitRace race, Difficulty.Level level)
     {
         bool demonic = race == UnitRace.Demonic;
+        if (race == UnitRace.Angelic && level != Difficulty.Level.Normal)
+            return level == Difficulty.Level.Easy ? new[] { 0, 1, 6 } : new[] { 0, 2, 3, 4 };
         if (level == Difficulty.Level.Easy) return demonic ? new[] { 3, 5, 6 } : new[] { 0, 4, 6 };
         if (level == Difficulty.Level.Hard) return demonic ? new[] { 0, 1, 2, 4 } : new[] { 1, 2, 3, 5 };
         return new[] { 0, 1, 2, 3, 4, 5, 6 };
@@ -146,6 +187,10 @@ public static class StrategyBook
     public static BotStrategyData Build(Plan plan, int index, UnitRace race)
     {
         var phase = plan.phases[index];
+        // 중반과 후반에는 종족 강화와 교리도 연구한다. 이미 끝났거나 못 여는 것은 봇이 건너뛴다.
+        string common = index == 0 ? "" : race == UnitRace.Demonic ? (index == 1 ? ",DEMON_HP_1,CORPSE_FEAST" : ",DEMON_ATK_1,DOCTRINE_RAMPAGE")
+                      : race == UnitRace.Angelic ? (index == 1 ? ",SHIELD_CYCLE" : ",ANGEL_SHIELD_1,DOCTRINE_BOND")
+                      : (index == 1 ? ",HUMAN_ATK_1,LOGISTICS" : ",HUMAN_DEF_1,DOCTRINE_PHALANX");
         var data = ScriptableObject.CreateInstance<BotStrategyData>();
         data.name = $"{plan.name} {(index == 0 ? "초반" : index == 1 ? "중반" : "후반")}";
         data.strategyRace = race;
@@ -164,7 +209,7 @@ public static class StrategyBook
         foreach (var entry in mix) data.midGameComposition.Add(Unit(entry.Key, 1, entry.Value * 10f));
 
         // 연구는 병력 몇 기 뒤에 순서대로 넣는다. 이미 끝낸 것은 봇이 건너뛴다.
-        foreach (var name in phase.upgrades.Split(','))
+        foreach (var name in (phase.upgrades + common).Split(','))
         {
             var upgrade = Upgrade(name);
             if (upgrade == null) continue;

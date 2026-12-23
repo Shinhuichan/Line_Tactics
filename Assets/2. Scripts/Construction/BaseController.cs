@@ -304,6 +304,7 @@ public class BaseController : MonoBehaviour
     {
         unit.holdLane = -1;
         unit.gameObject.SetActive(true);
+        unit.MarkSortie();
         unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
         unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
     }
@@ -323,6 +324,7 @@ public class BaseController : MonoBehaviour
         if (isConstructed) return;
 
         float progressIncrease = workAmount / constructionTime;
+        if (UnitController.Researched("FIELD_WORKS", tag)) progressIncrease *= 2f;
         currentProgress += progressIncrease;
 
         float hpIncrease = maxHP * progressIncrease;
@@ -366,12 +368,24 @@ public class BaseController : MonoBehaviour
             FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(amount)}", Color.green, 25);
     }
 
+    private float cover = 200f; // 빛의 토대: 짓는 중인 거점의 보호막
+
+    private float Cover(float damage)
+    {
+        if (isConstructed || cover <= 0f || !UnitController.Researched("LIGHT_FOUNDATION", tag)) return damage;
+        float absorbed = Mathf.Min(cover, damage);
+        cover -= absorbed;
+        return damage - absorbed;
+    }
+
     public void TakeDamage(float damage)
     {
         if (isDestroyed) return;
 
         // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
+        if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 60f;
+        damage = Cover(damage);
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();
@@ -398,6 +412,10 @@ public class BaseController : MonoBehaviour
         assignedWorkers.Clear();
 
         ReleaseAllGarrisoned(); 
+
+        if (buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
+            for (int i = 0; i < 6; i++)
+                UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);
 
         Debug.Log($"{gameObject.name} 파괴됨!");
 
