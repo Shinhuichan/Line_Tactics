@@ -192,10 +192,12 @@ namespace LineTacticsArt
             style.focused.background = n;
             style.active.background = a;
             // 고해상도 화면에서 엔진이 기본 배경으로 바꿔 그리지 않게 한다.
+#if UNITY_EDITOR
             style.normal.scaledBackgrounds = new Texture2D[0];
             style.hover.scaledBackgrounds = new Texture2D[0];
             style.focused.scaledBackgrounds = new Texture2D[0];
             style.active.scaledBackgrounds = new Texture2D[0];
+#endif
             style.border = new RectOffset(border, border, border, border);
             Ink4(style);
         }

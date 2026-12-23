@@ -12,6 +12,7 @@ namespace LineTacticsArt.EditorTools
             if (!assetPath.Contains("/LineTacticsArt/Resources/")) return;
             var importer = (TextureImporter)assetImporter;
             bool icon = assetPath.Contains("/Icons/");
+            bool symbol = assetPath.Contains("/Symbols/");
             importer.textureType = icon ? TextureImporterType.Sprite : TextureImporterType.Default;
             if (icon) importer.spriteImportMode = SpriteImportMode.Single;
             importer.npotScale = TextureImporterNPOTScale.None;
@@ -21,13 +22,13 @@ namespace LineTacticsArt.EditorTools
             importer.maxTextureSize = 8192;
             bool ground = assetPath.Contains("/Ground/");
             if (ground) importer.wrapMode = TextureWrapMode.Repeat;
-            importer.textureCompression = assetPath.Contains("/UI/") || ground
+            importer.textureCompression = assetPath.Contains("/UI/") || symbol || ground
                 ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
         }
     }
 
     /// <summary>
-    /// 메뉴를 눌렀을 때만 유닛, 업그레이드 데이터의 아이콘 칸을 새 아이콘으로 바꾼다.
+    /// 메뉴를 눌렀을 때만 유닛, 업그레이드, 건물 데이터의 아이콘 칸을 새 아이콘으로 바꾼다.
     /// 되돌리려면 git 으로 Assets/0. Dates 를 복원하면 된다.
     /// </summary>
     public static class IconApplier
@@ -45,8 +46,8 @@ namespace LineTacticsArt.EditorTools
             foreach (string guid in AssetDatabase.FindAssets("t:UnitData"))
             {
                 var data = AssetDatabase.LoadAssetAtPath<UnitData>(AssetDatabase.GUIDToAssetPath(guid));
+                if (AssetDatabase.GUIDToAssetPath(guid).Contains("/Constructions/")) continue; // 건물은 아래에서
                 if (data == null || !Table.Units.TryGetValue(data.type, out UnitSheet sheet)) continue;
-                if (data.hp >= 5000f && data.type != UnitType.BaseArcher && data.type != UnitType.BaseCorpse) continue; // 건물 데이터
                 var icon = Resources.Load<Sprite>($"LTArt/Icons/Unit_{sheet.name}");
                 if (icon == null) continue;
                 data.icon = icon;
@@ -60,6 +61,20 @@ namespace LineTacticsArt.EditorTools
                 string file = upgradeFiles.TryGetValue(data.name, out string mapped) ? mapped : data.name;
                 var icon = Resources.Load<Sprite>($"LTArt/Icons/{file}");
                 if (icon == null) { Debug.LogWarning($"아이콘 없음: {data.name}"); continue; }
+                data.icon = icon;
+                EditorUtility.SetDirty(data);
+                changed++;
+            }
+            // 건물도 UnitData 라서 Constructions 폴더로 가려낸다.
+            foreach (string guid in AssetDatabase.FindAssets("t:UnitData"))
+            {
+                string path = AssetDatabase.GUIDToAssetPath(guid);
+                if (!path.Contains("/Constructions/")) continue;
+                var data = AssetDatabase.LoadAssetAtPath<UnitData>(path);
+                if (data == null) continue;
+                string kind = data.name.StartsWith("Outpost") ? "Hut" : "Castle";
+                var icon = Resources.Load<Sprite>($"LTArt/Icons/Building_{kind}_{data.race}");
+                if (icon == null) continue;
                 data.icon = icon;
                 EditorUtility.SetDirty(data);
                 changed++;
