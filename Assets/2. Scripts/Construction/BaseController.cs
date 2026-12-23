@@ -65,6 +65,8 @@ public class BaseController : MonoBehaviour
 
     public Transform hitPoint;
 
+    private bool isDestroyed = false;
+
     private float raceTraitTimer = 0f;
     private const float DEMONIC_REGEN_INTERVAL = 5.0f;
     private const float DEMONIC_REGEN_AMOUNT = 5.0f;
@@ -243,6 +245,17 @@ public class BaseController : MonoBehaviour
         {
             HandleRaceTraits();
         }
+
+        if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
+        {
+            ReleaseAllGarrisoned();
+        }
+    }
+
+    bool IsTeamInSiege()
+    {
+        if (CompareTag("Enemy")) return EnemyBot.enemyState == TacticalState.Siege;
+        return TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege;
     }
 
     void HandleRaceTraits()
@@ -283,6 +296,7 @@ public class BaseController : MonoBehaviour
             {
                 unit.gameObject.SetActive(true);
                 unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
+                unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
             }
         }
         garrisonedUnits.Clear();
@@ -338,6 +352,8 @@ public class BaseController : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
+        if (isDestroyed) return;
+
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();
@@ -350,6 +366,8 @@ public class BaseController : MonoBehaviour
 
     void DestroyBase()
     {
+        isDestroyed = true;
+
         for (int i = assignedWorkers.Count - 1; i >= 0; i--)
         {
             if (assignedWorkers[i] != null)
@@ -363,6 +381,13 @@ public class BaseController : MonoBehaviour
         ReleaseAllGarrisoned(); 
 
         Debug.Log($"{gameObject.name} 파괴됨!");
+
+        // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
+        if (!isOutpost && GameManager.I != null)
+        {
+            GameManager.I.OnGameEnd(CompareTag("Enemy"));
+        }
+
         Destroy(gameObject);
     }
 

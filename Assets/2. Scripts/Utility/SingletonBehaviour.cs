@@ -1,5 +1,12 @@
 using UnityEngine;
 
+// 씬을 다시 불러오는 동안에는 파괴 중인 오브젝트(OnDisable 등)가 싱글톤을 새로 만들지 못하게 막는다.
+// 그러지 않으면 빈 매니저가 새 씬에 남아 진짜 매니저를 밀어낸다.
+public static class SingletonReload
+{
+    public static bool IsReloading = false;
+}
+
 public abstract class SingletonBehaviour<T> : MonoBehaviour where T : MonoBehaviour
 {
     private static T _instance;
@@ -27,6 +34,8 @@ public abstract class SingletonBehaviour<T> : MonoBehaviour where T : MonoBehavi
 
                 if (_instance != null)
                     return _instance;
+
+                if (SingletonReload.IsReloading) return null;
 
                 GameObject singletonObject = new GameObject(typeof(T).Name);
                 _instance = singletonObject.AddComponent<T>();

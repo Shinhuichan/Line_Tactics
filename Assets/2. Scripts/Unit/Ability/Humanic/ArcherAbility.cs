@@ -48,6 +48,12 @@ public class ArcherAbility : UnitAbility
         }
     }
 
+    // 비활성화되면 코루틴이 끊기므로 시전 상태를 풀어 준다.
+    void OnDisable()
+    {
+        isCastingFire = false;
+    }
+
     IEnumerator CastFireArrow(GameObject target)
     {
         isCastingFire = true; 

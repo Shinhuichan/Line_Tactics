@@ -28,6 +28,10 @@ public class CavalryAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isCharging = false;
+        isRetreating = false;
+        hasAttacked = false;
+        chargeDurationTimer = 0f;
         originalSpeed = unit.moveSpeed; 
     }
 

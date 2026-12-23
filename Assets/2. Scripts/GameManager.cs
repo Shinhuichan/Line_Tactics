@@ -3,9 +3,12 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro; // 🌟 TMP 사용을 위해 추가
 
+// 씬이 다시 로드되면 다른 매니저보다 먼저 깨어나 재시작 상태를 정리한다.
+[DefaultExecutionOrder(-1000)]
 public class GameManager : SingletonBehaviour<GameManager>
 {
-    protected override bool IsDontDestroy() => true;
+    // 씬의 버튼과 타이머 텍스트가 이 오브젝트를 직접 참조하므로, 재시작 때 씬과 함께 새로 만들어져야 한다.
+    protected override bool IsDontDestroy() => false;
 
     [Header("Game State")]
     public UnitRace playerRace;
@@ -25,6 +28,7 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     protected override void Awake()
     {
+        SingletonReload.IsReloading = false;
         base.Awake();
         Time.timeScale = 0f; // 시작 전 정지
     }
@@ -40,6 +44,14 @@ public class GameManager : SingletonBehaviour<GameManager>
             
             UpdateTimerUI();
         }
+
+        if (isGameOver && Input.GetKeyDown(KeyCode.R)) RestartGame();
+    }
+
+    public void RestartGame()
+    {
+        SingletonReload.IsReloading = true;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     // ⏱️ [신규] UI 갱신 로직 (00:00 포맷)

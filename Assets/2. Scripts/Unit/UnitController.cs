@@ -223,6 +223,11 @@ public class UnitController : MonoBehaviour
     private Rigidbody2D rb;
     private CircleCollider2D col;
 
+    // 풀에서 재사용할 때 되돌릴 프리팹 원본 값
+    private Vector3 defaultScale = Vector3.one;
+    private Color defaultColor = Color.white;
+    private RigidbodyType2D defaultBodyType;
+
     [Header("레이어 설정 (Ghost Mode)")]
     // GhostMode 관련 변수는 이제 불필요하므로 제거해도 되지만, 
     // 기존 코드와의 호환성을 위해 남겨두되 로직은 비워둡니다.
@@ -265,6 +270,51 @@ public class UnitController : MonoBehaviour
         // isTrigger를 켜면 물리적인 밀어내기가 사라집니다.
         // 마우스 클릭 감지나 트리거 이벤트는 여전히 작동합니다.
         col.isTrigger = true; 
+
+        defaultScale = transform.localScale;
+        defaultBodyType = rb.bodyType;
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null) defaultColor = sr.color;
+    }
+
+    // ♻️ 풀에서 다시 꺼낸 유닛에 이전 생의 상태가 남지 않도록 초기화한다.
+    void ResetPooledState()
+    {
+        // 상태 이상
+        isBurning = false; burnTimer = 0f; burnTickTimer = 0f; currentBurnDps = 0f;
+        isPoisoned = false; poisonTickTimer = 0f;
+        isShocked = false; shockTimer = 0f; shockTickTimer = 0f;
+        isSlowed = false; slowTimer = 0f; currentSlowIntensity = 0f;
+        isStunned = false; stunTimer = 0f;
+        isUnhealable = false; unhealableTimer = 0f;
+        isForcedMoving = false;
+        isSleeping = false;
+        isPetrified = false;
+        isStealthed = false;
+
+        // 버프
+        trumpeterBuffVal = 0f; trumpeterBuffTimer = 0f; isSlaughterBuffActive = false;
+        tempAttackSpeedBuffVal = 0f; tempAttackSpeedBuffTimer = 0f;
+        bonusDefenseBuff = 0f;
+        currentShield = 0f;
+        UpdateShieldVisual(false);
+
+        // 명령
+        isManualMove = false;
+        isAttackMoving = false;
+        assignedSquad = null;
+        aiThinkTimer = 0f;
+        currentBestBuffPos = transform.position;
+
+        // 석화, 은신, 추락 연출이 바꿔 놓은 외형과 물리
+        transform.localScale = defaultScale;
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null) sr.color = defaultColor;
+        Animator anim = GetComponentInChildren<Animator>();
+        if (anim != null) anim.speed = 1f;
+        rb.bodyType = defaultBodyType;
+        rb.linearVelocity = Vector2.zero;
+        col.enabled = true;
     }
 
     // 👻 GhostMode 함수: 이제 물리 충돌을 Trigger로 해결했으므로 기능이 필요 없습니다.
@@ -289,6 +339,10 @@ public class UnitController : MonoBehaviour
     {
         activeUnits.Remove(this);
 
+        // 비활성화되면 이동 코루틴이 끊기고, 기수병도 이 유닛의 방어 버프를 회수하지 못한다.
+        isForcedMoving = false;
+        bonusDefenseBuff = 0f;
+
         // ✅ [수정] 핸들러 함수 해제
         if (UpgradeManager.I != null)
             UpgradeManager.I.OnUpgradeCompleted -= OnUpgradeCompletedHandler;
@@ -306,6 +360,8 @@ public class UnitController : MonoBehaviour
 
     public void Initialize(UnitData data, string myTag)
     {
+        ResetPooledState();
+
         // 🌟 [신규] 데이터 캐싱
         this._linkedData = data;
         this.unitType = data.type;
@@ -382,6 +438,12 @@ public class UnitController : MonoBehaviour
         isAttackMoving = true;
         attackMoveTarget = target;
         isManualMove = false; // 봇 제어이므로 수동 조작 해제
+    }
+
+    // 🏳️ 후퇴할 때 진행 중이던 공격 이동을 취소한다.
+    public void CancelAttackMove()
+    {
+        isAttackMoving = false;
     }
 
     // 🌟 [핵심 수정] 스탯 재계산 로직
@@ -556,6 +618,13 @@ public class UnitController : MonoBehaviour
                 else MoveToAlly(); 
             }
             return;
+        }
+
+        // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
+        if (isAttackMoving && CompareTag("Player") && TacticalCommandManager.I != null
+            && TacticalCommandManager.I.currentState != TacticalState.Attack)
+        {
+            CancelAttackMove();
         }
 
         // B. 전투 로직
@@ -922,6 +991,8 @@ public class UnitController : MonoBehaviour
 
         // 6. 사망 처리 (부서짐)
         // FinishDeath를 호출하여 깔끔하게 제거
+        // Die()를 거치지 않으므로 일꾼은 기지 명부에서 직접 빼 준다.
+        if (myAbility is WorkerAbility) myAbility.OnDie();
         FinishDeath(); 
     }
 
@@ -2192,6 +2263,9 @@ public class UnitController : MonoBehaviour
     // 🌟 [수정] 최종 사망 처리
     public void FinishDeath()
     {
+        // 자폭이나 석화는 Die()를 거치지 않는다. 사망 표시가 없으면 같은 유닛이 풀에 두 번 반납될 수 있다.
+        isDead = true;
+
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(transform.position, "Dead", Color.gray, 20);
 

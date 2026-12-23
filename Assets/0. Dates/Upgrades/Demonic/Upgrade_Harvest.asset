@@ -27,6 +27,6 @@ MonoBehaviour:
   effectType: 1
   statType: 0
   value: 0
-  specialAbilityKey: Harvest
+  specialAbilityKey: HARVEST
   isCommonUpgrade: 0
   raceRequirement: 1

@@ -29,6 +29,7 @@ public class EnemyBot : MonoBehaviour
     public BotStrategyData forceSpecificStrategy;
 
     private Queue<BuildStep> executionQueue = new Queue<BuildStep>();
+    private bool isInitialized = false;
     private bool isOpeningFinished = false;
     private bool hasLoadedOpening = false; 
     
@@ -41,6 +42,7 @@ public class EnemyBot : MonoBehaviour
 
     [HideInInspector] public int currentWaveIndex = 0;
     [HideInInspector] public float gameTime = 0f;
+    private float lastWaveTime = 0f;
 
     private static EnemyBot _instance;
 
@@ -73,8 +75,10 @@ public class EnemyBot : MonoBehaviour
     }
 
     // (이하 Start, InitializeStrategy, Update 등 기존 로직 동일 유지)
-    void Start()
+    // 종족은 선택 화면에서 정해지므로, 게임이 시작된 뒤 첫 Update에서 초기화한다.
+    void InitializeBot()
     {
+        isInitialized = true;
         InitializeStrategy();
 
         production.Initialize(this);
@@ -135,6 +139,7 @@ public class EnemyBot : MonoBehaviour
     void Update()
     {
         if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (!isInitialized) InitializeBot();
         
         gameTime += Time.deltaTime;
 
@@ -241,19 +246,36 @@ public class EnemyBot : MonoBehaviour
 
     void CheckAttackWaves()
     {
-        if (activeStrategy == null) return;
-        if (currentWaveIndex >= activeStrategy.attackWaves.Count) return;
+        if (activeStrategy == null || activeStrategy.attackWaves.Count == 0) return;
 
-        AttackWave nextWave = activeStrategy.attackWaves[currentWaveIndex];
+        AttackWave nextWave = GetNextWave();
+        bool isRepeating = currentWaveIndex >= activeStrategy.attackWaves.Count;
 
-        if (gameTime >= nextWave.timing)
+        if (isRepeating)
+        {
+            // 준비된 웨이브를 모두 쓴 뒤에는 마지막 웨이브를 일정 간격으로 반복한다.
+            if (activeStrategy.repeatWaveInterval <= 0f) return;
+            if (tactics.currentState == TacticalState.Attack) return;
+        }
+
+        float earliestTime = isRepeating ? lastWaveTime + activeStrategy.repeatWaveInterval : nextWave.timing;
+
+        if (gameTime >= earliestTime)
         {
             if (tactics.TryTriggerWave(nextWave))
             {
-                currentWaveIndex++;
+                if (!isRepeating) currentWaveIndex++;
+                lastWaveTime = gameTime;
                 InitializeRuntimeBuildList(); 
             }
         }
+    }
+
+    // 다음에 보낼 웨이브. 목록이 끝났으면 마지막 웨이브를 돌려준다.
+    AttackWave GetNextWave()
+    {
+        int index = Mathf.Min(currentWaveIndex, activeStrategy.attackWaves.Count - 1);
+        return activeStrategy.attackWaves[index];
     }
 
     void FillProductionQueue()
@@ -306,7 +328,9 @@ public class EnemyBot : MonoBehaviour
                     }
                     else
                     {
-                        tactics.TryTriggerWave(new AttackWave()); 
+                        // 매 프레임 다시 발동하면 기준 전력이 계속 초기화되므로, 공격 중이 아닐 때만 보낸다.
+                        if (tactics.currentState != TacticalState.Attack)
+                            tactics.TryTriggerWave(new AttackWave());
                     }
                     return; 
                 }
@@ -351,8 +375,8 @@ public class EnemyBot : MonoBehaviour
     {
         if (pickedStep.stepType == BuildStepType.Expansion) return; 
 
-        if (currentWaveIndex >= activeStrategy.attackWaves.Count) return;
-        AttackWave nextWave = activeStrategy.attackWaves[currentWaveIndex];
+        if (activeStrategy.attackWaves.Count == 0) return;
+        AttackWave nextWave = GetNextWave();
         
         HashSet<UnitType> missingTypes = new HashSet<UnitType>();
         foreach(var req in nextWave.requiredUnits)

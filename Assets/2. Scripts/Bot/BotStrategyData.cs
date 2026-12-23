@@ -93,6 +93,9 @@ public class BotStrategyData : ScriptableObject
     [Header("⚔️ 공격 웨이브 설정")]
     public List<AttackWave> attackWaves = new List<AttackWave>();
 
+    [Tooltip("모든 웨이브를 보낸 뒤 마지막 웨이브를 반복하는 최소 간격(초)입니다. (0 = 반복 안 함)")]
+    public float repeatWaveInterval = 120f;
+
     // ---------------------------------------------------------
     // ⚙️ 경제 설정
     // ---------------------------------------------------------

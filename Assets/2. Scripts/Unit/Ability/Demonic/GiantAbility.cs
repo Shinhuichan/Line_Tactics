@@ -87,6 +87,12 @@ public class GiantAbility : UnitAbility
         return true; 
     }
 
+    // 비활성화되면 코루틴이 끊기므로 공격 중 상태를 풀어 준다.
+    void OnDisable()
+    {
+        isAttacking = false;
+    }
+
     IEnumerator SmashAttackRoutine()
     {
         isAttacking = true;

@@ -61,6 +61,10 @@ public class WorkerAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        currentState = WorkerState.Idle;
+        currentLoad = 0;
+        pendingResourceType = null;
+        targetConstructionSite = null;
         currentMaxCapacity = 10; 
 
         // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)

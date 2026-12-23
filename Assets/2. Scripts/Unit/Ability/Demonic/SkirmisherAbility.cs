@@ -16,6 +16,7 @@ public class SkirmisherAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isFleeing = false;
     }
 
     public override void OnUpdate()

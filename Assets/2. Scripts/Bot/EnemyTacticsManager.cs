@@ -226,6 +226,12 @@ public class EnemyTacticsManager : MonoBehaviour
                  
                  if (EnemyCommandManager.I != null)
                     EnemyCommandManager.I.SetState(TacticalState.Defend);
+
+                 // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
+                 foreach (var unit in UnitController.activeUnits)
+                 {
+                     if (unit != null && unit.CompareTag(brain.myTeamTag)) unit.CancelAttackMove();
+                 }
             }
             return;
         }
