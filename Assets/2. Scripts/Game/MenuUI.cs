@@ -35,6 +35,16 @@ public class MenuUI : MonoBehaviour
     }
 
     public static void ToggleCodex() { if (instance != null) instance.Toggle(Page.Codex); }
+    // 에디터에서는 Application.Quit이 아무 일도 하지 않으므로 플레이 모드를 끈다.
+    private static void Quit()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
+
     public static void ToggleSettings() { if (instance != null) instance.Toggle(Page.Settings); }
     public static void CloseMenu() { if (instance != null) instance.Close(); }
 
@@ -327,7 +337,7 @@ public class MenuUI : MonoBehaviour
         Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); Apply(); Draw(); });
         if (GameManager.I != null && GameManager.I.isGameStarted)
             Ltk.Button(right, 236f, 600f, 204f, 58f, "처음부터 다시", Ltk.Orange, Ltk.Cream, () => { Arena.Running = false; Close(); GameManager.I.RestartGame(); });
-        Ltk.Button(right, 448f, 600f, 204f, 58f, "게임 종료", Ltk.Red, Ltk.Cream, () => { Save(); Application.Quit(); });
+        Ltk.Button(right, 448f, 600f, 204f, 58f, "게임 종료", Ltk.Red, Ltk.Cream, () => { Save(); Quit(); });
     }
 
     private static void Section(Transform parent, float y, string title, Color color)
