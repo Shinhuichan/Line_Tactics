@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: c7b24c962bd62c24bb6246f6b888c498
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8406447148754612889
+    second: Medusa_idle_0
+  - first:
+      213: 5776539265617427597
+    second: Medusa_idle_1
+  - first:
+      213: 7828600304539526143
+    second: Medusa_idle_2
+  - first:
+      213: 8604546184361958055
+    second: Medusa_idle_3
+  - first:
+      213: 5648560729270772815
+    second: Medusa_idle_4
+  - first:
+      213: 8765948811082239405
+    second: Medusa_idle_5
+  - first:
+      213: 6845762391655345015
+    second: Medusa_idle_6
+  - first:
+      213: -3127843362753733367
+    second: Medusa_idle_7
+  - first:
+      213: -1086200050505736890
+    second: Medusa_idle_8
+  - first:
+      213: 2092713682001854183
+    second: Medusa_idle_9
+  - first:
+      213: 5380998233786370635
+    second: Medusa_idle_10
+  - first:
+      213: -7909393730159268638
+    second: Medusa_idle_11
+  - first:
+      213: 1172312222582160428
+    second: Medusa_idle_12
+  - first:
+      213: -8505834857511606431
+    second: Medusa_idle_13
+  - first:
+      213: 8579762265878536570
+    second: Medusa_idle_14
+  - first:
+      213: -3277757547590777037
+    second: Medusa_idle_15
+  - first:
+      213: -869443260153445150
+    second: Medusa_idle_16
+  - first:
+      213: -7434612285780846869
+    second: Medusa_idle_17
+  - first:
+      213: 5553257835772138635
+    second: Medusa_idle_18
+  - first:
+      213: 3983347650967987612
+    second: Medusa_idle_19
+  - first:
+      213: 2238715521726123796
+    second: Medusa_idle_20
+  - first:
+      213: 6960876699743744618
+    second: Medusa_idle_21
+  - first:
+      213: -4473425984519990362
+    second: Medusa_idle_22
+  - first:
+      213: 165077915627615099
+    second: Medusa_idle_23
+  - first:
+      213: 579440743762101754
+    second: Medusa_idle_24
+  - first:
+      213: 722204232607629953
+    second: Medusa_idle_25
+  - first:
+      213: -4280065007538031015
+    second: Medusa_idle_26
+  - first:
+      213: 1485324659865069083
+    second: Medusa_idle_27
+  - first:
+      213: -7710740368745477301
+    second: Medusa_idle_28
+  - first:
+      213: -5585923568973805938
+    second: Medusa_idle_29
+  - first:
+      213: -2940624057428821177
+    second: Medusa_idle_30
+  - first:
+      213: -6080289542391540505
+    second: Medusa_idle_31
+  - first:
+      213: 6556673983073567370
+    second: Medusa_idle_32
+  - first:
+      213: 462309451253511545
+    second: Medusa_idle_33
+  - first:
+      213: 3242716214811205467
+    second: Medusa_idle_34
+  - first:
+      213: -3209716719219725120
+    second: Medusa_idle_35
+  - first:
+      213: -3328253315828223181
+    second: Medusa_idle_36
+  - first:
+      213: 248171191824160143
+    second: Medusa_idle_37
+  - first:
+      213: 4145864820894043042
+    second: Medusa_idle_38
+  - first:
+      213: 974526361313040309
+    second: Medusa_idle_39
+  - first:
+      213: 5724778437181728089
+    second: Medusa_idle_40
+  - first:
+      213: -7999106076476473730
+    second: Medusa_idle_41
+  - first:
+      213: -5599495951597127499
+    second: Medusa_idle_42
+  - first:
+      213: -8046231297465497614
+    second: Medusa_idle_43
+  - first:
+      213: 5455176199158347968
+    second: Medusa_idle_44
+  - first:
+      213: -7128727497461168640
+    second: Medusa_idle_45
+  - first:
+      213: -4604859131600227713
+    second: Medusa_idle_46
+  - first:
+      213: 2145350551068575928
+    second: Medusa_idle_47
+  - first:
+      213: 4722817271343590228
+    second: Medusa_idle_48
+  - first:
+      213: -8750897984942899774
+    second: Medusa_idle_49
+  - first:
+      213: -819139766587384608
+    second: Medusa_idle_50
+  - first:
+      213: 1358783872137174914
+    second: Medusa_idle_51
+  - first:
+      213: -6367393218496185549
+    second: Medusa_idle_52
+  - first:
+      213: -960465097985366874
+    second: Medusa_idle_53
+  - first:
+      213: 2174338728904288214
+    second: Medusa_idle_54
+  - first:
+      213: -1839228301478225821
+    second: Medusa_idle_55
+  - first:
+      213: -1217029469764413660
+    second: Medusa_idle_56
+  - first:
+      213: -6636895938835750708
+    second: Medusa_idle_57
+  - first:
+      213: 3910610587892584258
+    second: Medusa_idle_58
+  - first:
+      213: -8647266811440809119
+    second: Medusa_idle_59
+  - first:
+      213: -759742656433199192
+    second: Medusa_idle_60
+  - first:
+      213: -6371277345517254130
+    second: Medusa_idle_61
+  - first:
+      213: 3914732499903787285
+    second: Medusa_idle_62
+  - first:
+      213: -5744402702245993589
+    second: Medusa_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medusa_idle_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 2047
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dc2638bdc465b80800000000000000
+      internalID: -8406447148754612889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_1
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2047
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cf83e4bd36a2050800000000000000
+      internalID: 5776539265617427597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_2
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 2047
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3e790df76c4ac60800000000000000
+      internalID: 7828600304539526143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_3
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 2047
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa56547a2d796770800000000000000
+      internalID: 8604546184361958055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 2047
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44e7605e08b36e40800000000000000
+      internalID: 5648560729270772815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 2046
+        width: 68
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad80dbeff7e6a970800000000000000
+      internalID: 8765948811082239405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 2046
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b6853ff98010f50800000000000000
+      internalID: 6845762391655345015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_7
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 2046
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d100a980ba794d0800000000000000
+      internalID: -3127843362753733367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_8
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1767
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d189a1fca0de0f0800000000000000
+      internalID: -1086200050505736890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_9
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1767
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eef1509100da0d10800000000000000
+      internalID: 2092713682001854183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_10
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1767
+        width: 70
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a47d542652daa40800000000000000
+      internalID: 5380998233786370635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_11
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 1767
+        width: 68
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eca725ee403c3290800000000000000
+      internalID: -7909393730159268638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1767
+        width: 67
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cbbd851c3e44010800000000000000
+      internalID: 1172312222582160428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1766
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167a2ef434435f980800000000000000
+      internalID: -8505834857511606431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 1766
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71adf2c250711770800000000000000
+      internalID: 8579762265878536570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_15
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 1766
+        width: 72
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3370ff370e01382d0800000000000000
+      internalID: -3277757547590777037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_16
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1487
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4423e16fd1fe3f0800000000000000
+      internalID: -869443260153445150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_17
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1487
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6174f2483f2d890800000000000000
+      internalID: -7434612285780846869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_18
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1487
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b845a574492211d40800000000000000
+      internalID: 5553257835772138635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_19
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1487
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9565d87591b74730800000000000000
+      internalID: 3983347650967987612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1487
+        width: 74
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f83a1e7e3811f10800000000000000
+      internalID: 2238715521726123796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1486
+        width: 75
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f4856a700a9060800000000000000
+      internalID: 6960876699743744618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1486
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a31fafa4c23be1c0800000000000000
+      internalID: -4473425984519990362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_23
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 1486
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73fe395d797a4200800000000000000
+      internalID: 165077915627615099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_24
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1206
+        width: 68
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5045459469a0800800000000000000
+      internalID: 579440743762101754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_25
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1207
+        width: 69
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1828cd35ce8c50a00800000000000000
+      internalID: 722204232607629953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_26
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1207
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956bd1a6d872a94c0800000000000000
+      internalID: -4280065007538031015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_27
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1207
+        width: 73
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16a26798eeec9410800000000000000
+      internalID: 1485324659865069083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1206
+        width: 71
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b49a5ec72fdf490800000000000000
+      internalID: -7710740368745477301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1206
+        width: 69
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8685d80c10da72b0800000000000000
+      internalID: -5585923568973805938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1206
+        width: 68
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bbcf6fffdc037d0800000000000000
+      internalID: -2940624057428821177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_31
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 1206
+        width: 67
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4da3e30e87e9ba0800000000000000
+      internalID: -6080289542391540505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_32
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 926
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a824525bf3cfdfa50800000000000000
+      internalID: 6556673983073567370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 927
+        width: 71
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975754a1ff37a6600800000000000000
+      internalID: 462309451253511545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_34
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 927
+        width: 71
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f983b7731700d20800000000000000
+      internalID: 3242716214811205467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_35
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 927
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cca64156abc473d0800000000000000
+      internalID: -3209716719219725120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 926
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333fa8b3e3bafc1d0800000000000000
+      internalID: -3328253315828223181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 926
+        width: 68
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f851a24526ea17300800000000000000
+      internalID: 248171191824160143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 926
+        width: 69
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab8d20c612198930800000000000000
+      internalID: 4145864820894043042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_39
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 926
+        width: 69
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b75156ff86368d00800000000000000
+      internalID: 974526361313040309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_40
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 647
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955680e48af727f40800000000000000
+      internalID: 5724778437181728089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_41
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 647
+        width: 71
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e73fe87677df090800000000000000
+      internalID: -7999106076476473730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_42
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 647
+        width: 70
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8b0d379189a42b0800000000000000
+      internalID: -5599495951597127499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_43
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 647
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f740f5044b065090800000000000000
+      internalID: -8046231297465497614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 647
+        width: 67
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8bff1b9dda4bb40800000000000000
+      internalID: 5455176199158347968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 646
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00684455c1ca11d90800000000000000
+      internalID: -7128727497461168640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 646
+        width: 70
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72314474014810c0800000000000000
+      internalID: -4604859131600227713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_47
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 646
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8812ba5f0d5cd10800000000000000
+      internalID: 2145350551068575928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_48
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 367
+        width: 74
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ba3852941da8140800000000000000
+      internalID: 4722817271343590228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_49
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 367
+        width: 72
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdfbcd95a09e8680800000000000000
+      internalID: -8750897984942899774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_50
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 367
+        width: 72
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec9927e8b4d1a4f0800000000000000
+      internalID: -819139766587384608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_51
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 367
+        width: 73
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f14498bbe5bd210800000000000000
+      internalID: 1358783872137174914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 367
+        width: 74
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bbd4a8a9972a7a0800000000000000
+      internalID: -6367393218496185549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 366
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4eb67051ebba2f0800000000000000
+      internalID: -960465097985366874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 366
+        width: 74
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7e6b5cd8dcc2e10800000000000000
+      internalID: 2174338728904288214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_55
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 366
+        width: 74
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3689b8dba9fb976e0800000000000000
+      internalID: -1839228301478225821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_56
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 87
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4279285352e3c1fe0800000000000000
+      internalID: -1217029469764413660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_57
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 87
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc06672be4205e3a0800000000000000
+      internalID: -6636895938835750708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_58
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 87
+        width: 70
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f08324c97454630800000000000000
+      internalID: 3910610587892584258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_59
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 87
+        width: 73
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bbb0276acbef780800000000000000
+      internalID: -8647266811440809119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 87
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7669a441ad475f0800000000000000
+      internalID: -759742656433199192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 86
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a43feb20da497a0800000000000000
+      internalID: -6371277345517254130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 86
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511317fa77ce35630800000000000000
+      internalID: 3914732499903787285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_idle_63
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 86
+        width: 67
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8365dd6d28c740b0800000000000000
+      internalID: -5744402702245993589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Medusa_idle_0: -8406447148754612889
+      Medusa_idle_1: 5776539265617427597
+      Medusa_idle_10: 5380998233786370635
+      Medusa_idle_11: -7909393730159268638
+      Medusa_idle_12: 1172312222582160428
+      Medusa_idle_13: -8505834857511606431
+      Medusa_idle_14: 8579762265878536570
+      Medusa_idle_15: -3277757547590777037
+      Medusa_idle_16: -869443260153445150
+      Medusa_idle_17: -7434612285780846869
+      Medusa_idle_18: 5553257835772138635
+      Medusa_idle_19: 3983347650967987612
+      Medusa_idle_2: 7828600304539526143
+      Medusa_idle_20: 2238715521726123796
+      Medusa_idle_21: 6960876699743744618
+      Medusa_idle_22: -4473425984519990362
+      Medusa_idle_23: 165077915627615099
+      Medusa_idle_24: 579440743762101754
+      Medusa_idle_25: 722204232607629953
+      Medusa_idle_26: -4280065007538031015
+      Medusa_idle_27: 1485324659865069083
+      Medusa_idle_28: -7710740368745477301
+      Medusa_idle_29: -5585923568973805938
+      Medusa_idle_3: 8604546184361958055
+      Medusa_idle_30: -2940624057428821177
+      Medusa_idle_31: -6080289542391540505
+      Medusa_idle_32: 6556673983073567370
+      Medusa_idle_33: 462309451253511545
+      Medusa_idle_34: 3242716214811205467
+      Medusa_idle_35: -3209716719219725120
+      Medusa_idle_36: -3328253315828223181
+      Medusa_idle_37: 248171191824160143
+      Medusa_idle_38: 4145864820894043042
+      Medusa_idle_39: 974526361313040309
+      Medusa_idle_4: 5648560729270772815
+      Medusa_idle_40: 5724778437181728089
+      Medusa_idle_41: -7999106076476473730
+      Medusa_idle_42: -5599495951597127499
+      Medusa_idle_43: -8046231297465497614
+      Medusa_idle_44: 5455176199158347968
+      Medusa_idle_45: -7128727497461168640
+      Medusa_idle_46: -4604859131600227713
+      Medusa_idle_47: 2145350551068575928
+      Medusa_idle_48: 4722817271343590228
+      Medusa_idle_49: -8750897984942899774
+      Medusa_idle_5: 8765948811082239405
+      Medusa_idle_50: -819139766587384608
+      Medusa_idle_51: 1358783872137174914
+      Medusa_idle_52: -6367393218496185549
+      Medusa_idle_53: -960465097985366874
+      Medusa_idle_54: 2174338728904288214
+      Medusa_idle_55: -1839228301478225821
+      Medusa_idle_56: -1217029469764413660
+      Medusa_idle_57: -6636895938835750708
+      Medusa_idle_58: 3910610587892584258
+      Medusa_idle_59: -8647266811440809119
+      Medusa_idle_6: 6845762391655345015
+      Medusa_idle_60: -759742656433199192
+      Medusa_idle_61: -6371277345517254130
+      Medusa_idle_62: 3914732499903787285
+      Medusa_idle_63: -5744402702245993589
+      Medusa_idle_7: -3127843362753733367
+      Medusa_idle_8: -1086200050505736890
+      Medusa_idle_9: 2092713682001854183
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

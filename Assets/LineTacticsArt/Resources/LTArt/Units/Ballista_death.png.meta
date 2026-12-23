@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 78972df74550a98439ece86196bc5886
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2855252112585013519
+    second: Ballista_death_0
+  - first:
+      213: -3868858464116368733
+    second: Ballista_death_1
+  - first:
+      213: -2075619899675134611
+    second: Ballista_death_2
+  - first:
+      213: -4004867067710357060
+    second: Ballista_death_3
+  - first:
+      213: -943205201714735130
+    second: Ballista_death_4
+  - first:
+      213: 3123785835372496145
+    second: Ballista_death_5
+  - first:
+      213: -997297326999866704
+    second: Ballista_death_6
+  - first:
+      213: -5783505694377030589
+    second: Ballista_death_7
+  - first:
+      213: -9058637167297092395
+    second: Ballista_death_8
+  - first:
+      213: 4386730769810427173
+    second: Ballista_death_9
+  - first:
+      213: 4372002183195745844
+    second: Ballista_death_10
+  - first:
+      213: -6844290904840597941
+    second: Ballista_death_11
+  - first:
+      213: -6992966177099816858
+    second: Ballista_death_12
+  - first:
+      213: 2349805300932388374
+    second: Ballista_death_13
+  - first:
+      213: 5315376577259848403
+    second: Ballista_death_14
+  - first:
+      213: -3470404968625950721
+    second: Ballista_death_15
+  - first:
+      213: -1585904258962323734
+    second: Ballista_death_16
+  - first:
+      213: -6372141728133119362
+    second: Ballista_death_17
+  - first:
+      213: -2596216817736544624
+    second: Ballista_death_18
+  - first:
+      213: 6138808474096445162
+    second: Ballista_death_19
+  - first:
+      213: 8083352071811322591
+    second: Ballista_death_20
+  - first:
+      213: -8839927934567613260
+    second: Ballista_death_21
+  - first:
+      213: -37765101854856277
+    second: Ballista_death_22
+  - first:
+      213: 5898367496440686055
+    second: Ballista_death_23
+  - first:
+      213: 2870274361689517262
+    second: Ballista_death_24
+  - first:
+      213: -3039092022107986670
+    second: Ballista_death_25
+  - first:
+      213: 1118280674057543250
+    second: Ballista_death_26
+  - first:
+      213: -4693763510259706035
+    second: Ballista_death_27
+  - first:
+      213: 3927857909598526042
+    second: Ballista_death_28
+  - first:
+      213: 6212695062846140274
+    second: Ballista_death_29
+  - first:
+      213: -303654764246259711
+    second: Ballista_death_30
+  - first:
+      213: -3105484212517383593
+    second: Ballista_death_31
+  - first:
+      213: -8301214480930305631
+    second: Ballista_death_32
+  - first:
+      213: -4894052075156100789
+    second: Ballista_death_33
+  - first:
+      213: 1117473628571276294
+    second: Ballista_death_34
+  - first:
+      213: 2327059235211052615
+    second: Ballista_death_35
+  - first:
+      213: -8167707055145730021
+    second: Ballista_death_36
+  - first:
+      213: -6743583764913310450
+    second: Ballista_death_37
+  - first:
+      213: 3617632568538766750
+    second: Ballista_death_38
+  - first:
+      213: -7398169873047306593
+    second: Ballista_death_39
+  - first:
+      213: 9179228123929659083
+    second: Ballista_death_40
+  - first:
+      213: 2890180625838757793
+    second: Ballista_death_41
+  - first:
+      213: -6150683527807868300
+    second: Ballista_death_42
+  - first:
+      213: 6645019267483841287
+    second: Ballista_death_43
+  - first:
+      213: -5833768455896872013
+    second: Ballista_death_44
+  - first:
+      213: -6620479006947401813
+    second: Ballista_death_45
+  - first:
+      213: 2350944134350847331
+    second: Ballista_death_46
+  - first:
+      213: 2458830806257120269
+    second: Ballista_death_47
+  - first:
+      213: 5318047702286140237
+    second: Ballista_death_48
+  - first:
+      213: 8877149947562262472
+    second: Ballista_death_49
+  - first:
+      213: -5881767981829893183
+    second: Ballista_death_50
+  - first:
+      213: 8794936133312365234
+    second: Ballista_death_51
+  - first:
+      213: 1805951658521877050
+    second: Ballista_death_52
+  - first:
+      213: -5533852774009903899
+    second: Ballista_death_53
+  - first:
+      213: 2233709366559523002
+    second: Ballista_death_54
+  - first:
+      213: -2910418507348211194
+    second: Ballista_death_55
+  - first:
+      213: 4247846651562713810
+    second: Ballista_death_56
+  - first:
+      213: 3553455254491501269
+    second: Ballista_death_57
+  - first:
+      213: 641162473741680641
+    second: Ballista_death_58
+  - first:
+      213: 5995840303422936269
+    second: Ballista_death_59
+  - first:
+      213: 753744932747142409
+    second: Ballista_death_60
+  - first:
+      213: 5518281803204007529
+    second: Ballista_death_61
+  - first:
+      213: 3820491294961254502
+    second: Ballista_death_62
+  - first:
+      213: 3798242664069504229
+    second: Ballista_death_63
+  - first:
+      213: 4622088351826850048
+    second: Ballista_death_64
+  - first:
+      213: -8142945719211632167
+    second: Ballista_death_65
+  - first:
+      213: -5311667642276937336
+    second: Ballista_death_66
+  - first:
+      213: 2179341263462510008
+    second: Ballista_death_67
+  - first:
+      213: -2704768250122405257
+    second: Ballista_death_68
+  - first:
+      213: -4951041138282427974
+    second: Ballista_death_69
+  - first:
+      213: 611092518000446400
+    second: Ballista_death_70
+  - first:
+      213: 5466529900951469677
+    second: Ballista_death_71
+  - first:
+      213: -2964917817357266191
+    second: Ballista_death_72
+  - first:
+      213: 8835970183698233058
+    second: Ballista_death_73
+  - first:
+      213: -6170162839658642525
+    second: Ballista_death_74
+  - first:
+      213: 8641761218272051757
+    second: Ballista_death_75
+  - first:
+      213: 5363771775591961683
+    second: Ballista_death_76
+  - first:
+      213: 2616268491290046787
+    second: Ballista_death_77
+  - first:
+      213: 6471628512231107395
+    second: Ballista_death_78
+  - first:
+      213: 8721393021582613034
+    second: Ballista_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballista_death_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6cf25d45b1068d0800000000000000
+      internalID: -2855252112585013519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_1
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 2627
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa941899bd0f4ac0800000000000000
+      internalID: -3868858464116368733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_2
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 2627
+        width: 82
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65b127c2bae133e0800000000000000
+      internalID: -2075619899675134611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_3
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 2627
+        width: 90
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1c670ee9adb68c0800000000000000
+      internalID: -4004867067710357060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_4
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 2622
+        width: 100
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e71e79cddf09e2f0800000000000000
+      internalID: -943205201714735130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_5
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 2615
+        width: 103
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11546cfaaaae95b20800000000000000
+      internalID: 3123785835372496145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_6
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 2614
+        width: 103
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2f9b07d53e822f0800000000000000
+      internalID: -997297326999866704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_7
+      rect:
+        serializedVersion: 2
+        x: 2630
+        y: 2614
+        width: 103
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c453a963cdcbfa0800000000000000
+      internalID: -5783505694377030589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_8
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 2614
+        width: 103
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d42b16bd71494280800000000000000
+      internalID: -9058637167297092395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_9
+      rect:
+        serializedVersion: 2
+        x: 3346
+        y: 2614
+        width: 103
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d83dba46cc0ec30800000000000000
+      internalID: 4386730769810427173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_10
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2270
+        width: 99
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e5d9e52d87cac30800000000000000
+      internalID: 4372002183195745844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_11
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2270
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e0a854fa13401a0800000000000000
+      internalID: -6844290904840597941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_12
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 2267
+        width: 95
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660e4afef4ef3fe90800000000000000
+      internalID: -6992966177099816858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_13
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 2261
+        width: 94
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616a76da87f2c9020800000000000000
+      internalID: 2349805300932388374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_14
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 2250
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2410fb5d204c940800000000000000
+      internalID: 5315376577259848403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_15
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 2242
+        width: 98
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffac4a6115a6dfc0800000000000000
+      internalID: -3470404968625950721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_16
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 2241
+        width: 98
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae685cc9a7cbdf9e0800000000000000
+      internalID: -1585904258962323734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_17
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 2241
+        width: 98
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e728e2cfbda9197a0800000000000000
+      internalID: -6372141728133119362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_18
+      rect:
+        serializedVersion: 2
+        x: 2983
+        y: 2241
+        width: 98
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e0be24f8268fbd0800000000000000
+      internalID: -2596216817736544624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_19
+      rect:
+        serializedVersion: 2
+        x: 3341
+        y: 2241
+        width: 98
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae62daa48cd613550800000000000000
+      internalID: 6138808474096445162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd25bb2c1e5dd2070800000000000000
+      internalID: 8083352071811322591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_21
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1914
+        width: 96
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc7b042164425580800000000000000
+      internalID: -8839927934567613260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_22
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1911
+        width: 107
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babe80707d4d97ff0800000000000000
+      internalID: -37765101854856277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_23
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1902
+        width: 118
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5ae04bcf53bd150800000000000000
+      internalID: 5898367496440686055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_24
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 1888
+        width: 128
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc2a68135345d720800000000000000
+      internalID: 2870274361689517262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_25
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 1880
+        width: 132
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215a78e58e9f2d5d0800000000000000
+      internalID: -3039092022107986670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_26
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 1880
+        width: 132
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e5260295ee48f00800000000000000
+      internalID: 1118280674057543250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_27
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 1880
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47974fb4f66cdeb0800000000000000
+      internalID: -4693763510259706035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_28
+      rect:
+        serializedVersion: 2
+        x: 2952
+        y: 1880
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a14d545fd828630800000000000000
+      internalID: 3927857909598526042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_29
+      rect:
+        serializedVersion: 2
+        x: 3310
+        y: 1880
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f64ce4e3de73650800000000000000
+      internalID: 6212695062846140274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_30
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1551
+        width: 99
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1082fbac99339cbf0800000000000000
+      internalID: -303654764246259711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_31
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1552
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7525151ff8a17e4d0800000000000000
+      internalID: -3105484212517383593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_32
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1553
+        width: 110
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a902db49692ccc80800000000000000
+      internalID: -8301214480930305631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_33
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1549
+        width: 119
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49ae044195d41cb0800000000000000
+      internalID: -4894052075156100789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_34
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1539
+        width: 128
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6049bd43850128f00800000000000000
+      internalID: 1117473628571276294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_35
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1533
+        width: 133
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7460c0e8b006b4020800000000000000
+      internalID: 2327059235211052615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_36
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1533
+        width: 134
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10469c25b976ae80800000000000000
+      internalID: -8167707055145730021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_37
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 1533
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05304b7b4af962a0800000000000000
+      internalID: -6743583764913310450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_38
+      rect:
+        serializedVersion: 2
+        x: 2961
+        y: 1533
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d13af67a9643230800000000000000
+      internalID: 3617632568538766750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_39
+      rect:
+        serializedVersion: 2
+        x: 3319
+        y: 1533
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eb40992bb645990800000000000000
+      internalID: -7398169873047306593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_40
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc64a17585b236f70800000000000000
+      internalID: 9179228123929659083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_41
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1190
+        width: 84
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7d5d367fbfb1820800000000000000
+      internalID: 2890180625838757793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_42
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1192
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4726a2f4be164aaa0800000000000000
+      internalID: -6150683527807868300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_43
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1191
+        width: 91
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703300421d9d73c50800000000000000
+      internalID: 6645019267483841287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_44
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 1183
+        width: 100
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb436c7f7a4a0fa0800000000000000
+      internalID: -5833768455896872013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_45
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1174
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf18f38b655f14a0800000000000000
+      internalID: -6620479006947401813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_46
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 1173
+        width: 103
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d35cefb3b30a020800000000000000
+      internalID: 2350944134350847331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_47
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 1173
+        width: 103
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d043eb147958f1220800000000000000
+      internalID: 2458830806257120269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_48
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 1173
+        width: 103
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43095185308dc940800000000000000
+      internalID: 5318047702286140237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_49
+      rect:
+        serializedVersion: 2
+        x: 3353
+        y: 1173
+        width: 103
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf735a18d8f13b70800000000000000
+      internalID: 8877149947562262472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_50
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 835
+        width: 99
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c353c7fe23cf5ea0800000000000000
+      internalID: -5881767981829893183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_51
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 836
+        width: 98
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2c450d0d3ed0a70800000000000000
+      internalID: 8794936133312365234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_52
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 837
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a59bf0777001910800000000000000
+      internalID: 1805951658521877050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_53
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 838
+        width: 94
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e464ddb83ec333b0800000000000000
+      internalID: -5533852774009903899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_54
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 832
+        width: 96
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab04e3d85dabffe10800000000000000
+      internalID: 2233709366559523002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_55
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 823
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a89c1a9cd1c97d0800000000000000
+      internalID: -2910418507348211194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_56
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 823
+        width: 98
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d26ab6060263fa30800000000000000
+      internalID: 4247846651562713810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_57
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 823
+        width: 98
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d216391ab8605130800000000000000
+      internalID: 3553455254491501269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_58
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 823
+        width: 98
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1000fa27fddd5e800800000000000000
+      internalID: 641162473741680641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_59
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 823
+        width: 98
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc49e771df0853350800000000000000
+      internalID: 5995840303422936269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_60
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905e4a7d507d57a00800000000000000
+      internalID: 753744932747142409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_61
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 482
+        width: 96
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9661a7a1010e49c40800000000000000
+      internalID: 5518281803204007529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_62
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 482
+        width: 107
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66043a7479c150530800000000000000
+      internalID: 3820491294961254502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_63
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 482
+        width: 119
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec989a349116b430800000000000000
+      internalID: 3798242664069504229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_64
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 482
+        width: 128
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0013c1bfdd4f42040800000000000000
+      internalID: 4622088351826850048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_65
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 482
+        width: 132
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d95a15f2027efe80800000000000000
+      internalID: -8142945719211632167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_66
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 482
+        width: 132
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8818529fb6a2946b0800000000000000
+      internalID: -5311667642276937336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_67
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 482
+        width: 132
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bda80d15539e3e10800000000000000
+      internalID: 2179341263462510008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_68
+      rect:
+        serializedVersion: 2
+        x: 3002
+        y: 482
+        width: 132
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77af2b36b9bb67ad0800000000000000
+      internalID: -2704768250122405257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_69
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 482
+        width: 132
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab98454015e5a4bb0800000000000000
+      internalID: -4951041138282427974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_70
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 122
+        width: 99
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbc05c48690b7800800000000000000
+      internalID: 611092518000446400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_71
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 122
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e73446bf30ddb40800000000000000
+      internalID: 5466529900951469677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_72
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 122
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2913434fe7ad6d0800000000000000
+      internalID: -2964917817357266191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_73
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 122
+        width: 119
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6b64d211caf9a70800000000000000
+      internalID: 8835970183698233058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_74
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 122
+        width: 128
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3c4d7969d2f5aa0800000000000000
+      internalID: -6170162839658642525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_75
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 122
+        width: 132
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d224ad0ca04bde770800000000000000
+      internalID: 8641761218272051757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_76
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 122
+        width: 133
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354dc6ce202ff6a40800000000000000
+      internalID: 5363771775591961683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_77
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 122
+        width: 133
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341f36cc45ade4420800000000000000
+      internalID: 2616268491290046787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_78
+      rect:
+        serializedVersion: 2
+        x: 2992
+        y: 122
+        width: 133
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b23ddf7d7dfc950800000000000000
+      internalID: 6471628512231107395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_death_79
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 122
+        width: 133
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a9006cebc980970800000000000000
+      internalID: 8721393021582613034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballista_death_0: -2855252112585013519
+      Ballista_death_1: -3868858464116368733
+      Ballista_death_10: 4372002183195745844
+      Ballista_death_11: -6844290904840597941
+      Ballista_death_12: -6992966177099816858
+      Ballista_death_13: 2349805300932388374
+      Ballista_death_14: 5315376577259848403
+      Ballista_death_15: -3470404968625950721
+      Ballista_death_16: -1585904258962323734
+      Ballista_death_17: -6372141728133119362
+      Ballista_death_18: -2596216817736544624
+      Ballista_death_19: 6138808474096445162
+      Ballista_death_2: -2075619899675134611
+      Ballista_death_20: 8083352071811322591
+      Ballista_death_21: -8839927934567613260
+      Ballista_death_22: -37765101854856277
+      Ballista_death_23: 5898367496440686055
+      Ballista_death_24: 2870274361689517262
+      Ballista_death_25: -3039092022107986670
+      Ballista_death_26: 1118280674057543250
+      Ballista_death_27: -4693763510259706035
+      Ballista_death_28: 3927857909598526042
+      Ballista_death_29: 6212695062846140274
+      Ballista_death_3: -4004867067710357060
+      Ballista_death_30: -303654764246259711
+      Ballista_death_31: -3105484212517383593
+      Ballista_death_32: -8301214480930305631
+      Ballista_death_33: -4894052075156100789
+      Ballista_death_34: 1117473628571276294
+      Ballista_death_35: 2327059235211052615
+      Ballista_death_36: -8167707055145730021
+      Ballista_death_37: -6743583764913310450
+      Ballista_death_38: 3617632568538766750
+      Ballista_death_39: -7398169873047306593
+      Ballista_death_4: -943205201714735130
+      Ballista_death_40: 9179228123929659083
+      Ballista_death_41: 2890180625838757793
+      Ballista_death_42: -6150683527807868300
+      Ballista_death_43: 6645019267483841287
+      Ballista_death_44: -5833768455896872013
+      Ballista_death_45: -6620479006947401813
+      Ballista_death_46: 2350944134350847331
+      Ballista_death_47: 2458830806257120269
+      Ballista_death_48: 5318047702286140237
+      Ballista_death_49: 8877149947562262472
+      Ballista_death_5: 3123785835372496145
+      Ballista_death_50: -5881767981829893183
+      Ballista_death_51: 8794936133312365234
+      Ballista_death_52: 1805951658521877050
+      Ballista_death_53: -5533852774009903899
+      Ballista_death_54: 2233709366559523002
+      Ballista_death_55: -2910418507348211194
+      Ballista_death_56: 4247846651562713810
+      Ballista_death_57: 3553455254491501269
+      Ballista_death_58: 641162473741680641
+      Ballista_death_59: 5995840303422936269
+      Ballista_death_6: -997297326999866704
+      Ballista_death_60: 753744932747142409
+      Ballista_death_61: 5518281803204007529
+      Ballista_death_62: 3820491294961254502
+      Ballista_death_63: 3798242664069504229
+      Ballista_death_64: 4622088351826850048
+      Ballista_death_65: -8142945719211632167
+      Ballista_death_66: -5311667642276937336
+      Ballista_death_67: 2179341263462510008
+      Ballista_death_68: -2704768250122405257
+      Ballista_death_69: -4951041138282427974
+      Ballista_death_7: -5783505694377030589
+      Ballista_death_70: 611092518000446400
+      Ballista_death_71: 5466529900951469677
+      Ballista_death_72: -2964917817357266191
+      Ballista_death_73: 8835970183698233058
+      Ballista_death_74: -6170162839658642525
+      Ballista_death_75: 8641761218272051757
+      Ballista_death_76: 5363771775591961683
+      Ballista_death_77: 2616268491290046787
+      Ballista_death_78: 6471628512231107395
+      Ballista_death_79: 8721393021582613034
+      Ballista_death_8: -9058637167297092395
+      Ballista_death_9: 4386730769810427173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

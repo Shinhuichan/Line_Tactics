@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 76602571a1e58964fabe6f3fb55dd23f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4759972699455594653
+    second: Mage_death_0
+  - first:
+      213: 8200375912236194553
+    second: Mage_death_1
+  - first:
+      213: -5524243471349978732
+    second: Mage_death_2
+  - first:
+      213: 862045185191587229
+    second: Mage_death_3
+  - first:
+      213: -6268084826612440086
+    second: Mage_death_4
+  - first:
+      213: -2727686478187817438
+    second: Mage_death_5
+  - first:
+      213: -221516751961574636
+    second: Mage_death_6
+  - first:
+      213: 4636581259527559555
+    second: Mage_death_7
+  - first:
+      213: 2793085809843054392
+    second: Mage_death_8
+  - first:
+      213: -5869793082467959804
+    second: Mage_death_9
+  - first:
+      213: 4681466209698772446
+    second: Mage_death_10
+  - first:
+      213: -6989013905290685089
+    second: Mage_death_11
+  - first:
+      213: 7685816469514520830
+    second: Mage_death_12
+  - first:
+      213: -243823925009600743
+    second: Mage_death_13
+  - first:
+      213: -9176950977602131895
+    second: Mage_death_14
+  - first:
+      213: -8736057675349107707
+    second: Mage_death_15
+  - first:
+      213: 3377163013020375892
+    second: Mage_death_16
+  - first:
+      213: -9155600580631183343
+    second: Mage_death_17
+  - first:
+      213: -2041729783169643520
+    second: Mage_death_18
+  - first:
+      213: -4030388310633518719
+    second: Mage_death_19
+  - first:
+      213: 6256265864216030926
+    second: Mage_death_20
+  - first:
+      213: 1410419504538400795
+    second: Mage_death_21
+  - first:
+      213: -9084085075231151241
+    second: Mage_death_22
+  - first:
+      213: 6862043846177915972
+    second: Mage_death_23
+  - first:
+      213: 238427738049268467
+    second: Mage_death_24
+  - first:
+      213: -4220542040078793502
+    second: Mage_death_25
+  - first:
+      213: -7637710931546929819
+    second: Mage_death_26
+  - first:
+      213: -9162425912964912137
+    second: Mage_death_27
+  - first:
+      213: 2838535704203163925
+    second: Mage_death_28
+  - first:
+      213: -7737806841171408329
+    second: Mage_death_29
+  - first:
+      213: -1403052548509041528
+    second: Mage_death_30
+  - first:
+      213: -4376375819454593405
+    second: Mage_death_31
+  - first:
+      213: 3407409926694136800
+    second: Mage_death_32
+  - first:
+      213: -477087172247426185
+    second: Mage_death_33
+  - first:
+      213: -3138801031441999191
+    second: Mage_death_34
+  - first:
+      213: -8967530919152642829
+    second: Mage_death_35
+  - first:
+      213: -133526609282521826
+    second: Mage_death_36
+  - first:
+      213: -7973084715698836000
+    second: Mage_death_37
+  - first:
+      213: -1345331490457968311
+    second: Mage_death_38
+  - first:
+      213: 6547899421787153762
+    second: Mage_death_39
+  - first:
+      213: -1686654491813156400
+    second: Mage_death_40
+  - first:
+      213: -4577510255800955663
+    second: Mage_death_41
+  - first:
+      213: -3883487459302031478
+    second: Mage_death_42
+  - first:
+      213: -2017054638645251381
+    second: Mage_death_43
+  - first:
+      213: 7002922649703767213
+    second: Mage_death_44
+  - first:
+      213: 3678417782534351966
+    second: Mage_death_45
+  - first:
+      213: -8749752213051017389
+    second: Mage_death_46
+  - first:
+      213: 9072160399063561985
+    second: Mage_death_47
+  - first:
+      213: -1620760006931595822
+    second: Mage_death_48
+  - first:
+      213: -1168259251696251983
+    second: Mage_death_49
+  - first:
+      213: 7635191776715503869
+    second: Mage_death_50
+  - first:
+      213: -5536196443777522387
+    second: Mage_death_51
+  - first:
+      213: -3001004827009813277
+    second: Mage_death_52
+  - first:
+      213: -1256192680508177240
+    second: Mage_death_53
+  - first:
+      213: -6604523948057539065
+    second: Mage_death_54
+  - first:
+      213: -321502949282045310
+    second: Mage_death_55
+  - first:
+      213: -8077061764284903613
+    second: Mage_death_56
+  - first:
+      213: -8847197266983558194
+    second: Mage_death_57
+  - first:
+      213: 1095996695901924202
+    second: Mage_death_58
+  - first:
+      213: -1364012611887590128
+    second: Mage_death_59
+  - first:
+      213: -5370027619125604631
+    second: Mage_death_60
+  - first:
+      213: -3779739188471347288
+    second: Mage_death_61
+  - first:
+      213: 6236538701008036121
+    second: Mage_death_62
+  - first:
+      213: -4362317674370871640
+    second: Mage_death_63
+  - first:
+      213: -2428283187478175367
+    second: Mage_death_64
+  - first:
+      213: 7066848689019580178
+    second: Mage_death_65
+  - first:
+      213: 1675804890712317984
+    second: Mage_death_66
+  - first:
+      213: 2155695769470723608
+    second: Mage_death_67
+  - first:
+      213: 4430716977170122359
+    second: Mage_death_68
+  - first:
+      213: 1816181707755493234
+    second: Mage_death_69
+  - first:
+      213: 4693908257984314368
+    second: Mage_death_70
+  - first:
+      213: 7708400582245442694
+    second: Mage_death_71
+  - first:
+      213: -5823765994091945270
+    second: Mage_death_72
+  - first:
+      213: -3092837843028838964
+    second: Mage_death_73
+  - first:
+      213: -7970687563582227399
+    second: Mage_death_74
+  - first:
+      213: 6725956356528460214
+    second: Mage_death_75
+  - first:
+      213: -8903210541751219485
+    second: Mage_death_76
+  - first:
+      213: -3165395476038478006
+    second: Mage_death_77
+  - first:
+      213: -8649109089400766309
+    second: Mage_death_78
+  - first:
+      213: -751977331663680673
+    second: Mage_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mage_death_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1893
+        width: 65
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f546c9c0e21fdb0800000000000000
+      internalID: -4759972699455594653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1893
+        width: 72
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa1289d1769dc170800000000000000
+      internalID: 8200375912236194553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_2
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1894
+        width: 88
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499e96dd4d1f553b0800000000000000
+      internalID: -5524243471349978732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_3
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1889
+        width: 112
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d2ea3578996fb00800000000000000
+      internalID: 862045185191587229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_4
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1881
+        width: 124
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3efb75f0a4309a0800000000000000
+      internalID: -6268084826612440086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_5
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1876
+        width: 122
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2269af8999f452ad0800000000000000
+      internalID: -2727686478187817438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_6
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 1877
+        width: 124
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413388f00b30decf0800000000000000
+      internalID: -221516751961574636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_7
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 1874
+        width: 125
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3899f520712785040800000000000000
+      internalID: 4636581259527559555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_8
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 1874
+        width: 122
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83721e2eeb803c620800000000000000
+      internalID: 2793085809843054392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_9
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 1874
+        width: 124
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cb37e7a4e4a8ea0800000000000000
+      internalID: -5869793082467959804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_10
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1633
+        width: 60
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5f619d6b8e7f040800000000000000
+      internalID: 4681466209698772446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_11
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1633
+        width: 58
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5512ece1e8020f90800000000000000
+      internalID: -6989013905290685089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_12
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1634
+        width: 72
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8824a9b5189aa60800000000000000
+      internalID: 7685816469514520830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_13
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1631
+        width: 101
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91faf0a9e63cd9cf0800000000000000
+      internalID: -243823925009600743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_14
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1623
+        width: 115
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948e9da15bbe4a080800000000000000
+      internalID: -9176950977602131895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_15
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1619
+        width: 114
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cdd7374d943c680800000000000000
+      internalID: -8736057675349107707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_16
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1620
+        width: 115
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bdaab0ed71ede20800000000000000
+      internalID: 3377163013020375892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_17
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1618
+        width: 118
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1104e16c7c5c0f080800000000000000
+      internalID: -9155600580631183343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_18
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 1618
+        width: 115
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c86da64915aa3e0800000000000000
+      internalID: -2041729783169643520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_19
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 1618
+        width: 116
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1896dc57f2f2118c0800000000000000
+      internalID: -4030388310633518719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_20
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1373
+        width: 60
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceaff808a8b2d650800000000000000
+      internalID: 6256265864216030926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_21
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1372
+        width: 66
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b183b401111d29310800000000000000
+      internalID: 1410419504538400795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_22
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1373
+        width: 88
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b6b6de0c8dee180800000000000000
+      internalID: -9084085075231151241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_23
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1373
+        width: 115
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444079c7580ea3f50800000000000000
+      internalID: 6862043846177915972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_24
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1357
+        width: 126
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fac607b3c01f4300800000000000000
+      internalID: 238427738049268467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_25
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1350
+        width: 126
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4408d306f9d65c0800000000000000
+      internalID: -4220542040078793502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_26
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 1352
+        width: 125
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5650704cf56610690800000000000000
+      internalID: -7637710931546929819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_27
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1345
+        width: 126
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb64e04d2688d080800000000000000
+      internalID: -9162425912964912137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_28
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 1348
+        width: 126
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519fa4b0f21846720800000000000000
+      internalID: 2838535704203163925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_29
+      rect:
+        serializedVersion: 2
+        x: 2387
+        y: 1346
+        width: 126
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a0463bca9cd9490800000000000000
+      internalID: -7737806841171408329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_30
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1113
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c79ec042b578ce0800000000000000
+      internalID: -1403052548509041528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_31
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1112
+        width: 78
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386ccc5116df343c0800000000000000
+      internalID: -4376375819454593405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_32
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1114
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb6ebc664d894f20800000000000000
+      internalID: 3407409926694136800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_33
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1111
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77beb4b9ebb0169f0800000000000000
+      internalID: -477087172247426185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_34
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1107
+        width: 121
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa154c871db074d0800000000000000
+      internalID: -3138801031441999191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_35
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1100
+        width: 118
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4139b142eec8380800000000000000
+      internalID: -8967530919152642829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_36
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 1101
+        width: 119
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1527ad914e952ef0800000000000000
+      internalID: -133526609282521826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_37
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1094
+        width: 121
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edacacb1b9e95190800000000000000
+      internalID: -7973084715698836000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_38
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 1097
+        width: 118
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9412b16232c645de0800000000000000
+      internalID: -1345331490457968311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_39
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 1095
+        width: 119
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265eb94f4dfceda50800000000000000
+      internalID: 6547899421787153762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_40
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 853
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9e8ac0dacc798e0800000000000000
+      internalID: -1686654491813156400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_41
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 851
+        width: 72
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcc64fccaa6970c0800000000000000
+      internalID: -4577510255800955663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_42
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 854
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f3e9a3bb41b1ac0800000000000000
+      internalID: -3883487459302031478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_43
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 849
+        width: 112
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2fef23e7bf104e0800000000000000
+      internalID: -2017054638645251381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_44
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 845
+        width: 124
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac512dfb016f2160800000000000000
+      internalID: 7002922649703767213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_45
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 835
+        width: 123
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ca07feb7d5c0330800000000000000
+      internalID: 3678417782534351966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_46
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 841
+        width: 124
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357f76c68b2a29680800000000000000
+      internalID: -8749752213051017389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_47
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 830
+        width: 125
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107bc8b01d9c6ed70800000000000000
+      internalID: 9072160399063561985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_48
+      rect:
+        serializedVersion: 2
+        x: 2174
+        y: 830
+        width: 123
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddbea06c57e189e0800000000000000
+      internalID: -1620760006931595822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_49
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 830
+        width: 124
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbc419766289cfe0800000000000000
+      internalID: -1168259251696251983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_50
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 593
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df87c1bc776a5f960800000000000000
+      internalID: 7635191776715503869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_51
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 592
+        width: 58
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d252cd99aaa7b23b0800000000000000
+      internalID: -5536196443777522387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_52
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 594
+        width: 72
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4f8d4820a4a56d0800000000000000
+      internalID: -3001004827009813277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_53
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 591
+        width: 101
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a44dd4a96b119ee0800000000000000
+      internalID: -1256192680508177240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_54
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 589
+        width: 115
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e487526740854a0800000000000000
+      internalID: -6604523948057539065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_55
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 581
+        width: 114
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282adc165cac98bf0800000000000000
+      internalID: -321502949282045310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_56
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 586
+        width: 115
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f88e69e1388ef80800000000000000
+      internalID: -8077061764284903613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_57
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 578
+        width: 119
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec363abc5f0783580800000000000000
+      internalID: -8847197266983558194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_58
+      rect:
+        serializedVersion: 2
+        x: 2166
+        y: 578
+        width: 116
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b6c362033c53f00800000000000000
+      internalID: 1095996695901924202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_59
+      rect:
+        serializedVersion: 2
+        x: 2426
+        y: 578
+        width: 117
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015994f91cd021de0800000000000000
+      internalID: -1364012611887590128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_60
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 333
+        width: 60
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee4bfff454d975b0800000000000000
+      internalID: -5370027619125604631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_61
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 332
+        width: 66
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7ca87eb3bab8bc0800000000000000
+      internalID: -3779739188471347288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_62
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 333
+        width: 88
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9116f8de7e2ac8650800000000000000
+      internalID: 6236538701008036121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_63
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 333
+        width: 115
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae47bd003fe573c0800000000000000
+      internalID: -4362317674370871640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_64
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 333
+        width: 126
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9716f4c7e410d4ed0800000000000000
+      internalID: -2428283187478175367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_65
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 330
+        width: 126
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f627ed07d721260800000000000000
+      internalID: 7066848689019580178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_66
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 330
+        width: 125
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02025c75ba7a14710800000000000000
+      internalID: 1675804890712317984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_67
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 330
+        width: 126
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8166d1781e19aed10800000000000000
+      internalID: 2155695769470723608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_68
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 330
+        width: 126
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7768484ad911d7d30800000000000000
+      internalID: 4430716977170122359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_69
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 330
+        width: 126
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277145204af543910800000000000000
+      internalID: 1816181707755493234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_70
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 73
+        width: 65
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c7d65f0bc142140800000000000000
+      internalID: 4693908257984314368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_71
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 73
+        width: 78
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684672b1d7db9fa60800000000000000
+      internalID: 7708400582245442694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_72
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 74
+        width: 95
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2662b1fa3dd2fa0800000000000000
+      internalID: -5823765994091945270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_73
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 71
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5716a4e580415d0800000000000000
+      internalID: -3092837843028838964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_74
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 63
+        width: 121
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cbe0534ed626190800000000000000
+      internalID: -7970687563582227399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_75
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 59
+        width: 118
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1d8adaba5675d50800000000000000
+      internalID: 6725956356528460214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_76
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 60
+        width: 119
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eac76afe21717480800000000000000
+      internalID: -8903210541751219485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_77
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 58
+        width: 120
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a471915e5914214d0800000000000000
+      internalID: -3165395476038478006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_78
+      rect:
+        serializedVersion: 2
+        x: 2152
+        y: 58
+        width: 118
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b904aaeab1138f780800000000000000
+      internalID: -8649109089400766309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_death_79
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 58
+        width: 119
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b4a0bd9907095f0800000000000000
+      internalID: -751977331663680673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mage_death_0: -4759972699455594653
+      Mage_death_1: 8200375912236194553
+      Mage_death_10: 4681466209698772446
+      Mage_death_11: -6989013905290685089
+      Mage_death_12: 7685816469514520830
+      Mage_death_13: -243823925009600743
+      Mage_death_14: -9176950977602131895
+      Mage_death_15: -8736057675349107707
+      Mage_death_16: 3377163013020375892
+      Mage_death_17: -9155600580631183343
+      Mage_death_18: -2041729783169643520
+      Mage_death_19: -4030388310633518719
+      Mage_death_2: -5524243471349978732
+      Mage_death_20: 6256265864216030926
+      Mage_death_21: 1410419504538400795
+      Mage_death_22: -9084085075231151241
+      Mage_death_23: 6862043846177915972
+      Mage_death_24: 238427738049268467
+      Mage_death_25: -4220542040078793502
+      Mage_death_26: -7637710931546929819
+      Mage_death_27: -9162425912964912137
+      Mage_death_28: 2838535704203163925
+      Mage_death_29: -7737806841171408329
+      Mage_death_3: 862045185191587229
+      Mage_death_30: -1403052548509041528
+      Mage_death_31: -4376375819454593405
+      Mage_death_32: 3407409926694136800
+      Mage_death_33: -477087172247426185
+      Mage_death_34: -3138801031441999191
+      Mage_death_35: -8967530919152642829
+      Mage_death_36: -133526609282521826
+      Mage_death_37: -7973084715698836000
+      Mage_death_38: -1345331490457968311
+      Mage_death_39: 6547899421787153762
+      Mage_death_4: -6268084826612440086
+      Mage_death_40: -1686654491813156400
+      Mage_death_41: -4577510255800955663
+      Mage_death_42: -3883487459302031478
+      Mage_death_43: -2017054638645251381
+      Mage_death_44: 7002922649703767213
+      Mage_death_45: 3678417782534351966
+      Mage_death_46: -8749752213051017389
+      Mage_death_47: 9072160399063561985
+      Mage_death_48: -1620760006931595822
+      Mage_death_49: -1168259251696251983
+      Mage_death_5: -2727686478187817438
+      Mage_death_50: 7635191776715503869
+      Mage_death_51: -5536196443777522387
+      Mage_death_52: -3001004827009813277
+      Mage_death_53: -1256192680508177240
+      Mage_death_54: -6604523948057539065
+      Mage_death_55: -321502949282045310
+      Mage_death_56: -8077061764284903613
+      Mage_death_57: -8847197266983558194
+      Mage_death_58: 1095996695901924202
+      Mage_death_59: -1364012611887590128
+      Mage_death_6: -221516751961574636
+      Mage_death_60: -5370027619125604631
+      Mage_death_61: -3779739188471347288
+      Mage_death_62: 6236538701008036121
+      Mage_death_63: -4362317674370871640
+      Mage_death_64: -2428283187478175367
+      Mage_death_65: 7066848689019580178
+      Mage_death_66: 1675804890712317984
+      Mage_death_67: 2155695769470723608
+      Mage_death_68: 4430716977170122359
+      Mage_death_69: 1816181707755493234
+      Mage_death_7: 4636581259527559555
+      Mage_death_70: 4693908257984314368
+      Mage_death_71: 7708400582245442694
+      Mage_death_72: -5823765994091945270
+      Mage_death_73: -3092837843028838964
+      Mage_death_74: -7970687563582227399
+      Mage_death_75: 6725956356528460214
+      Mage_death_76: -8903210541751219485
+      Mage_death_77: -3165395476038478006
+      Mage_death_78: -8649109089400766309
+      Mage_death_79: -751977331663680673
+      Mage_death_8: 2793085809843054392
+      Mage_death_9: -5869793082467959804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: bc1955643f41bf64e9f7d0ffd3e2bd17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1327076221321873713
+    second: Shielder_attack_0
+  - first:
+      213: -1347647716738376882
+    second: Shielder_attack_1
+  - first:
+      213: 5034015701139181361
+    second: Shielder_attack_2
+  - first:
+      213: 2822617785259134208
+    second: Shielder_attack_3
+  - first:
+      213: 8189195653032479348
+    second: Shielder_attack_4
+  - first:
+      213: -158593978925500962
+    second: Shielder_attack_5
+  - first:
+      213: -5405136235256409022
+    second: Shielder_attack_6
+  - first:
+      213: 7027583838672064424
+    second: Shielder_attack_7
+  - first:
+      213: -1724673752738686604
+    second: Shielder_attack_8
+  - first:
+      213: -5983677900418086076
+    second: Shielder_attack_9
+  - first:
+      213: -7329443098631654547
+    second: Shielder_attack_10
+  - first:
+      213: -4878490707115478845
+    second: Shielder_attack_11
+  - first:
+      213: 6415391631781712641
+    second: Shielder_attack_12
+  - first:
+      213: 8253107304958230212
+    second: Shielder_attack_13
+  - first:
+      213: -8292673043625205600
+    second: Shielder_attack_14
+  - first:
+      213: 6901401020406698593
+    second: Shielder_attack_15
+  - first:
+      213: -8043618061327089232
+    second: Shielder_attack_16
+  - first:
+      213: -1401996189079912262
+    second: Shielder_attack_17
+  - first:
+      213: -1566992011592336819
+    second: Shielder_attack_18
+  - first:
+      213: -2480475211655225024
+    second: Shielder_attack_19
+  - first:
+      213: -7238158746880345136
+    second: Shielder_attack_20
+  - first:
+      213: -7690845920022577487
+    second: Shielder_attack_21
+  - first:
+      213: -6347083682915935429
+    second: Shielder_attack_22
+  - first:
+      213: -3936450280437637430
+    second: Shielder_attack_23
+  - first:
+      213: -9064809836914520478
+    second: Shielder_attack_24
+  - first:
+      213: -2523893174730963516
+    second: Shielder_attack_25
+  - first:
+      213: 2808896719927064552
+    second: Shielder_attack_26
+  - first:
+      213: 3195349156351931733
+    second: Shielder_attack_27
+  - first:
+      213: -728661518641128787
+    second: Shielder_attack_28
+  - first:
+      213: -4218374543358888978
+    second: Shielder_attack_29
+  - first:
+      213: 4404978445985857345
+    second: Shielder_attack_30
+  - first:
+      213: -8241297694020076556
+    second: Shielder_attack_31
+  - first:
+      213: 7268117094475198614
+    second: Shielder_attack_32
+  - first:
+      213: -1388706435753298837
+    second: Shielder_attack_33
+  - first:
+      213: -2413487113642995431
+    second: Shielder_attack_34
+  - first:
+      213: 2903535109842723501
+    second: Shielder_attack_35
+  - first:
+      213: 9213208891943278736
+    second: Shielder_attack_36
+  - first:
+      213: 6343433485386967932
+    second: Shielder_attack_37
+  - first:
+      213: 2590408392313690620
+    second: Shielder_attack_38
+  - first:
+      213: 1221784879268679041
+    second: Shielder_attack_39
+  - first:
+      213: 2749653424843950281
+    second: Shielder_attack_40
+  - first:
+      213: 7374868564123708356
+    second: Shielder_attack_41
+  - first:
+      213: 1017915700663190267
+    second: Shielder_attack_42
+  - first:
+      213: -6619513896761930863
+    second: Shielder_attack_43
+  - first:
+      213: -647592216505402661
+    second: Shielder_attack_44
+  - first:
+      213: -4852562294090669834
+    second: Shielder_attack_45
+  - first:
+      213: -4631158280310149380
+    second: Shielder_attack_46
+  - first:
+      213: 4508449434554828212
+    second: Shielder_attack_47
+  - first:
+      213: 4906199917666097200
+    second: Shielder_attack_48
+  - first:
+      213: -9162395126861334623
+    second: Shielder_attack_49
+  - first:
+      213: -197535186262204601
+    second: Shielder_attack_50
+  - first:
+      213: 6486417687122917701
+    second: Shielder_attack_51
+  - first:
+      213: -7043510920286791490
+    second: Shielder_attack_52
+  - first:
+      213: 5818476101538341226
+    second: Shielder_attack_53
+  - first:
+      213: -5624111812526428362
+    second: Shielder_attack_54
+  - first:
+      213: -1256032134867953849
+    second: Shielder_attack_55
+  - first:
+      213: -2325320455700056834
+    second: Shielder_attack_56
+  - first:
+      213: 1402716499144287289
+    second: Shielder_attack_57
+  - first:
+      213: -18571446149505216
+    second: Shielder_attack_58
+  - first:
+      213: 8122019886025686157
+    second: Shielder_attack_59
+  - first:
+      213: 7440441400359651886
+    second: Shielder_attack_60
+  - first:
+      213: -8308486609133813353
+    second: Shielder_attack_61
+  - first:
+      213: 1281232104111242121
+    second: Shielder_attack_62
+  - first:
+      213: 492418436488823876
+    second: Shielder_attack_63
+  - first:
+      213: -8983552837187460441
+    second: Shielder_attack_64
+  - first:
+      213: 6586910567737547834
+    second: Shielder_attack_65
+  - first:
+      213: -2358805901561353616
+    second: Shielder_attack_66
+  - first:
+      213: 3520736896713911927
+    second: Shielder_attack_67
+  - first:
+      213: 8428613417203059250
+    second: Shielder_attack_68
+  - first:
+      213: -1638886528984929319
+    second: Shielder_attack_69
+  - first:
+      213: 3488365488518849911
+    second: Shielder_attack_70
+  - first:
+      213: -1294164294794773860
+    second: Shielder_attack_71
+  - first:
+      213: 3757988568184412233
+    second: Shielder_attack_72
+  - first:
+      213: -7729589198564156431
+    second: Shielder_attack_73
+  - first:
+      213: 2505041870764999512
+    second: Shielder_attack_74
+  - first:
+      213: 7485211557336691205
+    second: Shielder_attack_75
+  - first:
+      213: -362463698544819961
+    second: Shielder_attack_76
+  - first:
+      213: -4748759740280454530
+    second: Shielder_attack_77
+  - first:
+      213: -1273725751542064342
+    second: Shielder_attack_78
+  - first:
+      213: -807897242277312082
+    second: Shielder_attack_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shielder_attack_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1154
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6fd363537459de0800000000000000
+      internalID: -1327076221321873713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1154
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b5171ba813c4de0800000000000000
+      internalID: -1347647716738376882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1154
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fc32cdb9a6cd540800000000000000
+      internalID: 5034015701139181361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_3
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1154
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d021bbbe3fb2720800000000000000
+      internalID: 2822617785259134208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_4
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1153
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a8c27ee0ed5a170800000000000000
+      internalID: 8189195653032479348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_5
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1151
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed531aecd9f8ccdf0800000000000000
+      internalID: -158593978925500962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1151
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24413fe4b391df4b0800000000000000
+      internalID: -5405136235256409022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1151
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af035d744ef68160800000000000000
+      internalID: 7027583838672064424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1152
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479129e0c5ab018e0800000000000000
+      internalID: -1724673752738686604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1154
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b893707a4b5fca0800000000000000
+      internalID: -5983677900418086076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 993
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d633f98b556984a90800000000000000
+      internalID: -7329443098631654547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_11
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 993
+        width: 63
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0765a9c8e1c4cb0800000000000000
+      internalID: -4878490707115478845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_12
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 993
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103dc5be2bc080950800000000000000
+      internalID: 6415391631781712641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_13
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 993
+        width: 67
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce7735fd5de88270800000000000000
+      internalID: 8253107304958230212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_14
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 993
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a02344adc18aec80800000000000000
+      internalID: -8292673043625205600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_15
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 993
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1621cd1b9a3b6cf50800000000000000
+      internalID: 6901401020406698593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 993
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1cea97df35f5090800000000000000
+      internalID: -8043618061327089232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 993
+        width: 63
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0c075e4eb1b8ce0800000000000000
+      internalID: -1401996189079912262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 993
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4af927511de04ae0800000000000000
+      internalID: -1566992011592336819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 993
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041e027efe4939dd0800000000000000
+      internalID: -2480475211655225024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 833
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db7f4818f4ec8b90800000000000000
+      internalID: -7238158746880345136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_21
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bebac23260a44590800000000000000
+      internalID: -7690845920022577487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_22
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 833
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b1e18c401aae7a0800000000000000
+      internalID: -6347083682915935429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_23
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 833
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace178e735bee59c0800000000000000
+      internalID: -3936450280437637430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_24
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 833
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e4e321b73533280800000000000000
+      internalID: -9064809836914520478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_25
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 833
+        width: 83
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c02d978459fcd0800000000000000
+      internalID: -2523893174730963516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 833
+        width: 83
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e733024fa43bf620800000000000000
+      internalID: 2808896719927064552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 833
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55573b5c029285c20800000000000000
+      internalID: 3195349156351931733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 833
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa16eb953643e5f0800000000000000
+      internalID: -728661518641128787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 833
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3fa85e3b25575c0800000000000000
+      internalID: -4218374543358888978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 673
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f3d3cde80a12d30800000000000000
+      internalID: 4404978445985857345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_31
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 673
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbffab596701ad80800000000000000
+      internalID: -8241297694020076556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_32
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 673
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69073224df98dd460800000000000000
+      internalID: 7268117094475198614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_33
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 673
+        width: 46
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6430a7bad25abce0800000000000000
+      internalID: -1388706435753298837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_34
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 673
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9119351e142918ed0800000000000000
+      internalID: -2413487113642995431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_35
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 673
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2ec0f7ccd6b4820800000000000000
+      internalID: 2903535109842723501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 673
+        width: 70
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098dfbd6ca4ebdf70800000000000000
+      internalID: 9213208891943278736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 673
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7beec06527680850800000000000000
+      internalID: 6343433485386967932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 673
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf95c0f45baf2f320800000000000000
+      internalID: 2590408392313690620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 673
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dc0c8dfd6a4f010800000000000000
+      internalID: 1221784879268679041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_40
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 514
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8824bb83bb82620800000000000000
+      internalID: 2749653424843950281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_41
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 514
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbe9c5a2ebc85660800000000000000
+      internalID: 7374868564123708356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_42
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 514
+        width: 58
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf28255cfec502e00800000000000000
+      internalID: 1017915700663190267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_43
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 514
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b4ebdbe23c224a0800000000000000
+      internalID: -6619513896761930863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_44
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 514
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda33e76f4a4307f0800000000000000
+      internalID: -647592216505402661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_45
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 514
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f06542bd4c38acb0800000000000000
+      internalID: -4852562294090669834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe218bb412dabfb0800000000000000
+      internalID: -4631158280310149380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 514
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5837abfda319e30800000000000000
+      internalID: 4508449434554828212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 514
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038d989b4d2561440800000000000000
+      internalID: 4906199917666097200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 514
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7f8a33d22a8d080800000000000000
+      internalID: -9162395126861334623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_50
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 353
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f53307bc6324df0800000000000000
+      internalID: -197535186262204601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_51
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 353
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549b5c91582640a50800000000000000
+      internalID: 6486417687122917701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_52
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 353
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb898b8d22c604e90800000000000000
+      internalID: -7043510920286791490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_53
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 353
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61ea4ecf216fb050800000000000000
+      internalID: 5818476101538341226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_54
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 353
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fa845ba1423f1b0800000000000000
+      internalID: -5624111812526428362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_55
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 353
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74758b69d6da19ee0800000000000000
+      internalID: -1256032134867953849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_56
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 353
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef47c099d5dcabfd0800000000000000
+      internalID: -2325320455700056834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 353
+        width: 63
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934231c5933777310800000000000000
+      internalID: 1402716499144287289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 353
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f1b4d3e550ebff0800000000000000
+      internalID: -18571446149505216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 353
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c3835dd0637b070800000000000000
+      internalID: 8122019886025686157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_60
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 193
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a0c805802c14760800000000000000
+      internalID: 7440441400359651886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_61
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7914d71037352bc80800000000000000
+      internalID: -8308486609133813353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_62
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 193
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b70687fc9d7c110800000000000000
+      internalID: 1281232104111242121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_63
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 193
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44405c385fb65d600800000000000000
+      internalID: 492418436488823876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_64
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 193
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a22d7e9a42045380800000000000000
+      internalID: -8983552837187460441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_65
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 193
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c534d2348696b50800000000000000
+      internalID: 6586910567737547834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_66
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 193
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a275fa786d34fd0800000000000000
+      internalID: -2358805901561353616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 193
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e6e3ccd8b2cd030800000000000000
+      internalID: 3520736896713911927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 193
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23aca790f3378f470800000000000000
+      internalID: 8428613417203059250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 193
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db2ea492618149e0800000000000000
+      internalID: -1638886528984929319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_70
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 33
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775e5edfde9296030800000000000000
+      internalID: 3488365488518849911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_71
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 33
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a73cf3e643a0ee0800000000000000
+      internalID: -1294164294794773860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_72
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 33
+        width: 46
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9485c9c21be072430800000000000000
+      internalID: 3757988568184412233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_73
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 33
+        width: 46
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb13e7b39bfab490800000000000000
+      internalID: -7729589198564156431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_74
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 32
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8538d662f42b3c220800000000000000
+      internalID: 2505041870764999512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_75
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 31
+        width: 71
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502b3b7c040d0e760800000000000000
+      internalID: 7485211557336691205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_76
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 31
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7010344cf2548faf0800000000000000
+      internalID: -362463698544819961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 31
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7248ec1d24091eb0800000000000000
+      internalID: -4748759740280454530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 32
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b511e6d21d25ee0800000000000000
+      internalID: -1273725751542064342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 33
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea90b031db5c9c4f0800000000000000
+      internalID: -807897242277312082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shielder_attack_0: -1327076221321873713
+      Shielder_attack_1: -1347647716738376882
+      Shielder_attack_10: -7329443098631654547
+      Shielder_attack_11: -4878490707115478845
+      Shielder_attack_12: 6415391631781712641
+      Shielder_attack_13: 8253107304958230212
+      Shielder_attack_14: -8292673043625205600
+      Shielder_attack_15: 6901401020406698593
+      Shielder_attack_16: -8043618061327089232
+      Shielder_attack_17: -1401996189079912262
+      Shielder_attack_18: -1566992011592336819
+      Shielder_attack_19: -2480475211655225024
+      Shielder_attack_2: 5034015701139181361
+      Shielder_attack_20: -7238158746880345136
+      Shielder_attack_21: -7690845920022577487
+      Shielder_attack_22: -6347083682915935429
+      Shielder_attack_23: -3936450280437637430
+      Shielder_attack_24: -9064809836914520478
+      Shielder_attack_25: -2523893174730963516
+      Shielder_attack_26: 2808896719927064552
+      Shielder_attack_27: 3195349156351931733
+      Shielder_attack_28: -728661518641128787
+      Shielder_attack_29: -4218374543358888978
+      Shielder_attack_3: 2822617785259134208
+      Shielder_attack_30: 4404978445985857345
+      Shielder_attack_31: -8241297694020076556
+      Shielder_attack_32: 7268117094475198614
+      Shielder_attack_33: -1388706435753298837
+      Shielder_attack_34: -2413487113642995431
+      Shielder_attack_35: 2903535109842723501
+      Shielder_attack_36: 9213208891943278736
+      Shielder_attack_37: 6343433485386967932
+      Shielder_attack_38: 2590408392313690620
+      Shielder_attack_39: 1221784879268679041
+      Shielder_attack_4: 8189195653032479348
+      Shielder_attack_40: 2749653424843950281
+      Shielder_attack_41: 7374868564123708356
+      Shielder_attack_42: 1017915700663190267
+      Shielder_attack_43: -6619513896761930863
+      Shielder_attack_44: -647592216505402661
+      Shielder_attack_45: -4852562294090669834
+      Shielder_attack_46: -4631158280310149380
+      Shielder_attack_47: 4508449434554828212
+      Shielder_attack_48: 4906199917666097200
+      Shielder_attack_49: -9162395126861334623
+      Shielder_attack_5: -158593978925500962
+      Shielder_attack_50: -197535186262204601
+      Shielder_attack_51: 6486417687122917701
+      Shielder_attack_52: -7043510920286791490
+      Shielder_attack_53: 5818476101538341226
+      Shielder_attack_54: -5624111812526428362
+      Shielder_attack_55: -1256032134867953849
+      Shielder_attack_56: -2325320455700056834
+      Shielder_attack_57: 1402716499144287289
+      Shielder_attack_58: -18571446149505216
+      Shielder_attack_59: 8122019886025686157
+      Shielder_attack_6: -5405136235256409022
+      Shielder_attack_60: 7440441400359651886
+      Shielder_attack_61: -8308486609133813353
+      Shielder_attack_62: 1281232104111242121
+      Shielder_attack_63: 492418436488823876
+      Shielder_attack_64: -8983552837187460441
+      Shielder_attack_65: 6586910567737547834
+      Shielder_attack_66: -2358805901561353616
+      Shielder_attack_67: 3520736896713911927
+      Shielder_attack_68: 8428613417203059250
+      Shielder_attack_69: -1638886528984929319
+      Shielder_attack_7: 7027583838672064424
+      Shielder_attack_70: 3488365488518849911
+      Shielder_attack_71: -1294164294794773860
+      Shielder_attack_72: 3757988568184412233
+      Shielder_attack_73: -7729589198564156431
+      Shielder_attack_74: 2505041870764999512
+      Shielder_attack_75: 7485211557336691205
+      Shielder_attack_76: -362463698544819961
+      Shielder_attack_77: -4748759740280454530
+      Shielder_attack_78: -1273725751542064342
+      Shielder_attack_79: -807897242277312082
+      Shielder_attack_8: -1724673752738686604
+      Shielder_attack_9: -5983677900418086076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

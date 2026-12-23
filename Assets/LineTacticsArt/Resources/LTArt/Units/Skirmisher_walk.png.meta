@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: 07686d391a6c4684e9e6a57c3d4d3536
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8896664109145201662
+    second: Skirmisher_walk_0
+  - first:
+      213: -6775892112244131446
+    second: Skirmisher_walk_1
+  - first:
+      213: -5987646717418677631
+    second: Skirmisher_walk_2
+  - first:
+      213: -6490838357125456652
+    second: Skirmisher_walk_3
+  - first:
+      213: 402886797009481334
+    second: Skirmisher_walk_4
+  - first:
+      213: -3839467604161307680
+    second: Skirmisher_walk_5
+  - first:
+      213: 7166605485877371262
+    second: Skirmisher_walk_6
+  - first:
+      213: 863526767889072174
+    second: Skirmisher_walk_7
+  - first:
+      213: 1998106252017695285
+    second: Skirmisher_walk_8
+  - first:
+      213: 6415589660778730322
+    second: Skirmisher_walk_9
+  - first:
+      213: -7589945434407801159
+    second: Skirmisher_walk_10
+  - first:
+      213: 8006577181877208844
+    second: Skirmisher_walk_11
+  - first:
+      213: 3635083679569808476
+    second: Skirmisher_walk_12
+  - first:
+      213: -6788098863664429096
+    second: Skirmisher_walk_13
+  - first:
+      213: -8775599830217713413
+    second: Skirmisher_walk_14
+  - first:
+      213: -2782734656169554411
+    second: Skirmisher_walk_15
+  - first:
+      213: -3290599723567925415
+    second: Skirmisher_walk_16
+  - first:
+      213: 6309406359351993111
+    second: Skirmisher_walk_17
+  - first:
+      213: 7600241455758230783
+    second: Skirmisher_walk_18
+  - first:
+      213: 9206211922476531505
+    second: Skirmisher_walk_19
+  - first:
+      213: -7522917539450754091
+    second: Skirmisher_walk_20
+  - first:
+      213: 7175700309382937196
+    second: Skirmisher_walk_21
+  - first:
+      213: -8039277382507981362
+    second: Skirmisher_walk_22
+  - first:
+      213: -114576879004454996
+    second: Skirmisher_walk_23
+  - first:
+      213: -330060452795986142
+    second: Skirmisher_walk_24
+  - first:
+      213: -8222148410336976443
+    second: Skirmisher_walk_25
+  - first:
+      213: -29065328522190793
+    second: Skirmisher_walk_26
+  - first:
+      213: -2596420959909150734
+    second: Skirmisher_walk_27
+  - first:
+      213: -449427372363521964
+    second: Skirmisher_walk_28
+  - first:
+      213: -7465763513759534504
+    second: Skirmisher_walk_29
+  - first:
+      213: -7786444161071021455
+    second: Skirmisher_walk_30
+  - first:
+      213: -7565178621630720504
+    second: Skirmisher_walk_31
+  - first:
+      213: 5890994958168579110
+    second: Skirmisher_walk_32
+  - first:
+      213: -598004406358011891
+    second: Skirmisher_walk_33
+  - first:
+      213: -2085998061211523480
+    second: Skirmisher_walk_34
+  - first:
+      213: 6820801977775585560
+    second: Skirmisher_walk_35
+  - first:
+      213: -5934553238921312813
+    second: Skirmisher_walk_36
+  - first:
+      213: 8115870985831072331
+    second: Skirmisher_walk_37
+  - first:
+      213: -3016080866853634406
+    second: Skirmisher_walk_38
+  - first:
+      213: -353505970296068647
+    second: Skirmisher_walk_39
+  - first:
+      213: 4700064573673209143
+    second: Skirmisher_walk_40
+  - first:
+      213: -4721876549861821690
+    second: Skirmisher_walk_41
+  - first:
+      213: -7047337031454733741
+    second: Skirmisher_walk_42
+  - first:
+      213: -7605038576375570322
+    second: Skirmisher_walk_43
+  - first:
+      213: 8066459521900762397
+    second: Skirmisher_walk_44
+  - first:
+      213: 3883891275584103251
+    second: Skirmisher_walk_45
+  - first:
+      213: -125628843104635779
+    second: Skirmisher_walk_46
+  - first:
+      213: -2430129315213258742
+    second: Skirmisher_walk_47
+  - first:
+      213: -9170632752470316584
+    second: Skirmisher_walk_48
+  - first:
+      213: 8236773728632812456
+    second: Skirmisher_walk_49
+  - first:
+      213: -8581959856479774711
+    second: Skirmisher_walk_50
+  - first:
+      213: 1823939774027224123
+    second: Skirmisher_walk_51
+  - first:
+      213: -8533403224095954878
+    second: Skirmisher_walk_52
+  - first:
+      213: -9059673358912047051
+    second: Skirmisher_walk_53
+  - first:
+      213: -6555726852112723647
+    second: Skirmisher_walk_54
+  - first:
+      213: -38179377709416356
+    second: Skirmisher_walk_55
+  - first:
+      213: -5745054083115054472
+    second: Skirmisher_walk_56
+  - first:
+      213: 4106598117702612090
+    second: Skirmisher_walk_57
+  - first:
+      213: -9183484701588899584
+    second: Skirmisher_walk_58
+  - first:
+      213: -2365708265233165186
+    second: Skirmisher_walk_59
+  - first:
+      213: -5320113929546092168
+    second: Skirmisher_walk_60
+  - first:
+      213: -5783484935782626616
+    second: Skirmisher_walk_61
+  - first:
+      213: 66598244315707355
+    second: Skirmisher_walk_62
+  - first:
+      213: -7013817700916057743
+    second: Skirmisher_walk_63
+  - first:
+      213: 4397016870567805698
+    second: Skirmisher_walk_64
+  - first:
+      213: 6024527022413110467
+    second: Skirmisher_walk_65
+  - first:
+      213: 2508863109555111344
+    second: Skirmisher_walk_66
+  - first:
+      213: -5105914165159847288
+    second: Skirmisher_walk_67
+  - first:
+      213: -8086645685443717303
+    second: Skirmisher_walk_68
+  - first:
+      213: 3262786038126556607
+    second: Skirmisher_walk_69
+  - first:
+      213: 3383239776223581240
+    second: Skirmisher_walk_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skirmisher_walk_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1149
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204ee681123b88480800000000000000
+      internalID: -8896664109145201662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1152
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89315d260237f1a0800000000000000
+      internalID: -6775892112244131446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1156
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ad9bfc80b97eca0800000000000000
+      internalID: -5987646717418677631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1156
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc9e0577e8ebe5a0800000000000000
+      internalID: -6490838357125456652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1149
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee1744867579500800000000000000
+      internalID: 402886797009481334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_5
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1152
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb585f6e8877bac0800000000000000
+      internalID: -3839467604161307680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1156
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71261718b5e47360800000000000000
+      internalID: 7166605485877371262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1156
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20c11e250ddbfb00800000000000000
+      internalID: 863526767889072174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 995
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a700fbc03babb10800000000000000
+      internalID: 1998106252017695285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_9
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 995
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25392632ec0c80950800000000000000
+      internalID: 6415589660778730322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_10
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1026
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be668537d81ba690800000000000000
+      internalID: -7589945434407801159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_11
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 995
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c070a88b6831d1f60800000000000000
+      internalID: 8006577181877208844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_12
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 995
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c0499d859627230800000000000000
+      internalID: 3635083679569808476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_13
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 991
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d78c036c04dbc1a0800000000000000
+      internalID: -6788098863664429096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_14
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 993
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf815e4137ec63680800000000000000
+      internalID: -8775599830217713413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1026
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e48d2e29db169d0800000000000000
+      internalID: -2782734656169554411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_16
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 995
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9573cba5cf07552d0800000000000000
+      internalID: -3290599723567925415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_17
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 995
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71324c8b7a38f8750800000000000000
+      internalID: 6309406359351993111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 834
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4caa1165b797960800000000000000
+      internalID: 7600241455758230783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_19
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 834
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ffd2687f803cf70800000000000000
+      internalID: 9206211922476531505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_20
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 834
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db6b722b5a399790800000000000000
+      internalID: -7522917539450754091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_21
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 834
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a3e63b965359360800000000000000
+      internalID: 7175700309382937196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_22
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 834
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec597c480dfbe6090800000000000000
+      internalID: -8039277382507981362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_23
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 834
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf67738fe0f86ef0800000000000000
+      internalID: -114576879004454996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_24
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 834
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fc0b454c36b6bf0800000000000000
+      internalID: -330060452795986142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_25
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 834
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c16257659f05ed80800000000000000
+      internalID: -8222148410336976443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 679
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730a72adc3db89ff0800000000000000
+      internalID: -29065328522190793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_27
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 673
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff7c35b4e8a7fbd0800000000000000
+      internalID: -2596420959909150734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_28
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 675
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4506fed9f2053c9f0800000000000000
+      internalID: -449427372363521964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_29
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 675
+        width: 78
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8527a49b3a7446890800000000000000
+      internalID: -7465763513759534504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_30
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 674
+        width: 76
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17282f33a4ef0f390800000000000000
+      internalID: -7786444161071021455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_31
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 674
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806525b2026130790800000000000000
+      internalID: -7565178621630720504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_32
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 675
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c514fd3b401c150800000000000000
+      internalID: 5890994958168579110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_33
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 675
+        width: 78
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0099e8292673b7f0800000000000000
+      internalID: -598004406358011891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_34
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 674
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866655fb0db0d03e0800000000000000
+      internalID: -2085998061211523480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_35
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 511
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8197898b24b58ae50800000000000000
+      internalID: 6820801977775585560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_36
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 510
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d58375954b34ada0800000000000000
+      internalID: -5934553238921312813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_37
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 512
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b424c5179ad51a070800000000000000
+      internalID: 8115870985831072331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_38
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 511
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e36557e6ab426d0800000000000000
+      internalID: -3016080866853634406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_39
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 511
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5e5866138181bf0800000000000000
+      internalID: -353505970296068647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_40
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 511
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d7037e3dbf93140800000000000000
+      internalID: 4700064573673209143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_41
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 510
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6033d34ab46887eb0800000000000000
+      internalID: -4721876549861821690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_42
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 512
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a4fabee44d23e90800000000000000
+      internalID: -7047337031454733741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_43
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 511
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60edff35b9757690800000000000000
+      internalID: -7605038576375570322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 511
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1556fd7232d1ff60800000000000000
+      internalID: 8066459521900762397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_45
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 354
+        width: 79
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353ed63998a56e530800000000000000
+      internalID: 3883891275584103251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_46
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 354
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7474399b3da14ef0800000000000000
+      internalID: -125628843104635779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_47
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 354
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0053706342764ed0800000000000000
+      internalID: -2430129315213258742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_48
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 354
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9a177891e5bb080800000000000000
+      internalID: -9170632752470316584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_49
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 353
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3bd6ed016ee4270800000000000000
+      internalID: 8236773728632812456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_50
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 354
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9085cddcaf0c6e880800000000000000
+      internalID: -8581959856479774711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_51
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 354
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3459929f8fef4910800000000000000
+      internalID: 1823939774027224123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 354
+        width: 79
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2486696caf2439980800000000000000
+      internalID: -8533403224095954878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_53
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 194
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5383afc8413954280800000000000000
+      internalID: -9059673358912047051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_54
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 194
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141d45769216505a0800000000000000
+      internalID: -6555726852112723647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_55
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 194
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5082e9ee0c587ff0800000000000000
+      internalID: -38179377709416356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_56
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 194
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a058000c77540b0800000000000000
+      internalID: -5745054083115054472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_57
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 194
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74b3f8fa319df830800000000000000
+      internalID: 4106598117702612090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_58
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 194
+        width: 87
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0093f81f155bd8080800000000000000
+      internalID: -9183484701588899584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_59
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 194
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e745298edd05b2fd0800000000000000
+      internalID: -2365708265233165186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 194
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8713cc871982b26b0800000000000000
+      internalID: -5320113929546092168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 31
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca8ad6d71fecbfa0800000000000000
+      internalID: -5783484935782626616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_62
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 62
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd73a1710ca9ce000800000000000000
+      internalID: 66598244315707355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_63
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 33
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1792d8936f9e9ae90800000000000000
+      internalID: -7013817700916057743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_64
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 35
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20308912c87550d30800000000000000
+      internalID: 4397016870567805698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_65
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 35
+        width: 76
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccdca6586b6b9350800000000000000
+      internalID: 6024527022413110467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_66
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 35
+        width: 73
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b54d13a4b541d220800000000000000
+      internalID: 2508863109555111344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_67
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 62
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a130c7e162429b0800000000000000
+      internalID: -5105914165159847288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_68
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 35
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9479eae089676cf80800000000000000
+      internalID: -8086645685443717303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_69
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 35
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb533ac5d9eb74d20800000000000000
+      internalID: 3262786038126556607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_walk_70
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 35
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83457cbb6aea3fe20800000000000000
+      internalID: 3383239776223581240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skirmisher_walk_0: -8896664109145201662
+      Skirmisher_walk_1: -6775892112244131446
+      Skirmisher_walk_10: -7589945434407801159
+      Skirmisher_walk_11: 8006577181877208844
+      Skirmisher_walk_12: 3635083679569808476
+      Skirmisher_walk_13: -6788098863664429096
+      Skirmisher_walk_14: -8775599830217713413
+      Skirmisher_walk_15: -2782734656169554411
+      Skirmisher_walk_16: -3290599723567925415
+      Skirmisher_walk_17: 6309406359351993111
+      Skirmisher_walk_18: 7600241455758230783
+      Skirmisher_walk_19: 9206211922476531505
+      Skirmisher_walk_2: -5987646717418677631
+      Skirmisher_walk_20: -7522917539450754091
+      Skirmisher_walk_21: 7175700309382937196
+      Skirmisher_walk_22: -8039277382507981362
+      Skirmisher_walk_23: -114576879004454996
+      Skirmisher_walk_24: -330060452795986142
+      Skirmisher_walk_25: -8222148410336976443
+      Skirmisher_walk_26: -29065328522190793
+      Skirmisher_walk_27: -2596420959909150734
+      Skirmisher_walk_28: -449427372363521964
+      Skirmisher_walk_29: -7465763513759534504
+      Skirmisher_walk_3: -6490838357125456652
+      Skirmisher_walk_30: -7786444161071021455
+      Skirmisher_walk_31: -7565178621630720504
+      Skirmisher_walk_32: 5890994958168579110
+      Skirmisher_walk_33: -598004406358011891
+      Skirmisher_walk_34: -2085998061211523480
+      Skirmisher_walk_35: 6820801977775585560
+      Skirmisher_walk_36: -5934553238921312813
+      Skirmisher_walk_37: 8115870985831072331
+      Skirmisher_walk_38: -3016080866853634406
+      Skirmisher_walk_39: -353505970296068647
+      Skirmisher_walk_4: 402886797009481334
+      Skirmisher_walk_40: 4700064573673209143
+      Skirmisher_walk_41: -4721876549861821690
+      Skirmisher_walk_42: -7047337031454733741
+      Skirmisher_walk_43: -7605038576375570322
+      Skirmisher_walk_44: 8066459521900762397
+      Skirmisher_walk_45: 3883891275584103251
+      Skirmisher_walk_46: -125628843104635779
+      Skirmisher_walk_47: -2430129315213258742
+      Skirmisher_walk_48: -9170632752470316584
+      Skirmisher_walk_49: 8236773728632812456
+      Skirmisher_walk_5: -3839467604161307680
+      Skirmisher_walk_50: -8581959856479774711
+      Skirmisher_walk_51: 1823939774027224123
+      Skirmisher_walk_52: -8533403224095954878
+      Skirmisher_walk_53: -9059673358912047051
+      Skirmisher_walk_54: -6555726852112723647
+      Skirmisher_walk_55: -38179377709416356
+      Skirmisher_walk_56: -5745054083115054472
+      Skirmisher_walk_57: 4106598117702612090
+      Skirmisher_walk_58: -9183484701588899584
+      Skirmisher_walk_59: -2365708265233165186
+      Skirmisher_walk_6: 7166605485877371262
+      Skirmisher_walk_60: -5320113929546092168
+      Skirmisher_walk_61: -5783484935782626616
+      Skirmisher_walk_62: 66598244315707355
+      Skirmisher_walk_63: -7013817700916057743
+      Skirmisher_walk_64: 4397016870567805698
+      Skirmisher_walk_65: 6024527022413110467
+      Skirmisher_walk_66: 2508863109555111344
+      Skirmisher_walk_67: -5105914165159847288
+      Skirmisher_walk_68: -8086645685443717303
+      Skirmisher_walk_69: 3262786038126556607
+      Skirmisher_walk_7: 863526767889072174
+      Skirmisher_walk_70: 3383239776223581240
+      Skirmisher_walk_8: 1998106252017695285
+      Skirmisher_walk_9: 6415589660778730322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

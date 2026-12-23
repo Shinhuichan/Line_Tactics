@@ -1,0 +1,2964 @@
+fileFormatVersion: 2
+guid: 4b4b37b3fa683f2418c03a8d5c8d56c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5112399635602824015
+    second: Medusa_attack_0
+  - first:
+      213: 597138744638419466
+    second: Medusa_attack_1
+  - first:
+      213: -4238326794008711076
+    second: Medusa_attack_2
+  - first:
+      213: 8625722801782053657
+    second: Medusa_attack_3
+  - first:
+      213: 6334247914143491025
+    second: Medusa_attack_4
+  - first:
+      213: 625505384923016360
+    second: Medusa_attack_5
+  - first:
+      213: 3121733888350470506
+    second: Medusa_attack_6
+  - first:
+      213: -6105443343636623394
+    second: Medusa_attack_7
+  - first:
+      213: -6651385678213977486
+    second: Medusa_attack_8
+  - first:
+      213: 2474729062802958695
+    second: Medusa_attack_9
+  - first:
+      213: -3832728461730651939
+    second: Medusa_attack_10
+  - first:
+      213: 7666758491420354202
+    second: Medusa_attack_11
+  - first:
+      213: 5947131212731624554
+    second: Medusa_attack_12
+  - first:
+      213: 2490137566921340615
+    second: Medusa_attack_13
+  - first:
+      213: -8891551888942098233
+    second: Medusa_attack_14
+  - first:
+      213: 1529812932650522538
+    second: Medusa_attack_15
+  - first:
+      213: 7649333645829179845
+    second: Medusa_attack_16
+  - first:
+      213: 2182422901280611476
+    second: Medusa_attack_17
+  - first:
+      213: 3899979112528331879
+    second: Medusa_attack_18
+  - first:
+      213: -5506780203628663292
+    second: Medusa_attack_19
+  - first:
+      213: -2813573807060671438
+    second: Medusa_attack_20
+  - first:
+      213: 2584870298911150392
+    second: Medusa_attack_21
+  - first:
+      213: -700354644201622948
+    second: Medusa_attack_22
+  - first:
+      213: -3748973759916094922
+    second: Medusa_attack_23
+  - first:
+      213: -452777022427461906
+    second: Medusa_attack_24
+  - first:
+      213: 6652569464546266661
+    second: Medusa_attack_25
+  - first:
+      213: 4911799012700604269
+    second: Medusa_attack_26
+  - first:
+      213: 5749193172812729488
+    second: Medusa_attack_27
+  - first:
+      213: 6531289994484849316
+    second: Medusa_attack_28
+  - first:
+      213: 7266828092941745938
+    second: Medusa_attack_29
+  - first:
+      213: 5652165333567217967
+    second: Medusa_attack_30
+  - first:
+      213: -5957768929404263129
+    second: Medusa_attack_31
+  - first:
+      213: -2151191820912527252
+    second: Medusa_attack_32
+  - first:
+      213: -3650022610850390906
+    second: Medusa_attack_33
+  - first:
+      213: -6664196607417902239
+    second: Medusa_attack_34
+  - first:
+      213: 8644108001931371689
+    second: Medusa_attack_35
+  - first:
+      213: 7353854349655536762
+    second: Medusa_attack_36
+  - first:
+      213: 1632527441354316122
+    second: Medusa_attack_37
+  - first:
+      213: -6522630234404314630
+    second: Medusa_attack_38
+  - first:
+      213: 8647189640363227763
+    second: Medusa_attack_39
+  - first:
+      213: -6627797047979436514
+    second: Medusa_attack_40
+  - first:
+      213: -5847272786878510267
+    second: Medusa_attack_41
+  - first:
+      213: 5977044968968726090
+    second: Medusa_attack_42
+  - first:
+      213: 8348665259126742994
+    second: Medusa_attack_43
+  - first:
+      213: -3102142507358439768
+    second: Medusa_attack_44
+  - first:
+      213: -112895972245237966
+    second: Medusa_attack_45
+  - first:
+      213: 4239772806188395288
+    second: Medusa_attack_46
+  - first:
+      213: 2730661617488357774
+    second: Medusa_attack_47
+  - first:
+      213: 8101832804461388886
+    second: Medusa_attack_48
+  - first:
+      213: -3864250051568926194
+    second: Medusa_attack_49
+  - first:
+      213: 2122767285163009942
+    second: Medusa_attack_50
+  - first:
+      213: -3180541114712122523
+    second: Medusa_attack_51
+  - first:
+      213: -5074026181591143301
+    second: Medusa_attack_52
+  - first:
+      213: -2646711291460456362
+    second: Medusa_attack_53
+  - first:
+      213: -5234892680303315441
+    second: Medusa_attack_54
+  - first:
+      213: -1127005367453202529
+    second: Medusa_attack_55
+  - first:
+      213: 8933146739675323984
+    second: Medusa_attack_56
+  - first:
+      213: 1171383746223297431
+    second: Medusa_attack_57
+  - first:
+      213: -6574091883219599461
+    second: Medusa_attack_58
+  - first:
+      213: -2070945242115933297
+    second: Medusa_attack_59
+  - first:
+      213: -9122803719866045952
+    second: Medusa_attack_60
+  - first:
+      213: 3303338535518293050
+    second: Medusa_attack_61
+  - first:
+      213: 7213691649689579332
+    second: Medusa_attack_62
+  - first:
+      213: 6683156350203673514
+    second: Medusa_attack_63
+  - first:
+      213: -7979478631296665626
+    second: Medusa_attack_64
+  - first:
+      213: 1389592347609573446
+    second: Medusa_attack_65
+  - first:
+      213: 5528759185730949982
+    second: Medusa_attack_66
+  - first:
+      213: -5715100318519762731
+    second: Medusa_attack_67
+  - first:
+      213: -6020874775645607720
+    second: Medusa_attack_68
+  - first:
+      213: -4558005350542943671
+    second: Medusa_attack_69
+  - first:
+      213: -910337986347049961
+    second: Medusa_attack_70
+  - first:
+      213: 2405503756831540058
+    second: Medusa_attack_71
+  - first:
+      213: 1920426138157099952
+    second: Medusa_attack_72
+  - first:
+      213: -3269435141107556817
+    second: Medusa_attack_73
+  - first:
+      213: -3823723532229813980
+    second: Medusa_attack_74
+  - first:
+      213: -2179618206110006955
+    second: Medusa_attack_75
+  - first:
+      213: -2849796747426478953
+    second: Medusa_attack_76
+  - first:
+      213: 4207191864559522823
+    second: Medusa_attack_77
+  - first:
+      213: -4213888718113025628
+    second: Medusa_attack_78
+  - first:
+      213: -9088239323364210542
+    second: Medusa_attack_79
+  - first:
+      213: 513453160339122336
+    second: Medusa_attack_80
+  - first:
+      213: -8614042369921686410
+    second: Medusa_attack_81
+  - first:
+      213: -8578484545942143404
+    second: Medusa_attack_82
+  - first:
+      213: 8791648938092565175
+    second: Medusa_attack_83
+  - first:
+      213: 970885759879632475
+    second: Medusa_attack_84
+  - first:
+      213: -3776738239675019582
+    second: Medusa_attack_85
+  - first:
+      213: 681004064592145634
+    second: Medusa_attack_86
+  - first:
+      213: 3456714892220847895
+    second: Medusa_attack_87
+  - first:
+      213: -7776393924619604754
+    second: Medusa_attack_88
+  - first:
+      213: 7467498798171094828
+    second: Medusa_attack_89
+  - first:
+      213: -6834208190521560776
+    second: Medusa_attack_90
+  - first:
+      213: 4093964370631620243
+    second: Medusa_attack_91
+  - first:
+      213: -3503207789734380518
+    second: Medusa_attack_92
+  - first:
+      213: 2037596068497355207
+    second: Medusa_attack_93
+  - first:
+      213: 2658811172701798280
+    second: Medusa_attack_94
+  - first:
+      213: -4507148758966650527
+    second: Medusa_attack_95
+  - first:
+      213: 5108858027337672181
+    second: Medusa_attack_96
+  - first:
+      213: 4401159496835986974
+    second: Medusa_attack_97
+  - first:
+      213: 8731184893698557208
+    second: Medusa_attack_98
+  - first:
+      213: 430644564044136970
+    second: Medusa_attack_99
+  - first:
+      213: 8941395829878491324
+    second: Medusa_attack_100
+  - first:
+      213: 589901627118145963
+    second: Medusa_attack_101
+  - first:
+      213: -7791588830219468473
+    second: Medusa_attack_102
+  - first:
+      213: 6648089378845567915
+    second: Medusa_attack_103
+  - first:
+      213: 6204174355163357101
+    second: Medusa_attack_104
+  - first:
+      213: 2365888240740086163
+    second: Medusa_attack_105
+  - first:
+      213: -688523244026560424
+    second: Medusa_attack_106
+  - first:
+      213: -6571102454014240104
+    second: Medusa_attack_107
+  - first:
+      213: -6365142201883182403
+    second: Medusa_attack_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medusa_attack_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 2048
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b51f5c164e2f640800000000000000
+      internalID: 5112399635602824015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 2048
+        width: 75
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02bbc34686794800800000000000000
+      internalID: 597138744638419466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_2
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 2048
+        width: 83
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5037198c307e25c0800000000000000
+      internalID: -4238326794008711076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2048
+        width: 88
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bd43bef29b4b770800000000000000
+      internalID: 8625722801782053657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2048
+        width: 87
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d328c9eae4c7e750800000000000000
+      internalID: 6334247914143491025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 2015
+        width: 86
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac2e6165dd3ea800800000000000000
+      internalID: 625505384923016360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1986
+        width: 85
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61cd6a8e60a25b20800000000000000
+      internalID: 3121733888350470506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_7
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 1986
+        width: 85
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf044280ab154ba0800000000000000
+      internalID: -6105443343636623394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 2046
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a6fe957f781b3a0800000000000000
+      internalID: -6651385678213977486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 2048
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769a4bf88f0085220800000000000000
+      internalID: 2474729062802958695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 2013
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0e30e45c96fcac0800000000000000
+      internalID: -3832728461730651939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 2014
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96e1db4a3cc56a60800000000000000
+      internalID: 7666758491420354202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_12
+      rect:
+        serializedVersion: 2
+        x: 2345
+        y: 1986
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ca1872454788250800000000000000
+      internalID: 5947131212731624554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_13
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 1986
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6b33e7ceebe8220800000000000000
+      internalID: 2490137566921340615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 2007
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c817ad9aacda9480800000000000000
+      internalID: -8891551888942098233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1998
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7de67c1ccfa3510800000000000000
+      internalID: 1529812932650522538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 1992
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c987184c64e72a60800000000000000
+      internalID: 7649333645829179845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_17
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1768
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c1284d016894e10800000000000000
+      internalID: 2182422901280611476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_18
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1768
+        width: 75
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764c1b107528f1630800000000000000
+      internalID: 3899979112528331879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_19
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1768
+        width: 82
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e6f8ab49cf393b0800000000000000
+      internalID: -5506780203628663292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_20
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1768
+        width: 86
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2342ec8878d24f8d0800000000000000
+      internalID: -2813573807060671438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1768
+        width: 89
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8319e0577dd4fd320800000000000000
+      internalID: 2584870298911150392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1730
+        width: 115
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5231976927d746f0800000000000000
+      internalID: -700354644201622948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_23
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1723
+        width: 131
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ac0ff6a38f8fbc0800000000000000
+      internalID: -3748973759916094922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_24
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 1723
+        width: 131
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee680cf62b967b9f0800000000000000
+      internalID: -452777022427461906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_25
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 1768
+        width: 99
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e04e16eaca25c50800000000000000
+      internalID: 6652569464546266661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_26
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1723
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d674220ad273a2440800000000000000
+      internalID: 4911799012700604269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_27
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 1768
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c8a9aeabc39cf40800000000000000
+      internalID: 5749193172812729488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 1723
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa155e45adc3aa50800000000000000
+      internalID: 6531289994484849316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1733
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f3f9336a5f8d460800000000000000
+      internalID: 7266828092941745938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1740
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f212d07ac66807e40800000000000000
+      internalID: 5652165333567217967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 1729
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725effc69b0c15da0800000000000000
+      internalID: -5957768929404263129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_32
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1487
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6878c6bf6e6522e0800000000000000
+      internalID: -2151191820912527252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_33
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1487
+        width: 76
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c5e1a26c3885dc0800000000000000
+      internalID: -3650022610850390906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_34
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1487
+        width: 83
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b1e757e740483a0800000000000000
+      internalID: -6664196607417902239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_35
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1487
+        width: 88
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a42b37ed6a06f770800000000000000
+      internalID: 8644108001931371689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1487
+        width: 98
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74fd2191932e0660800000000000000
+      internalID: 7353854349655536762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1487
+        width: 143
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a595004fe07e7a610800000000000000
+      internalID: 1632527441354316122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1508
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1ab153c56fa75a0800000000000000
+      internalID: -6522630234404314630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1480
+        width: 160
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ab943c92df00870800000000000000
+      internalID: 8647189640363227763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 1480
+        width: 160
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e169dcf43b55504a0800000000000000
+      internalID: -6627797047979436514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_41
+      rect:
+        serializedVersion: 2
+        x: 2341
+        y: 1480
+        width: 160
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b4c4961605adea0800000000000000
+      internalID: -5847272786878510267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 1487
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46aae54bbab2f250800000000000000
+      internalID: 5977044968968726090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 1480
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfd4eee1da6cd370800000000000000
+      internalID: 8348665259126742994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1490
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6b24e43d9f2f4d0800000000000000
+      internalID: -3102142507358439768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 1497
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f00cd16b9ee6ef0800000000000000
+      internalID: -112895972245237966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1486
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b683967e2b6da30800000000000000
+      internalID: 4239772806188395288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_47
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1207
+        width: 68
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89ef20064245e520800000000000000
+      internalID: 2730661617488357774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_48
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1208
+        width: 73
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6542783a20e7f6070800000000000000
+      internalID: 8101832804461388886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_49
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1208
+        width: 81
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0203f04d0d6f5ac0800000000000000
+      internalID: -3864250051568926194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_50
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1208
+        width: 88
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69726f45995957d10800000000000000
+      internalID: 2122767285163009942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1208
+        width: 89
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b1f0815b27cd3d0800000000000000
+      internalID: -3180541114712122523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1208
+        width: 117
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c6a3932107599b0800000000000000
+      internalID: -5074026181591143301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1266
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650fb717a1ef44bd0800000000000000
+      internalID: -2646711291460456362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1258
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f067a39c7dce957b0800000000000000
+      internalID: -5234892680303315441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 1208
+        width: 132
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f974ef4e6921c50f0800000000000000
+      internalID: -1127005367453202529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_56
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 1208
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e59c041a9e8fb70800000000000000
+      internalID: 8933146739675323984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_57
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 1208
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7935e499f47914010800000000000000
+      internalID: 1171383746223297431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_58
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 1207
+        width: 129
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fbae3634224c4a0800000000000000
+      internalID: -6574091883219599461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 1249
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bf46e46468243e0800000000000000
+      internalID: -2070945242115933297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_60
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 927
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aa5c9f95a456180800000000000000
+      internalID: -9122803719866045952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_61
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 927
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c4d6e65e0d7dd20800000000000000
+      internalID: 3303338535518293050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_62
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 928
+        width: 84
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fe2fae55e2c1460800000000000000
+      internalID: 7213691649689579332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_63
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 928
+        width: 88
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab3948aa475fbc50800000000000000
+      internalID: 6683156350203673514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 928
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7fdb04672334190800000000000000
+      internalID: -7979478631296665626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 928
+        width: 86
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648aed5b0e2d84310800000000000000
+      internalID: 1389592347609573446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 928
+        width: 85
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53db22df291abc40800000000000000
+      internalID: 5528759185730949982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_67
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 928
+        width: 86
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d068ea4a82efa0b0800000000000000
+      internalID: -5715100318519762731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_68
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 928
+        width: 84
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8a880aa4e817ca0800000000000000
+      internalID: -6020874775645607720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 927
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ade847846beb0c0800000000000000
+      internalID: -4558005350542943671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_70
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 647
+        width: 71
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c5d32bc64dd53f0800000000000000
+      internalID: -910337986347049961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_71
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 648
+        width: 75
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53cfc30ce0126120800000000000000
+      internalID: 2405503756831540058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_72
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 648
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbaa36d569b6aa10800000000000000
+      internalID: 1920426138157099952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_73
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 648
+        width: 86
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eda16bf02a0a2d0800000000000000
+      internalID: -3269435141107556817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 648
+        width: 89
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429d326d4b76feac0800000000000000
+      internalID: -3823723532229813980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 704
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551c6d62ac070c1e0800000000000000
+      internalID: -2179618206110006955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 648
+        width: 117
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794c49305fc7378d0800000000000000
+      internalID: -2849796747426478953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 648
+        width: 131
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704dbfcc5b2f26a30800000000000000
+      internalID: 4207191864559522823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_78
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 648
+        width: 131
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1d8d979824585c0800000000000000
+      internalID: -4213888718113025628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 648
+        width: 130
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298c329ac7610e180800000000000000
+      internalID: -9088239323364210542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_80
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 676
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8a0decde6202700800000000000000
+      internalID: 513453160339122336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_81
+      rect:
+        serializedVersion: 2
+        x: 2622
+        y: 647
+        width: 71
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67467ac8a16c47880800000000000000
+      internalID: -8614042369921686410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 691
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45eb0f791c913f880800000000000000
+      internalID: -8578484545942143404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_83
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 367
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b292f80126320a70800000000000000
+      internalID: 8791648938092565175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_84
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 367
+        width: 76
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b565c136477497d00800000000000000
+      internalID: 970885759879632475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_85
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 367
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce498eb494569bc0800000000000000
+      internalID: -3776738239675019582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_86
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 367
+        width: 88
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecac90b699637900800000000000000
+      internalID: 681004064592145634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 367
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71750a841e7b8ff20800000000000000
+      internalID: 3456714892220847895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 365
+        width: 154
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecea893de2b41490800000000000000
+      internalID: -7776393924619604754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_89
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 375
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ff4a9a792e1a760800000000000000
+      internalID: 7467498798171094828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_90
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 359
+        width: 160
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831b5e22cd30821a0800000000000000
+      internalID: -6834208190521560776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_91
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 359
+        width: 160
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3967a9287eea0d830800000000000000
+      internalID: 4093964370631620243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_92
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 359
+        width: 160
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c3086731b126fc0800000000000000
+      internalID: -3503207789734380518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_93
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 359
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1748224def64c10800000000000000
+      internalID: 2037596068497355207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_94
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 367
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ffab1bcaef5e420800000000000000
+      internalID: 2658811172701798280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_95
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 88
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16933f765146371c0800000000000000
+      internalID: -4507148758966650527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_96
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 88
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f56d57de4f46e640800000000000000
+      internalID: 5108858027337672181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_97
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 88
+        width: 81
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16feb87e3f041d30800000000000000
+      internalID: 4401159496835986974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_98
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 88
+        width: 88
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815c829a6666b2970800000000000000
+      internalID: 8731184893698557208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_99
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 88
+        width: 90
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02cd4803f4f9f500800000000000000
+      internalID: 430644564044136970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_100
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 48
+        width: 126
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8011c3228361c70800000000000000
+      internalID: 8941395829878491324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_101
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 41
+        width: 132
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba15dc88760cf2800800000000000000
+      internalID: 589901627118145963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_102
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 41
+        width: 132
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7410ed29d37bed390800000000000000
+      internalID: -7791588830219468473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_103
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 41
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab23252112c24c50800000000000000
+      internalID: 6648089378845567915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_104
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 88
+        width: 97
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf991474b7a91650800000000000000
+      internalID: 6204174355163357101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_105
+      rect:
+        serializedVersion: 2
+        x: 2564
+        y: 41
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3913697e1d255d020800000000000000
+      internalID: 2365888240740086163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_106
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 88
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850823ce1cfd176f0800000000000000
+      internalID: -688523244026560424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_107
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 50
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a98cd1221cec4a0800000000000000
+      internalID: -6571102454014240104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_attack_108
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 59
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbab7ef24e87aa7a0800000000000000
+      internalID: -6365142201883182403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Medusa_attack_0: 5112399635602824015
+      Medusa_attack_1: 597138744638419466
+      Medusa_attack_10: -3832728461730651939
+      Medusa_attack_100: 8941395829878491324
+      Medusa_attack_101: 589901627118145963
+      Medusa_attack_102: -7791588830219468473
+      Medusa_attack_103: 6648089378845567915
+      Medusa_attack_104: 6204174355163357101
+      Medusa_attack_105: 2365888240740086163
+      Medusa_attack_106: -688523244026560424
+      Medusa_attack_107: -6571102454014240104
+      Medusa_attack_108: -6365142201883182403
+      Medusa_attack_11: 7666758491420354202
+      Medusa_attack_12: 5947131212731624554
+      Medusa_attack_13: 2490137566921340615
+      Medusa_attack_14: -8891551888942098233
+      Medusa_attack_15: 1529812932650522538
+      Medusa_attack_16: 7649333645829179845
+      Medusa_attack_17: 2182422901280611476
+      Medusa_attack_18: 3899979112528331879
+      Medusa_attack_19: -5506780203628663292
+      Medusa_attack_2: -4238326794008711076
+      Medusa_attack_20: -2813573807060671438
+      Medusa_attack_21: 2584870298911150392
+      Medusa_attack_22: -700354644201622948
+      Medusa_attack_23: -3748973759916094922
+      Medusa_attack_24: -452777022427461906
+      Medusa_attack_25: 6652569464546266661
+      Medusa_attack_26: 4911799012700604269
+      Medusa_attack_27: 5749193172812729488
+      Medusa_attack_28: 6531289994484849316
+      Medusa_attack_29: 7266828092941745938
+      Medusa_attack_3: 8625722801782053657
+      Medusa_attack_30: 5652165333567217967
+      Medusa_attack_31: -5957768929404263129
+      Medusa_attack_32: -2151191820912527252
+      Medusa_attack_33: -3650022610850390906
+      Medusa_attack_34: -6664196607417902239
+      Medusa_attack_35: 8644108001931371689
+      Medusa_attack_36: 7353854349655536762
+      Medusa_attack_37: 1632527441354316122
+      Medusa_attack_38: -6522630234404314630
+      Medusa_attack_39: 8647189640363227763
+      Medusa_attack_4: 6334247914143491025
+      Medusa_attack_40: -6627797047979436514
+      Medusa_attack_41: -5847272786878510267
+      Medusa_attack_42: 5977044968968726090
+      Medusa_attack_43: 8348665259126742994
+      Medusa_attack_44: -3102142507358439768
+      Medusa_attack_45: -112895972245237966
+      Medusa_attack_46: 4239772806188395288
+      Medusa_attack_47: 2730661617488357774
+      Medusa_attack_48: 8101832804461388886
+      Medusa_attack_49: -3864250051568926194
+      Medusa_attack_5: 625505384923016360
+      Medusa_attack_50: 2122767285163009942
+      Medusa_attack_51: -3180541114712122523
+      Medusa_attack_52: -5074026181591143301
+      Medusa_attack_53: -2646711291460456362
+      Medusa_attack_54: -5234892680303315441
+      Medusa_attack_55: -1127005367453202529
+      Medusa_attack_56: 8933146739675323984
+      Medusa_attack_57: 1171383746223297431
+      Medusa_attack_58: -6574091883219599461
+      Medusa_attack_59: -2070945242115933297
+      Medusa_attack_6: 3121733888350470506
+      Medusa_attack_60: -9122803719866045952
+      Medusa_attack_61: 3303338535518293050
+      Medusa_attack_62: 7213691649689579332
+      Medusa_attack_63: 6683156350203673514
+      Medusa_attack_64: -7979478631296665626
+      Medusa_attack_65: 1389592347609573446
+      Medusa_attack_66: 5528759185730949982
+      Medusa_attack_67: -5715100318519762731
+      Medusa_attack_68: -6020874775645607720
+      Medusa_attack_69: -4558005350542943671
+      Medusa_attack_7: -6105443343636623394
+      Medusa_attack_70: -910337986347049961
+      Medusa_attack_71: 2405503756831540058
+      Medusa_attack_72: 1920426138157099952
+      Medusa_attack_73: -3269435141107556817
+      Medusa_attack_74: -3823723532229813980
+      Medusa_attack_75: -2179618206110006955
+      Medusa_attack_76: -2849796747426478953
+      Medusa_attack_77: 4207191864559522823
+      Medusa_attack_78: -4213888718113025628
+      Medusa_attack_79: -9088239323364210542
+      Medusa_attack_8: -6651385678213977486
+      Medusa_attack_80: 513453160339122336
+      Medusa_attack_81: -8614042369921686410
+      Medusa_attack_82: -8578484545942143404
+      Medusa_attack_83: 8791648938092565175
+      Medusa_attack_84: 970885759879632475
+      Medusa_attack_85: -3776738239675019582
+      Medusa_attack_86: 681004064592145634
+      Medusa_attack_87: 3456714892220847895
+      Medusa_attack_88: -7776393924619604754
+      Medusa_attack_89: 7467498798171094828
+      Medusa_attack_9: 2474729062802958695
+      Medusa_attack_90: -6834208190521560776
+      Medusa_attack_91: 4093964370631620243
+      Medusa_attack_92: -3503207789734380518
+      Medusa_attack_93: 2037596068497355207
+      Medusa_attack_94: 2658811172701798280
+      Medusa_attack_95: -4507148758966650527
+      Medusa_attack_96: 5108858027337672181
+      Medusa_attack_97: 4401159496835986974
+      Medusa_attack_98: 8731184893698557208
+      Medusa_attack_99: 430644564044136970
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

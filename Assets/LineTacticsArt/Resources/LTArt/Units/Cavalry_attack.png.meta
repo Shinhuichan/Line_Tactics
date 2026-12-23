@@ -1,0 +1,2392 @@
+fileFormatVersion: 2
+guid: c428c413bf3af8f43b3ac9b428e64ba1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3487887148626842381
+    second: Cavalry_attack_0
+  - first:
+      213: -7997867456765407121
+    second: Cavalry_attack_1
+  - first:
+      213: 4760464750679494134
+    second: Cavalry_attack_2
+  - first:
+      213: 7730458523449076711
+    second: Cavalry_attack_3
+  - first:
+      213: 7017158386495585926
+    second: Cavalry_attack_4
+  - first:
+      213: -5963122638351828543
+    second: Cavalry_attack_5
+  - first:
+      213: 7723789406414998869
+    second: Cavalry_attack_6
+  - first:
+      213: -3933669884118061911
+    second: Cavalry_attack_7
+  - first:
+      213: -5864549787539752473
+    second: Cavalry_attack_8
+  - first:
+      213: 6642176990276885202
+    second: Cavalry_attack_9
+  - first:
+      213: -3537739327323013598
+    second: Cavalry_attack_10
+  - first:
+      213: -5343158766708148465
+    second: Cavalry_attack_11
+  - first:
+      213: -6120647273471958903
+    second: Cavalry_attack_12
+  - first:
+      213: -123895795012736902
+    second: Cavalry_attack_13
+  - first:
+      213: -2167296574752938548
+    second: Cavalry_attack_14
+  - first:
+      213: 5936329730298365110
+    second: Cavalry_attack_15
+  - first:
+      213: -6936652925697670094
+    second: Cavalry_attack_16
+  - first:
+      213: -2227795172238916068
+    second: Cavalry_attack_17
+  - first:
+      213: -5879798735132238788
+    second: Cavalry_attack_18
+  - first:
+      213: -7382236778067832765
+    second: Cavalry_attack_19
+  - first:
+      213: -1015165850355851709
+    second: Cavalry_attack_20
+  - first:
+      213: 5662462082311917602
+    second: Cavalry_attack_21
+  - first:
+      213: -6415246680720697312
+    second: Cavalry_attack_22
+  - first:
+      213: -6217873681089125754
+    second: Cavalry_attack_23
+  - first:
+      213: -6208317752833660798
+    second: Cavalry_attack_24
+  - first:
+      213: 119317782086905886
+    second: Cavalry_attack_25
+  - first:
+      213: -3054635178514113554
+    second: Cavalry_attack_26
+  - first:
+      213: -1616970108072786282
+    second: Cavalry_attack_27
+  - first:
+      213: 2156054312250307182
+    second: Cavalry_attack_28
+  - first:
+      213: 2950059976017375949
+    second: Cavalry_attack_29
+  - first:
+      213: 4689787608898711284
+    second: Cavalry_attack_30
+  - first:
+      213: -2283047192176071956
+    second: Cavalry_attack_31
+  - first:
+      213: 7949043216384103480
+    second: Cavalry_attack_32
+  - first:
+      213: 2969066711909028214
+    second: Cavalry_attack_33
+  - first:
+      213: 5378290825126048660
+    second: Cavalry_attack_34
+  - first:
+      213: 320038555837445663
+    second: Cavalry_attack_35
+  - first:
+      213: -8414466438125193557
+    second: Cavalry_attack_36
+  - first:
+      213: 6565907014643122465
+    second: Cavalry_attack_37
+  - first:
+      213: -7531001919643266120
+    second: Cavalry_attack_38
+  - first:
+      213: -8180862488908883432
+    second: Cavalry_attack_39
+  - first:
+      213: 1420025602151295928
+    second: Cavalry_attack_40
+  - first:
+      213: -8778437301752990119
+    second: Cavalry_attack_41
+  - first:
+      213: -6449266224671808445
+    second: Cavalry_attack_42
+  - first:
+      213: -3423176663851448485
+    second: Cavalry_attack_43
+  - first:
+      213: -1022881883476013990
+    second: Cavalry_attack_44
+  - first:
+      213: -1953972472292531566
+    second: Cavalry_attack_45
+  - first:
+      213: 3264322008241376415
+    second: Cavalry_attack_46
+  - first:
+      213: 6563828986314421457
+    second: Cavalry_attack_47
+  - first:
+      213: -3859255935973921894
+    second: Cavalry_attack_48
+  - first:
+      213: 6073593743376058786
+    second: Cavalry_attack_49
+  - first:
+      213: -1052099165493840404
+    second: Cavalry_attack_50
+  - first:
+      213: 7501120397424742664
+    second: Cavalry_attack_51
+  - first:
+      213: 742543300293433739
+    second: Cavalry_attack_52
+  - first:
+      213: 1964710173488377220
+    second: Cavalry_attack_53
+  - first:
+      213: -7607024135961530655
+    second: Cavalry_attack_54
+  - first:
+      213: -2311098573680366482
+    second: Cavalry_attack_55
+  - first:
+      213: 7022944244111444561
+    second: Cavalry_attack_56
+  - first:
+      213: -7732482941120776011
+    second: Cavalry_attack_57
+  - first:
+      213: 1144598872045160181
+    second: Cavalry_attack_58
+  - first:
+      213: 5672911695457666947
+    second: Cavalry_attack_59
+  - first:
+      213: -5568094009721573789
+    second: Cavalry_attack_60
+  - first:
+      213: -8050382105156634144
+    second: Cavalry_attack_61
+  - first:
+      213: -2593930764455222689
+    second: Cavalry_attack_62
+  - first:
+      213: -5290151527401934280
+    second: Cavalry_attack_63
+  - first:
+      213: 6584128142010208699
+    second: Cavalry_attack_64
+  - first:
+      213: 4580997551510073397
+    second: Cavalry_attack_65
+  - first:
+      213: -3553933701339698244
+    second: Cavalry_attack_66
+  - first:
+      213: 6920233162602015053
+    second: Cavalry_attack_67
+  - first:
+      213: -2490077868585305771
+    second: Cavalry_attack_68
+  - first:
+      213: 1368647137570805807
+    second: Cavalry_attack_69
+  - first:
+      213: 4980415218036337650
+    second: Cavalry_attack_70
+  - first:
+      213: -2077144747479523680
+    second: Cavalry_attack_71
+  - first:
+      213: 6881081902088142358
+    second: Cavalry_attack_72
+  - first:
+      213: 1045941367678766638
+    second: Cavalry_attack_73
+  - first:
+      213: -2280367652614116132
+    second: Cavalry_attack_74
+  - first:
+      213: 1669729483850436854
+    second: Cavalry_attack_75
+  - first:
+      213: -2661120828151552219
+    second: Cavalry_attack_76
+  - first:
+      213: -3862735939711174595
+    second: Cavalry_attack_77
+  - first:
+      213: 4664984532359954462
+    second: Cavalry_attack_78
+  - first:
+      213: 4267517662114005085
+    second: Cavalry_attack_79
+  - first:
+      213: 3078946534059982360
+    second: Cavalry_attack_80
+  - first:
+      213: -1457132727737523507
+    second: Cavalry_attack_81
+  - first:
+      213: 7852818933200779372
+    second: Cavalry_attack_82
+  - first:
+      213: 948579798751031566
+    second: Cavalry_attack_83
+  - first:
+      213: 8034914101136121975
+    second: Cavalry_attack_84
+  - first:
+      213: -1628013277670790194
+    second: Cavalry_attack_85
+  - first:
+      213: -7489224146866983561
+    second: Cavalry_attack_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cavalry_attack_0
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1917
+        width: 54
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc62713e19889fc0800000000000000
+      internalID: -3487887148626842381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_1
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1917
+        width: 54
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6057de2cedd10190800000000000000
+      internalID: -7997867456765407121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_2
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1917
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd050ef771901240800000000000000
+      internalID: 4760464750679494134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1917
+        width: 54
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eba211c11b184b60800000000000000
+      internalID: 7730458523449076711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1917
+        width: 54
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ef8bfbf54f16160800000000000000
+      internalID: 7017158386495585926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1977
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9f2fced8bbe3da0800000000000000
+      internalID: -5963122638351828543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1915
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d8a41fa89603b60800000000000000
+      internalID: 7723789406414998869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1916
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acad75f41cc869c0800000000000000
+      internalID: -3933669884118061911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1915
+        width: 55
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b91a3a0fec9ea0800000000000000
+      internalID: -5864549787539752473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 1917
+        width: 54
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da1ab8e7c0cd2c50800000000000000
+      internalID: 6642176990276885202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 1917
+        width: 54
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e7bf653dc67eec0800000000000000
+      internalID: -3537739327323013598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 1901
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07b8d3396949d5b0800000000000000
+      internalID: -5343158766708148465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_12
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 1902
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980ad3dbbb71f0ba0800000000000000
+      internalID: -6120647273471958903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1657
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78e91d4e65d74ef0800000000000000
+      internalID: -123895795012736902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_14
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1657
+        width: 77
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc52ee28f373ce1e0800000000000000
+      internalID: -2167296574752938548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_15
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1657
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4460c0074126250800000000000000
+      internalID: 5936329730298365110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_16
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1657
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234cd918aee0cbf90800000000000000
+      internalID: -6936652925697670094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1657
+        width: 85
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c168e5e18184511e0800000000000000
+      internalID: -2227795172238916068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1653
+        width: 130
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cd6a1f332c66ea0800000000000000
+      internalID: -5879798735132238788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 1654
+        width: 103
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340517b53c60d8990800000000000000
+      internalID: -7382236778067832765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1647
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e9e65a90869e1f0800000000000000
+      internalID: -1015165850355851709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_21
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 1671
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220125a434b159e40800000000000000
+      internalID: 5662462082311917602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_22
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 1657
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0289321222778f6a0800000000000000
+      internalID: -6415246680720697312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_23
+      rect:
+        serializedVersion: 2
+        x: 2467
+        y: 1657
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682ae6ca4dca5b9a0800000000000000
+      internalID: -6217873681089125754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_24
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1398
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288299995ef97d9a0800000000000000
+      internalID: -6208317752833660798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_25
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1398
+        width: 102
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e107da004e6e7a100800000000000000
+      internalID: 119317782086905886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_26
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1398
+        width: 110
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb11424d71cb95d0800000000000000
+      internalID: -3054635178514113554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_27
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1398
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69685e7f04e5f89e0800000000000000
+      internalID: -1616970108072786282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1398
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f02649f7dbed10800000000000000
+      internalID: 2156054312250307182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1398
+        width: 158
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2fc980be7b0f820800000000000000
+      internalID: 2950059976017375949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 1398
+        width: 144
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4feaf649bf8751140800000000000000
+      internalID: 4689787608898711284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1398
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea64e0ccacf050e0800000000000000
+      internalID: -2283047192176071956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_32
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 1398
+        width: 120
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8349dc080bca05e60800000000000000
+      internalID: 7949043216384103480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_33
+      rect:
+        serializedVersion: 2
+        x: 2456
+        y: 1398
+        width: 102
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67156c5917e343920800000000000000
+      internalID: 2969066711909028214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_34
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1129
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4937162920783aa40800000000000000
+      internalID: 5378290825126048660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_35
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1129
+        width: 86
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16be13fe51017400800000000000000
+      internalID: 320038555837445663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_36
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1129
+        width: 91
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6f9153b5fc93b80800000000000000
+      internalID: -8414466438125193557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_37
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1129
+        width: 88
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1218c0464a9ce1b50800000000000000
+      internalID: 6565907014643122465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1129
+        width: 99
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3d0e0b7a18c7790800000000000000
+      internalID: -7531001919643266120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 1129
+        width: 127
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a944019ecb77e80800000000000000
+      internalID: -8180862488908883432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 1129
+        width: 114
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb2034f2c1f4b310800000000000000
+      internalID: 1420025602151295928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 1129
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95679f1c8c9bc2680800000000000000
+      internalID: -8778437301752990119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 1129
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3442380d98a9f76a0800000000000000
+      internalID: -6449266224671808445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2469
+        y: 1129
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b574ab306fe6e70d0800000000000000
+      internalID: -3423176663851448485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_44
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 861
+        width: 54
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cca30b85efdc1f0800000000000000
+      internalID: -1022881883476013990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_45
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 861
+        width: 54
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292ac18936812e4e0800000000000000
+      internalID: -1953972472292531566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_46
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 861
+        width: 54
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c87b542933d4d20800000000000000
+      internalID: 3264322008241376415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_47
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 861
+        width: 54
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4fea7bfa7671b50800000000000000
+      internalID: 6563828986314421457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 861
+        width: 54
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9be4f66c2b217ac0800000000000000
+      internalID: -3859255935973921894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 861
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a907ff845db94450800000000000000
+      internalID: 6073593743376058786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 891
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5314c12613661f0800000000000000
+      internalID: -1052099165493840404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 861
+        width: 54
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80150f14245591860800000000000000
+      internalID: 7501120397424742664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 861
+        width: 55
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89165c823b0e4a00800000000000000
+      internalID: 742543300293433739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_53
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 861
+        width: 54
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dee594e7d044b10800000000000000
+      internalID: 1964710173488377220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_54
+      rect:
+        serializedVersion: 2
+        x: 2478
+        y: 861
+        width: 54
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eea0322adb6e6690800000000000000
+      internalID: -7607024135961530655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_55
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 601
+        width: 79
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6caeda87145defd0800000000000000
+      internalID: -2311098573680366482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_56
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 601
+        width: 77
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a03a3b492867160800000000000000
+      internalID: 7022944244111444561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_57
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 601
+        width: 78
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b87ab6cbb3b0b490800000000000000
+      internalID: -7732482941120776011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_58
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 601
+        width: 77
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6809a1c9e62ef00800000000000000
+      internalID: 1144598872045160181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 601
+        width: 84
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387c9e1712b3abe40800000000000000
+      internalID: 5672911695457666947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 601
+        width: 121
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ea09acff72ab2b0800000000000000
+      internalID: -5568094009721573789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 650
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e93afbc02c474090800000000000000
+      internalID: -8050382105156634144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 601
+        width: 102
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5260b486b1800cd0800000000000000
+      internalID: -2593930764455222689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 601
+        width: 104
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832b739d63b9596b0800000000000000
+      internalID: -5290151527401934280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_64
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 601
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1db2439a58f5b50800000000000000
+      internalID: 6584128142010208699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_65
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 601
+        width: 79
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53031be7009f29f30800000000000000
+      internalID: 4580997551510073397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_66
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 342
+        width: 102
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbab50d024edaec0800000000000000
+      internalID: -3553933701339698244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_67
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 342
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4965cb756b990060800000000000000
+      internalID: 6920233162602015053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_68
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 342
+        width: 110
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55939eb1f57717dd0800000000000000
+      internalID: -2490077868585305771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_69
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 342
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2853c9f1596ef210800000000000000
+      internalID: 1368647137570805807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 342
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb6101e04dfd1540800000000000000
+      internalID: 4980415218036337650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 342
+        width: 159
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae1a6b7bdf7c23e0800000000000000
+      internalID: -2077144747479523680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 410
+        width: 50
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e355c48838e7f50800000000000000
+      internalID: 6881081902088142358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 342
+        width: 144
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e016cd12ee38e00800000000000000
+      internalID: 1045941367678766638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 342
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdce4aca3b18a50e0800000000000000
+      internalID: -2280367652614116132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_75
+      rect:
+        serializedVersion: 2
+        x: 2169
+        y: 342
+        width: 121
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0d6e37e121c2710800000000000000
+      internalID: 1669729483850436854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_76
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 342
+        width: 102
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52722adb4bcc11bd0800000000000000
+      internalID: -2661120828151552219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_77
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 73
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d387164e02ec46ac0800000000000000
+      internalID: -3862735939711174595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_78
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 73
+        width: 86
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10c10e47ba5db040800000000000000
+      internalID: 4664984532359954462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_79
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 73
+        width: 91
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50c20314b4493b30800000000000000
+      internalID: 4267517662114005085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_80
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 73
+        width: 88
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eb01d4f8d9aba20800000000000000
+      internalID: 3078946534059982360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 73
+        width: 99
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2eb9c118937cbe0800000000000000
+      internalID: -1457132727737523507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 69
+        width: 126
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68f4e6b631dafc60800000000000000
+      internalID: 7852818933200779372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 70
+        width: 115
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01baa91d480a2d00800000000000000
+      internalID: 948579798751031566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 71
+        width: 112
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770eefeddcfb18f60800000000000000
+      internalID: 8034914101136121975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_85
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 73
+        width: 96
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb20deac822869e0800000000000000
+      internalID: -1628013277670790194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_attack_86
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 73
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d27ba615ee01890800000000000000
+      internalID: -7489224146866983561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cavalry_attack_0: -3487887148626842381
+      Cavalry_attack_1: -7997867456765407121
+      Cavalry_attack_10: -3537739327323013598
+      Cavalry_attack_11: -5343158766708148465
+      Cavalry_attack_12: -6120647273471958903
+      Cavalry_attack_13: -123895795012736902
+      Cavalry_attack_14: -2167296574752938548
+      Cavalry_attack_15: 5936329730298365110
+      Cavalry_attack_16: -6936652925697670094
+      Cavalry_attack_17: -2227795172238916068
+      Cavalry_attack_18: -5879798735132238788
+      Cavalry_attack_19: -7382236778067832765
+      Cavalry_attack_2: 4760464750679494134
+      Cavalry_attack_20: -1015165850355851709
+      Cavalry_attack_21: 5662462082311917602
+      Cavalry_attack_22: -6415246680720697312
+      Cavalry_attack_23: -6217873681089125754
+      Cavalry_attack_24: -6208317752833660798
+      Cavalry_attack_25: 119317782086905886
+      Cavalry_attack_26: -3054635178514113554
+      Cavalry_attack_27: -1616970108072786282
+      Cavalry_attack_28: 2156054312250307182
+      Cavalry_attack_29: 2950059976017375949
+      Cavalry_attack_3: 7730458523449076711
+      Cavalry_attack_30: 4689787608898711284
+      Cavalry_attack_31: -2283047192176071956
+      Cavalry_attack_32: 7949043216384103480
+      Cavalry_attack_33: 2969066711909028214
+      Cavalry_attack_34: 5378290825126048660
+      Cavalry_attack_35: 320038555837445663
+      Cavalry_attack_36: -8414466438125193557
+      Cavalry_attack_37: 6565907014643122465
+      Cavalry_attack_38: -7531001919643266120
+      Cavalry_attack_39: -8180862488908883432
+      Cavalry_attack_4: 7017158386495585926
+      Cavalry_attack_40: 1420025602151295928
+      Cavalry_attack_41: -8778437301752990119
+      Cavalry_attack_42: -6449266224671808445
+      Cavalry_attack_43: -3423176663851448485
+      Cavalry_attack_44: -1022881883476013990
+      Cavalry_attack_45: -1953972472292531566
+      Cavalry_attack_46: 3264322008241376415
+      Cavalry_attack_47: 6563828986314421457
+      Cavalry_attack_48: -3859255935973921894
+      Cavalry_attack_49: 6073593743376058786
+      Cavalry_attack_5: -5963122638351828543
+      Cavalry_attack_50: -1052099165493840404
+      Cavalry_attack_51: 7501120397424742664
+      Cavalry_attack_52: 742543300293433739
+      Cavalry_attack_53: 1964710173488377220
+      Cavalry_attack_54: -7607024135961530655
+      Cavalry_attack_55: -2311098573680366482
+      Cavalry_attack_56: 7022944244111444561
+      Cavalry_attack_57: -7732482941120776011
+      Cavalry_attack_58: 1144598872045160181
+      Cavalry_attack_59: 5672911695457666947
+      Cavalry_attack_6: 7723789406414998869
+      Cavalry_attack_60: -5568094009721573789
+      Cavalry_attack_61: -8050382105156634144
+      Cavalry_attack_62: -2593930764455222689
+      Cavalry_attack_63: -5290151527401934280
+      Cavalry_attack_64: 6584128142010208699
+      Cavalry_attack_65: 4580997551510073397
+      Cavalry_attack_66: -3553933701339698244
+      Cavalry_attack_67: 6920233162602015053
+      Cavalry_attack_68: -2490077868585305771
+      Cavalry_attack_69: 1368647137570805807
+      Cavalry_attack_7: -3933669884118061911
+      Cavalry_attack_70: 4980415218036337650
+      Cavalry_attack_71: -2077144747479523680
+      Cavalry_attack_72: 6881081902088142358
+      Cavalry_attack_73: 1045941367678766638
+      Cavalry_attack_74: -2280367652614116132
+      Cavalry_attack_75: 1669729483850436854
+      Cavalry_attack_76: -2661120828151552219
+      Cavalry_attack_77: -3862735939711174595
+      Cavalry_attack_78: 4664984532359954462
+      Cavalry_attack_79: 4267517662114005085
+      Cavalry_attack_8: -5864549787539752473
+      Cavalry_attack_80: 3078946534059982360
+      Cavalry_attack_81: -1457132727737523507
+      Cavalry_attack_82: 7852818933200779372
+      Cavalry_attack_83: 948579798751031566
+      Cavalry_attack_84: 8034914101136121975
+      Cavalry_attack_85: -1628013277670790194
+      Cavalry_attack_86: -7489224146866983561
+      Cavalry_attack_9: 6642176990276885202
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

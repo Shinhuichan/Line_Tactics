@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 5ff5c4b1a21f4254fa2d2414eaf2fc9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4683706014293188645
+    second: Shielder_death_0
+  - first:
+      213: 520683160337915077
+    second: Shielder_death_1
+  - first:
+      213: -3041047598542397936
+    second: Shielder_death_2
+  - first:
+      213: 7503417149558274923
+    second: Shielder_death_3
+  - first:
+      213: 3609487058861316064
+    second: Shielder_death_4
+  - first:
+      213: -8156351886776912308
+    second: Shielder_death_5
+  - first:
+      213: 7387243738568184143
+    second: Shielder_death_6
+  - first:
+      213: 4342315643089939521
+    second: Shielder_death_7
+  - first:
+      213: 6261798646988082230
+    second: Shielder_death_8
+  - first:
+      213: 6011822526776834363
+    second: Shielder_death_9
+  - first:
+      213: -2822144366834615261
+    second: Shielder_death_10
+  - first:
+      213: 3239294339512757723
+    second: Shielder_death_11
+  - first:
+      213: -5741534607526815042
+    second: Shielder_death_12
+  - first:
+      213: 477664205066153355
+    second: Shielder_death_13
+  - first:
+      213: -7362119211437205258
+    second: Shielder_death_14
+  - first:
+      213: 5215474467519148650
+    second: Shielder_death_15
+  - first:
+      213: -2636540141767611420
+    second: Shielder_death_16
+  - first:
+      213: -7978317584671125666
+    second: Shielder_death_17
+  - first:
+      213: -2431137771038508976
+    second: Shielder_death_18
+  - first:
+      213: 6616498841136575908
+    second: Shielder_death_19
+  - first:
+      213: -8697272683310295417
+    second: Shielder_death_20
+  - first:
+      213: 2164596832713440842
+    second: Shielder_death_21
+  - first:
+      213: 180691663919047640
+    second: Shielder_death_22
+  - first:
+      213: 1202785775992123011
+    second: Shielder_death_23
+  - first:
+      213: 1125300532801211884
+    second: Shielder_death_24
+  - first:
+      213: -1086328988862008293
+    second: Shielder_death_25
+  - first:
+      213: -2403102149692882592
+    second: Shielder_death_26
+  - first:
+      213: 1773215455963662892
+    second: Shielder_death_27
+  - first:
+      213: -6134957163038886639
+    second: Shielder_death_28
+  - first:
+      213: 7087987046460892208
+    second: Shielder_death_29
+  - first:
+      213: -6732521923190881753
+    second: Shielder_death_30
+  - first:
+      213: 8584770260138050266
+    second: Shielder_death_31
+  - first:
+      213: -2280675100292191244
+    second: Shielder_death_32
+  - first:
+      213: 3536264936094226083
+    second: Shielder_death_33
+  - first:
+      213: 5321298019054276367
+    second: Shielder_death_34
+  - first:
+      213: -2358832789373736936
+    second: Shielder_death_35
+  - first:
+      213: -2128391060716738394
+    second: Shielder_death_36
+  - first:
+      213: 3371619939285081749
+    second: Shielder_death_37
+  - first:
+      213: 6865671103780544832
+    second: Shielder_death_38
+  - first:
+      213: 1541104386086604625
+    second: Shielder_death_39
+  - first:
+      213: -3934166801276939179
+    second: Shielder_death_40
+  - first:
+      213: 1510642820412920466
+    second: Shielder_death_41
+  - first:
+      213: 7397295839183356871
+    second: Shielder_death_42
+  - first:
+      213: 6231021445108904380
+    second: Shielder_death_43
+  - first:
+      213: 3319544321749364116
+    second: Shielder_death_44
+  - first:
+      213: 2974063491925259068
+    second: Shielder_death_45
+  - first:
+      213: 5778693262524835623
+    second: Shielder_death_46
+  - first:
+      213: 7663002530488927589
+    second: Shielder_death_47
+  - first:
+      213: 8352886957441620120
+    second: Shielder_death_48
+  - first:
+      213: 7166676874851202927
+    second: Shielder_death_49
+  - first:
+      213: 2302567711195737389
+    second: Shielder_death_50
+  - first:
+      213: -8143959333869091604
+    second: Shielder_death_51
+  - first:
+      213: 4637325425871482198
+    second: Shielder_death_52
+  - first:
+      213: 5839866998965579795
+    second: Shielder_death_53
+  - first:
+      213: 2481162245389817053
+    second: Shielder_death_54
+  - first:
+      213: -3151906563623370363
+    second: Shielder_death_55
+  - first:
+      213: -6738080497550766083
+    second: Shielder_death_56
+  - first:
+      213: -562591887275030591
+    second: Shielder_death_57
+  - first:
+      213: -6301257433983448149
+    second: Shielder_death_58
+  - first:
+      213: -3041594823520922186
+    second: Shielder_death_59
+  - first:
+      213: 4654591590401601397
+    second: Shielder_death_60
+  - first:
+      213: 4401870058262368972
+    second: Shielder_death_61
+  - first:
+      213: 2182923286989623049
+    second: Shielder_death_62
+  - first:
+      213: 3753229191930245891
+    second: Shielder_death_63
+  - first:
+      213: -8414498647076002039
+    second: Shielder_death_64
+  - first:
+      213: -4770490643399828273
+    second: Shielder_death_65
+  - first:
+      213: 145814725640918916
+    second: Shielder_death_66
+  - first:
+      213: -6613114643494971247
+    second: Shielder_death_67
+  - first:
+      213: -2634786451724089474
+    second: Shielder_death_68
+  - first:
+      213: 4271378866896762900
+    second: Shielder_death_69
+  - first:
+      213: -548782728195302870
+    second: Shielder_death_70
+  - first:
+      213: 7482427513160932348
+    second: Shielder_death_71
+  - first:
+      213: -7169916915898828234
+    second: Shielder_death_72
+  - first:
+      213: 366781501012219489
+    second: Shielder_death_73
+  - first:
+      213: 6793850891323804739
+    second: Shielder_death_74
+  - first:
+      213: -4576838887013875779
+    second: Shielder_death_75
+  - first:
+      213: 358516169183523610
+    second: Shielder_death_76
+  - first:
+      213: -7020090999508614921
+    second: Shielder_death_77
+  - first:
+      213: -6476972916168990584
+    second: Shielder_death_78
+  - first:
+      213: -7260336478069766688
+    second: Shielder_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shielder_death_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1154
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf91b10232200fb0800000000000000
+      internalID: -4683706014293188645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1154
+        width: 60
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc187c5396d93700800000000000000
+      internalID: 520683160337915077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1154
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e53df32570cc5d0800000000000000
+      internalID: -3041047598542397936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1149
+        width: 89
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bbef8842e712860800000000000000
+      internalID: 7503417149558274923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_4
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1146
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e75ccc2b59771230800000000000000
+      internalID: 3609487058861316064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_5
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1144
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4633955c21dece80800000000000000
+      internalID: -8156351886776912308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_6
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1145
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41d59a7a03c48660800000000000000
+      internalID: 7387243738568184143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_7
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1143
+        width: 96
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c6ff02211034c30800000000000000
+      internalID: 4342315643089939521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_8
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1143
+        width: 96
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c0fb861b066e650800000000000000
+      internalID: 6261798646988082230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_9
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1143
+        width: 96
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3979317cb84e6350800000000000000
+      internalID: 6011822526776834363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cf3f596aab5d8d0800000000000000
+      internalID: -2822144366834615261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 993
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd679d0a0944fc20800000000000000
+      internalID: 3239294339512757723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_12
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 993
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba90c4c1b8f150b0800000000000000
+      internalID: -5741534607526815042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_13
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 991
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d23e0501101a600800000000000000
+      internalID: 477664205066153355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_14
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 987
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d438559f74d990800000000000000
+      internalID: -7362119211437205258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_15
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 985
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62399b3566116840800000000000000
+      internalID: 5215474467519148650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_16
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 986
+        width: 81
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb22e5c5b0296bd0800000000000000
+      internalID: -2636540141767611420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_17
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 985
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fcc6c7d62574190800000000000000
+      internalID: -7978317584671125666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_18
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 985
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058f635f31dd24ed0800000000000000
+      internalID: -2431137771038508976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_19
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 985
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5babae3a682db50800000000000000
+      internalID: 6616498841136575908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 833
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786d49c13941d4780800000000000000
+      internalID: -8697272683310295417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_21
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 833
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ef1dfc9513a0e10800000000000000
+      internalID: 2164596832713440842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_22
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 833
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3e4c96c12f18200800000000000000
+      internalID: 180691663919047640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_23
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 833
+        width: 76
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e27e66a4721b010800000000000000
+      internalID: 1202785775992123011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_24
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 833
+        width: 91
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced8c2b5fdedd9f00800000000000000
+      internalID: 1125300532801211884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_25
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 833
+        width: 91
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14bbad4a859ce0f0800000000000000
+      internalID: -1086328988862008293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_26
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 833
+        width: 91
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0610498b35776aed0800000000000000
+      internalID: -2403102149692882592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_27
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 832
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a42f2ff0abb9810800000000000000
+      internalID: 1773215455963662892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_28
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 832
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11534d0f6f04cdaa0800000000000000
+      internalID: -6134957163038886639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_29
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 832
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0342fdc3aa69d5260800000000000000
+      internalID: 7087987046460892208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 673
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7228da53bf64192a0800000000000000
+      internalID: -6732521923190881753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_31
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2cdd9411b332770800000000000000
+      internalID: 8584770260138050266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_32
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 673
+        width: 67
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb610f641a6950e0800000000000000
+      internalID: -2280675100292191244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_33
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 671
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6d0933936531130800000000000000
+      internalID: 3536264936094226083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 669
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f48b9da5c09d940800000000000000
+      internalID: 5321298019054276367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_35
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 668
+        width: 88
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818a5d0631eb34fd0800000000000000
+      internalID: -2358832789373736936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_36
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 669
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8acd26b9f6672e0800000000000000
+      internalID: -2128391060716738394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_37
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 665
+        width: 89
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e16be98766ace20800000000000000
+      internalID: 3371619939285081749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_38
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 665
+        width: 89
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041e0853e73c74f50800000000000000
+      internalID: 6865671103780544832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_39
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 665
+        width: 89
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f0d76264a136510800000000000000
+      internalID: 1541104386086604625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_40
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 514
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554d0ca63280769c0800000000000000
+      internalID: -3934166801276939179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_41
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 514
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292d43534a1e6f410800000000000000
+      internalID: 1510642820412920466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_42
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 514
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3cff88f5978a660800000000000000
+      internalID: 7397295839183356871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_43
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 509
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1be8fadf8097650800000000000000
+      internalID: 6231021445108904380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_44
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 506
+        width: 95
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d290219f3611e20800000000000000
+      internalID: 3319544321749364116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_45
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 504
+        width: 96
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33b9a71dfef54920800000000000000
+      internalID: 2974063491925259068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_46
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 505
+        width: 96
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7276cbac7ea023050800000000000000
+      internalID: 5778693262524835623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_47
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 501
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56546be7334785a60800000000000000
+      internalID: 7663002530488927589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_48
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 501
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8981d4bae6a6be370800000000000000
+      internalID: 8352886957441620120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_49
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 501
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f673381a5a6257360800000000000000
+      internalID: 7166676874851202927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_50
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 353
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d2b11422d54ff10800000000000000
+      internalID: 2302567711195737389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_51
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 353
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce481876228dafe80800000000000000
+      internalID: -8143959333869091604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_52
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 353
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65de4fcb7e61b5040800000000000000
+      internalID: 4637325425871482198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_53
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 351
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310bed838106b0150800000000000000
+      internalID: 5839866998965579795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_54
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 349
+        width: 82
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4129a9aebde6220800000000000000
+      internalID: 2481162245389817053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_55
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 348
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581c10e0ead2244d0800000000000000
+      internalID: -3151906563623370363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_56
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 349
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffcf73cc778d72a0800000000000000
+      internalID: -6738080497550766083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_57
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 345
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c78475c8a54138f0800000000000000
+      internalID: -562591887275030591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_58
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 345
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab8021dfbf6d88a0800000000000000
+      internalID: -6301257433983448149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_59
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 345
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b55e518f951ac5d0800000000000000
+      internalID: -3041594823520922186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_60
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 193
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f6860f36e689040800000000000000
+      internalID: 4654591590401601397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_61
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc21822fe75961d30800000000000000
+      internalID: 4401870058262368972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_62
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 193
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90fc1f4f92d4b4e10800000000000000
+      internalID: 2182923286989623049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 193
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303f0a98016261430800000000000000
+      internalID: 3753229191930245891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_64
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 193
+        width: 91
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907a70aff02b93b80800000000000000
+      internalID: -8414498647076002039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_65
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 190
+        width: 93
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc14d3f800dbcdb0800000000000000
+      internalID: -4770490643399828273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_66
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 191
+        width: 91
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48719dc68b9060200800000000000000
+      internalID: 145814725640918916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_67
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 188
+        width: 92
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1985c8ff44f7934a0800000000000000
+      internalID: -6613114643494971247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_68
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 188
+        width: 92
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7749fd8eab5f6bd0800000000000000
+      internalID: -2634786451724089474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_69
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 188
+        width: 92
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418fd7ed27cf64b30800000000000000
+      internalID: 4271378866896762900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_70
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a9c0b24055268f0800000000000000
+      internalID: -548782728195302870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_71
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 33
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb119bfd2ce6d760800000000000000
+      internalID: 7482427513160932348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_72
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 33
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a39c68d865f7c90800000000000000
+      internalID: -7169916915898828234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_73
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 31
+        width: 72
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1669406f4d1171500800000000000000
+      internalID: 366781501012219489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_74
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 29
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c835ae36b984e50800000000000000
+      internalID: 6793850891323804739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_75
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 28
+        width: 88
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff759084dcb70c0800000000000000
+      internalID: -4576838887013875779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_76
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 29
+        width: 86
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13fa6e6e84b9f400800000000000000
+      internalID: 358516169183523610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_77
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 28
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f04f531e60a39e90800000000000000
+      internalID: -7020090999508614921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_78
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 28
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880ebeff27b2d16a0800000000000000
+      internalID: -6476972916168990584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_death_79
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 28
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e547daa07a1e3b90800000000000000
+      internalID: -7260336478069766688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shielder_death_0: -4683706014293188645
+      Shielder_death_1: 520683160337915077
+      Shielder_death_10: -2822144366834615261
+      Shielder_death_11: 3239294339512757723
+      Shielder_death_12: -5741534607526815042
+      Shielder_death_13: 477664205066153355
+      Shielder_death_14: -7362119211437205258
+      Shielder_death_15: 5215474467519148650
+      Shielder_death_16: -2636540141767611420
+      Shielder_death_17: -7978317584671125666
+      Shielder_death_18: -2431137771038508976
+      Shielder_death_19: 6616498841136575908
+      Shielder_death_2: -3041047598542397936
+      Shielder_death_20: -8697272683310295417
+      Shielder_death_21: 2164596832713440842
+      Shielder_death_22: 180691663919047640
+      Shielder_death_23: 1202785775992123011
+      Shielder_death_24: 1125300532801211884
+      Shielder_death_25: -1086328988862008293
+      Shielder_death_26: -2403102149692882592
+      Shielder_death_27: 1773215455963662892
+      Shielder_death_28: -6134957163038886639
+      Shielder_death_29: 7087987046460892208
+      Shielder_death_3: 7503417149558274923
+      Shielder_death_30: -6732521923190881753
+      Shielder_death_31: 8584770260138050266
+      Shielder_death_32: -2280675100292191244
+      Shielder_death_33: 3536264936094226083
+      Shielder_death_34: 5321298019054276367
+      Shielder_death_35: -2358832789373736936
+      Shielder_death_36: -2128391060716738394
+      Shielder_death_37: 3371619939285081749
+      Shielder_death_38: 6865671103780544832
+      Shielder_death_39: 1541104386086604625
+      Shielder_death_4: 3609487058861316064
+      Shielder_death_40: -3934166801276939179
+      Shielder_death_41: 1510642820412920466
+      Shielder_death_42: 7397295839183356871
+      Shielder_death_43: 6231021445108904380
+      Shielder_death_44: 3319544321749364116
+      Shielder_death_45: 2974063491925259068
+      Shielder_death_46: 5778693262524835623
+      Shielder_death_47: 7663002530488927589
+      Shielder_death_48: 8352886957441620120
+      Shielder_death_49: 7166676874851202927
+      Shielder_death_5: -8156351886776912308
+      Shielder_death_50: 2302567711195737389
+      Shielder_death_51: -8143959333869091604
+      Shielder_death_52: 4637325425871482198
+      Shielder_death_53: 5839866998965579795
+      Shielder_death_54: 2481162245389817053
+      Shielder_death_55: -3151906563623370363
+      Shielder_death_56: -6738080497550766083
+      Shielder_death_57: -562591887275030591
+      Shielder_death_58: -6301257433983448149
+      Shielder_death_59: -3041594823520922186
+      Shielder_death_6: 7387243738568184143
+      Shielder_death_60: 4654591590401601397
+      Shielder_death_61: 4401870058262368972
+      Shielder_death_62: 2182923286989623049
+      Shielder_death_63: 3753229191930245891
+      Shielder_death_64: -8414498647076002039
+      Shielder_death_65: -4770490643399828273
+      Shielder_death_66: 145814725640918916
+      Shielder_death_67: -6613114643494971247
+      Shielder_death_68: -2634786451724089474
+      Shielder_death_69: 4271378866896762900
+      Shielder_death_7: 4342315643089939521
+      Shielder_death_70: -548782728195302870
+      Shielder_death_71: 7482427513160932348
+      Shielder_death_72: -7169916915898828234
+      Shielder_death_73: 366781501012219489
+      Shielder_death_74: 6793850891323804739
+      Shielder_death_75: -4576838887013875779
+      Shielder_death_76: 358516169183523610
+      Shielder_death_77: -7020090999508614921
+      Shielder_death_78: -6476972916168990584
+      Shielder_death_79: -7260336478069766688
+      Shielder_death_8: 6261798646988082230
+      Shielder_death_9: 6011822526776834363
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

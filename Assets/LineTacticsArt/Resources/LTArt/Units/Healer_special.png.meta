@@ -1,0 +1,3458 @@
+fileFormatVersion: 2
+guid: 2edd02eadacf22548932fd0bf55f701d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5265930079147118023
+    second: Healer_special_0
+  - first:
+      213: -8096883729085448176
+    second: Healer_special_1
+  - first:
+      213: -2322865293838232849
+    second: Healer_special_2
+  - first:
+      213: 2323144197206592960
+    second: Healer_special_3
+  - first:
+      213: -4637077410546528974
+    second: Healer_special_4
+  - first:
+      213: -5433458370952349718
+    second: Healer_special_5
+  - first:
+      213: -5726166601124739891
+    second: Healer_special_6
+  - first:
+      213: -3327351523072369956
+    second: Healer_special_7
+  - first:
+      213: -3768578678253125473
+    second: Healer_special_8
+  - first:
+      213: -8174808746502590004
+    second: Healer_special_9
+  - first:
+      213: -3139588932646367203
+    second: Healer_special_10
+  - first:
+      213: 2145171526226327889
+    second: Healer_special_11
+  - first:
+      213: 4342089155269658441
+    second: Healer_special_12
+  - first:
+      213: 2174959202848656000
+    second: Healer_special_13
+  - first:
+      213: -6735022767982489941
+    second: Healer_special_14
+  - first:
+      213: -1562099683893086955
+    second: Healer_special_15
+  - first:
+      213: -6643830564435089635
+    second: Healer_special_16
+  - first:
+      213: 990313598600445848
+    second: Healer_special_17
+  - first:
+      213: 8267629490397449721
+    second: Healer_special_18
+  - first:
+      213: -8091818339999553386
+    second: Healer_special_19
+  - first:
+      213: -334059962674435856
+    second: Healer_special_20
+  - first:
+      213: -1777067882862264708
+    second: Healer_special_21
+  - first:
+      213: 4957699822423861781
+    second: Healer_special_22
+  - first:
+      213: 7557957146624202997
+    second: Healer_special_23
+  - first:
+      213: -2346496470646182327
+    second: Healer_special_24
+  - first:
+      213: 3317043167390711658
+    second: Healer_special_25
+  - first:
+      213: -1221678420601491452
+    second: Healer_special_26
+  - first:
+      213: 268715710258620110
+    second: Healer_special_27
+  - first:
+      213: 3839145739857783318
+    second: Healer_special_28
+  - first:
+      213: 4182476019563819294
+    second: Healer_special_29
+  - first:
+      213: -8477249015006648320
+    second: Healer_special_30
+  - first:
+      213: 7344628704190215131
+    second: Healer_special_31
+  - first:
+      213: -2188388505876133984
+    second: Healer_special_32
+  - first:
+      213: -4883641590197758143
+    second: Healer_special_33
+  - first:
+      213: -3935983380370387640
+    second: Healer_special_34
+  - first:
+      213: 5595270720545816125
+    second: Healer_special_35
+  - first:
+      213: -6686801909698886302
+    second: Healer_special_36
+  - first:
+      213: -1390787239429913636
+    second: Healer_special_37
+  - first:
+      213: 4315827646951227124
+    second: Healer_special_38
+  - first:
+      213: -5153395733085286737
+    second: Healer_special_39
+  - first:
+      213: 6493114530160756435
+    second: Healer_special_40
+  - first:
+      213: 5463986893465083358
+    second: Healer_special_41
+  - first:
+      213: 6984057032114541369
+    second: Healer_special_42
+  - first:
+      213: -6865564709710455695
+    second: Healer_special_43
+  - first:
+      213: 4298135164234557344
+    second: Healer_special_44
+  - first:
+      213: 955463200516484914
+    second: Healer_special_45
+  - first:
+      213: 1136900637074669275
+    second: Healer_special_46
+  - first:
+      213: -3105083220301935205
+    second: Healer_special_47
+  - first:
+      213: 4775108694175400883
+    second: Healer_special_48
+  - first:
+      213: -4987152373460126128
+    second: Healer_special_49
+  - first:
+      213: -6044800385968151724
+    second: Healer_special_50
+  - first:
+      213: 8515485100394609411
+    second: Healer_special_51
+  - first:
+      213: 1871461062991892557
+    second: Healer_special_52
+  - first:
+      213: 7755255230910080655
+    second: Healer_special_53
+  - first:
+      213: -6958370015594303363
+    second: Healer_special_54
+  - first:
+      213: 1140982499820247869
+    second: Healer_special_55
+  - first:
+      213: 4662652698390976192
+    second: Healer_special_56
+  - first:
+      213: -8092416066729957812
+    second: Healer_special_57
+  - first:
+      213: 6208399708382659528
+    second: Healer_special_58
+  - first:
+      213: 5660579587079756928
+    second: Healer_special_59
+  - first:
+      213: 4704598896041366538
+    second: Healer_special_60
+  - first:
+      213: -6069451255767281193
+    second: Healer_special_61
+  - first:
+      213: -162128042272914569
+    second: Healer_special_62
+  - first:
+      213: -8671978679122336719
+    second: Healer_special_63
+  - first:
+      213: 9136019484205298144
+    second: Healer_special_64
+  - first:
+      213: 2956307000386577262
+    second: Healer_special_65
+  - first:
+      213: -8960069553595607673
+    second: Healer_special_66
+  - first:
+      213: 636917157522491184
+    second: Healer_special_67
+  - first:
+      213: 3948831676777022352
+    second: Healer_special_68
+  - first:
+      213: -7736005513724803766
+    second: Healer_special_69
+  - first:
+      213: -7345476149601738591
+    second: Healer_special_70
+  - first:
+      213: -1443744100289914630
+    second: Healer_special_71
+  - first:
+      213: -5440425990227162776
+    second: Healer_special_72
+  - first:
+      213: -3764030664478289891
+    second: Healer_special_73
+  - first:
+      213: -9161524848651498473
+    second: Healer_special_74
+  - first:
+      213: -226952896808795993
+    second: Healer_special_75
+  - first:
+      213: -5348160316362376475
+    second: Healer_special_76
+  - first:
+      213: 8672882331021500355
+    second: Healer_special_77
+  - first:
+      213: -2722619667577952700
+    second: Healer_special_78
+  - first:
+      213: 3275000234010309181
+    second: Healer_special_79
+  - first:
+      213: -7843545219871697293
+    second: Healer_special_80
+  - first:
+      213: 944755708517976227
+    second: Healer_special_81
+  - first:
+      213: 8051280452221090012
+    second: Healer_special_82
+  - first:
+      213: -99707431754334628
+    second: Healer_special_83
+  - first:
+      213: 725144674574561518
+    second: Healer_special_84
+  - first:
+      213: 7698331698715622313
+    second: Healer_special_85
+  - first:
+      213: -3551138327324019505
+    second: Healer_special_86
+  - first:
+      213: -4023273551222172421
+    second: Healer_special_87
+  - first:
+      213: -2742466799226791675
+    second: Healer_special_88
+  - first:
+      213: 2006873296966563361
+    second: Healer_special_89
+  - first:
+      213: 7222469898422470107
+    second: Healer_special_90
+  - first:
+      213: 1342942335688365611
+    second: Healer_special_91
+  - first:
+      213: -7698042705874114424
+    second: Healer_special_92
+  - first:
+      213: -9060070378504388409
+    second: Healer_special_93
+  - first:
+      213: -395074755725952357
+    second: Healer_special_94
+  - first:
+      213: -6135636592558365557
+    second: Healer_special_95
+  - first:
+      213: 5230136486611292126
+    second: Healer_special_96
+  - first:
+      213: -7479692987104132618
+    second: Healer_special_97
+  - first:
+      213: 6465111419768806499
+    second: Healer_special_98
+  - first:
+      213: -4471765720236604244
+    second: Healer_special_99
+  - first:
+      213: -7247691873910941931
+    second: Healer_special_100
+  - first:
+      213: -1733177829074953676
+    second: Healer_special_101
+  - first:
+      213: -4808415243981336982
+    second: Healer_special_102
+  - first:
+      213: -3098683486714992662
+    second: Healer_special_103
+  - first:
+      213: 6808971626404212384
+    second: Healer_special_104
+  - first:
+      213: 6136058845462417377
+    second: Healer_special_105
+  - first:
+      213: -1195861311690539437
+    second: Healer_special_106
+  - first:
+      213: 8753872195501338634
+    second: Healer_special_107
+  - first:
+      213: -2405867582371725249
+    second: Healer_special_108
+  - first:
+      213: -3322110556435579174
+    second: Healer_special_109
+  - first:
+      213: -1989067258982732851
+    second: Healer_special_110
+  - first:
+      213: 3539318866672033894
+    second: Healer_special_111
+  - first:
+      213: -3322779928935734099
+    second: Healer_special_112
+  - first:
+      213: 383578478449596663
+    second: Healer_special_113
+  - first:
+      213: 6248549852361328846
+    second: Healer_special_114
+  - first:
+      213: 3273286299525822530
+    second: Healer_special_115
+  - first:
+      213: 2332580530162441753
+    second: Healer_special_116
+  - first:
+      213: 1887106259821861182
+    second: Healer_special_117
+  - first:
+      213: 6005311796927071827
+    second: Healer_special_118
+  - first:
+      213: -5709743038143323853
+    second: Healer_special_119
+  - first:
+      213: 7515787122806730304
+    second: Healer_special_120
+  - first:
+      213: 3525958193706382917
+    second: Healer_special_121
+  - first:
+      213: -8734854046541753372
+    second: Healer_special_122
+  - first:
+      213: 2511192938612359470
+    second: Healer_special_123
+  - first:
+      213: -2963125094407802348
+    second: Healer_special_124
+  - first:
+      213: 4505894724638518720
+    second: Healer_special_125
+  - first:
+      213: -5613399015680308613
+    second: Healer_special_126
+  - first:
+      213: -3436574368501577480
+    second: Healer_special_127
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healer_special_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1154
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932346c3e78abe6b0800000000000000
+      internalID: -5265930079147118023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1154
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010c834c52712af80800000000000000
+      internalID: -8096883729085448176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_2
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1154
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe250b3825683cfd0800000000000000
+      internalID: -2322865293838232849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd428cb6577d3020800000000000000
+      internalID: 2323144197206592960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1201
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dc264d9aac5afb0800000000000000
+      internalID: -4637077410546528974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1152
+        width: 56
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae73389366a7894b0800000000000000
+      internalID: -5433458370952349718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_6
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1147
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4014790d19880b0800000000000000
+      internalID: -5726166601124739891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_7
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1188
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda9a683b6fd2d1d0800000000000000
+      internalID: -3327351523072369956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_8
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1141
+        width: 87
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908c9ea8a153bbc0800000000000000
+      internalID: -3768578678253125473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_9
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1198
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1f4fdc1ce3d8e80800000000000000
+      internalID: -8174808746502590004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_10
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1136
+        width: 98
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d109dd00080fd64d0800000000000000
+      internalID: -3139588932646367203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_11
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 1131
+        width: 116
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159b003332e25cd10800000000000000
+      internalID: 2145171526226327889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_12
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 1154
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9478ce2d413324c30800000000000000
+      internalID: 4342089155269658441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_13
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1180
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ac2ce1fd10f2e10800000000000000
+      internalID: 2174959202848656000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_14
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1173
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae4c38e9746882a0800000000000000
+      internalID: -6735022767982489941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_15
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 993
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5157dc52d9e425ae0800000000000000
+      internalID: -1562099683893086955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_16
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 993
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a6fa5d4f5cc3a0800000000000000
+      internalID: -6643830564435089635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_17
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 993
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f71d498fc4ebd00800000000000000
+      internalID: 990313598600445848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_18
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 993
+        width: 55
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd0fadb7358cb270800000000000000
+      internalID: 8267629490397449721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_19
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1038
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698e551971614bf80800000000000000
+      internalID: -8091818339999553386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_20
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 989
+        width: 53
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f82c1fdb3e2d5bf0800000000000000
+      internalID: -334059962674435856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_21
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1036
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e3d340d269657e0800000000000000
+      internalID: -1777067882862264708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_22
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1050
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a6792b8b94dc440800000000000000
+      internalID: 4957699822423861781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_23
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 987
+        width: 67
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f819282bf143e860800000000000000
+      internalID: 7557957146624202997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_24
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 981
+        width: 80
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e2d6864e19f6fd0800000000000000
+      internalID: -2346496470646182327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_25
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 976
+        width: 98
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fb5f0bf21880e20800000000000000
+      internalID: 3317043167390711658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_26
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 971
+        width: 116
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400b94ef2f9bb0fe0800000000000000
+      internalID: -1221678420601491452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_27
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 993
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec62887c38baab300800000000000000
+      internalID: 268715710258620110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_28
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1024
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a6d21b5b2674530800000000000000
+      internalID: 3839145739857783318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_29
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1009
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11f0b3b7c32b0a30800000000000000
+      internalID: 4182476019563819294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_30
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1015
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008affb6fe2ca5a80800000000000000
+      internalID: -8477249015006648320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_31
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1022
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3356894ec5de560800000000000000
+      internalID: 7344628704190215131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_32
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1023
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a784bc9f3841a1e0800000000000000
+      internalID: -2188388505876133984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_33
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 833
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14750fd29d1d93cb0800000000000000
+      internalID: -4883641590197758143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_34
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 833
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d8e2328f39069c0800000000000000
+      internalID: -3935983380370387640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_35
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 833
+        width: 57
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ef648431566ad40800000000000000
+      internalID: 5595270720545816125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_36
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 833
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2658ef06715b333a0800000000000000
+      internalID: -6686801909698886302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_37
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 879
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd342abdf5ee2bce0800000000000000
+      internalID: -1390787239429913636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_38
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 832
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe7650f066e4eb30800000000000000
+      internalID: 4315827646951227124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_39
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 887
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae007672e57b78b0800000000000000
+      internalID: -5153395733085286737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_40
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 827
+        width: 73
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6c820634d2c1a50800000000000000
+      internalID: 6493114530160756435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_41
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 821
+        width: 80
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd5062512bf3db40800000000000000
+      internalID: 5463986893465083358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_42
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 816
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933914a1eda5ce060800000000000000
+      internalID: 6984057032114541369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_43
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 811
+        width: 116
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c1047954d98b0a0800000000000000
+      internalID: -6865564709710455695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_44
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 833
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7e0dcc82b06ab30800000000000000
+      internalID: 4298135164234557344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_45
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 860
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f2eb6f7bc724d00800000000000000
+      internalID: 955463200516484914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_46
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 867
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde30c91b1517cf00800000000000000
+      internalID: 1136900637074669275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_47
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 874
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d80e7334788e4d0800000000000000
+      internalID: -3105083220301935205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_48
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b34438ce08944240800000000000000
+      internalID: 4775108694175400883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_49
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 673
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056b923e6531acab0800000000000000
+      internalID: -4987152373460126128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_50
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 673
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4536930631e8c1ca0800000000000000
+      internalID: -6044800385968151724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_51
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 673
+        width: 55
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bf623f4941d2670800000000000000
+      internalID: 8515485100394609411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_52
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 699
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d405b9edbe3c8f910800000000000000
+      internalID: 1871461062991892557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_53
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 672
+        width: 63
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86a2ec1b8330ab60800000000000000
+      internalID: 7755255230910080655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_54
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 704
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70b5cc7657ee6f90800000000000000
+      internalID: -6958370015594303363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_55
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 709
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b19b4d98595df00800000000000000
+      internalID: 1140982499820247869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_56
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 667
+        width: 67
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c65c96ece115b040800000000000000
+      internalID: 4662652698390976192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_57
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 702
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46a5e77676f1bf80800000000000000
+      internalID: -8092416066729957812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_58
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 661
+        width: 81
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c389c924aaa82650800000000000000
+      internalID: 6208399708382659528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_59
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 709
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c57b6b42b6e8e40800000000000000
+      internalID: 5660579587079756928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_60
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 656
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a049d3915c71a4140800000000000000
+      internalID: 4704598896041366538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_61
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 651
+        width: 116
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1517e7d3af4cba0800000000000000
+      internalID: -6069451255767281193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_62
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7738130976100cdf0800000000000000
+      internalID: -162128042272914569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_63
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 698
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134e6236651f6a780800000000000000
+      internalID: -8671978679122336719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_64
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 514
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1ba11f059a9ce70800000000000000
+      internalID: 9136019484205298144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_65
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 514
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63ea0dbd89e60920800000000000000
+      internalID: 2956307000386577262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_66
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 514
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7851427a63077a380800000000000000
+      internalID: -8960069553595607673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_67
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 514
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037ca7db7c8c6d800800000000000000
+      internalID: 636917157522491184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_68
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 512
+        width: 56
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093ca1cfc711dc630800000000000000
+      internalID: 3948831676777022352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_69
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 561
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4548fde8ff24a490800000000000000
+      internalID: -7736005513724803766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_70
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 548
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a062e42c50af0a90800000000000000
+      internalID: -7345476149601738591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_71
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 507
+        width: 64
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af857abd36ac6fbe0800000000000000
+      internalID: -1443744100289914630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_72
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 558
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86905b1f269bf74b0800000000000000
+      internalID: -5440425990227162776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_73
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 501
+        width: 87
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d101818ad0a73cbc0800000000000000
+      internalID: -3764030664478289891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_74
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 496
+        width: 98
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c8633a0b9bbd080800000000000000
+      internalID: -9161524848651498473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_75
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 491
+        width: 116
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a047f4fa83b9dcf0800000000000000
+      internalID: -226952896808795993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_76
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 514
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea316d278487c5b0800000000000000
+      internalID: -5348160316362376475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_77
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 540
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf5c4777844c5870800000000000000
+      internalID: 8672882331021500355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_78
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 533
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446268f56df473ad0800000000000000
+      internalID: -2722619667577952700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_79
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3271837c53237d20800000000000000
+      internalID: 3275000234010309181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_80
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 353
+        width: 45
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37695dded21262390800000000000000
+      internalID: -7843545219871697293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_81
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 353
+        width: 48
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a88cb5bf427c1d00800000000000000
+      internalID: 944755708517976227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_82
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 353
+        width: 55
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd83fade9e4ebbf60800000000000000
+      internalID: 8051280452221090012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_83
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 352
+        width: 60
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ef0dc7e94cd9ef0800000000000000
+      internalID: -99707431754334628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_84
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 417
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee078c25d3b301a00800000000000000
+      internalID: 725144674574561518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_85
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 347
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abf21974e7f5da60800000000000000
+      internalID: 7698331698715622313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_86
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 341
+        width: 83
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4b39b8182d7bec0800000000000000
+      internalID: -3551138327324019505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_87
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 336
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf49d2975067a28c0800000000000000
+      internalID: -4023273551222172421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_88
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 331
+        width: 116
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509d8cfe9fcc0f9d0800000000000000
+      internalID: -2742466799226791675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_89
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126b8e671a8d9db10800000000000000
+      internalID: 2006873296966563361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_90
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 386
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd54c683b1e5b3460800000000000000
+      internalID: 7222469898422470107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_91
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 387
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26d98860f613a210800000000000000
+      internalID: 1342942335688365611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_92
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 389
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888269ae1fe0b2590800000000000000
+      internalID: -7698042705874114424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_93
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 398
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c005393ef9244280800000000000000
+      internalID: -9060070378504388409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_94
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 396
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9afa355a99648af0800000000000000
+      internalID: -395074755725952357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_95
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 381
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84abade607d9daa0800000000000000
+      internalID: -6135636592558365557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_96
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 193
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf86439c6d259840800000000000000
+      internalID: 5230136486611292126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_97
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f18daa7bdac23890800000000000000
+      internalID: -7479692987104132618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_98
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 193
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c14a82590b8b950800000000000000
+      internalID: 6465111419768806499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_99
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 193
+        width: 55
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4478615c811f1c0800000000000000
+      internalID: -4471765720236604244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_100
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 192
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5179d0ef3a60b6b90800000000000000
+      internalID: -7247691873910941931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_101
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 244
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a976d72f382f7e0800000000000000
+      internalID: -1733177829074953676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_102
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 187
+        width: 73
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e4be9cfc3154db0800000000000000
+      internalID: -4808415243981336982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_103
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 257
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7ebfe49c34ff4d0800000000000000
+      internalID: -3098683486714992662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_104
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 181
+        width: 80
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae69856e935e7e50800000000000000
+      internalID: 6808971626404212384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_105
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 176
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef4eac7209a72550800000000000000
+      internalID: 6136058845462417377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_106
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 171
+        width: 116
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e7d041972776fe0800000000000000
+      internalID: -1195861311690539437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_107
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 193
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00b60eb1600c7970800000000000000
+      internalID: 8753872195501338634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_108
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 213
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f300b104e24ac9ed0800000000000000
+      internalID: -2405867582371725249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_109
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 230
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef41bdc0e75e1d0800000000000000
+      internalID: -3322110556435579174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_110
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 225
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb69f1ddd96564e0800000000000000
+      internalID: -1989067258982732851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_111
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 205
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66023d2d1cf2e1130800000000000000
+      internalID: 3539318866672033894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_112
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 211
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4ecfc624d13e1d0800000000000000
+      internalID: -3322779928935734099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_113
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 33
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f81977089eb25500800000000000000
+      internalID: 383578478449596663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_114
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 33
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec801570cfe47b650800000000000000
+      internalID: 6248549852361328846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_115
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 33
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248b36bfb8c0d6d20800000000000000
+      internalID: 3273286299525822530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_116
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 33
+        width: 55
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e135632adfe5020800000000000000
+      internalID: 2332580530162441753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_117
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 32
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39191e1529503a10800000000000000
+      internalID: 1887106259821861182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_118
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 71
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3560d450347275350800000000000000
+      internalID: 6005311796927071827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_119
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 69
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33125b455fae2c0b0800000000000000
+      internalID: -5709743038143323853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_120
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 27
+        width: 66
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ea95e51907d4860800000000000000
+      internalID: 7515787122806730304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_121
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 81
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5463fbcbb48bee030800000000000000
+      internalID: 3525958193706382917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_122
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 21
+        width: 87
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3defe168097c680800000000000000
+      internalID: -8734854046541753372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_123
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 16
+        width: 98
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21857c3cac89d220800000000000000
+      internalID: 2511192938612359470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_124
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 11
+        width: 116
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412f6ca0d6dd0e6d0800000000000000
+      internalID: -2963125094407802348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_125
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 33
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cda269f067288e30800000000000000
+      internalID: 4505894724638518720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_126
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 46
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a09d716533912b0800000000000000
+      internalID: -5613399015680308613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_special_127
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 50
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f84041d1d5de40d0800000000000000
+      internalID: -3436574368501577480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healer_special_0: -5265930079147118023
+      Healer_special_1: -8096883729085448176
+      Healer_special_10: -3139588932646367203
+      Healer_special_100: -7247691873910941931
+      Healer_special_101: -1733177829074953676
+      Healer_special_102: -4808415243981336982
+      Healer_special_103: -3098683486714992662
+      Healer_special_104: 6808971626404212384
+      Healer_special_105: 6136058845462417377
+      Healer_special_106: -1195861311690539437
+      Healer_special_107: 8753872195501338634
+      Healer_special_108: -2405867582371725249
+      Healer_special_109: -3322110556435579174
+      Healer_special_11: 2145171526226327889
+      Healer_special_110: -1989067258982732851
+      Healer_special_111: 3539318866672033894
+      Healer_special_112: -3322779928935734099
+      Healer_special_113: 383578478449596663
+      Healer_special_114: 6248549852361328846
+      Healer_special_115: 3273286299525822530
+      Healer_special_116: 2332580530162441753
+      Healer_special_117: 1887106259821861182
+      Healer_special_118: 6005311796927071827
+      Healer_special_119: -5709743038143323853
+      Healer_special_12: 4342089155269658441
+      Healer_special_120: 7515787122806730304
+      Healer_special_121: 3525958193706382917
+      Healer_special_122: -8734854046541753372
+      Healer_special_123: 2511192938612359470
+      Healer_special_124: -2963125094407802348
+      Healer_special_125: 4505894724638518720
+      Healer_special_126: -5613399015680308613
+      Healer_special_127: -3436574368501577480
+      Healer_special_13: 2174959202848656000
+      Healer_special_14: -6735022767982489941
+      Healer_special_15: -1562099683893086955
+      Healer_special_16: -6643830564435089635
+      Healer_special_17: 990313598600445848
+      Healer_special_18: 8267629490397449721
+      Healer_special_19: -8091818339999553386
+      Healer_special_2: -2322865293838232849
+      Healer_special_20: -334059962674435856
+      Healer_special_21: -1777067882862264708
+      Healer_special_22: 4957699822423861781
+      Healer_special_23: 7557957146624202997
+      Healer_special_24: -2346496470646182327
+      Healer_special_25: 3317043167390711658
+      Healer_special_26: -1221678420601491452
+      Healer_special_27: 268715710258620110
+      Healer_special_28: 3839145739857783318
+      Healer_special_29: 4182476019563819294
+      Healer_special_3: 2323144197206592960
+      Healer_special_30: -8477249015006648320
+      Healer_special_31: 7344628704190215131
+      Healer_special_32: -2188388505876133984
+      Healer_special_33: -4883641590197758143
+      Healer_special_34: -3935983380370387640
+      Healer_special_35: 5595270720545816125
+      Healer_special_36: -6686801909698886302
+      Healer_special_37: -1390787239429913636
+      Healer_special_38: 4315827646951227124
+      Healer_special_39: -5153395733085286737
+      Healer_special_4: -4637077410546528974
+      Healer_special_40: 6493114530160756435
+      Healer_special_41: 5463986893465083358
+      Healer_special_42: 6984057032114541369
+      Healer_special_43: -6865564709710455695
+      Healer_special_44: 4298135164234557344
+      Healer_special_45: 955463200516484914
+      Healer_special_46: 1136900637074669275
+      Healer_special_47: -3105083220301935205
+      Healer_special_48: 4775108694175400883
+      Healer_special_49: -4987152373460126128
+      Healer_special_5: -5433458370952349718
+      Healer_special_50: -6044800385968151724
+      Healer_special_51: 8515485100394609411
+      Healer_special_52: 1871461062991892557
+      Healer_special_53: 7755255230910080655
+      Healer_special_54: -6958370015594303363
+      Healer_special_55: 1140982499820247869
+      Healer_special_56: 4662652698390976192
+      Healer_special_57: -8092416066729957812
+      Healer_special_58: 6208399708382659528
+      Healer_special_59: 5660579587079756928
+      Healer_special_6: -5726166601124739891
+      Healer_special_60: 4704598896041366538
+      Healer_special_61: -6069451255767281193
+      Healer_special_62: -162128042272914569
+      Healer_special_63: -8671978679122336719
+      Healer_special_64: 9136019484205298144
+      Healer_special_65: 2956307000386577262
+      Healer_special_66: -8960069553595607673
+      Healer_special_67: 636917157522491184
+      Healer_special_68: 3948831676777022352
+      Healer_special_69: -7736005513724803766
+      Healer_special_7: -3327351523072369956
+      Healer_special_70: -7345476149601738591
+      Healer_special_71: -1443744100289914630
+      Healer_special_72: -5440425990227162776
+      Healer_special_73: -3764030664478289891
+      Healer_special_74: -9161524848651498473
+      Healer_special_75: -226952896808795993
+      Healer_special_76: -5348160316362376475
+      Healer_special_77: 8672882331021500355
+      Healer_special_78: -2722619667577952700
+      Healer_special_79: 3275000234010309181
+      Healer_special_8: -3768578678253125473
+      Healer_special_80: -7843545219871697293
+      Healer_special_81: 944755708517976227
+      Healer_special_82: 8051280452221090012
+      Healer_special_83: -99707431754334628
+      Healer_special_84: 725144674574561518
+      Healer_special_85: 7698331698715622313
+      Healer_special_86: -3551138327324019505
+      Healer_special_87: -4023273551222172421
+      Healer_special_88: -2742466799226791675
+      Healer_special_89: 2006873296966563361
+      Healer_special_9: -8174808746502590004
+      Healer_special_90: 7222469898422470107
+      Healer_special_91: 1342942335688365611
+      Healer_special_92: -7698042705874114424
+      Healer_special_93: -9060070378504388409
+      Healer_special_94: -395074755725952357
+      Healer_special_95: -6135636592558365557
+      Healer_special_96: 5230136486611292126
+      Healer_special_97: -7479692987104132618
+      Healer_special_98: 6465111419768806499
+      Healer_special_99: -4471765720236604244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

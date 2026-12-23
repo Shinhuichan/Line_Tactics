@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 51ba0b83ac98f4d4696f383e67940d76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6295396090397714274
+    second: FlagBearer_walk_0
+  - first:
+      213: 4368740980683139710
+    second: FlagBearer_walk_1
+  - first:
+      213: 8124615343895854510
+    second: FlagBearer_walk_2
+  - first:
+      213: -8281628496311821559
+    second: FlagBearer_walk_3
+  - first:
+      213: 5987537930157931768
+    second: FlagBearer_walk_4
+  - first:
+      213: -389700918881948391
+    second: FlagBearer_walk_5
+  - first:
+      213: 2103572555418027793
+    second: FlagBearer_walk_6
+  - first:
+      213: 5328778912391471608
+    second: FlagBearer_walk_7
+  - first:
+      213: -1428855236580260585
+    second: FlagBearer_walk_8
+  - first:
+      213: -2891870556123593196
+    second: FlagBearer_walk_9
+  - first:
+      213: 1127065409560285785
+    second: FlagBearer_walk_10
+  - first:
+      213: -7873520570977390411
+    second: FlagBearer_walk_11
+  - first:
+      213: -8382418386707743248
+    second: FlagBearer_walk_12
+  - first:
+      213: -4573777092764453909
+    second: FlagBearer_walk_13
+  - first:
+      213: -3159576751844012287
+    second: FlagBearer_walk_14
+  - first:
+      213: -4213356171076503420
+    second: FlagBearer_walk_15
+  - first:
+      213: 4120708816445077379
+    second: FlagBearer_walk_16
+  - first:
+      213: 1293424962402660342
+    second: FlagBearer_walk_17
+  - first:
+      213: 6920356239296483136
+    second: FlagBearer_walk_18
+  - first:
+      213: 4079521395781888181
+    second: FlagBearer_walk_19
+  - first:
+      213: 6157689273102619333
+    second: FlagBearer_walk_20
+  - first:
+      213: 3193318773647397888
+    second: FlagBearer_walk_21
+  - first:
+      213: -2547363324859191752
+    second: FlagBearer_walk_22
+  - first:
+      213: -7569751786065948124
+    second: FlagBearer_walk_23
+  - first:
+      213: -4516262250118988402
+    second: FlagBearer_walk_24
+  - first:
+      213: 3667326998664980451
+    second: FlagBearer_walk_25
+  - first:
+      213: -7144110607019965418
+    second: FlagBearer_walk_26
+  - first:
+      213: 8350635815569306177
+    second: FlagBearer_walk_27
+  - first:
+      213: -1195467573378842505
+    second: FlagBearer_walk_28
+  - first:
+      213: -2889742029012549902
+    second: FlagBearer_walk_29
+  - first:
+      213: -4486447481975544
+    second: FlagBearer_walk_30
+  - first:
+      213: 6406253226000799531
+    second: FlagBearer_walk_31
+  - first:
+      213: 8793156709052889330
+    second: FlagBearer_walk_32
+  - first:
+      213: 1813643739898604895
+    second: FlagBearer_walk_33
+  - first:
+      213: 9047343385714662217
+    second: FlagBearer_walk_34
+  - first:
+      213: 3742704961955364554
+    second: FlagBearer_walk_35
+  - first:
+      213: 1075287150213237140
+    second: FlagBearer_walk_36
+  - first:
+      213: -3925305155602524929
+    second: FlagBearer_walk_37
+  - first:
+      213: -5946834491742422433
+    second: FlagBearer_walk_38
+  - first:
+      213: 7338220883483805898
+    second: FlagBearer_walk_39
+  - first:
+      213: -8932995641927954322
+    second: FlagBearer_walk_40
+  - first:
+      213: -6009175731719644082
+    second: FlagBearer_walk_41
+  - first:
+      213: 7056631727797608689
+    second: FlagBearer_walk_42
+  - first:
+      213: -395567652683292979
+    second: FlagBearer_walk_43
+  - first:
+      213: 2531757134475718348
+    second: FlagBearer_walk_44
+  - first:
+      213: -9009959361140832386
+    second: FlagBearer_walk_45
+  - first:
+      213: 1647006038948035376
+    second: FlagBearer_walk_46
+  - first:
+      213: 2046953432835887027
+    second: FlagBearer_walk_47
+  - first:
+      213: -6257170341011696406
+    second: FlagBearer_walk_48
+  - first:
+      213: 5275410739110230491
+    second: FlagBearer_walk_49
+  - first:
+      213: 3655576377882140751
+    second: FlagBearer_walk_50
+  - first:
+      213: 7464685798538750733
+    second: FlagBearer_walk_51
+  - first:
+      213: -1111617351299859895
+    second: FlagBearer_walk_52
+  - first:
+      213: -4190277633555401994
+    second: FlagBearer_walk_53
+  - first:
+      213: 8585406999864647488
+    second: FlagBearer_walk_54
+  - first:
+      213: -5615200384661101010
+    second: FlagBearer_walk_55
+  - first:
+      213: -4084603761147381066
+    second: FlagBearer_walk_56
+  - first:
+      213: -372894809091299637
+    second: FlagBearer_walk_57
+  - first:
+      213: 534925751147974827
+    second: FlagBearer_walk_58
+  - first:
+      213: -1524853700434085315
+    second: FlagBearer_walk_59
+  - first:
+      213: 4907861230353130374
+    second: FlagBearer_walk_60
+  - first:
+      213: -5319864388848287728
+    second: FlagBearer_walk_61
+  - first:
+      213: 6498976233722125373
+    second: FlagBearer_walk_62
+  - first:
+      213: -1296891613444656775
+    second: FlagBearer_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagBearer_walk_0
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1736
+        width: 60
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9816773c9242a8a0800000000000000
+      internalID: -6295396090397714274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_1
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1739
+        width: 60
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a6f4d76c2e0ac30800000000000000
+      internalID: 4368740980683139710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_2
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1741
+        width: 60
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadb995fb9e60c070800000000000000
+      internalID: 8124615343895854510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_3
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1741
+        width: 59
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bd493b2ceb11d80800000000000000
+      internalID: -8281628496311821559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1736
+        width: 59
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcbd3e2602081350800000000000000
+      internalID: 5987537930157931768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1739
+        width: 59
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91de5693411879af0800000000000000
+      internalID: -389700918881948391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 1741
+        width: 60
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117c3fc0814613d10800000000000000
+      internalID: 2103572555418027793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 1741
+        width: 60
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1afaf0030a3f940800000000000000
+      internalID: 5328778912391471608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_8
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1500
+        width: 67
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7154d249bbfab2ce0800000000000000
+      internalID: -1428855236580260585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1500
+        width: 70
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41687dd0d030ed7d0800000000000000
+      internalID: -2891870556123593196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_10
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1500
+        width: 71
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952987fb40424af00800000000000000
+      internalID: 1127065409560285785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_11
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1500
+        width: 69
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b07923a1c2abb290800000000000000
+      internalID: -7873520570977390411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1497
+        width: 65
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdf495a3eaabab80800000000000000
+      internalID: -8382418386707743248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1499
+        width: 63
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3b4ff87fda680c0800000000000000
+      internalID: -4573777092764453909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1500
+        width: 63
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f41c13fade624d0800000000000000
+      internalID: -3159576751844012287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1500
+        width: 65
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488f8ceb2e62785c0800000000000000
+      internalID: -4213356171076503420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1260
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387770b06d2bf2930800000000000000
+      internalID: 4120708816445077379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_17
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1260
+        width: 82
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff22a3862b23f110800000000000000
+      internalID: 1293424962402660342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_18
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1260
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fcc62855b0a0060800000000000000
+      internalID: 6920356239296483136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_19
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1260
+        width: 81
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b86f21681f5d9830800000000000000
+      internalID: 4079521395781888181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1260
+        width: 79
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2d380e4c1847550800000000000000
+      internalID: 6157689273102619333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1260
+        width: 79
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004d6d57182f05c20800000000000000
+      internalID: 3193318773647397888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1260
+        width: 79
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ee8e37d82f5acd0800000000000000
+      internalID: -2547363324859191752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 1260
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42219a95bd6d2f690800000000000000
+      internalID: -7569751786065948124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_24
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1020
+        width: 64
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8db62569630351c0800000000000000
+      internalID: -4516262250118988402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_25
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1020
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e720a69976f4e230800000000000000
+      internalID: 3667326998664980451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_26
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1020
+        width: 64
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614897801450bdc90800000000000000
+      internalID: -7144110607019965418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_27
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1020
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142b9abd70b63e370800000000000000
+      internalID: 8350635815569306177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1020
+        width: 66
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770814c6398d86fe0800000000000000
+      internalID: -1195467573378842505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1020
+        width: 67
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2feb0346fe295e7d0800000000000000
+      internalID: -2889742029012549902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 1020
+        width: 67
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d888b899f00fff0800000000000000
+      internalID: -4486447481975544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1020
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b275af40e5597e850800000000000000
+      internalID: 6406253226000799531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_32
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 779
+        width: 60
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8b0715071970a70800000000000000
+      internalID: 8793156709052889330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_33
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 781
+        width: 60
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d64c15f5b5b2910800000000000000
+      internalID: 1813643739898604895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_34
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 781
+        width: 60
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b908adfde9e8d70800000000000000
+      internalID: 9047343385714662217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_35
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 781
+        width: 59
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acef07c4552c0f330800000000000000
+      internalID: 3742704961955364554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 779
+        width: 59
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499800c47ff2cee00800000000000000
+      internalID: 1075287150213237140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 781
+        width: 59
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff45d4512c38689c0800000000000000
+      internalID: -3925305155602524929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 781
+        width: 60
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5af6a59989987da0800000000000000
+      internalID: -5946834491742422433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 781
+        width: 60
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c763930996d560800000000000000
+      internalID: 7338220883483805898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_40
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 540
+        width: 68
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6095ceeacf970480800000000000000
+      internalID: -8932995641927954322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_41
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 540
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cd3fd828e1b9ca0800000000000000
+      internalID: -6009175731719644082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_42
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 540
+        width: 71
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0a0263b213ee160800000000000000
+      internalID: 7056631727797608689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_43
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 540
+        width: 69
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce5d21d059a28af0800000000000000
+      internalID: -395567652683292979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 540
+        width: 65
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce6cf133bb922320800000000000000
+      internalID: 2531757134475718348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 540
+        width: 63
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77ce76a2b136f280800000000000000
+      internalID: -9009959361140832386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 540
+        width: 63
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bbb6624475bd610800000000000000
+      internalID: 1647006038948035376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 540
+        width: 66
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf03fb4d4d386c10800000000000000
+      internalID: 2046953432835887027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_48
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 300
+        width: 81
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae453ec0ab01a29a0800000000000000
+      internalID: -6257170341011696406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_49
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 300
+        width: 82
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd932fced16063940800000000000000
+      internalID: 5275410739110230491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_50
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 300
+        width: 82
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4069fcf8573bb230800000000000000
+      internalID: 3655576377882140751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_51
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 300
+        width: 81
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b2ec52f24e79760800000000000000
+      internalID: 7464685798538750733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 300
+        width: 80
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a7c9998edb290f0800000000000000
+      internalID: -1111617351299859895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 300
+        width: 78
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f27aad71b429d5c0800000000000000
+      internalID: -4190277633555401994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 300
+        width: 79
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f951fcd2e752770800000000000000
+      internalID: 8585406999864647488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 300
+        width: 80
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2663a1300dc212b0800000000000000
+      internalID: -5615200384661101010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_56
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 57
+        width: 64
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6baf59835829057c0800000000000000
+      internalID: -4084603761147381066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_57
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 59
+        width: 64
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6a685952633daf0800000000000000
+      internalID: -372894809091299637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_58
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 60
+        width: 64
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba05262f2207c6700800000000000000
+      internalID: 534925751147974827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_59
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 60
+        width: 65
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3abf2373a1a6dae0800000000000000
+      internalID: -1524853700434085315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 60
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6832c1a39c93c1440800000000000000
+      internalID: 4907861230353130374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 60
+        width: 67
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0108271368b0c26b0800000000000000
+      internalID: -5319864388848287728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 60
+        width: 67
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c96b69370013a50800000000000000
+      internalID: 6498976233722125373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 60
+        width: 66
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971b274e2f3800ee0800000000000000
+      internalID: -1296891613444656775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagBearer_walk_0: -6295396090397714274
+      FlagBearer_walk_1: 4368740980683139710
+      FlagBearer_walk_10: 1127065409560285785
+      FlagBearer_walk_11: -7873520570977390411
+      FlagBearer_walk_12: -8382418386707743248
+      FlagBearer_walk_13: -4573777092764453909
+      FlagBearer_walk_14: -3159576751844012287
+      FlagBearer_walk_15: -4213356171076503420
+      FlagBearer_walk_16: 4120708816445077379
+      FlagBearer_walk_17: 1293424962402660342
+      FlagBearer_walk_18: 6920356239296483136
+      FlagBearer_walk_19: 4079521395781888181
+      FlagBearer_walk_2: 8124615343895854510
+      FlagBearer_walk_20: 6157689273102619333
+      FlagBearer_walk_21: 3193318773647397888
+      FlagBearer_walk_22: -2547363324859191752
+      FlagBearer_walk_23: -7569751786065948124
+      FlagBearer_walk_24: -4516262250118988402
+      FlagBearer_walk_25: 3667326998664980451
+      FlagBearer_walk_26: -7144110607019965418
+      FlagBearer_walk_27: 8350635815569306177
+      FlagBearer_walk_28: -1195467573378842505
+      FlagBearer_walk_29: -2889742029012549902
+      FlagBearer_walk_3: -8281628496311821559
+      FlagBearer_walk_30: -4486447481975544
+      FlagBearer_walk_31: 6406253226000799531
+      FlagBearer_walk_32: 8793156709052889330
+      FlagBearer_walk_33: 1813643739898604895
+      FlagBearer_walk_34: 9047343385714662217
+      FlagBearer_walk_35: 3742704961955364554
+      FlagBearer_walk_36: 1075287150213237140
+      FlagBearer_walk_37: -3925305155602524929
+      FlagBearer_walk_38: -5946834491742422433
+      FlagBearer_walk_39: 7338220883483805898
+      FlagBearer_walk_4: 5987537930157931768
+      FlagBearer_walk_40: -8932995641927954322
+      FlagBearer_walk_41: -6009175731719644082
+      FlagBearer_walk_42: 7056631727797608689
+      FlagBearer_walk_43: -395567652683292979
+      FlagBearer_walk_44: 2531757134475718348
+      FlagBearer_walk_45: -9009959361140832386
+      FlagBearer_walk_46: 1647006038948035376
+      FlagBearer_walk_47: 2046953432835887027
+      FlagBearer_walk_48: -6257170341011696406
+      FlagBearer_walk_49: 5275410739110230491
+      FlagBearer_walk_5: -389700918881948391
+      FlagBearer_walk_50: 3655576377882140751
+      FlagBearer_walk_51: 7464685798538750733
+      FlagBearer_walk_52: -1111617351299859895
+      FlagBearer_walk_53: -4190277633555401994
+      FlagBearer_walk_54: 8585406999864647488
+      FlagBearer_walk_55: -5615200384661101010
+      FlagBearer_walk_56: -4084603761147381066
+      FlagBearer_walk_57: -372894809091299637
+      FlagBearer_walk_58: 534925751147974827
+      FlagBearer_walk_59: -1524853700434085315
+      FlagBearer_walk_6: 2103572555418027793
+      FlagBearer_walk_60: 4907861230353130374
+      FlagBearer_walk_61: -5319864388848287728
+      FlagBearer_walk_62: 6498976233722125373
+      FlagBearer_walk_63: -1296891613444656775
+      FlagBearer_walk_7: 5328778912391471608
+      FlagBearer_walk_8: -1428855236580260585
+      FlagBearer_walk_9: -2891870556123593196
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 354105250862dcb4980b3e224c66a444
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8133660113419823236
+    second: Bomber_walk_0
+  - first:
+      213: -5603971527537434981
+    second: Bomber_walk_1
+  - first:
+      213: 548561513187386049
+    second: Bomber_walk_2
+  - first:
+      213: 393599723586108475
+    second: Bomber_walk_3
+  - first:
+      213: 3568299001612642223
+    second: Bomber_walk_4
+  - first:
+      213: 1420875292775490253
+    second: Bomber_walk_5
+  - first:
+      213: 6004311043438974894
+    second: Bomber_walk_6
+  - first:
+      213: -5102924974798657426
+    second: Bomber_walk_7
+  - first:
+      213: 5080891679426820622
+    second: Bomber_walk_8
+  - first:
+      213: 8961398293686576627
+    second: Bomber_walk_9
+  - first:
+      213: -6679940454539556552
+    second: Bomber_walk_10
+  - first:
+      213: -4258446593950095676
+    second: Bomber_walk_11
+  - first:
+      213: 6978529200791221086
+    second: Bomber_walk_12
+  - first:
+      213: 6071520868134401392
+    second: Bomber_walk_13
+  - first:
+      213: -5824473478493295579
+    second: Bomber_walk_14
+  - first:
+      213: 5629106654344428779
+    second: Bomber_walk_15
+  - first:
+      213: 2032414171052585944
+    second: Bomber_walk_16
+  - first:
+      213: 1376766372795020011
+    second: Bomber_walk_17
+  - first:
+      213: 3970421255376929777
+    second: Bomber_walk_18
+  - first:
+      213: 2684180576090696594
+    second: Bomber_walk_19
+  - first:
+      213: 6111402658052957388
+    second: Bomber_walk_20
+  - first:
+      213: -8229644644169542458
+    second: Bomber_walk_21
+  - first:
+      213: 28636211848526584
+    second: Bomber_walk_22
+  - first:
+      213: -6193297623212569621
+    second: Bomber_walk_23
+  - first:
+      213: -6774839804909976994
+    second: Bomber_walk_24
+  - first:
+      213: 6236545177737764406
+    second: Bomber_walk_25
+  - first:
+      213: 7896006111517053730
+    second: Bomber_walk_26
+  - first:
+      213: -1415687415856809654
+    second: Bomber_walk_27
+  - first:
+      213: 8880756140150602820
+    second: Bomber_walk_28
+  - first:
+      213: 8826683763334429767
+    second: Bomber_walk_29
+  - first:
+      213: -317970460155215606
+    second: Bomber_walk_30
+  - first:
+      213: -2911227258231513398
+    second: Bomber_walk_31
+  - first:
+      213: -7291009547687713378
+    second: Bomber_walk_32
+  - first:
+      213: -2256622723452921662
+    second: Bomber_walk_33
+  - first:
+      213: -2610999866521060172
+    second: Bomber_walk_34
+  - first:
+      213: 926340228224091592
+    second: Bomber_walk_35
+  - first:
+      213: 5707468989763322484
+    second: Bomber_walk_36
+  - first:
+      213: -8559824273946935751
+    second: Bomber_walk_37
+  - first:
+      213: -3980744085047214796
+    second: Bomber_walk_38
+  - first:
+      213: 6682863162082019891
+    second: Bomber_walk_39
+  - first:
+      213: 5823726719053052729
+    second: Bomber_walk_40
+  - first:
+      213: 7045567937059403528
+    second: Bomber_walk_41
+  - first:
+      213: 1141577962226319972
+    second: Bomber_walk_42
+  - first:
+      213: 4838479512122004747
+    second: Bomber_walk_43
+  - first:
+      213: 639310776952192260
+    second: Bomber_walk_44
+  - first:
+      213: 3364927541671245926
+    second: Bomber_walk_45
+  - first:
+      213: -6741822446248668384
+    second: Bomber_walk_46
+  - first:
+      213: -6481919202450417229
+    second: Bomber_walk_47
+  - first:
+      213: 8832310251179521447
+    second: Bomber_walk_48
+  - first:
+      213: -8862955768778953730
+    second: Bomber_walk_49
+  - first:
+      213: 2860931116480676624
+    second: Bomber_walk_50
+  - first:
+      213: -4929011277828263032
+    second: Bomber_walk_51
+  - first:
+      213: -8037696684078570459
+    second: Bomber_walk_52
+  - first:
+      213: 497900898570489871
+    second: Bomber_walk_53
+  - first:
+      213: -2394279377926184672
+    second: Bomber_walk_54
+  - first:
+      213: -8456653844492829747
+    second: Bomber_walk_55
+  - first:
+      213: -750384652142447262
+    second: Bomber_walk_56
+  - first:
+      213: -6122098158252216501
+    second: Bomber_walk_57
+  - first:
+      213: -583956648233504936
+    second: Bomber_walk_58
+  - first:
+      213: 3663530390619853014
+    second: Bomber_walk_59
+  - first:
+      213: 6313747286704374022
+    second: Bomber_walk_60
+  - first:
+      213: 8005824789505725492
+    second: Bomber_walk_61
+  - first:
+      213: -1003913321406036316
+    second: Bomber_walk_62
+  - first:
+      213: -189430602682619101
+    second: Bomber_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomber_walk_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1745
+        width: 76
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7719d7883f6f1f80800000000000000
+      internalID: -8133660113419823236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1748
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e5ab93691ba32b0800000000000000
+      internalID: -5603971527537434981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_2
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1750
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c22cf23ac1ec9700800000000000000
+      internalID: 548561513187386049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1750
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cba0cfcd8567500800000000000000
+      internalID: 393599723586108475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1745
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7a08b4905258130800000000000000
+      internalID: 3568299001612642223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1748
+        width: 76
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc22308fc86f7b310800000000000000
+      internalID: 1420875292775490253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 1750
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea79221f419935350800000000000000
+      internalID: 6004311043438974894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1750
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6828a995c4ce29b0800000000000000
+      internalID: -5102924974798657426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1509
+        width: 65
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a397e0014f28640800000000000000
+      internalID: 5080891679426820622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_9
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1509
+        width: 57
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5eaf1c4484d5c70800000000000000
+      internalID: 8961398293686576627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_10
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1509
+        width: 59
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83988666c851c43a0800000000000000
+      internalID: -6679940454539556552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_11
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1509
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6e1a09265f6e4c0800000000000000
+      internalID: -4258446593950095676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1506
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53f9d39557b8d060800000000000000
+      internalID: 6978529200791221086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1508
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075b58faf00624450800000000000000
+      internalID: 6071520868134401392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1509
+        width: 59
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c29be0b305b2fa0800000000000000
+      internalID: -5824473478493295579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1509
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becbcf68daa9e1e40800000000000000
+      internalID: 5629106654344428779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_16
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1269
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d33f0e9be5943c10800000000000000
+      internalID: 2032414171052585944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_17
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1269
+        width: 74
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2762db8b14b1310800000000000000
+      internalID: 1376766372795020011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_18
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1269
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f307677815c91730800000000000000
+      internalID: 3970421255376929777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_19
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1269
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba3e63300204520800000000000000
+      internalID: 2684180576090696594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1269
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ef90865010d450800000000000000
+      internalID: 6111402658052957388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1269
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c414947ccd6acd80800000000000000
+      internalID: -8229644644169542458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 1269
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fab1f2ab7cb56000800000000000000
+      internalID: 28636211848526584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1269
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebc42c00acfc0aa0800000000000000
+      internalID: -6193297623212569621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_24
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1029
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e520a22971feaf1a0800000000000000
+      internalID: -6774839804909976994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_25
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1029
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e1cb8ebc8ac8650800000000000000
+      internalID: 6236545177737764406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_26
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1029
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223994d39bf349d60800000000000000
+      internalID: 7896006111517053730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_27
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1029
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a493dd0cbc77a5ce0800000000000000
+      internalID: -1415687415856809654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1029
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cbb8e38a8ce3b70800000000000000
+      internalID: 8880756140150602820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1029
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cb142fd1eae7a70800000000000000
+      internalID: 8826683763334429767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 1029
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0181691d87569bf0800000000000000
+      internalID: -317970460155215606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 1029
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace1da4ab3e3997d0800000000000000
+      internalID: -2911227258231513398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_32
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 788
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95a710227121da90800000000000000
+      internalID: -7291009547687713378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_33
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 790
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c89380d69ddea0e0800000000000000
+      internalID: -2256622723452921662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_34
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 790
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc7b6f747dd3cbd0800000000000000
+      internalID: -2610999866521060172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_35
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 790
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5837497850bdc00800000000000000
+      internalID: 926340228224091592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 788
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47286658ec0053f40800000000000000
+      internalID: 5707468989763322484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 790
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e70abbc25653980800000000000000
+      internalID: -8559824273946935751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 790
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43df505785e81c8c0800000000000000
+      internalID: -3980744085047214796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 790
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a417a73ac4ebc50800000000000000
+      internalID: 6682863162082019891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_40
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 549
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bbb16789802d050800000000000000
+      internalID: 5823726719053052729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_41
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 549
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807be41b5b2e6c160800000000000000
+      internalID: 7045567937059403528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 549
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4620ae9bb13b7df00800000000000000
+      internalID: 1141577962226319972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_43
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 549
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05990d1b7bb52340800000000000000
+      internalID: 4838479512122004747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 549
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d7051b3c94fd800800000000000000
+      internalID: 639310776952192260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 549
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6683e3065cf92be20800000000000000
+      internalID: 3364927541671245926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 549
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023d790743c3072a0800000000000000
+      internalID: -6741822446248668384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 549
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9d82bf3d89b06a0800000000000000
+      internalID: -6481919202450417229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_48
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 309
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b89bb06ba29a70800000000000000
+      internalID: 8832310251179521447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_49
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 309
+        width: 74
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb6eedafa4700580800000000000000
+      internalID: -8862955768778953730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_50
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 309
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01341bc41b114b720800000000000000
+      internalID: 2860931116480676624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_51
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 309
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883f62b9b52a89bb0800000000000000
+      internalID: -4929011277828263032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 309
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524692d837d547090800000000000000
+      internalID: -8037696684078570459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 309
+        width: 74
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0054a0ba36e8e600800000000000000
+      internalID: 497900898570489871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 309
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021aaa9579fc5ced0800000000000000
+      internalID: -2394279377926184672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 309
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb309a322ee3aa80800000000000000
+      internalID: -8456653844492829747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_56
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 66
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265f42472291695f0800000000000000
+      internalID: -750384652142447262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_57
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 68
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fad4d4920f90ba0800000000000000
+      internalID: -6122098158252216501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_58
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 69
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f60d9b58e55e7f0800000000000000
+      internalID: -583956648233504936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_59
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 69
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d09eb4ea7977d230800000000000000
+      internalID: 3663530390619853014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 69
+        width: 59
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601c991a4bfee9750800000000000000
+      internalID: 6313747286704374022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 69
+        width: 65
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4345188ba376a1f60800000000000000
+      internalID: 8005824789505725492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 69
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a68f4437226112f0800000000000000
+      internalID: -1003913321406036316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 69
+        width: 64
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ba389ded10f5df0800000000000000
+      internalID: -189430602682619101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomber_walk_0: -8133660113419823236
+      Bomber_walk_1: -5603971527537434981
+      Bomber_walk_10: -6679940454539556552
+      Bomber_walk_11: -4258446593950095676
+      Bomber_walk_12: 6978529200791221086
+      Bomber_walk_13: 6071520868134401392
+      Bomber_walk_14: -5824473478493295579
+      Bomber_walk_15: 5629106654344428779
+      Bomber_walk_16: 2032414171052585944
+      Bomber_walk_17: 1376766372795020011
+      Bomber_walk_18: 3970421255376929777
+      Bomber_walk_19: 2684180576090696594
+      Bomber_walk_2: 548561513187386049
+      Bomber_walk_20: 6111402658052957388
+      Bomber_walk_21: -8229644644169542458
+      Bomber_walk_22: 28636211848526584
+      Bomber_walk_23: -6193297623212569621
+      Bomber_walk_24: -6774839804909976994
+      Bomber_walk_25: 6236545177737764406
+      Bomber_walk_26: 7896006111517053730
+      Bomber_walk_27: -1415687415856809654
+      Bomber_walk_28: 8880756140150602820
+      Bomber_walk_29: 8826683763334429767
+      Bomber_walk_3: 393599723586108475
+      Bomber_walk_30: -317970460155215606
+      Bomber_walk_31: -2911227258231513398
+      Bomber_walk_32: -7291009547687713378
+      Bomber_walk_33: -2256622723452921662
+      Bomber_walk_34: -2610999866521060172
+      Bomber_walk_35: 926340228224091592
+      Bomber_walk_36: 5707468989763322484
+      Bomber_walk_37: -8559824273946935751
+      Bomber_walk_38: -3980744085047214796
+      Bomber_walk_39: 6682863162082019891
+      Bomber_walk_4: 3568299001612642223
+      Bomber_walk_40: 5823726719053052729
+      Bomber_walk_41: 7045567937059403528
+      Bomber_walk_42: 1141577962226319972
+      Bomber_walk_43: 4838479512122004747
+      Bomber_walk_44: 639310776952192260
+      Bomber_walk_45: 3364927541671245926
+      Bomber_walk_46: -6741822446248668384
+      Bomber_walk_47: -6481919202450417229
+      Bomber_walk_48: 8832310251179521447
+      Bomber_walk_49: -8862955768778953730
+      Bomber_walk_5: 1420875292775490253
+      Bomber_walk_50: 2860931116480676624
+      Bomber_walk_51: -4929011277828263032
+      Bomber_walk_52: -8037696684078570459
+      Bomber_walk_53: 497900898570489871
+      Bomber_walk_54: -2394279377926184672
+      Bomber_walk_55: -8456653844492829747
+      Bomber_walk_56: -750384652142447262
+      Bomber_walk_57: -6122098158252216501
+      Bomber_walk_58: -583956648233504936
+      Bomber_walk_59: 3663530390619853014
+      Bomber_walk_6: 6004311043438974894
+      Bomber_walk_60: 6313747286704374022
+      Bomber_walk_61: 8005824789505725492
+      Bomber_walk_62: -1003913321406036316
+      Bomber_walk_63: -189430602682619101
+      Bomber_walk_7: -5102924974798657426
+      Bomber_walk_8: 5080891679426820622
+      Bomber_walk_9: 8961398293686576627
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

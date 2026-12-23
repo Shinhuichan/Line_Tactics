@@ -1,0 +1,3120 @@
+fileFormatVersion: 2
+guid: 8cba0647c14d78944bce3c07b81fdaf6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8370393887658792986
+    second: Trumpeter_attack_0
+  - first:
+      213: 5102011266760190326
+    second: Trumpeter_attack_1
+  - first:
+      213: -458268794944977644
+    second: Trumpeter_attack_2
+  - first:
+      213: -6943251815175937142
+    second: Trumpeter_attack_3
+  - first:
+      213: 6083789835086050830
+    second: Trumpeter_attack_4
+  - first:
+      213: -721388763224612879
+    second: Trumpeter_attack_5
+  - first:
+      213: 3513064436791224889
+    second: Trumpeter_attack_6
+  - first:
+      213: -744791525850822348
+    second: Trumpeter_attack_7
+  - first:
+      213: 8671187159669767740
+    second: Trumpeter_attack_8
+  - first:
+      213: 3178408107808232136
+    second: Trumpeter_attack_9
+  - first:
+      213: -2855050632403391318
+    second: Trumpeter_attack_10
+  - first:
+      213: 563902628720566394
+    second: Trumpeter_attack_11
+  - first:
+      213: 1974370847153664889
+    second: Trumpeter_attack_12
+  - first:
+      213: 8405640147924103253
+    second: Trumpeter_attack_13
+  - first:
+      213: -4453875252902686800
+    second: Trumpeter_attack_14
+  - first:
+      213: -6389299670185307906
+    second: Trumpeter_attack_15
+  - first:
+      213: 1992143218272174994
+    second: Trumpeter_attack_16
+  - first:
+      213: 8538584388484368885
+    second: Trumpeter_attack_17
+  - first:
+      213: 7267513532449763584
+    second: Trumpeter_attack_18
+  - first:
+      213: -9137777027245577260
+    second: Trumpeter_attack_19
+  - first:
+      213: -4975071180137879673
+    second: Trumpeter_attack_20
+  - first:
+      213: 3785062574507443099
+    second: Trumpeter_attack_21
+  - first:
+      213: 7113528883896270823
+    second: Trumpeter_attack_22
+  - first:
+      213: -1777928758107806164
+    second: Trumpeter_attack_23
+  - first:
+      213: 8663330733435202995
+    second: Trumpeter_attack_24
+  - first:
+      213: -6170040183058262178
+    second: Trumpeter_attack_25
+  - first:
+      213: 6443059391873057518
+    second: Trumpeter_attack_26
+  - first:
+      213: 6934509488273176158
+    second: Trumpeter_attack_27
+  - first:
+      213: -3184889481552209625
+    second: Trumpeter_attack_28
+  - first:
+      213: -1462424807327643676
+    second: Trumpeter_attack_29
+  - first:
+      213: 7052412890921444427
+    second: Trumpeter_attack_30
+  - first:
+      213: -2015173035749263526
+    second: Trumpeter_attack_31
+  - first:
+      213: 2015893578474097550
+    second: Trumpeter_attack_32
+  - first:
+      213: -6209646136164059558
+    second: Trumpeter_attack_33
+  - first:
+      213: -8508902805987210960
+    second: Trumpeter_attack_34
+  - first:
+      213: -7370113543611038752
+    second: Trumpeter_attack_35
+  - first:
+      213: -4714599253061060150
+    second: Trumpeter_attack_36
+  - first:
+      213: -2192012994296578196
+    second: Trumpeter_attack_37
+  - first:
+      213: 5109538570553659539
+    second: Trumpeter_attack_38
+  - first:
+      213: 4655711000671748317
+    second: Trumpeter_attack_39
+  - first:
+      213: 3631394969085826608
+    second: Trumpeter_attack_40
+  - first:
+      213: -5992106756878173125
+    second: Trumpeter_attack_41
+  - first:
+      213: -812969067094660251
+    second: Trumpeter_attack_42
+  - first:
+      213: -2702343017822441985
+    second: Trumpeter_attack_43
+  - first:
+      213: 748648243311872736
+    second: Trumpeter_attack_44
+  - first:
+      213: 2415033121030287922
+    second: Trumpeter_attack_45
+  - first:
+      213: 5946193793448995149
+    second: Trumpeter_attack_46
+  - first:
+      213: -6274150715873936354
+    second: Trumpeter_attack_47
+  - first:
+      213: 6799831467359344766
+    second: Trumpeter_attack_48
+  - first:
+      213: -1356455205711082478
+    second: Trumpeter_attack_49
+  - first:
+      213: 7503135247259129668
+    second: Trumpeter_attack_50
+  - first:
+      213: -3174348383478607593
+    second: Trumpeter_attack_51
+  - first:
+      213: 2442797215588231435
+    second: Trumpeter_attack_52
+  - first:
+      213: -3340085034175797920
+    second: Trumpeter_attack_53
+  - first:
+      213: -5735404413751673253
+    second: Trumpeter_attack_54
+  - first:
+      213: 6755506013421752686
+    second: Trumpeter_attack_55
+  - first:
+      213: -8968018370627345024
+    second: Trumpeter_attack_56
+  - first:
+      213: 454279394085702387
+    second: Trumpeter_attack_57
+  - first:
+      213: -997734129108256384
+    second: Trumpeter_attack_58
+  - first:
+      213: 5256943197603392656
+    second: Trumpeter_attack_59
+  - first:
+      213: -5369947926219000571
+    second: Trumpeter_attack_60
+  - first:
+      213: -6605242573046157833
+    second: Trumpeter_attack_61
+  - first:
+      213: 3875345963557406691
+    second: Trumpeter_attack_62
+  - first:
+      213: -5734458069862450151
+    second: Trumpeter_attack_63
+  - first:
+      213: 8258906026375938642
+    second: Trumpeter_attack_64
+  - first:
+      213: 1567311048388107320
+    second: Trumpeter_attack_65
+  - first:
+      213: 2331985325170482070
+    second: Trumpeter_attack_66
+  - first:
+      213: 4551270171041866384
+    second: Trumpeter_attack_67
+  - first:
+      213: -6180079493110152405
+    second: Trumpeter_attack_68
+  - first:
+      213: -4031745768455193457
+    second: Trumpeter_attack_69
+  - first:
+      213: -1075391653753708251
+    second: Trumpeter_attack_70
+  - first:
+      213: 5695934326887616197
+    second: Trumpeter_attack_71
+  - first:
+      213: 3022049599852587479
+    second: Trumpeter_attack_72
+  - first:
+      213: 2277282170475866303
+    second: Trumpeter_attack_73
+  - first:
+      213: 8277389263489992757
+    second: Trumpeter_attack_74
+  - first:
+      213: -115863975788035516
+    second: Trumpeter_attack_75
+  - first:
+      213: -8693095919070873764
+    second: Trumpeter_attack_76
+  - first:
+      213: -1590957739486194453
+    second: Trumpeter_attack_77
+  - first:
+      213: 6757141980627718509
+    second: Trumpeter_attack_78
+  - first:
+      213: 1443673392337941357
+    second: Trumpeter_attack_79
+  - first:
+      213: 8385854789517036322
+    second: Trumpeter_attack_80
+  - first:
+      213: -4042143292215800504
+    second: Trumpeter_attack_81
+  - first:
+      213: 3874148017092356931
+    second: Trumpeter_attack_82
+  - first:
+      213: -7154295102947122071
+    second: Trumpeter_attack_83
+  - first:
+      213: -8053596221667111622
+    second: Trumpeter_attack_84
+  - first:
+      213: -8597133420242532885
+    second: Trumpeter_attack_85
+  - first:
+      213: -2014927005673323867
+    second: Trumpeter_attack_86
+  - first:
+      213: -6498445277461359703
+    second: Trumpeter_attack_87
+  - first:
+      213: -7083383213371092028
+    second: Trumpeter_attack_88
+  - first:
+      213: -3048460660311943855
+    second: Trumpeter_attack_89
+  - first:
+      213: -7729989292199017860
+    second: Trumpeter_attack_90
+  - first:
+      213: -7567675189034767631
+    second: Trumpeter_attack_91
+  - first:
+      213: -1673777230347933723
+    second: Trumpeter_attack_92
+  - first:
+      213: 8013307273347480818
+    second: Trumpeter_attack_93
+  - first:
+      213: -7130696553745957651
+    second: Trumpeter_attack_94
+  - first:
+      213: -4845479497181342119
+    second: Trumpeter_attack_95
+  - first:
+      213: -9048957122581792137
+    second: Trumpeter_attack_96
+  - first:
+      213: -3125204789519121883
+    second: Trumpeter_attack_97
+  - first:
+      213: -824401493477285809
+    second: Trumpeter_attack_98
+  - first:
+      213: 8120804305638340909
+    second: Trumpeter_attack_99
+  - first:
+      213: 2781427357678069896
+    second: Trumpeter_attack_100
+  - first:
+      213: 8022385722039743684
+    second: Trumpeter_attack_101
+  - first:
+      213: 2642935968047320399
+    second: Trumpeter_attack_102
+  - first:
+      213: 2175122687861230362
+    second: Trumpeter_attack_103
+  - first:
+      213: -8903730673469358373
+    second: Trumpeter_attack_104
+  - first:
+      213: -7643052306157617734
+    second: Trumpeter_attack_105
+  - first:
+      213: 2091746915509398581
+    second: Trumpeter_attack_106
+  - first:
+      213: -309810075336942801
+    second: Trumpeter_attack_107
+  - first:
+      213: -2180107650219364925
+    second: Trumpeter_attack_108
+  - first:
+      213: -6794505494382913429
+    second: Trumpeter_attack_109
+  - first:
+      213: 2973539720912325201
+    second: Trumpeter_attack_110
+  - first:
+      213: -7552779285524457579
+    second: Trumpeter_attack_111
+  - first:
+      213: -4300002325238387546
+    second: Trumpeter_attack_112
+  - first:
+      213: 6011774734570740546
+    second: Trumpeter_attack_113
+  - first:
+      213: 48515805228303206
+    second: Trumpeter_attack_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trumpeter_attack_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1452
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e72fff7b1366db80800000000000000
+      internalID: -8370393887658792986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1452
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679284b273cfdc640800000000000000
+      internalID: 5102011266760190326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_2
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1452
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41588a185f6e3a9f0800000000000000
+      internalID: -458268794944977644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_3
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a832a52d24d94af90800000000000000
+      internalID: -6943251815175937142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_4
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1452
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06bf682f96fd6450800000000000000
+      internalID: 6083789835086050830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_5
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1501
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffd90fedbc1df5f0800000000000000
+      internalID: -721388763224612879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1494
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aaff30e79e0c030800000000000000
+      internalID: 3513064436791224889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1452
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439c0f5ad08f9a5f0800000000000000
+      internalID: -744791525850822348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 1452
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e7b01a7ce365870800000000000000
+      internalID: 8671187159669767740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1452
+        width: 66
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c291298559fb1c20800000000000000
+      internalID: 3178408107808232136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac67d79392d068d0800000000000000
+      internalID: -2855050632403391318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 1452
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a706cc0047263d700800000000000000
+      internalID: 563902628720566394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_12
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1483
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9733b7723df566b10800000000000000
+      internalID: 1974370847153664889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_13
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1482
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55037c6fd25d6a470800000000000000
+      internalID: 8405640147924103253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1488
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf05dc1e08a032c0800000000000000
+      internalID: -4453875252902686800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 1487
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0951b4dc5a457a0800000000000000
+      internalID: -6389299670185307906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1481
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29301d2c3b385ab10800000000000000
+      internalID: 1992143218272174994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_17
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1251
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f98e4013452f7670800000000000000
+      internalID: 8538584388484368885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_18
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1251
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00133068d056bd460800000000000000
+      internalID: 7267513532449763584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_19
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1251
+        width: 92
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db6d4e2538103180800000000000000
+      internalID: -9137777027245577260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_20
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1251
+        width: 96
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7872997ee1ff4fab0800000000000000
+      internalID: -4975071180137879673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_21
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1251
+        width: 97
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93442e7b5e378430800000000000000
+      internalID: 3785062574507443099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1251
+        width: 100
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef3e10b4d458b260800000000000000
+      internalID: 7113528883896270823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_23
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1251
+        width: 103
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c266801e6378357e0800000000000000
+      internalID: -1777928758107806164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_24
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1251
+        width: 105
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd212ad6655a3870800000000000000
+      internalID: 8663330733435202995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1251
+        width: 102
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e571deec42d9f5aa0800000000000000
+      internalID: -6170040183058262178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1251
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2865f41685a6950800000000000000
+      internalID: 6443059391873057518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1051
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56391493a35c3060800000000000000
+      internalID: 6934509488273176158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_28
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1051
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729d33b04effcc3d0800000000000000
+      internalID: -3184889481552209625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_29
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1051
+        width: 102
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e74480d26c64bbe0800000000000000
+      internalID: -1462424807327643676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_30
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1051
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4422c4b8243fd160800000000000000
+      internalID: 7052412890921444427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_31
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1129
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5738330dcaa804e0800000000000000
+      internalID: -2015173035749263526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_32
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1051
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b80f96784e9fb10800000000000000
+      internalID: 2015893578474097550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_33
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1141
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5670114db7e2d9a0800000000000000
+      internalID: -6209646136164059558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1051
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039cec4eafd4ae980800000000000000
+      internalID: -8508902805987210960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1051
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3c4c6d7c818b990800000000000000
+      internalID: -7370113543611038752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1051
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac939f655f0629eb0800000000000000
+      internalID: -4714599253061060150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1051
+        width: 101
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f79e3abc76491e0800000000000000
+      internalID: -2192012994296578196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1136
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3901208224ab8e640800000000000000
+      internalID: 5109538570553659539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 1051
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd00be3fc786c9040800000000000000
+      internalID: 4655711000671748317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_40
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1091
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03650830c7e456230800000000000000
+      internalID: 3631394969085826608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_41
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1092
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cfe04f6a2c7dca0800000000000000
+      internalID: -5992106756878173125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_42
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1093
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b2176d0f0c7b4f0800000000000000
+      internalID: -812969067094660251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1095
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdaf69c7595f7ad0800000000000000
+      internalID: -2702343017822441985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1091
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea035c5c9bb36a00800000000000000
+      internalID: 748648243311872736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 1093
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23230d304dbe38120800000000000000
+      internalID: 2415033121030287922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 1091
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49e82830cf158250800000000000000
+      internalID: 5946193793448995149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1092
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c32117a2dbde8a0800000000000000
+      internalID: -6274150715873936354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_48
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 851
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e781a7841badd5e50800000000000000
+      internalID: 6799831467359344766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_49
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 943
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c8cdd5d27ec2de0800000000000000
+      internalID: -1356455205711082478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_50
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 851
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447d79a01cd702860800000000000000
+      internalID: 7503135247259129668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_51
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 957
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7111c61b6f272f3d0800000000000000
+      internalID: -3174348383478607593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 851
+        width: 98
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b092375002f86e120800000000000000
+      internalID: 2442797215588231435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 947
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0656a52ab52a5a1d0800000000000000
+      internalID: -3340085034175797920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 951
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ebf1bb210c760b0800000000000000
+      internalID: -5735404413751673253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_55
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 851
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61d4005de060cd50800000000000000
+      internalID: 6755506013421752686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_56
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 851
+        width: 83
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08564977ec23b8380800000000000000
+      internalID: -8968018370627345024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_57
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 851
+        width: 106
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa0249b3bced4600800000000000000
+      internalID: 454279394085702387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 851
+        width: 102
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089f73688165722f0800000000000000
+      internalID: -997734129108256384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 851
+        width: 96
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c6e895cf964f840800000000000000
+      internalID: 5256943197603392656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 936
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505fe53ffcc1a75b0800000000000000
+      internalID: -5369947926219000571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 851
+        width: 98
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdeb4a30e67554a0800000000000000
+      internalID: -6605242573046157833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 851
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e745931f9ef7c530800000000000000
+      internalID: 3875345963557406691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_63
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 652
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cf97694cc1b60b0800000000000000
+      internalID: -5734458069862450151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_64
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 652
+        width: 61
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252887ff5478d9270800000000000000
+      internalID: 8258906026375938642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_65
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 652
+        width: 63
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cd7b3381530c510800000000000000
+      internalID: 1567311048388107320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_66
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 652
+        width: 68
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bd5304c40ec5020800000000000000
+      internalID: 2331985325170482070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_67
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 652
+        width: 66
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09228cd5b1c592f30800000000000000
+      internalID: 4551270171041866384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 652
+        width: 63
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b234e79c172fb3aa0800000000000000
+      internalID: -6180079493110152405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 652
+        width: 62
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c3b8ea59c5c08c0800000000000000
+      internalID: -4031745768455193457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 652
+        width: 66
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52127931df07311f0800000000000000
+      internalID: -1075391653753708251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 652
+        width: 68
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce071a87160c0f40800000000000000
+      internalID: 5695934326887616197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 652
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d923dc791a70f920800000000000000
+      internalID: 3022049599852587479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_73
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 451
+        width: 92
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb86b8881188a9f10800000000000000
+      internalID: 2277282170475866303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_74
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 451
+        width: 95
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53804fdfda13fd270800000000000000
+      internalID: 8277389263489992757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_75
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 451
+        width: 97
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442c3e0f35e546ef0800000000000000
+      internalID: -115863975788035516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_76
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 541
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57f161d15beb5780800000000000000
+      internalID: -8693095919070873764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 451
+        width: 100
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4544d7d58cbe9e0800000000000000
+      internalID: -1590957739486194453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 550
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61d13c94d036cd50800000000000000
+      internalID: 6757141980627718509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 451
+        width: 103
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d637cf92d45f80410800000000000000
+      internalID: 1443673392337941357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 451
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bcb2b308a806470800000000000000
+      internalID: 8385854789517036322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 451
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dcf38871c67e7c0800000000000000
+      internalID: -4042143292215800504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 535
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34be21e681db3c530800000000000000
+      internalID: 3874148017092356931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_83
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 451
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964258a4286d6bc90800000000000000
+      internalID: -7154295102947122071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_84
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 451
+        width: 61
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d8a1bf7e0eb3090800000000000000
+      internalID: -8053596221667111622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 451
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be50ecf24b8d0b880800000000000000
+      internalID: -8597133420242532885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_86
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 251
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2008a509a8904e0800000000000000
+      internalID: -2014927005673323867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_87
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 251
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3d99c4372e0d5a0800000000000000
+      internalID: -6498445277461359703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_88
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 251
+        width: 101
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c31d0f2f74c2bd90800000000000000
+      internalID: -7083383213371092028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_89
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 251
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1559a5e4e21b1b5d0800000000000000
+      internalID: -3048460660311943855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_90
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 251
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7287e8a1bf89b490800000000000000
+      internalID: -7729989292199017860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_91
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 328
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faab06c2873af690800000000000000
+      internalID: -7567675189034767631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_92
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 251
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e769ff1a7c85c8e0800000000000000
+      internalID: -1673777230347933723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_93
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 335
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc3eef328cf43f60800000000000000
+      internalID: 8013307273347480818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_94
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 251
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decbed0b34daa0d90800000000000000
+      internalID: -7130696553745957651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_95
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 251
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956511cd11661ccb0800000000000000
+      internalID: -4845479497181342119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_96
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 251
+        width: 101
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a75c0c075ab6280800000000000000
+      internalID: -9048957122581792137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_97
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 251
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5220d5e4dca01a4d0800000000000000
+      internalID: -3125204789519121883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_98
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 296
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f402cf4a5332f84f0800000000000000
+      internalID: -824401493477285809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_99
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 292
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2939087d74e2b070800000000000000
+      internalID: 8120804305638340909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_100
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 293
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88864f6f17d999620800000000000000
+      internalID: 2781427357678069896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_101
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 292
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4385d4f4d355f60800000000000000
+      internalID: 8022385722039743684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_102
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 294
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d409392489da420800000000000000
+      internalID: 2642935968047320399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_103
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 291
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b8cd07f869f2e10800000000000000
+      internalID: 2175122687861230362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_104
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 297
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdefb1060289f6480800000000000000
+      internalID: -8903730673469358373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_105
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 51
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdbeb31c6c6ee590800000000000000
+      internalID: -7643052306157617734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_106
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 51
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ce4f2bcb0670d10800000000000000
+      internalID: 2091746915509398581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_107
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 51
+        width: 106
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b54bfb06553bbf0800000000000000
+      internalID: -309810075336942801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_108
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 51
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd209094a3beb1e0800000000000000
+      internalID: -2180107650219364925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_109
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 51
+        width: 105
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68ddde604115b1a0800000000000000
+      internalID: -6794505494382913429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_110
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 51
+        width: 102
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a4e762f92244920800000000000000
+      internalID: 2973539720912325201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_111
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 51
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597d26391432f2790800000000000000
+      internalID: -7552779285524457579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_112
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 51
+        width: 96
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acefc6eaa25354c0800000000000000
+      internalID: -4300002325238387546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_113
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 51
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bd1c3f44d1e6350800000000000000
+      internalID: 6011774734570740546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_attack_114
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 51
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66300a82edc5ca000800000000000000
+      internalID: 48515805228303206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Trumpeter_attack_0: -8370393887658792986
+      Trumpeter_attack_1: 5102011266760190326
+      Trumpeter_attack_10: -2855050632403391318
+      Trumpeter_attack_100: 2781427357678069896
+      Trumpeter_attack_101: 8022385722039743684
+      Trumpeter_attack_102: 2642935968047320399
+      Trumpeter_attack_103: 2175122687861230362
+      Trumpeter_attack_104: -8903730673469358373
+      Trumpeter_attack_105: -7643052306157617734
+      Trumpeter_attack_106: 2091746915509398581
+      Trumpeter_attack_107: -309810075336942801
+      Trumpeter_attack_108: -2180107650219364925
+      Trumpeter_attack_109: -6794505494382913429
+      Trumpeter_attack_11: 563902628720566394
+      Trumpeter_attack_110: 2973539720912325201
+      Trumpeter_attack_111: -7552779285524457579
+      Trumpeter_attack_112: -4300002325238387546
+      Trumpeter_attack_113: 6011774734570740546
+      Trumpeter_attack_114: 48515805228303206
+      Trumpeter_attack_12: 1974370847153664889
+      Trumpeter_attack_13: 8405640147924103253
+      Trumpeter_attack_14: -4453875252902686800
+      Trumpeter_attack_15: -6389299670185307906
+      Trumpeter_attack_16: 1992143218272174994
+      Trumpeter_attack_17: 8538584388484368885
+      Trumpeter_attack_18: 7267513532449763584
+      Trumpeter_attack_19: -9137777027245577260
+      Trumpeter_attack_2: -458268794944977644
+      Trumpeter_attack_20: -4975071180137879673
+      Trumpeter_attack_21: 3785062574507443099
+      Trumpeter_attack_22: 7113528883896270823
+      Trumpeter_attack_23: -1777928758107806164
+      Trumpeter_attack_24: 8663330733435202995
+      Trumpeter_attack_25: -6170040183058262178
+      Trumpeter_attack_26: 6443059391873057518
+      Trumpeter_attack_27: 6934509488273176158
+      Trumpeter_attack_28: -3184889481552209625
+      Trumpeter_attack_29: -1462424807327643676
+      Trumpeter_attack_3: -6943251815175937142
+      Trumpeter_attack_30: 7052412890921444427
+      Trumpeter_attack_31: -2015173035749263526
+      Trumpeter_attack_32: 2015893578474097550
+      Trumpeter_attack_33: -6209646136164059558
+      Trumpeter_attack_34: -8508902805987210960
+      Trumpeter_attack_35: -7370113543611038752
+      Trumpeter_attack_36: -4714599253061060150
+      Trumpeter_attack_37: -2192012994296578196
+      Trumpeter_attack_38: 5109538570553659539
+      Trumpeter_attack_39: 4655711000671748317
+      Trumpeter_attack_4: 6083789835086050830
+      Trumpeter_attack_40: 3631394969085826608
+      Trumpeter_attack_41: -5992106756878173125
+      Trumpeter_attack_42: -812969067094660251
+      Trumpeter_attack_43: -2702343017822441985
+      Trumpeter_attack_44: 748648243311872736
+      Trumpeter_attack_45: 2415033121030287922
+      Trumpeter_attack_46: 5946193793448995149
+      Trumpeter_attack_47: -6274150715873936354
+      Trumpeter_attack_48: 6799831467359344766
+      Trumpeter_attack_49: -1356455205711082478
+      Trumpeter_attack_5: -721388763224612879
+      Trumpeter_attack_50: 7503135247259129668
+      Trumpeter_attack_51: -3174348383478607593
+      Trumpeter_attack_52: 2442797215588231435
+      Trumpeter_attack_53: -3340085034175797920
+      Trumpeter_attack_54: -5735404413751673253
+      Trumpeter_attack_55: 6755506013421752686
+      Trumpeter_attack_56: -8968018370627345024
+      Trumpeter_attack_57: 454279394085702387
+      Trumpeter_attack_58: -997734129108256384
+      Trumpeter_attack_59: 5256943197603392656
+      Trumpeter_attack_6: 3513064436791224889
+      Trumpeter_attack_60: -5369947926219000571
+      Trumpeter_attack_61: -6605242573046157833
+      Trumpeter_attack_62: 3875345963557406691
+      Trumpeter_attack_63: -5734458069862450151
+      Trumpeter_attack_64: 8258906026375938642
+      Trumpeter_attack_65: 1567311048388107320
+      Trumpeter_attack_66: 2331985325170482070
+      Trumpeter_attack_67: 4551270171041866384
+      Trumpeter_attack_68: -6180079493110152405
+      Trumpeter_attack_69: -4031745768455193457
+      Trumpeter_attack_7: -744791525850822348
+      Trumpeter_attack_70: -1075391653753708251
+      Trumpeter_attack_71: 5695934326887616197
+      Trumpeter_attack_72: 3022049599852587479
+      Trumpeter_attack_73: 2277282170475866303
+      Trumpeter_attack_74: 8277389263489992757
+      Trumpeter_attack_75: -115863975788035516
+      Trumpeter_attack_76: -8693095919070873764
+      Trumpeter_attack_77: -1590957739486194453
+      Trumpeter_attack_78: 6757141980627718509
+      Trumpeter_attack_79: 1443673392337941357
+      Trumpeter_attack_8: 8671187159669767740
+      Trumpeter_attack_80: 8385854789517036322
+      Trumpeter_attack_81: -4042143292215800504
+      Trumpeter_attack_82: 3874148017092356931
+      Trumpeter_attack_83: -7154295102947122071
+      Trumpeter_attack_84: -8053596221667111622
+      Trumpeter_attack_85: -8597133420242532885
+      Trumpeter_attack_86: -2014927005673323867
+      Trumpeter_attack_87: -6498445277461359703
+      Trumpeter_attack_88: -7083383213371092028
+      Trumpeter_attack_89: -3048460660311943855
+      Trumpeter_attack_9: 3178408107808232136
+      Trumpeter_attack_90: -7729989292199017860
+      Trumpeter_attack_91: -7567675189034767631
+      Trumpeter_attack_92: -1673777230347933723
+      Trumpeter_attack_93: 8013307273347480818
+      Trumpeter_attack_94: -7130696553745957651
+      Trumpeter_attack_95: -4845479497181342119
+      Trumpeter_attack_96: -9048957122581792137
+      Trumpeter_attack_97: -3125204789519121883
+      Trumpeter_attack_98: -824401493477285809
+      Trumpeter_attack_99: 8120804305638340909
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

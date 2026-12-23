@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 930b5f41eb2a03441a59c76f5d8709ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3658248919750122127
+    second: Swordman_death_0
+  - first:
+      213: -1183292693243745267
+    second: Swordman_death_1
+  - first:
+      213: -4576515197347530856
+    second: Swordman_death_2
+  - first:
+      213: 693750218371358258
+    second: Swordman_death_3
+  - first:
+      213: -8013883723838602043
+    second: Swordman_death_4
+  - first:
+      213: 5878159809936215726
+    second: Swordman_death_5
+  - first:
+      213: 9104683350690747425
+    second: Swordman_death_6
+  - first:
+      213: 1233354701258587433
+    second: Swordman_death_7
+  - first:
+      213: 6054172935167892531
+    second: Swordman_death_8
+  - first:
+      213: 8909405035430499660
+    second: Swordman_death_9
+  - first:
+      213: -5803729304949675825
+    second: Swordman_death_10
+  - first:
+      213: -6359971144612593987
+    second: Swordman_death_11
+  - first:
+      213: 5868805359228972651
+    second: Swordman_death_12
+  - first:
+      213: -7345058894567980503
+    second: Swordman_death_13
+  - first:
+      213: 4272498865553280765
+    second: Swordman_death_14
+  - first:
+      213: -2443663146735225457
+    second: Swordman_death_15
+  - first:
+      213: -91064986111693691
+    second: Swordman_death_16
+  - first:
+      213: 3764222168227644852
+    second: Swordman_death_17
+  - first:
+      213: -7182181381719759629
+    second: Swordman_death_18
+  - first:
+      213: 3710609575041132158
+    second: Swordman_death_19
+  - first:
+      213: -7376817119762841401
+    second: Swordman_death_20
+  - first:
+      213: 4929874456901271379
+    second: Swordman_death_21
+  - first:
+      213: 1885363056241234181
+    second: Swordman_death_22
+  - first:
+      213: -6387485578120696544
+    second: Swordman_death_23
+  - first:
+      213: -5452673034645403301
+    second: Swordman_death_24
+  - first:
+      213: -1095242525478742503
+    second: Swordman_death_25
+  - first:
+      213: 4564651806745016286
+    second: Swordman_death_26
+  - first:
+      213: -4829571286746927891
+    second: Swordman_death_27
+  - first:
+      213: -2950621945635566397
+    second: Swordman_death_28
+  - first:
+      213: -7153368839560400544
+    second: Swordman_death_29
+  - first:
+      213: -3933078303047683529
+    second: Swordman_death_30
+  - first:
+      213: -4246297379218629200
+    second: Swordman_death_31
+  - first:
+      213: 7332382959852418629
+    second: Swordman_death_32
+  - first:
+      213: 8986670677539036158
+    second: Swordman_death_33
+  - first:
+      213: -6128446823637047807
+    second: Swordman_death_34
+  - first:
+      213: -1738427850457014050
+    second: Swordman_death_35
+  - first:
+      213: 7463038632591746629
+    second: Swordman_death_36
+  - first:
+      213: 6512916672014511110
+    second: Swordman_death_37
+  - first:
+      213: -2346020907898161117
+    second: Swordman_death_38
+  - first:
+      213: -8371584405091498101
+    second: Swordman_death_39
+  - first:
+      213: 7318970879679509416
+    second: Swordman_death_40
+  - first:
+      213: -1745198275965400777
+    second: Swordman_death_41
+  - first:
+      213: -3580081340936682331
+    second: Swordman_death_42
+  - first:
+      213: -537623792444387961
+    second: Swordman_death_43
+  - first:
+      213: -6963383985952193971
+    second: Swordman_death_44
+  - first:
+      213: -8119752690706069587
+    second: Swordman_death_45
+  - first:
+      213: 7069774293156195698
+    second: Swordman_death_46
+  - first:
+      213: 6818890536274957131
+    second: Swordman_death_47
+  - first:
+      213: -5136323869535272275
+    second: Swordman_death_48
+  - first:
+      213: -1163346698707169821
+    second: Swordman_death_49
+  - first:
+      213: -3520658861701030927
+    second: Swordman_death_50
+  - first:
+      213: -317855704676832765
+    second: Swordman_death_51
+  - first:
+      213: 2492148169960725524
+    second: Swordman_death_52
+  - first:
+      213: 1519082657308246568
+    second: Swordman_death_53
+  - first:
+      213: 680269031110331211
+    second: Swordman_death_54
+  - first:
+      213: -6730036059896947166
+    second: Swordman_death_55
+  - first:
+      213: -2582157863923419563
+    second: Swordman_death_56
+  - first:
+      213: 5366728470531497861
+    second: Swordman_death_57
+  - first:
+      213: -3261197042684221518
+    second: Swordman_death_58
+  - first:
+      213: 5236480531655550596
+    second: Swordman_death_59
+  - first:
+      213: 6081990987488043610
+    second: Swordman_death_60
+  - first:
+      213: 5544525552018435281
+    second: Swordman_death_61
+  - first:
+      213: 1429456631692274733
+    second: Swordman_death_62
+  - first:
+      213: -1737763018782445253
+    second: Swordman_death_63
+  - first:
+      213: -7697556613216052826
+    second: Swordman_death_64
+  - first:
+      213: 4254243549061980434
+    second: Swordman_death_65
+  - first:
+      213: -1775556042040444127
+    second: Swordman_death_66
+  - first:
+      213: -1335393077143753013
+    second: Swordman_death_67
+  - first:
+      213: -5972262432829117055
+    second: Swordman_death_68
+  - first:
+      213: 5592556276109903961
+    second: Swordman_death_69
+  - first:
+      213: 768150231415385982
+    second: Swordman_death_70
+  - first:
+      213: -5681542039672227067
+    second: Swordman_death_71
+  - first:
+      213: 7562172135384931243
+    second: Swordman_death_72
+  - first:
+      213: 8210850125110101418
+    second: Swordman_death_73
+  - first:
+      213: -8869021991493783353
+    second: Swordman_death_74
+  - first:
+      213: 774445113668277656
+    second: Swordman_death_75
+  - first:
+      213: 3320939105630074353
+    second: Swordman_death_76
+  - first:
+      213: -1868252260780330222
+    second: Swordman_death_77
+  - first:
+      213: 3964648516060612827
+    second: Swordman_death_78
+  - first:
+      213: -2029933536017529298
+    second: Swordman_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Swordman_death_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1452
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175665e5df94b3dc0800000000000000
+      internalID: -3658248919750122127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1452
+        width: 67
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c24e99099149fe0800000000000000
+      internalID: -1183292693243745267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_2
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1452
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8977ce8eca3fc70c0800000000000000
+      internalID: -4576515197347530856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_3
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1448
+        width: 97
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23edfd0e522b0a900800000000000000
+      internalID: 693750218371358258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_4
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1445
+        width: 101
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c0596637f8c090800000000000000
+      internalID: -8013883723838602043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_5
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1442
+        width: 102
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaec93c043b639150800000000000000
+      internalID: 5878159809936215726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_6
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 1443
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124d55ec4455a5e70800000000000000
+      internalID: 9104683350690747425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_7
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1442
+        width: 102
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d7392f091cd1110800000000000000
+      internalID: 1233354701258587433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_8
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1442
+        width: 102
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c5779453eb40450800000000000000
+      internalID: 6054172935167892531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_9
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1442
+        width: 102
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4559e8fca094ab70800000000000000
+      internalID: 8909405035430499660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1252
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc823f552f2057fa0800000000000000
+      internalID: -5803729304949675825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_11
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1252
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeb1a7c0f7dcb7a0800000000000000
+      internalID: -6359971144612593987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_12
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1252
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e60c4416f227150800000000000000
+      internalID: 5868805359228972651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_13
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1250
+        width: 97
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922c3f6e9db111a90800000000000000
+      internalID: -7345058894567980503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_14
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1246
+        width: 112
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe0090e417fa4b30800000000000000
+      internalID: 4272498865553280765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_15
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1243
+        width: 110
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85322ca05d561ed0800000000000000
+      internalID: -2443663146735225457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_16
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1244
+        width: 110
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c265ba0e87cbef0800000000000000
+      internalID: -91064986111693691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_17
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1239
+        width: 109
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50cd84e143d3430800000000000000
+      internalID: 3764222168227644852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_18
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1239
+        width: 109
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f46b2e0614c35c90800000000000000
+      internalID: -7182181381719759629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_19
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1239
+        width: 109
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e766d74bfbbbe7330800000000000000
+      internalID: 3710609575041132158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1052
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c00483e9e740a990800000000000000
+      internalID: -7376817119762841401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_21
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1052
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f3fdee2be6a6440800000000000000
+      internalID: 4929874456901271379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_22
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1052
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50157e7e5b72a2a10800000000000000
+      internalID: 1885363056241234181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_23
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1051
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d6f2485b71b57a0800000000000000
+      internalID: -6387485578120696544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_24
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1032
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b590c95b3c63454b0800000000000000
+      internalID: -5452673034645403301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_25
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1017
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91610f5d9baecc0f0800000000000000
+      internalID: -1095242525478742503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1021
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7b16832a6e85f30800000000000000
+      internalID: 4564651806745016286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_27
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1013
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dece50cb08ae9fcb0800000000000000
+      internalID: -4829571286746927891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_28
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 1013
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc8be739f84d07d0800000000000000
+      internalID: -2950621945635566397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_29
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 1013
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06177aac0f02abc90800000000000000
+      internalID: -7153368839560400544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_30
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 852
+        width: 73
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732fb092f16ea69c0800000000000000
+      internalID: -3933078303047683529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_31
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 852
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd500d080f1215c0800000000000000
+      internalID: -4246297379218629200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_32
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 852
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546712f047bd1c560800000000000000
+      internalID: 7332382959852418629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_33
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 850
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb12282e5117bc70800000000000000
+      internalID: 8986670677539036158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_34
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 827
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1062e34751263faa0800000000000000
+      internalID: -6128446823637047807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_35
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 815
+        width: 72
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed02dd1a41ddfd7e0800000000000000
+      internalID: -1738427850457014050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_36
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 818
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546e5a0781a029760800000000000000
+      internalID: 7463038632591746629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_37
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 811
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ce42fc437826a50800000000000000
+      internalID: 6512916672014511110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_38
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 811
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328371df962417fd0800000000000000
+      internalID: -2346020907898161117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_39
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 811
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87425f865822db80800000000000000
+      internalID: -8371584405091498101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 652
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3b9bccc35329560800000000000000
+      internalID: 7318970879679509416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_41
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 652
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739457a1a6fc7c7e0800000000000000
+      internalID: -1745198275965400777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_42
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 652
+        width: 87
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4077e0dfef05ec0800000000000000
+      internalID: -3580081340936682331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_43
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 648
+        width: 97
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dcd8c520af988f0800000000000000
+      internalID: -537623792444387961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_44
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 642
+        width: 102
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d420daa88271d5f90800000000000000
+      internalID: -6963383985952193971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_45
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 632
+        width: 102
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da74176b2f7d05f80800000000000000
+      internalID: -8119752690706069587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_46
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 635
+        width: 102
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d63c92342ec1260800000000000000
+      internalID: 7069774293156195698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_47
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 630
+        width: 102
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4311f090d091ae50800000000000000
+      internalID: 6818890536274957131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_48
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 630
+        width: 102
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da28df077ac18b8b0800000000000000
+      internalID: -5136323869535272275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_49
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 630
+        width: 102
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed8fe85756fadfe0800000000000000
+      internalID: -1163346698707169821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_50
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 452
+        width: 52
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb9af42b6b142fc0800000000000000
+      internalID: -3520658861701030927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_51
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 452
+        width: 50
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ae7e0bbefb69bf0800000000000000
+      internalID: -317855704676832765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_52
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 452
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c162e7e83e59220800000000000000
+      internalID: 2492148169960725524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_53
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 450
+        width: 97
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822805dd0add41510800000000000000
+      internalID: 1519082657308246568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_54
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 444
+        width: 112
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bc70f541dc07900800000000000000
+      internalID: 680269031110331211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_55
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 435
+        width: 110
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ed54c5cdb1a92a0800000000000000
+      internalID: -6730036059896947166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_56
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 438
+        width: 110
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556fcd68a155a2cd0800000000000000
+      internalID: -2582157863923419563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_57
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 432
+        width: 109
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f510c1c137a7a40800000000000000
+      internalID: 5366728470531497861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_58
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 432
+        width: 109
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7a0487196edb2d0800000000000000
+      internalID: -3261197042684221518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_59
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 432
+        width: 109
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486e39aac47bba840800000000000000
+      internalID: 5236480531655550596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_60
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 252
+        width: 57
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a522a505492976450800000000000000
+      internalID: 6081990987488043610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_61
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 252
+        width: 58
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dca2280d9c12fc40800000000000000
+      internalID: 5544525552018435281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_62
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 252
+        width: 52
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c28d1ab3376d310800000000000000
+      internalID: 1429456631692274733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_63
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 251
+        width: 67
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3179a1ddb932e7e0800000000000000
+      internalID: -1737763018782445253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_64
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 252
+        width: 81
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a95cce2b09cc2590800000000000000
+      internalID: -7697556613216052826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_65
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 246
+        width: 82
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21126d9c7fb1a0b30800000000000000
+      internalID: 4254243549061980434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_66
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 250
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b7163ef25fb57e0800000000000000
+      internalID: -1775556042040444127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_67
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 244
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcea451521bb77de0800000000000000
+      internalID: -1335393077143753013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_68
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 244
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d6fc1b5f24e1da0800000000000000
+      internalID: -5972262432829117055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_69
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 244
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95889ef6d40cc9d40800000000000000
+      internalID: 5592556276109903961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_70
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 52
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fe5adc09409aa00800000000000000
+      internalID: 768150231415385982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_71
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 52
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b73e4fd9b1721b0800000000000000
+      internalID: -5681542039672227067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_72
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 52
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babd9f3bd7b32f860800000000000000
+      internalID: 7562172135384931243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_73
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 50
+        width: 64
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5c8239facc2f170800000000000000
+      internalID: 8210850125110101418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_74
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 47
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0b2e32d77eae480800000000000000
+      internalID: -8869021991493783353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_75
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 47
+        width: 73
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8951c3a4ab16fba00800000000000000
+      internalID: 774445113668277656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_76
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 47
+        width: 72
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5b8cf7588561e20800000000000000
+      internalID: 3320939105630074353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_77
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 46
+        width: 74
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2133e5d9772a216e0800000000000000
+      internalID: -1868252260780330222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_78
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 47
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8821bd1d2450730800000000000000
+      internalID: 3964648516060612827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_death_79
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 47
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26c50c343a34d3e0800000000000000
+      internalID: -2029933536017529298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Swordman_death_0: -3658248919750122127
+      Swordman_death_1: -1183292693243745267
+      Swordman_death_10: -5803729304949675825
+      Swordman_death_11: -6359971144612593987
+      Swordman_death_12: 5868805359228972651
+      Swordman_death_13: -7345058894567980503
+      Swordman_death_14: 4272498865553280765
+      Swordman_death_15: -2443663146735225457
+      Swordman_death_16: -91064986111693691
+      Swordman_death_17: 3764222168227644852
+      Swordman_death_18: -7182181381719759629
+      Swordman_death_19: 3710609575041132158
+      Swordman_death_2: -4576515197347530856
+      Swordman_death_20: -7376817119762841401
+      Swordman_death_21: 4929874456901271379
+      Swordman_death_22: 1885363056241234181
+      Swordman_death_23: -6387485578120696544
+      Swordman_death_24: -5452673034645403301
+      Swordman_death_25: -1095242525478742503
+      Swordman_death_26: 4564651806745016286
+      Swordman_death_27: -4829571286746927891
+      Swordman_death_28: -2950621945635566397
+      Swordman_death_29: -7153368839560400544
+      Swordman_death_3: 693750218371358258
+      Swordman_death_30: -3933078303047683529
+      Swordman_death_31: -4246297379218629200
+      Swordman_death_32: 7332382959852418629
+      Swordman_death_33: 8986670677539036158
+      Swordman_death_34: -6128446823637047807
+      Swordman_death_35: -1738427850457014050
+      Swordman_death_36: 7463038632591746629
+      Swordman_death_37: 6512916672014511110
+      Swordman_death_38: -2346020907898161117
+      Swordman_death_39: -8371584405091498101
+      Swordman_death_4: -8013883723838602043
+      Swordman_death_40: 7318970879679509416
+      Swordman_death_41: -1745198275965400777
+      Swordman_death_42: -3580081340936682331
+      Swordman_death_43: -537623792444387961
+      Swordman_death_44: -6963383985952193971
+      Swordman_death_45: -8119752690706069587
+      Swordman_death_46: 7069774293156195698
+      Swordman_death_47: 6818890536274957131
+      Swordman_death_48: -5136323869535272275
+      Swordman_death_49: -1163346698707169821
+      Swordman_death_5: 5878159809936215726
+      Swordman_death_50: -3520658861701030927
+      Swordman_death_51: -317855704676832765
+      Swordman_death_52: 2492148169960725524
+      Swordman_death_53: 1519082657308246568
+      Swordman_death_54: 680269031110331211
+      Swordman_death_55: -6730036059896947166
+      Swordman_death_56: -2582157863923419563
+      Swordman_death_57: 5366728470531497861
+      Swordman_death_58: -3261197042684221518
+      Swordman_death_59: 5236480531655550596
+      Swordman_death_6: 9104683350690747425
+      Swordman_death_60: 6081990987488043610
+      Swordman_death_61: 5544525552018435281
+      Swordman_death_62: 1429456631692274733
+      Swordman_death_63: -1737763018782445253
+      Swordman_death_64: -7697556613216052826
+      Swordman_death_65: 4254243549061980434
+      Swordman_death_66: -1775556042040444127
+      Swordman_death_67: -1335393077143753013
+      Swordman_death_68: -5972262432829117055
+      Swordman_death_69: 5592556276109903961
+      Swordman_death_7: 1233354701258587433
+      Swordman_death_70: 768150231415385982
+      Swordman_death_71: -5681542039672227067
+      Swordman_death_72: 7562172135384931243
+      Swordman_death_73: 8210850125110101418
+      Swordman_death_74: -8869021991493783353
+      Swordman_death_75: 774445113668277656
+      Swordman_death_76: 3320939105630074353
+      Swordman_death_77: -1868252260780330222
+      Swordman_death_78: 3964648516060612827
+      Swordman_death_79: -2029933536017529298
+      Swordman_death_8: 6054172935167892531
+      Swordman_death_9: 8909405035430499660
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: b688056e2f70a4f43be33df901aa43bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3680650362134917732
+    second: Spearman_walk_0
+  - first:
+      213: -788756853462737259
+    second: Spearman_walk_1
+  - first:
+      213: 3086597944316015782
+    second: Spearman_walk_2
+  - first:
+      213: -8838561559786031839
+    second: Spearman_walk_3
+  - first:
+      213: 1862896883395100300
+    second: Spearman_walk_4
+  - first:
+      213: 3872791056245491435
+    second: Spearman_walk_5
+  - first:
+      213: 7469137827439988799
+    second: Spearman_walk_6
+  - first:
+      213: -6415148578228160994
+    second: Spearman_walk_7
+  - first:
+      213: 720704525361495624
+    second: Spearman_walk_8
+  - first:
+      213: -8371555618623935714
+    second: Spearman_walk_9
+  - first:
+      213: -786043080076022961
+    second: Spearman_walk_10
+  - first:
+      213: -5737289424996803179
+    second: Spearman_walk_11
+  - first:
+      213: 3930900053379684636
+    second: Spearman_walk_12
+  - first:
+      213: 218453649634256719
+    second: Spearman_walk_13
+  - first:
+      213: -7926108739670153847
+    second: Spearman_walk_14
+  - first:
+      213: 2385892669273541762
+    second: Spearman_walk_15
+  - first:
+      213: 5639440141205212268
+    second: Spearman_walk_16
+  - first:
+      213: 3895685833103223869
+    second: Spearman_walk_17
+  - first:
+      213: 8352428901530818220
+    second: Spearman_walk_18
+  - first:
+      213: 864069136171557515
+    second: Spearman_walk_19
+  - first:
+      213: -8893928745500648541
+    second: Spearman_walk_20
+  - first:
+      213: -5432312077278529064
+    second: Spearman_walk_21
+  - first:
+      213: 5117669728199050347
+    second: Spearman_walk_22
+  - first:
+      213: -4537060068454804890
+    second: Spearman_walk_23
+  - first:
+      213: 3326381209371459092
+    second: Spearman_walk_24
+  - first:
+      213: 5223796166222229161
+    second: Spearman_walk_25
+  - first:
+      213: -1747559623784467551
+    second: Spearman_walk_26
+  - first:
+      213: 3153078034741341421
+    second: Spearman_walk_27
+  - first:
+      213: -7230149655243150908
+    second: Spearman_walk_28
+  - first:
+      213: -6610746805816671205
+    second: Spearman_walk_29
+  - first:
+      213: 4183085868620965808
+    second: Spearman_walk_30
+  - first:
+      213: 2579355919303406677
+    second: Spearman_walk_31
+  - first:
+      213: 5330829574897327944
+    second: Spearman_walk_32
+  - first:
+      213: -2659431566479377556
+    second: Spearman_walk_33
+  - first:
+      213: -3952380799413137015
+    second: Spearman_walk_34
+  - first:
+      213: 7201773812203790495
+    second: Spearman_walk_35
+  - first:
+      213: 1784885698720707375
+    second: Spearman_walk_36
+  - first:
+      213: -1866490194296313265
+    second: Spearman_walk_37
+  - first:
+      213: -1178125995076472182
+    second: Spearman_walk_38
+  - first:
+      213: 5169940656573987389
+    second: Spearman_walk_39
+  - first:
+      213: -6825033054331362034
+    second: Spearman_walk_40
+  - first:
+      213: 6640733967190724082
+    second: Spearman_walk_41
+  - first:
+      213: 9221508217366102293
+    second: Spearman_walk_42
+  - first:
+      213: 6513823875242706965
+    second: Spearman_walk_43
+  - first:
+      213: -8825864117429700920
+    second: Spearman_walk_44
+  - first:
+      213: 827153795703523629
+    second: Spearman_walk_45
+  - first:
+      213: 7389421713569008851
+    second: Spearman_walk_46
+  - first:
+      213: -5276412213428673716
+    second: Spearman_walk_47
+  - first:
+      213: -7231197311793892515
+    second: Spearman_walk_48
+  - first:
+      213: -3299278173934173181
+    second: Spearman_walk_49
+  - first:
+      213: 3570247566277081809
+    second: Spearman_walk_50
+  - first:
+      213: -921409646841816702
+    second: Spearman_walk_51
+  - first:
+      213: 5183654336398821865
+    second: Spearman_walk_52
+  - first:
+      213: 3961358782339555239
+    second: Spearman_walk_53
+  - first:
+      213: 1225638937948496960
+    second: Spearman_walk_54
+  - first:
+      213: 3927665410941231445
+    second: Spearman_walk_55
+  - first:
+      213: 7727480004793230244
+    second: Spearman_walk_56
+  - first:
+      213: -190852904717361227
+    second: Spearman_walk_57
+  - first:
+      213: -6029576691836382978
+    second: Spearman_walk_58
+  - first:
+      213: -7769603353340758466
+    second: Spearman_walk_59
+  - first:
+      213: 7582117295411548773
+    second: Spearman_walk_60
+  - first:
+      213: -1802406592278818736
+    second: Spearman_walk_61
+  - first:
+      213: -1880724023732482684
+    second: Spearman_walk_62
+  - first:
+      213: -7805793261699441616
+    second: Spearman_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearman_walk_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1671
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462f671e00c441330800000000000000
+      internalID: 3680650362134917732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_1
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1673
+        width: 57
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ed23f12d5cd05f0800000000000000
+      internalID: -788756853462737259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1675
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a438631a7cc5da20800000000000000
+      internalID: 3086597944316015782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1675
+        width: 55
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125f78f071f175580800000000000000
+      internalID: -8838561559786031839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1671
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e72fb68d65ad910800000000000000
+      internalID: 1862896883395100300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1673
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be682dc52faeeb530800000000000000
+      internalID: 3872791056245491435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1675
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305ef6e745b7a760800000000000000
+      internalID: 7469137827439988799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1675
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16bb556b50d8f6a0800000000000000
+      internalID: -6415148578228160994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1445
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e303682f4700a00800000000000000
+      internalID: 720704525361495624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_9
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1445
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bae7ee48242db80800000000000000
+      internalID: -8371555618623935714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_10
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1445
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b2ae9bbf96715f0800000000000000
+      internalID: -786043080076022961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_11
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1445
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dd5795aad0160b0800000000000000
+      internalID: -5737289424996803179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1442
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19924195cc5d8630800000000000000
+      internalID: 3930900053379684636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1443
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47665adf6a180300800000000000000
+      internalID: 218453649634256719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1445
+        width: 63
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98567d8781ec00290800000000000000
+      internalID: -7926108739670153847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 1445
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c0240edb46c1120800000000000000
+      internalID: 2385892669273541762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_16
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1214
+        width: 84
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c8d9cede0534e40800000000000000
+      internalID: 5639440141205212268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ca3aeff91401630800000000000000
+      internalID: 3895685833103223869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_18
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6537735d9c9e370800000000000000
+      internalID: 8352428901530818220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_19
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8262e22d4acdfb00800000000000000
+      internalID: 864069136171557515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1214
+        width: 84
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab5cc29dea629480800000000000000
+      internalID: -8893928745500648541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9bfb482fc8c94b0800000000000000
+      internalID: -5432312077278529064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b640313d08d950740800000000000000
+      internalID: 5117669728199050347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1214
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6625427f7ef1901c0800000000000000
+      internalID: -4537060068454804890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 984
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ebe14061ea92e20800000000000000
+      internalID: 3326381209371459092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 985
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae29b2bfe6ae7840800000000000000
+      internalID: 5223796166222229161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_26
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 985
+        width: 80
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3f288f7cb6fb7e0800000000000000
+      internalID: -1747559623784467551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_27
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 985
+        width: 77
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec28d154cbf1cb20800000000000000
+      internalID: 3153078034741341421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 985
+        width: 77
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9a15e023959ab90800000000000000
+      internalID: -7230149655243150908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 985
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14cf3b2ec8e144a0800000000000000
+      internalID: -6610746805816671205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 985
+        width: 76
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7eb104f6e4d0a30800000000000000
+      internalID: 4183085868620965808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 985
+        width: 77
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5547167ea86bbc320800000000000000
+      internalID: 2579355919303406677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_32
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 754
+        width: 57
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fd6e12149eaf940800000000000000
+      internalID: 5330829574897327944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_33
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 755
+        width: 57
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b398f941dc71bd0800000000000000
+      internalID: -2659431566479377556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_34
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 755
+        width: 56
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d7e18a925629c0800000000000000
+      internalID: -3952380799413137015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_35
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 755
+        width: 55
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f902e152027d1f360800000000000000
+      internalID: 7201773812203790495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 754
+        width: 55
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f233ce4161035c810800000000000000
+      internalID: 1784885698720707375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 755
+        width: 55
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ae730be05e816e0800000000000000
+      internalID: -1866490194296313265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 755
+        width: 57
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8230d246a476afe0800000000000000
+      internalID: -1178125995076472182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 755
+        width: 58
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a31f8b2a15fb740800000000000000
+      internalID: 5169940656573987389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_40
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 525
+        width: 61
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05a740099c9841a0800000000000000
+      internalID: -6825033054331362034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_41
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 525
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd064aeb50a82c50800000000000000
+      internalID: 6640733967190724082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_42
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 525
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511c375bdd069ff70800000000000000
+      internalID: 9221508217366102293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_43
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 525
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518cc458d40c56a50800000000000000
+      internalID: 6513823875242706965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 524
+        width: 61
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c67cbcb85b348580800000000000000
+      internalID: -8825864117429700920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 525
+        width: 63
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d294687aef3aa7b00800000000000000
+      internalID: 827153795703523629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 525
+        width: 63
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcc6dcc5ef7c8660800000000000000
+      internalID: 7389421713569008851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 525
+        width: 63
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c432d0a2c0b66c6b0800000000000000
+      internalID: -5276412213428673716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_48
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53f3c18b50a5ab90800000000000000
+      internalID: -7231197311793892515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_49
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304447b2bfb9632d0800000000000000
+      internalID: -3299278173934173181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_50
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daf52cde311c8130800000000000000
+      internalID: 3570247566277081809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_51
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289106bdece7633f0800000000000000
+      internalID: -921409646841816702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_52
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9077f972a00f740800000000000000
+      internalID: 5183654336398821865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af193903d299f630800000000000000
+      internalID: 3961358782339555239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044ae4fce18520110800000000000000
+      internalID: 1225638937948496960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 294
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551adbfa1eed18630800000000000000
+      internalID: 3927665410941231445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_56
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a362a65f168d3b60800000000000000
+      internalID: 7727480004793230244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_57
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 63
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf58f95b44f95df0800000000000000
+      internalID: -190852904717361227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_58
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 65
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef01e11e1f3a25ca0800000000000000
+      internalID: -6029576691836382978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_59
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 65
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36b07e4ae2dc2490800000000000000
+      internalID: -7769603353340758466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_60
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 65
+        width: 76
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562d9562287193960800000000000000
+      internalID: 7582117295411548773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 65
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050166ef0c09cf6e0800000000000000
+      internalID: -1802406592278818736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 65
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dc1e4077356e5e0800000000000000
+      internalID: -1880724023732482684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 65
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c5446a2604ca390800000000000000
+      internalID: -7805793261699441616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearman_walk_0: 3680650362134917732
+      Spearman_walk_1: -788756853462737259
+      Spearman_walk_10: -786043080076022961
+      Spearman_walk_11: -5737289424996803179
+      Spearman_walk_12: 3930900053379684636
+      Spearman_walk_13: 218453649634256719
+      Spearman_walk_14: -7926108739670153847
+      Spearman_walk_15: 2385892669273541762
+      Spearman_walk_16: 5639440141205212268
+      Spearman_walk_17: 3895685833103223869
+      Spearman_walk_18: 8352428901530818220
+      Spearman_walk_19: 864069136171557515
+      Spearman_walk_2: 3086597944316015782
+      Spearman_walk_20: -8893928745500648541
+      Spearman_walk_21: -5432312077278529064
+      Spearman_walk_22: 5117669728199050347
+      Spearman_walk_23: -4537060068454804890
+      Spearman_walk_24: 3326381209371459092
+      Spearman_walk_25: 5223796166222229161
+      Spearman_walk_26: -1747559623784467551
+      Spearman_walk_27: 3153078034741341421
+      Spearman_walk_28: -7230149655243150908
+      Spearman_walk_29: -6610746805816671205
+      Spearman_walk_3: -8838561559786031839
+      Spearman_walk_30: 4183085868620965808
+      Spearman_walk_31: 2579355919303406677
+      Spearman_walk_32: 5330829574897327944
+      Spearman_walk_33: -2659431566479377556
+      Spearman_walk_34: -3952380799413137015
+      Spearman_walk_35: 7201773812203790495
+      Spearman_walk_36: 1784885698720707375
+      Spearman_walk_37: -1866490194296313265
+      Spearman_walk_38: -1178125995076472182
+      Spearman_walk_39: 5169940656573987389
+      Spearman_walk_4: 1862896883395100300
+      Spearman_walk_40: -6825033054331362034
+      Spearman_walk_41: 6640733967190724082
+      Spearman_walk_42: 9221508217366102293
+      Spearman_walk_43: 6513823875242706965
+      Spearman_walk_44: -8825864117429700920
+      Spearman_walk_45: 827153795703523629
+      Spearman_walk_46: 7389421713569008851
+      Spearman_walk_47: -5276412213428673716
+      Spearman_walk_48: -7231197311793892515
+      Spearman_walk_49: -3299278173934173181
+      Spearman_walk_5: 3872791056245491435
+      Spearman_walk_50: 3570247566277081809
+      Spearman_walk_51: -921409646841816702
+      Spearman_walk_52: 5183654336398821865
+      Spearman_walk_53: 3961358782339555239
+      Spearman_walk_54: 1225638937948496960
+      Spearman_walk_55: 3927665410941231445
+      Spearman_walk_56: 7727480004793230244
+      Spearman_walk_57: -190852904717361227
+      Spearman_walk_58: -6029576691836382978
+      Spearman_walk_59: -7769603353340758466
+      Spearman_walk_6: 7469137827439988799
+      Spearman_walk_60: 7582117295411548773
+      Spearman_walk_61: -1802406592278818736
+      Spearman_walk_62: -1880724023732482684
+      Spearman_walk_63: -7805793261699441616
+      Spearman_walk_7: -6415148578228160994
+      Spearman_walk_8: 720704525361495624
+      Spearman_walk_9: -8371555618623935714
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

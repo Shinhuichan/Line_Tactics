@@ -1,0 +1,2704 @@
+fileFormatVersion: 2
+guid: 08637e07b0c46a04eb79df65ec0e045d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8916532634101919665
+    second: Harpooner_attack_0
+  - first:
+      213: 3935126802142552562
+    second: Harpooner_attack_1
+  - first:
+      213: 6574189860214147204
+    second: Harpooner_attack_2
+  - first:
+      213: 9170634177071883333
+    second: Harpooner_attack_3
+  - first:
+      213: -5536390288023482716
+    second: Harpooner_attack_4
+  - first:
+      213: 5978437337196781573
+    second: Harpooner_attack_5
+  - first:
+      213: -5803067174218214030
+    second: Harpooner_attack_6
+  - first:
+      213: -2215253560720311638
+    second: Harpooner_attack_7
+  - first:
+      213: -1649918818822937879
+    second: Harpooner_attack_8
+  - first:
+      213: 893026033618580848
+    second: Harpooner_attack_9
+  - first:
+      213: -4482418184205747134
+    second: Harpooner_attack_10
+  - first:
+      213: 3039769380737144192
+    second: Harpooner_attack_11
+  - first:
+      213: 4612263994724349829
+    second: Harpooner_attack_12
+  - first:
+      213: 6624171249603182442
+    second: Harpooner_attack_13
+  - first:
+      213: 5304478225372418840
+    second: Harpooner_attack_14
+  - first:
+      213: 4416998865384135225
+    second: Harpooner_attack_15
+  - first:
+      213: 7334163755440270702
+    second: Harpooner_attack_16
+  - first:
+      213: 1309845275817671451
+    second: Harpooner_attack_17
+  - first:
+      213: 1713863736866227502
+    second: Harpooner_attack_18
+  - first:
+      213: -133441338591461973
+    second: Harpooner_attack_19
+  - first:
+      213: -7352668284397335907
+    second: Harpooner_attack_20
+  - first:
+      213: 7092073554311205
+    second: Harpooner_attack_21
+  - first:
+      213: 2293908506959064543
+    second: Harpooner_attack_22
+  - first:
+      213: 2674127262149957770
+    second: Harpooner_attack_23
+  - first:
+      213: 3473422524128234610
+    second: Harpooner_attack_24
+  - first:
+      213: 1217061378661324941
+    second: Harpooner_attack_25
+  - first:
+      213: -7819469828918323698
+    second: Harpooner_attack_26
+  - first:
+      213: 149307563626486128
+    second: Harpooner_attack_27
+  - first:
+      213: -5337135840477495340
+    second: Harpooner_attack_28
+  - first:
+      213: -2786690782333593100
+    second: Harpooner_attack_29
+  - first:
+      213: 6246461439670441561
+    second: Harpooner_attack_30
+  - first:
+      213: 1853837699937385406
+    second: Harpooner_attack_31
+  - first:
+      213: 2528312533076231805
+    second: Harpooner_attack_32
+  - first:
+      213: 1512284354335579711
+    second: Harpooner_attack_33
+  - first:
+      213: 4103817788464550480
+    second: Harpooner_attack_34
+  - first:
+      213: 8134570097206432959
+    second: Harpooner_attack_35
+  - first:
+      213: -6732611608701794326
+    second: Harpooner_attack_36
+  - first:
+      213: -7633642432111880423
+    second: Harpooner_attack_37
+  - first:
+      213: -9161382469867094526
+    second: Harpooner_attack_38
+  - first:
+      213: 953232463480152473
+    second: Harpooner_attack_39
+  - first:
+      213: -6925457122538337196
+    second: Harpooner_attack_40
+  - first:
+      213: 6342834074822730921
+    second: Harpooner_attack_41
+  - first:
+      213: -4976072673859424696
+    second: Harpooner_attack_42
+  - first:
+      213: 1409764403824721435
+    second: Harpooner_attack_43
+  - first:
+      213: 7811791673177262026
+    second: Harpooner_attack_44
+  - first:
+      213: -2679167575786337694
+    second: Harpooner_attack_45
+  - first:
+      213: -1817651263146598897
+    second: Harpooner_attack_46
+  - first:
+      213: -5290801416035763634
+    second: Harpooner_attack_47
+  - first:
+      213: -3724065519299460126
+    second: Harpooner_attack_48
+  - first:
+      213: 7245977788510419704
+    second: Harpooner_attack_49
+  - first:
+      213: -4635770318461658048
+    second: Harpooner_attack_50
+  - first:
+      213: -7207541676378971541
+    second: Harpooner_attack_51
+  - first:
+      213: -1766952580913667746
+    second: Harpooner_attack_52
+  - first:
+      213: 7591864091518446923
+    second: Harpooner_attack_53
+  - first:
+      213: -6685178733328941714
+    second: Harpooner_attack_54
+  - first:
+      213: 6146388505361815242
+    second: Harpooner_attack_55
+  - first:
+      213: 9199219204677275487
+    second: Harpooner_attack_56
+  - first:
+      213: 6021832032824285168
+    second: Harpooner_attack_57
+  - first:
+      213: 4873795617999970874
+    second: Harpooner_attack_58
+  - first:
+      213: -8671532677027541724
+    second: Harpooner_attack_59
+  - first:
+      213: 2335389419739408037
+    second: Harpooner_attack_60
+  - first:
+      213: -3246919401817880404
+    second: Harpooner_attack_61
+  - first:
+      213: -5015407870567768449
+    second: Harpooner_attack_62
+  - first:
+      213: -3340198208332232633
+    second: Harpooner_attack_63
+  - first:
+      213: 3494475975719789078
+    second: Harpooner_attack_64
+  - first:
+      213: -4648657381442434891
+    second: Harpooner_attack_65
+  - first:
+      213: 237172731577878679
+    second: Harpooner_attack_66
+  - first:
+      213: -4001683287030728017
+    second: Harpooner_attack_67
+  - first:
+      213: 8057560531351458230
+    second: Harpooner_attack_68
+  - first:
+      213: 6988531107714640704
+    second: Harpooner_attack_69
+  - first:
+      213: 9095904677545406593
+    second: Harpooner_attack_70
+  - first:
+      213: 2787100796168709179
+    second: Harpooner_attack_71
+  - first:
+      213: -8078251317545749175
+    second: Harpooner_attack_72
+  - first:
+      213: 288076929937364220
+    second: Harpooner_attack_73
+  - first:
+      213: -2663315714130146095
+    second: Harpooner_attack_74
+  - first:
+      213: -2730938302173326980
+    second: Harpooner_attack_75
+  - first:
+      213: -3328256912780976341
+    second: Harpooner_attack_76
+  - first:
+      213: 3345286437524726915
+    second: Harpooner_attack_77
+  - first:
+      213: -4835018236068812870
+    second: Harpooner_attack_78
+  - first:
+      213: 7740084963843185386
+    second: Harpooner_attack_79
+  - first:
+      213: -1736459994876445878
+    second: Harpooner_attack_80
+  - first:
+      213: 8567960516337061137
+    second: Harpooner_attack_81
+  - first:
+      213: 6651203681159931620
+    second: Harpooner_attack_82
+  - first:
+      213: 681110704103893052
+    second: Harpooner_attack_83
+  - first:
+      213: -7383354875465996310
+    second: Harpooner_attack_84
+  - first:
+      213: 6452953676643787723
+    second: Harpooner_attack_85
+  - first:
+      213: 1556812447547144292
+    second: Harpooner_attack_86
+  - first:
+      213: -1799108994650618713
+    second: Harpooner_attack_87
+  - first:
+      213: 1830297032926079499
+    second: Harpooner_attack_88
+  - first:
+      213: -6275798258685985261
+    second: Harpooner_attack_89
+  - first:
+      213: 7274820464019389563
+    second: Harpooner_attack_90
+  - first:
+      213: -4689962149407725823
+    second: Harpooner_attack_91
+  - first:
+      213: 8684000308757419795
+    second: Harpooner_attack_92
+  - first:
+      213: -5484082859769307222
+    second: Harpooner_attack_93
+  - first:
+      213: -780817601072405498
+    second: Harpooner_attack_94
+  - first:
+      213: -7509159760749446361
+    second: Harpooner_attack_95
+  - first:
+      213: -8884098337669272530
+    second: Harpooner_attack_96
+  - first:
+      213: -5767584869300990777
+    second: Harpooner_attack_97
+  - first:
+      213: -7033183339559728405
+    second: Harpooner_attack_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Harpooner_attack_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2242
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfa2db5033edbb70800000000000000
+      internalID: 8916532634101919665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_1
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 2242
+        width: 49
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f163d33af06c9630800000000000000
+      internalID: 3935126802142552562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_2
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 2242
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4880a08a8d63c3b50800000000000000
+      internalID: 6574189860214147204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_3
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 2242
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5442d692233a44f70800000000000000
+      internalID: 9170634177071883333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 2231
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae0078bd5aca23b0800000000000000
+      internalID: -5536390288023482716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 2188
+        width: 53
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500eb83451da7f250800000000000000
+      internalID: 5978437337196781573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 2187
+        width: 51
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2755ef8a62d577fa0800000000000000
+      internalID: -5803067174218214030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_7
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 2220
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaab8d99f96d141e0800000000000000
+      internalID: -2215253560720311638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 2241
+        width: 49
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2a3df639f4a19e0800000000000000
+      internalID: -1649918818822937879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2872
+        y: 2242
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075f205327aa46c00800000000000000
+      internalID: 893026033618580848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 2201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c3aab09604bc1c0800000000000000
+      internalID: -4482418184205747134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_11
+      rect:
+        serializedVersion: 2
+        x: 2291
+        y: 2203
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08552f9752e6f2a20800000000000000
+      internalID: 3039769380737144192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_12
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 2212
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5877ed79aad020040800000000000000
+      internalID: 4612263994724349829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_13
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1937
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ff3f7b7a8cdeb50800000000000000
+      internalID: 6624171249603182442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_14
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1937
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8131e1677da4d9940800000000000000
+      internalID: 5304478225372418840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_15
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1937
+        width: 67
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a5688d0155c4d30800000000000000
+      internalID: 4416998865384135225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1937
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6def87d31f28c560800000000000000
+      internalID: 7334163755440270702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 1937
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bf5d7a6518d2210800000000000000
+      internalID: 1309845275817671451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1907
+        width: 127
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c55dfcfdd8c710800000000000000
+      internalID: 1713863736866227502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1906
+        width: 131
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad37ee3fcbe52ef0800000000000000
+      internalID: -133441338591461973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_20
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 1922
+        width: 104
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a4735c62316f990800000000000000
+      internalID: -7352668284397335907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_21
+      rect:
+        serializedVersion: 2
+        x: 2355
+        y: 1936
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528fcec0432391000800000000000000
+      internalID: 7092073554311205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_22
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 1933
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddaa8822a995df10800000000000000
+      internalID: 2293908506959064543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_23
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 1937
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88d2a8a3986c1520800000000000000
+      internalID: 2674127262149957770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_24
+      rect:
+        serializedVersion: 2
+        x: 2868
+        y: 1937
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c0189f163143030800000000000000
+      internalID: 3473422524128234610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_25
+      rect:
+        serializedVersion: 2
+        x: 2355
+        y: 1915
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8894f820eed3e010800000000000000
+      internalID: 1217061378661324941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_26
+      rect:
+        serializedVersion: 2
+        x: 2372
+        y: 1926
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e065073be99ab7390800000000000000
+      internalID: -7819469828918323698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_27
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1631
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0795c342072721200800000000000000
+      internalID: 149307563626486128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_28
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1631
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df355efa3faee5b0800000000000000
+      internalID: -5337135840477495340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1631
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9962c7f7fa359d0800000000000000
+      internalID: -2786690782333593100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1631
+        width: 79
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9565bbe8593efa650800000000000000
+      internalID: 6246461439670441561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1631
+        width: 114
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbbef7e0972ab910800000000000000
+      internalID: 1853837699937385406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 1631
+        width: 180
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764d2f6ade561320800000000000000
+      internalID: 2528312533076231805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_33
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 1631
+        width: 182
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e9d8b9b96bcf410800000000000000
+      internalID: 1512284354335579711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_34
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1631
+        width: 155
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052db502980b3f830800000000000000
+      internalID: 4103817788464550480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_35
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1631
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb41184976cc3e070800000000000000
+      internalID: 8134570097206432959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_36
+      rect:
+        serializedVersion: 2
+        x: 2862
+        y: 1631
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae788aca965f092a0800000000000000
+      internalID: -6732611608701794326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 1327
+        width: 136
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9175f9b17aadf0690800000000000000
+      internalID: -7633642432111880423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1327
+        width: 133
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eb418ce2b3cd080800000000000000
+      internalID: -9161382469867094526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2345
+        y: 1410
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991ea1600ef8a3d00800000000000000
+      internalID: 953232463480152473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 1418
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c47ef8075d3ef90800000000000000
+      internalID: -6925457122538337196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_41
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 1418
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a46d0b3cf5460850800000000000000
+      internalID: 6342834074822730921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 1400
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ea41a744071fab0800000000000000
+      internalID: -4976072673859424696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_43
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1327
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e76fa814d709310800000000000000
+      internalID: 1409764403824721435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_44
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1327
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7c51b532f096c60800000000000000
+      internalID: 7811791673177262026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_45
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1327
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ac28fd84fa1dad0800000000000000
+      internalID: -2679167575786337694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1327
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e5b967ec766c6e0800000000000000
+      internalID: -1817651263146598897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1327
+        width: 93
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4afd0cd42c4396b0800000000000000
+      internalID: -5290801416035763634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_48
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1327
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e300e12426715cc0800000000000000
+      internalID: -3724065519299460126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_49
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 1327
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fab8866862ee8460800000000000000
+      internalID: 7245977788510419704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_50
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 1327
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c1bcbe47f6aafb0800000000000000
+      internalID: -4635770318461658048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1022
+        width: 53
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62ab93580ba9fb90800000000000000
+      internalID: -7207541676378971541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1022
+        width: 51
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e516ea74df58a77e0800000000000000
+      internalID: -1766952580913667746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_53
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1022
+        width: 51
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d2006fa28bb5960800000000000000
+      internalID: 7591864091518446923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_54
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 1132
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dbee39c597933a0800000000000000
+      internalID: -6685178733328941714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_55
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac692a9d7cb5c4550800000000000000
+      internalID: 6146388505361815242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_56
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1022
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f8db980213aaf70800000000000000
+      internalID: 9199219204677275487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_57
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1022
+        width: 49
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f75f8d2458d19350800000000000000
+      internalID: 6021832032824285168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1022
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a326eb6ca4333a340800000000000000
+      internalID: 4873795617999970874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 1022
+        width: 53
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dc49759f688a780800000000000000
+      internalID: -8671532677027541724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_60
+      rect:
+        serializedVersion: 2
+        x: 2569
+        y: 1022
+        width: 49
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6e5c7cd48f86020800000000000000
+      internalID: 2335389419739408037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_61
+      rect:
+        serializedVersion: 2
+        x: 2872
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca84258c100a0f2d0800000000000000
+      internalID: -3246919401817880404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_62
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 717
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e1c1f4d11b56ab0800000000000000
+      internalID: -5015407870567768449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_63
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 717
+        width: 54
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74806f83d6b35a1d0800000000000000
+      internalID: -3340198208332232633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 717
+        width: 127
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6122ae8a26fde7030800000000000000
+      internalID: 3494475975719789078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 717
+        width: 131
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b840a0cdb6ac7fb0800000000000000
+      internalID: -4648657381442434891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_66
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 717
+        width: 124
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798cb10c75b9a4300800000000000000
+      internalID: 237172731577878679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_67
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 805
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa7ae4904a2778c0800000000000000
+      internalID: -4001683287030728017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_68
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 717
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1596bcc9432df60800000000000000
+      internalID: 8057560531351458230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2872
+        y: 717
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b291104004cf060800000000000000
+      internalID: 6988531107714640704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_70
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 717
+        width: 67
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18078efac152b3e70800000000000000
+      internalID: 9095904677545406593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 717
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3428dc4865cda620800000000000000
+      internalID: 2787100796168709179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 717
+        width: 76
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945ba532a3944ef80800000000000000
+      internalID: -8078251317545749175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_73
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4d6e401747ff300800000000000000
+      internalID: 288076929937364220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_74
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 411
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc8e8608700a0bd0800000000000000
+      internalID: -2663315714130146095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_75
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 411
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7153735512c91ad0800000000000000
+      internalID: -2730938302173326980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 411
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f9370c8f7afc1d0800000000000000
+      internalID: -3328256912780976341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 411
+        width: 114
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384e7947a48dc6e20800000000000000
+      internalID: 3345286437524726915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 411
+        width: 180
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab72594088096ecb0800000000000000
+      internalID: -4835018236068812870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 411
+        width: 182
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea1731144e4a6b60800000000000000
+      internalID: 7740084963843185386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_80
+      rect:
+        serializedVersion: 2
+        x: 2165
+        y: 440
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b76b6b5dad6e7e0800000000000000
+      internalID: -1736459994876445878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_81
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 453
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dc7d1d1b287e670800000000000000
+      internalID: 8567960516337061137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_82
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 411
+        width: 145
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6ee482282dd4c50800000000000000
+      internalID: 6651203681159931620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_83
+      rect:
+        serializedVersion: 2
+        x: 2557
+        y: 411
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3824d2a39ac37900800000000000000
+      internalID: 681110704103893052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2871
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae763350cdd098990800000000000000
+      internalID: -7383354875465996310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_85
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 440
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc367600e2f7d8950800000000000000
+      internalID: 6452953676643787723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_86
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 107
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46834f53ca8ea9510800000000000000
+      internalID: 1556812447547144292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_87
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 107
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c3a5c6e74807e0800000000000000
+      internalID: -1799108994650618713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_88
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 107
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aa2014475866910800000000000000
+      internalID: 1830297032926079499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_89
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 106
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eb10dfbb2e7e8a0800000000000000
+      internalID: -6275798258685985261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_90
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 104
+        width: 94
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c3e9a1baa55f460800000000000000
+      internalID: 7274820464019389563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_91
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 81
+        width: 136
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107668a0648e9eeb0800000000000000
+      internalID: -4689962149407725823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_92
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 79
+        width: 133
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3175ed06544c38870800000000000000
+      internalID: 8684000308757419795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_93
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf54a8e1bf94e3b0800000000000000
+      internalID: -5484082859769307222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_94
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 100
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604e4bd578af925f0800000000000000
+      internalID: -780817601072405498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_95
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 90
+        width: 104
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b3fda9bfa1ac790800000000000000
+      internalID: -7509159760749446361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_96
+      rect:
+        serializedVersion: 2
+        x: 2557
+        y: 106
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ca591c1a755b480800000000000000
+      internalID: -8884098337669272530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_97
+      rect:
+        serializedVersion: 2
+        x: 2867
+        y: 107
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc856d8e1c65ffa0800000000000000
+      internalID: -5767584869300990777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_attack_98
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 86
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beac85d140d156e90800000000000000
+      internalID: -7033183339559728405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Harpooner_attack_0: 8916532634101919665
+      Harpooner_attack_1: 3935126802142552562
+      Harpooner_attack_10: -4482418184205747134
+      Harpooner_attack_11: 3039769380737144192
+      Harpooner_attack_12: 4612263994724349829
+      Harpooner_attack_13: 6624171249603182442
+      Harpooner_attack_14: 5304478225372418840
+      Harpooner_attack_15: 4416998865384135225
+      Harpooner_attack_16: 7334163755440270702
+      Harpooner_attack_17: 1309845275817671451
+      Harpooner_attack_18: 1713863736866227502
+      Harpooner_attack_19: -133441338591461973
+      Harpooner_attack_2: 6574189860214147204
+      Harpooner_attack_20: -7352668284397335907
+      Harpooner_attack_21: 7092073554311205
+      Harpooner_attack_22: 2293908506959064543
+      Harpooner_attack_23: 2674127262149957770
+      Harpooner_attack_24: 3473422524128234610
+      Harpooner_attack_25: 1217061378661324941
+      Harpooner_attack_26: -7819469828918323698
+      Harpooner_attack_27: 149307563626486128
+      Harpooner_attack_28: -5337135840477495340
+      Harpooner_attack_29: -2786690782333593100
+      Harpooner_attack_3: 9170634177071883333
+      Harpooner_attack_30: 6246461439670441561
+      Harpooner_attack_31: 1853837699937385406
+      Harpooner_attack_32: 2528312533076231805
+      Harpooner_attack_33: 1512284354335579711
+      Harpooner_attack_34: 4103817788464550480
+      Harpooner_attack_35: 8134570097206432959
+      Harpooner_attack_36: -6732611608701794326
+      Harpooner_attack_37: -7633642432111880423
+      Harpooner_attack_38: -9161382469867094526
+      Harpooner_attack_39: 953232463480152473
+      Harpooner_attack_4: -5536390288023482716
+      Harpooner_attack_40: -6925457122538337196
+      Harpooner_attack_41: 6342834074822730921
+      Harpooner_attack_42: -4976072673859424696
+      Harpooner_attack_43: 1409764403824721435
+      Harpooner_attack_44: 7811791673177262026
+      Harpooner_attack_45: -2679167575786337694
+      Harpooner_attack_46: -1817651263146598897
+      Harpooner_attack_47: -5290801416035763634
+      Harpooner_attack_48: -3724065519299460126
+      Harpooner_attack_49: 7245977788510419704
+      Harpooner_attack_5: 5978437337196781573
+      Harpooner_attack_50: -4635770318461658048
+      Harpooner_attack_51: -7207541676378971541
+      Harpooner_attack_52: -1766952580913667746
+      Harpooner_attack_53: 7591864091518446923
+      Harpooner_attack_54: -6685178733328941714
+      Harpooner_attack_55: 6146388505361815242
+      Harpooner_attack_56: 9199219204677275487
+      Harpooner_attack_57: 6021832032824285168
+      Harpooner_attack_58: 4873795617999970874
+      Harpooner_attack_59: -8671532677027541724
+      Harpooner_attack_6: -5803067174218214030
+      Harpooner_attack_60: 2335389419739408037
+      Harpooner_attack_61: -3246919401817880404
+      Harpooner_attack_62: -5015407870567768449
+      Harpooner_attack_63: -3340198208332232633
+      Harpooner_attack_64: 3494475975719789078
+      Harpooner_attack_65: -4648657381442434891
+      Harpooner_attack_66: 237172731577878679
+      Harpooner_attack_67: -4001683287030728017
+      Harpooner_attack_68: 8057560531351458230
+      Harpooner_attack_69: 6988531107714640704
+      Harpooner_attack_7: -2215253560720311638
+      Harpooner_attack_70: 9095904677545406593
+      Harpooner_attack_71: 2787100796168709179
+      Harpooner_attack_72: -8078251317545749175
+      Harpooner_attack_73: 288076929937364220
+      Harpooner_attack_74: -2663315714130146095
+      Harpooner_attack_75: -2730938302173326980
+      Harpooner_attack_76: -3328256912780976341
+      Harpooner_attack_77: 3345286437524726915
+      Harpooner_attack_78: -4835018236068812870
+      Harpooner_attack_79: 7740084963843185386
+      Harpooner_attack_8: -1649918818822937879
+      Harpooner_attack_80: -1736459994876445878
+      Harpooner_attack_81: 8567960516337061137
+      Harpooner_attack_82: 6651203681159931620
+      Harpooner_attack_83: 681110704103893052
+      Harpooner_attack_84: -7383354875465996310
+      Harpooner_attack_85: 6452953676643787723
+      Harpooner_attack_86: 1556812447547144292
+      Harpooner_attack_87: -1799108994650618713
+      Harpooner_attack_88: 1830297032926079499
+      Harpooner_attack_89: -6275798258685985261
+      Harpooner_attack_9: 893026033618580848
+      Harpooner_attack_90: 7274820464019389563
+      Harpooner_attack_91: -4689962149407725823
+      Harpooner_attack_92: 8684000308757419795
+      Harpooner_attack_93: -5484082859769307222
+      Harpooner_attack_94: -780817601072405498
+      Harpooner_attack_95: -7509159760749446361
+      Harpooner_attack_96: -8884098337669272530
+      Harpooner_attack_97: -5767584869300990777
+      Harpooner_attack_98: -7033183339559728405
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

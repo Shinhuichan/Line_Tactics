@@ -1,0 +1,2678 @@
+fileFormatVersion: 2
+guid: 458019daa04eda74a8dbc613b6ce4548
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8288473244621003390
+    second: Slave_attack_0
+  - first:
+      213: 1684622091700259100
+    second: Slave_attack_1
+  - first:
+      213: 6175864302586839902
+    second: Slave_attack_2
+  - first:
+      213: 58692422258584905
+    second: Slave_attack_3
+  - first:
+      213: -172596663006135097
+    second: Slave_attack_4
+  - first:
+      213: 1150076166691030675
+    second: Slave_attack_5
+  - first:
+      213: 1011952900976983565
+    second: Slave_attack_6
+  - first:
+      213: 5216307248717264073
+    second: Slave_attack_7
+  - first:
+      213: 7815594307351800953
+    second: Slave_attack_8
+  - first:
+      213: -3110902150908304176
+    second: Slave_attack_9
+  - first:
+      213: -8630132602425688497
+    second: Slave_attack_10
+  - first:
+      213: 7747560220394541060
+    second: Slave_attack_11
+  - first:
+      213: 8883933129032375480
+    second: Slave_attack_12
+  - first:
+      213: -5049709810875599147
+    second: Slave_attack_13
+  - first:
+      213: 7135635101379588713
+    second: Slave_attack_14
+  - first:
+      213: -4102259424903771961
+    second: Slave_attack_15
+  - first:
+      213: 7327801164725494953
+    second: Slave_attack_16
+  - first:
+      213: -5832489723165388428
+    second: Slave_attack_17
+  - first:
+      213: -1866020199427445590
+    second: Slave_attack_18
+  - first:
+      213: -5552706366452050008
+    second: Slave_attack_19
+  - first:
+      213: 1788071142664779481
+    second: Slave_attack_20
+  - first:
+      213: 2388958878830692891
+    second: Slave_attack_21
+  - first:
+      213: 230935774639196802
+    second: Slave_attack_22
+  - first:
+      213: 8681164422173933865
+    second: Slave_attack_23
+  - first:
+      213: -5813542453010812317
+    second: Slave_attack_24
+  - first:
+      213: -8657365342946908181
+    second: Slave_attack_25
+  - first:
+      213: -6238537481781177877
+    second: Slave_attack_26
+  - first:
+      213: 4592764889608852753
+    second: Slave_attack_27
+  - first:
+      213: -4331468660662129198
+    second: Slave_attack_28
+  - first:
+      213: 2578184770016145559
+    second: Slave_attack_29
+  - first:
+      213: -1557364707243932807
+    second: Slave_attack_30
+  - first:
+      213: 3220649258525577870
+    second: Slave_attack_31
+  - first:
+      213: -8177788853274688496
+    second: Slave_attack_32
+  - first:
+      213: -8613583982499061213
+    second: Slave_attack_33
+  - first:
+      213: 4165795938449619469
+    second: Slave_attack_34
+  - first:
+      213: 6009753384234710874
+    second: Slave_attack_35
+  - first:
+      213: 2621942288112360690
+    second: Slave_attack_36
+  - first:
+      213: 2728520507556425406
+    second: Slave_attack_37
+  - first:
+      213: -2235740080919306723
+    second: Slave_attack_38
+  - first:
+      213: -1788343350174460981
+    second: Slave_attack_39
+  - first:
+      213: -8857056831903894975
+    second: Slave_attack_40
+  - first:
+      213: -7208510451493598673
+    second: Slave_attack_41
+  - first:
+      213: -1843542600145210970
+    second: Slave_attack_42
+  - first:
+      213: -5855242498042472778
+    second: Slave_attack_43
+  - first:
+      213: -1400551608197777787
+    second: Slave_attack_44
+  - first:
+      213: -3899586508655958405
+    second: Slave_attack_45
+  - first:
+      213: -1118810427090973796
+    second: Slave_attack_46
+  - first:
+      213: 2274713898942068941
+    second: Slave_attack_47
+  - first:
+      213: -3552893442559784763
+    second: Slave_attack_48
+  - first:
+      213: -6248610731344010385
+    second: Slave_attack_49
+  - first:
+      213: 865061749017374637
+    second: Slave_attack_50
+  - first:
+      213: -4445309064037369641
+    second: Slave_attack_51
+  - first:
+      213: -7618662000514879999
+    second: Slave_attack_52
+  - first:
+      213: 381626717464324388
+    second: Slave_attack_53
+  - first:
+      213: 774386110152807383
+    second: Slave_attack_54
+  - first:
+      213: 69337078753472714
+    second: Slave_attack_55
+  - first:
+      213: -4037436601995352690
+    second: Slave_attack_56
+  - first:
+      213: 4360202345541797711
+    second: Slave_attack_57
+  - first:
+      213: -8949883889968398523
+    second: Slave_attack_58
+  - first:
+      213: -5869795527434015154
+    second: Slave_attack_59
+  - first:
+      213: 2924514287061460376
+    second: Slave_attack_60
+  - first:
+      213: 3879898405626374276
+    second: Slave_attack_61
+  - first:
+      213: 1246138731832749419
+    second: Slave_attack_62
+  - first:
+      213: -1283402154166980289
+    second: Slave_attack_63
+  - first:
+      213: 9114722628030078915
+    second: Slave_attack_64
+  - first:
+      213: 6987690499528337496
+    second: Slave_attack_65
+  - first:
+      213: 4616805110688793533
+    second: Slave_attack_66
+  - first:
+      213: 3932111368075112676
+    second: Slave_attack_67
+  - first:
+      213: 5935757735260113107
+    second: Slave_attack_68
+  - first:
+      213: 6401064479075230198
+    second: Slave_attack_69
+  - first:
+      213: -3446840240681745391
+    second: Slave_attack_70
+  - first:
+      213: -2412324904735571535
+    second: Slave_attack_71
+  - first:
+      213: -1262542243127992708
+    second: Slave_attack_72
+  - first:
+      213: -5582742025156803911
+    second: Slave_attack_73
+  - first:
+      213: 2237814254226687493
+    second: Slave_attack_74
+  - first:
+      213: 6616110016312795507
+    second: Slave_attack_75
+  - first:
+      213: 3603164932994879883
+    second: Slave_attack_76
+  - first:
+      213: -750101640625134686
+    second: Slave_attack_77
+  - first:
+      213: -371705971862328724
+    second: Slave_attack_78
+  - first:
+      213: 2710900728723210090
+    second: Slave_attack_79
+  - first:
+      213: -7826266917524244389
+    second: Slave_attack_80
+  - first:
+      213: -6414593205370759038
+    second: Slave_attack_81
+  - first:
+      213: 5463083028286668148
+    second: Slave_attack_82
+  - first:
+      213: 3704409897832361653
+    second: Slave_attack_83
+  - first:
+      213: -6560147964435539015
+    second: Slave_attack_84
+  - first:
+      213: 6894748018637422587
+    second: Slave_attack_85
+  - first:
+      213: -1631621405996892718
+    second: Slave_attack_86
+  - first:
+      213: -5984268288434811503
+    second: Slave_attack_87
+  - first:
+      213: 875167049941123834
+    second: Slave_attack_88
+  - first:
+      213: -4226121331036041259
+    second: Slave_attack_89
+  - first:
+      213: -5275237867108529501
+    second: Slave_attack_90
+  - first:
+      213: 4226509460110843159
+    second: Slave_attack_91
+  - first:
+      213: 4498558909453249684
+    second: Slave_attack_92
+  - first:
+      213: -2439940646061124047
+    second: Slave_attack_93
+  - first:
+      213: 7158378820289090094
+    second: Slave_attack_94
+  - first:
+      213: 6423687261027490402
+    second: Slave_attack_95
+  - first:
+      213: 6581192215707842436
+    second: Slave_attack_96
+  - first:
+      213: 9072846015292167636
+    second: Slave_attack_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slave_attack_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1201
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ad6f37082960370800000000000000
+      internalID: 8288473244621003390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1149
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19c19ceddaf06710800000000000000
+      internalID: 1684622091700259100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1198
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5344b0bcd315b550800000000000000
+      internalID: 6175864302586839902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_3
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1149
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94deab3727480d000800000000000000
+      internalID: 58692422258584905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1199
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccf91cdf30da9df0800000000000000
+      internalID: -172596663006135097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_5
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1149
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39603442e24e5ff00800000000000000
+      internalID: 1150076166691030675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_6
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1200
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eb8284dcd2b0e00800000000000000
+      internalID: 1011952900976983565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_7
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1149
+        width: 54
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c476173ecb046840800000000000000
+      internalID: 5216307248717264073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_8
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1200
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ce44e1d91967c60800000000000000
+      internalID: 7815594307351800953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_9
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1149
+        width: 45
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4ac1cd9fad3d4d0800000000000000
+      internalID: -3110902150908304176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_10
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1205
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e36eb5f1c9b3880800000000000000
+      internalID: -8630132602425688497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_11
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1149
+        width: 49
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400509cd8fcd48b60800000000000000
+      internalID: 7747560220394541060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_12
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1202
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc9c4c9c121a4b70800000000000000
+      internalID: 8883933129032375480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_13
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1149
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d674f77ea3dbe9b0800000000000000
+      internalID: -5049709810875599147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1136
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962f988815ed60360800000000000000
+      internalID: 7135635101379588713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1132
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8cc1aa9c8d117c0800000000000000
+      internalID: -4102259424903771961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1201
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a42820c55491b560800000000000000
+      internalID: 7327801164725494953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1149
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4715c96af75de0fa0800000000000000
+      internalID: -5832489723165388428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1190
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac6c65e3809a16e0800000000000000
+      internalID: -1866020199427445590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1184
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7539daaf2d0f2b0800000000000000
+      internalID: -5552706366452050008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1190
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d639ab0b3180d810800000000000000
+      internalID: 1788071142664779481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_21
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a08bb6179472120800000000000000
+      internalID: 2388958878830692891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_22
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 991
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a8c4d0dd2743300800000000000000
+      internalID: 230935774639196802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_23
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 991
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921cf641c01b97870800000000000000
+      internalID: 8681164422173933865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_24
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 991
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36233a1c0f5225fa0800000000000000
+      internalID: -5813542453010812317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_25
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 991
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be72fdad61cdad780800000000000000
+      internalID: -8657365342946908181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_26
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 991
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be11978a6334c69a0800000000000000
+      internalID: -6238537481781177877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 991
+        width: 59
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11595066557ccbf30800000000000000
+      internalID: 4592764889608852753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 983
+        width: 63
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd2f75c33883e3c0800000000000000
+      internalID: -4331468660662129198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 979
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7907226736d87c320800000000000000
+      internalID: 2578184770016145559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 991
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973cefecc01236ae0800000000000000
+      internalID: -1557364707243932807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_31
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82da88df6b02bc20800000000000000
+      internalID: 3220649258525577870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_32
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014c960ad58a28e80800000000000000
+      internalID: -8177788853274688496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_33
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 831
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32226203107667880800000000000000
+      internalID: -8613583982499061213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_34
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 831
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0afd0ea551efc930800000000000000
+      internalID: 4165795938449619469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_35
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 831
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57f207acdee66350800000000000000
+      internalID: 6009753384234710874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_36
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 831
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc13809e92036420800000000000000
+      internalID: 2621942288112360690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 831
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebee44ff1f6add520800000000000000
+      internalID: 2728520507556425406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 831
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e93baed3e09f0e0800000000000000
+      internalID: -2235740080919306723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 831
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc35b64b2378e27e0800000000000000
+      internalID: -1788343350174460981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142fbe2fcb9651580800000000000000
+      internalID: -8857056831903894975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_41
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a880bcfe936fb90800000000000000
+      internalID: -7208510451493598673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_42
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 671
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a17b0ec5cb6a66e0800000000000000
+      internalID: -1843542600145210970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_43
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 671
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6586e68fffdbea0800000000000000
+      internalID: -5855242498042472778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_44
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 671
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586f4c79bbd309ce0800000000000000
+      internalID: -1400551608197777787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_45
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 671
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76e7a43bb2e1e9c0800000000000000
+      internalID: -3899586508655958405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_46
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 671
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b4d3228df2970f0800000000000000
+      internalID: -1118810427090973796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 671
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8f5183d38619f10800000000000000
+      internalID: 2274713898942068941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 671
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8c86fec3691bec0800000000000000
+      internalID: -3552893442559784763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 671
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63eb8a75a97849a0800000000000000
+      internalID: -6248610731344010385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf65f2d311510c00800000000000000
+      internalID: 865061749017374637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_51
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d87a3165f61f42c0800000000000000
+      internalID: -4445309064037369641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_52
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e2b83a643154690800000000000000
+      internalID: -7618662000514879999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_53
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42962434a7fcb4500800000000000000
+      internalID: 381626717464324388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_54
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 568
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d397a6701c2fba00800000000000000
+      internalID: 774386110152807383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_55
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 512
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac03ddca4b556f000800000000000000
+      internalID: 69337078753472714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_56
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 568
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8528ee3dc428f7c0800000000000000
+      internalID: -4037436601995352690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_57
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 512
+        width: 45
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4708d29eec828c30800000000000000
+      internalID: 4360202345541797711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_58
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 563
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f31754500abc380800000000000000
+      internalID: -8949883889968398523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_59
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 512
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e6e1b311c4a8ea0800000000000000
+      internalID: -5869795527434015154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 575
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8956ad4df36f59820800000000000000
+      internalID: 2924514287061460376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 512
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488e6f71b0b28d530800000000000000
+      internalID: 3879898405626374276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 575
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d2fb3039c2b4110800000000000000
+      internalID: 1246138731832749419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 512
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31f7e06a80703ee0800000000000000
+      internalID: -1283402154166980289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 572
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf92f530fffd7e70800000000000000
+      internalID: 9114722628030078915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 512
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85822c8ac7349f060800000000000000
+      internalID: 6987690499528337496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 512
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db340db89cf221040800000000000000
+      internalID: 4616805110688793533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_67
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 351
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0746fb47aa19630800000000000000
+      internalID: 3932111368075112676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_68
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 351
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8c4f2163c006250800000000000000
+      internalID: 5935757735260113107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_69
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 351
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f166abba3625d850800000000000000
+      internalID: 6401064479075230198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_70
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 351
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11484a0301d5a20d0800000000000000
+      internalID: -3446840240681745391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_71
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 351
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1886ab743b58ed0800000000000000
+      internalID: -2412324904735571535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_72
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 351
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e5e64e48c8a7ee0800000000000000
+      internalID: -1262542243127992708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 351
+        width: 59
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b242ede4bd1682b0800000000000000
+      internalID: -5582742025156803911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 351
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506cc7035305e0f10800000000000000
+      internalID: 2237814254226687493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 351
+        width: 69
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3716a35910521db50800000000000000
+      internalID: 6616110016312795507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 351
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81dd4a8a63010230800000000000000
+      internalID: 3603164932994879883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_77
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3e915388a1795f0800000000000000
+      internalID: -750101640625134686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_78
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 191
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a2142536f67daf0800000000000000
+      internalID: -371705971862328724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_79
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 191
+        width: 46
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ff4ec89dd0f9520800000000000000
+      internalID: 2710900728723210090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_80
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 191
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58739f24b3836390800000000000000
+      internalID: -7826266917524244389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_81
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 191
+        width: 50
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288dd373779caf6a0800000000000000
+      internalID: -6414593205370759038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_82
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 191
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dfd7fc115c0db40800000000000000
+      internalID: 5463083028286668148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_83
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 191
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be2dbedc25b86330800000000000000
+      internalID: 3704409897832361653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 191
+        width: 75
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb51d9fe2ca5f4a0800000000000000
+      internalID: -6560147964435539015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 191
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff36b20bc01faf50800000000000000
+      internalID: 6894748018637422587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddb1a7d9f05b59e0800000000000000
+      internalID: -1631621405996892718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_87
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 29
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d453b92bb93fca0800000000000000
+      internalID: -5984268288434811503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_88
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 29
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af20eda8bc7352c00800000000000000
+      internalID: 875167049941123834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_89
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 29
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df45e55a0dc955c0800000000000000
+      internalID: -4226121331036041259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_90
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 29
+        width: 49
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa8e49fb179ac6b0800000000000000
+      internalID: -5275237867108529501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_91
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 29
+        width: 49
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d1cb106f397aa30800000000000000
+      internalID: 4226509460110843159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_92
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 29
+        width: 47
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c21276e771e6e30800000000000000
+      internalID: 4498558909453249684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_93
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 29
+        width: 61
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1365d76e8e6932ed0800000000000000
+      internalID: -2439940646061124047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_94
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 24
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22d20f3c9ba75360800000000000000
+      internalID: 7158378820289090094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_95
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 29
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26adebd9785852950800000000000000
+      internalID: 6423687261027490402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_96
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 21
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487f4d79377155b50800000000000000
+      internalID: 6581192215707842436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_attack_97
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 29
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5de43816939ed70800000000000000
+      internalID: 9072846015292167636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slave_attack_0: 8288473244621003390
+      Slave_attack_1: 1684622091700259100
+      Slave_attack_10: -8630132602425688497
+      Slave_attack_11: 7747560220394541060
+      Slave_attack_12: 8883933129032375480
+      Slave_attack_13: -5049709810875599147
+      Slave_attack_14: 7135635101379588713
+      Slave_attack_15: -4102259424903771961
+      Slave_attack_16: 7327801164725494953
+      Slave_attack_17: -5832489723165388428
+      Slave_attack_18: -1866020199427445590
+      Slave_attack_19: -5552706366452050008
+      Slave_attack_2: 6175864302586839902
+      Slave_attack_20: 1788071142664779481
+      Slave_attack_21: 2388958878830692891
+      Slave_attack_22: 230935774639196802
+      Slave_attack_23: 8681164422173933865
+      Slave_attack_24: -5813542453010812317
+      Slave_attack_25: -8657365342946908181
+      Slave_attack_26: -6238537481781177877
+      Slave_attack_27: 4592764889608852753
+      Slave_attack_28: -4331468660662129198
+      Slave_attack_29: 2578184770016145559
+      Slave_attack_3: 58692422258584905
+      Slave_attack_30: -1557364707243932807
+      Slave_attack_31: 3220649258525577870
+      Slave_attack_32: -8177788853274688496
+      Slave_attack_33: -8613583982499061213
+      Slave_attack_34: 4165795938449619469
+      Slave_attack_35: 6009753384234710874
+      Slave_attack_36: 2621942288112360690
+      Slave_attack_37: 2728520507556425406
+      Slave_attack_38: -2235740080919306723
+      Slave_attack_39: -1788343350174460981
+      Slave_attack_4: -172596663006135097
+      Slave_attack_40: -8857056831903894975
+      Slave_attack_41: -7208510451493598673
+      Slave_attack_42: -1843542600145210970
+      Slave_attack_43: -5855242498042472778
+      Slave_attack_44: -1400551608197777787
+      Slave_attack_45: -3899586508655958405
+      Slave_attack_46: -1118810427090973796
+      Slave_attack_47: 2274713898942068941
+      Slave_attack_48: -3552893442559784763
+      Slave_attack_49: -6248610731344010385
+      Slave_attack_5: 1150076166691030675
+      Slave_attack_50: 865061749017374637
+      Slave_attack_51: -4445309064037369641
+      Slave_attack_52: -7618662000514879999
+      Slave_attack_53: 381626717464324388
+      Slave_attack_54: 774386110152807383
+      Slave_attack_55: 69337078753472714
+      Slave_attack_56: -4037436601995352690
+      Slave_attack_57: 4360202345541797711
+      Slave_attack_58: -8949883889968398523
+      Slave_attack_59: -5869795527434015154
+      Slave_attack_6: 1011952900976983565
+      Slave_attack_60: 2924514287061460376
+      Slave_attack_61: 3879898405626374276
+      Slave_attack_62: 1246138731832749419
+      Slave_attack_63: -1283402154166980289
+      Slave_attack_64: 9114722628030078915
+      Slave_attack_65: 6987690499528337496
+      Slave_attack_66: 4616805110688793533
+      Slave_attack_67: 3932111368075112676
+      Slave_attack_68: 5935757735260113107
+      Slave_attack_69: 6401064479075230198
+      Slave_attack_7: 5216307248717264073
+      Slave_attack_70: -3446840240681745391
+      Slave_attack_71: -2412324904735571535
+      Slave_attack_72: -1262542243127992708
+      Slave_attack_73: -5582742025156803911
+      Slave_attack_74: 2237814254226687493
+      Slave_attack_75: 6616110016312795507
+      Slave_attack_76: 3603164932994879883
+      Slave_attack_77: -750101640625134686
+      Slave_attack_78: -371705971862328724
+      Slave_attack_79: 2710900728723210090
+      Slave_attack_8: 7815594307351800953
+      Slave_attack_80: -7826266917524244389
+      Slave_attack_81: -6414593205370759038
+      Slave_attack_82: 5463083028286668148
+      Slave_attack_83: 3704409897832361653
+      Slave_attack_84: -6560147964435539015
+      Slave_attack_85: 6894748018637422587
+      Slave_attack_86: -1631621405996892718
+      Slave_attack_87: -5984268288434811503
+      Slave_attack_88: 875167049941123834
+      Slave_attack_89: -4226121331036041259
+      Slave_attack_9: -3110902150908304176
+      Slave_attack_90: -5275237867108529501
+      Slave_attack_91: 4226509460110843159
+      Slave_attack_92: 4498558909453249684
+      Slave_attack_93: -2439940646061124047
+      Slave_attack_94: 7158378820289090094
+      Slave_attack_95: 6423687261027490402
+      Slave_attack_96: 6581192215707842436
+      Slave_attack_97: 9072846015292167636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 47fba32d9ba4d7f4cb149505fcce4e67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7087713414902924734
+    second: Healer_idle_0
+  - first:
+      213: -1418741041879839056
+    second: Healer_idle_1
+  - first:
+      213: -6435080421898633351
+    second: Healer_idle_2
+  - first:
+      213: 869777425071746617
+    second: Healer_idle_3
+  - first:
+      213: 3981843997417411636
+    second: Healer_idle_4
+  - first:
+      213: 8476755740338640427
+    second: Healer_idle_5
+  - first:
+      213: -1422377328081910584
+    second: Healer_idle_6
+  - first:
+      213: 549824191007388257
+    second: Healer_idle_7
+  - first:
+      213: -7407477777776180167
+    second: Healer_idle_8
+  - first:
+      213: -1518436866930886682
+    second: Healer_idle_9
+  - first:
+      213: -7015762488605574339
+    second: Healer_idle_10
+  - first:
+      213: 5760732549756794459
+    second: Healer_idle_11
+  - first:
+      213: -3946496435734897427
+    second: Healer_idle_12
+  - first:
+      213: -7074614446752540746
+    second: Healer_idle_13
+  - first:
+      213: -4465832938975018852
+    second: Healer_idle_14
+  - first:
+      213: 5168392660502456165
+    second: Healer_idle_15
+  - first:
+      213: -6337799276974662558
+    second: Healer_idle_16
+  - first:
+      213: -1455753997396299544
+    second: Healer_idle_17
+  - first:
+      213: 5072993322388852144
+    second: Healer_idle_18
+  - first:
+      213: -412166180091686663
+    second: Healer_idle_19
+  - first:
+      213: 5515764518896914021
+    second: Healer_idle_20
+  - first:
+      213: -4188184669879877468
+    second: Healer_idle_21
+  - first:
+      213: -6906689248676282559
+    second: Healer_idle_22
+  - first:
+      213: -2618358919765603156
+    second: Healer_idle_23
+  - first:
+      213: 5498194001600051186
+    second: Healer_idle_24
+  - first:
+      213: 9068479623302794142
+    second: Healer_idle_25
+  - first:
+      213: -9154982041335328061
+    second: Healer_idle_26
+  - first:
+      213: 2439611768671021989
+    second: Healer_idle_27
+  - first:
+      213: 7684109135023183885
+    second: Healer_idle_28
+  - first:
+      213: -6065185868990725202
+    second: Healer_idle_29
+  - first:
+      213: -3936337470945374381
+    second: Healer_idle_30
+  - first:
+      213: -2946118023415361819
+    second: Healer_idle_31
+  - first:
+      213: -5668281441741974032
+    second: Healer_idle_32
+  - first:
+      213: 2606120070008689681
+    second: Healer_idle_33
+  - first:
+      213: -6463098417113749041
+    second: Healer_idle_34
+  - first:
+      213: 1033571791023439079
+    second: Healer_idle_35
+  - first:
+      213: -3057280151573145600
+    second: Healer_idle_36
+  - first:
+      213: 4792330656965047386
+    second: Healer_idle_37
+  - first:
+      213: -5619991688310586556
+    second: Healer_idle_38
+  - first:
+      213: 6082848364162937671
+    second: Healer_idle_39
+  - first:
+      213: -8703472139004962826
+    second: Healer_idle_40
+  - first:
+      213: -4589539971930033735
+    second: Healer_idle_41
+  - first:
+      213: -2185962427362477320
+    second: Healer_idle_42
+  - first:
+      213: 5571678150870986505
+    second: Healer_idle_43
+  - first:
+      213: -7194481686597159461
+    second: Healer_idle_44
+  - first:
+      213: -1049123736878799449
+    second: Healer_idle_45
+  - first:
+      213: -6561202900384517886
+    second: Healer_idle_46
+  - first:
+      213: 7718772623049393177
+    second: Healer_idle_47
+  - first:
+      213: -2094067638970616823
+    second: Healer_idle_48
+  - first:
+      213: 6747204407178057514
+    second: Healer_idle_49
+  - first:
+      213: -8611688167846692652
+    second: Healer_idle_50
+  - first:
+      213: 2841088252329328219
+    second: Healer_idle_51
+  - first:
+      213: -2201662796286342478
+    second: Healer_idle_52
+  - first:
+      213: -4878463569362247023
+    second: Healer_idle_53
+  - first:
+      213: -1308893703045226626
+    second: Healer_idle_54
+  - first:
+      213: -1963719858474637474
+    second: Healer_idle_55
+  - first:
+      213: 8898499141087495792
+    second: Healer_idle_56
+  - first:
+      213: 6584389579071639273
+    second: Healer_idle_57
+  - first:
+      213: 7556014930921770713
+    second: Healer_idle_58
+  - first:
+      213: -2771461116898099816
+    second: Healer_idle_59
+  - first:
+      213: -3126516180455960314
+    second: Healer_idle_60
+  - first:
+      213: 5646533935373991205
+    second: Healer_idle_61
+  - first:
+      213: 3651252213023365777
+    second: Healer_idle_62
+  - first:
+      213: -5419479092364062952
+    second: Healer_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healer_idle_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1153
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ab0f2933263ad90800000000000000
+      internalID: -7087713414902924734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1154
+        width: 57
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be0c7a0a8e9f4ce0800000000000000
+      internalID: -1418741041879839056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1154
+        width: 59
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f39a7637002b6a0800000000000000
+      internalID: -6435080421898633351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1154
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e2e07b5f1121c00800000000000000
+      internalID: 869777425071746617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_4
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1153
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4341619d40a524730800000000000000
+      internalID: 3981843997417411636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_5
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1153
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2653ae1f6c73a570800000000000000
+      internalID: 8476755740338640427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1153
+        width: 59
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4cb1f2b53b24ce0800000000000000
+      internalID: -1422377328081910584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1153
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16279e9403e51a700800000000000000
+      internalID: 549824191007388257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9340d06253a533990800000000000000
+      internalID: -7407477777776180167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_9
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e73abce6bd6deae0800000000000000
+      internalID: -1518436866930886682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_10
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b772e003103ae90800000000000000
+      internalID: -7015762488605574339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_11
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b84a7bbb32ff40800000000000000
+      internalID: 5760732549756794459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_12
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec1da0b66a3b39c0800000000000000
+      internalID: -3946496435734897427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_13
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7d772c4abe1dd90800000000000000
+      internalID: -7074614446752540746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 993
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90c72e5a9c2602c0800000000000000
+      internalID: -4465832938975018852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 993
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5672cfccdb1d9b740800000000000000
+      internalID: 5168392660502456165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c923ef22d9b08a0800000000000000
+      internalID: -6337799276974662558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_17
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 833
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0b6d8c37f1ccbe0800000000000000
+      internalID: -1455753997396299544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_18
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd8ae08c84e66640800000000000000
+      internalID: 5072993322388852144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_19
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 833
+        width: 50
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0943ffa01b74af0800000000000000
+      internalID: -412166180091686663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_20
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ecd8d2b9eeb8c40800000000000000
+      internalID: 5515764518896914021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_21
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 833
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0c2129b3490e5c0800000000000000
+      internalID: -4188184669879877468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 833
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ff3a6b8b28620a0800000000000000
+      internalID: -6906689248676282559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 833
+        width: 50
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac45e46f68b9abd0800000000000000
+      internalID: -2618358919765603156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7fd8350528d4c40800000000000000
+      internalID: 5498194001600051186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_25
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 673
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bc4d7ab26b9dd70800000000000000
+      internalID: 9068479623302794142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_26
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2902da658f2f080800000000000000
+      internalID: -9154982041335328061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_27
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 673
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abaf7d5afd3bd120800000000000000
+      internalID: 2439611768671021989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_28
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d081460db8073aa60800000000000000
+      internalID: 7684109135023183885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_29
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 673
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3c61e369124dba0800000000000000
+      internalID: -6065185868990725202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 673
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fcd300de15f59c0800000000000000
+      internalID: -3936337470945374381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 673
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee83f354494d17d0800000000000000
+      internalID: -2946118023415361819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_32
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 513
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5d7028f083651b0800000000000000
+      internalID: -5668281441741974032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_33
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 514
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11452e6556cca2420800000000000000
+      internalID: 2606120070008689681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_34
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 514
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9ab8b8b367e46a0800000000000000
+      internalID: -6463098417113749041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_35
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 514
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecf0dd511cf75e00800000000000000
+      internalID: 1033571791023439079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_36
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 513
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00851aa76eb5295d0800000000000000
+      internalID: -3057280151573145600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_37
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 513
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54bd967757c18240800000000000000
+      internalID: 4792330656965047386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 513
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4438991e557c102b0800000000000000
+      internalID: -5619991688310586556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 513
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7437f70eb5e9a6450800000000000000
+      internalID: 6082848364162937671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_40
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7991ad33e073780800000000000000
+      internalID: -8703472139004962826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_41
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b177a246bdae40c0800000000000000
+      internalID: -4589539971930033735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_42
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa75b801c6e9a1e0800000000000000
+      internalID: -2185962427362477320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_43
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f687912c3925d40800000000000000
+      internalID: 5571678150870986505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_44
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 353
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b2572601182c90800000000000000
+      internalID: -7194481686597159461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_45
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 353
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5a8e11583c071f0800000000000000
+      internalID: -1049123736878799449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 353
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201715f89bce1f4a0800000000000000
+      internalID: -6561202900384517886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 353
+        width: 45
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9148eda0ec69e1b60800000000000000
+      internalID: 7718772623049393177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_48
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 193
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904f383c39060f2e0800000000000000
+      internalID: -2094067638970616823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_49
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a275cccf8a2e2ad50800000000000000
+      internalID: 6747204407178057514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_50
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 193
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8301fec332d7880800000000000000
+      internalID: -8611688167846692652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_51
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 193
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eff9776b29d6720800000000000000
+      internalID: 2841088252329328219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_52
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 193
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bac8280a5f1271e0800000000000000
+      internalID: -2201662796286342478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_53
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 193
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192aa7a1b373c4cb0800000000000000
+      internalID: -4878463569362247023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 193
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f5e35ac10e5dde0800000000000000
+      internalID: -1308893703045226626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 193
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e572d3561377fb4e0800000000000000
+      internalID: -1963719858474637474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_56
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 33
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07683a292d1dd7b70800000000000000
+      internalID: 8898499141087495792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_57
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 33
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee4953cf63706b50800000000000000
+      internalID: 6584389579071639273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_58
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 33
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dec323db8b5cd860800000000000000
+      internalID: 7556014930921770713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_59
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 33
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d3b7a4ccac989d0800000000000000
+      internalID: -2771461116898099816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_60
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 33
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601596f49126c94d0800000000000000
+      internalID: -3126516180455960314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_61
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 33
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52db72692b48c5e40800000000000000
+      internalID: 5646533935373991205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 33
+        width: 58
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19add96ea8adba230800000000000000
+      internalID: 3651252213023365777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 33
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fcbf7aa742ac4b0800000000000000
+      internalID: -5419479092364062952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healer_idle_0: -7087713414902924734
+      Healer_idle_1: -1418741041879839056
+      Healer_idle_10: -7015762488605574339
+      Healer_idle_11: 5760732549756794459
+      Healer_idle_12: -3946496435734897427
+      Healer_idle_13: -7074614446752540746
+      Healer_idle_14: -4465832938975018852
+      Healer_idle_15: 5168392660502456165
+      Healer_idle_16: -6337799276974662558
+      Healer_idle_17: -1455753997396299544
+      Healer_idle_18: 5072993322388852144
+      Healer_idle_19: -412166180091686663
+      Healer_idle_2: -6435080421898633351
+      Healer_idle_20: 5515764518896914021
+      Healer_idle_21: -4188184669879877468
+      Healer_idle_22: -6906689248676282559
+      Healer_idle_23: -2618358919765603156
+      Healer_idle_24: 5498194001600051186
+      Healer_idle_25: 9068479623302794142
+      Healer_idle_26: -9154982041335328061
+      Healer_idle_27: 2439611768671021989
+      Healer_idle_28: 7684109135023183885
+      Healer_idle_29: -6065185868990725202
+      Healer_idle_3: 869777425071746617
+      Healer_idle_30: -3936337470945374381
+      Healer_idle_31: -2946118023415361819
+      Healer_idle_32: -5668281441741974032
+      Healer_idle_33: 2606120070008689681
+      Healer_idle_34: -6463098417113749041
+      Healer_idle_35: 1033571791023439079
+      Healer_idle_36: -3057280151573145600
+      Healer_idle_37: 4792330656965047386
+      Healer_idle_38: -5619991688310586556
+      Healer_idle_39: 6082848364162937671
+      Healer_idle_4: 3981843997417411636
+      Healer_idle_40: -8703472139004962826
+      Healer_idle_41: -4589539971930033735
+      Healer_idle_42: -2185962427362477320
+      Healer_idle_43: 5571678150870986505
+      Healer_idle_44: -7194481686597159461
+      Healer_idle_45: -1049123736878799449
+      Healer_idle_46: -6561202900384517886
+      Healer_idle_47: 7718772623049393177
+      Healer_idle_48: -2094067638970616823
+      Healer_idle_49: 6747204407178057514
+      Healer_idle_5: 8476755740338640427
+      Healer_idle_50: -8611688167846692652
+      Healer_idle_51: 2841088252329328219
+      Healer_idle_52: -2201662796286342478
+      Healer_idle_53: -4878463569362247023
+      Healer_idle_54: -1308893703045226626
+      Healer_idle_55: -1963719858474637474
+      Healer_idle_56: 8898499141087495792
+      Healer_idle_57: 6584389579071639273
+      Healer_idle_58: 7556014930921770713
+      Healer_idle_59: -2771461116898099816
+      Healer_idle_6: -1422377328081910584
+      Healer_idle_60: -3126516180455960314
+      Healer_idle_61: 5646533935373991205
+      Healer_idle_62: 3651252213023365777
+      Healer_idle_63: -5419479092364062952
+      Healer_idle_7: 549824191007388257
+      Healer_idle_8: -7407477777776180167
+      Healer_idle_9: -1518436866930886682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

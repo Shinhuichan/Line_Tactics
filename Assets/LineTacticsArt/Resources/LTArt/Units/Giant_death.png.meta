@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: d0abf1ffa4539704bac1f8af0f932841
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8290810119202636390
+    second: Giant_death_0
+  - first:
+      213: 3590697863776506930
+    second: Giant_death_1
+  - first:
+      213: -2732454948576876046
+    second: Giant_death_2
+  - first:
+      213: -8756265920752265938
+    second: Giant_death_3
+  - first:
+      213: 3488322273785657322
+    second: Giant_death_4
+  - first:
+      213: 8652505745458370283
+    second: Giant_death_5
+  - first:
+      213: 7394911465328312307
+    second: Giant_death_6
+  - first:
+      213: 5437436946378028532
+    second: Giant_death_7
+  - first:
+      213: -2776261666884390289
+    second: Giant_death_8
+  - first:
+      213: 1523634471907591020
+    second: Giant_death_9
+  - first:
+      213: -8833104996536961555
+    second: Giant_death_10
+  - first:
+      213: -8314413507140526748
+    second: Giant_death_11
+  - first:
+      213: 7742481966843563397
+    second: Giant_death_12
+  - first:
+      213: -7409992661652750316
+    second: Giant_death_13
+  - first:
+      213: 6413869074685466437
+    second: Giant_death_14
+  - first:
+      213: -4277130705137649549
+    second: Giant_death_15
+  - first:
+      213: 4552125322442379140
+    second: Giant_death_16
+  - first:
+      213: 8554492468972574769
+    second: Giant_death_17
+  - first:
+      213: -3331588885933346901
+    second: Giant_death_18
+  - first:
+      213: -4229449176524994706
+    second: Giant_death_19
+  - first:
+      213: 7691256535239732899
+    second: Giant_death_20
+  - first:
+      213: 3426818924207883061
+    second: Giant_death_21
+  - first:
+      213: 5593037624835640287
+    second: Giant_death_22
+  - first:
+      213: -1025291255446534832
+    second: Giant_death_23
+  - first:
+      213: 3568094786042264704
+    second: Giant_death_24
+  - first:
+      213: 1178210862870769107
+    second: Giant_death_25
+  - first:
+      213: -9012729359901225070
+    second: Giant_death_26
+  - first:
+      213: 5766520023709252126
+    second: Giant_death_27
+  - first:
+      213: 8435167058411381238
+    second: Giant_death_28
+  - first:
+      213: 8781007486357114655
+    second: Giant_death_29
+  - first:
+      213: -3270475138351287625
+    second: Giant_death_30
+  - first:
+      213: 2433070090462574843
+    second: Giant_death_31
+  - first:
+      213: -6173264837521230151
+    second: Giant_death_32
+  - first:
+      213: 776306056405262992
+    second: Giant_death_33
+  - first:
+      213: 3962114612478372086
+    second: Giant_death_34
+  - first:
+      213: 3629435741677306806
+    second: Giant_death_35
+  - first:
+      213: -5856759768482941645
+    second: Giant_death_36
+  - first:
+      213: -450096488661258743
+    second: Giant_death_37
+  - first:
+      213: 3863770356128483028
+    second: Giant_death_38
+  - first:
+      213: -2469680483170814484
+    second: Giant_death_39
+  - first:
+      213: -8317095477460337914
+    second: Giant_death_40
+  - first:
+      213: -810617771202585792
+    second: Giant_death_41
+  - first:
+      213: -2135179047226009774
+    second: Giant_death_42
+  - first:
+      213: 6011625401034921452
+    second: Giant_death_43
+  - first:
+      213: 5525986181302056534
+    second: Giant_death_44
+  - first:
+      213: -6503402279331733116
+    second: Giant_death_45
+  - first:
+      213: -5564859533107613089
+    second: Giant_death_46
+  - first:
+      213: 6944369431418253574
+    second: Giant_death_47
+  - first:
+      213: 1870789874777201120
+    second: Giant_death_48
+  - first:
+      213: -5599333656890367870
+    second: Giant_death_49
+  - first:
+      213: -8432197798021329750
+    second: Giant_death_50
+  - first:
+      213: 5946636700539989103
+    second: Giant_death_51
+  - first:
+      213: -1878154342820957682
+    second: Giant_death_52
+  - first:
+      213: -3221722021593116883
+    second: Giant_death_53
+  - first:
+      213: -4598832809535365039
+    second: Giant_death_54
+  - first:
+      213: -8490848616215801240
+    second: Giant_death_55
+  - first:
+      213: 8840034545193004685
+    second: Giant_death_56
+  - first:
+      213: 623467176538291545
+    second: Giant_death_57
+  - first:
+      213: -4418363196420877237
+    second: Giant_death_58
+  - first:
+      213: 92707154166512647
+    second: Giant_death_59
+  - first:
+      213: 4985820191944009679
+    second: Giant_death_60
+  - first:
+      213: -2259257589071145674
+    second: Giant_death_61
+  - first:
+      213: -5303575044421588709
+    second: Giant_death_62
+  - first:
+      213: 923834231933541307
+    second: Giant_death_63
+  - first:
+      213: -216376171428762686
+    second: Giant_death_64
+  - first:
+      213: -457743921247704269
+    second: Giant_death_65
+  - first:
+      213: 6552526096428409771
+    second: Giant_death_66
+  - first:
+      213: -709731035419608611
+    second: Giant_death_67
+  - first:
+      213: -6814032024255631249
+    second: Giant_death_68
+  - first:
+      213: 2858830582502734728
+    second: Giant_death_69
+  - first:
+      213: -3330690980469718980
+    second: Giant_death_70
+  - first:
+      213: 6148740039178194551
+    second: Giant_death_71
+  - first:
+      213: -8917547466551675779
+    second: Giant_death_72
+  - first:
+      213: 7336367801608284845
+    second: Giant_death_73
+  - first:
+      213: 5091980315863110652
+    second: Giant_death_74
+  - first:
+      213: -2748263813822389819
+    second: Giant_death_75
+  - first:
+      213: 6323541963820198172
+    second: Giant_death_76
+  - first:
+      213: 1570348628148211824
+    second: Giant_death_77
+  - first:
+      213: -8103729425353440082
+    second: Giant_death_78
+  - first:
+      213: -1376516725846398871
+    second: Giant_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant_death_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2035
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662894770efde0370800000000000000
+      internalID: 8290810119202636390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_1
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 2035
+        width: 119
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234172acea8b4d130800000000000000
+      internalID: 3590697863776506930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_2
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 2035
+        width: 132
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9215193be541ad0800000000000000
+      internalID: -2732454948576876046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_3
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 2028
+        width: 142
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25d3baa98e7b7680800000000000000
+      internalID: -8756265920752265938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_4
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2022
+        width: 147
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7b31740a2096030800000000000000
+      internalID: 3488322273785657322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_5
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 2021
+        width: 148
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6921fe120e31870800000000000000
+      internalID: 8652505745458370283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_6
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 2021
+        width: 148
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff7b5c3cc000a660800000000000000
+      internalID: 7394911465328312307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_7
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 2021
+        width: 148
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5727d0818a57b40800000000000000
+      internalID: 5437436946378028532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_8
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 2021
+        width: 148
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6272d529bcb879d0800000000000000
+      internalID: -2776261666884390289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_9
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 2021
+        width: 148
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c638799ca79052510800000000000000
+      internalID: 1523634471907591020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_10
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1754
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5bfa13ec18a6580800000000000000
+      internalID: -8833104996536961555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_11
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1754
+        width: 85
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ddd2787f44d9c80800000000000000
+      internalID: -8314413507140526748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_12
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1754
+        width: 100
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d0491d352d27b60800000000000000
+      internalID: 7742481966843563397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_13
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1750
+        width: 120
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410cfed1fea6a2990800000000000000
+      internalID: -7409992661652750316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_14
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1747
+        width: 137
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5479d78f0f3a20950800000000000000
+      internalID: 6413869074685466437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_15
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 1746
+        width: 141
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378ba5ee84494a4c0800000000000000
+      internalID: -4277130705137649549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_16
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 1747
+        width: 140
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f0d31dcd56c2f30800000000000000
+      internalID: 4552125322442379140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_17
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1743
+        width: 141
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1385ddea399a7b670800000000000000
+      internalID: 8554492468972574769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_18
+      rect:
+        serializedVersion: 2
+        x: 2282
+        y: 1743
+        width: 141
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafad4c4f81d3c1d0800000000000000
+      internalID: -3331588885933346901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_19
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 1743
+        width: 141
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67c8ade16afd45c0800000000000000
+      internalID: -4229449176524994706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aead5b9115dcba60800000000000000
+      internalID: 7691256535239732899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1473
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5334ffec7a18e8f20800000000000000
+      internalID: 3426818924207883061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_22
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1473
+        width: 60
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb09bb26167e9d40800000000000000
+      internalID: 5593037624835640287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_23
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1473
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0558bcf090f65c1f0800000000000000
+      internalID: -1025291255446534832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_24
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1457
+        width: 105
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cf8f6ad4b648130800000000000000
+      internalID: 3568094786042264704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_25
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1443
+        width: 106
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2bef8988d95010800000000000000
+      internalID: 1178210862870769107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_26
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 1448
+        width: 104
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f8a5e066a5ce280800000000000000
+      internalID: -9012729359901225070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_27
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 1440
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1afd53c86bc60050800000000000000
+      internalID: 5766520023709252126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_28
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 1440
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1efa98fbbbf0570800000000000000
+      internalID: 8435167058411381238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_29
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 1440
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f8c5af8c76cd970800000000000000
+      internalID: 8781007486357114655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_30
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1194
+        width: 99
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b233db7030fc92d0800000000000000
+      internalID: -3270475138351287625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_31
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1194
+        width: 108
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf836a73b5004c120800000000000000
+      internalID: 2433070090462574843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_32
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1194
+        width: 114
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6332f6658245aa0800000000000000
+      internalID: -6173264837521230151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1190
+        width: 112
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0922509ce3ef5ca00800000000000000
+      internalID: 776306056405262992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_34
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1179
+        width: 110
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f868247f324cf630800000000000000
+      internalID: 3962114612478372086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_35
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 1163
+        width: 108
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b348c5d3985e5230800000000000000
+      internalID: 3629435741677306806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_36
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1167
+        width: 107
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33576c0650c98bea0800000000000000
+      internalID: -5856759768482941645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_37
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 1159
+        width: 109
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ee1b6d0afe0c9f0800000000000000
+      internalID: -450096488661258743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_38
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 1159
+        width: 109
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d609b2faaede9530800000000000000
+      internalID: 3863770356128483028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_39
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 1159
+        width: 109
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce573eb7faee9bdd0800000000000000
+      internalID: -2469680483170814484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_40
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 915
+        width: 112
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bf7f6aabdb39c80800000000000000
+      internalID: -8317095477460337914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_41
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 915
+        width: 119
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bd9d29e6b10c4f0800000000000000
+      internalID: -810617771202585792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_42
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 915
+        width: 132
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2579c3e18f15e52e0800000000000000
+      internalID: -2135179047226009774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_43
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 908
+        width: 142
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5d66783759d6350800000000000000
+      internalID: 6011625401034921452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_44
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 902
+        width: 147
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656f93a672f30bc40800000000000000
+      internalID: 5525986181302056534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_45
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 901
+        width: 148
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48167fc55164fb5a0800000000000000
+      internalID: -6503402279331733116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_46
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 901
+        width: 148
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52bc201db5a5c2b0800000000000000
+      internalID: -5564859533107613089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_47
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 901
+        width: 148
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60134cc743b5f5060800000000000000
+      internalID: 6944369431418253574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_48
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 901
+        width: 148
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e91e7faa7166f910800000000000000
+      internalID: 1870789874777201120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_49
+      rect:
+        serializedVersion: 2
+        x: 2611
+        y: 901
+        width: 148
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2802922a4bb2b42b0800000000000000
+      internalID: -5599333656890367870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_50
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 634
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8b1547c0dafa80800000000000000
+      internalID: -8432197798021329750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_51
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 634
+        width: 83
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cacff8292b68250800000000000000
+      internalID: 5946636700539989103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_52
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 634
+        width: 100
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02bcca73947fe5e0800000000000000
+      internalID: -1878154342820957682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_53
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 630
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f83e904e42a43d0800000000000000
+      internalID: -3221722021593116883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_54
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 627
+        width: 137
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150ab36ece9ad20c0800000000000000
+      internalID: -4598832809535365039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_55
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 627
+        width: 141
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86217d48b227a2a80800000000000000
+      internalID: -8490848616215801240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_56
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 627
+        width: 140
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e2964159c1eaa70800000000000000
+      internalID: 8840034545193004685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_57
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 625
+        width: 141
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d3ea2081007a800800000000000000
+      internalID: 623467176538291545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_58
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 625
+        width: 141
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b449ca41512dea2c0800000000000000
+      internalID: -4418363196420877237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_59
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 625
+        width: 141
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c7b306aac594100800000000000000
+      internalID: 92707154166512647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_60
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 353
+        width: 63
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7eace6c01313540800000000000000
+      internalID: 4985820191944009679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_61
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 353
+        width: 66
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6351f4b513185a0e0800000000000000
+      internalID: -2259257589071145674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_62
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 353
+        width: 59
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19ef9db89ae566b0800000000000000
+      internalID: -5303575044421588709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_63
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 353
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb9eb9d65e12dc00800000000000000
+      internalID: 923834231933541307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_64
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 353
+        width: 105
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb212cb4074ffcf0800000000000000
+      internalID: -216376171428762686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_65
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 348
+        width: 107
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bafef2454c5a9f0800000000000000
+      internalID: -457743921247704269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_66
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 351
+        width: 104
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a71794cf3fea50800000000000000
+      internalID: 6552526096428409771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_67
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 345
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd97eb332678626f0800000000000000
+      internalID: -709731035419608611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_68
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 345
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f607b1ae9f1bf61a0800000000000000
+      internalID: -6814032024255631249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_69
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 345
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b391f944b9ca720800000000000000
+      internalID: 2858830582502734728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_70
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 74
+        width: 100
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c304184333207c1d0800000000000000
+      internalID: -3330690980469718980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_71
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 74
+        width: 109
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e007bfc76b45550800000000000000
+      internalID: 6148740039178194551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_72
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 74
+        width: 114
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74b08c83d18e3480800000000000000
+      internalID: -8917547466551675779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_73
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 70
+        width: 110
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaa97455a300d560800000000000000
+      internalID: 7336367801608284845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_74
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 67
+        width: 110
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf35d4a6e195aa640800000000000000
+      internalID: 5091980315863110652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_75
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 66
+        width: 108
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c16e0c4f943cd9d0800000000000000
+      internalID: -2748263813822389819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_76
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 67
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1967cb99ebb1c750800000000000000
+      internalID: 6323541963820198172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_77
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 65
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070db4ad1cffac510800000000000000
+      internalID: 1570348628148211824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_78
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 65
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea48de5e505c98f80800000000000000
+      internalID: -8103729425353440082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_death_79
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 64
+        width: 109
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968aa88b451a5ece0800000000000000
+      internalID: -1376516725846398871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant_death_0: 8290810119202636390
+      Giant_death_1: 3590697863776506930
+      Giant_death_10: -8833104996536961555
+      Giant_death_11: -8314413507140526748
+      Giant_death_12: 7742481966843563397
+      Giant_death_13: -7409992661652750316
+      Giant_death_14: 6413869074685466437
+      Giant_death_15: -4277130705137649549
+      Giant_death_16: 4552125322442379140
+      Giant_death_17: 8554492468972574769
+      Giant_death_18: -3331588885933346901
+      Giant_death_19: -4229449176524994706
+      Giant_death_2: -2732454948576876046
+      Giant_death_20: 7691256535239732899
+      Giant_death_21: 3426818924207883061
+      Giant_death_22: 5593037624835640287
+      Giant_death_23: -1025291255446534832
+      Giant_death_24: 3568094786042264704
+      Giant_death_25: 1178210862870769107
+      Giant_death_26: -9012729359901225070
+      Giant_death_27: 5766520023709252126
+      Giant_death_28: 8435167058411381238
+      Giant_death_29: 8781007486357114655
+      Giant_death_3: -8756265920752265938
+      Giant_death_30: -3270475138351287625
+      Giant_death_31: 2433070090462574843
+      Giant_death_32: -6173264837521230151
+      Giant_death_33: 776306056405262992
+      Giant_death_34: 3962114612478372086
+      Giant_death_35: 3629435741677306806
+      Giant_death_36: -5856759768482941645
+      Giant_death_37: -450096488661258743
+      Giant_death_38: 3863770356128483028
+      Giant_death_39: -2469680483170814484
+      Giant_death_4: 3488322273785657322
+      Giant_death_40: -8317095477460337914
+      Giant_death_41: -810617771202585792
+      Giant_death_42: -2135179047226009774
+      Giant_death_43: 6011625401034921452
+      Giant_death_44: 5525986181302056534
+      Giant_death_45: -6503402279331733116
+      Giant_death_46: -5564859533107613089
+      Giant_death_47: 6944369431418253574
+      Giant_death_48: 1870789874777201120
+      Giant_death_49: -5599333656890367870
+      Giant_death_5: 8652505745458370283
+      Giant_death_50: -8432197798021329750
+      Giant_death_51: 5946636700539989103
+      Giant_death_52: -1878154342820957682
+      Giant_death_53: -3221722021593116883
+      Giant_death_54: -4598832809535365039
+      Giant_death_55: -8490848616215801240
+      Giant_death_56: 8840034545193004685
+      Giant_death_57: 623467176538291545
+      Giant_death_58: -4418363196420877237
+      Giant_death_59: 92707154166512647
+      Giant_death_6: 7394911465328312307
+      Giant_death_60: 4985820191944009679
+      Giant_death_61: -2259257589071145674
+      Giant_death_62: -5303575044421588709
+      Giant_death_63: 923834231933541307
+      Giant_death_64: -216376171428762686
+      Giant_death_65: -457743921247704269
+      Giant_death_66: 6552526096428409771
+      Giant_death_67: -709731035419608611
+      Giant_death_68: -6814032024255631249
+      Giant_death_69: 2858830582502734728
+      Giant_death_7: 5437436946378028532
+      Giant_death_70: -3330690980469718980
+      Giant_death_71: 6148740039178194551
+      Giant_death_72: -8917547466551675779
+      Giant_death_73: 7336367801608284845
+      Giant_death_74: 5091980315863110652
+      Giant_death_75: -2748263813822389819
+      Giant_death_76: 6323541963820198172
+      Giant_death_77: 1570348628148211824
+      Giant_death_78: -8103729425353440082
+      Giant_death_79: -1376516725846398871
+      Giant_death_8: -2776261666884390289
+      Giant_death_9: 1523634471907591020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

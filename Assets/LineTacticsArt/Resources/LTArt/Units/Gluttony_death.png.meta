@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 91f5e8eece3010e45948d7bc15bc093d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -323884388769476567
+    second: Gluttony_death_0
+  - first:
+      213: 393810393284478400
+    second: Gluttony_death_1
+  - first:
+      213: 702280730197116830
+    second: Gluttony_death_2
+  - first:
+      213: 3383141523738041357
+    second: Gluttony_death_3
+  - first:
+      213: 7223982314801436394
+    second: Gluttony_death_4
+  - first:
+      213: -4997647490621885152
+    second: Gluttony_death_5
+  - first:
+      213: 683973091953700965
+    second: Gluttony_death_6
+  - first:
+      213: 4876610757802305612
+    second: Gluttony_death_7
+  - first:
+      213: -7147554814445376283
+    second: Gluttony_death_8
+  - first:
+      213: 5787160368352752392
+    second: Gluttony_death_9
+  - first:
+      213: 6336441550928971069
+    second: Gluttony_death_10
+  - first:
+      213: 8845506785038759888
+    second: Gluttony_death_11
+  - first:
+      213: -5782751202214243742
+    second: Gluttony_death_12
+  - first:
+      213: 4608248374766794609
+    second: Gluttony_death_13
+  - first:
+      213: 1186933057954647198
+    second: Gluttony_death_14
+  - first:
+      213: 2883295673781068186
+    second: Gluttony_death_15
+  - first:
+      213: 2957079343614498197
+    second: Gluttony_death_16
+  - first:
+      213: 6404144430174687001
+    second: Gluttony_death_17
+  - first:
+      213: -4034726794111709975
+    second: Gluttony_death_18
+  - first:
+      213: 5150558915448149854
+    second: Gluttony_death_19
+  - first:
+      213: -8226807443803131289
+    second: Gluttony_death_20
+  - first:
+      213: -7539309855091774822
+    second: Gluttony_death_21
+  - first:
+      213: -7995573511530317885
+    second: Gluttony_death_22
+  - first:
+      213: -2379790325927809604
+    second: Gluttony_death_23
+  - first:
+      213: -1967916487883479561
+    second: Gluttony_death_24
+  - first:
+      213: -8391109223157068639
+    second: Gluttony_death_25
+  - first:
+      213: -6444702780622890614
+    second: Gluttony_death_26
+  - first:
+      213: -7264776539520129001
+    second: Gluttony_death_27
+  - first:
+      213: 8700140037151449860
+    second: Gluttony_death_28
+  - first:
+      213: 6454308749755713023
+    second: Gluttony_death_29
+  - first:
+      213: -2271239026464564196
+    second: Gluttony_death_30
+  - first:
+      213: -5808332815524684767
+    second: Gluttony_death_31
+  - first:
+      213: 1281834487707605164
+    second: Gluttony_death_32
+  - first:
+      213: -7989727993247731449
+    second: Gluttony_death_33
+  - first:
+      213: -2641802994213444574
+    second: Gluttony_death_34
+  - first:
+      213: 1911868387731366040
+    second: Gluttony_death_35
+  - first:
+      213: 3506454892284581967
+    second: Gluttony_death_36
+  - first:
+      213: -1542345490089811391
+    second: Gluttony_death_37
+  - first:
+      213: -8625198898233455507
+    second: Gluttony_death_38
+  - first:
+      213: 2850970914513498915
+    second: Gluttony_death_39
+  - first:
+      213: -8905996063209753266
+    second: Gluttony_death_40
+  - first:
+      213: -4593604495910484514
+    second: Gluttony_death_41
+  - first:
+      213: 7108781135069283728
+    second: Gluttony_death_42
+  - first:
+      213: 2217656188010388967
+    second: Gluttony_death_43
+  - first:
+      213: 35753036421740557
+    second: Gluttony_death_44
+  - first:
+      213: -803904839474474696
+    second: Gluttony_death_45
+  - first:
+      213: 2000945897032799058
+    second: Gluttony_death_46
+  - first:
+      213: -6683339272371075355
+    second: Gluttony_death_47
+  - first:
+      213: -5311361613482547551
+    second: Gluttony_death_48
+  - first:
+      213: -545159045147686794
+    second: Gluttony_death_49
+  - first:
+      213: 4216690356913696294
+    second: Gluttony_death_50
+  - first:
+      213: -8874797716796906766
+    second: Gluttony_death_51
+  - first:
+      213: 2514452169543761775
+    second: Gluttony_death_52
+  - first:
+      213: 7973784962664112327
+    second: Gluttony_death_53
+  - first:
+      213: 1657301524894309900
+    second: Gluttony_death_54
+  - first:
+      213: -5824297998250969369
+    second: Gluttony_death_55
+  - first:
+      213: 2258499388634148998
+    second: Gluttony_death_56
+  - first:
+      213: -7227563255027918117
+    second: Gluttony_death_57
+  - first:
+      213: -6285723750528297442
+    second: Gluttony_death_58
+  - first:
+      213: -4248654067460485645
+    second: Gluttony_death_59
+  - first:
+      213: 40902902091678610
+    second: Gluttony_death_60
+  - first:
+      213: 2683288032448928982
+    second: Gluttony_death_61
+  - first:
+      213: 5078084988589140739
+    second: Gluttony_death_62
+  - first:
+      213: 2477915722185030015
+    second: Gluttony_death_63
+  - first:
+      213: -9219091486215036187
+    second: Gluttony_death_64
+  - first:
+      213: -8253339662785783365
+    second: Gluttony_death_65
+  - first:
+      213: -1311098046511363993
+    second: Gluttony_death_66
+  - first:
+      213: 3687300126340793046
+    second: Gluttony_death_67
+  - first:
+      213: -4378902376378536985
+    second: Gluttony_death_68
+  - first:
+      213: -8554650947756536422
+    second: Gluttony_death_69
+  - first:
+      213: -2788797503914941669
+    second: Gluttony_death_70
+  - first:
+      213: 7704039092716140694
+    second: Gluttony_death_71
+  - first:
+      213: 2582241624665913025
+    second: Gluttony_death_72
+  - first:
+      213: 8892134969763864727
+    second: Gluttony_death_73
+  - first:
+      213: 3806176899186826934
+    second: Gluttony_death_74
+  - first:
+      213: -1685984519966459808
+    second: Gluttony_death_75
+  - first:
+      213: 1931615893534485367
+    second: Gluttony_death_76
+  - first:
+      213: -1263907042321828567
+    second: Gluttony_death_77
+  - first:
+      213: -3586815419066387670
+    second: Gluttony_death_78
+  - first:
+      213: 7994912672225494281
+    second: Gluttony_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gluttony_death_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1593
+        width: 80
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920d91b4dd4518bf0800000000000000
+      internalID: -323884388769476567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1593
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c504985778177500800000000000000
+      internalID: 393810393284478400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_2
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1593
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9740007a900fb900800000000000000
+      internalID: 702280730197116830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_3
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1585
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c974b8a4553fe20800000000000000
+      internalID: 3383141523738041357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_4
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1580
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6917914adb04460800000000000000
+      internalID: 7223982314801436394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_5
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1579
+        width: 104
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0253cd0061ac4aab0800000000000000
+      internalID: -4997647490621885152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_6
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 1579
+        width: 104
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56073dd37e5fd7900800000000000000
+      internalID: 683973091953700965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_7
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1579
+        width: 104
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48a7a695a33da340800000000000000
+      internalID: 4876610757802305612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_8
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 1579
+        width: 104
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eca95004c8cecc90800000000000000
+      internalID: -7147554814445376283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_9
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1579
+        width: 104
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80372ed71bf105050800000000000000
+      internalID: 5787160368352752392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1372
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d358527c4009fe750800000000000000
+      internalID: 6336441550928971069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_11
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1372
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7fa843e8d81ca70800000000000000
+      internalID: 8845506785038759888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_12
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1372
+        width: 78
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2629e8f7b6a8fbfa0800000000000000
+      internalID: -5782751202214243742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_13
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1368
+        width: 88
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177feb63b79c3ff30800000000000000
+      internalID: 4608248374766794609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_14
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1365
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c0e8bd355d87010800000000000000
+      internalID: 1186933057954647198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_15
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1364
+        width: 95
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9124229326830820800000000000000
+      internalID: 2883295673781068186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_16
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 1364
+        width: 93
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59599c8eef7a90920800000000000000
+      internalID: 2957079343614498197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_17
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1364
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fcbdabd6710e850800000000000000
+      internalID: 6404144430174687001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_18
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1364
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec883f8b55c108c0800000000000000
+      internalID: -4034726794111709975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_19
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 1364
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5712067b067a7740800000000000000
+      internalID: 5150558915448149854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_20
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7623394a73284dd80800000000000000
+      internalID: -8226807443803131289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_21
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1151
+        width: 68
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a27abb1adfe5790800000000000000
+      internalID: -7539309855091774822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_22
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1151
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c776bde0440a0190800000000000000
+      internalID: -7995573511530317885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_23
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1151
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd6927ae4949fed0800000000000000
+      internalID: -2379790325927809604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_24
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1151
+        width: 104
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f52218716e80b4e0800000000000000
+      internalID: -1967916487883479561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_25
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1150
+        width: 106
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac083a9e9acc8b80800000000000000
+      internalID: -8391109223157068639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_26
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1151
+        width: 106
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89100e67f0df86a0800000000000000
+      internalID: -6444702780622890614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_27
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1147
+        width: 108
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718af4d4a345e2b90800000000000000
+      internalID: -7264776539520129001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_28
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1146
+        width: 108
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403e09ab44b1db870800000000000000
+      internalID: 8700140037151449860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_29
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 1148
+        width: 108
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff582eb8c9f429950800000000000000
+      internalID: 6454308749755713023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_30
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 932
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c53939320fa70e0800000000000000
+      internalID: -2271239026464564196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_31
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 932
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c18610418a46fa0800000000000000
+      internalID: -5808332815524684767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_32
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 932
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca818a4dcadf9c110800000000000000
+      internalID: 1281834487707605164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_33
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 928
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7017976b8b8ce1190800000000000000
+      internalID: -7989727993247731449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_34
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 925
+        width: 92
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22428537c2e665bd0800000000000000
+      internalID: -2641802994213444574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_35
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 924
+        width: 95
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890e60c4b22588a10800000000000000
+      internalID: 1911868387731366040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_36
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 924
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f489d83852e69a030800000000000000
+      internalID: 3506454892284581967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_37
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 924
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142654ec2fc789ae0800000000000000
+      internalID: -1542345490089811391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_38
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 924
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c44b1ec432d4880800000000000000
+      internalID: -8625198898233455507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_39
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 924
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3233c8011fea09720800000000000000
+      internalID: 2850970914513498915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_40
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 713
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45fa5934cb876480800000000000000
+      internalID: -8905996063209753266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_41
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 713
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed54e968c0d3040c0800000000000000
+      internalID: -4593604495910484514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_42
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 713
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0958dc547c677a260800000000000000
+      internalID: 7108781135069283728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_43
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 705
+        width: 97
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed5e48ad82b6ce10800000000000000
+      internalID: 2217656188010388967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_44
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 700
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d083f8b72350f7000800000000000000
+      internalID: 35753036421740557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_45
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 699
+        width: 104
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83118e9cec4f7d4f0800000000000000
+      internalID: -803904839474474696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_46
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 699
+        width: 104
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2535a6f11b9c4cb10800000000000000
+      internalID: 2000945897032799058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_47
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 699
+        width: 104
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e687e477520043a0800000000000000
+      internalID: -6683339272371075355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_48
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 699
+        width: 104
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a62abad0c04a46b0800000000000000
+      internalID: -5311361613482547551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_49
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 699
+        width: 104
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67881ef9cb43f68f0800000000000000
+      internalID: -545159045147686794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_50
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 492
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ee7a3e981b48a30800000000000000
+      internalID: 4216690356913696294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_51
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 492
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f26fdc4f7266d480800000000000000
+      internalID: -8874797716796906766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_52
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 492
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fbd521de025e220800000000000000
+      internalID: 2514452169543761775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_53
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 488
+        width: 87
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c022f63d2398ae60800000000000000
+      internalID: 7973784962664112327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_54
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 485
+        width: 92
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ed905c4faeff610800000000000000
+      internalID: 1657301524894309900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_55
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 484
+        width: 95
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e67b3c34dfeb2fa0800000000000000
+      internalID: -5824297998250969369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_56
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 484
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680b9f85a3dc75f10800000000000000
+      internalID: 2258499388634148998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_57
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 484
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda1568438982bb90800000000000000
+      internalID: -7227563255027918117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_58
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 484
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1656855d8f94c8a0800000000000000
+      internalID: -6285723750528297442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_59
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 484
+        width: 95
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdcf7fc2afb905c0800000000000000
+      internalID: -4248654067460485645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_60
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293057509f0519000800000000000000
+      internalID: 40902902091678610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_61
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 271
+        width: 68
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcdc24bf34fc3520800000000000000
+      internalID: 2683288032448928982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_62
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 271
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b691c646bf87640800000000000000
+      internalID: 5078084988589140739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_63
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 271
+        width: 84
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79b1348833536220800000000000000
+      internalID: 2477915722185030015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_64
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 271
+        width: 104
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2235c53253f0080800000000000000
+      internalID: -9219091486215036187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_65
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 270
+        width: 106
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9d2050e4f367d80800000000000000
+      internalID: -8253339662785783365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_66
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 271
+        width: 106
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7684bffe54b0ecde0800000000000000
+      internalID: -1311098046511363993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_67
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 268
+        width: 108
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2cbc2cdebeb2330800000000000000
+      internalID: 3687300126340793046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_68
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 268
+        width: 108
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebe7d53d730b33c0800000000000000
+      internalID: -4378902376378536985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_69
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 268
+        width: 108
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d43899946c74980800000000000000
+      internalID: -8554650947756536422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_70
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 52
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1367a422733c49d0800000000000000
+      internalID: -2788797503914941669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_71
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 52
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6987111bcbe3aea60800000000000000
+      internalID: 7704039092716140694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_72
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 52
+        width: 78
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6707a8317f5d320800000000000000
+      internalID: 2582241624665913025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_73
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 48
+        width: 88
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790aa9774a5376b70800000000000000
+      internalID: 8892134969763864727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_74
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 45
+        width: 92
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be145c49b142d430800000000000000
+      internalID: 3806176899186826934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_75
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 44
+        width: 95
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0687796030e2a98e0800000000000000
+      internalID: -1685984519966459808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_76
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 44
+        width: 93
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b2f98cb6a7eca10800000000000000
+      internalID: 1931615893534485367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_77
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 44
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925fa41dd33b57ee0800000000000000
+      internalID: -1263907042321828567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_78
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 44
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2377af4162193ec0800000000000000
+      internalID: -3586815419066387670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_death_79
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 44
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905054e67b2a3fe60800000000000000
+      internalID: 7994912672225494281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gluttony_death_0: -323884388769476567
+      Gluttony_death_1: 393810393284478400
+      Gluttony_death_10: 6336441550928971069
+      Gluttony_death_11: 8845506785038759888
+      Gluttony_death_12: -5782751202214243742
+      Gluttony_death_13: 4608248374766794609
+      Gluttony_death_14: 1186933057954647198
+      Gluttony_death_15: 2883295673781068186
+      Gluttony_death_16: 2957079343614498197
+      Gluttony_death_17: 6404144430174687001
+      Gluttony_death_18: -4034726794111709975
+      Gluttony_death_19: 5150558915448149854
+      Gluttony_death_2: 702280730197116830
+      Gluttony_death_20: -8226807443803131289
+      Gluttony_death_21: -7539309855091774822
+      Gluttony_death_22: -7995573511530317885
+      Gluttony_death_23: -2379790325927809604
+      Gluttony_death_24: -1967916487883479561
+      Gluttony_death_25: -8391109223157068639
+      Gluttony_death_26: -6444702780622890614
+      Gluttony_death_27: -7264776539520129001
+      Gluttony_death_28: 8700140037151449860
+      Gluttony_death_29: 6454308749755713023
+      Gluttony_death_3: 3383141523738041357
+      Gluttony_death_30: -2271239026464564196
+      Gluttony_death_31: -5808332815524684767
+      Gluttony_death_32: 1281834487707605164
+      Gluttony_death_33: -7989727993247731449
+      Gluttony_death_34: -2641802994213444574
+      Gluttony_death_35: 1911868387731366040
+      Gluttony_death_36: 3506454892284581967
+      Gluttony_death_37: -1542345490089811391
+      Gluttony_death_38: -8625198898233455507
+      Gluttony_death_39: 2850970914513498915
+      Gluttony_death_4: 7223982314801436394
+      Gluttony_death_40: -8905996063209753266
+      Gluttony_death_41: -4593604495910484514
+      Gluttony_death_42: 7108781135069283728
+      Gluttony_death_43: 2217656188010388967
+      Gluttony_death_44: 35753036421740557
+      Gluttony_death_45: -803904839474474696
+      Gluttony_death_46: 2000945897032799058
+      Gluttony_death_47: -6683339272371075355
+      Gluttony_death_48: -5311361613482547551
+      Gluttony_death_49: -545159045147686794
+      Gluttony_death_5: -4997647490621885152
+      Gluttony_death_50: 4216690356913696294
+      Gluttony_death_51: -8874797716796906766
+      Gluttony_death_52: 2514452169543761775
+      Gluttony_death_53: 7973784962664112327
+      Gluttony_death_54: 1657301524894309900
+      Gluttony_death_55: -5824297998250969369
+      Gluttony_death_56: 2258499388634148998
+      Gluttony_death_57: -7227563255027918117
+      Gluttony_death_58: -6285723750528297442
+      Gluttony_death_59: -4248654067460485645
+      Gluttony_death_6: 683973091953700965
+      Gluttony_death_60: 40902902091678610
+      Gluttony_death_61: 2683288032448928982
+      Gluttony_death_62: 5078084988589140739
+      Gluttony_death_63: 2477915722185030015
+      Gluttony_death_64: -9219091486215036187
+      Gluttony_death_65: -8253339662785783365
+      Gluttony_death_66: -1311098046511363993
+      Gluttony_death_67: 3687300126340793046
+      Gluttony_death_68: -4378902376378536985
+      Gluttony_death_69: -8554650947756536422
+      Gluttony_death_7: 4876610757802305612
+      Gluttony_death_70: -2788797503914941669
+      Gluttony_death_71: 7704039092716140694
+      Gluttony_death_72: 2582241624665913025
+      Gluttony_death_73: 8892134969763864727
+      Gluttony_death_74: 3806176899186826934
+      Gluttony_death_75: -1685984519966459808
+      Gluttony_death_76: 1931615893534485367
+      Gluttony_death_77: -1263907042321828567
+      Gluttony_death_78: -3586815419066387670
+      Gluttony_death_79: 7994912672225494281
+      Gluttony_death_8: -7147554814445376283
+      Gluttony_death_9: 5787160368352752392
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 7983b8101df7dd648b9356f6d44a25db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -121187749740405142
+    second: Ballista_walk_0
+  - first:
+      213: 8424543492829871118
+    second: Ballista_walk_1
+  - first:
+      213: 4384929664549511582
+    second: Ballista_walk_2
+  - first:
+      213: -1294453553279515688
+    second: Ballista_walk_3
+  - first:
+      213: -5629348194885627611
+    second: Ballista_walk_4
+  - first:
+      213: -5613990686826603599
+    second: Ballista_walk_5
+  - first:
+      213: 4007970218513294536
+    second: Ballista_walk_6
+  - first:
+      213: 7260450007770667137
+    second: Ballista_walk_7
+  - first:
+      213: -8928314265085593866
+    second: Ballista_walk_8
+  - first:
+      213: 3537090465036266871
+    second: Ballista_walk_9
+  - first:
+      213: 2221399839069164490
+    second: Ballista_walk_10
+  - first:
+      213: -2683094044372008843
+    second: Ballista_walk_11
+  - first:
+      213: -2855164474369333011
+    second: Ballista_walk_12
+  - first:
+      213: 3498858475446515360
+    second: Ballista_walk_13
+  - first:
+      213: 5757032386407512882
+    second: Ballista_walk_14
+  - first:
+      213: 8343851935911101877
+    second: Ballista_walk_15
+  - first:
+      213: -7153183121637358861
+    second: Ballista_walk_16
+  - first:
+      213: 3330937642889245726
+    second: Ballista_walk_17
+  - first:
+      213: -2392339574869678416
+    second: Ballista_walk_18
+  - first:
+      213: -5175221067330943141
+    second: Ballista_walk_19
+  - first:
+      213: -4779603993453086281
+    second: Ballista_walk_20
+  - first:
+      213: 5824686666145597252
+    second: Ballista_walk_21
+  - first:
+      213: -6296175031085652765
+    second: Ballista_walk_22
+  - first:
+      213: -140260958399118287
+    second: Ballista_walk_23
+  - first:
+      213: 4275860392821753265
+    second: Ballista_walk_24
+  - first:
+      213: 1877479152059228170
+    second: Ballista_walk_25
+  - first:
+      213: -4928569681141804874
+    second: Ballista_walk_26
+  - first:
+      213: 8756883008840799770
+    second: Ballista_walk_27
+  - first:
+      213: 7190673032207460301
+    second: Ballista_walk_28
+  - first:
+      213: -3981545653687639866
+    second: Ballista_walk_29
+  - first:
+      213: -6871420798825196988
+    second: Ballista_walk_30
+  - first:
+      213: -986547836560135779
+    second: Ballista_walk_31
+  - first:
+      213: -9109193380914019436
+    second: Ballista_walk_32
+  - first:
+      213: 8610529556601802148
+    second: Ballista_walk_33
+  - first:
+      213: -7977238405109410774
+    second: Ballista_walk_34
+  - first:
+      213: 6501419537076516097
+    second: Ballista_walk_35
+  - first:
+      213: -879803251196929119
+    second: Ballista_walk_36
+  - first:
+      213: -5279625557756731827
+    second: Ballista_walk_37
+  - first:
+      213: 1188250488534374692
+    second: Ballista_walk_38
+  - first:
+      213: -4162734123656000222
+    second: Ballista_walk_39
+  - first:
+      213: 6852417663061456861
+    second: Ballista_walk_40
+  - first:
+      213: 3802407392501509115
+    second: Ballista_walk_41
+  - first:
+      213: 7654825928579355756
+    second: Ballista_walk_42
+  - first:
+      213: 689041415783061303
+    second: Ballista_walk_43
+  - first:
+      213: 4690989877978422519
+    second: Ballista_walk_44
+  - first:
+      213: 6453360733902994942
+    second: Ballista_walk_45
+  - first:
+      213: -2774796954034675668
+    second: Ballista_walk_46
+  - first:
+      213: 144756759262074453
+    second: Ballista_walk_47
+  - first:
+      213: -7932775794590843009
+    second: Ballista_walk_48
+  - first:
+      213: 876355580554691048
+    second: Ballista_walk_49
+  - first:
+      213: -1966944157340820955
+    second: Ballista_walk_50
+  - first:
+      213: -7539266668840131615
+    second: Ballista_walk_51
+  - first:
+      213: -5276211650192678222
+    second: Ballista_walk_52
+  - first:
+      213: -7585843082662656520
+    second: Ballista_walk_53
+  - first:
+      213: -4656204097752919871
+    second: Ballista_walk_54
+  - first:
+      213: 3220959552489248907
+    second: Ballista_walk_55
+  - first:
+      213: -5728657323349340913
+    second: Ballista_walk_56
+  - first:
+      213: 2184394185611257532
+    second: Ballista_walk_57
+  - first:
+      213: 8136536906584583395
+    second: Ballista_walk_58
+  - first:
+      213: -3468581101558832801
+    second: Ballista_walk_59
+  - first:
+      213: -1008095284314839750
+    second: Ballista_walk_60
+  - first:
+      213: -6828340154154864221
+    second: Ballista_walk_61
+  - first:
+      213: -7219364154156875781
+    second: Ballista_walk_62
+  - first:
+      213: -2278017657720735079
+    second: Ballista_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballista_walk_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e18993264715ef0800000000000000
+      internalID: -121187749740405142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_1
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cf3fcebadf9e470800000000000000
+      internalID: 8424543492829871118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91eb8c2c466adc30800000000000000
+      internalID: 4384929664549511582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_3
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d348820a5d290ee0800000000000000
+      internalID: -1294453553279515688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5211bde64a980e1b0800000000000000
+      internalID: -5629348194885627611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb595be6391712b0800000000000000
+      internalID: -5613990686826603599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_6
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c464d8bdab2f9730800000000000000
+      internalID: 4007970218513294536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_7
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18817a680dc42c460800000000000000
+      internalID: 7260450007770667137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_8
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2270
+        width: 97
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6358aea71481480800000000000000
+      internalID: -8928314265085593866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_9
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 2270
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d68e2a905461130800000000000000
+      internalID: 3537090465036266871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_10
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3d3d7526ff3de10800000000000000
+      internalID: 2221399839069164490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_11
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 2270
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5708d3aae2cb3cad0800000000000000
+      internalID: -2683094044372008843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 2270
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8a6e1b90b6068d0800000000000000
+      internalID: -2855164474369333011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 2270
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6ba54ee317e8030800000000000000
+      internalID: 3498858475446515360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_14
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b3d30147615ef40800000000000000
+      internalID: 5757032386407512882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_15
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 2270
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5cf6ac0215bc370800000000000000
+      internalID: 8343851935911101877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_16
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1914
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f24c7d99d9cabc90800000000000000
+      internalID: -7153183121637358861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_17
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1914
+        width: 99
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14f36d532ed93e20800000000000000
+      internalID: 3330937642889245726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_18
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a8c1f4d3bcced0800000000000000
+      internalID: -2392339574869678416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_19
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1914
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b570f97dbdbed28b0800000000000000
+      internalID: -5175221067330943141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 1914
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9b03bcd7f6badb0800000000000000
+      internalID: -4779603993453086281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 1914
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447009f89a175d050800000000000000
+      internalID: 5824686666145597252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_22
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4a474fa2e7f98a0800000000000000
+      internalID: -6296175031085652765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_23
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 1914
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134c3c6c661bd0ef0800000000000000
+      internalID: -140260958399118287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_24
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1547
+        width: 88
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b58d4f6f58e65b30800000000000000
+      internalID: 4275860392821753265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_25
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1551
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0021bb67552e0a10800000000000000
+      internalID: 1877479152059228170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_26
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1554
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b058c8dcf33a9bb0800000000000000
+      internalID: -4928569681141804874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_27
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1554
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a161c9953b2b68970800000000000000
+      internalID: 8756883008840799770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1553
+        width: 97
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7e4b466076ac360800000000000000
+      internalID: 7190673032207460301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1554
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0a2f6b255beb8c0800000000000000
+      internalID: -3981545653687639866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_30
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4421bc7903fc3a0a0800000000000000
+      internalID: -6871420798825196988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_31
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 1548
+        width: 88
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9927e738f31f42f0800000000000000
+      internalID: -986547836560135779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_32
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1183
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493c744f1e4a59180800000000000000
+      internalID: -9109193380914019436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_33
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1188
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad804dd20fbe7770800000000000000
+      internalID: 8610529556601802148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_34
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2499de8fe72b4190800000000000000
+      internalID: -7977238405109410774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_35
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1185
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105fa3b7f9ea93a50800000000000000
+      internalID: 6501419537076516097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1183
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab5c2cba9f4ac3f0800000000000000
+      internalID: -879803251196929119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1188
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e16d227800bb6b0800000000000000
+      internalID: -5279625557756731827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_38
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429964116838d7010800000000000000
+      internalID: 1188250488534374692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_39
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1185
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d4611ae5ffa36c0800000000000000
+      internalID: -4162734123656000222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_40
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 837
+        width: 97
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7f3631f8da81f50800000000000000
+      internalID: 6852417663061456861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_41
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 838
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb2f51a06dd4c430800000000000000
+      internalID: 3802407392501509115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_42
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c641c6200a76b3a60800000000000000
+      internalID: 7654825928579355756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_43
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 832
+        width: 88
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73718475487ff8900800000000000000
+      internalID: 689041415783061303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 831
+        width: 88
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc5bd9a07eb91140800000000000000
+      internalID: 4690989877978422519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 835
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdfdb76561fe8950800000000000000
+      internalID: 6453360733902994942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_46
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 838
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c206dee2fd0fd79d0800000000000000
+      internalID: -2774796954034675668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_47
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 838
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55617ae6187420200800000000000000
+      internalID: 144756759262074453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_48
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f7898c17e19e190800000000000000
+      internalID: -7932775794590843009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_49
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 482
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1c4e3e1c0792c00800000000000000
+      internalID: 876355580554691048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_50
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a9ba0d5b204b4e0800000000000000
+      internalID: -1966944157340820955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_51
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 482
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e367d0d8e42f5790800000000000000
+      internalID: -7539266668840131615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 482
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2ec7e657127c6b0800000000000000
+      internalID: -5276211650192678222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 482
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5c90868eba9b690800000000000000
+      internalID: -7585843082662656520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_54
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c018bfea07d16fb0800000000000000
+      internalID: -4656204097752919871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_55
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 482
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88d50ac5a523bc20800000000000000
+      internalID: 3220959552489248907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_56
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 122
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d82d12488bf70b0800000000000000
+      internalID: -5728657323349340913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_57
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 122
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6a9ca30f6805e10800000000000000
+      internalID: 2184394185611257532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_58
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec64d21539cae070800000000000000
+      internalID: 8136536906584583395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 122
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51e3fe8ddf1ddfc0800000000000000
+      internalID: -3468581101558832801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 122
+        width: 97
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35eaa61ea68202f0800000000000000
+      internalID: -1008095284314839750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 122
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a13012deccdc31a0800000000000000
+      internalID: -6828340154154864221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_62
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff7a473d8aafcb90800000000000000
+      internalID: -7219364154156875781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_walk_63
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 122
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99afc7f720bd260e0800000000000000
+      internalID: -2278017657720735079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballista_walk_0: -121187749740405142
+      Ballista_walk_1: 8424543492829871118
+      Ballista_walk_10: 2221399839069164490
+      Ballista_walk_11: -2683094044372008843
+      Ballista_walk_12: -2855164474369333011
+      Ballista_walk_13: 3498858475446515360
+      Ballista_walk_14: 5757032386407512882
+      Ballista_walk_15: 8343851935911101877
+      Ballista_walk_16: -7153183121637358861
+      Ballista_walk_17: 3330937642889245726
+      Ballista_walk_18: -2392339574869678416
+      Ballista_walk_19: -5175221067330943141
+      Ballista_walk_2: 4384929664549511582
+      Ballista_walk_20: -4779603993453086281
+      Ballista_walk_21: 5824686666145597252
+      Ballista_walk_22: -6296175031085652765
+      Ballista_walk_23: -140260958399118287
+      Ballista_walk_24: 4275860392821753265
+      Ballista_walk_25: 1877479152059228170
+      Ballista_walk_26: -4928569681141804874
+      Ballista_walk_27: 8756883008840799770
+      Ballista_walk_28: 7190673032207460301
+      Ballista_walk_29: -3981545653687639866
+      Ballista_walk_3: -1294453553279515688
+      Ballista_walk_30: -6871420798825196988
+      Ballista_walk_31: -986547836560135779
+      Ballista_walk_32: -9109193380914019436
+      Ballista_walk_33: 8610529556601802148
+      Ballista_walk_34: -7977238405109410774
+      Ballista_walk_35: 6501419537076516097
+      Ballista_walk_36: -879803251196929119
+      Ballista_walk_37: -5279625557756731827
+      Ballista_walk_38: 1188250488534374692
+      Ballista_walk_39: -4162734123656000222
+      Ballista_walk_4: -5629348194885627611
+      Ballista_walk_40: 6852417663061456861
+      Ballista_walk_41: 3802407392501509115
+      Ballista_walk_42: 7654825928579355756
+      Ballista_walk_43: 689041415783061303
+      Ballista_walk_44: 4690989877978422519
+      Ballista_walk_45: 6453360733902994942
+      Ballista_walk_46: -2774796954034675668
+      Ballista_walk_47: 144756759262074453
+      Ballista_walk_48: -7932775794590843009
+      Ballista_walk_49: 876355580554691048
+      Ballista_walk_5: -5613990686826603599
+      Ballista_walk_50: -1966944157340820955
+      Ballista_walk_51: -7539266668840131615
+      Ballista_walk_52: -5276211650192678222
+      Ballista_walk_53: -7585843082662656520
+      Ballista_walk_54: -4656204097752919871
+      Ballista_walk_55: 3220959552489248907
+      Ballista_walk_56: -5728657323349340913
+      Ballista_walk_57: 2184394185611257532
+      Ballista_walk_58: 8136536906584583395
+      Ballista_walk_59: -3468581101558832801
+      Ballista_walk_6: 4007970218513294536
+      Ballista_walk_60: -1008095284314839750
+      Ballista_walk_61: -6828340154154864221
+      Ballista_walk_62: -7219364154156875781
+      Ballista_walk_63: -2278017657720735079
+      Ballista_walk_7: 7260450007770667137
+      Ballista_walk_8: -8928314265085593866
+      Ballista_walk_9: 3537090465036266871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 83c11642713b8f9489322b5a6be05f78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7776565138864627262
+    second: BaseCorpse_death_0
+  - first:
+      213: 5038980743850024019
+    second: BaseCorpse_death_1
+  - first:
+      213: 8854146417607647567
+    second: BaseCorpse_death_2
+  - first:
+      213: 8558866377056174575
+    second: BaseCorpse_death_3
+  - first:
+      213: 6790500226942086889
+    second: BaseCorpse_death_4
+  - first:
+      213: 2414499490538932801
+    second: BaseCorpse_death_5
+  - first:
+      213: -1184233543951759555
+    second: BaseCorpse_death_6
+  - first:
+      213: -7723532571676547096
+    second: BaseCorpse_death_7
+  - first:
+      213: 3487989466696975711
+    second: BaseCorpse_death_8
+  - first:
+      213: 6438535933331331006
+    second: BaseCorpse_death_9
+  - first:
+      213: 7109776393648463926
+    second: BaseCorpse_death_10
+  - first:
+      213: -3090408021965819002
+    second: BaseCorpse_death_11
+  - first:
+      213: 7746049209517863122
+    second: BaseCorpse_death_12
+  - first:
+      213: 6618875289183018133
+    second: BaseCorpse_death_13
+  - first:
+      213: 6753132092123883376
+    second: BaseCorpse_death_14
+  - first:
+      213: -1093783975519082130
+    second: BaseCorpse_death_15
+  - first:
+      213: 5308349524826091389
+    second: BaseCorpse_death_16
+  - first:
+      213: -7464988218523997902
+    second: BaseCorpse_death_17
+  - first:
+      213: -1018083257690504673
+    second: BaseCorpse_death_18
+  - first:
+      213: -7300070213360716156
+    second: BaseCorpse_death_19
+  - first:
+      213: -3256820909655948502
+    second: BaseCorpse_death_20
+  - first:
+      213: 8598374480399441667
+    second: BaseCorpse_death_21
+  - first:
+      213: -1910440762550220496
+    second: BaseCorpse_death_22
+  - first:
+      213: -4555555090577185849
+    second: BaseCorpse_death_23
+  - first:
+      213: 3715700931432145232
+    second: BaseCorpse_death_24
+  - first:
+      213: 6124748525724750203
+    second: BaseCorpse_death_25
+  - first:
+      213: -9110358326794947439
+    second: BaseCorpse_death_26
+  - first:
+      213: 6131505068903803205
+    second: BaseCorpse_death_27
+  - first:
+      213: -5774254263528401518
+    second: BaseCorpse_death_28
+  - first:
+      213: 5617795190399348
+    second: BaseCorpse_death_29
+  - first:
+      213: 6507329860881941306
+    second: BaseCorpse_death_30
+  - first:
+      213: -2482750285696936017
+    second: BaseCorpse_death_31
+  - first:
+      213: 7655001763761473286
+    second: BaseCorpse_death_32
+  - first:
+      213: -7684795633398934313
+    second: BaseCorpse_death_33
+  - first:
+      213: 1842880596927587521
+    second: BaseCorpse_death_34
+  - first:
+      213: 3382818431176530929
+    second: BaseCorpse_death_35
+  - first:
+      213: -1030350661499318311
+    second: BaseCorpse_death_36
+  - first:
+      213: 4414119128613630601
+    second: BaseCorpse_death_37
+  - first:
+      213: 3406046082255123063
+    second: BaseCorpse_death_38
+  - first:
+      213: 652196271925765205
+    second: BaseCorpse_death_39
+  - first:
+      213: -611635574922939219
+    second: BaseCorpse_death_40
+  - first:
+      213: -1953733150468112155
+    second: BaseCorpse_death_41
+  - first:
+      213: -625476166992233701
+    second: BaseCorpse_death_42
+  - first:
+      213: -215055287680508376
+    second: BaseCorpse_death_43
+  - first:
+      213: -3322617871086899974
+    second: BaseCorpse_death_44
+  - first:
+      213: -4710602811888705978
+    second: BaseCorpse_death_45
+  - first:
+      213: 8341520580653999780
+    second: BaseCorpse_death_46
+  - first:
+      213: 7323337504062021426
+    second: BaseCorpse_death_47
+  - first:
+      213: -4949096578814018277
+    second: BaseCorpse_death_48
+  - first:
+      213: 2805061869357072259
+    second: BaseCorpse_death_49
+  - first:
+      213: -1512947936905540287
+    second: BaseCorpse_death_50
+  - first:
+      213: -7081604987312199559
+    second: BaseCorpse_death_51
+  - first:
+      213: 1501809915122280518
+    second: BaseCorpse_death_52
+  - first:
+      213: -3104818557250054443
+    second: BaseCorpse_death_53
+  - first:
+      213: -2725612757963130205
+    second: BaseCorpse_death_54
+  - first:
+      213: 261324988138470671
+    second: BaseCorpse_death_55
+  - first:
+      213: -8435218964033269698
+    second: BaseCorpse_death_56
+  - first:
+      213: -4974123212372887011
+    second: BaseCorpse_death_57
+  - first:
+      213: 3260721804007240191
+    second: BaseCorpse_death_58
+  - first:
+      213: 3800367753529409333
+    second: BaseCorpse_death_59
+  - first:
+      213: -4029554001344528891
+    second: BaseCorpse_death_60
+  - first:
+      213: -5543310410028769231
+    second: BaseCorpse_death_61
+  - first:
+      213: -3214998110902061896
+    second: BaseCorpse_death_62
+  - first:
+      213: -3671243067624648306
+    second: BaseCorpse_death_63
+  - first:
+      213: -3562151227094476734
+    second: BaseCorpse_death_64
+  - first:
+      213: 4723137173391166148
+    second: BaseCorpse_death_65
+  - first:
+      213: 6992925344113653751
+    second: BaseCorpse_death_66
+  - first:
+      213: 7327780151645828724
+    second: BaseCorpse_death_67
+  - first:
+      213: -5317489793052685049
+    second: BaseCorpse_death_68
+  - first:
+      213: 5681270471034615801
+    second: BaseCorpse_death_69
+  - first:
+      213: 3676440360734521229
+    second: BaseCorpse_death_70
+  - first:
+      213: -6956711097399143362
+    second: BaseCorpse_death_71
+  - first:
+      213: -6286786173527192299
+    second: BaseCorpse_death_72
+  - first:
+      213: -7502229139186423807
+    second: BaseCorpse_death_73
+  - first:
+      213: -4789127620027662204
+    second: BaseCorpse_death_74
+  - first:
+      213: -7698982285325712108
+    second: BaseCorpse_death_75
+  - first:
+      213: -8823260571695757733
+    second: BaseCorpse_death_76
+  - first:
+      213: -5727617552566512495
+    second: BaseCorpse_death_77
+  - first:
+      213: -545194779133616181
+    second: BaseCorpse_death_78
+  - first:
+      213: 4927136151831081662
+    second: BaseCorpse_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseCorpse_death_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1741
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e56b2bac8ebeb60800000000000000
+      internalID: 7776565138864627262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1741
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cd633f94e0ee540800000000000000
+      internalID: 5038980743850024019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1741
+        width: 77
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f412dca614f30ea70800000000000000
+      internalID: 8854146417607647567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1741
+        width: 77
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1c7748f9337c670800000000000000
+      internalID: 8558866377056174575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_4
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1738
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eea7129af3bc3e50800000000000000
+      internalID: 6790500226942086889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1736
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a4feb7e76028120800000000000000
+      internalID: 2414499490538932801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_6
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 1737
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3747a9bdd1c09fe0800000000000000
+      internalID: -1184233543951759555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_7
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1736
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e76f0e0c0080d490800000000000000
+      internalID: -7723532571676547096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_8
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1736
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5507c690f3d76030800000000000000
+      internalID: 3487989466696975711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_9
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb75dcb81564a5950800000000000000
+      internalID: 6438535933331331006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_10
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1491
+        width: 96
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630efd7f5fffaa260800000000000000
+      internalID: 7109776393648463926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_11
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1491
+        width: 96
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683b5b7174aac15d0800000000000000
+      internalID: -3090408021965819002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_12
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1491
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0f10a37be7f7b60800000000000000
+      internalID: 7746049209517863122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_13
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1491
+        width: 96
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c5d58d108fadb50800000000000000
+      internalID: 6618875289183018133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_14
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1491
+        width: 96
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077a550bbd1f7bd50800000000000000
+      internalID: 6753132092123883376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_15
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1491
+        width: 96
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69ab26f44912d0f0800000000000000
+      internalID: -1093783975519082130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_16
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1491
+        width: 96
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f6fda94cb0ba940800000000000000
+      internalID: 5308349524826091389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_17
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1491
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239a66634c8076890800000000000000
+      internalID: -7464988218523997902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_18
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1491
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12c591dbaa0fd1f0800000000000000
+      internalID: -1018083257690504673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_19
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1491
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486793181d0f0ba90800000000000000
+      internalID: -7300070213360716156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1256
+        width: 72
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2384e653a27dc2d0800000000000000
+      internalID: -3256820909655948502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_21
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1256
+        width: 68
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f1ef5a800935770800000000000000
+      internalID: 8598374480399441667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_22
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1256
+        width: 68
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03984c79f30cc75e0800000000000000
+      internalID: -1910440762550220496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_23
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1256
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3ac6f08ca67c0c0800000000000000
+      internalID: -4555555090577185849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_24
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1256
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051e99d7f42d09330800000000000000
+      internalID: 3715700931432145232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_25
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1256
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71db66755a7ff450800000000000000
+      internalID: 6124748525724750203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_26
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 1256
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947ddade51819180800000000000000
+      internalID: -9110358326794947439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_27
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1256
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549a482cf5b771550800000000000000
+      internalID: 6131505068903803205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_28
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1256
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295da93375abddfa0800000000000000
+      internalID: -5774254263528401518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_29
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1256
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471aebeda55f31000800000000000000
+      internalID: 5617795190399348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_30
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1012
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33092af70eae4a50800000000000000
+      internalID: 6507329860881941306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_31
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1012
+        width: 96
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7d803f4cf7b8dd0800000000000000
+      internalID: -2482750285696936017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_32
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1012
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607cdf3db870c3a60800000000000000
+      internalID: 7655001763761473286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_33
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1012
+        width: 96
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d498c3561f1a5590800000000000000
+      internalID: -7684795633398934313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_34
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1012
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4245f832a339910800000000000000
+      internalID: 1842880596927587521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_35
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1012
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbdbe1b07f22fe20800000000000000
+      internalID: 3382818431176530929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_36
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1012
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df8e3b488573b1f0800000000000000
+      internalID: -1030350661499318311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_37
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1012
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982b541e5f9124d30800000000000000
+      internalID: 4414119128613630601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_38
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1012
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7727d65add4b44f20800000000000000
+      internalID: 3406046082255123063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_39
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1012
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55428f7cd011d0900800000000000000
+      internalID: 652196271925765205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_40
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 781
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4f9b86fa80387f0800000000000000
+      internalID: -611635574922939219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_41
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 781
+        width: 77
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0817c0d02f2e4e0800000000000000
+      internalID: -1953733150468112155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 781
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b74f27dbcd157f0800000000000000
+      internalID: -625476166992233701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_43
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 781
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82edbb2fa58f30df0800000000000000
+      internalID: -215055287680508376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_44
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 778
+        width: 79
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc208576a0b3e1d0800000000000000
+      internalID: -3322617871086899974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_45
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 777
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64eda6f43b390aeb0800000000000000
+      internalID: -4710602811888705978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_46
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 777
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6ed78d5c803c370800000000000000
+      internalID: 8341520580653999780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_47
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 775
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f99e3c8a8b1a560800000000000000
+      internalID: 7323337504062021426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_48
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 775
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d70bc02e6415bb0800000000000000
+      internalID: -4949096578814018277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_49
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 775
+        width: 79
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f750888e49de620800000000000000
+      internalID: 2805061869357072259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_50
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 531
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dc5190edde00be0800000000000000
+      internalID: -1512947936905540287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_51
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 531
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9782f93b8c519bd90800000000000000
+      internalID: -7081604987312199559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_52
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 531
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648e50f292087d410800000000000000
+      internalID: 1501809915122280518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_53
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 531
+        width: 96
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6d113e8f779e4d0800000000000000
+      internalID: -3104818557250054443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_54
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 531
+        width: 96
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aab55633adac2ad0800000000000000
+      internalID: -2725612757963130205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_55
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 531
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d3de031b960a300800000000000000
+      internalID: 261324988138470671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_56
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 531
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30982e3b0510fa80800000000000000
+      internalID: -8435218964033269698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_57
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 531
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a3d79da4d58fab0800000000000000
+      internalID: -4974123212372887011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_58
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 531
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1f8376439604d20800000000000000
+      internalID: 3260721804007240191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_59
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 531
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f38fc265e9db430800000000000000
+      internalID: 3800367753529409333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_60
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 296
+        width: 72
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50efa9a3cf52418c0800000000000000
+      internalID: -4029554001344528891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_61
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 296
+        width: 68
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130a2824d843213b0800000000000000
+      internalID: -5543310410028769231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_62
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 296
+        width: 68
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4712e70480263d0800000000000000
+      internalID: -3214998110902061896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_63
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 296
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e811e1e81ef1d0dc0800000000000000
+      internalID: -3671243067624648306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_64
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 296
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248dfc00552b09ec0800000000000000
+      internalID: -3562151227094476734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_65
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 296
+        width: 90
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca4c652c34fb8140800000000000000
+      internalID: 4723137173391166148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_66
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 296
+        width: 89
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f778b4ec8cdb0160800000000000000
+      internalID: 6992925344113653751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_67
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 296
+        width: 90
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476f103493181b560800000000000000
+      internalID: 7327780151645828724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_68
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 296
+        width: 90
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d445cd43b7436b0800000000000000
+      internalID: -5317489793052685049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_69
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 296
+        width: 90
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f73fea846de7de40800000000000000
+      internalID: 5681270471034615801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 52
+        width: 96
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d877d7b8707550330800000000000000
+      internalID: 3676440360734521229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_71
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 52
+        width: 96
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34918a7d1cc47f90800000000000000
+      internalID: -6956711097399143362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_72
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 52
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d0314b849d0c8a0800000000000000
+      internalID: -6286786173527192299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_73
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 52
+        width: 96
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108653fa85ab2e790800000000000000
+      internalID: -7502229139186423807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_74
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 52
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4804d30bdc9998db0800000000000000
+      internalID: -4789127620027662204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_75
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 52
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415c2270768b72590800000000000000
+      internalID: -7698982285325712108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_76
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 52
+        width: 96
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b564d57f14b7d8580800000000000000
+      internalID: -8823260571695757733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_77
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 52
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1941bf1ae2a6380b0800000000000000
+      internalID: -5727617552566512495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_78
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 52
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfd758ac341f68f0800000000000000
+      internalID: -545194779133616181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_death_79
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 52
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb270e99934b06440800000000000000
+      internalID: 4927136151831081662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseCorpse_death_0: 7776565138864627262
+      BaseCorpse_death_1: 5038980743850024019
+      BaseCorpse_death_10: 7109776393648463926
+      BaseCorpse_death_11: -3090408021965819002
+      BaseCorpse_death_12: 7746049209517863122
+      BaseCorpse_death_13: 6618875289183018133
+      BaseCorpse_death_14: 6753132092123883376
+      BaseCorpse_death_15: -1093783975519082130
+      BaseCorpse_death_16: 5308349524826091389
+      BaseCorpse_death_17: -7464988218523997902
+      BaseCorpse_death_18: -1018083257690504673
+      BaseCorpse_death_19: -7300070213360716156
+      BaseCorpse_death_2: 8854146417607647567
+      BaseCorpse_death_20: -3256820909655948502
+      BaseCorpse_death_21: 8598374480399441667
+      BaseCorpse_death_22: -1910440762550220496
+      BaseCorpse_death_23: -4555555090577185849
+      BaseCorpse_death_24: 3715700931432145232
+      BaseCorpse_death_25: 6124748525724750203
+      BaseCorpse_death_26: -9110358326794947439
+      BaseCorpse_death_27: 6131505068903803205
+      BaseCorpse_death_28: -5774254263528401518
+      BaseCorpse_death_29: 5617795190399348
+      BaseCorpse_death_3: 8558866377056174575
+      BaseCorpse_death_30: 6507329860881941306
+      BaseCorpse_death_31: -2482750285696936017
+      BaseCorpse_death_32: 7655001763761473286
+      BaseCorpse_death_33: -7684795633398934313
+      BaseCorpse_death_34: 1842880596927587521
+      BaseCorpse_death_35: 3382818431176530929
+      BaseCorpse_death_36: -1030350661499318311
+      BaseCorpse_death_37: 4414119128613630601
+      BaseCorpse_death_38: 3406046082255123063
+      BaseCorpse_death_39: 652196271925765205
+      BaseCorpse_death_4: 6790500226942086889
+      BaseCorpse_death_40: -611635574922939219
+      BaseCorpse_death_41: -1953733150468112155
+      BaseCorpse_death_42: -625476166992233701
+      BaseCorpse_death_43: -215055287680508376
+      BaseCorpse_death_44: -3322617871086899974
+      BaseCorpse_death_45: -4710602811888705978
+      BaseCorpse_death_46: 8341520580653999780
+      BaseCorpse_death_47: 7323337504062021426
+      BaseCorpse_death_48: -4949096578814018277
+      BaseCorpse_death_49: 2805061869357072259
+      BaseCorpse_death_5: 2414499490538932801
+      BaseCorpse_death_50: -1512947936905540287
+      BaseCorpse_death_51: -7081604987312199559
+      BaseCorpse_death_52: 1501809915122280518
+      BaseCorpse_death_53: -3104818557250054443
+      BaseCorpse_death_54: -2725612757963130205
+      BaseCorpse_death_55: 261324988138470671
+      BaseCorpse_death_56: -8435218964033269698
+      BaseCorpse_death_57: -4974123212372887011
+      BaseCorpse_death_58: 3260721804007240191
+      BaseCorpse_death_59: 3800367753529409333
+      BaseCorpse_death_6: -1184233543951759555
+      BaseCorpse_death_60: -4029554001344528891
+      BaseCorpse_death_61: -5543310410028769231
+      BaseCorpse_death_62: -3214998110902061896
+      BaseCorpse_death_63: -3671243067624648306
+      BaseCorpse_death_64: -3562151227094476734
+      BaseCorpse_death_65: 4723137173391166148
+      BaseCorpse_death_66: 6992925344113653751
+      BaseCorpse_death_67: 7327780151645828724
+      BaseCorpse_death_68: -5317489793052685049
+      BaseCorpse_death_69: 5681270471034615801
+      BaseCorpse_death_7: -7723532571676547096
+      BaseCorpse_death_70: 3676440360734521229
+      BaseCorpse_death_71: -6956711097399143362
+      BaseCorpse_death_72: -6286786173527192299
+      BaseCorpse_death_73: -7502229139186423807
+      BaseCorpse_death_74: -4789127620027662204
+      BaseCorpse_death_75: -7698982285325712108
+      BaseCorpse_death_76: -8823260571695757733
+      BaseCorpse_death_77: -5727617552566512495
+      BaseCorpse_death_78: -545194779133616181
+      BaseCorpse_death_79: 4927136151831081662
+      BaseCorpse_death_8: 3487989466696975711
+      BaseCorpse_death_9: 6438535933331331006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

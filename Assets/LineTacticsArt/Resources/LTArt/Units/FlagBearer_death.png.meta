@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 3c20921d1a763c745a3780e37966a936
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3995524386788406693
+    second: FlagBearer_death_0
+  - first:
+      213: 5970494698960223588
+    second: FlagBearer_death_1
+  - first:
+      213: -3778369977752883769
+    second: FlagBearer_death_2
+  - first:
+      213: 7713091480014699591
+    second: FlagBearer_death_3
+  - first:
+      213: 3025508650050446646
+    second: FlagBearer_death_4
+  - first:
+      213: 3607766567960973302
+    second: FlagBearer_death_5
+  - first:
+      213: 6105429235260054645
+    second: FlagBearer_death_6
+  - first:
+      213: 941281044181479969
+    second: FlagBearer_death_7
+  - first:
+      213: -7757442265145743509
+    second: FlagBearer_death_8
+  - first:
+      213: -2225357009106986316
+    second: FlagBearer_death_9
+  - first:
+      213: 8117837814597269912
+    second: FlagBearer_death_10
+  - first:
+      213: -1690747926718292617
+    second: FlagBearer_death_11
+  - first:
+      213: 5480741752596095566
+    second: FlagBearer_death_12
+  - first:
+      213: 10066017562566417
+    second: FlagBearer_death_13
+  - first:
+      213: -8062209279554376463
+    second: FlagBearer_death_14
+  - first:
+      213: 865418063399744422
+    second: FlagBearer_death_15
+  - first:
+      213: -8342784740891110824
+    second: FlagBearer_death_16
+  - first:
+      213: -4375069759042881334
+    second: FlagBearer_death_17
+  - first:
+      213: 5238352165127151082
+    second: FlagBearer_death_18
+  - first:
+      213: 8061743586058488482
+    second: FlagBearer_death_19
+  - first:
+      213: -2570332060610232077
+    second: FlagBearer_death_20
+  - first:
+      213: 4166718146706793681
+    second: FlagBearer_death_21
+  - first:
+      213: -5325128765199131405
+    second: FlagBearer_death_22
+  - first:
+      213: -5734655573123354468
+    second: FlagBearer_death_23
+  - first:
+      213: 8657540558702055427
+    second: FlagBearer_death_24
+  - first:
+      213: 3958318600470118823
+    second: FlagBearer_death_25
+  - first:
+      213: -4436499798414430885
+    second: FlagBearer_death_26
+  - first:
+      213: 2127910755518810930
+    second: FlagBearer_death_27
+  - first:
+      213: 5647366888260117790
+    second: FlagBearer_death_28
+  - first:
+      213: 6967335264552236232
+    second: FlagBearer_death_29
+  - first:
+      213: -1525593523438451274
+    second: FlagBearer_death_30
+  - first:
+      213: 727667284537182995
+    second: FlagBearer_death_31
+  - first:
+      213: 5142850424949440280
+    second: FlagBearer_death_32
+  - first:
+      213: -7077418710538886824
+    second: FlagBearer_death_33
+  - first:
+      213: -6171604780654957656
+    second: FlagBearer_death_34
+  - first:
+      213: -7243786173665179428
+    second: FlagBearer_death_35
+  - first:
+      213: -4282755639310227167
+    second: FlagBearer_death_36
+  - first:
+      213: 9123564337399613742
+    second: FlagBearer_death_37
+  - first:
+      213: -5645646258429599884
+    second: FlagBearer_death_38
+  - first:
+      213: -6301638046095627904
+    second: FlagBearer_death_39
+  - first:
+      213: 4884085841701617924
+    second: FlagBearer_death_40
+  - first:
+      213: 951384240773119236
+    second: FlagBearer_death_41
+  - first:
+      213: -7413754878175191946
+    second: FlagBearer_death_42
+  - first:
+      213: 3631352085399787054
+    second: FlagBearer_death_43
+  - first:
+      213: 9169371046458079969
+    second: FlagBearer_death_44
+  - first:
+      213: 3296806217329940421
+    second: FlagBearer_death_45
+  - first:
+      213: -6898120550017999897
+    second: FlagBearer_death_46
+  - first:
+      213: -5404386649563865395
+    second: FlagBearer_death_47
+  - first:
+      213: 8563714913191126176
+    second: FlagBearer_death_48
+  - first:
+      213: -4901026957846822042
+    second: FlagBearer_death_49
+  - first:
+      213: 4659001739178948057
+    second: FlagBearer_death_50
+  - first:
+      213: 5326866667633148371
+    second: FlagBearer_death_51
+  - first:
+      213: -5889681421762183758
+    second: FlagBearer_death_52
+  - first:
+      213: 5023797964537993263
+    second: FlagBearer_death_53
+  - first:
+      213: 238564517865295173
+    second: FlagBearer_death_54
+  - first:
+      213: -2654840315972697424
+    second: FlagBearer_death_55
+  - first:
+      213: 6817809734980254491
+    second: FlagBearer_death_56
+  - first:
+      213: 1107988102130242638
+    second: FlagBearer_death_57
+  - first:
+      213: -527732588249894938
+    second: FlagBearer_death_58
+  - first:
+      213: 1226555712630140933
+    second: FlagBearer_death_59
+  - first:
+      213: 7604617972161355763
+    second: FlagBearer_death_60
+  - first:
+      213: 4423941194523171008
+    second: FlagBearer_death_61
+  - first:
+      213: 1553968051187648094
+    second: FlagBearer_death_62
+  - first:
+      213: 8460954765164792565
+    second: FlagBearer_death_63
+  - first:
+      213: -2638939225038583754
+    second: FlagBearer_death_64
+  - first:
+      213: 1863828548468089276
+    second: FlagBearer_death_65
+  - first:
+      213: -6377608287020815420
+    second: FlagBearer_death_66
+  - first:
+      213: -5515261168643977127
+    second: FlagBearer_death_67
+  - first:
+      213: 1091975852615787540
+    second: FlagBearer_death_68
+  - first:
+      213: -6020822509146447390
+    second: FlagBearer_death_69
+  - first:
+      213: -5072247101058026336
+    second: FlagBearer_death_70
+  - first:
+      213: 8453032761694172732
+    second: FlagBearer_death_71
+  - first:
+      213: 6290897898134242393
+    second: FlagBearer_death_72
+  - first:
+      213: -4568800344603531793
+    second: FlagBearer_death_73
+  - first:
+      213: 2605491387219071368
+    second: FlagBearer_death_74
+  - first:
+      213: -783286021592817896
+    second: FlagBearer_death_75
+  - first:
+      213: 7430792605440596693
+    second: FlagBearer_death_76
+  - first:
+      213: 3901529080065155059
+    second: FlagBearer_death_77
+  - first:
+      213: -8092408225428945700
+    second: FlagBearer_death_78
+  - first:
+      213: -2437098885327283548
+    second: FlagBearer_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagBearer_death_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1741
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5fee5b244f27730800000000000000
+      internalID: 3995524386788406693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1741
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d70e0bb457bd250800000000000000
+      internalID: 5970494698960223588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1741
+        width: 95
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cde90e1688809bc0800000000000000
+      internalID: -3778369977752883769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_3
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1736
+        width: 126
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c3e5ad5d76a0b60800000000000000
+      internalID: 7713091480014699591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_4
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1732
+        width: 141
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635e02f5614ccf920800000000000000
+      internalID: 3025508650050446646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_5
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1730
+        width: 143
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff08db249c511230800000000000000
+      internalID: 3607766567960973302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_6
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1730
+        width: 143
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cd5f0aa87dab450800000000000000
+      internalID: 6105429235260054645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_7
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 1729
+        width: 143
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122fe306f1a101d00800000000000000
+      internalID: 941281044181479969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_8
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1729
+        width: 143
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67e26c4c57085490800000000000000
+      internalID: -7757442265145743509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_9
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 1729
+        width: 143
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba90c53791fd11e0800000000000000
+      internalID: -2225357009106986316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1500
+        width: 53
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899bd437b7a58a070800000000000000
+      internalID: 8117837814597269912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1500
+        width: 50
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d5a37f7b14988e0800000000000000
+      internalID: -1690747926718292617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_12
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1500
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e426425f5918f0c40800000000000000
+      internalID: 5480741752596095566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_13
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1498
+        width: 121
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f9e195df2c32000800000000000000
+      internalID: 10066017562566417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_14
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1493
+        width: 135
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcad4b20674d1090800000000000000
+      internalID: -8062209279554376463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_15
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1486
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3f52bb425920c00800000000000000
+      internalID: 865418063399744422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_16
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1489
+        width: 136
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852d2a9ea79783c80800000000000000
+      internalID: -8342784740891110824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_17
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 1482
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8f1b8fb31a843c0800000000000000
+      internalID: -4375069759042881334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_18
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 1482
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed5dca4a8d52b840800000000000000
+      internalID: 5238352165127151082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_19
+      rect:
+        serializedVersion: 2
+        x: 2185
+        y: 1482
+        width: 135
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aacc4d141111ef60800000000000000
+      internalID: 8061743586058488482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_20
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1260
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0878ceb98545cd0800000000000000
+      internalID: -2570332060610232077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_21
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1260
+        width: 50
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4e1a5041823d930800000000000000
+      internalID: 4166718146706793681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_22
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1260
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc571f0a975916b0800000000000000
+      internalID: -5325128765199131405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_23
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1260
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90b4c6c3296a60b0800000000000000
+      internalID: -5734655573123354468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_24
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1230
+        width: 104
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30019fdb443c52870800000000000000
+      internalID: 8657540558702055427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_25
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1216
+        width: 106
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1c7d88bc5cee630800000000000000
+      internalID: 3958318600470118823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_26
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1220
+        width: 104
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d6a6d50f26e62c0800000000000000
+      internalID: -4436499798414430885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_27
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 1212
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b8e68de8bd78d10800000000000000
+      internalID: 2127910755518810930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_28
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 1212
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e152c0b834a7f5e40800000000000000
+      internalID: 5647366888260117790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_29
+      rect:
+        serializedVersion: 2
+        x: 2217
+        y: 1212
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c430b23282f0b060800000000000000
+      internalID: 6967335264552236232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_30
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1020
+        width: 57
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b580dbf5c004dae0800000000000000
+      internalID: -1525593523438451274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_31
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1020
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b03893a81391a00800000000000000
+      internalID: 727667284537182995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_32
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1020
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff318a6331f5740800000000000000
+      internalID: 5142850424949440280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_33
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1018
+        width: 89
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85160a73e25f7cd90800000000000000
+      internalID: -7077418710538886824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_34
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 995
+        width: 103
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab65fa862e0a5aa0800000000000000
+      internalID: -6171604780654957656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_35
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 982
+        width: 105
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd80dc1bad6e87b90800000000000000
+      internalID: -7243786173665179428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_36
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 986
+        width: 104
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129ec13ef689094c0800000000000000
+      internalID: -4282755639310227167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_37
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 979
+        width: 106
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2940281d696d9e70800000000000000
+      internalID: 9123564337399613742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_38
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 979
+        width: 106
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f5acec3a2a6a1b0800000000000000
+      internalID: -5645646258429599884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_39
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 979
+        width: 106
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0892267a5951c88a0800000000000000
+      internalID: -6301638046095627904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_40
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 781
+        width: 60
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401c32f2232c7c340800000000000000
+      internalID: 4884085841701617924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_41
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 781
+        width: 68
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dbf242deef33d00800000000000000
+      internalID: 951384240773119236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_42
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 781
+        width: 95
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c5c82d73d0d1990800000000000000
+      internalID: -7413754878175191946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_43
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 776
+        width: 126
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26d0a06b77256230800000000000000
+      internalID: 3631352085399787054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_44
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 772
+        width: 142
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eab2e5a266204f70800000000000000
+      internalID: 9169371046458079969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_45
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 770
+        width: 143
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7104599cb90cd20800000000000000
+      internalID: 3296806217329940421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_46
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 772
+        width: 143
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebda5658e3f440a0800000000000000
+      internalID: -6898120550017999897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_47
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 766
+        width: 143
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dced1e3d9f2cff4b0800000000000000
+      internalID: -5404386649563865395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_48
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 766
+        width: 143
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4e87e475d68d670800000000000000
+      internalID: 8563714913191126176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_49
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 766
+        width: 143
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6634de6d2fd0cfbb0800000000000000
+      internalID: -4901026957846822042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_50
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 540
+        width: 53
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d530b7b56918a040800000000000000
+      internalID: 4659001739178948057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_51
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 540
+        width: 51
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d18422e205dce940800000000000000
+      internalID: 5326866667633148371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_52
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 540
+        width: 75
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdb5a7a3f5a34ea0800000000000000
+      internalID: -5889681421762183758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_53
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 538
+        width: 121
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f281e9ba1ad18b540800000000000000
+      internalID: 5023797964537993263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_54
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 535
+        width: 136
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d8f5f3a2d8f4300800000000000000
+      internalID: 238564517865295173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_55
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 535
+        width: 136
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2cf0f6ccc182bd0800000000000000
+      internalID: -2654840315972697424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_56
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 535
+        width: 135
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bb2b7e4d9bd9e50800000000000000
+      internalID: 6817809734980254491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_57
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 531
+        width: 135
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4415dafe4d506f00800000000000000
+      internalID: 1107988102130242638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_58
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 531
+        width: 135
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efa7fcc10e1da8f0800000000000000
+      internalID: -527732588249894938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_59
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 531
+        width: 135
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500bb8c0ce9950110800000000000000
+      internalID: 1226555712630140933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_60
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 300
+        width: 49
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff9a3331c7098960800000000000000
+      internalID: 7604617972161355763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_61
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 300
+        width: 49
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c855cec31ff46d30800000000000000
+      internalID: 4423941194523171008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_62
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 300
+        width: 57
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56885395bdc09510800000000000000
+      internalID: 1553968051187648094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_63
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 300
+        width: 85
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5facb46e7895b6570800000000000000
+      internalID: 8460954765164792565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_64
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 300
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6380bbba1ca906bd0800000000000000
+      internalID: -2638939225038583754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_65
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 300
+        width: 106
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb12ca99036add910800000000000000
+      internalID: 1863828548468089276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_66
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 300
+        width: 104
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb698f8d0f2e77a0800000000000000
+      internalID: -6377608287020815420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_67
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 299
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950587f203bd573b0800000000000000
+      internalID: -5515261168643977127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_68
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 299
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414e77e904a772f00800000000000000
+      internalID: 1091975852615787540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_69
+      rect:
+        serializedVersion: 2
+        x: 2237
+        y: 299
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e166aed3ddb17ca0800000000000000
+      internalID: -6020822509146447390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_70
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 60
+        width: 57
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a47e60b222cb99b0800000000000000
+      internalID: -5072247101058026336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_71
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 60
+        width: 68
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36358bb2843f4570800000000000000
+      internalID: 8453032761694172732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_72
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 60
+        width: 82
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9540b88ce42cd4750800000000000000
+      internalID: 6290897898134242393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_73
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 58
+        width: 89
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5693a0b4c5890c0800000000000000
+      internalID: -4568800344603531793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 55
+        width: 103
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8815888bc90982420800000000000000
+      internalID: 2605491387219071368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_75
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 55
+        width: 105
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f5e6d63853125f0800000000000000
+      internalID: -783286021592817896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_76
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 55
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dad2ee218a7f1760800000000000000
+      internalID: 7430792605440596693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_77
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 55
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffd322f604052630800000000000000
+      internalID: 3901529080065155059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_78
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 55
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4cbd9289df1bf80800000000000000
+      internalID: -8092408225428945700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_death_79
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 55
+        width: 106
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa1191e97fad2ed0800000000000000
+      internalID: -2437098885327283548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagBearer_death_0: 3995524386788406693
+      FlagBearer_death_1: 5970494698960223588
+      FlagBearer_death_10: 8117837814597269912
+      FlagBearer_death_11: -1690747926718292617
+      FlagBearer_death_12: 5480741752596095566
+      FlagBearer_death_13: 10066017562566417
+      FlagBearer_death_14: -8062209279554376463
+      FlagBearer_death_15: 865418063399744422
+      FlagBearer_death_16: -8342784740891110824
+      FlagBearer_death_17: -4375069759042881334
+      FlagBearer_death_18: 5238352165127151082
+      FlagBearer_death_19: 8061743586058488482
+      FlagBearer_death_2: -3778369977752883769
+      FlagBearer_death_20: -2570332060610232077
+      FlagBearer_death_21: 4166718146706793681
+      FlagBearer_death_22: -5325128765199131405
+      FlagBearer_death_23: -5734655573123354468
+      FlagBearer_death_24: 8657540558702055427
+      FlagBearer_death_25: 3958318600470118823
+      FlagBearer_death_26: -4436499798414430885
+      FlagBearer_death_27: 2127910755518810930
+      FlagBearer_death_28: 5647366888260117790
+      FlagBearer_death_29: 6967335264552236232
+      FlagBearer_death_3: 7713091480014699591
+      FlagBearer_death_30: -1525593523438451274
+      FlagBearer_death_31: 727667284537182995
+      FlagBearer_death_32: 5142850424949440280
+      FlagBearer_death_33: -7077418710538886824
+      FlagBearer_death_34: -6171604780654957656
+      FlagBearer_death_35: -7243786173665179428
+      FlagBearer_death_36: -4282755639310227167
+      FlagBearer_death_37: 9123564337399613742
+      FlagBearer_death_38: -5645646258429599884
+      FlagBearer_death_39: -6301638046095627904
+      FlagBearer_death_4: 3025508650050446646
+      FlagBearer_death_40: 4884085841701617924
+      FlagBearer_death_41: 951384240773119236
+      FlagBearer_death_42: -7413754878175191946
+      FlagBearer_death_43: 3631352085399787054
+      FlagBearer_death_44: 9169371046458079969
+      FlagBearer_death_45: 3296806217329940421
+      FlagBearer_death_46: -6898120550017999897
+      FlagBearer_death_47: -5404386649563865395
+      FlagBearer_death_48: 8563714913191126176
+      FlagBearer_death_49: -4901026957846822042
+      FlagBearer_death_5: 3607766567960973302
+      FlagBearer_death_50: 4659001739178948057
+      FlagBearer_death_51: 5326866667633148371
+      FlagBearer_death_52: -5889681421762183758
+      FlagBearer_death_53: 5023797964537993263
+      FlagBearer_death_54: 238564517865295173
+      FlagBearer_death_55: -2654840315972697424
+      FlagBearer_death_56: 6817809734980254491
+      FlagBearer_death_57: 1107988102130242638
+      FlagBearer_death_58: -527732588249894938
+      FlagBearer_death_59: 1226555712630140933
+      FlagBearer_death_6: 6105429235260054645
+      FlagBearer_death_60: 7604617972161355763
+      FlagBearer_death_61: 4423941194523171008
+      FlagBearer_death_62: 1553968051187648094
+      FlagBearer_death_63: 8460954765164792565
+      FlagBearer_death_64: -2638939225038583754
+      FlagBearer_death_65: 1863828548468089276
+      FlagBearer_death_66: -6377608287020815420
+      FlagBearer_death_67: -5515261168643977127
+      FlagBearer_death_68: 1091975852615787540
+      FlagBearer_death_69: -6020822509146447390
+      FlagBearer_death_7: 941281044181479969
+      FlagBearer_death_70: -5072247101058026336
+      FlagBearer_death_71: 8453032761694172732
+      FlagBearer_death_72: 6290897898134242393
+      FlagBearer_death_73: -4568800344603531793
+      FlagBearer_death_74: 2605491387219071368
+      FlagBearer_death_75: -783286021592817896
+      FlagBearer_death_76: 7430792605440596693
+      FlagBearer_death_77: 3901529080065155059
+      FlagBearer_death_78: -8092408225428945700
+      FlagBearer_death_79: -2437098885327283548
+      FlagBearer_death_8: -7757442265145743509
+      FlagBearer_death_9: -2225357009106986316
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: b096c012ff6337d40a475cfa78e51c65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3168017899729204150
+    second: Bomber_death_0
+  - first:
+      213: -264320568042254894
+    second: Bomber_death_1
+  - first:
+      213: 6321637817601023401
+    second: Bomber_death_2
+  - first:
+      213: 8300528848432845347
+    second: Bomber_death_3
+  - first:
+      213: -4283584786451414524
+    second: Bomber_death_4
+  - first:
+      213: -2401601861808488160
+    second: Bomber_death_5
+  - first:
+      213: 8151913390451002246
+    second: Bomber_death_6
+  - first:
+      213: -3236026857814540395
+    second: Bomber_death_7
+  - first:
+      213: 4047573831395024113
+    second: Bomber_death_8
+  - first:
+      213: -1032509660754615844
+    second: Bomber_death_9
+  - first:
+      213: -5703266668218012962
+    second: Bomber_death_10
+  - first:
+      213: -7480587346358960679
+    second: Bomber_death_11
+  - first:
+      213: -242192849279257760
+    second: Bomber_death_12
+  - first:
+      213: 8439701721595255337
+    second: Bomber_death_13
+  - first:
+      213: -1036147825970440045
+    second: Bomber_death_14
+  - first:
+      213: -5445003469126374775
+    second: Bomber_death_15
+  - first:
+      213: -6563649495056458630
+    second: Bomber_death_16
+  - first:
+      213: -3986361815853923814
+    second: Bomber_death_17
+  - first:
+      213: 6594250491606989667
+    second: Bomber_death_18
+  - first:
+      213: 6506304341799510099
+    second: Bomber_death_19
+  - first:
+      213: -218145217456964240
+    second: Bomber_death_20
+  - first:
+      213: 144313084067445695
+    second: Bomber_death_21
+  - first:
+      213: -2648261262068340474
+    second: Bomber_death_22
+  - first:
+      213: 1702169145367781541
+    second: Bomber_death_23
+  - first:
+      213: 2986567297652102955
+    second: Bomber_death_24
+  - first:
+      213: -3168366045601011613
+    second: Bomber_death_25
+  - first:
+      213: 8695897778383479422
+    second: Bomber_death_26
+  - first:
+      213: 4580974026448083703
+    second: Bomber_death_27
+  - first:
+      213: 4716254913774289552
+    second: Bomber_death_28
+  - first:
+      213: 2713600272639652557
+    second: Bomber_death_29
+  - first:
+      213: 9031759448852922733
+    second: Bomber_death_30
+  - first:
+      213: -4072463682059190009
+    second: Bomber_death_31
+  - first:
+      213: -4823860752333789559
+    second: Bomber_death_32
+  - first:
+      213: 8550072887954841300
+    second: Bomber_death_33
+  - first:
+      213: -2543995781539531609
+    second: Bomber_death_34
+  - first:
+      213: 7756841258513365189
+    second: Bomber_death_35
+  - first:
+      213: -5702911137710946229
+    second: Bomber_death_36
+  - first:
+      213: -1771023613193766235
+    second: Bomber_death_37
+  - first:
+      213: -6914004656674761678
+    second: Bomber_death_38
+  - first:
+      213: -9059974465287815373
+    second: Bomber_death_39
+  - first:
+      213: 3332111341210829920
+    second: Bomber_death_40
+  - first:
+      213: 1971516439734548055
+    second: Bomber_death_41
+  - first:
+      213: 2265270078508928441
+    second: Bomber_death_42
+  - first:
+      213: -2499990304191788234
+    second: Bomber_death_43
+  - first:
+      213: -3237937334425923894
+    second: Bomber_death_44
+  - first:
+      213: 1941925842557339098
+    second: Bomber_death_45
+  - first:
+      213: 5456990710110511064
+    second: Bomber_death_46
+  - first:
+      213: -8334567880694985126
+    second: Bomber_death_47
+  - first:
+      213: -7403971109176432825
+    second: Bomber_death_48
+  - first:
+      213: 5988009803505727963
+    second: Bomber_death_49
+  - first:
+      213: -7210478126723614005
+    second: Bomber_death_50
+  - first:
+      213: -3639394214605914218
+    second: Bomber_death_51
+  - first:
+      213: -3338517994262626012
+    second: Bomber_death_52
+  - first:
+      213: 1946229910402432730
+    second: Bomber_death_53
+  - first:
+      213: -8812365284060611708
+    second: Bomber_death_54
+  - first:
+      213: 2936656576353978715
+    second: Bomber_death_55
+  - first:
+      213: -7355900139504258514
+    second: Bomber_death_56
+  - first:
+      213: -1330641549684294056
+    second: Bomber_death_57
+  - first:
+      213: 7502778253833361131
+    second: Bomber_death_58
+  - first:
+      213: -4858579290815831179
+    second: Bomber_death_59
+  - first:
+      213: 1789358043719373932
+    second: Bomber_death_60
+  - first:
+      213: 719758981316184063
+    second: Bomber_death_61
+  - first:
+      213: -104287312373510241
+    second: Bomber_death_62
+  - first:
+      213: 9206221771680775994
+    second: Bomber_death_63
+  - first:
+      213: 8637547892770151165
+    second: Bomber_death_64
+  - first:
+      213: 6567183672030684518
+    second: Bomber_death_65
+  - first:
+      213: -9059614303090990691
+    second: Bomber_death_66
+  - first:
+      213: 3195811836910141717
+    second: Bomber_death_67
+  - first:
+      213: 5175871378154662763
+    second: Bomber_death_68
+  - first:
+      213: -9070925257091742144
+    second: Bomber_death_69
+  - first:
+      213: 4517205966050906134
+    second: Bomber_death_70
+  - first:
+      213: -4042748671291476386
+    second: Bomber_death_71
+  - first:
+      213: -8797514855159397448
+    second: Bomber_death_72
+  - first:
+      213: 6745379963621449609
+    second: Bomber_death_73
+  - first:
+      213: -3372071709255146929
+    second: Bomber_death_74
+  - first:
+      213: 3030108555446351360
+    second: Bomber_death_75
+  - first:
+      213: 4021137789981304911
+    second: Bomber_death_76
+  - first:
+      213: 6141109548994811426
+    second: Bomber_death_77
+  - first:
+      213: 4794311728807788561
+    second: Bomber_death_78
+  - first:
+      213: 2670626420273363654
+    second: Bomber_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomber_death_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1750
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ccf8c4180f804d0800000000000000
+      internalID: -3168017899729204150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1750
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd030308d1f45cf0800000000000000
+      internalID: -264320568042254894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_2
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1750
+        width: 85
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9add8c40a18fab750800000000000000
+      internalID: 6321637817601023401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_3
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1745
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322d8b27207613370800000000000000
+      internalID: 8300528848432845347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_4
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1741
+        width: 95
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402cb460556ad84c0800000000000000
+      internalID: -4283584786451414524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_5
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1739
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0210df6b4dbcbaed0800000000000000
+      internalID: -2401601861808488160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_6
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 1740
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b0595b90a612170800000000000000
+      internalID: 8151913390451002246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_7
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1739
+        width: 96
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f3750d7b25713d0800000000000000
+      internalID: -3236026857814540395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_8
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 1739
+        width: 95
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc977664fedb2830800000000000000
+      internalID: 4047573831395024113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_9
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 1739
+        width: 94
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1ef8b1fe9cba1f0800000000000000
+      internalID: -1032509660754615844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1509
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda2a85be2de9d0b0800000000000000
+      internalID: -5703266668218012962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1509
+        width: 67
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddfdfc317d9f2890800000000000000
+      internalID: -7480587346358960679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_12
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1509
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063f19303ee83acf0800000000000000
+      internalID: -242192849279257760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_13
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1507
+        width: 75
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a10f51008df1570800000000000000
+      internalID: 8439701721595255337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_14
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1503
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3981d32ca0dde91f0800000000000000
+      internalID: -1036147825970440045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_15
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1501
+        width: 97
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ae3f591367f64b0800000000000000
+      internalID: -5445003469126374775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_16
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1501
+        width: 96
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cdcf85f8b39e4a0800000000000000
+      internalID: -6563649495056458630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_17
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 1500
+        width: 97
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1288d39c099da8c0800000000000000
+      internalID: -3986361815853923814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_18
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 1500
+        width: 99
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bfd2062eb738b50800000000000000
+      internalID: 6594250491606989667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_19
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 1500
+        width: 99
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350aa85b3590b4a50800000000000000
+      internalID: 6506304341799510099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_20
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1269
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07df60c941ef8fcf0800000000000000
+      internalID: -218145217456964240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_21
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1269
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbf7404cf3b00200800000000000000
+      internalID: 144313084067445695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_22
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1269
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6092df9c96c7f3bd0800000000000000
+      internalID: -2648261262068340474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_23
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1269
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0e649b1d15f9710800000000000000
+      internalID: 1702169145367781541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_24
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 1269
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b271a5a322b627920800000000000000
+      internalID: 2986567297652102955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_25
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 1265
+        width: 88
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368ea854ed3b704d0800000000000000
+      internalID: -3168366045601011613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_26
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1265
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72e7a3e4f80ea870800000000000000
+      internalID: 8695897778383479422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_27
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1257
+        width: 89
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa9ab32b93e29f30800000000000000
+      internalID: 4580974026448083703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_28
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1257
+        width: 89
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09205b53bd0837140800000000000000
+      internalID: 4716254913774289552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_29
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1258
+        width: 89
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2f6191215a8a520800000000000000
+      internalID: 2713600272639652557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_30
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1029
+        width: 64
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6108adcd51475d70800000000000000
+      internalID: 9031759448852922733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_31
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1029
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701ce26abd3bb77c0800000000000000
+      internalID: -4072463682059190009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_32
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1029
+        width: 75
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986223324343e0db0800000000000000
+      internalID: -4823860752333789559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_33
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1027
+        width: 75
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de1f3acdf5f7a670800000000000000
+      internalID: 8550072887954841300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_34
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1025
+        width: 92
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a47e3bb059e1bcd0800000000000000
+      internalID: -2543995781539531609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_35
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1018
+        width: 97
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c878c0f606d5ab60800000000000000
+      internalID: 7756841258513365189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_36
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1017
+        width: 96
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48ce1b19803bd0b0800000000000000
+      internalID: -5702911137710946229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_37
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 1011
+        width: 99
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aab1c6386f0c67e0800000000000000
+      internalID: -1771023613193766235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_38
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 1011
+        width: 99
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234118f85658c00a0800000000000000
+      internalID: -6914004656674761678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_39
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 1012
+        width: 99
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ff862c931844280800000000000000
+      internalID: -9059974465287815373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_40
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 790
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0640cec4c990e3e20800000000000000
+      internalID: 3332111341210829920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_41
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 790
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7567833a1cb3c5b10800000000000000
+      internalID: 1971516439734548055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_42
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 790
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd88dd622bdf6f10800000000000000
+      internalID: 2265270078508928441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_43
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 785
+        width: 92
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b4ab850104e4dd0800000000000000
+      internalID: -2499990304191788234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_44
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 780
+        width: 95
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace419056298013d0800000000000000
+      internalID: -3237937334425923894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_45
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 773
+        width: 95
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad508c9d34b13fa10800000000000000
+      internalID: 1941925842557339098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_46
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 774
+        width: 94
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df5eb273202bbb40800000000000000
+      internalID: 5456990710110511064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_47
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 771
+        width: 96
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e8bc2cbaaa55c80800000000000000
+      internalID: -8334567880694985126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_48
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 771
+        width: 96
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747a84e018fcf3990800000000000000
+      internalID: -7403971109176432825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_49
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 772
+        width: 96
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9f381c03fa91350800000000000000
+      internalID: 5988009803505727963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_50
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 549
+        width: 70
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca3ae3b85c3feb90800000000000000
+      internalID: -7210478126723614005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_51
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 549
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f7dc08e364e7dc0800000000000000
+      internalID: -3639394214605914218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_52
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 549
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4210abb82933ba1d0800000000000000
+      internalID: -3338517994262626012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_53
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 547
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adef6ccbac5620b10800000000000000
+      internalID: 1946229910402432730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_54
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 541
+        width: 91
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b359cc67034b580800000000000000
+      internalID: -8812365284060611708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_55
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 535
+        width: 97
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c4ecd89911c820800000000000000
+      internalID: 2936656576353978715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_56
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 539
+        width: 96
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e223a9ddbc79ae990800000000000000
+      internalID: -7355900139504258514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_57
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 537
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e31b38f8c988de0800000000000000
+      internalID: -1330641549684294056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_58
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 538
+        width: 98
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6534802193f1860800000000000000
+      internalID: 7502778253833361131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_59
+      rect:
+        serializedVersion: 2
+        x: 2242
+        y: 537
+        width: 99
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5736ad970ebd29cb0800000000000000
+      internalID: -4858579290815831179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_60
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 309
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6491eb09a315d810800000000000000
+      internalID: 1789358043719373932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_61
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 309
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff78f35eaf81df900800000000000000
+      internalID: 719758981316184063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_62
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 309
+        width: 61
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f856fed3f7d8ef0800000000000000
+      internalID: -104287312373510241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_63
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 309
+        width: 74
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fff78bce113cf70800000000000000
+      internalID: 9206221771680775994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_64
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 309
+        width: 86
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa1df67b0cbed770800000000000000
+      internalID: 8637547892770151165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_65
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 303
+        width: 88
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665622a51c2532b50800000000000000
+      internalID: 6567183672030684518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_66
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 309
+        width: 87
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91a63e8ac8c54280800000000000000
+      internalID: -9059614303090990691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_67
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 306
+        width: 89
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511840cfeedc95c20800000000000000
+      internalID: 3195811836910141717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_68
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 305
+        width: 89
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b2502789364d740800000000000000
+      internalID: 5175871378154662763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_69
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 303
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0468dead9899d1280800000000000000
+      internalID: -9070925257091742144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_70
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 69
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6105db794e650be30800000000000000
+      internalID: 4517205966050906134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_71
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 69
+        width: 70
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e563d7bb08545e7c0800000000000000
+      internalID: -4042748671291476386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_72
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 69
+        width: 75
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b38008b9d2f8e580800000000000000
+      internalID: -8797514855159397448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_73
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 67
+        width: 75
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f91be96576c9d50800000000000000
+      internalID: 6745379963621449609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_74
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 65
+        width: 92
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42e3bc75aef331d0800000000000000
+      internalID: -3372071709255146929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_75
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 64
+        width: 97
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006704e4dab1d0a20800000000000000
+      internalID: 3030108555446351360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_76
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 64
+        width: 97
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f482cbcd383fdc730800000000000000
+      internalID: 4021137789981304911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_77
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 64
+        width: 98
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226589a099a993550800000000000000
+      internalID: 6141109548994811426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_78
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 64
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110c312bd11d88240800000000000000
+      internalID: 4794311728807788561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_death_79
+      rect:
+        serializedVersion: 2
+        x: 2242
+        y: 64
+        width: 98
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6caba246498ff0520800000000000000
+      internalID: 2670626420273363654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomber_death_0: -3168017899729204150
+      Bomber_death_1: -264320568042254894
+      Bomber_death_10: -5703266668218012962
+      Bomber_death_11: -7480587346358960679
+      Bomber_death_12: -242192849279257760
+      Bomber_death_13: 8439701721595255337
+      Bomber_death_14: -1036147825970440045
+      Bomber_death_15: -5445003469126374775
+      Bomber_death_16: -6563649495056458630
+      Bomber_death_17: -3986361815853923814
+      Bomber_death_18: 6594250491606989667
+      Bomber_death_19: 6506304341799510099
+      Bomber_death_2: 6321637817601023401
+      Bomber_death_20: -218145217456964240
+      Bomber_death_21: 144313084067445695
+      Bomber_death_22: -2648261262068340474
+      Bomber_death_23: 1702169145367781541
+      Bomber_death_24: 2986567297652102955
+      Bomber_death_25: -3168366045601011613
+      Bomber_death_26: 8695897778383479422
+      Bomber_death_27: 4580974026448083703
+      Bomber_death_28: 4716254913774289552
+      Bomber_death_29: 2713600272639652557
+      Bomber_death_3: 8300528848432845347
+      Bomber_death_30: 9031759448852922733
+      Bomber_death_31: -4072463682059190009
+      Bomber_death_32: -4823860752333789559
+      Bomber_death_33: 8550072887954841300
+      Bomber_death_34: -2543995781539531609
+      Bomber_death_35: 7756841258513365189
+      Bomber_death_36: -5702911137710946229
+      Bomber_death_37: -1771023613193766235
+      Bomber_death_38: -6914004656674761678
+      Bomber_death_39: -9059974465287815373
+      Bomber_death_4: -4283584786451414524
+      Bomber_death_40: 3332111341210829920
+      Bomber_death_41: 1971516439734548055
+      Bomber_death_42: 2265270078508928441
+      Bomber_death_43: -2499990304191788234
+      Bomber_death_44: -3237937334425923894
+      Bomber_death_45: 1941925842557339098
+      Bomber_death_46: 5456990710110511064
+      Bomber_death_47: -8334567880694985126
+      Bomber_death_48: -7403971109176432825
+      Bomber_death_49: 5988009803505727963
+      Bomber_death_5: -2401601861808488160
+      Bomber_death_50: -7210478126723614005
+      Bomber_death_51: -3639394214605914218
+      Bomber_death_52: -3338517994262626012
+      Bomber_death_53: 1946229910402432730
+      Bomber_death_54: -8812365284060611708
+      Bomber_death_55: 2936656576353978715
+      Bomber_death_56: -7355900139504258514
+      Bomber_death_57: -1330641549684294056
+      Bomber_death_58: 7502778253833361131
+      Bomber_death_59: -4858579290815831179
+      Bomber_death_6: 8151913390451002246
+      Bomber_death_60: 1789358043719373932
+      Bomber_death_61: 719758981316184063
+      Bomber_death_62: -104287312373510241
+      Bomber_death_63: 9206221771680775994
+      Bomber_death_64: 8637547892770151165
+      Bomber_death_65: 6567183672030684518
+      Bomber_death_66: -9059614303090990691
+      Bomber_death_67: 3195811836910141717
+      Bomber_death_68: 5175871378154662763
+      Bomber_death_69: -9070925257091742144
+      Bomber_death_7: -3236026857814540395
+      Bomber_death_70: 4517205966050906134
+      Bomber_death_71: -4042748671291476386
+      Bomber_death_72: -8797514855159397448
+      Bomber_death_73: 6745379963621449609
+      Bomber_death_74: -3372071709255146929
+      Bomber_death_75: 3030108555446351360
+      Bomber_death_76: 4021137789981304911
+      Bomber_death_77: 6141109548994811426
+      Bomber_death_78: 4794311728807788561
+      Bomber_death_79: 2670626420273363654
+      Bomber_death_8: 4047573831395024113
+      Bomber_death_9: -1032509660754615844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

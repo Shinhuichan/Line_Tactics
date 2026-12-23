@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: e8674175d1cd42f48a46899d0b9e37fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2719930535298708452
+    second: Harpooner_idle_0
+  - first:
+      213: -8966435305522897745
+    second: Harpooner_idle_1
+  - first:
+      213: 718836759463739272
+    second: Harpooner_idle_2
+  - first:
+      213: 6325877952022120417
+    second: Harpooner_idle_3
+  - first:
+      213: 6999973601894303952
+    second: Harpooner_idle_4
+  - first:
+      213: -1556686067403116451
+    second: Harpooner_idle_5
+  - first:
+      213: 9170609514808863273
+    second: Harpooner_idle_6
+  - first:
+      213: 8378446100406244658
+    second: Harpooner_idle_7
+  - first:
+      213: -67650249438762746
+    second: Harpooner_idle_8
+  - first:
+      213: 4688345237047950721
+    second: Harpooner_idle_9
+  - first:
+      213: -8513052582805124194
+    second: Harpooner_idle_10
+  - first:
+      213: -2461798590792302236
+    second: Harpooner_idle_11
+  - first:
+      213: -7725190184007265838
+    second: Harpooner_idle_12
+  - first:
+      213: 3833171036917271998
+    second: Harpooner_idle_13
+  - first:
+      213: -4493534830098603070
+    second: Harpooner_idle_14
+  - first:
+      213: -6379783450267913131
+    second: Harpooner_idle_15
+  - first:
+      213: -7759449004311500039
+    second: Harpooner_idle_16
+  - first:
+      213: -7967546801376155121
+    second: Harpooner_idle_17
+  - first:
+      213: -7447521641694988494
+    second: Harpooner_idle_18
+  - first:
+      213: -6402167106206833276
+    second: Harpooner_idle_19
+  - first:
+      213: 1004903205915417589
+    second: Harpooner_idle_20
+  - first:
+      213: -6040568522208393717
+    second: Harpooner_idle_21
+  - first:
+      213: -319853195167999294
+    second: Harpooner_idle_22
+  - first:
+      213: 5282641271247788473
+    second: Harpooner_idle_23
+  - first:
+      213: -2165924099513848758
+    second: Harpooner_idle_24
+  - first:
+      213: 7191039650325023011
+    second: Harpooner_idle_25
+  - first:
+      213: -1922938032217305588
+    second: Harpooner_idle_26
+  - first:
+      213: 8212874156447277723
+    second: Harpooner_idle_27
+  - first:
+      213: 386776904476838274
+    second: Harpooner_idle_28
+  - first:
+      213: -6060029016164390308
+    second: Harpooner_idle_29
+  - first:
+      213: -3390810921621100118
+    second: Harpooner_idle_30
+  - first:
+      213: -5734133250518012336
+    second: Harpooner_idle_31
+  - first:
+      213: -5503889103567847983
+    second: Harpooner_idle_32
+  - first:
+      213: -1937156478164920576
+    second: Harpooner_idle_33
+  - first:
+      213: 3966419541320469807
+    second: Harpooner_idle_34
+  - first:
+      213: 8693676734611748562
+    second: Harpooner_idle_35
+  - first:
+      213: 5544105394537536355
+    second: Harpooner_idle_36
+  - first:
+      213: 432499263162851932
+    second: Harpooner_idle_37
+  - first:
+      213: 4903751237650162721
+    second: Harpooner_idle_38
+  - first:
+      213: 6907149045545484912
+    second: Harpooner_idle_39
+  - first:
+      213: -1317642718360606077
+    second: Harpooner_idle_40
+  - first:
+      213: -5941874117499936707
+    second: Harpooner_idle_41
+  - first:
+      213: 295458577778503120
+    second: Harpooner_idle_42
+  - first:
+      213: -2610700461296908284
+    second: Harpooner_idle_43
+  - first:
+      213: 6981513731007711302
+    second: Harpooner_idle_44
+  - first:
+      213: -8366384031953061243
+    second: Harpooner_idle_45
+  - first:
+      213: 2436432213649406937
+    second: Harpooner_idle_46
+  - first:
+      213: 3173333750284054434
+    second: Harpooner_idle_47
+  - first:
+      213: -805609753099612031
+    second: Harpooner_idle_48
+  - first:
+      213: 4927756047044489676
+    second: Harpooner_idle_49
+  - first:
+      213: 855944373569299951
+    second: Harpooner_idle_50
+  - first:
+      213: -1289771635719028869
+    second: Harpooner_idle_51
+  - first:
+      213: 1222174253818881232
+    second: Harpooner_idle_52
+  - first:
+      213: 5741147664700858994
+    second: Harpooner_idle_53
+  - first:
+      213: 8193284941714644242
+    second: Harpooner_idle_54
+  - first:
+      213: 7529086709768073093
+    second: Harpooner_idle_55
+  - first:
+      213: 4956181527603986277
+    second: Harpooner_idle_56
+  - first:
+      213: 8272676901360857083
+    second: Harpooner_idle_57
+  - first:
+      213: 8741128503149971415
+    second: Harpooner_idle_58
+  - first:
+      213: 3870957749016802126
+    second: Harpooner_idle_59
+  - first:
+      213: 774965860882468566
+    second: Harpooner_idle_60
+  - first:
+      213: 133908788378026452
+    second: Harpooner_idle_61
+  - first:
+      213: -5312693598463284893
+    second: Harpooner_idle_62
+  - first:
+      213: -4290052700035121530
+    second: Harpooner_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Harpooner_idle_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3b73a39622fb520800000000000000
+      internalID: 2719930535298708452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_1
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac59c88892d09380800000000000000
+      internalID: -8966435305522897745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_2
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 2242
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f34536932d9f900800000000000000
+      internalID: 718836759463739272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e701ce3b780ac750800000000000000
+      internalID: 6325877952022120417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8850a47e6e42160800000000000000
+      internalID: 6999973601894303952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5033a5f44a856ae0800000000000000
+      internalID: -1556686067403116451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aeff704cc844f70800000000000000
+      internalID: 9170609514808863273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_7
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 2242
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23598706658364470800000000000000
+      internalID: 8378446100406244658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_8
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1937
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6096c31e478af0ff0800000000000000
+      internalID: -67650249438762746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1937
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d33a63729501140800000000000000
+      internalID: 4688345237047950721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_10
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1937
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bcdafa7cf8bd980800000000000000
+      internalID: -8513052582805124194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1937
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461844f893fe5ddd0800000000000000
+      internalID: -2461798590792302236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1937
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d199eb157c9ac490800000000000000
+      internalID: -7725190184007265838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1937
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd05c2cfb8223530800000000000000
+      internalID: 3833171036917271998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 1937
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3a02a31e1c3a1c0800000000000000
+      internalID: -4493534830098603070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_15
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1937
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5547dd6e0c47677a0800000000000000
+      internalID: -6379783450267913131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_16
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1631
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa214ded36e05490800000000000000
+      internalID: -7759449004311500039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_17
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1631
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0aaca4e5669d6190800000000000000
+      internalID: -7967546801376155121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_18
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1631
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377cb9868615a890800000000000000
+      internalID: -7447521641694988494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1631
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485e9d1efeee627a0800000000000000
+      internalID: -6402167106206833276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1631
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb5d3e342222fd00800000000000000
+      internalID: 1004903205915417589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1631
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06cc50fee69b2ca0800000000000000
+      internalID: -6040568522208393717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1631
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cadcb1b637af8bf0800000000000000
+      internalID: -319853195167999294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_23
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 1631
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9da806f36bf4940800000000000000
+      internalID: 5282641271247788473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1327
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce40ec18711f1e0800000000000000
+      internalID: -2165924099513848758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_25
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1327
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3294f535674bbc360800000000000000
+      internalID: 7191039650325023011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_26
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1327
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e49904c0a5055e0800000000000000
+      internalID: -1922938032217305588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_27
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1327
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92a608188df9f170800000000000000
+      internalID: 8212874156447277723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1327
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289caae9b8b1e5500800000000000000
+      internalID: 386776904476838274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1327
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a26fa97b376eba0800000000000000
+      internalID: -6060029016164390308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1327
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9624c9e6b61f0d0800000000000000
+      internalID: -3390810921621100118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_31
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 1327
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e2e1c70344c60b0800000000000000
+      internalID: -5734133250518012336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_32
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddf1ba65024e93b0800000000000000
+      internalID: -5503889103567847983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_33
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1022
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00712a45276dd15e0800000000000000
+      internalID: -1937156478164920576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_34
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1022
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d039ece8d8b0730800000000000000
+      internalID: 3966419541320469807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_35
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1022
+        width: 50
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d67c96dde426a870800000000000000
+      internalID: 8693676734611748562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b9cbe7b7e90fc40800000000000000
+      internalID: 5544105394537536355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52a072d9cb800600800000000000000
+      internalID: 432499263162851932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1022
+        width: 51
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124250bf4cf9d0440800000000000000
+      internalID: 4903751237650162721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_39
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072ca66167f1bdf50800000000000000
+      internalID: 6907149045545484912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_40
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 717
+        width: 56
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a6c37cdeac6bde0800000000000000
+      internalID: -1317642718360606077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_41
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 717
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d302456b8f83a8da0800000000000000
+      internalID: -5941874117499936707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_42
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 717
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd6456d20ea91400800000000000000
+      internalID: 295458577778503120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_43
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 717
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408037533cde4cbd0800000000000000
+      internalID: -2610700461296908284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 717
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6480a3bafb153e060800000000000000
+      internalID: 6981513731007711302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 717
+        width: 54
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58affe8cc02a4eb80800000000000000
+      internalID: -8366384031953061243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 717
+        width: 57
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db34e58032ffc120800000000000000
+      internalID: 2436432213649406937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_47
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 717
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af607b9b32f90c20800000000000000
+      internalID: 3173333750284054434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_48
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18058e6a236e1d4f0800000000000000
+      internalID: -805609753099612031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_49
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1bed33408e26440800000000000000
+      internalID: 4927756047044489676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_50
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5a71e6fdce0eb00800000000000000
+      internalID: 855944373569299951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_51
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fb793e78fc91ee0800000000000000
+      internalID: -1289771635719028869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4a08c220906f010800000000000000
+      internalID: 1222174253818881232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 411
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272ee851267acaf40800000000000000
+      internalID: 5741147664700858994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 411
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d557e9e3564b170800000000000000
+      internalID: 8193284941714644242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_55
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 411
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f27d2c870bc7860800000000000000
+      internalID: 7529086709768073093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_56
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 107
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f303327d4e7c440800000000000000
+      internalID: 4956181527603986277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_57
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 107
+        width: 58
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff613fafc37ec270800000000000000
+      internalID: 8272676901360857083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_58
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 107
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7cb46af0abe4970800000000000000
+      internalID: 8741128503149971415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_59
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 107
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4331b2409768b530800000000000000
+      internalID: 3870957749016802126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 107
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de44f2385b31ca00800000000000000
+      internalID: 774965860882468566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 107
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d14393655dbbd100800000000000000
+      internalID: 133908788378026452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 107
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369aa1fe1558546b0800000000000000
+      internalID: -5312693598463284893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_idle_63
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 107
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e73ba8ccba674c0800000000000000
+      internalID: -4290052700035121530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Harpooner_idle_0: 2719930535298708452
+      Harpooner_idle_1: -8966435305522897745
+      Harpooner_idle_10: -8513052582805124194
+      Harpooner_idle_11: -2461798590792302236
+      Harpooner_idle_12: -7725190184007265838
+      Harpooner_idle_13: 3833171036917271998
+      Harpooner_idle_14: -4493534830098603070
+      Harpooner_idle_15: -6379783450267913131
+      Harpooner_idle_16: -7759449004311500039
+      Harpooner_idle_17: -7967546801376155121
+      Harpooner_idle_18: -7447521641694988494
+      Harpooner_idle_19: -6402167106206833276
+      Harpooner_idle_2: 718836759463739272
+      Harpooner_idle_20: 1004903205915417589
+      Harpooner_idle_21: -6040568522208393717
+      Harpooner_idle_22: -319853195167999294
+      Harpooner_idle_23: 5282641271247788473
+      Harpooner_idle_24: -2165924099513848758
+      Harpooner_idle_25: 7191039650325023011
+      Harpooner_idle_26: -1922938032217305588
+      Harpooner_idle_27: 8212874156447277723
+      Harpooner_idle_28: 386776904476838274
+      Harpooner_idle_29: -6060029016164390308
+      Harpooner_idle_3: 6325877952022120417
+      Harpooner_idle_30: -3390810921621100118
+      Harpooner_idle_31: -5734133250518012336
+      Harpooner_idle_32: -5503889103567847983
+      Harpooner_idle_33: -1937156478164920576
+      Harpooner_idle_34: 3966419541320469807
+      Harpooner_idle_35: 8693676734611748562
+      Harpooner_idle_36: 5544105394537536355
+      Harpooner_idle_37: 432499263162851932
+      Harpooner_idle_38: 4903751237650162721
+      Harpooner_idle_39: 6907149045545484912
+      Harpooner_idle_4: 6999973601894303952
+      Harpooner_idle_40: -1317642718360606077
+      Harpooner_idle_41: -5941874117499936707
+      Harpooner_idle_42: 295458577778503120
+      Harpooner_idle_43: -2610700461296908284
+      Harpooner_idle_44: 6981513731007711302
+      Harpooner_idle_45: -8366384031953061243
+      Harpooner_idle_46: 2436432213649406937
+      Harpooner_idle_47: 3173333750284054434
+      Harpooner_idle_48: -805609753099612031
+      Harpooner_idle_49: 4927756047044489676
+      Harpooner_idle_5: -1556686067403116451
+      Harpooner_idle_50: 855944373569299951
+      Harpooner_idle_51: -1289771635719028869
+      Harpooner_idle_52: 1222174253818881232
+      Harpooner_idle_53: 5741147664700858994
+      Harpooner_idle_54: 8193284941714644242
+      Harpooner_idle_55: 7529086709768073093
+      Harpooner_idle_56: 4956181527603986277
+      Harpooner_idle_57: 8272676901360857083
+      Harpooner_idle_58: 8741128503149971415
+      Harpooner_idle_59: 3870957749016802126
+      Harpooner_idle_6: 9170609514808863273
+      Harpooner_idle_60: 774965860882468566
+      Harpooner_idle_61: 133908788378026452
+      Harpooner_idle_62: -5312693598463284893
+      Harpooner_idle_63: -4290052700035121530
+      Harpooner_idle_7: 8378446100406244658
+      Harpooner_idle_8: -67650249438762746
+      Harpooner_idle_9: 4688345237047950721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

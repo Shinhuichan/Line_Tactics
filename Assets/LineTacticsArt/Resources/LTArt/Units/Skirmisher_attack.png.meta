@@ -1,0 +1,2392 @@
+fileFormatVersion: 2
+guid: cc6b7d330126287488534bf70788256e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1829246809545175068
+    second: Skirmisher_attack_0
+  - first:
+      213: 5667562897836439627
+    second: Skirmisher_attack_1
+  - first:
+      213: 1688122925298304842
+    second: Skirmisher_attack_2
+  - first:
+      213: -5205368665210433638
+    second: Skirmisher_attack_3
+  - first:
+      213: 427678711591470374
+    second: Skirmisher_attack_4
+  - first:
+      213: 4712891605351880300
+    second: Skirmisher_attack_5
+  - first:
+      213: -6510112376724563411
+    second: Skirmisher_attack_6
+  - first:
+      213: -739754473406545015
+    second: Skirmisher_attack_7
+  - first:
+      213: 77954044376815579
+    second: Skirmisher_attack_8
+  - first:
+      213: -297942955497329941
+    second: Skirmisher_attack_9
+  - first:
+      213: -6109257037719541631
+    second: Skirmisher_attack_10
+  - first:
+      213: 6407320390730969923
+    second: Skirmisher_attack_11
+  - first:
+      213: 5160073846846427876
+    second: Skirmisher_attack_12
+  - first:
+      213: 6361468838228288773
+    second: Skirmisher_attack_13
+  - first:
+      213: 3957616745003007533
+    second: Skirmisher_attack_14
+  - first:
+      213: -167469606638862985
+    second: Skirmisher_attack_15
+  - first:
+      213: -7741246684088914191
+    second: Skirmisher_attack_16
+  - first:
+      213: 10152304359552034
+    second: Skirmisher_attack_17
+  - first:
+      213: -2998370305932020049
+    second: Skirmisher_attack_18
+  - first:
+      213: -437780764456514864
+    second: Skirmisher_attack_19
+  - first:
+      213: -6743544137660181779
+    second: Skirmisher_attack_20
+  - first:
+      213: 3378340908409690132
+    second: Skirmisher_attack_21
+  - first:
+      213: 6754863560073773101
+    second: Skirmisher_attack_22
+  - first:
+      213: 7399629181843907700
+    second: Skirmisher_attack_23
+  - first:
+      213: 1051340961747996050
+    second: Skirmisher_attack_24
+  - first:
+      213: 2814863704537109324
+    second: Skirmisher_attack_25
+  - first:
+      213: 7827746793136455936
+    second: Skirmisher_attack_26
+  - first:
+      213: 4802781067857699515
+    second: Skirmisher_attack_27
+  - first:
+      213: 3502527020209441811
+    second: Skirmisher_attack_28
+  - first:
+      213: 2513807836951103695
+    second: Skirmisher_attack_29
+  - first:
+      213: -7901942908513780863
+    second: Skirmisher_attack_30
+  - first:
+      213: -6225773877496587552
+    second: Skirmisher_attack_31
+  - first:
+      213: 4862563618046844291
+    second: Skirmisher_attack_32
+  - first:
+      213: 1605836266122523922
+    second: Skirmisher_attack_33
+  - first:
+      213: -3260815522610716003
+    second: Skirmisher_attack_34
+  - first:
+      213: 2397497285831485676
+    second: Skirmisher_attack_35
+  - first:
+      213: -948243592074333730
+    second: Skirmisher_attack_36
+  - first:
+      213: 6616373412798857628
+    second: Skirmisher_attack_37
+  - first:
+      213: -4886343204827436727
+    second: Skirmisher_attack_38
+  - first:
+      213: -7695556710004400323
+    second: Skirmisher_attack_39
+  - first:
+      213: -3186196695919554906
+    second: Skirmisher_attack_40
+  - first:
+      213: -7912657850975485137
+    second: Skirmisher_attack_41
+  - first:
+      213: 3608965507511110677
+    second: Skirmisher_attack_42
+  - first:
+      213: 5373955898606929944
+    second: Skirmisher_attack_43
+  - first:
+      213: -2441037955903037180
+    second: Skirmisher_attack_44
+  - first:
+      213: 143483142910874684
+    second: Skirmisher_attack_45
+  - first:
+      213: 3955966337126551974
+    second: Skirmisher_attack_46
+  - first:
+      213: -5951355289228634911
+    second: Skirmisher_attack_47
+  - first:
+      213: -4036218122821683216
+    second: Skirmisher_attack_48
+  - first:
+      213: -2783604618680646063
+    second: Skirmisher_attack_49
+  - first:
+      213: 3081181561289235863
+    second: Skirmisher_attack_50
+  - first:
+      213: -6867190673160077977
+    second: Skirmisher_attack_51
+  - first:
+      213: -8945900901029030964
+    second: Skirmisher_attack_52
+  - first:
+      213: -977889008997739981
+    second: Skirmisher_attack_53
+  - first:
+      213: -5566168064903958112
+    second: Skirmisher_attack_54
+  - first:
+      213: -8400286034113393078
+    second: Skirmisher_attack_55
+  - first:
+      213: -757866409288399434
+    second: Skirmisher_attack_56
+  - first:
+      213: -5465689163667452260
+    second: Skirmisher_attack_57
+  - first:
+      213: -2294604217164856221
+    second: Skirmisher_attack_58
+  - first:
+      213: 3430989828653983428
+    second: Skirmisher_attack_59
+  - first:
+      213: -108998644966765583
+    second: Skirmisher_attack_60
+  - first:
+      213: 3477078802400913386
+    second: Skirmisher_attack_61
+  - first:
+      213: -1617677135415449389
+    second: Skirmisher_attack_62
+  - first:
+      213: 7421408720769764230
+    second: Skirmisher_attack_63
+  - first:
+      213: 2635253891124203900
+    second: Skirmisher_attack_64
+  - first:
+      213: 387745216624217044
+    second: Skirmisher_attack_65
+  - first:
+      213: -4710717991996707369
+    second: Skirmisher_attack_66
+  - first:
+      213: -4828093109108961219
+    second: Skirmisher_attack_67
+  - first:
+      213: -3984481765663620694
+    second: Skirmisher_attack_68
+  - first:
+      213: 3569133915715214201
+    second: Skirmisher_attack_69
+  - first:
+      213: -2138675546719971017
+    second: Skirmisher_attack_70
+  - first:
+      213: 5719811814466313910
+    second: Skirmisher_attack_71
+  - first:
+      213: 1037101038494394753
+    second: Skirmisher_attack_72
+  - first:
+      213: -4072729926956538811
+    second: Skirmisher_attack_73
+  - first:
+      213: -4839642509112273533
+    second: Skirmisher_attack_74
+  - first:
+      213: -6866405884626874141
+    second: Skirmisher_attack_75
+  - first:
+      213: 2433050094596045007
+    second: Skirmisher_attack_76
+  - first:
+      213: -5865232048161655271
+    second: Skirmisher_attack_77
+  - first:
+      213: 8032201309185491869
+    second: Skirmisher_attack_78
+  - first:
+      213: 7117377139015781334
+    second: Skirmisher_attack_79
+  - first:
+      213: 4590791157839780011
+    second: Skirmisher_attack_80
+  - first:
+      213: -936454060586596129
+    second: Skirmisher_attack_81
+  - first:
+      213: 1468971741450383157
+    second: Skirmisher_attack_82
+  - first:
+      213: 1747052441337990643
+    second: Skirmisher_attack_83
+  - first:
+      213: -5257116723258834528
+    second: Skirmisher_attack_84
+  - first:
+      213: 2125285195856521092
+    second: Skirmisher_attack_85
+  - first:
+      213: -1757966078103351406
+    second: Skirmisher_attack_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skirmisher_attack_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1154
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10f471184ac26910800000000000000
+      internalID: 1829246809545175068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_1
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1154
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4879b37d6a37ae40800000000000000
+      internalID: 5667562897836439627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_2
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1148
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4749934bda6d6710800000000000000
+      internalID: 1688122925298304842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_3
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1154
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fce2937c0d2c7b0800000000000000
+      internalID: -5205368665210433638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_4
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1148
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6250862b58b6fe500800000000000000
+      internalID: 427678711591470374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1148
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c665be1f1fd876140800000000000000
+      internalID: 4712891605351880300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_6
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1154
+        width: 63
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a5571194f67a5a0800000000000000
+      internalID: -6510112376724563411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1154
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983c89fc93ddbb5f0800000000000000
+      internalID: -739754473406545015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1148
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd792e35ac2f41100800000000000000
+      internalID: 77954044376815579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1148
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea6046e57e7ddbf0800000000000000
+      internalID: -297942955497329941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 1154
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188eb29a71f873ba0800000000000000
+      internalID: -6109257037719541631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_11
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 995
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343f2aba2ff5be850800000000000000
+      internalID: 6407320390730969923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_12
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 995
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2901013d34c9740800000000000000
+      internalID: 5160073846846427876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_13
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 992
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5056050343a784850800000000000000
+      internalID: 6361468838228288773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_14
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 982
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eba0316774ce630800000000000000
+      internalID: 3957616745003007533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_15
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 982
+        width: 76
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dbd91b7470dadf0800000000000000
+      internalID: -167469606638862985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_16
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 982
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fea53cd721919490800000000000000
+      internalID: -7741246684088914191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_17
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 995
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224b00f8771142000800000000000000
+      internalID: 10152304359552034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 995
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6b7d1c716a366d0800000000000000
+      internalID: -2998370305932020049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 995
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da0215d6b0bce9f0800000000000000
+      internalID: -437780764456514864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 992
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2d89be55e1a62a0800000000000000
+      internalID: -6743544137660181779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 995
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4181eef282742ee20800000000000000
+      internalID: 3378340908409690132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_22
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 834
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208d6c7e981ebd50800000000000000
+      internalID: 6754863560073773101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_23
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 834
+        width: 79
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474ab653983c0b660800000000000000
+      internalID: 7399629181843907700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_24
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 834
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d8ec2d80d179e00800000000000000
+      internalID: 1051340961747996050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_25
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 835
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43131020a7601720800000000000000
+      internalID: 2814863704537109324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_26
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 826
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0010a943c3eb1ac60800000000000000
+      internalID: 7827746793136455936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_27
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 826
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb221ab5fe7e6a240800000000000000
+      internalID: 4802781067857699515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_28
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 826
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c8ac784c97b9030800000000000000
+      internalID: 3502527020209441811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_29
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 834
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc84013b8e6d2e220800000000000000
+      internalID: 2513807836951103695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_30
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 834
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b7e9e7ac8a65290800000000000000
+      internalID: -7901942908513780863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 834
+        width: 96
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ead8ebd4ab9999a0800000000000000
+      internalID: -6225773877496587552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 834
+        width: 96
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d9b6ff8db4b7340800000000000000
+      internalID: 4862563618046844291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_33
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 834
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2153ca17393194610800000000000000
+      internalID: 1605836266122523922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_34
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 675
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9265b80f814fb2d0800000000000000
+      internalID: -3260815522610716003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_35
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 675
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8e2f7341f954120800000000000000
+      internalID: 2397497285831485676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_36
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 675
+        width: 73
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed17edd1a7927d2f0800000000000000
+      internalID: -948243592074333730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_37
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 683
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91073b509412db50800000000000000
+      internalID: 6616373412798857628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_38
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 675
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949ed918eb8303cb0800000000000000
+      internalID: -4886343204827436727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_39
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 675
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f505fe1f3e33590800000000000000
+      internalID: -7695556710004400323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 675
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae013b7cfa58c3d0800000000000000
+      internalID: -3186196695919554906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 675
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23866b8b97903290800000000000000
+      internalID: -7912657850975485137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 675
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c46d9020f951230800000000000000
+      internalID: 3608965507511110677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 675
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818c417da60249a40800000000000000
+      internalID: 5373955898606929944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 675
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401672b89e0bf1ed0800000000000000
+      internalID: -2441037955903037180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_45
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 516
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3495748821cdf100800000000000000
+      internalID: 143483142910874684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_46
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 516
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1d4db8c6a66e630800000000000000
+      internalID: 3955966337126551974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_47
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 516
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4926565e9886da0800000000000000
+      internalID: -5951355289228634911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_48
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 516
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7383980097cf7c0800000000000000
+      internalID: -4036218122821683216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_49
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 516
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1564764f856ae59d0800000000000000
+      internalID: -2783604618680646063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_50
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 516
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dd0212e4e82ca20800000000000000
+      internalID: 3081181561289235863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 516
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dfa697776d2b0a0800000000000000
+      internalID: -6867190673160077977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 516
+        width: 71
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc351562786c9d380800000000000000
+      internalID: -8945900901029030964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 516
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3325eec9027dd62f0800000000000000
+      internalID: -977889008997739981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 516
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1b643c2aff0c2b0800000000000000
+      internalID: -5566168064903958112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_55
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 355
+        width: 72
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e0ffccb503c6b80800000000000000
+      internalID: -8400286034113393078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_56
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 355
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50a2f14848b75f0800000000000000
+      internalID: -757866409288399434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_57
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 355
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e46e20aa8f524b0800000000000000
+      internalID: -5465689163667452260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_58
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 355
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36486cf2f9de720e0800000000000000
+      internalID: -2294604217164856221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_59
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 355
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c626ec22135d9f20800000000000000
+      internalID: 3430989828653983428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_60
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 355
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbc1c55f42cc7ef0800000000000000
+      internalID: -108998644966765583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 355
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7a5299fb0114030800000000000000
+      internalID: 3477078802400913386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 355
+        width: 87
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d86a46573bdc89e0800000000000000
+      internalID: -1617677135415449389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 355
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bc77649e32ef660800000000000000
+      internalID: 7421408720769764230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 355
+        width: 72
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c719c69a37d429420800000000000000
+      internalID: 2635253891124203900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_65
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 194
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db4e3c583c816500800000000000000
+      internalID: 387745216624217044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_66
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 194
+        width: 79
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddaef9d1fa20aeb0800000000000000
+      internalID: -4710717991996707369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_67
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 194
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d309c09c5ea2ffcb0800000000000000
+      internalID: -4828093109108961219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_68
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 194
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1499fd1f644b8c0800000000000000
+      internalID: -3984481765663620694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_69
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 194
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b1102e26c188130800000000000000
+      internalID: 3569133915715214201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_70
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 194
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73911f3ebe5e152e0800000000000000
+      internalID: -2138675546719971017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 194
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bed8575a8ad06f40800000000000000
+      internalID: 5719811814466313910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 187
+        width: 96
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189a5a356e5846e00800000000000000
+      internalID: 1037101038494394753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 186
+        width: 96
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54427ada5b1ca77c0800000000000000
+      internalID: -4072729926956538811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 194
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3859b7c87c226dcb0800000000000000
+      internalID: -4839642509112273533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_75
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 33
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0d92b4a30a5b0a0800000000000000
+      internalID: -6866405884626874141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_76
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 33
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8b0219b2ee3c120800000000000000
+      internalID: 2433050094596045007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_77
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 46
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916761c07828a9ea0800000000000000
+      internalID: -5865232048161655271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_78
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 62
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93cd66c88c187f60800000000000000
+      internalID: 8032201309185491869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_79
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 33
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db85876cc006c260800000000000000
+      internalID: 7117377139015781334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_80
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 31
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba85b092c34c5bf30800000000000000
+      internalID: 4590791157839780011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_81
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 32
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd883425efb0103f0800000000000000
+      internalID: -936454060586596129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_82
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 33
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fac321406d26410800000000000000
+      internalID: 1468971741450383157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 33
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd0ee960f6ce3810800000000000000
+      internalID: 1747052441337990643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 22
+        width: 69
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1446f8138fa07b0800000000000000
+      internalID: -5257116723258834528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 22
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487ac6910a78e7d10800000000000000
+      internalID: 2125285195856521092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 33
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f86738a237a97e0800000000000000
+      internalID: -1757966078103351406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skirmisher_attack_0: 1829246809545175068
+      Skirmisher_attack_1: 5667562897836439627
+      Skirmisher_attack_10: -6109257037719541631
+      Skirmisher_attack_11: 6407320390730969923
+      Skirmisher_attack_12: 5160073846846427876
+      Skirmisher_attack_13: 6361468838228288773
+      Skirmisher_attack_14: 3957616745003007533
+      Skirmisher_attack_15: -167469606638862985
+      Skirmisher_attack_16: -7741246684088914191
+      Skirmisher_attack_17: 10152304359552034
+      Skirmisher_attack_18: -2998370305932020049
+      Skirmisher_attack_19: -437780764456514864
+      Skirmisher_attack_2: 1688122925298304842
+      Skirmisher_attack_20: -6743544137660181779
+      Skirmisher_attack_21: 3378340908409690132
+      Skirmisher_attack_22: 6754863560073773101
+      Skirmisher_attack_23: 7399629181843907700
+      Skirmisher_attack_24: 1051340961747996050
+      Skirmisher_attack_25: 2814863704537109324
+      Skirmisher_attack_26: 7827746793136455936
+      Skirmisher_attack_27: 4802781067857699515
+      Skirmisher_attack_28: 3502527020209441811
+      Skirmisher_attack_29: 2513807836951103695
+      Skirmisher_attack_3: -5205368665210433638
+      Skirmisher_attack_30: -7901942908513780863
+      Skirmisher_attack_31: -6225773877496587552
+      Skirmisher_attack_32: 4862563618046844291
+      Skirmisher_attack_33: 1605836266122523922
+      Skirmisher_attack_34: -3260815522610716003
+      Skirmisher_attack_35: 2397497285831485676
+      Skirmisher_attack_36: -948243592074333730
+      Skirmisher_attack_37: 6616373412798857628
+      Skirmisher_attack_38: -4886343204827436727
+      Skirmisher_attack_39: -7695556710004400323
+      Skirmisher_attack_4: 427678711591470374
+      Skirmisher_attack_40: -3186196695919554906
+      Skirmisher_attack_41: -7912657850975485137
+      Skirmisher_attack_42: 3608965507511110677
+      Skirmisher_attack_43: 5373955898606929944
+      Skirmisher_attack_44: -2441037955903037180
+      Skirmisher_attack_45: 143483142910874684
+      Skirmisher_attack_46: 3955966337126551974
+      Skirmisher_attack_47: -5951355289228634911
+      Skirmisher_attack_48: -4036218122821683216
+      Skirmisher_attack_49: -2783604618680646063
+      Skirmisher_attack_5: 4712891605351880300
+      Skirmisher_attack_50: 3081181561289235863
+      Skirmisher_attack_51: -6867190673160077977
+      Skirmisher_attack_52: -8945900901029030964
+      Skirmisher_attack_53: -977889008997739981
+      Skirmisher_attack_54: -5566168064903958112
+      Skirmisher_attack_55: -8400286034113393078
+      Skirmisher_attack_56: -757866409288399434
+      Skirmisher_attack_57: -5465689163667452260
+      Skirmisher_attack_58: -2294604217164856221
+      Skirmisher_attack_59: 3430989828653983428
+      Skirmisher_attack_6: -6510112376724563411
+      Skirmisher_attack_60: -108998644966765583
+      Skirmisher_attack_61: 3477078802400913386
+      Skirmisher_attack_62: -1617677135415449389
+      Skirmisher_attack_63: 7421408720769764230
+      Skirmisher_attack_64: 2635253891124203900
+      Skirmisher_attack_65: 387745216624217044
+      Skirmisher_attack_66: -4710717991996707369
+      Skirmisher_attack_67: -4828093109108961219
+      Skirmisher_attack_68: -3984481765663620694
+      Skirmisher_attack_69: 3569133915715214201
+      Skirmisher_attack_7: -739754473406545015
+      Skirmisher_attack_70: -2138675546719971017
+      Skirmisher_attack_71: 5719811814466313910
+      Skirmisher_attack_72: 1037101038494394753
+      Skirmisher_attack_73: -4072729926956538811
+      Skirmisher_attack_74: -4839642509112273533
+      Skirmisher_attack_75: -6866405884626874141
+      Skirmisher_attack_76: 2433050094596045007
+      Skirmisher_attack_77: -5865232048161655271
+      Skirmisher_attack_78: 8032201309185491869
+      Skirmisher_attack_79: 7117377139015781334
+      Skirmisher_attack_8: 77954044376815579
+      Skirmisher_attack_80: 4590791157839780011
+      Skirmisher_attack_81: -936454060586596129
+      Skirmisher_attack_82: 1468971741450383157
+      Skirmisher_attack_83: 1747052441337990643
+      Skirmisher_attack_84: -5257116723258834528
+      Skirmisher_attack_85: 2125285195856521092
+      Skirmisher_attack_86: -1757966078103351406
+      Skirmisher_attack_9: -297942955497329941
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

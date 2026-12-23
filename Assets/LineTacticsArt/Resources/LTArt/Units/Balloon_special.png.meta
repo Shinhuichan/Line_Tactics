@@ -1,0 +1,5122 @@
+fileFormatVersion: 2
+guid: 19f662b027e35494abd304ec990c3c95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4388181456796176454
+    second: Balloon_special_0
+  - first:
+      213: 3330748303019972199
+    second: Balloon_special_1
+  - first:
+      213: 5441928841848487374
+    second: Balloon_special_2
+  - first:
+      213: -8957424296848360740
+    second: Balloon_special_3
+  - first:
+      213: 608444845578851957
+    second: Balloon_special_4
+  - first:
+      213: 4237910677516864762
+    second: Balloon_special_5
+  - first:
+      213: -1038527180404913620
+    second: Balloon_special_6
+  - first:
+      213: -440374652900290751
+    second: Balloon_special_7
+  - first:
+      213: -207911588764648588
+    second: Balloon_special_8
+  - first:
+      213: -1853553650801945375
+    second: Balloon_special_9
+  - first:
+      213: 3903985836708298575
+    second: Balloon_special_10
+  - first:
+      213: -6897571265230965156
+    second: Balloon_special_11
+  - first:
+      213: -1336745838586686828
+    second: Balloon_special_12
+  - first:
+      213: 3063594250450302270
+    second: Balloon_special_13
+  - first:
+      213: -7283713410029373650
+    second: Balloon_special_14
+  - first:
+      213: 7933434977944654572
+    second: Balloon_special_15
+  - first:
+      213: 907536959439877493
+    second: Balloon_special_16
+  - first:
+      213: 1173573339138617674
+    second: Balloon_special_17
+  - first:
+      213: 4377397273704904633
+    second: Balloon_special_18
+  - first:
+      213: -2306807563488913575
+    second: Balloon_special_19
+  - first:
+      213: -6427449678526349061
+    second: Balloon_special_20
+  - first:
+      213: 8519750148829091560
+    second: Balloon_special_21
+  - first:
+      213: 1960321194844767261
+    second: Balloon_special_22
+  - first:
+      213: -9068008525012891945
+    second: Balloon_special_23
+  - first:
+      213: -231260941191629987
+    second: Balloon_special_24
+  - first:
+      213: 1858827570306126472
+    second: Balloon_special_25
+  - first:
+      213: 6656010977013509395
+    second: Balloon_special_26
+  - first:
+      213: -8503576134964618674
+    second: Balloon_special_27
+  - first:
+      213: -3826889922482387253
+    second: Balloon_special_28
+  - first:
+      213: -6482728823704328170
+    second: Balloon_special_29
+  - first:
+      213: 2061142437419701651
+    second: Balloon_special_30
+  - first:
+      213: -6949741972624190836
+    second: Balloon_special_31
+  - first:
+      213: 6813615504148389574
+    second: Balloon_special_32
+  - first:
+      213: -1876808432151117338
+    second: Balloon_special_33
+  - first:
+      213: 1503926979058587207
+    second: Balloon_special_34
+  - first:
+      213: 1128066092822603403
+    second: Balloon_special_35
+  - first:
+      213: 3086133947298257058
+    second: Balloon_special_36
+  - first:
+      213: -7401759237218462104
+    second: Balloon_special_37
+  - first:
+      213: -1937764325372720066
+    second: Balloon_special_38
+  - first:
+      213: -423849708663808466
+    second: Balloon_special_39
+  - first:
+      213: 4053771062072182291
+    second: Balloon_special_40
+  - first:
+      213: 4773306333653065008
+    second: Balloon_special_41
+  - first:
+      213: -3463772739484327981
+    second: Balloon_special_42
+  - first:
+      213: -4957001498443717048
+    second: Balloon_special_43
+  - first:
+      213: 8465192886552567472
+    second: Balloon_special_44
+  - first:
+      213: -3502649942259107438
+    second: Balloon_special_45
+  - first:
+      213: 876870342636719163
+    second: Balloon_special_46
+  - first:
+      213: -3341572923945223826
+    second: Balloon_special_47
+  - first:
+      213: 8257160117202857402
+    second: Balloon_special_48
+  - first:
+      213: -2854001727536976987
+    second: Balloon_special_49
+  - first:
+      213: -63469385000561485
+    second: Balloon_special_50
+  - first:
+      213: 7188045710901301090
+    second: Balloon_special_51
+  - first:
+      213: 8704594588551600460
+    second: Balloon_special_52
+  - first:
+      213: -3719173393169839335
+    second: Balloon_special_53
+  - first:
+      213: -5440434661376797161
+    second: Balloon_special_54
+  - first:
+      213: -7324463911172362089
+    second: Balloon_special_55
+  - first:
+      213: -5217975528416138309
+    second: Balloon_special_56
+  - first:
+      213: 3081690903792833384
+    second: Balloon_special_57
+  - first:
+      213: 1417435267333173803
+    second: Balloon_special_58
+  - first:
+      213: 2217580989871526621
+    second: Balloon_special_59
+  - first:
+      213: 2364922082508422280
+    second: Balloon_special_60
+  - first:
+      213: 5391353606211243762
+    second: Balloon_special_61
+  - first:
+      213: -1253862105627645670
+    second: Balloon_special_62
+  - first:
+      213: 5587949352479928097
+    second: Balloon_special_63
+  - first:
+      213: -4090999536311559756
+    second: Balloon_special_64
+  - first:
+      213: -7548605395727555009
+    second: Balloon_special_65
+  - first:
+      213: -5576592355263751508
+    second: Balloon_special_66
+  - first:
+      213: -1523991573001290461
+    second: Balloon_special_67
+  - first:
+      213: -7692757926739270455
+    second: Balloon_special_68
+  - first:
+      213: -70374268942602911
+    second: Balloon_special_69
+  - first:
+      213: -531636301781822357
+    second: Balloon_special_70
+  - first:
+      213: 3954127664194496045
+    second: Balloon_special_71
+  - first:
+      213: 1655555086067633793
+    second: Balloon_special_72
+  - first:
+      213: -2151435689993058029
+    second: Balloon_special_73
+  - first:
+      213: -3579578479218150470
+    second: Balloon_special_74
+  - first:
+      213: 6566926137977691157
+    second: Balloon_special_75
+  - first:
+      213: -1037728508034619938
+    second: Balloon_special_76
+  - first:
+      213: 3024686944289404846
+    second: Balloon_special_77
+  - first:
+      213: 2693501378632570304
+    second: Balloon_special_78
+  - first:
+      213: 7567419399470215010
+    second: Balloon_special_79
+  - first:
+      213: -7458417286069698665
+    second: Balloon_special_80
+  - first:
+      213: -8801315521237271571
+    second: Balloon_special_81
+  - first:
+      213: -7072609300784857214
+    second: Balloon_special_82
+  - first:
+      213: -819835973217039812
+    second: Balloon_special_83
+  - first:
+      213: -6768110508985594205
+    second: Balloon_special_84
+  - first:
+      213: 3616323417751785201
+    second: Balloon_special_85
+  - first:
+      213: -915182087463662545
+    second: Balloon_special_86
+  - first:
+      213: 2894943160088261364
+    second: Balloon_special_87
+  - first:
+      213: 4148668982584461084
+    second: Balloon_special_88
+  - first:
+      213: -6881065915458910199
+    second: Balloon_special_89
+  - first:
+      213: -6183059804096755923
+    second: Balloon_special_90
+  - first:
+      213: -225097238324069938
+    second: Balloon_special_91
+  - first:
+      213: 7309392173658916816
+    second: Balloon_special_92
+  - first:
+      213: -1772419793033512200
+    second: Balloon_special_93
+  - first:
+      213: 7522124483941971421
+    second: Balloon_special_94
+  - first:
+      213: -9206826209736897357
+    second: Balloon_special_95
+  - first:
+      213: 6716382177785247077
+    second: Balloon_special_96
+  - first:
+      213: -7860339039681669493
+    second: Balloon_special_97
+  - first:
+      213: 1508066490427127415
+    second: Balloon_special_98
+  - first:
+      213: 4201854518977463946
+    second: Balloon_special_99
+  - first:
+      213: -1238728226029598339
+    second: Balloon_special_100
+  - first:
+      213: -2579318525326649558
+    second: Balloon_special_101
+  - first:
+      213: -8357946929554007209
+    second: Balloon_special_102
+  - first:
+      213: -8700177146832101580
+    second: Balloon_special_103
+  - first:
+      213: 8947997131869671361
+    second: Balloon_special_104
+  - first:
+      213: -7530337428983807104
+    second: Balloon_special_105
+  - first:
+      213: -5006228331618032735
+    second: Balloon_special_106
+  - first:
+      213: -4504748628052383505
+    second: Balloon_special_107
+  - first:
+      213: -4597685595299214133
+    second: Balloon_special_108
+  - first:
+      213: -1112335437094717580
+    second: Balloon_special_109
+  - first:
+      213: 6171629830612479926
+    second: Balloon_special_110
+  - first:
+      213: -5051372177985069659
+    second: Balloon_special_111
+  - first:
+      213: -7455466934511411602
+    second: Balloon_special_112
+  - first:
+      213: 5627785838681494559
+    second: Balloon_special_113
+  - first:
+      213: -3462663586340616794
+    second: Balloon_special_114
+  - first:
+      213: -6538071690459198538
+    second: Balloon_special_115
+  - first:
+      213: -4426523873926221193
+    second: Balloon_special_116
+  - first:
+      213: 1262916733966921219
+    second: Balloon_special_117
+  - first:
+      213: 5702908197227825017
+    second: Balloon_special_118
+  - first:
+      213: -238159444272578636
+    second: Balloon_special_119
+  - first:
+      213: 5496661510656572830
+    second: Balloon_special_120
+  - first:
+      213: 8034751785884520828
+    second: Balloon_special_121
+  - first:
+      213: 6040700879953682659
+    second: Balloon_special_122
+  - first:
+      213: -1668156684543921419
+    second: Balloon_special_123
+  - first:
+      213: 6094611915420793180
+    second: Balloon_special_124
+  - first:
+      213: -4961186250869384164
+    second: Balloon_special_125
+  - first:
+      213: 7231851316345779394
+    second: Balloon_special_126
+  - first:
+      213: 5242454758318151962
+    second: Balloon_special_127
+  - first:
+      213: 3214181440091876733
+    second: Balloon_special_128
+  - first:
+      213: 307096017927289984
+    second: Balloon_special_129
+  - first:
+      213: 9125327982055343990
+    second: Balloon_special_130
+  - first:
+      213: 4444103781766273408
+    second: Balloon_special_131
+  - first:
+      213: 9099693371974964675
+    second: Balloon_special_132
+  - first:
+      213: -7486718102556044362
+    second: Balloon_special_133
+  - first:
+      213: 5778577518519843502
+    second: Balloon_special_134
+  - first:
+      213: -4578938896097230936
+    second: Balloon_special_135
+  - first:
+      213: -4118943955671536686
+    second: Balloon_special_136
+  - first:
+      213: -8190605211160623505
+    second: Balloon_special_137
+  - first:
+      213: -7172159398380397393
+    second: Balloon_special_138
+  - first:
+      213: -6954372695056761600
+    second: Balloon_special_139
+  - first:
+      213: -926152037934385043
+    second: Balloon_special_140
+  - first:
+      213: -5889740935547272338
+    second: Balloon_special_141
+  - first:
+      213: -8827378340705232376
+    second: Balloon_special_142
+  - first:
+      213: 4523905794170988934
+    second: Balloon_special_143
+  - first:
+      213: 17382179443308242
+    second: Balloon_special_144
+  - first:
+      213: -9079486019162450742
+    second: Balloon_special_145
+  - first:
+      213: -2079579364202351097
+    second: Balloon_special_146
+  - first:
+      213: -2854101951856658675
+    second: Balloon_special_147
+  - first:
+      213: -9219099370157954788
+    second: Balloon_special_148
+  - first:
+      213: -6387304437632056945
+    second: Balloon_special_149
+  - first:
+      213: -545022234942597193
+    second: Balloon_special_150
+  - first:
+      213: -7193855606512968752
+    second: Balloon_special_151
+  - first:
+      213: 7534781573008183767
+    second: Balloon_special_152
+  - first:
+      213: -6352757126918381660
+    second: Balloon_special_153
+  - first:
+      213: 7949052885476754186
+    second: Balloon_special_154
+  - first:
+      213: -5979544821658615297
+    second: Balloon_special_155
+  - first:
+      213: -4277052885037784900
+    second: Balloon_special_156
+  - first:
+      213: -2084147299357165058
+    second: Balloon_special_157
+  - first:
+      213: -787090937976295938
+    second: Balloon_special_158
+  - first:
+      213: 4629142390724197420
+    second: Balloon_special_159
+  - first:
+      213: 6376898814225379670
+    second: Balloon_special_160
+  - first:
+      213: 4732949121399524380
+    second: Balloon_special_161
+  - first:
+      213: 7014973521253225194
+    second: Balloon_special_162
+  - first:
+      213: -7183180314695127155
+    second: Balloon_special_163
+  - first:
+      213: -554536858512956711
+    second: Balloon_special_164
+  - first:
+      213: 606285928654392620
+    second: Balloon_special_165
+  - first:
+      213: 6952381240685110377
+    second: Balloon_special_166
+  - first:
+      213: 8785967324451373440
+    second: Balloon_special_167
+  - first:
+      213: -2382204015856966500
+    second: Balloon_special_168
+  - first:
+      213: -1920890052743357882
+    second: Balloon_special_169
+  - first:
+      213: -3055016754056251348
+    second: Balloon_special_170
+  - first:
+      213: 2349551393017193022
+    second: Balloon_special_171
+  - first:
+      213: -5803652427933219775
+    second: Balloon_special_172
+  - first:
+      213: 5600247255260317304
+    second: Balloon_special_173
+  - first:
+      213: 67036859525011351
+    second: Balloon_special_174
+  - first:
+      213: 3021023356804815312
+    second: Balloon_special_175
+  - first:
+      213: -6573683723377298252
+    second: Balloon_special_176
+  - first:
+      213: 8840128397010719962
+    second: Balloon_special_177
+  - first:
+      213: 1665383183043446470
+    second: Balloon_special_178
+  - first:
+      213: 7881699707595597699
+    second: Balloon_special_179
+  - first:
+      213: 3317864309231780529
+    second: Balloon_special_180
+  - first:
+      213: -2491831360788821098
+    second: Balloon_special_181
+  - first:
+      213: 9032021042023556976
+    second: Balloon_special_182
+  - first:
+      213: -1055844157762046703
+    second: Balloon_special_183
+  - first:
+      213: 2509485289556340017
+    second: Balloon_special_184
+  - first:
+      213: 776292253451317397
+    second: Balloon_special_185
+  - first:
+      213: 9198732196217958954
+    second: Balloon_special_186
+  - first:
+      213: -9040418976684944281
+    second: Balloon_special_187
+  - first:
+      213: 4384280882443406464
+    second: Balloon_special_188
+  - first:
+      213: -3219089802218866736
+    second: Balloon_special_189
+  - first:
+      213: -6761287927929372188
+    second: Balloon_special_190
+  - first:
+      213: 4315587498303158871
+    second: Balloon_special_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Balloon_special_0
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2393
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf25b1f63c0a13c0800000000000000
+      internalID: -4388181456796176454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_1
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 2395
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7669dbd3fe1393e20800000000000000
+      internalID: 3330748303019972199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_2
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 2395
+        width: 93
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdf457f27d958b40800000000000000
+      internalID: 5441928841848487374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_3
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 2362
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda76eb7f06d0b380800000000000000
+      internalID: -8957424296848360740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_4
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 2359
+        width: 98
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57615260d51a17800800000000000000
+      internalID: 608444845578851957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_5
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 2339
+        width: 105
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc4a3bce4510da30800000000000000
+      internalID: 4237910677516864762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_6
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 2326
+        width: 106
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a806228096691f0800000000000000
+      internalID: -1038527180404913620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_7
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 2308
+        width: 116
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fcacd169973e9f0800000000000000
+      internalID: -440374652900290751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_8
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 2319
+        width: 89
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bfef6f2895d1df0800000000000000
+      internalID: -207911588764648588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_9
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 2396
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e452df66cad646e0800000000000000
+      internalID: -1853553650801945375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_10
+      rect:
+        serializedVersion: 2
+        x: 3106
+        y: 2409
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f772d2f6ebd2630800000000000000
+      internalID: 3903985836708298575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5677faaa77e640a0800000000000000
+      internalID: -6897571265230965156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_12
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4921f000ebce27de0800000000000000
+      internalID: -1336745838586686828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_13
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35f40a3db2148a20800000000000000
+      internalID: 3063594250450302270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_14
+      rect:
+        serializedVersion: 2
+        x: 3042
+        y: 2333
+        width: 67
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27337d8e3d0bea90800000000000000
+      internalID: -7283713410029373650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_15
+      rect:
+        serializedVersion: 2
+        x: 3130
+        y: 2380
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2dc0d4419391e60800000000000000
+      internalID: 7933434977944654572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_16
+      rect:
+        serializedVersion: 2
+        x: 3133
+        y: 2391
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575b3f76e08389c00800000000000000
+      internalID: 907536959439877493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_17
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 2350
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41f93debbe594010800000000000000
+      internalID: 1173573339138617674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_18
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 2374
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7b1f3c0a3afbc30800000000000000
+      internalID: 4377397273704904633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_19
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 2329
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9571f053eb29cffd0800000000000000
+      internalID: -2306807563488913575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_20
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 2339
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf00dbb429c1dc6a0800000000000000
+      internalID: -6427449678526349061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_21
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2068
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e61a0cee9b3c3670800000000000000
+      internalID: 8519750148829091560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_22
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 2070
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1444609db5743b10800000000000000
+      internalID: 1960321194844767261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_23
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 2070
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d684667a46f72280800000000000000
+      internalID: -9068008525012891945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_24
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 2037
+        width: 92
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53b9d536656accf0800000000000000
+      internalID: -231260941191629987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_25
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 2037
+        width: 94
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8829cc2a3d1ebc910800000000000000
+      internalID: 1858827570306126472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_26
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 2014
+        width: 106
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dadf1f7b6ee5c50800000000000000
+      internalID: 6656010977013509395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_27
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 1990
+        width: 113
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ad1f22f8a3df980800000000000000
+      internalID: -8503576134964618674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_28
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 2002
+        width: 98
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc64ae724e724eac0800000000000000
+      internalID: -3826889922482387253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_29
+      rect:
+        serializedVersion: 2
+        x: 3095
+        y: 2094
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618eae75b78b806a0800000000000000
+      internalID: -6482728823704328170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_30
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 2081
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39552ed5026aa9c10800000000000000
+      internalID: 2061142437419701651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_31
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 2093
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82dc194f7e8d8f90800000000000000
+      internalID: -6949741972624190836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_32
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 2082
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cedbd07333de8e50800000000000000
+      internalID: 6813615504148389574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_33
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 2001
+        width: 110
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1cc2abcac34f5e0800000000000000
+      internalID: -1876808432151117338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_34
+      rect:
+        serializedVersion: 2
+        x: 3131
+        y: 2071
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d9ea8e950fd410800000000000000
+      internalID: 1503926979058587207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_35
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 2053
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86aad97222b7af00800000000000000
+      internalID: 1128066092822603403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_36
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a89cf9597624da20800000000000000
+      internalID: 3086133947298257058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_37
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86690a0a03ba74990800000000000000
+      internalID: -7401759237218462104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_38
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c0cbfdc9dab15e0800000000000000
+      internalID: -1937764325372720066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_39
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 2019
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ed0f48fee2e1af0800000000000000
+      internalID: -423849708663808466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_40
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 2056
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316029b9d43e14830800000000000000
+      internalID: 4053771062072182291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_41
+      rect:
+        serializedVersion: 2
+        x: 3144
+        y: 2049
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d538502d03e3240800000000000000
+      internalID: 4773306333653065008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_42
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 2013
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfda589b053eefc0800000000000000
+      internalID: -3463772739484327981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_43
+      rect:
+        serializedVersion: 2
+        x: 3126
+        y: 2019
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846ee268661353bb0800000000000000
+      internalID: -4957001498443717048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_44
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1743
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be112e64186a7570800000000000000
+      internalID: 8465192886552567472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_45
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1745
+        width: 92
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2997a137f66146fc0800000000000000
+      internalID: -3502649942259107438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_46
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1746
+        width: 91
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ccfe64ee44b2c00800000000000000
+      internalID: 876870342636719163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_47
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1712
+        width: 103
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e697e2d412950a1d0800000000000000
+      internalID: -3341572923945223826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_48
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1712
+        width: 132
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd2667d063579270800000000000000
+      internalID: 8257160117202857402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_49
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 1708
+        width: 114
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abaec9cc8c8468d0800000000000000
+      internalID: -2854001727536976987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_50
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1703
+        width: 116
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4ddec3ee28e1ff0800000000000000
+      internalID: -63469385000561485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_51
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1685
+        width: 122
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fca8b7d7111c360800000000000000
+      internalID: 7188045710901301090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_52
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1697
+        width: 111
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49d76cc8aeecc870800000000000000
+      internalID: 8704594588551600460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_53
+      rect:
+        serializedVersion: 2
+        x: 3077
+        y: 1771
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b07020187d26cc0800000000000000
+      internalID: -3719173393169839335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_54
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 1781
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716d9e80081bf74b0800000000000000
+      internalID: -5440434661376797161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_55
+      rect:
+        serializedVersion: 2
+        x: 3117
+        y: 1769
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790376421e64a5a90800000000000000
+      internalID: -7324463911172362089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_56
+      rect:
+        serializedVersion: 2
+        x: 3156
+        y: 1775
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb231627e60697b0800000000000000
+      internalID: -5217975528416138309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_57
+      rect:
+        serializedVersion: 2
+        x: 3089
+        y: 1763
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863df1cac8d54ca20800000000000000
+      internalID: 3081690903792833384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_58
+      rect:
+        serializedVersion: 2
+        x: 3146
+        y: 1757
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b223181adddbba310800000000000000
+      internalID: 1417435267333173803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_59
+      rect:
+        serializedVersion: 2
+        x: 3155
+        y: 1766
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd293f9392e66ce10800000000000000
+      internalID: 2217580989871526621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_60
+      rect:
+        serializedVersion: 2
+        x: 3107
+        y: 1747
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3469aa14e1d020800000000000000
+      internalID: 2364922082508422280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_61
+      rect:
+        serializedVersion: 2
+        x: 3132
+        y: 1734
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe0ebc4a8fe1da40800000000000000
+      internalID: 5391353606211243762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_62
+      rect:
+        serializedVersion: 2
+        x: 3155
+        y: 1736
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19adb4ee03699ee0800000000000000
+      internalID: -1253862105627645670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_63
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 1737
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fa07174526c8d40800000000000000
+      internalID: 5587949352479928097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_64
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1712
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b99cd5c899d937c0800000000000000
+      internalID: -4090999536311559756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_65
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1712
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36ef060367fd3790800000000000000
+      internalID: -7548605395727555009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_66
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1712
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa58578cc6fb92b0800000000000000
+      internalID: -5576592355263751508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_67
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1712
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db1922db1b9dae0800000000000000
+      internalID: -1523991573001290461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_68
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1712
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4a2a17c65dd3590800000000000000
+      internalID: -7692757926739270455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_69
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1712
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d295aa9faf50ff0800000000000000
+      internalID: -70374268942602911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_70
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 1707
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64979aa99f3f98f0800000000000000
+      internalID: -531636301781822357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_71
+      rect:
+        serializedVersion: 2
+        x: 3134
+        y: 1712
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26abd42922efd630800000000000000
+      internalID: 3954127664194496045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_72
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1418
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e072b4496b9f610800000000000000
+      internalID: 1655555086067633793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_73
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1421
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319cdd483a09422e0800000000000000
+      internalID: -2151435689993058029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_74
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1423
+        width: 91
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3b19ca658c25ec0800000000000000
+      internalID: -3579578479218150470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_75
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1420
+        width: 96
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c53688788622b50800000000000000
+      internalID: 6566926137977691157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_76
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1413
+        width: 111
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5ec498b6f3991f0800000000000000
+      internalID: -1037728508034619938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_77
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 1405
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7b12710c8d9f920800000000000000
+      internalID: 3024686944289404846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_78
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 1403
+        width: 126
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c55b6bab3d316520800000000000000
+      internalID: 2693501378632570304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_79
+      rect:
+        serializedVersion: 2
+        x: 2408
+        y: 1378
+        width: 117
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f62d399dfd40960800000000000000
+      internalID: 7567419399470215010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_80
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1387
+        width: 97
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fbe25aef06e7890800000000000000
+      internalID: -7458417286069698665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_81
+      rect:
+        serializedVersion: 2
+        x: 3071
+        y: 1462
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb35803a227bd580800000000000000
+      internalID: -8801315521237271571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_82
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1453
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f389f205b09dd90800000000000000
+      internalID: -7072609300784857214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_83
+      rect:
+        serializedVersion: 2
+        x: 3110
+        y: 1456
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3acf4aa68b5f94f0800000000000000
+      internalID: -819835973217039812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_84
+      rect:
+        serializedVersion: 2
+        x: 3152
+        y: 1452
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae435fd957d212a0800000000000000
+      internalID: -6768110508985594205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_85
+      rect:
+        serializedVersion: 2
+        x: 3061
+        y: 1442
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe85040df2cf2230800000000000000
+      internalID: 3616323417751785201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_86
+      rect:
+        serializedVersion: 2
+        x: 3074
+        y: 1428
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c8de38dbe9c43f0800000000000000
+      internalID: -915182087463662545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_87
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 1429
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2f10e4777ec2820800000000000000
+      internalID: 2894943160088261364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_88
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 1445
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17c0a58578039930800000000000000
+      internalID: 4148668982584461084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_89
+      rect:
+        serializedVersion: 2
+        x: 3064
+        y: 1387
+        width: 98
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9080601e10b8180a0800000000000000
+      internalID: -6881065915458910199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_90
+      rect:
+        serializedVersion: 2
+        x: 3121
+        y: 1425
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2701df0edb513aa0800000000000000
+      internalID: -6183059804096755923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_91
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9b5cd114b40ecf0800000000000000
+      internalID: -225097238324069938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_92
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7c5f2847d207560800000000000000
+      internalID: 7309392173658916816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_93
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fabd53c6991767e0800000000000000
+      internalID: -1772419793033512200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_94
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd531ad3d54f36860800000000000000
+      internalID: 7522124483941971421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_95
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc40e39758ca3080800000000000000
+      internalID: -9206826209736897357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_96
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56577aa7102653d50800000000000000
+      internalID: 6716382177785247077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_97
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8693ad0a477ae290800000000000000
+      internalID: -7860339039681669493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_98
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1093
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7763493ab7abde410800000000000000
+      internalID: 1508066490427127415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_99
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1097
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8685813c6cff4a30800000000000000
+      internalID: 4201854518977463946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_100
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1100
+        width: 93
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d798142dd372fcee0800000000000000
+      internalID: -1238728226029598339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_101
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1099
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27125f877b643cd0800000000000000
+      internalID: -2579318525326649558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_102
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1096
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bdd54cc8b920c80800000000000000
+      internalID: -8357946929554007209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_103
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1093
+        width: 105
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fd9100bf2c24780800000000000000
+      internalID: -8700177146832101580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_104
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1092
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf4e40abfbad2c70800000000000000
+      internalID: 8947997131869671361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_105
+      rect:
+        serializedVersion: 2
+        x: 2379
+        y: 1061
+        width: 116
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083879a710ede7790800000000000000
+      internalID: -7530337428983807104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_106
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 1062
+        width: 89
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a329654bdd468ab0800000000000000
+      internalID: -5006228331618032735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_107
+      rect:
+        serializedVersion: 2
+        x: 3048
+        y: 1150
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8628e6dfaeb71c0800000000000000
+      internalID: -4504748628052383505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_108
+      rect:
+        serializedVersion: 2
+        x: 3048
+        y: 1141
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc82478f4db130c0800000000000000
+      internalID: -4597685595299214133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_109
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 1138
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477f3e830d03090f0800000000000000
+      internalID: -1112335437094717580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_110
+      rect:
+        serializedVersion: 2
+        x: 3033
+        y: 1122
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf6cdad1a806a550800000000000000
+      internalID: 6171629830612479926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_111
+      rect:
+        serializedVersion: 2
+        x: 3045
+        y: 1119
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad98e674cbe5e9b0800000000000000
+      internalID: -5051372177985069659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_112
+      rect:
+        serializedVersion: 2
+        x: 3056
+        y: 1132
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ed6c5e25cd88890800000000000000
+      internalID: -7455466934511411602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_113
+      rect:
+        serializedVersion: 2
+        x: 3110
+        y: 1120
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14959a2769e91e40800000000000000
+      internalID: 5627785838681494559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_114
+      rect:
+        serializedVersion: 2
+        x: 3051
+        y: 1094
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5cc7f60d522ffc0800000000000000
+      internalID: -3462663586340616794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_115
+      rect:
+        serializedVersion: 2
+        x: 3053
+        y: 1103
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb442e007a1445a0800000000000000
+      internalID: -6538071690459198538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_116
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1062
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77277d84df3d192c0800000000000000
+      internalID: -4426523873926221193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_117
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eaefc0418c68110800000000000000
+      internalID: 1262916733966921219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_118
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9778d624accc42f40800000000000000
+      internalID: 5702908197227825017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_119
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf7a3c4f33e1bcf0800000000000000
+      internalID: -238159444272578636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_120
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d3f397580184c40800000000000000
+      internalID: 5496661510656572830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_121
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c711518ed2c218f60800000000000000
+      internalID: 8034751785884520828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_122
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e067000271e4d350800000000000000
+      internalID: 6040700879953682659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_123
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2f01c655489d8e0800000000000000
+      internalID: -1668156684543921419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_124
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 768
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59f4861f39649450800000000000000
+      internalID: 6094611915420793180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_125
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 772
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cd06ce363562bb0800000000000000
+      internalID: -4961186250869384164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_126
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 775
+        width: 93
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c43b3bc472bc5460800000000000000
+      internalID: 7231851316345779394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_127
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 773
+        width: 93
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a191c94b3d0f0c840800000000000000
+      internalID: 5242454758318151962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_128
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 770
+        width: 92
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d64548df01b9c20800000000000000
+      internalID: 3214181440091876733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_129
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 765
+        width: 92
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c3e748336034400800000000000000
+      internalID: 307096017927289984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_130
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 763
+        width: 92
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677475d937da3ae70800000000000000
+      internalID: 9125327982055343990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_131
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 727
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0891629f7d0acad30800000000000000
+      internalID: 4444103781766273408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_132
+      rect:
+        serializedVersion: 2
+        x: 2686
+        y: 737
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c55b89d8ea984e70800000000000000
+      internalID: 9099693371974964675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_133
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 788
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b319a35d85d91890800000000000000
+      internalID: -7486718102556044362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_134
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 803
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaafe6a03a1a13050800000000000000
+      internalID: 5778577518519843502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_135
+      rect:
+        serializedVersion: 2
+        x: 3063
+        y: 798
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afb7e195575470c0800000000000000
+      internalID: -4578938896097230936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_136
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 760
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dba470ab4296d6c0800000000000000
+      internalID: -4118943955671536686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_137
+      rect:
+        serializedVersion: 2
+        x: 3048
+        y: 775
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66ce45c4ff155e80800000000000000
+      internalID: -8190605211160623505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_138
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 737
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac9e03e60f577c90800000000000000
+      internalID: -7172159398380397393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_139
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d377331ea1d7f90800000000000000
+      internalID: -6954372695056761600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_140
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68bae2e0a5a523f0800000000000000
+      internalID: -926152037934385043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_141
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63c0a503df634ea0800000000000000
+      internalID: -5889740935547272338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_142
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a99482b2ade7580800000000000000
+      internalID: -8827378340705232376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_143
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689a4e2e95428ce30800000000000000
+      internalID: 4523905794170988934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_144
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6f3270001cd3000800000000000000
+      internalID: 17382179443308242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_145
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac452bc129f2ff180800000000000000
+      internalID: -9079486019162450742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_146
+      rect:
+        serializedVersion: 2
+        x: 3042
+        y: 752
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7067c7a1699d323e0800000000000000
+      internalID: -2079579364202351097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_147
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 443
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07b5de75613468d0800000000000000
+      internalID: -2854101951856658675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_148
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 447
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1925bcb7fd2f0080800000000000000
+      internalID: -9219099370157954788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_149
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 448
+        width: 91
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f814aa2947cbb57a0800000000000000
+      internalID: -6387304437632056945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_150
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 442
+        width: 90
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b79e8b3a21bf68f0800000000000000
+      internalID: -545022234942597193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_151
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 429
+        width: 103
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db9758c07a4a2c90800000000000000
+      internalID: -7193855606512968752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_152
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 417
+        width: 113
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1df4f6bebe09860800000000000000
+      internalID: 7534781573008183767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_153
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 413
+        width: 116
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afd2b92d0976d7a0800000000000000
+      internalID: -6352757126918381660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_154
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 384
+        width: 122
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03c2a3cb75b05e60800000000000000
+      internalID: 7949052885476754186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_155
+      rect:
+        serializedVersion: 2
+        x: 2674
+        y: 396
+        width: 110
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1038a6aa3640da0800000000000000
+      internalID: -5979544821658615297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_156
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 454
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb063c5df0bd4a4c0800000000000000
+      internalID: -4277052885037784900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_157
+      rect:
+        serializedVersion: 2
+        x: 3024
+        y: 454
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f932d21f9313e0800000000000000
+      internalID: -2084147299357165058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_158
+      rect:
+        serializedVersion: 2
+        x: 3053
+        y: 447
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd6efb46f0b315f0800000000000000
+      internalID: -787090937976295938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_159
+      rect:
+        serializedVersion: 2
+        x: 3059
+        y: 463
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c71d56a740e3040800000000000000
+      internalID: 4629142390724197420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_160
+      rect:
+        serializedVersion: 2
+        x: 3006
+        y: 448
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651738e6fab4f7850800000000000000
+      internalID: 6376898814225379670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_161
+      rect:
+        serializedVersion: 2
+        x: 3038
+        y: 412
+        width: 71
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c04015620dea140800000000000000
+      internalID: 4732949121399524380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_162
+      rect:
+        serializedVersion: 2
+        x: 3085
+        y: 441
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2d11b20413a5160800000000000000
+      internalID: 7014973521253225194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_163
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fa409df87305c90800000000000000
+      internalID: -7183180314695127155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_164
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2697d4aa3ed48f0800000000000000
+      internalID: -554536858512956711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_165
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d43c107d5f96800800000000000000
+      internalID: 606285928654392620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_166
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964202237e1db7060800000000000000
+      internalID: 6952381240685110377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_167
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0810d164bb60ee970800000000000000
+      internalID: 8785967324451373440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_168
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94265ca116b0fed0800000000000000
+      internalID: -2382204015856966500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_169
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a96a1aca0a755e0800000000000000
+      internalID: -1920890052743357882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_170
+      rect:
+        serializedVersion: 2
+        x: 3007
+        y: 417
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c283c97c2766a95d0800000000000000
+      internalID: -3055016754056251348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_171
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 405
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3260522b884b9020800000000000000
+      internalID: 2349551393017193022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_172
+      rect:
+        serializedVersion: 2
+        x: 3056
+        y: 410
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1440539add8457fa0800000000000000
+      internalID: -5803652427933219775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_173
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 118
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c520153318bd40800000000000000
+      internalID: 5600247255260317304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_174
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 120
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79798d62ba92ee000800000000000000
+      internalID: 67036859525011351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_175
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 122
+        width: 91
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d95288acb4dce920800000000000000
+      internalID: 3021023356804815312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_176
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 87
+        width: 105
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b434528b7595c4a0800000000000000
+      internalID: -6573683723377298252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_177
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 87
+        width: 133
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4daa8a0f17eaa70800000000000000
+      internalID: 8840128397010719962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_178
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 72
+        width: 155
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6c6307e21ac1710800000000000000
+      internalID: 1665383183043446470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_179
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 66
+        width: 163
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3872981002c616d60800000000000000
+      internalID: 7881699707595597699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_180
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 39
+        width: 117
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b205bca20c6b0e20800000000000000
+      internalID: 3317864309231780529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_181
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 52
+        width: 97
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b0104649c3b6dd0800000000000000
+      internalID: -2491831360788821098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_182
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 88
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077eaa5b84f285d70800000000000000
+      internalID: 9032021042023556976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_183
+      rect:
+        serializedVersion: 2
+        x: 3043
+        y: 105
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115fb662553e851f0800000000000000
+      internalID: -1055844157762046703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_184
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 115
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13de215339b73d220800000000000000
+      internalID: 2509485289556340017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_185
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 122
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5907ad801b1f5ca00800000000000000
+      internalID: 776292253451317397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_186
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22358b023678af70800000000000000
+      internalID: 9198732196217958954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_187
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7645ef1c6daf98280800000000000000
+      internalID: -9040418976684944281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_188
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c4391db3818dc30800000000000000
+      internalID: 4384280882443406464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_189
+      rect:
+        serializedVersion: 2
+        x: 3028
+        y: 75
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d779ae51ee7353d0800000000000000
+      internalID: -3219089802218866736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_190
+      rect:
+        serializedVersion: 2
+        x: 3051
+        y: 62
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e102afc3741b22a0800000000000000
+      internalID: -6761287927929372188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_special_191
+      rect:
+        serializedVersion: 2
+        x: 3037
+        y: 63
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75af979f6fb04eb30800000000000000
+      internalID: 4315587498303158871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Balloon_special_0: -4388181456796176454
+      Balloon_special_1: 3330748303019972199
+      Balloon_special_10: 3903985836708298575
+      Balloon_special_100: -1238728226029598339
+      Balloon_special_101: -2579318525326649558
+      Balloon_special_102: -8357946929554007209
+      Balloon_special_103: -8700177146832101580
+      Balloon_special_104: 8947997131869671361
+      Balloon_special_105: -7530337428983807104
+      Balloon_special_106: -5006228331618032735
+      Balloon_special_107: -4504748628052383505
+      Balloon_special_108: -4597685595299214133
+      Balloon_special_109: -1112335437094717580
+      Balloon_special_11: -6897571265230965156
+      Balloon_special_110: 6171629830612479926
+      Balloon_special_111: -5051372177985069659
+      Balloon_special_112: -7455466934511411602
+      Balloon_special_113: 5627785838681494559
+      Balloon_special_114: -3462663586340616794
+      Balloon_special_115: -6538071690459198538
+      Balloon_special_116: -4426523873926221193
+      Balloon_special_117: 1262916733966921219
+      Balloon_special_118: 5702908197227825017
+      Balloon_special_119: -238159444272578636
+      Balloon_special_12: -1336745838586686828
+      Balloon_special_120: 5496661510656572830
+      Balloon_special_121: 8034751785884520828
+      Balloon_special_122: 6040700879953682659
+      Balloon_special_123: -1668156684543921419
+      Balloon_special_124: 6094611915420793180
+      Balloon_special_125: -4961186250869384164
+      Balloon_special_126: 7231851316345779394
+      Balloon_special_127: 5242454758318151962
+      Balloon_special_128: 3214181440091876733
+      Balloon_special_129: 307096017927289984
+      Balloon_special_13: 3063594250450302270
+      Balloon_special_130: 9125327982055343990
+      Balloon_special_131: 4444103781766273408
+      Balloon_special_132: 9099693371974964675
+      Balloon_special_133: -7486718102556044362
+      Balloon_special_134: 5778577518519843502
+      Balloon_special_135: -4578938896097230936
+      Balloon_special_136: -4118943955671536686
+      Balloon_special_137: -8190605211160623505
+      Balloon_special_138: -7172159398380397393
+      Balloon_special_139: -6954372695056761600
+      Balloon_special_14: -7283713410029373650
+      Balloon_special_140: -926152037934385043
+      Balloon_special_141: -5889740935547272338
+      Balloon_special_142: -8827378340705232376
+      Balloon_special_143: 4523905794170988934
+      Balloon_special_144: 17382179443308242
+      Balloon_special_145: -9079486019162450742
+      Balloon_special_146: -2079579364202351097
+      Balloon_special_147: -2854101951856658675
+      Balloon_special_148: -9219099370157954788
+      Balloon_special_149: -6387304437632056945
+      Balloon_special_15: 7933434977944654572
+      Balloon_special_150: -545022234942597193
+      Balloon_special_151: -7193855606512968752
+      Balloon_special_152: 7534781573008183767
+      Balloon_special_153: -6352757126918381660
+      Balloon_special_154: 7949052885476754186
+      Balloon_special_155: -5979544821658615297
+      Balloon_special_156: -4277052885037784900
+      Balloon_special_157: -2084147299357165058
+      Balloon_special_158: -787090937976295938
+      Balloon_special_159: 4629142390724197420
+      Balloon_special_16: 907536959439877493
+      Balloon_special_160: 6376898814225379670
+      Balloon_special_161: 4732949121399524380
+      Balloon_special_162: 7014973521253225194
+      Balloon_special_163: -7183180314695127155
+      Balloon_special_164: -554536858512956711
+      Balloon_special_165: 606285928654392620
+      Balloon_special_166: 6952381240685110377
+      Balloon_special_167: 8785967324451373440
+      Balloon_special_168: -2382204015856966500
+      Balloon_special_169: -1920890052743357882
+      Balloon_special_17: 1173573339138617674
+      Balloon_special_170: -3055016754056251348
+      Balloon_special_171: 2349551393017193022
+      Balloon_special_172: -5803652427933219775
+      Balloon_special_173: 5600247255260317304
+      Balloon_special_174: 67036859525011351
+      Balloon_special_175: 3021023356804815312
+      Balloon_special_176: -6573683723377298252
+      Balloon_special_177: 8840128397010719962
+      Balloon_special_178: 1665383183043446470
+      Balloon_special_179: 7881699707595597699
+      Balloon_special_18: 4377397273704904633
+      Balloon_special_180: 3317864309231780529
+      Balloon_special_181: -2491831360788821098
+      Balloon_special_182: 9032021042023556976
+      Balloon_special_183: -1055844157762046703
+      Balloon_special_184: 2509485289556340017
+      Balloon_special_185: 776292253451317397
+      Balloon_special_186: 9198732196217958954
+      Balloon_special_187: -9040418976684944281
+      Balloon_special_188: 4384280882443406464
+      Balloon_special_189: -3219089802218866736
+      Balloon_special_19: -2306807563488913575
+      Balloon_special_190: -6761287927929372188
+      Balloon_special_191: 4315587498303158871
+      Balloon_special_2: 5441928841848487374
+      Balloon_special_20: -6427449678526349061
+      Balloon_special_21: 8519750148829091560
+      Balloon_special_22: 1960321194844767261
+      Balloon_special_23: -9068008525012891945
+      Balloon_special_24: -231260941191629987
+      Balloon_special_25: 1858827570306126472
+      Balloon_special_26: 6656010977013509395
+      Balloon_special_27: -8503576134964618674
+      Balloon_special_28: -3826889922482387253
+      Balloon_special_29: -6482728823704328170
+      Balloon_special_3: -8957424296848360740
+      Balloon_special_30: 2061142437419701651
+      Balloon_special_31: -6949741972624190836
+      Balloon_special_32: 6813615504148389574
+      Balloon_special_33: -1876808432151117338
+      Balloon_special_34: 1503926979058587207
+      Balloon_special_35: 1128066092822603403
+      Balloon_special_36: 3086133947298257058
+      Balloon_special_37: -7401759237218462104
+      Balloon_special_38: -1937764325372720066
+      Balloon_special_39: -423849708663808466
+      Balloon_special_4: 608444845578851957
+      Balloon_special_40: 4053771062072182291
+      Balloon_special_41: 4773306333653065008
+      Balloon_special_42: -3463772739484327981
+      Balloon_special_43: -4957001498443717048
+      Balloon_special_44: 8465192886552567472
+      Balloon_special_45: -3502649942259107438
+      Balloon_special_46: 876870342636719163
+      Balloon_special_47: -3341572923945223826
+      Balloon_special_48: 8257160117202857402
+      Balloon_special_49: -2854001727536976987
+      Balloon_special_5: 4237910677516864762
+      Balloon_special_50: -63469385000561485
+      Balloon_special_51: 7188045710901301090
+      Balloon_special_52: 8704594588551600460
+      Balloon_special_53: -3719173393169839335
+      Balloon_special_54: -5440434661376797161
+      Balloon_special_55: -7324463911172362089
+      Balloon_special_56: -5217975528416138309
+      Balloon_special_57: 3081690903792833384
+      Balloon_special_58: 1417435267333173803
+      Balloon_special_59: 2217580989871526621
+      Balloon_special_6: -1038527180404913620
+      Balloon_special_60: 2364922082508422280
+      Balloon_special_61: 5391353606211243762
+      Balloon_special_62: -1253862105627645670
+      Balloon_special_63: 5587949352479928097
+      Balloon_special_64: -4090999536311559756
+      Balloon_special_65: -7548605395727555009
+      Balloon_special_66: -5576592355263751508
+      Balloon_special_67: -1523991573001290461
+      Balloon_special_68: -7692757926739270455
+      Balloon_special_69: -70374268942602911
+      Balloon_special_7: -440374652900290751
+      Balloon_special_70: -531636301781822357
+      Balloon_special_71: 3954127664194496045
+      Balloon_special_72: 1655555086067633793
+      Balloon_special_73: -2151435689993058029
+      Balloon_special_74: -3579578479218150470
+      Balloon_special_75: 6566926137977691157
+      Balloon_special_76: -1037728508034619938
+      Balloon_special_77: 3024686944289404846
+      Balloon_special_78: 2693501378632570304
+      Balloon_special_79: 7567419399470215010
+      Balloon_special_8: -207911588764648588
+      Balloon_special_80: -7458417286069698665
+      Balloon_special_81: -8801315521237271571
+      Balloon_special_82: -7072609300784857214
+      Balloon_special_83: -819835973217039812
+      Balloon_special_84: -6768110508985594205
+      Balloon_special_85: 3616323417751785201
+      Balloon_special_86: -915182087463662545
+      Balloon_special_87: 2894943160088261364
+      Balloon_special_88: 4148668982584461084
+      Balloon_special_89: -6881065915458910199
+      Balloon_special_9: -1853553650801945375
+      Balloon_special_90: -6183059804096755923
+      Balloon_special_91: -225097238324069938
+      Balloon_special_92: 7309392173658916816
+      Balloon_special_93: -1772419793033512200
+      Balloon_special_94: 7522124483941971421
+      Balloon_special_95: -9206826209736897357
+      Balloon_special_96: 6716382177785247077
+      Balloon_special_97: -7860339039681669493
+      Balloon_special_98: 1508066490427127415
+      Balloon_special_99: 4201854518977463946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

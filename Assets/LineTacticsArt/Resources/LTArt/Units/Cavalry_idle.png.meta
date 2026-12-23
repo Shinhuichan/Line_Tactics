@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 7307eb01a04052547946689b260e9d65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2703113396268600078
+    second: Cavalry_idle_0
+  - first:
+      213: -3950805467475077432
+    second: Cavalry_idle_1
+  - first:
+      213: -3269745663795003898
+    second: Cavalry_idle_2
+  - first:
+      213: 3430937392068352050
+    second: Cavalry_idle_3
+  - first:
+      213: -4513166672935753080
+    second: Cavalry_idle_4
+  - first:
+      213: 4565248422966588141
+    second: Cavalry_idle_5
+  - first:
+      213: 3533199840173177766
+    second: Cavalry_idle_6
+  - first:
+      213: 4709364944128884337
+    second: Cavalry_idle_7
+  - first:
+      213: 8254588744361644068
+    second: Cavalry_idle_8
+  - first:
+      213: -8945959758688044544
+    second: Cavalry_idle_9
+  - first:
+      213: -8001370550892647905
+    second: Cavalry_idle_10
+  - first:
+      213: -1924159798478245355
+    second: Cavalry_idle_11
+  - first:
+      213: -6712681283205586968
+    second: Cavalry_idle_12
+  - first:
+      213: -8911946461208065918
+    second: Cavalry_idle_13
+  - first:
+      213: -2647815900418440380
+    second: Cavalry_idle_14
+  - first:
+      213: -5095541930828802446
+    second: Cavalry_idle_15
+  - first:
+      213: -5041350925465515370
+    second: Cavalry_idle_16
+  - first:
+      213: 1707043157101426696
+    second: Cavalry_idle_17
+  - first:
+      213: -5661407431035081052
+    second: Cavalry_idle_18
+  - first:
+      213: 3350762464645588560
+    second: Cavalry_idle_19
+  - first:
+      213: -4050016114689414609
+    second: Cavalry_idle_20
+  - first:
+      213: 2227462265494554087
+    second: Cavalry_idle_21
+  - first:
+      213: -1070451740532063713
+    second: Cavalry_idle_22
+  - first:
+      213: 2320037814042549302
+    second: Cavalry_idle_23
+  - first:
+      213: -6779194759983750953
+    second: Cavalry_idle_24
+  - first:
+      213: -9127172624659373440
+    second: Cavalry_idle_25
+  - first:
+      213: -337908302252763445
+    second: Cavalry_idle_26
+  - first:
+      213: -6274650623042828601
+    second: Cavalry_idle_27
+  - first:
+      213: -1651946966531924130
+    second: Cavalry_idle_28
+  - first:
+      213: -2373302007358032405
+    second: Cavalry_idle_29
+  - first:
+      213: -2304245260825892137
+    second: Cavalry_idle_30
+  - first:
+      213: 7628136207325975451
+    second: Cavalry_idle_31
+  - first:
+      213: -2279660643598259811
+    second: Cavalry_idle_32
+  - first:
+      213: -2498015748000365835
+    second: Cavalry_idle_33
+  - first:
+      213: 6097560956929370459
+    second: Cavalry_idle_34
+  - first:
+      213: 2271495455790455191
+    second: Cavalry_idle_35
+  - first:
+      213: -3374432551925143332
+    second: Cavalry_idle_36
+  - first:
+      213: 1130956532061651879
+    second: Cavalry_idle_37
+  - first:
+      213: -8836397598316131458
+    second: Cavalry_idle_38
+  - first:
+      213: -3292574073200463751
+    second: Cavalry_idle_39
+  - first:
+      213: 4395000880759939539
+    second: Cavalry_idle_40
+  - first:
+      213: 5025749450906848909
+    second: Cavalry_idle_41
+  - first:
+      213: -5180528853424056850
+    second: Cavalry_idle_42
+  - first:
+      213: -6410653434016748505
+    second: Cavalry_idle_43
+  - first:
+      213: -7848071824445813500
+    second: Cavalry_idle_44
+  - first:
+      213: 5319509694513045770
+    second: Cavalry_idle_45
+  - first:
+      213: -4158141107985151152
+    second: Cavalry_idle_46
+  - first:
+      213: -3269646857143575923
+    second: Cavalry_idle_47
+  - first:
+      213: -3131384760352665859
+    second: Cavalry_idle_48
+  - first:
+      213: -2879134743930085839
+    second: Cavalry_idle_49
+  - first:
+      213: -59334244384876393
+    second: Cavalry_idle_50
+  - first:
+      213: -8661281193436957228
+    second: Cavalry_idle_51
+  - first:
+      213: 8654287965817989897
+    second: Cavalry_idle_52
+  - first:
+      213: 1470358079967855626
+    second: Cavalry_idle_53
+  - first:
+      213: 2703641482440008518
+    second: Cavalry_idle_54
+  - first:
+      213: 3814813418323820696
+    second: Cavalry_idle_55
+  - first:
+      213: 4094241345741962786
+    second: Cavalry_idle_56
+  - first:
+      213: 5044233321908609555
+    second: Cavalry_idle_57
+  - first:
+      213: 5335476871390790111
+    second: Cavalry_idle_58
+  - first:
+      213: 8561143785057254591
+    second: Cavalry_idle_59
+  - first:
+      213: -5303883445470914816
+    second: Cavalry_idle_60
+  - first:
+      213: 3606371353334821705
+    second: Cavalry_idle_61
+  - first:
+      213: -5590310744016113280
+    second: Cavalry_idle_62
+  - first:
+      213: 4915417669335000046
+    second: Cavalry_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cavalry_idle_0
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f47fc310bc9c7ad0800000000000000
+      internalID: -2703113396268600078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_1
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c61a7e0c5beb29c0800000000000000
+      internalID: -3950805467475077432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_2
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eff9384a78f92d0800000000000000
+      internalID: -3269745663795003898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238d6d451632d9f20800000000000000
+      internalID: 3430937392068352050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a688f92d20e51c0800000000000000
+      internalID: -4513166672935753080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2f552c0450b5f30800000000000000
+      internalID: 4565248422966588141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab3df1f882780130800000000000000
+      internalID: 3533199840173177766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1918
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17eba7427760b5140800000000000000
+      internalID: 4709364944128884337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_8
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1657
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4201d927ab03e8270800000000000000
+      internalID: 8254588744361644068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_9
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1657
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ab5784ff099d380800000000000000
+      internalID: -8945959758688044544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_10
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1657
+        width: 76
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aa5c580eb65f090800000000000000
+      internalID: -8001370550892647905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_11
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1657
+        width: 76
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512fd90abd20c45e0800000000000000
+      internalID: -1924159798478245355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1657
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef1e1030f3c7d2a0800000000000000
+      internalID: -6712681283205586968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 1657
+        width: 78
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288c46a39e7625480800000000000000
+      internalID: -8911946461208065918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1657
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4438de0a771114bd0800000000000000
+      internalID: -2647815900418440380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1657
+        width: 80
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27657da7c9ff849b0800000000000000
+      internalID: -5095541930828802446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1399
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a8a832b06890ab0800000000000000
+      internalID: -5041350925465515370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1399
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808ba4305b2a0b710800000000000000
+      internalID: 1707043157101426696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_18
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1399
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aea568dfe3ae61b0800000000000000
+      internalID: -5661407431035081052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_19
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1399
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056a9ef55bc408e20800000000000000
+      internalID: 3350762464645588560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1399
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a64553dc37bc7c0800000000000000
+      internalID: -4050016114689414609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1399
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5c36df02989ee10800000000000000
+      internalID: 2227462265494554087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1399
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12436040ddf421f0800000000000000
+      internalID: -1070451740532063713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1399
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cda7b891e623020800000000000000
+      internalID: 2320037814042549302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_24
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1129
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0aaf398467be1a0800000000000000
+      internalID: -6779194759983750953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_25
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1129
+        width: 78
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082228f0bd4c55180800000000000000
+      internalID: -9127172624659373440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_26
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1129
+        width: 79
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6919d70328f4bf0800000000000000
+      internalID: -337908302252763445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_27
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1129
+        width: 80
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c649dbb086fbe8a0800000000000000
+      internalID: -6274650623042828601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1129
+        width: 79
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f94108cfa1319e0800000000000000
+      internalID: -1651946966531924130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1129
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5f3ba0666501fd0800000000000000
+      internalID: -2373302007358032405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1129
+        width: 76
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da6819c42da500e0800000000000000
+      internalID: -2304245260825892137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 1129
+        width: 75
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93d5f707759cd960800000000000000
+      internalID: 7628136207325975451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_32
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9923e909b40d50e0800000000000000
+      internalID: -2279660643598259811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_33
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f24b1989e3455dd0800000000000000
+      internalID: -2498015748000365835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_34
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59e0125263ee9450800000000000000
+      internalID: 6097560956929370459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_35
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799dd470519f58f10800000000000000
+      internalID: 2271495455790455191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8acf7f87b9b21d0800000000000000
+      internalID: -3374432551925143332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a341fd49f6f1bf00800000000000000
+      internalID: 1130956532061651879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b804a933fce5580800000000000000
+      internalID: -8836397598316131458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 862
+        width: 54
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970b932435d6e42d0800000000000000
+      internalID: -3292574073200463751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_40
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 601
+        width: 79
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1a93de30e2efc30800000000000000
+      internalID: 4395000880759939539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_41
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 601
+        width: 78
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eca6f7f7c0fb540800000000000000
+      internalID: 5025749450906848909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_42
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 601
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee55ff694701b18b0800000000000000
+      internalID: -5180528853424056850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_43
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 601
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c2b47baa8c807a0800000000000000
+      internalID: -6410653434016748505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 601
+        width: 77
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dc72ca14c061390800000000000000
+      internalID: -7848071824445813500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 601
+        width: 78
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0162b812e1b2d940800000000000000
+      internalID: 5319509694513045770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 601
+        width: 79
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b889c61b05b46c0800000000000000
+      internalID: -4158141107985151152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 601
+        width: 80
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a1cfab181ef92d0800000000000000
+      internalID: -3269646857143575923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_48
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe8b18b6261b84d0800000000000000
+      internalID: -3131384760352665859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_49
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13edf8764324b08d0800000000000000
+      internalID: -2879134743930085839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_50
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7985c60b1d33d2ff0800000000000000
+      internalID: -59334244384876393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_51
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d53b6dd4a2fcc780800000000000000
+      internalID: -8661281193436957228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90be4827d053a1870800000000000000
+      internalID: 8654287965817989897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a040c1922e2c76410800000000000000
+      internalID: 1470358079967855626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643e8d09a93458520800000000000000
+      internalID: 2703641482440008518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 343
+        width: 102
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890c59b9790f0f430800000000000000
+      internalID: 3814813418323820696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_56
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 73
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ebaadcfcaa1d830800000000000000
+      internalID: 4094241345741962786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_57
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 73
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3122d841b77b00640800000000000000
+      internalID: 5044233321908609555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_58
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 73
+        width: 79
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd18f8a22fb6b0a40800000000000000
+      internalID: 5335476871390790111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_59
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 73
+        width: 80
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc7163e9ea4fc670800000000000000
+      internalID: 8561143785057254591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 73
+        width: 79
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00791a68b12d466b0800000000000000
+      internalID: -5303883445470914816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 73
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943baa373a76c0230800000000000000
+      internalID: 3606371353334821705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 73
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081bede3ff93b62b0800000000000000
+      internalID: -5590310744016113280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 73
+        width: 75
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee32467c352173440800000000000000
+      internalID: 4915417669335000046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cavalry_idle_0: -2703113396268600078
+      Cavalry_idle_1: -3950805467475077432
+      Cavalry_idle_10: -8001370550892647905
+      Cavalry_idle_11: -1924159798478245355
+      Cavalry_idle_12: -6712681283205586968
+      Cavalry_idle_13: -8911946461208065918
+      Cavalry_idle_14: -2647815900418440380
+      Cavalry_idle_15: -5095541930828802446
+      Cavalry_idle_16: -5041350925465515370
+      Cavalry_idle_17: 1707043157101426696
+      Cavalry_idle_18: -5661407431035081052
+      Cavalry_idle_19: 3350762464645588560
+      Cavalry_idle_2: -3269745663795003898
+      Cavalry_idle_20: -4050016114689414609
+      Cavalry_idle_21: 2227462265494554087
+      Cavalry_idle_22: -1070451740532063713
+      Cavalry_idle_23: 2320037814042549302
+      Cavalry_idle_24: -6779194759983750953
+      Cavalry_idle_25: -9127172624659373440
+      Cavalry_idle_26: -337908302252763445
+      Cavalry_idle_27: -6274650623042828601
+      Cavalry_idle_28: -1651946966531924130
+      Cavalry_idle_29: -2373302007358032405
+      Cavalry_idle_3: 3430937392068352050
+      Cavalry_idle_30: -2304245260825892137
+      Cavalry_idle_31: 7628136207325975451
+      Cavalry_idle_32: -2279660643598259811
+      Cavalry_idle_33: -2498015748000365835
+      Cavalry_idle_34: 6097560956929370459
+      Cavalry_idle_35: 2271495455790455191
+      Cavalry_idle_36: -3374432551925143332
+      Cavalry_idle_37: 1130956532061651879
+      Cavalry_idle_38: -8836397598316131458
+      Cavalry_idle_39: -3292574073200463751
+      Cavalry_idle_4: -4513166672935753080
+      Cavalry_idle_40: 4395000880759939539
+      Cavalry_idle_41: 5025749450906848909
+      Cavalry_idle_42: -5180528853424056850
+      Cavalry_idle_43: -6410653434016748505
+      Cavalry_idle_44: -7848071824445813500
+      Cavalry_idle_45: 5319509694513045770
+      Cavalry_idle_46: -4158141107985151152
+      Cavalry_idle_47: -3269646857143575923
+      Cavalry_idle_48: -3131384760352665859
+      Cavalry_idle_49: -2879134743930085839
+      Cavalry_idle_5: 4565248422966588141
+      Cavalry_idle_50: -59334244384876393
+      Cavalry_idle_51: -8661281193436957228
+      Cavalry_idle_52: 8654287965817989897
+      Cavalry_idle_53: 1470358079967855626
+      Cavalry_idle_54: 2703641482440008518
+      Cavalry_idle_55: 3814813418323820696
+      Cavalry_idle_56: 4094241345741962786
+      Cavalry_idle_57: 5044233321908609555
+      Cavalry_idle_58: 5335476871390790111
+      Cavalry_idle_59: 8561143785057254591
+      Cavalry_idle_6: 3533199840173177766
+      Cavalry_idle_60: -5303883445470914816
+      Cavalry_idle_61: 3606371353334821705
+      Cavalry_idle_62: -5590310744016113280
+      Cavalry_idle_63: 4915417669335000046
+      Cavalry_idle_7: 4709364944128884337
+      Cavalry_idle_8: 8254588744361644068
+      Cavalry_idle_9: -8945959758688044544
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

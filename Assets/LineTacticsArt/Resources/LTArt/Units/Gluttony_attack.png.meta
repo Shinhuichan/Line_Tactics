@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: 26b37ba14a3359946986576241d5fdb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7083093498042202146
+    second: Gluttony_attack_0
+  - first:
+      213: 1114289351062687344
+    second: Gluttony_attack_1
+  - first:
+      213: -234259781338895366
+    second: Gluttony_attack_2
+  - first:
+      213: 2616052797895015091
+    second: Gluttony_attack_3
+  - first:
+      213: -7230579929463309898
+    second: Gluttony_attack_4
+  - first:
+      213: -9007597074210168862
+    second: Gluttony_attack_5
+  - first:
+      213: -1363256403245662211
+    second: Gluttony_attack_6
+  - first:
+      213: -5970209522247055332
+    second: Gluttony_attack_7
+  - first:
+      213: 5790120793219893175
+    second: Gluttony_attack_8
+  - first:
+      213: -5516401072368093288
+    second: Gluttony_attack_9
+  - first:
+      213: 7433648616902234696
+    second: Gluttony_attack_10
+  - first:
+      213: -4955922590194351933
+    second: Gluttony_attack_11
+  - first:
+      213: -2200200598697421342
+    second: Gluttony_attack_12
+  - first:
+      213: -4153311648446987991
+    second: Gluttony_attack_13
+  - first:
+      213: -650853043877409754
+    second: Gluttony_attack_14
+  - first:
+      213: -9168012886612809741
+    second: Gluttony_attack_15
+  - first:
+      213: 2064543387440899863
+    second: Gluttony_attack_16
+  - first:
+      213: 7233838106639655816
+    second: Gluttony_attack_17
+  - first:
+      213: -2526726022049582384
+    second: Gluttony_attack_18
+  - first:
+      213: -7631827191444679378
+    second: Gluttony_attack_19
+  - first:
+      213: -7673652364012407970
+    second: Gluttony_attack_20
+  - first:
+      213: -7312711963713747906
+    second: Gluttony_attack_21
+  - first:
+      213: -175789914767200732
+    second: Gluttony_attack_22
+  - first:
+      213: 1103598394100375218
+    second: Gluttony_attack_23
+  - first:
+      213: 4604468470285159242
+    second: Gluttony_attack_24
+  - first:
+      213: 1556154793743425263
+    second: Gluttony_attack_25
+  - first:
+      213: 5262152815484625336
+    second: Gluttony_attack_26
+  - first:
+      213: -5937039091325888832
+    second: Gluttony_attack_27
+  - first:
+      213: 1176907961505814644
+    second: Gluttony_attack_28
+  - first:
+      213: 5002511972649690017
+    second: Gluttony_attack_29
+  - first:
+      213: 6394946208152554846
+    second: Gluttony_attack_30
+  - first:
+      213: 1634147326124571514
+    second: Gluttony_attack_31
+  - first:
+      213: 2746170766776862352
+    second: Gluttony_attack_32
+  - first:
+      213: 8425081382275526581
+    second: Gluttony_attack_33
+  - first:
+      213: -5102397961421901906
+    second: Gluttony_attack_34
+  - first:
+      213: -2924136471047434843
+    second: Gluttony_attack_35
+  - first:
+      213: 5541845779544501543
+    second: Gluttony_attack_36
+  - first:
+      213: 5413734305476209430
+    second: Gluttony_attack_37
+  - first:
+      213: 5155480407073564958
+    second: Gluttony_attack_38
+  - first:
+      213: -7014139990615387019
+    second: Gluttony_attack_39
+  - first:
+      213: 2776432258446444160
+    second: Gluttony_attack_40
+  - first:
+      213: 4093956034568188787
+    second: Gluttony_attack_41
+  - first:
+      213: 5900018529879026701
+    second: Gluttony_attack_42
+  - first:
+      213: -242336360777597930
+    second: Gluttony_attack_43
+  - first:
+      213: 3630323688232481529
+    second: Gluttony_attack_44
+  - first:
+      213: -4373396337896833644
+    second: Gluttony_attack_45
+  - first:
+      213: -639136502760054386
+    second: Gluttony_attack_46
+  - first:
+      213: 1807633721522435117
+    second: Gluttony_attack_47
+  - first:
+      213: -1429986893422289500
+    second: Gluttony_attack_48
+  - first:
+      213: -1771675979723565982
+    second: Gluttony_attack_49
+  - first:
+      213: -207829320156298203
+    second: Gluttony_attack_50
+  - first:
+      213: 3606516056696483070
+    second: Gluttony_attack_51
+  - first:
+      213: 88169972110726091
+    second: Gluttony_attack_52
+  - first:
+      213: 1537587378246894441
+    second: Gluttony_attack_53
+  - first:
+      213: 902268690712836157
+    second: Gluttony_attack_54
+  - first:
+      213: -7787537518768602810
+    second: Gluttony_attack_55
+  - first:
+      213: 5157601779829468374
+    second: Gluttony_attack_56
+  - first:
+      213: 220700853555586230
+    second: Gluttony_attack_57
+  - first:
+      213: 1757260874183701272
+    second: Gluttony_attack_58
+  - first:
+      213: -3119114063186732661
+    second: Gluttony_attack_59
+  - first:
+      213: -8904530200617678610
+    second: Gluttony_attack_60
+  - first:
+      213: 773935829213532734
+    second: Gluttony_attack_61
+  - first:
+      213: 3153130847038625424
+    second: Gluttony_attack_62
+  - first:
+      213: -626937356170973850
+    second: Gluttony_attack_63
+  - first:
+      213: 5582075755838844414
+    second: Gluttony_attack_64
+  - first:
+      213: -1976513260724986973
+    second: Gluttony_attack_65
+  - first:
+      213: -5396985164656367128
+    second: Gluttony_attack_66
+  - first:
+      213: -289410273424266635
+    second: Gluttony_attack_67
+  - first:
+      213: -2665798646920097427
+    second: Gluttony_attack_68
+  - first:
+      213: -7792162464463869486
+    second: Gluttony_attack_69
+  - first:
+      213: -5051948715616248937
+    second: Gluttony_attack_70
+  - first:
+      213: -1503987897085144515
+    second: Gluttony_attack_71
+  - first:
+      213: 6614323689462317564
+    second: Gluttony_attack_72
+  - first:
+      213: -2546712857466501024
+    second: Gluttony_attack_73
+  - first:
+      213: -6770685118701349070
+    second: Gluttony_attack_74
+  - first:
+      213: 1049511226657639935
+    second: Gluttony_attack_75
+  - first:
+      213: 7346379674040702853
+    second: Gluttony_attack_76
+  - first:
+      213: 3367338801824661356
+    second: Gluttony_attack_77
+  - first:
+      213: -4366321314896305221
+    second: Gluttony_attack_78
+  - first:
+      213: 3065244849312450015
+    second: Gluttony_attack_79
+  - first:
+      213: -8935546392863210501
+    second: Gluttony_attack_80
+  - first:
+      213: 703404874852506549
+    second: Gluttony_attack_81
+  - first:
+      213: 6927748990462362805
+    second: Gluttony_attack_82
+  - first:
+      213: -1959607646406295154
+    second: Gluttony_attack_83
+  - first:
+      213: -7499081771646681829
+    second: Gluttony_attack_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gluttony_attack_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1593
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2283fa532043c4260800000000000000
+      internalID: 7083093498042202146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1593
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e8713d240c67f00800000000000000
+      internalID: 1114289351062687344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_2
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1593
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb622458fdbfbcf0800000000000000
+      internalID: -234259781338895366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_3
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1593
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baf234c8261e4420800000000000000
+      internalID: 2616052797895015091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_4
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1593
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b935480dd1d7ab90800000000000000
+      internalID: -7230579929463309898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1593
+        width: 68
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efdadf6f269ef280800000000000000
+      internalID: -9007597074210168862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1593
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfff3ca268db41de0800000000000000
+      internalID: -1363256403245662211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 1593
+        width: 82
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c184fcf221e852da0800000000000000
+      internalID: -5970209522247055332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1593
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7897e1f24aa5050800000000000000
+      internalID: 5790120793219893175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 1593
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8977aeaa37ec173b0800000000000000
+      internalID: -5516401072368093288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1372
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842188b2800a92760800000000000000
+      internalID: 7433648616902234696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1372
+        width: 72
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0c12d69a6093bb0800000000000000
+      internalID: -4955922590194351933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_12
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1372
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5d90076315771e0800000000000000
+      internalID: -2200200598697421342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_13
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1372
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92143d89f097c56c0800000000000000
+      internalID: -4153311648446987991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_14
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1372
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c84beda94b7f6f0800000000000000
+      internalID: -650853043877409754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1372
+        width: 70
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f76d359adca4c080800000000000000
+      internalID: -9168012886612809741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 1372
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717ebcfb54bb6ac10800000000000000
+      internalID: 2064543387440899863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1372
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883e0f47e61c36460800000000000000
+      internalID: 7233838106639655816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1372
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2bff2f1144fecd0800000000000000
+      internalID: -2526726022049582384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_19
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 1372
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25d5c2ca9d461690800000000000000
+      internalID: -7631827191444679378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_20
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e533439e4d5b18590800000000000000
+      internalID: -7673652364012407970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_21
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34c712a637048a90800000000000000
+      internalID: -7312711963713747906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_22
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1151
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e643ff0087f8df0800000000000000
+      internalID: -175789914767200732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_23
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1151
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be5b0f64e4c05f00800000000000000
+      internalID: 1103598394100375218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_24
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1151
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b45de9dab56ef30800000000000000
+      internalID: 4604468470285159242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1151
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee19904a82989510800000000000000
+      internalID: 1556154793743425263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1151
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b168c80b1ce60940800000000000000
+      internalID: 5262152815484625336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 1151
+        width: 85
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c699e7f6666b9da0800000000000000
+      internalID: -5937039091325888832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 1216
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47812e23e87355010800000000000000
+      internalID: 1176907961505814644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 1151
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a36c6a722e7c6540800000000000000
+      internalID: 5002511972649690017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_30
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d0aa6c1b96fb850800000000000000
+      internalID: 6394946208152554846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1194
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b3f44c558ada610800000000000000
+      internalID: 1634147326124571514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1202
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0960c4633cb5c1620800000000000000
+      internalID: 2746170766776862352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_33
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 932
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf2a4211e6ebe470800000000000000
+      internalID: 8425081382275526581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_34
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 932
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf25c67614a039b0800000000000000
+      internalID: -5102397961421901906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_35
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 932
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad04705f516b67d0800000000000000
+      internalID: -2924136471047434843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_36
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 932
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d6fb1ef5798ec40800000000000000
+      internalID: 5541845779544501543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_37
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 932
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b614aeaa2712b40800000000000000
+      internalID: 5413734305476209430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 932
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e192b168d12fb8740800000000000000
+      internalID: 5155480407073564958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 932
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574128e47d4c8ae90800000000000000
+      internalID: -7014139990615387019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 932
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086c2abcd6ed78620800000000000000
+      internalID: 2776432258446444160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 932
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373f08e9257a0d830800000000000000
+      internalID: 4093956034568188787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 932
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c69a1e79311e150800000000000000
+      internalID: 5900018529879026701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_43
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 713
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cb0b32d5c03acf0800000000000000
+      internalID: -242336360777597930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_44
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 713
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f278c00920816230800000000000000
+      internalID: 3630323688232481529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_45
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 713
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d3aa1b3339e43c0800000000000000
+      internalID: -4373396337896833644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_46
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 713
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81600eacb45127f0800000000000000
+      internalID: -639136502760054386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_47
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 713
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24bc5fda41061910800000000000000
+      internalID: 1807633721522435117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 713
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad99103f7aa72ce0800000000000000
+      internalID: -1429986893422289500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 713
+        width: 81
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2641c7b451eb967e0800000000000000
+      internalID: -1771675979723565982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 713
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5244c2e9554ad1df0800000000000000
+      internalID: -207829320156298203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 713
+        width: 82
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce224de3bec0230800000000000000
+      internalID: 3606516056696483070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_52
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 713
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3148b5f1e393100800000000000000
+      internalID: 88169972110726091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_53
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 492
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963c783f29b965510800000000000000
+      internalID: 1537587378246894441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_54
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 492
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3835e10890858c00800000000000000
+      internalID: 902268690712836157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_55
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 492
+        width: 72
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64145c603eb1de390800000000000000
+      internalID: -7787537518768602810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_56
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 492
+        width: 71
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc68ab1e7b739740800000000000000
+      internalID: 5157601779829468374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_57
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 492
+        width: 71
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b46ec9c146101300800000000000000
+      internalID: 220700853555586230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 492
+        width: 70
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8137967647b036810800000000000000
+      internalID: 1757260874183701272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 492
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8954d9094ea6b4d0800000000000000
+      internalID: -3119114063186732661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 492
+        width: 75
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee80274f5f0cc6480800000000000000
+      internalID: -8904530200617678610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 562
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32583349829dba00800000000000000
+      internalID: 773935829213532734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 492
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0965014accb22cb20800000000000000
+      internalID: 3153130847038625424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_63
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 492
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da105dbcbac47f0800000000000000
+      internalID: -626937356170973850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_64
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd28182354877d40800000000000000
+      internalID: 5582075755838844414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_65
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab53a059a30294e0800000000000000
+      internalID: -1976513260724986973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_66
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 271
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9aa92569e0a15b0800000000000000
+      internalID: -5396985164656367128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_67
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 271
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57aa232c3eecbfbf0800000000000000
+      internalID: -289410273424266635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_68
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 271
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d615c9f214e210bd0800000000000000
+      internalID: -2665798646920097427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 271
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9af71f58dacd390800000000000000
+      internalID: -7792162464463869486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 271
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bd336d86fd3e9b0800000000000000
+      internalID: -5051948715616248937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 271
+        width: 86
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32d0cfd9f2c02be0800000000000000
+      internalID: -1503987897085144515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 320
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf14ad3f95ccacb50800000000000000
+      internalID: 6614323689462317564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 271
+        width: 80
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0680ac1362248acd0800000000000000
+      internalID: -2546712857466501024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_74
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23758c5d1c1b902a0800000000000000
+      internalID: -6770685118701349070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_75
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 52
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd86bc66ec909e00800000000000000
+      internalID: 1049511226657639935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_76
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 52
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5879858046593f560800000000000000
+      internalID: 7346379674040702853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_77
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 52
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ff521acc03bbe20800000000000000
+      internalID: 3367338801824661356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_78
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 52
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3a36ad5e5b763c0800000000000000
+      internalID: -4366321314896305221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_79
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 52
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd54dd833ffe98a20800000000000000
+      internalID: 3065244849312450015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 52
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf38d53f5ef8ef380800000000000000
+      internalID: -8935546392863210501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 52
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9cd2c10ff2c900800000000000000
+      internalID: 703404874852506549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 52
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b48495800f442060800000000000000
+      internalID: 6927748990462362805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 52
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8140d06a331ec4e0800000000000000
+      internalID: -1959607646406295154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 52
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d746b4cd8ede790800000000000000
+      internalID: -7499081771646681829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gluttony_attack_0: 7083093498042202146
+      Gluttony_attack_1: 1114289351062687344
+      Gluttony_attack_10: 7433648616902234696
+      Gluttony_attack_11: -4955922590194351933
+      Gluttony_attack_12: -2200200598697421342
+      Gluttony_attack_13: -4153311648446987991
+      Gluttony_attack_14: -650853043877409754
+      Gluttony_attack_15: -9168012886612809741
+      Gluttony_attack_16: 2064543387440899863
+      Gluttony_attack_17: 7233838106639655816
+      Gluttony_attack_18: -2526726022049582384
+      Gluttony_attack_19: -7631827191444679378
+      Gluttony_attack_2: -234259781338895366
+      Gluttony_attack_20: -7673652364012407970
+      Gluttony_attack_21: -7312711963713747906
+      Gluttony_attack_22: -175789914767200732
+      Gluttony_attack_23: 1103598394100375218
+      Gluttony_attack_24: 4604468470285159242
+      Gluttony_attack_25: 1556154793743425263
+      Gluttony_attack_26: 5262152815484625336
+      Gluttony_attack_27: -5937039091325888832
+      Gluttony_attack_28: 1176907961505814644
+      Gluttony_attack_29: 5002511972649690017
+      Gluttony_attack_3: 2616052797895015091
+      Gluttony_attack_30: 6394946208152554846
+      Gluttony_attack_31: 1634147326124571514
+      Gluttony_attack_32: 2746170766776862352
+      Gluttony_attack_33: 8425081382275526581
+      Gluttony_attack_34: -5102397961421901906
+      Gluttony_attack_35: -2924136471047434843
+      Gluttony_attack_36: 5541845779544501543
+      Gluttony_attack_37: 5413734305476209430
+      Gluttony_attack_38: 5155480407073564958
+      Gluttony_attack_39: -7014139990615387019
+      Gluttony_attack_4: -7230579929463309898
+      Gluttony_attack_40: 2776432258446444160
+      Gluttony_attack_41: 4093956034568188787
+      Gluttony_attack_42: 5900018529879026701
+      Gluttony_attack_43: -242336360777597930
+      Gluttony_attack_44: 3630323688232481529
+      Gluttony_attack_45: -4373396337896833644
+      Gluttony_attack_46: -639136502760054386
+      Gluttony_attack_47: 1807633721522435117
+      Gluttony_attack_48: -1429986893422289500
+      Gluttony_attack_49: -1771675979723565982
+      Gluttony_attack_5: -9007597074210168862
+      Gluttony_attack_50: -207829320156298203
+      Gluttony_attack_51: 3606516056696483070
+      Gluttony_attack_52: 88169972110726091
+      Gluttony_attack_53: 1537587378246894441
+      Gluttony_attack_54: 902268690712836157
+      Gluttony_attack_55: -7787537518768602810
+      Gluttony_attack_56: 5157601779829468374
+      Gluttony_attack_57: 220700853555586230
+      Gluttony_attack_58: 1757260874183701272
+      Gluttony_attack_59: -3119114063186732661
+      Gluttony_attack_6: -1363256403245662211
+      Gluttony_attack_60: -8904530200617678610
+      Gluttony_attack_61: 773935829213532734
+      Gluttony_attack_62: 3153130847038625424
+      Gluttony_attack_63: -626937356170973850
+      Gluttony_attack_64: 5582075755838844414
+      Gluttony_attack_65: -1976513260724986973
+      Gluttony_attack_66: -5396985164656367128
+      Gluttony_attack_67: -289410273424266635
+      Gluttony_attack_68: -2665798646920097427
+      Gluttony_attack_69: -7792162464463869486
+      Gluttony_attack_7: -5970209522247055332
+      Gluttony_attack_70: -5051948715616248937
+      Gluttony_attack_71: -1503987897085144515
+      Gluttony_attack_72: 6614323689462317564
+      Gluttony_attack_73: -2546712857466501024
+      Gluttony_attack_74: -6770685118701349070
+      Gluttony_attack_75: 1049511226657639935
+      Gluttony_attack_76: 7346379674040702853
+      Gluttony_attack_77: 3367338801824661356
+      Gluttony_attack_78: -4366321314896305221
+      Gluttony_attack_79: 3065244849312450015
+      Gluttony_attack_8: 5790120793219893175
+      Gluttony_attack_80: -8935546392863210501
+      Gluttony_attack_81: 703404874852506549
+      Gluttony_attack_82: 6927748990462362805
+      Gluttony_attack_83: -1959607646406295154
+      Gluttony_attack_84: -7499081771646681829
+      Gluttony_attack_9: -5516401072368093288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3042 @@
+fileFormatVersion: 2
+guid: e647edd369f05134f9eb3e2a66d8d368
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 932847801955487970
+    second: Succubus_walk_0
+  - first:
+      213: 5475588739255256438
+    second: Succubus_walk_1
+  - first:
+      213: 3975898570925305870
+    second: Succubus_walk_2
+  - first:
+      213: 7325016216159826008
+    second: Succubus_walk_3
+  - first:
+      213: -3524741408188956696
+    second: Succubus_walk_4
+  - first:
+      213: 8376814910757373469
+    second: Succubus_walk_5
+  - first:
+      213: -4498318998899380312
+    second: Succubus_walk_6
+  - first:
+      213: -4073800396985640107
+    second: Succubus_walk_7
+  - first:
+      213: 8295816772780317105
+    second: Succubus_walk_8
+  - first:
+      213: -6140138481298944064
+    second: Succubus_walk_9
+  - first:
+      213: -6152357732037706006
+    second: Succubus_walk_10
+  - first:
+      213: -7200833244177496181
+    second: Succubus_walk_11
+  - first:
+      213: -2345846900590647257
+    second: Succubus_walk_12
+  - first:
+      213: -4016269221179884326
+    second: Succubus_walk_13
+  - first:
+      213: 7358790050584374127
+    second: Succubus_walk_14
+  - first:
+      213: 1659608471311616958
+    second: Succubus_walk_15
+  - first:
+      213: 7302796365418417789
+    second: Succubus_walk_16
+  - first:
+      213: 2229732059386798552
+    second: Succubus_walk_17
+  - first:
+      213: -2933603701405579735
+    second: Succubus_walk_18
+  - first:
+      213: 7730833812384150154
+    second: Succubus_walk_19
+  - first:
+      213: 1837309406224645770
+    second: Succubus_walk_20
+  - first:
+      213: 4729330764776888840
+    second: Succubus_walk_21
+  - first:
+      213: -3398185263477609649
+    second: Succubus_walk_22
+  - first:
+      213: -2107516523331510771
+    second: Succubus_walk_23
+  - first:
+      213: -301043043728476677
+    second: Succubus_walk_24
+  - first:
+      213: -2282074168717616643
+    second: Succubus_walk_25
+  - first:
+      213: 2811664024526683278
+    second: Succubus_walk_26
+  - first:
+      213: -8652002219965035574
+    second: Succubus_walk_27
+  - first:
+      213: -3128098753159966295
+    second: Succubus_walk_28
+  - first:
+      213: -1138341019881684119
+    second: Succubus_walk_29
+  - first:
+      213: -8348181440605604545
+    second: Succubus_walk_30
+  - first:
+      213: -3278909983064763559
+    second: Succubus_walk_31
+  - first:
+      213: 5986914179635465181
+    second: Succubus_walk_32
+  - first:
+      213: 1562179774966471327
+    second: Succubus_walk_33
+  - first:
+      213: 2857025310069104580
+    second: Succubus_walk_34
+  - first:
+      213: 6036484977791113002
+    second: Succubus_walk_35
+  - first:
+      213: 5734843384203336549
+    second: Succubus_walk_36
+  - first:
+      213: -6721865245592800979
+    second: Succubus_walk_37
+  - first:
+      213: -5280052877488050742
+    second: Succubus_walk_38
+  - first:
+      213: 1927070865768678456
+    second: Succubus_walk_39
+  - first:
+      213: -9182904820280662340
+    second: Succubus_walk_40
+  - first:
+      213: 3976136660862702565
+    second: Succubus_walk_41
+  - first:
+      213: -5959379560093713309
+    second: Succubus_walk_42
+  - first:
+      213: 2430993685917691563
+    second: Succubus_walk_43
+  - first:
+      213: -5559385188109825217
+    second: Succubus_walk_44
+  - first:
+      213: 3066290416183535661
+    second: Succubus_walk_45
+  - first:
+      213: 3588382434203517784
+    second: Succubus_walk_46
+  - first:
+      213: 1466476476875146888
+    second: Succubus_walk_47
+  - first:
+      213: 5274298253465438695
+    second: Succubus_walk_48
+  - first:
+      213: -7939532155754263736
+    second: Succubus_walk_49
+  - first:
+      213: -547279157965736468
+    second: Succubus_walk_50
+  - first:
+      213: 2503774416879475082
+    second: Succubus_walk_51
+  - first:
+      213: 1718660538757244459
+    second: Succubus_walk_52
+  - first:
+      213: 5121707597147808869
+    second: Succubus_walk_53
+  - first:
+      213: 5488802368944304175
+    second: Succubus_walk_54
+  - first:
+      213: -6020623917625017173
+    second: Succubus_walk_55
+  - first:
+      213: 2689592657204646191
+    second: Succubus_walk_56
+  - first:
+      213: 3938253191940560459
+    second: Succubus_walk_57
+  - first:
+      213: -5806081933479641092
+    second: Succubus_walk_58
+  - first:
+      213: -6262332863760345658
+    second: Succubus_walk_59
+  - first:
+      213: -3049331940424785193
+    second: Succubus_walk_60
+  - first:
+      213: -7046130102969177423
+    second: Succubus_walk_61
+  - first:
+      213: 131976048844017888
+    second: Succubus_walk_62
+  - first:
+      213: 3190173333017152604
+    second: Succubus_walk_63
+  - first:
+      213: -3602757711268341234
+    second: Succubus_walk_64
+  - first:
+      213: -6050590557004678775
+    second: Succubus_walk_65
+  - first:
+      213: 5371064902853207722
+    second: Succubus_walk_66
+  - first:
+      213: -4841578586469736748
+    second: Succubus_walk_67
+  - first:
+      213: 3446240987666831815
+    second: Succubus_walk_68
+  - first:
+      213: 3999428438243847315
+    second: Succubus_walk_69
+  - first:
+      213: -1850198364182774163
+    second: Succubus_walk_70
+  - first:
+      213: -4196779388569266122
+    second: Succubus_walk_71
+  - first:
+      213: 693815762736952325
+    second: Succubus_walk_72
+  - first:
+      213: 7605510423126237842
+    second: Succubus_walk_73
+  - first:
+      213: -7481777586213137529
+    second: Succubus_walk_74
+  - first:
+      213: 5875454066863268606
+    second: Succubus_walk_75
+  - first:
+      213: 1140699124085678499
+    second: Succubus_walk_76
+  - first:
+      213: 1682648821160752404
+    second: Succubus_walk_77
+  - first:
+      213: 1213945334295551537
+    second: Succubus_walk_78
+  - first:
+      213: -4929616451003082532
+    second: Succubus_walk_79
+  - first:
+      213: -4351641056123620363
+    second: Succubus_walk_80
+  - first:
+      213: 1282961622478896939
+    second: Succubus_walk_81
+  - first:
+      213: -4114066830221730759
+    second: Succubus_walk_82
+  - first:
+      213: -1546394981778109247
+    second: Succubus_walk_83
+  - first:
+      213: -4310690465493349526
+    second: Succubus_walk_84
+  - first:
+      213: 3616832385852035794
+    second: Succubus_walk_85
+  - first:
+      213: -345452118084320436
+    second: Succubus_walk_86
+  - first:
+      213: 8467968685426718697
+    second: Succubus_walk_87
+  - first:
+      213: -4465536023082647628
+    second: Succubus_walk_88
+  - first:
+      213: 1320284242299363558
+    second: Succubus_walk_89
+  - first:
+      213: -7662505825038280424
+    second: Succubus_walk_90
+  - first:
+      213: 6966900558285010403
+    second: Succubus_walk_91
+  - first:
+      213: -3735232469085150341
+    second: Succubus_walk_92
+  - first:
+      213: 6432327544203078234
+    second: Succubus_walk_93
+  - first:
+      213: -2674834384630893275
+    second: Succubus_walk_94
+  - first:
+      213: -7821609029696539322
+    second: Succubus_walk_95
+  - first:
+      213: -4698260993954551932
+    second: Succubus_walk_96
+  - first:
+      213: 2904902778889160218
+    second: Succubus_walk_97
+  - first:
+      213: 3282273100860902521
+    second: Succubus_walk_98
+  - first:
+      213: 4285789966744058286
+    second: Succubus_walk_99
+  - first:
+      213: -5945985839602477755
+    second: Succubus_walk_100
+  - first:
+      213: 121721770052388865
+    second: Succubus_walk_101
+  - first:
+      213: -4417069598141086408
+    second: Succubus_walk_102
+  - first:
+      213: -8585342610416234016
+    second: Succubus_walk_103
+  - first:
+      213: 7318395863247730130
+    second: Succubus_walk_104
+  - first:
+      213: -7132010186515037364
+    second: Succubus_walk_105
+  - first:
+      213: -5931150195207935904
+    second: Succubus_walk_106
+  - first:
+      213: 2757786209512975763
+    second: Succubus_walk_107
+  - first:
+      213: -2932521638973324220
+    second: Succubus_walk_108
+  - first:
+      213: 7179310405797035031
+    second: Succubus_walk_109
+  - first:
+      213: -496964618090427547
+    second: Succubus_walk_110
+  - first:
+      213: 6110363466050463648
+    second: Succubus_walk_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Succubus_walk_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1623
+        width: 114
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e09f09222422fc00800000000000000
+      internalID: 932847801955487970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1622
+        width: 86
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675407b82f23dfb40800000000000000
+      internalID: 5475588739255256438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_2
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1618
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e007cfe5faa3d2730800000000000000
+      internalID: 3975898570925305870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1614
+        width: 86
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850be22607fa7a560800000000000000
+      internalID: 7325016216159826008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_4
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1614
+        width: 114
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef79c73d5a951fc0800000000000000
+      internalID: -3524741408188956696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1616
+        width: 110
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1683e077cc604470800000000000000
+      internalID: 8376814910757373469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 1620
+        width: 100
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af263024b2c291c0800000000000000
+      internalID: -4498318998899380312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 1623
+        width: 110
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b53d37f14f677c0800000000000000
+      internalID: -4073800396985640107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_8
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b95c47d669a02370800000000000000
+      internalID: 8295816772780317105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf48764598d9caa0800000000000000
+      internalID: -6140138481298944064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeeb3c24d3f6e9aa0800000000000000
+      internalID: -6152357732037706006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_11
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1594
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b870af9e050811c90800000000000000
+      internalID: -7200833244177496181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_12
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1594
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728e7d83ca0e17fd0800000000000000
+      internalID: -2345846900590647257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcfc352c685348c0800000000000000
+      internalID: -4016269221179884326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ba2cdff8caf1660800000000000000
+      internalID: 7358790050584374127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb02c69c1d180710800000000000000
+      internalID: 1659608471311616958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1403
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e47cb3a9eb85560800000000000000
+      internalID: 7302796365418417789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_17
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1401
+        width: 69
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1ec009e7991fe10800000000000000
+      internalID: 2229732059386798552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_18
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1398
+        width: 61
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92603f9f9feb947d0800000000000000
+      internalID: -2933603701405579735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_19
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1394
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a827cb48460794b60800000000000000
+      internalID: 7730833812384150154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_20
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1374
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ef084ab2f6f7910800000000000000
+      internalID: 1837309406224645770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1394
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a5ad30645f1a140800000000000000
+      internalID: 4729330764776888840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 1391
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b2379d18837d0d0800000000000000
+      internalID: -3398185263477609649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 1400
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e1f8c53e890c2e0800000000000000
+      internalID: -2107516523331510771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_24
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5367c52fa72dbf0800000000000000
+      internalID: -301043043728476677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_25
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9dd7e62a17450e0800000000000000
+      internalID: -2282074168717616643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_26
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c78a19889050720800000000000000
+      internalID: 2811664024526683278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_27
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1374
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbc71b32d9ede780800000000000000
+      internalID: -8652002219965035574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1de83e1c2c694d0800000000000000
+      internalID: -3128098753159966295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96342b4afdcc330f0800000000000000
+      internalID: -1138341019881684119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35b138d53d452c80800000000000000
+      internalID: -8348181440605604545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_31
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1186
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95351f82eb8fe72d0800000000000000
+      internalID: -3278909983064763559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_32
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1185
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbcbe1f9bac51350800000000000000
+      internalID: 5986914179635465181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_33
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1182
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a1d228a3afda510800000000000000
+      internalID: 1562179774966471327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_34
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1178
+        width: 67
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf18f0e16136a720800000000000000
+      internalID: 2857025310069104580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_35
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1177
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a279839ca17e5c350800000000000000
+      internalID: 6036484977791113002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 1154
+        width: 67
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b50f56ca1469f40800000000000000
+      internalID: 5734843384203336549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1154
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21b5605c2327b2a0800000000000000
+      internalID: -6721865245592800979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1154
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdab0202eb79b6b0800000000000000
+      internalID: -5280052877488050742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_39
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834852b0eb45eba10800000000000000
+      internalID: 1927070865768678456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_40
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6e2f418b4cf8080800000000000000
+      internalID: -9182904820280662340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_41
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e311210a331e2730800000000000000
+      internalID: 3976136660862702565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_42
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cf3ee3dd70c4da0800000000000000
+      internalID: -5959379560093713309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_43
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae675c90ef9cb120800000000000000
+      internalID: 2430993685917691563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_44
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 964
+        width: 86
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b452550a819d2b0800000000000000
+      internalID: -5559385188109825217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_45
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 963
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28edca33e6ad8a20800000000000000
+      internalID: 3066290416183535661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_46
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 960
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853c3f4dfce7cc130800000000000000
+      internalID: 3588382434203517784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_47
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 957
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8860c930698f95410800000000000000
+      internalID: 1466476476875146888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_48
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 955
+        width: 86
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9454d2152123940800000000000000
+      internalID: 5274298253465438695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_49
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 946
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bc97dd19d11d190800000000000000
+      internalID: -7939532155754263736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_50
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 943
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce53a74618ca768f0800000000000000
+      internalID: -547279157965736468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_51
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 952
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89dfcb01913fb220800000000000000
+      internalID: 2503774416879475082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_52
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b266b1677a8e9d710800000000000000
+      internalID: 1718660538757244459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_53
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5642a637ce5f31740800000000000000
+      internalID: 5121707597147808869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_54
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f207f337ca42c2c40800000000000000
+      internalID: 5488802368944304175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_55
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac7dbf0272727ca0800000000000000
+      internalID: -6020623917625017173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_56
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f219e2b854a535520800000000000000
+      internalID: 2689592657204646191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_57
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b465a2d896c77a630800000000000000
+      internalID: 3938253191940560459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_58
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfff1225e37ac6fa0800000000000000
+      internalID: -5806081933479641092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c55f4e8079b719a0800000000000000
+      internalID: -6262332863760345658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_60
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 741
+        width: 114
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d26ab891c89ea5d0800000000000000
+      internalID: -3049331940424785193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_61
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 740
+        width: 86
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bae55bd00e173e90800000000000000
+      internalID: -7046130102969177423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_62
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 738
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e01536648fd4d100800000000000000
+      internalID: 131976048844017888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_63
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 714
+        width: 86
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c496e7eb5c54c20800000000000000
+      internalID: 3190173333017152604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_64
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 714
+        width: 114
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a1d0823fe600ec0800000000000000
+      internalID: -3602757711268341234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_65
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 714
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989376022fbf70ca0800000000000000
+      internalID: -6050590557004678775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_66
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 736
+        width: 100
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa62220721bd98a40800000000000000
+      internalID: 5371064902853207722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_67
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 740
+        width: 110
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de55596de14fccb0800000000000000
+      internalID: -4841578586469736748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_68
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9d5485be183df20800000000000000
+      internalID: 3446240987666831815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_69
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cae1689f2d08730800000000000000
+      internalID: 3999428438243847315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_70
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e70eaf366c256e0800000000000000
+      internalID: -1850198364182774163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_71
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638d5afa16b02c5c0800000000000000
+      internalID: -4196779388569266122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_72
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504b08d92cde0a900800000000000000
+      internalID: 693815762736952325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_73
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 520
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29268f12f633c8960800000000000000
+      internalID: 7605510423126237842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_74
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 519
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783594dece26b2890800000000000000
+      internalID: -7481777586213137529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_75
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 516
+        width: 61
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef26285285ec98150800000000000000
+      internalID: 5875454066863268606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_76
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 494
+        width: 68
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1e9b64fc394df00800000000000000
+      internalID: 1140699124085678499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_77
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 494
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41534031038f95710800000000000000
+      internalID: 1682648821160752404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_78
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 494
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13edd6b89dcc8d010800000000000000
+      internalID: 1213945334295551537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_79
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 503
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd81a0fb4fb769bb0800000000000000
+      internalID: -4929616451003082532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_80
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 512
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3feb3f38ddb93c0800000000000000
+      internalID: -4351641056123620363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_81
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f30585ccefdc110800000000000000
+      internalID: 1282961622478896939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_82
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c9a62e306e7e6c0800000000000000
+      internalID: -4114066830221730759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_83
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc4bac05f91a8ae0800000000000000
+      internalID: -1546394981778109247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_84
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b0b935cd95d24c0800000000000000
+      internalID: -4310690465493349526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_85
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2d6d264e1913230800000000000000
+      internalID: 3616832385852035794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_86
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 301
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c438daef025b43bf0800000000000000
+      internalID: -345452118084320436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_87
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 299
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7bdf777a4448570800000000000000
+      internalID: 8467968685426718697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_88
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 296
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfb27c75aa3702c0800000000000000
+      internalID: -4465536023082647628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_89
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 274
+        width: 67
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0acc0f587925210800000000000000
+      internalID: 1320284242299363558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_90
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 274
+        width: 67
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8195b31cc8f49a590800000000000000
+      internalID: -7662505825038280424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_91
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 274
+        width: 67
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57c0245276fa060800000000000000
+      internalID: 6966900558285010403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_92
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 274
+        width: 67
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73aca60cd9c92cc0800000000000000
+      internalID: -3735232469085150341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_93
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 274
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6f2f42d7344950800000000000000
+      internalID: 6432327544203078234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_94
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525331f8c4411ead0800000000000000
+      internalID: -2674834384630893275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_95
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64533f43700147390800000000000000
+      internalID: -7821609029696539322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_96
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487e349b48c6cceb0800000000000000
+      internalID: -4698260993954551932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_97
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 83
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16cbb2cfa9405820800000000000000
+      internalID: 2904902778889160218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_98
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 81
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c42a8bef9fc8d20800000000000000
+      internalID: 3282273100860902521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_99
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 78
+        width: 61
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea976b5844f2a7b30800000000000000
+      internalID: 4285789966744058286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_100
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 74
+        width: 69
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545ddfec16d9b7da0800000000000000
+      internalID: -5945985839602477755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_101
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 54
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10887611e4170b100800000000000000
+      internalID: 121721770052388865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_102
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 74
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8358f966a9a63b2c0800000000000000
+      internalID: -4417069598141086408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_103
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 71
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e19d17026cbad880800000000000000
+      internalID: -8585342610416234016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_104
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 80
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5b19a534a209560800000000000000
+      internalID: 7318395863247730130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_105
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43cd4ab582060d90800000000000000
+      internalID: -7132010186515037364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_106
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0686421725250bda0800000000000000
+      internalID: -5931150195207935904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_107
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ded7832ff954620800000000000000
+      internalID: 2757786209512975763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_108
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 54
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44449d44b179d47d0800000000000000
+      internalID: -2932521638973324220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_109
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 54
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c3cc5c6c802a360800000000000000
+      internalID: 7179310405797035031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_110
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b48c8105d6a19f0800000000000000
+      internalID: -496964618090427547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_walk_111
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a76672c23f5cc450800000000000000
+      internalID: 6110363466050463648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Succubus_walk_0: 932847801955487970
+      Succubus_walk_1: 5475588739255256438
+      Succubus_walk_10: -6152357732037706006
+      Succubus_walk_100: -5945985839602477755
+      Succubus_walk_101: 121721770052388865
+      Succubus_walk_102: -4417069598141086408
+      Succubus_walk_103: -8585342610416234016
+      Succubus_walk_104: 7318395863247730130
+      Succubus_walk_105: -7132010186515037364
+      Succubus_walk_106: -5931150195207935904
+      Succubus_walk_107: 2757786209512975763
+      Succubus_walk_108: -2932521638973324220
+      Succubus_walk_109: 7179310405797035031
+      Succubus_walk_11: -7200833244177496181
+      Succubus_walk_110: -496964618090427547
+      Succubus_walk_111: 6110363466050463648
+      Succubus_walk_12: -2345846900590647257
+      Succubus_walk_13: -4016269221179884326
+      Succubus_walk_14: 7358790050584374127
+      Succubus_walk_15: 1659608471311616958
+      Succubus_walk_16: 7302796365418417789
+      Succubus_walk_17: 2229732059386798552
+      Succubus_walk_18: -2933603701405579735
+      Succubus_walk_19: 7730833812384150154
+      Succubus_walk_2: 3975898570925305870
+      Succubus_walk_20: 1837309406224645770
+      Succubus_walk_21: 4729330764776888840
+      Succubus_walk_22: -3398185263477609649
+      Succubus_walk_23: -2107516523331510771
+      Succubus_walk_24: -301043043728476677
+      Succubus_walk_25: -2282074168717616643
+      Succubus_walk_26: 2811664024526683278
+      Succubus_walk_27: -8652002219965035574
+      Succubus_walk_28: -3128098753159966295
+      Succubus_walk_29: -1138341019881684119
+      Succubus_walk_3: 7325016216159826008
+      Succubus_walk_30: -8348181440605604545
+      Succubus_walk_31: -3278909983064763559
+      Succubus_walk_32: 5986914179635465181
+      Succubus_walk_33: 1562179774966471327
+      Succubus_walk_34: 2857025310069104580
+      Succubus_walk_35: 6036484977791113002
+      Succubus_walk_36: 5734843384203336549
+      Succubus_walk_37: -6721865245592800979
+      Succubus_walk_38: -5280052877488050742
+      Succubus_walk_39: 1927070865768678456
+      Succubus_walk_4: -3524741408188956696
+      Succubus_walk_40: -9182904820280662340
+      Succubus_walk_41: 3976136660862702565
+      Succubus_walk_42: -5959379560093713309
+      Succubus_walk_43: 2430993685917691563
+      Succubus_walk_44: -5559385188109825217
+      Succubus_walk_45: 3066290416183535661
+      Succubus_walk_46: 3588382434203517784
+      Succubus_walk_47: 1466476476875146888
+      Succubus_walk_48: 5274298253465438695
+      Succubus_walk_49: -7939532155754263736
+      Succubus_walk_5: 8376814910757373469
+      Succubus_walk_50: -547279157965736468
+      Succubus_walk_51: 2503774416879475082
+      Succubus_walk_52: 1718660538757244459
+      Succubus_walk_53: 5121707597147808869
+      Succubus_walk_54: 5488802368944304175
+      Succubus_walk_55: -6020623917625017173
+      Succubus_walk_56: 2689592657204646191
+      Succubus_walk_57: 3938253191940560459
+      Succubus_walk_58: -5806081933479641092
+      Succubus_walk_59: -6262332863760345658
+      Succubus_walk_6: -4498318998899380312
+      Succubus_walk_60: -3049331940424785193
+      Succubus_walk_61: -7046130102969177423
+      Succubus_walk_62: 131976048844017888
+      Succubus_walk_63: 3190173333017152604
+      Succubus_walk_64: -3602757711268341234
+      Succubus_walk_65: -6050590557004678775
+      Succubus_walk_66: 5371064902853207722
+      Succubus_walk_67: -4841578586469736748
+      Succubus_walk_68: 3446240987666831815
+      Succubus_walk_69: 3999428438243847315
+      Succubus_walk_7: -4073800396985640107
+      Succubus_walk_70: -1850198364182774163
+      Succubus_walk_71: -4196779388569266122
+      Succubus_walk_72: 693815762736952325
+      Succubus_walk_73: 7605510423126237842
+      Succubus_walk_74: -7481777586213137529
+      Succubus_walk_75: 5875454066863268606
+      Succubus_walk_76: 1140699124085678499
+      Succubus_walk_77: 1682648821160752404
+      Succubus_walk_78: 1213945334295551537
+      Succubus_walk_79: -4929616451003082532
+      Succubus_walk_8: 8295816772780317105
+      Succubus_walk_80: -4351641056123620363
+      Succubus_walk_81: 1282961622478896939
+      Succubus_walk_82: -4114066830221730759
+      Succubus_walk_83: -1546394981778109247
+      Succubus_walk_84: -4310690465493349526
+      Succubus_walk_85: 3616832385852035794
+      Succubus_walk_86: -345452118084320436
+      Succubus_walk_87: 8467968685426718697
+      Succubus_walk_88: -4465536023082647628
+      Succubus_walk_89: 1320284242299363558
+      Succubus_walk_9: -6140138481298944064
+      Succubus_walk_90: -7662505825038280424
+      Succubus_walk_91: 6966900558285010403
+      Succubus_walk_92: -3735232469085150341
+      Succubus_walk_93: 6432327544203078234
+      Succubus_walk_94: -2674834384630893275
+      Succubus_walk_95: -7821609029696539322
+      Succubus_walk_96: -4698260993954551932
+      Succubus_walk_97: 2904902778889160218
+      Succubus_walk_98: 3282273100860902521
+      Succubus_walk_99: 4285789966744058286
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

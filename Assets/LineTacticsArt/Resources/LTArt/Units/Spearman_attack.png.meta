@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 33cbeeb40d9fa364789c1b938808d8d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8400188185777532502
+    second: Spearman_attack_0
+  - first:
+      213: -6452994910570805114
+    second: Spearman_attack_1
+  - first:
+      213: -7898947334996335289
+    second: Spearman_attack_2
+  - first:
+      213: 3443122808572896317
+    second: Spearman_attack_3
+  - first:
+      213: -6807290904467567775
+    second: Spearman_attack_4
+  - first:
+      213: 7870229665347713791
+    second: Spearman_attack_5
+  - first:
+      213: 4167065814421996883
+    second: Spearman_attack_6
+  - first:
+      213: -4841627986765039194
+    second: Spearman_attack_7
+  - first:
+      213: 4562324419619974987
+    second: Spearman_attack_8
+  - first:
+      213: 5768784030873343792
+    second: Spearman_attack_9
+  - first:
+      213: 4497021318189506115
+    second: Spearman_attack_10
+  - first:
+      213: 5054236608752833620
+    second: Spearman_attack_11
+  - first:
+      213: -8721474924792221051
+    second: Spearman_attack_12
+  - first:
+      213: -1381662187253797809
+    second: Spearman_attack_13
+  - first:
+      213: -965968805615835550
+    second: Spearman_attack_14
+  - first:
+      213: -773059458257437868
+    second: Spearman_attack_15
+  - first:
+      213: -743253281541546976
+    second: Spearman_attack_16
+  - first:
+      213: -2483545572645074515
+    second: Spearman_attack_17
+  - first:
+      213: 2432898246944940389
+    second: Spearman_attack_18
+  - first:
+      213: 7454263510491895802
+    second: Spearman_attack_19
+  - first:
+      213: -9063296425462011676
+    second: Spearman_attack_20
+  - first:
+      213: -988139714162051888
+    second: Spearman_attack_21
+  - first:
+      213: -4936868209814143977
+    second: Spearman_attack_22
+  - first:
+      213: -5630551626037189844
+    second: Spearman_attack_23
+  - first:
+      213: 7076956708547898316
+    second: Spearman_attack_24
+  - first:
+      213: 4697451127063686001
+    second: Spearman_attack_25
+  - first:
+      213: -7118403878439048470
+    second: Spearman_attack_26
+  - first:
+      213: 4917275636010882474
+    second: Spearman_attack_27
+  - first:
+      213: -7458193122533842093
+    second: Spearman_attack_28
+  - first:
+      213: -2369056743260226893
+    second: Spearman_attack_29
+  - first:
+      213: -5471574265172817232
+    second: Spearman_attack_30
+  - first:
+      213: 5824972314055382049
+    second: Spearman_attack_31
+  - first:
+      213: 5163322967224171647
+    second: Spearman_attack_32
+  - first:
+      213: 3696642375490715492
+    second: Spearman_attack_33
+  - first:
+      213: -2459255871170408768
+    second: Spearman_attack_34
+  - first:
+      213: -3065203080229428389
+    second: Spearman_attack_35
+  - first:
+      213: -2202025459992045213
+    second: Spearman_attack_36
+  - first:
+      213: 8402943466183315815
+    second: Spearman_attack_37
+  - first:
+      213: 3049733373410251211
+    second: Spearman_attack_38
+  - first:
+      213: 2884515062764552714
+    second: Spearman_attack_39
+  - first:
+      213: -2694940285654057772
+    second: Spearman_attack_40
+  - first:
+      213: -4573531762630587644
+    second: Spearman_attack_41
+  - first:
+      213: -6270460296734759707
+    second: Spearman_attack_42
+  - first:
+      213: -7235416312482700355
+    second: Spearman_attack_43
+  - first:
+      213: 2227796755408370983
+    second: Spearman_attack_44
+  - first:
+      213: -6116161913829273908
+    second: Spearman_attack_45
+  - first:
+      213: -7427603855114551391
+    second: Spearman_attack_46
+  - first:
+      213: 7063098774836645008
+    second: Spearman_attack_47
+  - first:
+      213: -5160330869642221546
+    second: Spearman_attack_48
+  - first:
+      213: -4509779765731125008
+    second: Spearman_attack_49
+  - first:
+      213: -8434879114609975299
+    second: Spearman_attack_50
+  - first:
+      213: 4461044540228543485
+    second: Spearman_attack_51
+  - first:
+      213: 7863639914053914959
+    second: Spearman_attack_52
+  - first:
+      213: 7653906364680731822
+    second: Spearman_attack_53
+  - first:
+      213: 4709022888998968208
+    second: Spearman_attack_54
+  - first:
+      213: -1904574234160592155
+    second: Spearman_attack_55
+  - first:
+      213: 8443267342717361262
+    second: Spearman_attack_56
+  - first:
+      213: -6596410560784413424
+    second: Spearman_attack_57
+  - first:
+      213: 75786084845438654
+    second: Spearman_attack_58
+  - first:
+      213: 1219582322313359342
+    second: Spearman_attack_59
+  - first:
+      213: 4742990354049417789
+    second: Spearman_attack_60
+  - first:
+      213: -4996519613338121320
+    second: Spearman_attack_61
+  - first:
+      213: 173052548764895200
+    second: Spearman_attack_62
+  - first:
+      213: 21737910341799343
+    second: Spearman_attack_63
+  - first:
+      213: 8920517689307330231
+    second: Spearman_attack_64
+  - first:
+      213: 2159678631308777607
+    second: Spearman_attack_65
+  - first:
+      213: -2302949423785617793
+    second: Spearman_attack_66
+  - first:
+      213: 1747165097085880352
+    second: Spearman_attack_67
+  - first:
+      213: -305820476268333607
+    second: Spearman_attack_68
+  - first:
+      213: -3597537152733496404
+    second: Spearman_attack_69
+  - first:
+      213: 8801560893770872853
+    second: Spearman_attack_70
+  - first:
+      213: 8112644998044689138
+    second: Spearman_attack_71
+  - first:
+      213: -2772516139507352899
+    second: Spearman_attack_72
+  - first:
+      213: 1990009701978966419
+    second: Spearman_attack_73
+  - first:
+      213: -1745009253599773065
+    second: Spearman_attack_74
+  - first:
+      213: -1392063966891909341
+    second: Spearman_attack_75
+  - first:
+      213: -4968717737239930021
+    second: Spearman_attack_76
+  - first:
+      213: 2872711423598489523
+    second: Spearman_attack_77
+  - first:
+      213: 8368750266489218816
+    second: Spearman_attack_78
+  - first:
+      213: -1243232104560472378
+    second: Spearman_attack_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearman_attack_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ee3bb16a6739470800000000000000
+      internalID: 8400188185777532502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_1
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1675
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688060a715b5276a0800000000000000
+      internalID: -6452994910570805114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1675
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745660ecf3d416290800000000000000
+      internalID: -7898947334996335289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_3
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1674
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d346803b3fd68cf20800000000000000
+      internalID: 3443122808572896317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1661
+        width: 55
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b867c2df4a781a0800000000000000
+      internalID: -6807290904467567775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1652
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffabacfae2ca83d60800000000000000
+      internalID: 7870229665347713791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1653
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3550c48b74464d930800000000000000
+      internalID: 4167065814421996883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1655
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b7428ff41fccb0800000000000000
+      internalID: -4841627986765039194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1673
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fe98d23e1a05f30800000000000000
+      internalID: 4562324419619974987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037d6220386de0050800000000000000
+      internalID: 5768784030873343792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e5b0a0011a86e30800000000000000
+      internalID: 4497021318189506115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_11
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454dc7bca61442640800000000000000
+      internalID: 5054236608752833620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_12
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1445
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5827846a3c817f680800000000000000
+      internalID: -8721474924792221051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_13
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1445
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ce521af8953dce0800000000000000
+      internalID: -1381662187253797809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1443
+        width: 87
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266e82d3d703892f0800000000000000
+      internalID: -965968805615835550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 1437
+        width: 92
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b3f40c48a8545f0800000000000000
+      internalID: -773059458257437868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 1436
+        width: 92
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c929f041f6fa5f0800000000000000
+      internalID: -743253281541546976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 1439
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da90ff6c57ca88dd0800000000000000
+      internalID: -2483545572645074515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1445
+        width: 84
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561e2d7c01463c120800000000000000
+      internalID: 2432898246944940389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_19
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7960d1b2dd27760800000000000000
+      internalID: 7454263510491895802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8e442abe3b83280800000000000000
+      internalID: -9063296425462011676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1214
+        width: 72
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d43ae45a2c6942f0800000000000000
+      internalID: -988139714162051888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_22
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1214
+        width: 111
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cfb131588bc7bb0800000000000000
+      internalID: -4936868209814143977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_23
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1214
+        width: 113
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c232e88c0234cd1b0800000000000000
+      internalID: -5630551626037189844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_24
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1214
+        width: 113
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccba0df81a6663260800000000000000
+      internalID: 7076956708547898316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 1214
+        width: 122
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ba36279e2b03140800000000000000
+      internalID: 4697451127063686001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1214
+        width: 120
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaa0e13369563d90800000000000000
+      internalID: -7118403878439048470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 1214
+        width: 117
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa59c1b532cad3440800000000000000
+      internalID: 4917275636010882474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1214
+        width: 112
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353eb19cedc2f7890800000000000000
+      internalID: -7458193122533842093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_29
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bafa3d917b6f1fd0800000000000000
+      internalID: -2369056743260226893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_30
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba843a02301114b0800000000000000
+      internalID: -5471574265172817232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_31
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 985
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12491c5257576d050800000000000000
+      internalID: 5824972314055382049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_32
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 985
+        width: 84
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c330ad1eec7a740800000000000000
+      internalID: 5163322967224171647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_33
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 985
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fb7c4a7ac1d4330800000000000000
+      internalID: 3696642375490715492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 985
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce081b90d7feddd0800000000000000
+      internalID: -2459255871170408768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 985
+        width: 99
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53ed76e9063675d0800000000000000
+      internalID: -3065203080229428389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 985
+        width: 98
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369decec285d071e0800000000000000
+      internalID: -2202025459992045213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 985
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761db81df804d9470800000000000000
+      internalID: 8402943466183315815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 985
+        width: 90
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc195cd4854d25a20800000000000000
+      internalID: 3049733373410251211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a024851ba2bd70820800000000000000
+      internalID: 2884515062764552714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_40
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc33bea616a99ad0800000000000000
+      internalID: -2694940285654057772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_41
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 755
+        width: 55
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b007fe71d8780c0800000000000000
+      internalID: -4573531762630587644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_42
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 755
+        width: 55
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e42fea1599daf8a0800000000000000
+      internalID: -6270460296734759707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_43
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 755
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3e66cd233a69b90800000000000000
+      internalID: -7235416312482700355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 755
+        width: 55
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d32ed7859baee10800000000000000
+      internalID: 2227796755408370983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 755
+        width: 55
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccece69e4270f1ba0800000000000000
+      internalID: -6116161913829273908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 755
+        width: 55
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af339b95a9dbe890800000000000000
+      internalID: -7427603855114551391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 755
+        width: 56
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c82afe9ea250260800000000000000
+      internalID: 7063098774836645008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 755
+        width: 55
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6182e772a62d268b0800000000000000
+      internalID: -5160330869642221546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_49
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f81a58623b0a61c0800000000000000
+      internalID: -4509779765731125008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_50
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 525
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff9f4a922a41fa80800000000000000
+      internalID: -8434879114609975299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_51
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 525
+        width: 55
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3a48baf50d8ed30800000000000000
+      internalID: 4461044540228543485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_52
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 525
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4154c6a6d2412d60800000000000000
+      internalID: 7863639914053914959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_53
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 525
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac75ea5943283a60800000000000000
+      internalID: 7653906364680731822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_54
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 525
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b97f93e5fc95140800000000000000
+      internalID: 4709022888998968208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 525
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea0f7c23d79195e0800000000000000
+      internalID: -1904574234160592155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_56
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 525
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c1352f9e28c2570800000000000000
+      internalID: 8443267342717361262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 525
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d4fc35b87d474a0800000000000000
+      internalID: -6596410560784413424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 525
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6412aea0f3d0100800000000000000
+      internalID: 75786084845438654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_59
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 525
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef65d719a3dce010800000000000000
+      internalID: 1219582322313359342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_60
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32483af89c72d140800000000000000
+      internalID: 4742990354049417789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_61
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 294
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b85b562ebc8aab0800000000000000
+      internalID: -4996519613338121320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_62
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 294
+        width: 111
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e78b90506ec66200800000000000000
+      internalID: 173052548764895200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_63
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 294
+        width: 113
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad0518a38a3d4000800000000000000
+      internalID: 21737910341799343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_64
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 294
+        width: 113
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b670c3539b0ccb70800000000000000
+      internalID: 8920517689307330231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 294
+        width: 122
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7885920d548b8fd10800000000000000
+      internalID: 2159678631308777607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 294
+        width: 120
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76519b53b74a00e0800000000000000
+      internalID: -2302949423785617793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 294
+        width: 117
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028c3cf166d2f3810800000000000000
+      internalID: 1747165097085880352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 294
+        width: 112
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d53cfaa5e181cbf0800000000000000
+      internalID: -305820476268333607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabbc09250bf21ec0800000000000000
+      internalID: -3597537152733496404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_70
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518be2e000d652a70800000000000000
+      internalID: 8801560893770872853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_71
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 65
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2ad41a4a7e59070800000000000000
+      internalID: 8112644998044689138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_72
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 65
+        width: 84
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba70a2b24b0689d0800000000000000
+      internalID: -2772516139507352899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_73
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 65
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399890ac74fed9b10800000000000000
+      internalID: 1990009701978966419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_74
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 64
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e7a6d445b78c7e0800000000000000
+      internalID: -1745009253599773065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 61
+        width: 99
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f59c492356eace0800000000000000
+      internalID: -1392063966891909341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 62
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b91aa1b819b0bb0800000000000000
+      internalID: -4968717737239930021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 62
+        width: 95
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf6bc9c1dbedd720800000000000000
+      internalID: 2872711423598489523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 65
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007ab002706c32470800000000000000
+      internalID: 8368750266489218816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cecf42ecf62fbee0800000000000000
+      internalID: -1243232104560472378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearman_attack_0: 8400188185777532502
+      Spearman_attack_1: -6452994910570805114
+      Spearman_attack_10: 4497021318189506115
+      Spearman_attack_11: 5054236608752833620
+      Spearman_attack_12: -8721474924792221051
+      Spearman_attack_13: -1381662187253797809
+      Spearman_attack_14: -965968805615835550
+      Spearman_attack_15: -773059458257437868
+      Spearman_attack_16: -743253281541546976
+      Spearman_attack_17: -2483545572645074515
+      Spearman_attack_18: 2432898246944940389
+      Spearman_attack_19: 7454263510491895802
+      Spearman_attack_2: -7898947334996335289
+      Spearman_attack_20: -9063296425462011676
+      Spearman_attack_21: -988139714162051888
+      Spearman_attack_22: -4936868209814143977
+      Spearman_attack_23: -5630551626037189844
+      Spearman_attack_24: 7076956708547898316
+      Spearman_attack_25: 4697451127063686001
+      Spearman_attack_26: -7118403878439048470
+      Spearman_attack_27: 4917275636010882474
+      Spearman_attack_28: -7458193122533842093
+      Spearman_attack_29: -2369056743260226893
+      Spearman_attack_3: 3443122808572896317
+      Spearman_attack_30: -5471574265172817232
+      Spearman_attack_31: 5824972314055382049
+      Spearman_attack_32: 5163322967224171647
+      Spearman_attack_33: 3696642375490715492
+      Spearman_attack_34: -2459255871170408768
+      Spearman_attack_35: -3065203080229428389
+      Spearman_attack_36: -2202025459992045213
+      Spearman_attack_37: 8402943466183315815
+      Spearman_attack_38: 3049733373410251211
+      Spearman_attack_39: 2884515062764552714
+      Spearman_attack_4: -6807290904467567775
+      Spearman_attack_40: -2694940285654057772
+      Spearman_attack_41: -4573531762630587644
+      Spearman_attack_42: -6270460296734759707
+      Spearman_attack_43: -7235416312482700355
+      Spearman_attack_44: 2227796755408370983
+      Spearman_attack_45: -6116161913829273908
+      Spearman_attack_46: -7427603855114551391
+      Spearman_attack_47: 7063098774836645008
+      Spearman_attack_48: -5160330869642221546
+      Spearman_attack_49: -4509779765731125008
+      Spearman_attack_5: 7870229665347713791
+      Spearman_attack_50: -8434879114609975299
+      Spearman_attack_51: 4461044540228543485
+      Spearman_attack_52: 7863639914053914959
+      Spearman_attack_53: 7653906364680731822
+      Spearman_attack_54: 4709022888998968208
+      Spearman_attack_55: -1904574234160592155
+      Spearman_attack_56: 8443267342717361262
+      Spearman_attack_57: -6596410560784413424
+      Spearman_attack_58: 75786084845438654
+      Spearman_attack_59: 1219582322313359342
+      Spearman_attack_6: 4167065814421996883
+      Spearman_attack_60: 4742990354049417789
+      Spearman_attack_61: -4996519613338121320
+      Spearman_attack_62: 173052548764895200
+      Spearman_attack_63: 21737910341799343
+      Spearman_attack_64: 8920517689307330231
+      Spearman_attack_65: 2159678631308777607
+      Spearman_attack_66: -2302949423785617793
+      Spearman_attack_67: 1747165097085880352
+      Spearman_attack_68: -305820476268333607
+      Spearman_attack_69: -3597537152733496404
+      Spearman_attack_7: -4841627986765039194
+      Spearman_attack_70: 8801560893770872853
+      Spearman_attack_71: 8112644998044689138
+      Spearman_attack_72: -2772516139507352899
+      Spearman_attack_73: 1990009701978966419
+      Spearman_attack_74: -1745009253599773065
+      Spearman_attack_75: -1392063966891909341
+      Spearman_attack_76: -4968717737239930021
+      Spearman_attack_77: 2872711423598489523
+      Spearman_attack_78: 8368750266489218816
+      Spearman_attack_79: -1243232104560472378
+      Spearman_attack_8: 4562324419619974987
+      Spearman_attack_9: 5768784030873343792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: e0bc167e7770dd04db16112923f3ee35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3545814293249637018
+    second: BaseArcher_walk_0
+  - first:
+      213: -985341620645085520
+    second: BaseArcher_walk_1
+  - first:
+      213: -91058573837108678
+    second: BaseArcher_walk_2
+  - first:
+      213: -5586486957237003743
+    second: BaseArcher_walk_3
+  - first:
+      213: -60224533604195314
+    second: BaseArcher_walk_4
+  - first:
+      213: 4055819133143860559
+    second: BaseArcher_walk_5
+  - first:
+      213: -8736280271918006358
+    second: BaseArcher_walk_6
+  - first:
+      213: 6498870439131542422
+    second: BaseArcher_walk_7
+  - first:
+      213: 3529897221896395330
+    second: BaseArcher_walk_8
+  - first:
+      213: 1509652334080579792
+    second: BaseArcher_walk_9
+  - first:
+      213: -7509139007855373346
+    second: BaseArcher_walk_10
+  - first:
+      213: -7596812338078709127
+    second: BaseArcher_walk_11
+  - first:
+      213: 2251762072959384037
+    second: BaseArcher_walk_12
+  - first:
+      213: -3396687441330936453
+    second: BaseArcher_walk_13
+  - first:
+      213: -4362149778472399412
+    second: BaseArcher_walk_14
+  - first:
+      213: 2298239520765528154
+    second: BaseArcher_walk_15
+  - first:
+      213: -6052137145279669940
+    second: BaseArcher_walk_16
+  - first:
+      213: -7408981002210674797
+    second: BaseArcher_walk_17
+  - first:
+      213: 4524232485133260681
+    second: BaseArcher_walk_18
+  - first:
+      213: 6751366309947016013
+    second: BaseArcher_walk_19
+  - first:
+      213: 6831281739126957411
+    second: BaseArcher_walk_20
+  - first:
+      213: 618442918108836270
+    second: BaseArcher_walk_21
+  - first:
+      213: 9065438407857352188
+    second: BaseArcher_walk_22
+  - first:
+      213: -3257656965420963901
+    second: BaseArcher_walk_23
+  - first:
+      213: -8970697017426372002
+    second: BaseArcher_walk_24
+  - first:
+      213: 8617280218299441579
+    second: BaseArcher_walk_25
+  - first:
+      213: -3081202262419406974
+    second: BaseArcher_walk_26
+  - first:
+      213: 4949003072119307544
+    second: BaseArcher_walk_27
+  - first:
+      213: -4184940567358200066
+    second: BaseArcher_walk_28
+  - first:
+      213: -3832195886934126654
+    second: BaseArcher_walk_29
+  - first:
+      213: -7337661411085819791
+    second: BaseArcher_walk_30
+  - first:
+      213: -5241532792589700316
+    second: BaseArcher_walk_31
+  - first:
+      213: -5459130611807130939
+    second: BaseArcher_walk_32
+  - first:
+      213: 8154515220895632057
+    second: BaseArcher_walk_33
+  - first:
+      213: 2827424625922574536
+    second: BaseArcher_walk_34
+  - first:
+      213: -3703557883962960856
+    second: BaseArcher_walk_35
+  - first:
+      213: 82722734162855514
+    second: BaseArcher_walk_36
+  - first:
+      213: -7302286952083665386
+    second: BaseArcher_walk_37
+  - first:
+      213: 1631487505282274950
+    second: BaseArcher_walk_38
+  - first:
+      213: 2412211147276191142
+    second: BaseArcher_walk_39
+  - first:
+      213: -5821102825270072177
+    second: BaseArcher_walk_40
+  - first:
+      213: -6876993747603255725
+    second: BaseArcher_walk_41
+  - first:
+      213: 8619088525159255584
+    second: BaseArcher_walk_42
+  - first:
+      213: -5686563680950189979
+    second: BaseArcher_walk_43
+  - first:
+      213: -2177234921646536667
+    second: BaseArcher_walk_44
+  - first:
+      213: -7449318918616005332
+    second: BaseArcher_walk_45
+  - first:
+      213: -1252492201715731705
+    second: BaseArcher_walk_46
+  - first:
+      213: 8461734984374352284
+    second: BaseArcher_walk_47
+  - first:
+      213: 3529821305906771253
+    second: BaseArcher_walk_48
+  - first:
+      213: 6461182291506657859
+    second: BaseArcher_walk_49
+  - first:
+      213: 8632938142503935484
+    second: BaseArcher_walk_50
+  - first:
+      213: 3164232697741238221
+    second: BaseArcher_walk_51
+  - first:
+      213: 3354081428326353540
+    second: BaseArcher_walk_52
+  - first:
+      213: -7892143768971149219
+    second: BaseArcher_walk_53
+  - first:
+      213: 9025189058442500471
+    second: BaseArcher_walk_54
+  - first:
+      213: -8857384488154195377
+    second: BaseArcher_walk_55
+  - first:
+      213: 3036742614167592193
+    second: BaseArcher_walk_56
+  - first:
+      213: -1361268856110554006
+    second: BaseArcher_walk_57
+  - first:
+      213: 91618536947633142
+    second: BaseArcher_walk_58
+  - first:
+      213: 285130544676037394
+    second: BaseArcher_walk_59
+  - first:
+      213: -2324147866998478458
+    second: BaseArcher_walk_60
+  - first:
+      213: 8669263741962530628
+    second: BaseArcher_walk_61
+  - first:
+      213: -3539898067511154992
+    second: BaseArcher_walk_62
+  - first:
+      213: 5034712868616596988
+    second: BaseArcher_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseArcher_walk_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1148
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6654a53dfacbacec0800000000000000
+      internalID: -3545814293249637018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1148
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0beba0f340d5352f0800000000000000
+      internalID: -985341620645085520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_2
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1148
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a7fa4a5be7cbef0800000000000000
+      internalID: -91058573837108678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1148
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a198bf5bfc872b0800000000000000
+      internalID: -5586486957237003743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_4
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1148
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0422c31b1a0a2ff0800000000000000
+      internalID: -60224533604195314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_5
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1148
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45c540530a294830800000000000000
+      internalID: 4055819133143860559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1148
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaff216216f72c680800000000000000
+      internalID: -8736280271918006358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1148
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693f8bd5b30a03a50800000000000000
+      internalID: 6498870439131542422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 980
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ad5c432d6bcf030800000000000000
+      internalID: 3529897221896395330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 980
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d85633accc53f410800000000000000
+      internalID: 1509652334080579792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_10
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 980
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed350c38bdd2ac790800000000000000
+      internalID: -7509139007855373346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_11
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 980
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a838b9d63b29690800000000000000
+      internalID: -7596812338078709127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_12
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 980
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9f07dccaddf3f10800000000000000
+      internalID: 2251762072959384037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_13
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 980
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75607eb4ca8cd0d0800000000000000
+      internalID: -3396687441330936453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_14
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 980
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd8a1d53e78673c0800000000000000
+      internalID: -4362149778472399412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 980
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584ef3eaacf4ef10800000000000000
+      internalID: 2298239520765528154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_16
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 824
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4998abf45d720ca0800000000000000
+      internalID: -6052137145279669940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_17
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 824
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3977d9f68030e2990800000000000000
+      internalID: -7408981002210674797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_18
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 824
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98796ad897d49ce30800000000000000
+      internalID: 4524232485133260681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_19
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 824
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d438eec73eba1bd50800000000000000
+      internalID: 6751366309947016013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_20
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 824
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365664d4c869dce50800000000000000
+      internalID: 6831281739126957411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_21
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 824
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1bbbfae86259800800000000000000
+      internalID: 618442918108836270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 824
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd25818338eecd70800000000000000
+      internalID: 9065438407857352188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 824
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7a100ff3a7ac2d0800000000000000
+      internalID: -3257656965420963901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a15a8679ea18380800000000000000
+      internalID: -8970697017426372002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_25
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 660
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba12db5c3bab69770800000000000000
+      internalID: 8617280218299441579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_26
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 660
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f7c530ede5d35d0800000000000000
+      internalID: -3081202262419406974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_27
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 660
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dfcf9b2146ea440800000000000000
+      internalID: 4949003072119307544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_28
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 660
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef62e7c0aba1ce5c0800000000000000
+      internalID: -4184940567358200066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_29
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 660
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf0499052e41dac0800000000000000
+      internalID: -3832195886934126654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_30
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 660
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170632eb2d36b2a90800000000000000
+      internalID: -7337661411085819791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 660
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423312b22b55247b0800000000000000
+      internalID: -5241532792589700316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_32
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 508
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca66ccd1a54d34b0800000000000000
+      internalID: -5459130611807130939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba00019368aa2170800000000000000
+      internalID: 8154515220895632057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_34
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c88e4987b70d3720800000000000000
+      internalID: 2827424625922574536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_35
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8245a411ab15a9cc0800000000000000
+      internalID: -3703557883962960856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_36
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 508
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5640a073e3e52100800000000000000
+      internalID: 82722734162855514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_37
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e451dc4b019aa90800000000000000
+      internalID: -7302286952083665386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68696d7fd3534a610800000000000000
+      internalID: 1631487505282274950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 508
+        width: 68
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a582ac0245e97120800000000000000
+      internalID: 2412211147276191142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 340
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c21ca62d9473fa0800000000000000
+      internalID: -5821102825270072177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_41
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 340
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e86875f920090a0800000000000000
+      internalID: -6876993747603255725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_42
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 340
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e43c509572d9770800000000000000
+      internalID: 8619088525159255584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_43
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 340
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560835cf5744511b0800000000000000
+      internalID: -5686563680950189979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_44
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528ceaecf58e8c1e0800000000000000
+      internalID: -2177234921646536667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_45
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 340
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25cb4569e3be9890800000000000000
+      internalID: -7449318918616005332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_46
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 340
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70379c08af04e9ee0800000000000000
+      internalID: -1252492201715731705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 340
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99f027d22f1e6570800000000000000
+      internalID: 8461734984374352284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_48
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 184
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535bd23a6c17cf030800000000000000
+      internalID: 3529821305906771253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_49
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 184
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a7c42bf0bbaa950800000000000000
+      internalID: 6461182291506657859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_50
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 184
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd1ed7508b5ec770800000000000000
+      internalID: 8632938142503935484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_51
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 184
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfda8fafdc99eb20800000000000000
+      internalID: 3164232697741238221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_52
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 184
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a8023d9471c8e20800000000000000
+      internalID: 3354081428326353540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_53
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 184
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5089267e09797290800000000000000
+      internalID: -7892143768971149219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 184
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779153391a9ef3d70800000000000000
+      internalID: 9025189058442500471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 184
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a93888cbf341580800000000000000
+      internalID: -8857384488154195377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_56
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 20
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d10c7715da42a20800000000000000
+      internalID: 3036742614167592193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_57
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 20
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a646abb003dcb1de0800000000000000
+      internalID: -1361268856110554006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_58
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 20
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbca9de29e754100800000000000000
+      internalID: 91618536947633142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_59
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 20
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213670e38bcf4f300800000000000000
+      internalID: 285130544676037394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_60
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 20
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689e21e24d7febfd0800000000000000
+      internalID: -2324147866998478458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_61
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 20
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fa9db01796f4870800000000000000
+      internalID: 8669263741962530628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_62
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 20
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6e7e87671cfdec0800000000000000
+      internalID: -3539898067511154992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 20
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdeaffcda4eed540800000000000000
+      internalID: 5034712868616596988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseArcher_walk_0: -3545814293249637018
+      BaseArcher_walk_1: -985341620645085520
+      BaseArcher_walk_10: -7509139007855373346
+      BaseArcher_walk_11: -7596812338078709127
+      BaseArcher_walk_12: 2251762072959384037
+      BaseArcher_walk_13: -3396687441330936453
+      BaseArcher_walk_14: -4362149778472399412
+      BaseArcher_walk_15: 2298239520765528154
+      BaseArcher_walk_16: -6052137145279669940
+      BaseArcher_walk_17: -7408981002210674797
+      BaseArcher_walk_18: 4524232485133260681
+      BaseArcher_walk_19: 6751366309947016013
+      BaseArcher_walk_2: -91058573837108678
+      BaseArcher_walk_20: 6831281739126957411
+      BaseArcher_walk_21: 618442918108836270
+      BaseArcher_walk_22: 9065438407857352188
+      BaseArcher_walk_23: -3257656965420963901
+      BaseArcher_walk_24: -8970697017426372002
+      BaseArcher_walk_25: 8617280218299441579
+      BaseArcher_walk_26: -3081202262419406974
+      BaseArcher_walk_27: 4949003072119307544
+      BaseArcher_walk_28: -4184940567358200066
+      BaseArcher_walk_29: -3832195886934126654
+      BaseArcher_walk_3: -5586486957237003743
+      BaseArcher_walk_30: -7337661411085819791
+      BaseArcher_walk_31: -5241532792589700316
+      BaseArcher_walk_32: -5459130611807130939
+      BaseArcher_walk_33: 8154515220895632057
+      BaseArcher_walk_34: 2827424625922574536
+      BaseArcher_walk_35: -3703557883962960856
+      BaseArcher_walk_36: 82722734162855514
+      BaseArcher_walk_37: -7302286952083665386
+      BaseArcher_walk_38: 1631487505282274950
+      BaseArcher_walk_39: 2412211147276191142
+      BaseArcher_walk_4: -60224533604195314
+      BaseArcher_walk_40: -5821102825270072177
+      BaseArcher_walk_41: -6876993747603255725
+      BaseArcher_walk_42: 8619088525159255584
+      BaseArcher_walk_43: -5686563680950189979
+      BaseArcher_walk_44: -2177234921646536667
+      BaseArcher_walk_45: -7449318918616005332
+      BaseArcher_walk_46: -1252492201715731705
+      BaseArcher_walk_47: 8461734984374352284
+      BaseArcher_walk_48: 3529821305906771253
+      BaseArcher_walk_49: 6461182291506657859
+      BaseArcher_walk_5: 4055819133143860559
+      BaseArcher_walk_50: 8632938142503935484
+      BaseArcher_walk_51: 3164232697741238221
+      BaseArcher_walk_52: 3354081428326353540
+      BaseArcher_walk_53: -7892143768971149219
+      BaseArcher_walk_54: 9025189058442500471
+      BaseArcher_walk_55: -8857384488154195377
+      BaseArcher_walk_56: 3036742614167592193
+      BaseArcher_walk_57: -1361268856110554006
+      BaseArcher_walk_58: 91618536947633142
+      BaseArcher_walk_59: 285130544676037394
+      BaseArcher_walk_6: -8736280271918006358
+      BaseArcher_walk_60: -2324147866998478458
+      BaseArcher_walk_61: 8669263741962530628
+      BaseArcher_walk_62: -3539898067511154992
+      BaseArcher_walk_63: 5034712868616596988
+      BaseArcher_walk_7: 6498870439131542422
+      BaseArcher_walk_8: 3529897221896395330
+      BaseArcher_walk_9: 1509652334080579792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

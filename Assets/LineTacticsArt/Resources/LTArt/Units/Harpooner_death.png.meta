@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: e22de7ebfd2b3694ebaf89e2d168735e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1176960673576740723
+    second: Harpooner_death_0
+  - first:
+      213: -8241319246359871199
+    second: Harpooner_death_1
+  - first:
+      213: 2512954667421520746
+    second: Harpooner_death_2
+  - first:
+      213: -5068886966591887062
+    second: Harpooner_death_3
+  - first:
+      213: -9193306342104840831
+    second: Harpooner_death_4
+  - first:
+      213: -1338518861437640463
+    second: Harpooner_death_5
+  - first:
+      213: 5546854218288168561
+    second: Harpooner_death_6
+  - first:
+      213: 5778465706701801218
+    second: Harpooner_death_7
+  - first:
+      213: -2694843707006053449
+    second: Harpooner_death_8
+  - first:
+      213: 598396989901737136
+    second: Harpooner_death_9
+  - first:
+      213: 3258376813409309304
+    second: Harpooner_death_10
+  - first:
+      213: -6613367737559527973
+    second: Harpooner_death_11
+  - first:
+      213: -4378065468068449267
+    second: Harpooner_death_12
+  - first:
+      213: -6049336029451171511
+    second: Harpooner_death_13
+  - first:
+      213: 4267916130771535528
+    second: Harpooner_death_14
+  - first:
+      213: -8375290524737143029
+    second: Harpooner_death_15
+  - first:
+      213: -937074917976183254
+    second: Harpooner_death_16
+  - first:
+      213: -4589765584458230632
+    second: Harpooner_death_17
+  - first:
+      213: 2336710231328257510
+    second: Harpooner_death_18
+  - first:
+      213: 4752096122646793369
+    second: Harpooner_death_19
+  - first:
+      213: 936200873832017373
+    second: Harpooner_death_20
+  - first:
+      213: -2497052711643405071
+    second: Harpooner_death_21
+  - first:
+      213: 1238877587145084182
+    second: Harpooner_death_22
+  - first:
+      213: -7808187897357456589
+    second: Harpooner_death_23
+  - first:
+      213: -5917031214236013101
+    second: Harpooner_death_24
+  - first:
+      213: -6925258755537931576
+    second: Harpooner_death_25
+  - first:
+      213: 8839477424261437008
+    second: Harpooner_death_26
+  - first:
+      213: 724282859389745866
+    second: Harpooner_death_27
+  - first:
+      213: -5603464483576879240
+    second: Harpooner_death_28
+  - first:
+      213: -1797888722399072406
+    second: Harpooner_death_29
+  - first:
+      213: -7114160858790435315
+    second: Harpooner_death_30
+  - first:
+      213: 51075392258867495
+    second: Harpooner_death_31
+  - first:
+      213: 5009499226240137156
+    second: Harpooner_death_32
+  - first:
+      213: 1387087016493200203
+    second: Harpooner_death_33
+  - first:
+      213: -8093775867879476228
+    second: Harpooner_death_34
+  - first:
+      213: -2094032172942055907
+    second: Harpooner_death_35
+  - first:
+      213: 9202810795900326023
+    second: Harpooner_death_36
+  - first:
+      213: -3493882553767548437
+    second: Harpooner_death_37
+  - first:
+      213: -342009829878876296
+    second: Harpooner_death_38
+  - first:
+      213: 3751893090125542218
+    second: Harpooner_death_39
+  - first:
+      213: 7301319433805606203
+    second: Harpooner_death_40
+  - first:
+      213: 5250269481803187101
+    second: Harpooner_death_41
+  - first:
+      213: 137219842874917839
+    second: Harpooner_death_42
+  - first:
+      213: -7092213067626331480
+    second: Harpooner_death_43
+  - first:
+      213: 8260424326264016488
+    second: Harpooner_death_44
+  - first:
+      213: 8388745265024996360
+    second: Harpooner_death_45
+  - first:
+      213: -1348997180618687206
+    second: Harpooner_death_46
+  - first:
+      213: -7443566997227342211
+    second: Harpooner_death_47
+  - first:
+      213: 8117898392649536491
+    second: Harpooner_death_48
+  - first:
+      213: -1764514810295976098
+    second: Harpooner_death_49
+  - first:
+      213: -1871327412497836646
+    second: Harpooner_death_50
+  - first:
+      213: 6070491140427060240
+    second: Harpooner_death_51
+  - first:
+      213: -5042556636017829688
+    second: Harpooner_death_52
+  - first:
+      213: 2221509017705395061
+    second: Harpooner_death_53
+  - first:
+      213: -1683800150162434728
+    second: Harpooner_death_54
+  - first:
+      213: 6418459810886591200
+    second: Harpooner_death_55
+  - first:
+      213: 6720854502803585619
+    second: Harpooner_death_56
+  - first:
+      213: -7495260153597375726
+    second: Harpooner_death_57
+  - first:
+      213: 5368375915184290434
+    second: Harpooner_death_58
+  - first:
+      213: -640892487164590691
+    second: Harpooner_death_59
+  - first:
+      213: -2179454440898220365
+    second: Harpooner_death_60
+  - first:
+      213: 2897000591750151906
+    second: Harpooner_death_61
+  - first:
+      213: -4906979812761396365
+    second: Harpooner_death_62
+  - first:
+      213: 8656162737881630564
+    second: Harpooner_death_63
+  - first:
+      213: -5304939363721806061
+    second: Harpooner_death_64
+  - first:
+      213: 3531817059557218724
+    second: Harpooner_death_65
+  - first:
+      213: -3376938814628792959
+    second: Harpooner_death_66
+  - first:
+      213: -2953910712482618100
+    second: Harpooner_death_67
+  - first:
+      213: 3454159645340091404
+    second: Harpooner_death_68
+  - first:
+      213: -6094635795406048317
+    second: Harpooner_death_69
+  - first:
+      213: 3357569158399249220
+    second: Harpooner_death_70
+  - first:
+      213: -841365808586358972
+    second: Harpooner_death_71
+  - first:
+      213: 6833659958099518597
+    second: Harpooner_death_72
+  - first:
+      213: 1391485884142971007
+    second: Harpooner_death_73
+  - first:
+      213: -8952713079137479620
+    second: Harpooner_death_74
+  - first:
+      213: 5473610797891935706
+    second: Harpooner_death_75
+  - first:
+      213: -3438093742159728867
+    second: Harpooner_death_76
+  - first:
+      213: -2860377338684362190
+    second: Harpooner_death_77
+  - first:
+      213: 7814104208058510441
+    second: Harpooner_death_78
+  - first:
+      213: -1704164606221951272
+    second: Harpooner_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Harpooner_death_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 2242
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889ad0d0889aafe0800000000000000
+      internalID: -1176960673576740723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_1
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 2242
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12141205fc3f0ad80800000000000000
+      internalID: -8241319246359871199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_2
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 2242
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63d150b4fecfd220800000000000000
+      internalID: 2512954667421520746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_3
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 2238
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29eea5f822b7a9b0800000000000000
+      internalID: -5068886966591887062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_4
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 2234
+        width: 95
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185ce7f0790da6080800000000000000
+      internalID: -9193306342104840831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_5
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 2233
+        width: 97
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f069d2ff20ac6de0800000000000000
+      internalID: -1338518861437640463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_6
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 2233
+        width: 96
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e71f5e5826afc40800000000000000
+      internalID: 5546854218288168561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_7
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 2232
+        width: 97
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207ccb2d1fb313050800000000000000
+      internalID: 5778465706701801218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_8
+      rect:
+        serializedVersion: 2
+        x: 2521
+        y: 2232
+        width: 97
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b315b62dedf99ad0800000000000000
+      internalID: -2694843707006053449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_9
+      rect:
+        serializedVersion: 2
+        x: 2826
+        y: 2232
+        width: 97
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc81c154eeed4800800000000000000
+      internalID: 598396989901737136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_10
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1937
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87291abb274183d20800000000000000
+      internalID: 3258376813409309304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1937
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd4cb1f4199834a0800000000000000
+      internalID: -6613367737559527973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_12
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1937
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04306c17acfd33c0800000000000000
+      internalID: -4378065468068449267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_13
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1934
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94947959ee07c0ca0800000000000000
+      internalID: -6049336029451171511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_14
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1931
+        width: 98
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a60cc9cb1faa3b30800000000000000
+      internalID: 4267916130771535528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_15
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 1929
+        width: 97
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ff85654adf4cb80800000000000000
+      internalID: -8375290524737143029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_16
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1929
+        width: 97
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ee912b357def2f0800000000000000
+      internalID: -937074917976183254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_17
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 1928
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894dd00c480ed40c0800000000000000
+      internalID: -4589765584458230632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_18
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 1928
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e577513399ad6020800000000000000
+      internalID: 2336710231328257510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_19
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 1928
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c8fd0fe36d2f140800000000000000
+      internalID: 4752096122646793369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_20
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1631
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddea2b0cbd0efc00800000000000000
+      internalID: 936200873832017373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_21
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1631
+        width: 63
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4a119e9cfa85dd0800000000000000
+      internalID: -2497052711643405071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_22
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1631
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dc9f50a90613110800000000000000
+      internalID: 1238877587145084182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_23
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1631
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b21861a7eb3a390800000000000000
+      internalID: -7808187897357456589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_24
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1617
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd609ed57b72eda0800000000000000
+      internalID: -5917031214236013101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_25
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1607
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c27f7a7ad984ef90800000000000000
+      internalID: -6925258755537931576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_26
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1609
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056103142e12caa70800000000000000
+      internalID: 8839477424261437008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_27
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1604
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca74d65c6b2d0a00800000000000000
+      internalID: 724282859389745866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_28
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 1604
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e1e89dbe7c32b0800000000000000
+      internalID: -5603464483576879240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_29
+      rect:
+        serializedVersion: 2
+        x: 2855
+        y: 1604
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fe8bb8bbd9c07e0800000000000000
+      internalID: -1797888722399072406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_30
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1327
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06eec0346c654d90800000000000000
+      internalID: -7114160858790435315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_31
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1327
+        width: 65
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7218a547cc475b000800000000000000
+      internalID: 51075392258867495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_32
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1327
+        width: 73
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c733aa3101558540800000000000000
+      internalID: 5009499226240137156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_33
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1324
+        width: 77
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4332aada4cef3310800000000000000
+      internalID: 1387087016493200203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_34
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1317
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf33a671bb12daf80800000000000000
+      internalID: -8093775867879476228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_35
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1307
+        width: 85
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16ac8755d080f2e0800000000000000
+      internalID: -2094032172942055907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_36
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1309
+        width: 83
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780d4c809a3f6bf70800000000000000
+      internalID: 9202810795900326023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_37
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 1304
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be920c7245c338fc0800000000000000
+      internalID: -3493882553767548437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_38
+      rect:
+        serializedVersion: 2
+        x: 2548
+        y: 1304
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877b06c2fdfe04bf0800000000000000
+      internalID: -342009829878876296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_39
+      rect:
+        serializedVersion: 2
+        x: 2853
+        y: 1304
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43fc2813e6611430800000000000000
+      internalID: 3751893090125542218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_40
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1022
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3da3ab475f735560800000000000000
+      internalID: 7301319433805606203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_41
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1022
+        width: 53
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9304fdc644bcd840800000000000000
+      internalID: 5250269481803187101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_42
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1022
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3c1b658b087e100800000000000000
+      internalID: 137219842874917839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_43
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1018
+        width: 89
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2cfb88ac5639d90800000000000000
+      internalID: -7092213067626331480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_44
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1013
+        width: 95
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e46fcb82ce2a270800000000000000
+      internalID: 8260424326264016488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_45
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1007
+        width: 97
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8041e018f5fca6470800000000000000
+      internalID: 8388745265024996360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_46
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1008
+        width: 97
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d38362636674de0800000000000000
+      internalID: -1348997180618687206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_47
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1005
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d767174f04323b890800000000000000
+      internalID: -7443566997227342211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_48
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 1005
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31790e39198a070800000000000000
+      internalID: 8117898392649536491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_49
+      rect:
+        serializedVersion: 2
+        x: 2872
+        y: 1005
+        width: 97
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f746bf02f2387e0800000000000000
+      internalID: -1764514810295976098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_50
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 717
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a959d9f02a5b706e0800000000000000
+      internalID: -1871327412497836646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_51
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 717
+        width: 51
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0149f458787be3450800000000000000
+      internalID: 6070491140427060240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_52
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 717
+        width: 55
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c85e56c47d350ab0800000000000000
+      internalID: -5042556636017829688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_53
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 714
+        width: 83
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57338a97ea264de10800000000000000
+      internalID: 2221509017705395061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_54
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 709
+        width: 98
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85591d04fa0f1a8e0800000000000000
+      internalID: -1683800150162434728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_55
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 704
+        width: 97
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e224090133f21950800000000000000
+      internalID: 6418459810886591200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_56
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 708
+        width: 98
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a31bacf85454d50800000000000000
+      internalID: 6720854502803585619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_57
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 706
+        width: 97
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b40b51a9c7bf790800000000000000
+      internalID: -7495260153597375726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_58
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 706
+        width: 97
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a7255b37d408a40800000000000000
+      internalID: 5368375915184290434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_59
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 705
+        width: 97
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d958653bda71b17f0800000000000000
+      internalID: -640892487164590691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_60
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 411
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be2d16bbb501c1e0800000000000000
+      internalID: -2179454440898220365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_61
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 411
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee3d5170b6343820800000000000000
+      internalID: 2897000591750151906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_62
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 411
+        width: 55
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b185ccbd7e6ebb0800000000000000
+      internalID: -4906979812761396365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_63
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 411
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4674865d52ed02870800000000000000
+      internalID: 8656162737881630564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_64
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 411
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fff5661c11166b0800000000000000
+      internalID: -5304939363721806061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_65
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 406
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9929e37e8830130800000000000000
+      internalID: 3531817059557218724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_66
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 411
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18572d53a04b221d0800000000000000
+      internalID: -3376938814628792959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_67
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 408
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05a0448bd99107d0800000000000000
+      internalID: -2953910712482618100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_68
+      rect:
+        serializedVersion: 2
+        x: 2555
+        y: 408
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c044cf185e3afef20800000000000000
+      internalID: 3454159645340091404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_69
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 406
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3317be8018b6ba0800000000000000
+      internalID: -6094635795406048317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_70
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 107
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bc1334c5b789e20800000000000000
+      internalID: 3357569158399249220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_71
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 107
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ffc0d314ed254f0800000000000000
+      internalID: -841365808586358972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_72
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 107
+        width: 74
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584255e868906de50800000000000000
+      internalID: 6833659958099518597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_73
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 104
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78ef4a0a0d8f4310800000000000000
+      internalID: 1391485884142971007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_74
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 102
+        width: 83
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34540653e291c380800000000000000
+      internalID: -8952713079137479620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_75
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 102
+        width: 85
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add571f250c26fb40800000000000000
+      internalID: 5473610797891935706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_76
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 102
+        width: 83
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f631215ff6940d0800000000000000
+      internalID: -3438093742159728867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_77
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 102
+        width: 85
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232342427f5ed48d0800000000000000
+      internalID: -2860377338684362190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_78
+      rect:
+        serializedVersion: 2
+        x: 2552
+        y: 102
+        width: 85
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c66375066417c60800000000000000
+      internalID: 7814104208058510441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_death_79
+      rect:
+        serializedVersion: 2
+        x: 2857
+        y: 102
+        width: 85
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded857d1579958e0800000000000000
+      internalID: -1704164606221951272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Harpooner_death_0: -1176960673576740723
+      Harpooner_death_1: -8241319246359871199
+      Harpooner_death_10: 3258376813409309304
+      Harpooner_death_11: -6613367737559527973
+      Harpooner_death_12: -4378065468068449267
+      Harpooner_death_13: -6049336029451171511
+      Harpooner_death_14: 4267916130771535528
+      Harpooner_death_15: -8375290524737143029
+      Harpooner_death_16: -937074917976183254
+      Harpooner_death_17: -4589765584458230632
+      Harpooner_death_18: 2336710231328257510
+      Harpooner_death_19: 4752096122646793369
+      Harpooner_death_2: 2512954667421520746
+      Harpooner_death_20: 936200873832017373
+      Harpooner_death_21: -2497052711643405071
+      Harpooner_death_22: 1238877587145084182
+      Harpooner_death_23: -7808187897357456589
+      Harpooner_death_24: -5917031214236013101
+      Harpooner_death_25: -6925258755537931576
+      Harpooner_death_26: 8839477424261437008
+      Harpooner_death_27: 724282859389745866
+      Harpooner_death_28: -5603464483576879240
+      Harpooner_death_29: -1797888722399072406
+      Harpooner_death_3: -5068886966591887062
+      Harpooner_death_30: -7114160858790435315
+      Harpooner_death_31: 51075392258867495
+      Harpooner_death_32: 5009499226240137156
+      Harpooner_death_33: 1387087016493200203
+      Harpooner_death_34: -8093775867879476228
+      Harpooner_death_35: -2094032172942055907
+      Harpooner_death_36: 9202810795900326023
+      Harpooner_death_37: -3493882553767548437
+      Harpooner_death_38: -342009829878876296
+      Harpooner_death_39: 3751893090125542218
+      Harpooner_death_4: -9193306342104840831
+      Harpooner_death_40: 7301319433805606203
+      Harpooner_death_41: 5250269481803187101
+      Harpooner_death_42: 137219842874917839
+      Harpooner_death_43: -7092213067626331480
+      Harpooner_death_44: 8260424326264016488
+      Harpooner_death_45: 8388745265024996360
+      Harpooner_death_46: -1348997180618687206
+      Harpooner_death_47: -7443566997227342211
+      Harpooner_death_48: 8117898392649536491
+      Harpooner_death_49: -1764514810295976098
+      Harpooner_death_5: -1338518861437640463
+      Harpooner_death_50: -1871327412497836646
+      Harpooner_death_51: 6070491140427060240
+      Harpooner_death_52: -5042556636017829688
+      Harpooner_death_53: 2221509017705395061
+      Harpooner_death_54: -1683800150162434728
+      Harpooner_death_55: 6418459810886591200
+      Harpooner_death_56: 6720854502803585619
+      Harpooner_death_57: -7495260153597375726
+      Harpooner_death_58: 5368375915184290434
+      Harpooner_death_59: -640892487164590691
+      Harpooner_death_6: 5546854218288168561
+      Harpooner_death_60: -2179454440898220365
+      Harpooner_death_61: 2897000591750151906
+      Harpooner_death_62: -4906979812761396365
+      Harpooner_death_63: 8656162737881630564
+      Harpooner_death_64: -5304939363721806061
+      Harpooner_death_65: 3531817059557218724
+      Harpooner_death_66: -3376938814628792959
+      Harpooner_death_67: -2953910712482618100
+      Harpooner_death_68: 3454159645340091404
+      Harpooner_death_69: -6094635795406048317
+      Harpooner_death_7: 5778465706701801218
+      Harpooner_death_70: 3357569158399249220
+      Harpooner_death_71: -841365808586358972
+      Harpooner_death_72: 6833659958099518597
+      Harpooner_death_73: 1391485884142971007
+      Harpooner_death_74: -8952713079137479620
+      Harpooner_death_75: 5473610797891935706
+      Harpooner_death_76: -3438093742159728867
+      Harpooner_death_77: -2860377338684362190
+      Harpooner_death_78: 7814104208058510441
+      Harpooner_death_79: -1704164606221951272
+      Harpooner_death_8: -2694843707006053449
+      Harpooner_death_9: 598396989901737136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

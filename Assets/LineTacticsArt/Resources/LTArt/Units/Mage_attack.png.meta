@@ -1,0 +1,3302 @@
+fileFormatVersion: 2
+guid: 997d59a5e52bc9a44a484853c27d5bf2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2356846130699203374
+    second: Mage_attack_0
+  - first:
+      213: 8980457649578597873
+    second: Mage_attack_1
+  - first:
+      213: 7051985624522232474
+    second: Mage_attack_2
+  - first:
+      213: -3858983951771516665
+    second: Mage_attack_3
+  - first:
+      213: 6976083192647271962
+    second: Mage_attack_4
+  - first:
+      213: 284057331541846351
+    second: Mage_attack_5
+  - first:
+      213: 1083432852839831492
+    second: Mage_attack_6
+  - first:
+      213: -6089098679676964354
+    second: Mage_attack_7
+  - first:
+      213: -5050229302559568339
+    second: Mage_attack_8
+  - first:
+      213: -835478038402720287
+    second: Mage_attack_9
+  - first:
+      213: 2649231865188788710
+    second: Mage_attack_10
+  - first:
+      213: 7231106168824641023
+    second: Mage_attack_11
+  - first:
+      213: 925776798278068642
+    second: Mage_attack_12
+  - first:
+      213: -7186609041152890391
+    second: Mage_attack_13
+  - first:
+      213: 7312588162090803471
+    second: Mage_attack_14
+  - first:
+      213: -7542211848332571083
+    second: Mage_attack_15
+  - first:
+      213: 5184199806066116347
+    second: Mage_attack_16
+  - first:
+      213: -6139700907602057218
+    second: Mage_attack_17
+  - first:
+      213: -6524212785361695612
+    second: Mage_attack_18
+  - first:
+      213: -8695755258461821884
+    second: Mage_attack_19
+  - first:
+      213: -5537418613328875751
+    second: Mage_attack_20
+  - first:
+      213: 4501339608371844335
+    second: Mage_attack_21
+  - first:
+      213: -5899458178244888391
+    second: Mage_attack_22
+  - first:
+      213: -4500960851400611949
+    second: Mage_attack_23
+  - first:
+      213: -7887585483667364202
+    second: Mage_attack_24
+  - first:
+      213: 3985297818064473043
+    second: Mage_attack_25
+  - first:
+      213: -3524691178273044532
+    second: Mage_attack_26
+  - first:
+      213: 3686016567556148834
+    second: Mage_attack_27
+  - first:
+      213: 1000618623906286841
+    second: Mage_attack_28
+  - first:
+      213: 2143113322096828467
+    second: Mage_attack_29
+  - first:
+      213: -1599483969918678620
+    second: Mage_attack_30
+  - first:
+      213: 8638422889673092961
+    second: Mage_attack_31
+  - first:
+      213: -1297755055474591317
+    second: Mage_attack_32
+  - first:
+      213: -5155490935601060320
+    second: Mage_attack_33
+  - first:
+      213: 3214263388845960005
+    second: Mage_attack_34
+  - first:
+      213: -3712226677317771319
+    second: Mage_attack_35
+  - first:
+      213: 3155518116954172969
+    second: Mage_attack_36
+  - first:
+      213: 2608982892052760464
+    second: Mage_attack_37
+  - first:
+      213: 5115746951472877466
+    second: Mage_attack_38
+  - first:
+      213: -3897175386409947524
+    second: Mage_attack_39
+  - first:
+      213: 6106112549758536789
+    second: Mage_attack_40
+  - first:
+      213: -8576675283587041326
+    second: Mage_attack_41
+  - first:
+      213: 6702149854441078381
+    second: Mage_attack_42
+  - first:
+      213: -9171516842147783754
+    second: Mage_attack_43
+  - first:
+      213: -3482478841547119586
+    second: Mage_attack_44
+  - first:
+      213: -7872387860262956004
+    second: Mage_attack_45
+  - first:
+      213: 6359821034293463720
+    second: Mage_attack_46
+  - first:
+      213: 2751097381481253789
+    second: Mage_attack_47
+  - first:
+      213: -1376937556360043435
+    second: Mage_attack_48
+  - first:
+      213: -4116301837591952152
+    second: Mage_attack_49
+  - first:
+      213: -3079023436287139181
+    second: Mage_attack_50
+  - first:
+      213: 3386796728239997338
+    second: Mage_attack_51
+  - first:
+      213: 2496785692309173889
+    second: Mage_attack_52
+  - first:
+      213: 7222025642795380641
+    second: Mage_attack_53
+  - first:
+      213: -5922812260621446630
+    second: Mage_attack_54
+  - first:
+      213: 7609335014364375055
+    second: Mage_attack_55
+  - first:
+      213: -2882064009175314162
+    second: Mage_attack_56
+  - first:
+      213: -8443213395344931950
+    second: Mage_attack_57
+  - first:
+      213: -5897161686536077774
+    second: Mage_attack_58
+  - first:
+      213: -8140091482282985803
+    second: Mage_attack_59
+  - first:
+      213: -2387354067935824974
+    second: Mage_attack_60
+  - first:
+      213: 8370478900753066513
+    second: Mage_attack_61
+  - first:
+      213: 242602903731315067
+    second: Mage_attack_62
+  - first:
+      213: 6001954117683816558
+    second: Mage_attack_63
+  - first:
+      213: -4695084342078312749
+    second: Mage_attack_64
+  - first:
+      213: -2198395350235570808
+    second: Mage_attack_65
+  - first:
+      213: -5584368117744270958
+    second: Mage_attack_66
+  - first:
+      213: 8761780778107230866
+    second: Mage_attack_67
+  - first:
+      213: -1451065081699245600
+    second: Mage_attack_68
+  - first:
+      213: -4031157757705668343
+    second: Mage_attack_69
+  - first:
+      213: 6607411925131000477
+    second: Mage_attack_70
+  - first:
+      213: 7286399517848151785
+    second: Mage_attack_71
+  - first:
+      213: -4451578697883810051
+    second: Mage_attack_72
+  - first:
+      213: -893875353465018436
+    second: Mage_attack_73
+  - first:
+      213: -896203530809536710
+    second: Mage_attack_74
+  - first:
+      213: -8002845240662871099
+    second: Mage_attack_75
+  - first:
+      213: -5585486259897816171
+    second: Mage_attack_76
+  - first:
+      213: -5512065204640586884
+    second: Mage_attack_77
+  - first:
+      213: 4055705472289049104
+    second: Mage_attack_78
+  - first:
+      213: 3040337138793463190
+    second: Mage_attack_79
+  - first:
+      213: 3551557418805917858
+    second: Mage_attack_80
+  - first:
+      213: -415272110181502880
+    second: Mage_attack_81
+  - first:
+      213: -6905337186260819479
+    second: Mage_attack_82
+  - first:
+      213: 7658330891441164613
+    second: Mage_attack_83
+  - first:
+      213: -1749532765125164565
+    second: Mage_attack_84
+  - first:
+      213: 3182354020824877035
+    second: Mage_attack_85
+  - first:
+      213: 6870167539195596120
+    second: Mage_attack_86
+  - first:
+      213: 4049088388549022660
+    second: Mage_attack_87
+  - first:
+      213: -8932592879137128575
+    second: Mage_attack_88
+  - first:
+      213: 7092497699972952734
+    second: Mage_attack_89
+  - first:
+      213: 3353195260666662093
+    second: Mage_attack_90
+  - first:
+      213: 784757305404763793
+    second: Mage_attack_91
+  - first:
+      213: -2554988972162244552
+    second: Mage_attack_92
+  - first:
+      213: -9128763225656502632
+    second: Mage_attack_93
+  - first:
+      213: -6805164247457031085
+    second: Mage_attack_94
+  - first:
+      213: 2495520473313660705
+    second: Mage_attack_95
+  - first:
+      213: -1944460157570800019
+    second: Mage_attack_96
+  - first:
+      213: 2953332786756080966
+    second: Mage_attack_97
+  - first:
+      213: -2837331191615075882
+    second: Mage_attack_98
+  - first:
+      213: -8316320595156964103
+    second: Mage_attack_99
+  - first:
+      213: -5168395597362296499
+    second: Mage_attack_100
+  - first:
+      213: -141881945645545871
+    second: Mage_attack_101
+  - first:
+      213: 7389624428924497255
+    second: Mage_attack_102
+  - first:
+      213: 5984287706472756013
+    second: Mage_attack_103
+  - first:
+      213: 6284863941204959661
+    second: Mage_attack_104
+  - first:
+      213: -3538189946068678102
+    second: Mage_attack_105
+  - first:
+      213: 4563091465891395826
+    second: Mage_attack_106
+  - first:
+      213: 9197847449194013615
+    second: Mage_attack_107
+  - first:
+      213: -1269153171027807198
+    second: Mage_attack_108
+  - first:
+      213: 4823398202047654312
+    second: Mage_attack_109
+  - first:
+      213: -3239152289621676183
+    second: Mage_attack_110
+  - first:
+      213: -6813573684937816367
+    second: Mage_attack_111
+  - first:
+      213: -1925942345124710448
+    second: Mage_attack_112
+  - first:
+      213: 3151975440868964555
+    second: Mage_attack_113
+  - first:
+      213: -6220757677713301880
+    second: Mage_attack_114
+  - first:
+      213: -722344707859291356
+    second: Mage_attack_115
+  - first:
+      213: 2667920951229879245
+    second: Mage_attack_116
+  - first:
+      213: -3042241338580233685
+    second: Mage_attack_117
+  - first:
+      213: 1130168866622540981
+    second: Mage_attack_118
+  - first:
+      213: 8849376382220978434
+    second: Mage_attack_119
+  - first:
+      213: -2210577051751530665
+    second: Mage_attack_120
+  - first:
+      213: 7201986101261455930
+    second: Mage_attack_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mage_attack_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1893
+        width: 65
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23749a911335b020800000000000000
+      internalID: 2356846130699203374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1892
+        width: 66
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd529bd6aef0ac70800000000000000
+      internalID: 8980457649578597873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_2
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1891
+        width: 65
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a921fceff8fadd160800000000000000
+      internalID: 7051985624522232474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_3
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1890
+        width: 69
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701c9b8aa82227ac0800000000000000
+      internalID: -3858983951771516665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1889
+        width: 65
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16405de3b600d060800000000000000
+      internalID: 6976083192647271962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1890
+        width: 60
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49a56653ac21f300800000000000000
+      internalID: 284057331541846351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1880
+        width: 60
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7918b7070290f00800000000000000
+      internalID: 1083432852839831492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1853
+        width: 60
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1fd83230d2f7ba0800000000000000
+      internalID: -6089098679676964354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 1855
+        width: 60
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e0ba2e43bf9e9b0800000000000000
+      internalID: -5050229302559568339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 1884
+        width: 65
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed9d5f8629c764f0800000000000000
+      internalID: -835478038402720287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 1845
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9293c5856f3c420800000000000000
+      internalID: 2649231865188788710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_11
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 1870
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5bded9fbc0a5460800000000000000
+      internalID: 7231106168824641023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_12
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1855
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9a9a2d71509dc00800000000000000
+      internalID: 925776798278068642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1633
+        width: 60
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9a8724729044c90800000000000000
+      internalID: -7186609041152890391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_14
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1632
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01262e80388b7560800000000000000
+      internalID: 7312588162090803471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_15
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1632
+        width: 66
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e0567c84ea45790800000000000000
+      internalID: -7542211848332571083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_16
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1630
+        width: 79
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6483da14af1f740800000000000000
+      internalID: 5184199806066116347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1630
+        width: 60
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef76c37dd866bcaa0800000000000000
+      internalID: -6139700907602057218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 1630
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c4479d9075575a0800000000000000
+      internalID: -6524212785361695612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1630
+        width: 83
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444e5ad1aa8725780800000000000000
+      internalID: -8695755258461821884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1630
+        width: 77
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f65e31c132723b0800000000000000
+      internalID: -5537418613328875751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 1608
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe456625688f77e30800000000000000
+      internalID: 4501339608371844335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_22
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1631
+        width: 62
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b0762b0ae02ea0800000000000000
+      internalID: -5899458178244888391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_23
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 1609
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397a358e3ff5981c0800000000000000
+      internalID: -4500960851400611949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_24
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 1633
+        width: 60
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696aa76facaa98290800000000000000
+      internalID: -7887585483667364202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_25
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 1600
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db4fd1204f9e4730800000000000000
+      internalID: 3985297818064473043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_26
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 1640
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc705184c08c51fc0800000000000000
+      internalID: -3524691178273044532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_27
+      rect:
+        serializedVersion: 2
+        x: 2552
+        y: 1619
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e8361f98c572330800000000000000
+      internalID: 3686016567556148834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 1608
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc03914659e2ed00800000000000000
+      internalID: 1000618623906286841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_29
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1373
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3302df4363eddbd10800000000000000
+      internalID: 2143113322096828467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_30
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1373
+        width: 60
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9c015cdcd7dc9e0800000000000000
+      internalID: -1599483969918678620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_31
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1372
+        width: 61
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f619e89d7d1e770800000000000000
+      internalID: 8638422889673092961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_32
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1371
+        width: 76
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba938f027a27dfde0800000000000000
+      internalID: -1297755055474591317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_33
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1371
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026a0cc1f440478b0800000000000000
+      internalID: -5155490935601060320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1370
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be4b2b58b5b9c20800000000000000
+      internalID: 3214263388845960005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 1370
+        width: 102
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfdeb451858b7cc0800000000000000
+      internalID: -3712226677317771319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 1370
+        width: 100
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92eec5b3207aacb20800000000000000
+      internalID: 3155518116954172969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_37
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1384
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09740e90e18f43420800000000000000
+      internalID: 2608982892052760464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_38
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 1372
+        width: 82
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f045b7fb8cef640800000000000000
+      internalID: 5115746951472877466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 1384
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ea3a952a37ae9c0800000000000000
+      internalID: -3897175386409947524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 1373
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c89ee23054db450800000000000000
+      internalID: 6106112549758536789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_41
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 1410
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7fbef454789f880800000000000000
+      internalID: -8576675283587041326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2529
+        y: 1411
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e756978c1d20d50800000000000000
+      internalID: 6702149854441078381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2555
+        y: 1406
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbd44c560a38b080800000000000000
+      internalID: -9171516842147783754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_44
+      rect:
+        serializedVersion: 2
+        x: 2526
+        y: 1384
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1425cfc1ffbbafc0800000000000000
+      internalID: -3482478841547119586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_45
+      rect:
+        serializedVersion: 2
+        x: 2528
+        y: 1376
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14dde663f8afb290800000000000000
+      internalID: -7872387860262956004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_46
+      rect:
+        serializedVersion: 2
+        x: 2575
+        y: 1389
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa8e10f88f924850800000000000000
+      internalID: 6359821034293463720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_47
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 1375
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b82b51e7cdd2620800000000000000
+      internalID: 2751097381481253789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_48
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1113
+        width: 65
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554e34b769224ece0800000000000000
+      internalID: -1376937556360043435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_49
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1113
+        width: 63
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e44b0ea945ffd6c0800000000000000
+      internalID: -4116301837591952152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_50
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1112
+        width: 59
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392a0018f7c1545d0800000000000000
+      internalID: -3079023436287139181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_51
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1112
+        width: 62
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9143392ea1500f20800000000000000
+      internalID: 3386796728239997338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1111
+        width: 66
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186bd5ecb5d56a220800000000000000
+      internalID: 2496785692309173889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 1112
+        width: 85
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afa495ee0ac93460800000000000000
+      internalID: 7222025642795380641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1112
+        width: 84
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12945e11a1fdcda0800000000000000
+      internalID: -5922812260621446630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 1112
+        width: 85
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08612c21e9c99960800000000000000
+      internalID: 7609335014364375055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_56
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 1160
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01da21bd0ad008d0800000000000000
+      internalID: -2882064009175314162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_57
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 1112
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29345a7a62ea3da80800000000000000
+      internalID: -8443213395344931950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_58
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 1113
+        width: 94
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e39fac0b2192ea0800000000000000
+      internalID: -5897161686536077774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_59
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 1149
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6f657cce5980f80800000000000000
+      internalID: -8140091482282985803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_60
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 1178
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3f99bbf1a6eded0800000000000000
+      internalID: -2387354067935824974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_61
+      rect:
+        serializedVersion: 2
+        x: 2547
+        y: 1160
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ae947263ae92470800000000000000
+      internalID: 8370478900753066513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 853
+        width: 65
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71226a3e06ed5300800000000000000
+      internalID: 242602903731315067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_63
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 853
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68acb668793b4350800000000000000
+      internalID: 6001954117683816558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_64
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 853
+        width: 65
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de6cef9aa5b7deb0800000000000000
+      internalID: -4695084342078312749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_65
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 853
+        width: 69
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d9659931bbd71e0800000000000000
+      internalID: -2198395350235570808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 852
+        width: 65
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29106deb8c65082b0800000000000000
+      internalID: -5584368117744270958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 853
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a5dee1239189970800000000000000
+      internalID: 8761780778107230866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 853
+        width: 60
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1e75b0ff7ccdbe0800000000000000
+      internalID: -1451065081699245600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 853
+        width: 60
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909b46a90637e08c0800000000000000
+      internalID: -4031157757705668343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_70
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 853
+        width: 60
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9afc1a632e32bb50800000000000000
+      internalID: 6607411925131000477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_71
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 853
+        width: 70
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6aae8a1cd7e1560800000000000000
+      internalID: 7286399517848151785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_72
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 593
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df680fe72c0d832c0800000000000000
+      internalID: -4451578697883810051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_73
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 593
+        width: 60
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7ad3b1a115893f0800000000000000
+      internalID: -893875353465018436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_74
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 592
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f85a313ab0093f0800000000000000
+      internalID: -896203530809536710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_75
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 592
+        width: 79
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c33ddd87ae20f090800000000000000
+      internalID: -8002845240662871099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 592
+        width: 59
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b27fcf6dd5c72b0800000000000000
+      internalID: -5585486259897816171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 592
+        width: 77
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c736b9a86e53183b0800000000000000
+      internalID: -5512065204640586884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 592
+        width: 83
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a856593a2c84830800000000000000
+      internalID: 4055705472289049104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 640
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d3633f482713a20800000000000000
+      internalID: 3040337138793463190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 592
+        width: 77
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8745bc7aaa94130800000000000000
+      internalID: 3551557418805917858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_81
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 643
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060318b4738ac3af0800000000000000
+      internalID: -415272110181502880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_82
+      rect:
+        serializedVersion: 2
+        x: 2175
+        y: 592
+        width: 62
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1e0a64a605b20a0800000000000000
+      internalID: -6905337186260819479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_83
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 650
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54150c4ce5bd74a60800000000000000
+      internalID: 7658330891441164613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 631
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1cec3383968b7e0800000000000000
+      internalID: -1749532765125164565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_85
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 647
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be78dc00f1ef92c20800000000000000
+      internalID: 3182354020824877035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_86
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 593
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d4c292afcb75f50800000000000000
+      internalID: 6870167539195596120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_87
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 629
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c39f97bf60413830800000000000000
+      internalID: 4049088388549022660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_88
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 333
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ff8d37a1e090480800000000000000
+      internalID: -8932592879137128575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_89
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 333
+        width: 60
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92b929941d9d6260800000000000000
+      internalID: 7092497699972952734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_90
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 332
+        width: 61
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc4f86d251f88e20800000000000000
+      internalID: 3353195260666662093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_91
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 331
+        width: 76
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e2b878c9404ea00800000000000000
+      internalID: 784757305404763793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_92
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 331
+        width: 63
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830aa35111bda8cd0800000000000000
+      internalID: -2554988972162244552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_93
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 330
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8965818663e105180800000000000000
+      internalID: -9128763225656502632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_94
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 331
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c92281c233f81a0800000000000000
+      internalID: -6805164247457031085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_95
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 344
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f439d06aed1a220800000000000000
+      internalID: 2495520473313660705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_96
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 330
+        width: 99
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66a714f9c3e305e0800000000000000
+      internalID: -1944460157570800019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_97
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 348
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6455c1aa5885cf820800000000000000
+      internalID: 2953332786756080966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_98
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 332
+        width: 82
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9c5a56056cf98d0800000000000000
+      internalID: -2837331191615075882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_99
+      rect:
+        serializedVersion: 2
+        x: 2355
+        y: 360
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc676ffa7e769c80800000000000000
+      internalID: -8316320595156964103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_100
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 334
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d490788669b2648b0800000000000000
+      internalID: -5168395597362296499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_101
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 352
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17681c54f1fe70ef0800000000000000
+      internalID: -141881945645545871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_102
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 333
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76de79524483d8660800000000000000
+      internalID: 7389624428924497255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_103
+      rect:
+        serializedVersion: 2
+        x: 2406
+        y: 347
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23bb0286f57c0350800000000000000
+      internalID: 5984287706472756013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_104
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 73
+        width: 65
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1ee25b472583750800000000000000
+      internalID: 6284863941204959661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_105
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 72
+        width: 63
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ac7bc7df2d5eec0800000000000000
+      internalID: -3538189946068678102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_106
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 72
+        width: 59
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8b21e038b535f30800000000000000
+      internalID: 4563091465891395826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_107
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 70
+        width: 62
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa32173d58155af70800000000000000
+      internalID: 9197847449194013615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_108
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 70
+        width: 65
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224b35b4aef036ee0800000000000000
+      internalID: -1269153171027807198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_109
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 70
+        width: 85
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9ee4bfb1720f240800000000000000
+      internalID: 4823398202047654312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_110
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 70
+        width: 84
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fe4b387283c03d0800000000000000
+      internalID: -3239152289621676183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_111
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 48
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6055a55d25171a0800000000000000
+      internalID: -6813573684937816367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_112
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 70
+        width: 85
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d775f424ada545e0800000000000000
+      internalID: -1925942345124710448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_113
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 51
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8ffbda6f01ebb20800000000000000
+      internalID: 3151975440868964555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_114
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 71
+        width: 78
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e5d12e9dd6ba9a0800000000000000
+      internalID: -6220757677713301880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_115
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 39
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423e9aab057b9f5f0800000000000000
+      internalID: -722344707859291356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_116
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 73
+        width: 65
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc311ea48fb560520800000000000000
+      internalID: 2667920951229879245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_117
+      rect:
+        serializedVersion: 2
+        x: 2438
+        y: 71
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b229aecfe99c7c5d0800000000000000
+      internalID: -3042241338580233685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_118
+      rect:
+        serializedVersion: 2
+        x: 2383
+        y: 62
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc0e37a89a2faf00800000000000000
+      internalID: 1130168866622540981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_119
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 50
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20943020fec4fca70800000000000000
+      internalID: 8849376382220978434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_120
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f38b132e37251e0800000000000000
+      internalID: -2210577051751530665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_attack_121
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 53
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a325dfa833892f360800000000000000
+      internalID: 7201986101261455930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mage_attack_0: 2356846130699203374
+      Mage_attack_1: 8980457649578597873
+      Mage_attack_10: 2649231865188788710
+      Mage_attack_100: -5168395597362296499
+      Mage_attack_101: -141881945645545871
+      Mage_attack_102: 7389624428924497255
+      Mage_attack_103: 5984287706472756013
+      Mage_attack_104: 6284863941204959661
+      Mage_attack_105: -3538189946068678102
+      Mage_attack_106: 4563091465891395826
+      Mage_attack_107: 9197847449194013615
+      Mage_attack_108: -1269153171027807198
+      Mage_attack_109: 4823398202047654312
+      Mage_attack_11: 7231106168824641023
+      Mage_attack_110: -3239152289621676183
+      Mage_attack_111: -6813573684937816367
+      Mage_attack_112: -1925942345124710448
+      Mage_attack_113: 3151975440868964555
+      Mage_attack_114: -6220757677713301880
+      Mage_attack_115: -722344707859291356
+      Mage_attack_116: 2667920951229879245
+      Mage_attack_117: -3042241338580233685
+      Mage_attack_118: 1130168866622540981
+      Mage_attack_119: 8849376382220978434
+      Mage_attack_12: 925776798278068642
+      Mage_attack_120: -2210577051751530665
+      Mage_attack_121: 7201986101261455930
+      Mage_attack_13: -7186609041152890391
+      Mage_attack_14: 7312588162090803471
+      Mage_attack_15: -7542211848332571083
+      Mage_attack_16: 5184199806066116347
+      Mage_attack_17: -6139700907602057218
+      Mage_attack_18: -6524212785361695612
+      Mage_attack_19: -8695755258461821884
+      Mage_attack_2: 7051985624522232474
+      Mage_attack_20: -5537418613328875751
+      Mage_attack_21: 4501339608371844335
+      Mage_attack_22: -5899458178244888391
+      Mage_attack_23: -4500960851400611949
+      Mage_attack_24: -7887585483667364202
+      Mage_attack_25: 3985297818064473043
+      Mage_attack_26: -3524691178273044532
+      Mage_attack_27: 3686016567556148834
+      Mage_attack_28: 1000618623906286841
+      Mage_attack_29: 2143113322096828467
+      Mage_attack_3: -3858983951771516665
+      Mage_attack_30: -1599483969918678620
+      Mage_attack_31: 8638422889673092961
+      Mage_attack_32: -1297755055474591317
+      Mage_attack_33: -5155490935601060320
+      Mage_attack_34: 3214263388845960005
+      Mage_attack_35: -3712226677317771319
+      Mage_attack_36: 3155518116954172969
+      Mage_attack_37: 2608982892052760464
+      Mage_attack_38: 5115746951472877466
+      Mage_attack_39: -3897175386409947524
+      Mage_attack_4: 6976083192647271962
+      Mage_attack_40: 6106112549758536789
+      Mage_attack_41: -8576675283587041326
+      Mage_attack_42: 6702149854441078381
+      Mage_attack_43: -9171516842147783754
+      Mage_attack_44: -3482478841547119586
+      Mage_attack_45: -7872387860262956004
+      Mage_attack_46: 6359821034293463720
+      Mage_attack_47: 2751097381481253789
+      Mage_attack_48: -1376937556360043435
+      Mage_attack_49: -4116301837591952152
+      Mage_attack_5: 284057331541846351
+      Mage_attack_50: -3079023436287139181
+      Mage_attack_51: 3386796728239997338
+      Mage_attack_52: 2496785692309173889
+      Mage_attack_53: 7222025642795380641
+      Mage_attack_54: -5922812260621446630
+      Mage_attack_55: 7609335014364375055
+      Mage_attack_56: -2882064009175314162
+      Mage_attack_57: -8443213395344931950
+      Mage_attack_58: -5897161686536077774
+      Mage_attack_59: -8140091482282985803
+      Mage_attack_6: 1083432852839831492
+      Mage_attack_60: -2387354067935824974
+      Mage_attack_61: 8370478900753066513
+      Mage_attack_62: 242602903731315067
+      Mage_attack_63: 6001954117683816558
+      Mage_attack_64: -4695084342078312749
+      Mage_attack_65: -2198395350235570808
+      Mage_attack_66: -5584368117744270958
+      Mage_attack_67: 8761780778107230866
+      Mage_attack_68: -1451065081699245600
+      Mage_attack_69: -4031157757705668343
+      Mage_attack_7: -6089098679676964354
+      Mage_attack_70: 6607411925131000477
+      Mage_attack_71: 7286399517848151785
+      Mage_attack_72: -4451578697883810051
+      Mage_attack_73: -893875353465018436
+      Mage_attack_74: -896203530809536710
+      Mage_attack_75: -8002845240662871099
+      Mage_attack_76: -5585486259897816171
+      Mage_attack_77: -5512065204640586884
+      Mage_attack_78: 4055705472289049104
+      Mage_attack_79: 3040337138793463190
+      Mage_attack_8: -5050229302559568339
+      Mage_attack_80: 3551557418805917858
+      Mage_attack_81: -415272110181502880
+      Mage_attack_82: -6905337186260819479
+      Mage_attack_83: 7658330891441164613
+      Mage_attack_84: -1749532765125164565
+      Mage_attack_85: 3182354020824877035
+      Mage_attack_86: 6870167539195596120
+      Mage_attack_87: 4049088388549022660
+      Mage_attack_88: -8932592879137128575
+      Mage_attack_89: 7092497699972952734
+      Mage_attack_9: -835478038402720287
+      Mage_attack_90: 3353195260666662093
+      Mage_attack_91: 784757305404763793
+      Mage_attack_92: -2554988972162244552
+      Mage_attack_93: -9128763225656502632
+      Mage_attack_94: -6805164247457031085
+      Mage_attack_95: 2495520473313660705
+      Mage_attack_96: -1944460157570800019
+      Mage_attack_97: 2953332786756080966
+      Mage_attack_98: -2837331191615075882
+      Mage_attack_99: -8316320595156964103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

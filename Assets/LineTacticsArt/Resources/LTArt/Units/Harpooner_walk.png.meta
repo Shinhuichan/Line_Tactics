@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 57a980060e42c9e4482833b53ba8568b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7870704421291649050
+    second: Harpooner_walk_0
+  - first:
+      213: 5811784458890710617
+    second: Harpooner_walk_1
+  - first:
+      213: -3078365789845058035
+    second: Harpooner_walk_2
+  - first:
+      213: 7660305146036716801
+    second: Harpooner_walk_3
+  - first:
+      213: 3542090149977528777
+    second: Harpooner_walk_4
+  - first:
+      213: -9044272765211948555
+    second: Harpooner_walk_5
+  - first:
+      213: 3958265470923829832
+    second: Harpooner_walk_6
+  - first:
+      213: -3845433088136420272
+    second: Harpooner_walk_7
+  - first:
+      213: 235067542358472890
+    second: Harpooner_walk_8
+  - first:
+      213: -2416262554601946689
+    second: Harpooner_walk_9
+  - first:
+      213: -241648066282990627
+    second: Harpooner_walk_10
+  - first:
+      213: -4037036574326016569
+    second: Harpooner_walk_11
+  - first:
+      213: -7117411194108321906
+    second: Harpooner_walk_12
+  - first:
+      213: 6959396832108591210
+    second: Harpooner_walk_13
+  - first:
+      213: 3781118667374730976
+    second: Harpooner_walk_14
+  - first:
+      213: 3779410778282793973
+    second: Harpooner_walk_15
+  - first:
+      213: 1371684560840060817
+    second: Harpooner_walk_16
+  - first:
+      213: 1771658323230337123
+    second: Harpooner_walk_17
+  - first:
+      213: 291505430417155057
+    second: Harpooner_walk_18
+  - first:
+      213: 6868336771407959232
+    second: Harpooner_walk_19
+  - first:
+      213: 2710744865583709454
+    second: Harpooner_walk_20
+  - first:
+      213: 4748733455379479774
+    second: Harpooner_walk_21
+  - first:
+      213: 7577539538701232254
+    second: Harpooner_walk_22
+  - first:
+      213: 5636283753888333441
+    second: Harpooner_walk_23
+  - first:
+      213: 720074825737404720
+    second: Harpooner_walk_24
+  - first:
+      213: -7216204443682466799
+    second: Harpooner_walk_25
+  - first:
+      213: 2056961208736291037
+    second: Harpooner_walk_26
+  - first:
+      213: -4211763442403026767
+    second: Harpooner_walk_27
+  - first:
+      213: -3034828573424052110
+    second: Harpooner_walk_28
+  - first:
+      213: 6001583298529593860
+    second: Harpooner_walk_29
+  - first:
+      213: -7591442213899910171
+    second: Harpooner_walk_30
+  - first:
+      213: 4760032277438073489
+    second: Harpooner_walk_31
+  - first:
+      213: -1962601730220458891
+    second: Harpooner_walk_32
+  - first:
+      213: 2468061703560494526
+    second: Harpooner_walk_33
+  - first:
+      213: -7272009249321769706
+    second: Harpooner_walk_34
+  - first:
+      213: 2488059516627859514
+    second: Harpooner_walk_35
+  - first:
+      213: -8339976610579085275
+    second: Harpooner_walk_36
+  - first:
+      213: -4520715364031388041
+    second: Harpooner_walk_37
+  - first:
+      213: -4640550850612134310
+    second: Harpooner_walk_38
+  - first:
+      213: 1397147412349677371
+    second: Harpooner_walk_39
+  - first:
+      213: 5177885699948929791
+    second: Harpooner_walk_40
+  - first:
+      213: -4298763199525822932
+    second: Harpooner_walk_41
+  - first:
+      213: 2252651082885975455
+    second: Harpooner_walk_42
+  - first:
+      213: -4380966249751171201
+    second: Harpooner_walk_43
+  - first:
+      213: 3910824795383622232
+    second: Harpooner_walk_44
+  - first:
+      213: -514294659381124449
+    second: Harpooner_walk_45
+  - first:
+      213: 1610851647530414458
+    second: Harpooner_walk_46
+  - first:
+      213: 6639878431550481813
+    second: Harpooner_walk_47
+  - first:
+      213: -4127911288439376412
+    second: Harpooner_walk_48
+  - first:
+      213: -2112006066887543452
+    second: Harpooner_walk_49
+  - first:
+      213: -3511242305575163302
+    second: Harpooner_walk_50
+  - first:
+      213: -4087205940690047742
+    second: Harpooner_walk_51
+  - first:
+      213: -3199265827749607636
+    second: Harpooner_walk_52
+  - first:
+      213: -74169482244046754
+    second: Harpooner_walk_53
+  - first:
+      213: 3537457225154913911
+    second: Harpooner_walk_54
+  - first:
+      213: -165190381584295502
+    second: Harpooner_walk_55
+  - first:
+      213: -935248230567261711
+    second: Harpooner_walk_56
+  - first:
+      213: -6580637529939696303
+    second: Harpooner_walk_57
+  - first:
+      213: -7177079548278397459
+    second: Harpooner_walk_58
+  - first:
+      213: -2571500032102519187
+    second: Harpooner_walk_59
+  - first:
+      213: 4919182820441286959
+    second: Harpooner_walk_60
+  - first:
+      213: 2091406364047734578
+    second: Harpooner_walk_61
+  - first:
+      213: 4010167998178972598
+    second: Harpooner_walk_62
+  - first:
+      213: 5460497815301826815
+    second: Harpooner_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Harpooner_walk_0
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2238
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a186f2b68fb5a3d60800000000000000
+      internalID: 7870704421291649050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_1
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 2240
+        width: 49
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e01575c2b97a050800000000000000
+      internalID: 5811784458890710617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_2
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 2242
+        width: 49
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e029fbf927745d0800000000000000
+      internalID: -3078365789845058035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_3
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 2242
+        width: 48
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1058d9cb1fede4a60800000000000000
+      internalID: 7660305146036716801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 2238
+        width: 48
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c912df7938082130800000000000000
+      internalID: 3542090149977528777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 2240
+        width: 48
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f94dc1b6d94c7280800000000000000
+      internalID: -9044272765211948555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 2242
+        width: 53
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842fb1959759ee630800000000000000
+      internalID: 3958265470923829832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_7
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 2242
+        width: 50
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0546816faf642aac0800000000000000
+      internalID: -3845433088136420272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_8
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1937
+        width: 55
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab830803fa0234300800000000000000
+      internalID: 235067542358472890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1937
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb18fdc2206b77ed0800000000000000
+      internalID: -2416262554601946689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_10
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1937
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3da803d5e75acf0800000000000000
+      internalID: -241648066282990627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_11
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1937
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5b902ff9099f7c0800000000000000
+      internalID: -4037036574326016569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1934
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fd8c68a30e93d90800000000000000
+      internalID: -7117411194108321906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1936
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68bfccdb8eb49060800000000000000
+      internalID: 6959396832108591210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1937
+        width: 55
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee187e056b397430800000000000000
+      internalID: 3781118667374730976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_15
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 1937
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb14d3241a237430800000000000000
+      internalID: 3779410778282793973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_16
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1631
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f62c037d3390310800000000000000
+      internalID: 1371684560840060817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_17
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1631
+        width: 83
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368228bbbd1369810800000000000000
+      internalID: 1771658323230337123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_18
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1631
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ac1ef4a2ab0400800000000000000
+      internalID: 291505430417155057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_19
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1631
+        width: 83
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4568157eb315f50800000000000000
+      internalID: 6868336771407959232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1631
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0db4d5d7108e9520800000000000000
+      internalID: 2710744865583709454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1631
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc38e4fae3e6e140800000000000000
+      internalID: 4748733455379479774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1631
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78a3cb1014d82960800000000000000
+      internalID: 7577539538701232254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_23
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 1631
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18eb1db363a183e40800000000000000
+      internalID: 5636283753888333441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1326
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03187c72d383ef900800000000000000
+      internalID: 720074825737404720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_25
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1327
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11416b3aa44eadb90800000000000000
+      internalID: -7216204443682466799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_26
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1327
+        width: 75
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd81c73325bcb8c10800000000000000
+      internalID: 2056961208736291037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_27
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1327
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b85799c67fcc85c0800000000000000
+      internalID: -4211763442403026767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 1327
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2789adedd7f12e5d0800000000000000
+      internalID: -3034828573424052110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1327
+        width: 73
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a06c65638e94350800000000000000
+      internalID: 6001583298529593860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1327
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e347931787c5a690800000000000000
+      internalID: -7591442213899910171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_31
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 1327
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a0718f2280f0240800000000000000
+      internalID: 4760032277438073489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_32
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1021
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c74aaef1073c4e0800000000000000
+      internalID: -1962601730220458891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_33
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1022
+        width: 49
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdf7740b01504220800000000000000
+      internalID: 2468061703560494526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_34
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1022
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61522d2dd12a41b90800000000000000
+      internalID: -7272009249321769706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_35
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1022
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3832a4b2fc578220800000000000000
+      internalID: 2488059516627859514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1021
+        width: 48
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5280e53b573724c80800000000000000
+      internalID: -8339976610579085275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1022
+        width: 48
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776224404513341c0800000000000000
+      internalID: -4520715364031388041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1022
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e702b8693799fb0800000000000000
+      internalID: -4640550850612134310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_39
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1022
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f65fb4b2aa36310800000000000000
+      internalID: 1397147412349677371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_40
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 717
+        width: 55
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2e7094c9b8bd740800000000000000
+      internalID: 5177885699948929791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_41
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 717
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2eddb655a9b754c0800000000000000
+      internalID: -4298763199525822932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_42
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 717
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d415e8936034f10800000000000000
+      internalID: 2252651082885975455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_43
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 717
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f2b9e386ea333c0800000000000000
+      internalID: -4380966249751171201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 716
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a61a35e6a064630800000000000000
+      internalID: 3910824795383622232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 717
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9225bd6bbbdcd8f0800000000000000
+      internalID: -514294659381124449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 717
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7137ece905ea5610800000000000000
+      internalID: 1610851647530414458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_47
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 717
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59528500146952c50800000000000000
+      internalID: 6639878431550481813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_48
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 411
+        width: 82
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5fe34cd86b6b6c0800000000000000
+      internalID: -4127911288439376412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_49
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 411
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465b2bb0ca5a0b2e0800000000000000
+      internalID: -2112006066887543452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_50
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 411
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6ed7f9bf854fc0800000000000000
+      internalID: -3511242305575163302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_51
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 411
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dad451ad35747c0800000000000000
+      internalID: -4087205940690047742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 411
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2740fa1eace993d0800000000000000
+      internalID: -3199265827749607636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 411
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e504ba5bf3f78fef0800000000000000
+      internalID: -74169482244046754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 411
+        width: 80
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7766f71aa92971130800000000000000
+      internalID: 3537457225154913911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_55
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 411
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b95b51293025bdf0800000000000000
+      internalID: -165190381584295502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_56
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 104
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9c93080b45503f0800000000000000
+      internalID: -935248230567261711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_57
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 105
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15527504801eca4a0800000000000000
+      internalID: -6580637529939696303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_58
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 107
+        width: 75
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de525283d24e56c90800000000000000
+      internalID: -7177079548278397459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 107
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eaf9e5852305cd0800000000000000
+      internalID: -2571500032102519187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 107
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f296b9556b2744440800000000000000
+      internalID: 4919182820441286959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 107
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377e02e10b260d10800000000000000
+      internalID: 2091406364047734578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 107
+        width: 72
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3d81d2c8af6a730800000000000000
+      internalID: 4010167998178972598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Harpooner_walk_63
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 107
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8acd105d597cb40800000000000000
+      internalID: 5460497815301826815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Harpooner_walk_0: 7870704421291649050
+      Harpooner_walk_1: 5811784458890710617
+      Harpooner_walk_10: -241648066282990627
+      Harpooner_walk_11: -4037036574326016569
+      Harpooner_walk_12: -7117411194108321906
+      Harpooner_walk_13: 6959396832108591210
+      Harpooner_walk_14: 3781118667374730976
+      Harpooner_walk_15: 3779410778282793973
+      Harpooner_walk_16: 1371684560840060817
+      Harpooner_walk_17: 1771658323230337123
+      Harpooner_walk_18: 291505430417155057
+      Harpooner_walk_19: 6868336771407959232
+      Harpooner_walk_2: -3078365789845058035
+      Harpooner_walk_20: 2710744865583709454
+      Harpooner_walk_21: 4748733455379479774
+      Harpooner_walk_22: 7577539538701232254
+      Harpooner_walk_23: 5636283753888333441
+      Harpooner_walk_24: 720074825737404720
+      Harpooner_walk_25: -7216204443682466799
+      Harpooner_walk_26: 2056961208736291037
+      Harpooner_walk_27: -4211763442403026767
+      Harpooner_walk_28: -3034828573424052110
+      Harpooner_walk_29: 6001583298529593860
+      Harpooner_walk_3: 7660305146036716801
+      Harpooner_walk_30: -7591442213899910171
+      Harpooner_walk_31: 4760032277438073489
+      Harpooner_walk_32: -1962601730220458891
+      Harpooner_walk_33: 2468061703560494526
+      Harpooner_walk_34: -7272009249321769706
+      Harpooner_walk_35: 2488059516627859514
+      Harpooner_walk_36: -8339976610579085275
+      Harpooner_walk_37: -4520715364031388041
+      Harpooner_walk_38: -4640550850612134310
+      Harpooner_walk_39: 1397147412349677371
+      Harpooner_walk_4: 3542090149977528777
+      Harpooner_walk_40: 5177885699948929791
+      Harpooner_walk_41: -4298763199525822932
+      Harpooner_walk_42: 2252651082885975455
+      Harpooner_walk_43: -4380966249751171201
+      Harpooner_walk_44: 3910824795383622232
+      Harpooner_walk_45: -514294659381124449
+      Harpooner_walk_46: 1610851647530414458
+      Harpooner_walk_47: 6639878431550481813
+      Harpooner_walk_48: -4127911288439376412
+      Harpooner_walk_49: -2112006066887543452
+      Harpooner_walk_5: -9044272765211948555
+      Harpooner_walk_50: -3511242305575163302
+      Harpooner_walk_51: -4087205940690047742
+      Harpooner_walk_52: -3199265827749607636
+      Harpooner_walk_53: -74169482244046754
+      Harpooner_walk_54: 3537457225154913911
+      Harpooner_walk_55: -165190381584295502
+      Harpooner_walk_56: -935248230567261711
+      Harpooner_walk_57: -6580637529939696303
+      Harpooner_walk_58: -7177079548278397459
+      Harpooner_walk_59: -2571500032102519187
+      Harpooner_walk_6: 3958265470923829832
+      Harpooner_walk_60: 4919182820441286959
+      Harpooner_walk_61: 2091406364047734578
+      Harpooner_walk_62: 4010167998178972598
+      Harpooner_walk_63: 5460497815301826815
+      Harpooner_walk_7: -3845433088136420272
+      Harpooner_walk_8: 235067542358472890
+      Harpooner_walk_9: -2416262554601946689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

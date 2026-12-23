@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 98abee4fa5af7bb46bb0618dbdb234c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4068484992586731670
+    second: Ballista_idle_0
+  - first:
+      213: 8947724847156927082
+    second: Ballista_idle_1
+  - first:
+      213: -7435441017181916684
+    second: Ballista_idle_2
+  - first:
+      213: 1154859358916441553
+    second: Ballista_idle_3
+  - first:
+      213: 7734129322357997745
+    second: Ballista_idle_4
+  - first:
+      213: -8769122500457761758
+    second: Ballista_idle_5
+  - first:
+      213: -118517663378681239
+    second: Ballista_idle_6
+  - first:
+      213: 6279339342075315562
+    second: Ballista_idle_7
+  - first:
+      213: -5792157961629879432
+    second: Ballista_idle_8
+  - first:
+      213: 3109605865740720
+    second: Ballista_idle_9
+  - first:
+      213: -2165101591514738908
+    second: Ballista_idle_10
+  - first:
+      213: 4284553563750389329
+    second: Ballista_idle_11
+  - first:
+      213: -3235460923531918710
+    second: Ballista_idle_12
+  - first:
+      213: -3587966646889654105
+    second: Ballista_idle_13
+  - first:
+      213: 4799082956457795945
+    second: Ballista_idle_14
+  - first:
+      213: 7550621182802994984
+    second: Ballista_idle_15
+  - first:
+      213: -2271939920404468404
+    second: Ballista_idle_16
+  - first:
+      213: -4303102209118453656
+    second: Ballista_idle_17
+  - first:
+      213: -1212047141847389985
+    second: Ballista_idle_18
+  - first:
+      213: 1471687596300754985
+    second: Ballista_idle_19
+  - first:
+      213: 7582398458484617034
+    second: Ballista_idle_20
+  - first:
+      213: 4182453857910789554
+    second: Ballista_idle_21
+  - first:
+      213: 3076330069363708406
+    second: Ballista_idle_22
+  - first:
+      213: 8142498145141929234
+    second: Ballista_idle_23
+  - first:
+      213: -582129269448407977
+    second: Ballista_idle_24
+  - first:
+      213: -6738613267916768103
+    second: Ballista_idle_25
+  - first:
+      213: 7542240352269774725
+    second: Ballista_idle_26
+  - first:
+      213: 6116548845558877952
+    second: Ballista_idle_27
+  - first:
+      213: -4583159887014733761
+    second: Ballista_idle_28
+  - first:
+      213: -6422234433275735643
+    second: Ballista_idle_29
+  - first:
+      213: 4814201977414896477
+    second: Ballista_idle_30
+  - first:
+      213: -2949350998453024802
+    second: Ballista_idle_31
+  - first:
+      213: 4771213262316778843
+    second: Ballista_idle_32
+  - first:
+      213: 2275679427492773842
+    second: Ballista_idle_33
+  - first:
+      213: -727632302308072624
+    second: Ballista_idle_34
+  - first:
+      213: -3308194864894628275
+    second: Ballista_idle_35
+  - first:
+      213: 8588775616690302134
+    second: Ballista_idle_36
+  - first:
+      213: 6097027705123777836
+    second: Ballista_idle_37
+  - first:
+      213: 5525857396332778257
+    second: Ballista_idle_38
+  - first:
+      213: 5996906361976400638
+    second: Ballista_idle_39
+  - first:
+      213: 1218717023823837214
+    second: Ballista_idle_40
+  - first:
+      213: 5663102113445928432
+    second: Ballista_idle_41
+  - first:
+      213: 4365538349286718414
+    second: Ballista_idle_42
+  - first:
+      213: 520217328974224953
+    second: Ballista_idle_43
+  - first:
+      213: -2841621527818304515
+    second: Ballista_idle_44
+  - first:
+      213: 5563103627455588686
+    second: Ballista_idle_45
+  - first:
+      213: -7148315566051397494
+    second: Ballista_idle_46
+  - first:
+      213: -7611768805055508620
+    second: Ballista_idle_47
+  - first:
+      213: -1644183765348309143
+    second: Ballista_idle_48
+  - first:
+      213: -7509480925907742741
+    second: Ballista_idle_49
+  - first:
+      213: -7862304139456264344
+    second: Ballista_idle_50
+  - first:
+      213: 1797792283881093017
+    second: Ballista_idle_51
+  - first:
+      213: 9099384419210531018
+    second: Ballista_idle_52
+  - first:
+      213: -4901195189827852393
+    second: Ballista_idle_53
+  - first:
+      213: -2622970182131866152
+    second: Ballista_idle_54
+  - first:
+      213: -7167458883091045376
+    second: Ballista_idle_55
+  - first:
+      213: 167052722035698433
+    second: Ballista_idle_56
+  - first:
+      213: -3832209326927896959
+    second: Ballista_idle_57
+  - first:
+      213: -1885522303379949197
+    second: Ballista_idle_58
+  - first:
+      213: 5565198040502114170
+    second: Ballista_idle_59
+  - first:
+      213: -2967590434964328731
+    second: Ballista_idle_60
+  - first:
+      213: -5136022847794405746
+    second: Ballista_idle_61
+  - first:
+      213: -7070512237112336097
+    second: Ballista_idle_62
+  - first:
+      213: -8418100069816565933
+    second: Ballista_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballista_idle_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f2cda7476d987c0800000000000000
+      internalID: -4068484992586731670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_1
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a99b66754bc2c70800000000000000
+      internalID: 8947724847156927082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1b08e1ac100d890800000000000000
+      internalID: -7435441017181916684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5ffbdd772e60010800000000000000
+      internalID: 1154859358916441553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0c41a34a5255b60800000000000000
+      internalID: 7734129322357997745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2247450fb81dd4680800000000000000
+      internalID: -8769122500457761758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_6
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96254b620d0fa5ef0800000000000000
+      internalID: -118517663378681239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_7
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65c88cbcd1b42750800000000000000
+      internalID: 6279339342075315562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_8
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873b916a50f1e9fa0800000000000000
+      internalID: -5792157961629879432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_9
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9d4098b2c0b0000800000000000000
+      internalID: 3109605865740720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_10
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f812fd29304f1e0800000000000000
+      internalID: -2165101591514738908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156d97404cac57b30800000000000000
+      internalID: 4284553563750389329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a820938ae655913d0800000000000000
+      internalID: -3235460923531918710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a85132385bf43ec0800000000000000
+      internalID: -3587966646889654105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_14
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9616c43b584c99240800000000000000
+      internalID: 4799082956457795945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_15
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827238af5f139c860800000000000000
+      internalID: 7550621182802994984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d234dfda27870e0800000000000000
+      internalID: -2271939920404468404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_17
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860cb41f65f4844c0800000000000000
+      internalID: -4303102209118453656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_18
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8a823db81fd2fe0800000000000000
+      internalID: -1212047141847389985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_19
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920eadd421c7c6410800000000000000
+      internalID: 1471687596300754985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe17789371a3960800000000000000
+      internalID: 7582398458484617034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b51c3acf9f0b0a30800000000000000
+      internalID: 4182453857910789554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_22
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1d64426e151ba20800000000000000
+      internalID: 3076330069363708406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_23
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21536751ce6fff070800000000000000
+      internalID: 8142498145141929234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_24
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7548b21838cdbe7f0800000000000000
+      internalID: -582129269448407977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_25
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c361f7fe2ab72a0800000000000000
+      internalID: -6738613267916768103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_26
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f28afc3ab6ba860800000000000000
+      internalID: 7542240352269774725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_27
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fccd6a4c852e450800000000000000
+      internalID: 6116548845558877952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38daa98d585560c0800000000000000
+      internalID: -4583159887014733761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a151543fc3afd6a0800000000000000
+      internalID: -6422234433275735643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_30
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b4cc4113b7fc240800000000000000
+      internalID: 4814201977414896477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_31
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7834ba4ecc117d0800000000000000
+      internalID: -2949350998453024802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_32
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b553600ee21c63240800000000000000
+      internalID: 4771213262316778843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_33
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dffe5ad166d49f10800000000000000
+      internalID: 2275679427492773842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_34
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053e3d5b64ee6e5f0800000000000000
+      internalID: -727632302308072624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_35
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e2f264c4ee612d0800000000000000
+      internalID: -3308194864894628275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcac580be5713770800000000000000
+      internalID: 8588775616690302134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d2e95f46efc9450800000000000000
+      internalID: 6097027705123777836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_38
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11351e3560acfac40800000000000000
+      internalID: 5525857396332778257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_39
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa22e0309a493350800000000000000
+      internalID: 5996906361976400638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_40
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18bdb61da0c9e010800000000000000
+      internalID: 1218717023823837214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_41
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd55b62e51679e40800000000000000
+      internalID: 5663102113445928432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_42
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb7492cff1859c30800000000000000
+      internalID: 4365538349286718414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_43
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ed28b87ee283700800000000000000
+      internalID: 520217328974224953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df38948a6488098d0800000000000000
+      internalID: -2841621527818304515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e496d2b464d143d40800000000000000
+      internalID: 5563103627455588686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_46
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a807c17bdd41ccc90800000000000000
+      internalID: -7148315566051397494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_47
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f4446c9909d5690800000000000000
+      internalID: -7611768805055508620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_48
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96723f0a39fae29e0800000000000000
+      internalID: -1644183765348309143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_49
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef82b382e6f8c790800000000000000
+      internalID: -7509480925907742741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_50
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86740ab9a0c73e290800000000000000
+      internalID: -7862304139456264344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_51
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997bbac9e8a03f810800000000000000
+      internalID: 1797792283881093017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac094cd2be1874e70800000000000000
+      internalID: 9099384419210531018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797257741f47bfbb0800000000000000
+      internalID: -4901195189827852393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_54
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5a6953486599bd0800000000000000
+      internalID: -2622970182131866152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_55
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004e323ee12188c90800000000000000
+      internalID: -7167458883091045376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_56
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b23bbc09d715200800000000000000
+      internalID: 167052722035698433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_57
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e168bcbe141dac0800000000000000
+      internalID: -3832209326927896959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_58
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37936fa747745d5e0800000000000000
+      internalID: -1885522303379949197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_59
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7714d4d12e8b3d40800000000000000
+      internalID: 5565198040502114170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeaa1de83001d6d0800000000000000
+      internalID: -2967590434964328731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e9ce68e6e29b8b0800000000000000
+      internalID: -5136022847794405746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_62
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11edded49e70ed90800000000000000
+      internalID: -7070512237112336097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_idle_63
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f74e66696ec2b80800000000000000
+      internalID: -8418100069816565933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballista_idle_0: -4068484992586731670
+      Ballista_idle_1: 8947724847156927082
+      Ballista_idle_10: -2165101591514738908
+      Ballista_idle_11: 4284553563750389329
+      Ballista_idle_12: -3235460923531918710
+      Ballista_idle_13: -3587966646889654105
+      Ballista_idle_14: 4799082956457795945
+      Ballista_idle_15: 7550621182802994984
+      Ballista_idle_16: -2271939920404468404
+      Ballista_idle_17: -4303102209118453656
+      Ballista_idle_18: -1212047141847389985
+      Ballista_idle_19: 1471687596300754985
+      Ballista_idle_2: -7435441017181916684
+      Ballista_idle_20: 7582398458484617034
+      Ballista_idle_21: 4182453857910789554
+      Ballista_idle_22: 3076330069363708406
+      Ballista_idle_23: 8142498145141929234
+      Ballista_idle_24: -582129269448407977
+      Ballista_idle_25: -6738613267916768103
+      Ballista_idle_26: 7542240352269774725
+      Ballista_idle_27: 6116548845558877952
+      Ballista_idle_28: -4583159887014733761
+      Ballista_idle_29: -6422234433275735643
+      Ballista_idle_3: 1154859358916441553
+      Ballista_idle_30: 4814201977414896477
+      Ballista_idle_31: -2949350998453024802
+      Ballista_idle_32: 4771213262316778843
+      Ballista_idle_33: 2275679427492773842
+      Ballista_idle_34: -727632302308072624
+      Ballista_idle_35: -3308194864894628275
+      Ballista_idle_36: 8588775616690302134
+      Ballista_idle_37: 6097027705123777836
+      Ballista_idle_38: 5525857396332778257
+      Ballista_idle_39: 5996906361976400638
+      Ballista_idle_4: 7734129322357997745
+      Ballista_idle_40: 1218717023823837214
+      Ballista_idle_41: 5663102113445928432
+      Ballista_idle_42: 4365538349286718414
+      Ballista_idle_43: 520217328974224953
+      Ballista_idle_44: -2841621527818304515
+      Ballista_idle_45: 5563103627455588686
+      Ballista_idle_46: -7148315566051397494
+      Ballista_idle_47: -7611768805055508620
+      Ballista_idle_48: -1644183765348309143
+      Ballista_idle_49: -7509480925907742741
+      Ballista_idle_5: -8769122500457761758
+      Ballista_idle_50: -7862304139456264344
+      Ballista_idle_51: 1797792283881093017
+      Ballista_idle_52: 9099384419210531018
+      Ballista_idle_53: -4901195189827852393
+      Ballista_idle_54: -2622970182131866152
+      Ballista_idle_55: -7167458883091045376
+      Ballista_idle_56: 167052722035698433
+      Ballista_idle_57: -3832209326927896959
+      Ballista_idle_58: -1885522303379949197
+      Ballista_idle_59: 5565198040502114170
+      Ballista_idle_6: -118517663378681239
+      Ballista_idle_60: -2967590434964328731
+      Ballista_idle_61: -5136022847794405746
+      Ballista_idle_62: -7070512237112336097
+      Ballista_idle_63: -8418100069816565933
+      Ballista_idle_7: 6279339342075315562
+      Ballista_idle_8: -5792157961629879432
+      Ballista_idle_9: 3109605865740720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

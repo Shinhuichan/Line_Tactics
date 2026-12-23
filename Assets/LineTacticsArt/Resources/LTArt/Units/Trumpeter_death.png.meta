@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 676875c479cb53c4c827c9dd2ae37491
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1662272765842599720
+    second: Trumpeter_death_0
+  - first:
+      213: 3975576688251502521
+    second: Trumpeter_death_1
+  - first:
+      213: 158847719918833964
+    second: Trumpeter_death_2
+  - first:
+      213: 6169607691408049530
+    second: Trumpeter_death_3
+  - first:
+      213: -9028256388721901809
+    second: Trumpeter_death_4
+  - first:
+      213: 9205066008277264731
+    second: Trumpeter_death_5
+  - first:
+      213: -8316438053041286133
+    second: Trumpeter_death_6
+  - first:
+      213: -2011331962411715311
+    second: Trumpeter_death_7
+  - first:
+      213: -2431583869885114455
+    second: Trumpeter_death_8
+  - first:
+      213: 3900239956532082330
+    second: Trumpeter_death_9
+  - first:
+      213: -202602590668555459
+    second: Trumpeter_death_10
+  - first:
+      213: -7161698245701747761
+    second: Trumpeter_death_11
+  - first:
+      213: -7056296697941009618
+    second: Trumpeter_death_12
+  - first:
+      213: -6237725018870691520
+    second: Trumpeter_death_13
+  - first:
+      213: -9086831656402531751
+    second: Trumpeter_death_14
+  - first:
+      213: -8712041352275402274
+    second: Trumpeter_death_15
+  - first:
+      213: 512341754746043401
+    second: Trumpeter_death_16
+  - first:
+      213: -8918900624841770958
+    second: Trumpeter_death_17
+  - first:
+      213: -2004660020723941634
+    second: Trumpeter_death_18
+  - first:
+      213: -4492482529417986715
+    second: Trumpeter_death_19
+  - first:
+      213: 4462478273234492601
+    second: Trumpeter_death_20
+  - first:
+      213: -2416597983908724221
+    second: Trumpeter_death_21
+  - first:
+      213: -5610110027654213596
+    second: Trumpeter_death_22
+  - first:
+      213: 2748174697655988289
+    second: Trumpeter_death_23
+  - first:
+      213: -3378009139033152548
+    second: Trumpeter_death_24
+  - first:
+      213: -14891181802630785
+    second: Trumpeter_death_25
+  - first:
+      213: 7891056874789041517
+    second: Trumpeter_death_26
+  - first:
+      213: -8440870415038411997
+    second: Trumpeter_death_27
+  - first:
+      213: 5579730183019749462
+    second: Trumpeter_death_28
+  - first:
+      213: 485582304856010983
+    second: Trumpeter_death_29
+  - first:
+      213: -744239917149401602
+    second: Trumpeter_death_30
+  - first:
+      213: -7065636280535833165
+    second: Trumpeter_death_31
+  - first:
+      213: -6427727175718207969
+    second: Trumpeter_death_32
+  - first:
+      213: 6049630763777333739
+    second: Trumpeter_death_33
+  - first:
+      213: -2229047913127326721
+    second: Trumpeter_death_34
+  - first:
+      213: -6400031759746779730
+    second: Trumpeter_death_35
+  - first:
+      213: 6780724346489233621
+    second: Trumpeter_death_36
+  - first:
+      213: -5633580356199355443
+    second: Trumpeter_death_37
+  - first:
+      213: -3868952129131724740
+    second: Trumpeter_death_38
+  - first:
+      213: -1192683959928041700
+    second: Trumpeter_death_39
+  - first:
+      213: 2046129296722530610
+    second: Trumpeter_death_40
+  - first:
+      213: -4586501423398702471
+    second: Trumpeter_death_41
+  - first:
+      213: -1379129069934792603
+    second: Trumpeter_death_42
+  - first:
+      213: -6257936987179268835
+    second: Trumpeter_death_43
+  - first:
+      213: -145587938507042897
+    second: Trumpeter_death_44
+  - first:
+      213: -1625576331016567616
+    second: Trumpeter_death_45
+  - first:
+      213: 5173296972627913907
+    second: Trumpeter_death_46
+  - first:
+      213: -6339420764918260804
+    second: Trumpeter_death_47
+  - first:
+      213: 5934159650971367444
+    second: Trumpeter_death_48
+  - first:
+      213: 4049480863692132765
+    second: Trumpeter_death_49
+  - first:
+      213: 2756634306366610990
+    second: Trumpeter_death_50
+  - first:
+      213: 3090234855345595292
+    second: Trumpeter_death_51
+  - first:
+      213: -7581517185866579986
+    second: Trumpeter_death_52
+  - first:
+      213: 81082161458949200
+    second: Trumpeter_death_53
+  - first:
+      213: 5934369485114422643
+    second: Trumpeter_death_54
+  - first:
+      213: -3920994932601950560
+    second: Trumpeter_death_55
+  - first:
+      213: -3109330312648504149
+    second: Trumpeter_death_56
+  - first:
+      213: 3899417420681084587
+    second: Trumpeter_death_57
+  - first:
+      213: -7493101677265211943
+    second: Trumpeter_death_58
+  - first:
+      213: -6291457702280071141
+    second: Trumpeter_death_59
+  - first:
+      213: 1367096714717032204
+    second: Trumpeter_death_60
+  - first:
+      213: 6592780506171564181
+    second: Trumpeter_death_61
+  - first:
+      213: -2613485783607100837
+    second: Trumpeter_death_62
+  - first:
+      213: -5200202418722233476
+    second: Trumpeter_death_63
+  - first:
+      213: 5928953792893734441
+    second: Trumpeter_death_64
+  - first:
+      213: -4992478947412923309
+    second: Trumpeter_death_65
+  - first:
+      213: -3562886037056637255
+    second: Trumpeter_death_66
+  - first:
+      213: 5882709563243737821
+    second: Trumpeter_death_67
+  - first:
+      213: 1665191773419496011
+    second: Trumpeter_death_68
+  - first:
+      213: -8256162374535229023
+    second: Trumpeter_death_69
+  - first:
+      213: 8023802224111075827
+    second: Trumpeter_death_70
+  - first:
+      213: 8422978116158908822
+    second: Trumpeter_death_71
+  - first:
+      213: 6316520101574741411
+    second: Trumpeter_death_72
+  - first:
+      213: -81129023962044175
+    second: Trumpeter_death_73
+  - first:
+      213: -51380025297263451
+    second: Trumpeter_death_74
+  - first:
+      213: 7791710160202811740
+    second: Trumpeter_death_75
+  - first:
+      213: -1466278933637737820
+    second: Trumpeter_death_76
+  - first:
+      213: -3024327379570259377
+    second: Trumpeter_death_77
+  - first:
+      213: 2950242005222075551
+    second: Trumpeter_death_78
+  - first:
+      213: -1315970357437401570
+    second: Trumpeter_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trumpeter_death_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1452
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82faadff544911710800000000000000
+      internalID: 1662272765842599720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_1
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 1452
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bffd883fe51c2730800000000000000
+      internalID: 3975576688251502521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_2
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1452
+        width: 91
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21942fd827543200800000000000000
+      internalID: 158847719918833964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_3
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1447
+        width: 102
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7505e1e189de9550800000000000000
+      internalID: 6169607691408049530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_4
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1443
+        width: 111
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f7411f5a035b280800000000000000
+      internalID: -9028256388721901809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_5
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1442
+        width: 111
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59a36593c6febf70800000000000000
+      internalID: 9205066008277264731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_6
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1442
+        width: 111
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04dee337a3169c80800000000000000
+      internalID: -8316438053041286133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_7
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1441
+        width: 111
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1157f079c305614e0800000000000000
+      internalID: -2011331962411715311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_8
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1441
+        width: 111
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a79de97a57414ed0800000000000000
+      internalID: -2431583869885114455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_9
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 1441
+        width: 111
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9631eb739f602630800000000000000
+      internalID: 3900239956532082330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1251
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b70a86406303df0800000000000000
+      internalID: -202602590668555459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1251
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbb86cc3698c9c90800000000000000
+      internalID: -7161698245701747761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_12
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1251
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bd6710a8ff21e90800000000000000
+      internalID: -7056296697941009618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_13
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1249
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04945abe4262f69a0800000000000000
+      internalID: -6237725018870691520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_14
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1245
+        width: 91
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a4a5aa0c615e180800000000000000
+      internalID: -9086831656402531751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_15
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1243
+        width: 94
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed16c196c8c981780800000000000000
+      internalID: -8712041352275402274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_16
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 1243
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cfc378c143c1700800000000000000
+      internalID: 512341754746043401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_17
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 1243
+        width: 95
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238fb45d223b93480800000000000000
+      internalID: -8918900624841770958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_18
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1243
+        width: 95
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe725115540e24e0800000000000000
+      internalID: -2004660020723941634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_19
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 1243
+        width: 95
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d746211fe77a1c0800000000000000
+      internalID: -4492482529417986715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_20
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1051
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc5a06a858eded30800000000000000
+      internalID: 4462478273234492601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_21
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1051
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3020234ffe4867ed0800000000000000
+      internalID: -2416597983908724221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_22
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1051
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42050da47a2e422b0800000000000000
+      internalID: -5610110027654213596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_23
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1051
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140708ab35a732620800000000000000
+      internalID: 2748174697655988289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_24
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1043
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3e7e3e596ee11d0800000000000000
+      internalID: -3378009139033152548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_25
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1036
+        width: 87
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f715e5e8c881bcff0800000000000000
+      internalID: -14891181802630785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_26
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1038
+        width: 86
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6574344b6aa28d60800000000000000
+      internalID: 7891056874789041517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_27
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1034
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b088444110cda80800000000000000
+      internalID: -8440870415038411997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_28
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1034
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650ea6de90f2f6d40800000000000000
+      internalID: 5579730183019749462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_29
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1034
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0782698822db600800000000000000
+      internalID: 485582304856010983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_30
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 851
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdc4ae0dbdeba5f0800000000000000
+      internalID: -744239917149401602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_31
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 851
+        width: 85
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5ac8afc31d1fd90800000000000000
+      internalID: -7065636280535833165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_32
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 851
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ef03270302cc6a0800000000000000
+      internalID: -6427727175718207969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_33
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 849
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be91939902b94f350800000000000000
+      internalID: 6049630763777333739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_34
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 847
+        width: 103
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb48b6abb4d011e0800000000000000
+      internalID: -2229047913127326721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_35
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 840
+        width: 103
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea53319f5058e27a0800000000000000
+      internalID: -6400031759746779730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_36
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 840
+        width: 103
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d065580ed8f91e50800000000000000
+      internalID: 6780724346489233621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_37
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 833
+        width: 102
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb6e17938081d1b0800000000000000
+      internalID: -5633580356199355443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_38
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 833
+        width: 102
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30cc128988be4ac0800000000000000
+      internalID: -3868952129131724740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_39
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 835
+        width: 102
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1fce2fe14cb27fe0800000000000000
+      internalID: -1192683959928041700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_40
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 652
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2319aa721cf456c10800000000000000
+      internalID: 2046129296722530610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_41
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 652
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9723f7871497950c0800000000000000
+      internalID: -4586501423398702471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_42
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 652
+        width: 91
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5603f17fa695cdce0800000000000000
+      internalID: -1379129069934792603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_43
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 647
+        width: 102
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15c66457775729a0800000000000000
+      internalID: -6257936987179268835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_44
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 642
+        width: 111
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafc4b19a84cafdf0800000000000000
+      internalID: -145587938507042897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_45
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 635
+        width: 111
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4897a80fac079e0800000000000000
+      internalID: -1625576331016567616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_46
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 637
+        width: 111
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc2713ff2e3bc740800000000000000
+      internalID: 5173296972627913907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_47
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 634
+        width: 111
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbdf49e66ad508a0800000000000000
+      internalID: -6339420764918260804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_48
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 634
+        width: 111
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418ba9413ce5a5250800000000000000
+      internalID: 5934159650971367444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_49
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 634
+        width: 111
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d919c15f365a23830800000000000000
+      internalID: 4049480863692132765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_50
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 451
+        width: 59
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e13aedb48814620800000000000000
+      internalID: 2756634306366610990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_51
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 451
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93a7696a38b2ea20800000000000000
+      internalID: 3090234855345595292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_52
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 451
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef37edb94a09c690800000000000000
+      internalID: -7581517185866579986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_53
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 449
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ca167dbcf002100800000000000000
+      internalID: 81082161458949200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_54
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 443
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375b926ea9d1b5250800000000000000
+      internalID: 5934369485114422643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_55
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 437
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae672412e3d599c0800000000000000
+      internalID: -3920994932601950560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_56
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 442
+        width: 94
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac4b39fd8079d4d0800000000000000
+      internalID: -3109330312648504149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_57
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 440
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae7aaeeb738d1630800000000000000
+      internalID: 3899417420681084587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_58
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 440
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd29b489b7230890800000000000000
+      internalID: -7493101677265211943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_59
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 439
+        width: 95
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b187338ad8040b8a0800000000000000
+      internalID: -6291457702280071141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_60
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 251
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fef460837e8f210800000000000000
+      internalID: 1367096714717032204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_61
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 251
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590e978b0f24e7b50800000000000000
+      internalID: 6592780506171564181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_62
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 251
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ab092d6880bbbd0800000000000000
+      internalID: -2613485783607100837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_63
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 251
+        width: 70
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c732fe7b37b25d7b0800000000000000
+      internalID: -5200202418722233476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_64
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 251
+        width: 82
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec22bcf00e74250800000000000000
+      internalID: 5928953792893734441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_65
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 245
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c26de39d627bab0800000000000000
+      internalID: -4992478947412923309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_66
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 251
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b63a0ab6061e8ec0800000000000000
+      internalID: -3562886037056637255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_67
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 248
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2bfe90e2593a150800000000000000
+      internalID: 5882709563243737821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_68
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 248
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4262996813fb1710800000000000000
+      internalID: 1665191773419496011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_69
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 245
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1d1e930183c6d80800000000000000
+      internalID: -8256162374535229023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_70
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 51
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f141246c954a5f60800000000000000
+      internalID: 8023802224111075827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_71
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 51
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6996a8448fd64e470800000000000000
+      internalID: 8422978116158908822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_72
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 51
+        width: 90
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad0af6e099c8a750800000000000000
+      internalID: 6316520101574741411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_73
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 49
+        width: 95
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8a4c12595cfdef0800000000000000
+      internalID: -81129023962044175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_74
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 47
+        width: 103
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a42b93a326794ff0800000000000000
+      internalID: -51380025297263451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_75
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 46
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59c0b3cb17b12c60800000000000000
+      internalID: 7791710160202811740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_76
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 46
+        width: 103
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a252ea141bb6abe0800000000000000
+      internalID: -1466278933637737820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_77
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 46
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a0a38954e6706d0800000000000000
+      internalID: -3024327379570259377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_78
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 46
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ca2b2097d51f820800000000000000
+      internalID: 2950242005222075551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_death_79
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 46
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16fff5aeebbcbde0800000000000000
+      internalID: -1315970357437401570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Trumpeter_death_0: 1662272765842599720
+      Trumpeter_death_1: 3975576688251502521
+      Trumpeter_death_10: -202602590668555459
+      Trumpeter_death_11: -7161698245701747761
+      Trumpeter_death_12: -7056296697941009618
+      Trumpeter_death_13: -6237725018870691520
+      Trumpeter_death_14: -9086831656402531751
+      Trumpeter_death_15: -8712041352275402274
+      Trumpeter_death_16: 512341754746043401
+      Trumpeter_death_17: -8918900624841770958
+      Trumpeter_death_18: -2004660020723941634
+      Trumpeter_death_19: -4492482529417986715
+      Trumpeter_death_2: 158847719918833964
+      Trumpeter_death_20: 4462478273234492601
+      Trumpeter_death_21: -2416597983908724221
+      Trumpeter_death_22: -5610110027654213596
+      Trumpeter_death_23: 2748174697655988289
+      Trumpeter_death_24: -3378009139033152548
+      Trumpeter_death_25: -14891181802630785
+      Trumpeter_death_26: 7891056874789041517
+      Trumpeter_death_27: -8440870415038411997
+      Trumpeter_death_28: 5579730183019749462
+      Trumpeter_death_29: 485582304856010983
+      Trumpeter_death_3: 6169607691408049530
+      Trumpeter_death_30: -744239917149401602
+      Trumpeter_death_31: -7065636280535833165
+      Trumpeter_death_32: -6427727175718207969
+      Trumpeter_death_33: 6049630763777333739
+      Trumpeter_death_34: -2229047913127326721
+      Trumpeter_death_35: -6400031759746779730
+      Trumpeter_death_36: 6780724346489233621
+      Trumpeter_death_37: -5633580356199355443
+      Trumpeter_death_38: -3868952129131724740
+      Trumpeter_death_39: -1192683959928041700
+      Trumpeter_death_4: -9028256388721901809
+      Trumpeter_death_40: 2046129296722530610
+      Trumpeter_death_41: -4586501423398702471
+      Trumpeter_death_42: -1379129069934792603
+      Trumpeter_death_43: -6257936987179268835
+      Trumpeter_death_44: -145587938507042897
+      Trumpeter_death_45: -1625576331016567616
+      Trumpeter_death_46: 5173296972627913907
+      Trumpeter_death_47: -6339420764918260804
+      Trumpeter_death_48: 5934159650971367444
+      Trumpeter_death_49: 4049480863692132765
+      Trumpeter_death_5: 9205066008277264731
+      Trumpeter_death_50: 2756634306366610990
+      Trumpeter_death_51: 3090234855345595292
+      Trumpeter_death_52: -7581517185866579986
+      Trumpeter_death_53: 81082161458949200
+      Trumpeter_death_54: 5934369485114422643
+      Trumpeter_death_55: -3920994932601950560
+      Trumpeter_death_56: -3109330312648504149
+      Trumpeter_death_57: 3899417420681084587
+      Trumpeter_death_58: -7493101677265211943
+      Trumpeter_death_59: -6291457702280071141
+      Trumpeter_death_6: -8316438053041286133
+      Trumpeter_death_60: 1367096714717032204
+      Trumpeter_death_61: 6592780506171564181
+      Trumpeter_death_62: -2613485783607100837
+      Trumpeter_death_63: -5200202418722233476
+      Trumpeter_death_64: 5928953792893734441
+      Trumpeter_death_65: -4992478947412923309
+      Trumpeter_death_66: -3562886037056637255
+      Trumpeter_death_67: 5882709563243737821
+      Trumpeter_death_68: 1665191773419496011
+      Trumpeter_death_69: -8256162374535229023
+      Trumpeter_death_7: -2011331962411715311
+      Trumpeter_death_70: 8023802224111075827
+      Trumpeter_death_71: 8422978116158908822
+      Trumpeter_death_72: 6316520101574741411
+      Trumpeter_death_73: -81129023962044175
+      Trumpeter_death_74: -51380025297263451
+      Trumpeter_death_75: 7791710160202811740
+      Trumpeter_death_76: -1466278933637737820
+      Trumpeter_death_77: -3024327379570259377
+      Trumpeter_death_78: 2950242005222075551
+      Trumpeter_death_79: -1315970357437401570
+      Trumpeter_death_8: -2431583869885114455
+      Trumpeter_death_9: 3900239956532082330
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

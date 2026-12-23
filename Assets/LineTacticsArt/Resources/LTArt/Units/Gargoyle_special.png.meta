@@ -1,0 +1,3354 @@
+fileFormatVersion: 2
+guid: 2813d9136c611b54ca71de1a2c2c3fe4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4161985902498996684
+    second: Gargoyle_special_0
+  - first:
+      213: -6206415249647294297
+    second: Gargoyle_special_1
+  - first:
+      213: -3573574448133933133
+    second: Gargoyle_special_2
+  - first:
+      213: -4040897093310347412
+    second: Gargoyle_special_3
+  - first:
+      213: 2355312737779390786
+    second: Gargoyle_special_4
+  - first:
+      213: -2341788822425841204
+    second: Gargoyle_special_5
+  - first:
+      213: 187670657503911130
+    second: Gargoyle_special_6
+  - first:
+      213: 7421899164512727367
+    second: Gargoyle_special_7
+  - first:
+      213: -3828091001649110982
+    second: Gargoyle_special_8
+  - first:
+      213: 2640941747902075033
+    second: Gargoyle_special_9
+  - first:
+      213: 3480435913000271079
+    second: Gargoyle_special_10
+  - first:
+      213: 2916578897803501699
+    second: Gargoyle_special_11
+  - first:
+      213: -8149481351410808663
+    second: Gargoyle_special_12
+  - first:
+      213: 501536225657789118
+    second: Gargoyle_special_13
+  - first:
+      213: -3587701529019340094
+    second: Gargoyle_special_14
+  - first:
+      213: -1541473650057425031
+    second: Gargoyle_special_15
+  - first:
+      213: -414141406276713393
+    second: Gargoyle_special_16
+  - first:
+      213: 1548996492493789607
+    second: Gargoyle_special_17
+  - first:
+      213: 4411028428019705147
+    second: Gargoyle_special_18
+  - first:
+      213: -8656198026132160158
+    second: Gargoyle_special_19
+  - first:
+      213: 796619766052846870
+    second: Gargoyle_special_20
+  - first:
+      213: -7669643702732319306
+    second: Gargoyle_special_21
+  - first:
+      213: -3432018889117807839
+    second: Gargoyle_special_22
+  - first:
+      213: 4820977320548947383
+    second: Gargoyle_special_23
+  - first:
+      213: 1671237917607553243
+    second: Gargoyle_special_24
+  - first:
+      213: 6993474311251594432
+    second: Gargoyle_special_25
+  - first:
+      213: 7911270265500724857
+    second: Gargoyle_special_26
+  - first:
+      213: -7160765338790238856
+    second: Gargoyle_special_27
+  - first:
+      213: 7149728039028039717
+    second: Gargoyle_special_28
+  - first:
+      213: 7480673878464422918
+    second: Gargoyle_special_29
+  - first:
+      213: -5788666454494778592
+    second: Gargoyle_special_30
+  - first:
+      213: 991208311911911618
+    second: Gargoyle_special_31
+  - first:
+      213: 3209015508722402591
+    second: Gargoyle_special_32
+  - first:
+      213: -633415245389884571
+    second: Gargoyle_special_33
+  - first:
+      213: 2434205304659987025
+    second: Gargoyle_special_34
+  - first:
+      213: 7238132647924560423
+    second: Gargoyle_special_35
+  - first:
+      213: 8688748138446564862
+    second: Gargoyle_special_36
+  - first:
+      213: 3102259478834980474
+    second: Gargoyle_special_37
+  - first:
+      213: -1511887585285323538
+    second: Gargoyle_special_38
+  - first:
+      213: -8979445864030357883
+    second: Gargoyle_special_39
+  - first:
+      213: 7614410326912554194
+    second: Gargoyle_special_40
+  - first:
+      213: -139484216615004608
+    second: Gargoyle_special_41
+  - first:
+      213: 4779711697345381670
+    second: Gargoyle_special_42
+  - first:
+      213: 7287947949078246045
+    second: Gargoyle_special_43
+  - first:
+      213: 3322663210900355960
+    second: Gargoyle_special_44
+  - first:
+      213: 4779227583711888515
+    second: Gargoyle_special_45
+  - first:
+      213: 2863576633418724241
+    second: Gargoyle_special_46
+  - first:
+      213: 4351020893431360967
+    second: Gargoyle_special_47
+  - first:
+      213: -3236117798233661894
+    second: Gargoyle_special_48
+  - first:
+      213: 6898653409750054406
+    second: Gargoyle_special_49
+  - first:
+      213: 2755538689595186717
+    second: Gargoyle_special_50
+  - first:
+      213: -7873175036544501615
+    second: Gargoyle_special_51
+  - first:
+      213: 9028412947942736821
+    second: Gargoyle_special_52
+  - first:
+      213: 6782363316954435101
+    second: Gargoyle_special_53
+  - first:
+      213: 7299124192151782262
+    second: Gargoyle_special_54
+  - first:
+      213: 5220111962997188183
+    second: Gargoyle_special_55
+  - first:
+      213: 6272201187995035959
+    second: Gargoyle_special_56
+  - first:
+      213: -5462221375346909413
+    second: Gargoyle_special_57
+  - first:
+      213: 3385419862405768977
+    second: Gargoyle_special_58
+  - first:
+      213: 5038536146203837944
+    second: Gargoyle_special_59
+  - first:
+      213: -7339418493050371508
+    second: Gargoyle_special_60
+  - first:
+      213: 4822214211356546674
+    second: Gargoyle_special_61
+  - first:
+      213: 8190621135493543945
+    second: Gargoyle_special_62
+  - first:
+      213: 7816430805134804944
+    second: Gargoyle_special_63
+  - first:
+      213: -6495154068198423670
+    second: Gargoyle_special_64
+  - first:
+      213: -1436078076304313401
+    second: Gargoyle_special_65
+  - first:
+      213: 6172238995590880437
+    second: Gargoyle_special_66
+  - first:
+      213: 5653920954105471163
+    second: Gargoyle_special_67
+  - first:
+      213: -1834750533368834798
+    second: Gargoyle_special_68
+  - first:
+      213: 7237165196684748871
+    second: Gargoyle_special_69
+  - first:
+      213: 5319263586512012951
+    second: Gargoyle_special_70
+  - first:
+      213: -4628043357365391798
+    second: Gargoyle_special_71
+  - first:
+      213: -1197379908924568908
+    second: Gargoyle_special_72
+  - first:
+      213: 7347995099426649698
+    second: Gargoyle_special_73
+  - first:
+      213: -4122452419850753776
+    second: Gargoyle_special_74
+  - first:
+      213: -7528483172156867642
+    second: Gargoyle_special_75
+  - first:
+      213: 361392735983901128
+    second: Gargoyle_special_76
+  - first:
+      213: -3195558028693360020
+    second: Gargoyle_special_77
+  - first:
+      213: -143490740880241011
+    second: Gargoyle_special_78
+  - first:
+      213: 7587416401578022224
+    second: Gargoyle_special_79
+  - first:
+      213: -6684379912483251737
+    second: Gargoyle_special_80
+  - first:
+      213: 1561297454263294202
+    second: Gargoyle_special_81
+  - first:
+      213: -7886649529799863598
+    second: Gargoyle_special_82
+  - first:
+      213: -6560880830544426228
+    second: Gargoyle_special_83
+  - first:
+      213: -2268118090815259058
+    second: Gargoyle_special_84
+  - first:
+      213: 6173561660309981123
+    second: Gargoyle_special_85
+  - first:
+      213: -5207751887104093291
+    second: Gargoyle_special_86
+  - first:
+      213: 1182726751303451274
+    second: Gargoyle_special_87
+  - first:
+      213: -6527504545683815606
+    second: Gargoyle_special_88
+  - first:
+      213: 2596707280342546930
+    second: Gargoyle_special_89
+  - first:
+      213: 4724296153174355270
+    second: Gargoyle_special_90
+  - first:
+      213: 5049097252001431467
+    second: Gargoyle_special_91
+  - first:
+      213: -6412264418584094470
+    second: Gargoyle_special_92
+  - first:
+      213: -8515498152356035520
+    second: Gargoyle_special_93
+  - first:
+      213: -9097800989148471061
+    second: Gargoyle_special_94
+  - first:
+      213: 3670345250423586225
+    second: Gargoyle_special_95
+  - first:
+      213: -4226658690686969822
+    second: Gargoyle_special_96
+  - first:
+      213: 8782708870863165489
+    second: Gargoyle_special_97
+  - first:
+      213: -5466048514421690077
+    second: Gargoyle_special_98
+  - first:
+      213: 5033445785969702549
+    second: Gargoyle_special_99
+  - first:
+      213: -1124330784900674607
+    second: Gargoyle_special_100
+  - first:
+      213: -3412848634803083894
+    second: Gargoyle_special_101
+  - first:
+      213: 5944732355413156776
+    second: Gargoyle_special_102
+  - first:
+      213: 4240220598984472443
+    second: Gargoyle_special_103
+  - first:
+      213: 8070524175410813726
+    second: Gargoyle_special_104
+  - first:
+      213: 7925963491701598183
+    second: Gargoyle_special_105
+  - first:
+      213: -9134829529304542986
+    second: Gargoyle_special_106
+  - first:
+      213: 1523672191056872537
+    second: Gargoyle_special_107
+  - first:
+      213: -5890760921761874744
+    second: Gargoyle_special_108
+  - first:
+      213: 7988973052393613666
+    second: Gargoyle_special_109
+  - first:
+      213: 2255618416619716318
+    second: Gargoyle_special_110
+  - first:
+      213: 8577654546452585798
+    second: Gargoyle_special_111
+  - first:
+      213: -7287539430437243982
+    second: Gargoyle_special_112
+  - first:
+      213: -7069600162674659214
+    second: Gargoyle_special_113
+  - first:
+      213: -6968857170215058444
+    second: Gargoyle_special_114
+  - first:
+      213: -4861387044663336631
+    second: Gargoyle_special_115
+  - first:
+      213: 4792161682052942267
+    second: Gargoyle_special_116
+  - first:
+      213: -3615132281200799638
+    second: Gargoyle_special_117
+  - first:
+      213: 9001820070239434158
+    second: Gargoyle_special_118
+  - first:
+      213: 3507259557935474883
+    second: Gargoyle_special_119
+  - first:
+      213: -9045349807387534816
+    second: Gargoyle_special_120
+  - first:
+      213: 4551501228167166471
+    second: Gargoyle_special_121
+  - first:
+      213: -4015988202241953218
+    second: Gargoyle_special_122
+  - first:
+      213: -5843988581400146742
+    second: Gargoyle_special_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gargoyle_special_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1767
+        width: 138
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1e2ae802852c930800000000000000
+      internalID: 4161985902498996684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_1
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1770
+        width: 130
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8a434a6326ed9a0800000000000000
+      internalID: -6206415249647294297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_2
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1777
+        width: 94
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7709819fc186ec0800000000000000
+      internalID: -3573574448133933133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1782
+        width: 64
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c670453d089dbe7c0800000000000000
+      internalID: -4040897093310347412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_4
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1778
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2491b4eb470cfa020800000000000000
+      internalID: 2355312737779390786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_5
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1738
+        width: 130
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1d35c297b408fd0800000000000000
+      internalID: -2341788822425841204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_6
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 1730
+        width: 138
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcd84bf77dba9200800000000000000
+      internalID: 187670657503911130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_7
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 1720
+        width: 140
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741bc8b97f1eff660800000000000000
+      internalID: 7421899164512727367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_8
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1710
+        width: 140
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30e5de1483efdac0800000000000000
+      internalID: -3828091001649110982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_9
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 1767
+        width: 138
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990d334078286a420800000000000000
+      internalID: 2640941747902075033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecb4e1d50efc4030800000000000000
+      internalID: 3480435913000271079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3806afa0e05c97820800000000000000
+      internalID: 2916578897803501699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_12
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a80d7183e937ee80800000000000000
+      internalID: -8149481351410808663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_13
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba925c3a80d5f600800000000000000
+      internalID: 501536225657789118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_14
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca2da2c77ce53ec0800000000000000
+      internalID: -3587701529019340094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_15
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fc3b1e1e59b9ae0800000000000000
+      internalID: -1541473650057425031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_16
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1525
+        width: 103
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f448810d59ca04af0800000000000000
+      internalID: -414141406276713393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_17
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1528
+        width: 97
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a91b6d5a142f7510800000000000000
+      internalID: 1548996492493789607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_18
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1533
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35a3421cfe173d30800000000000000
+      internalID: 4411028428019705147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_19
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1538
+        width: 62
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26184faf1c10fd780800000000000000
+      internalID: -8656198026132160158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_20
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1534
+        width: 73
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d72a0e4792e0b00800000000000000
+      internalID: 796619766052846870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_21
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1498
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b514d810b3ff8590800000000000000
+      internalID: -7669643702732319306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_22
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1490
+        width: 103
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bc3b301050f50d0800000000000000
+      internalID: -3432018889117807839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_23
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 1480
+        width: 114
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5d885945d87e240800000000000000
+      internalID: 4820977320548947383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_24
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 1470
+        width: 136
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8692e080e613710800000000000000
+      internalID: 1671237917607553243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_25
+      rect:
+        serializedVersion: 2
+        x: 2217
+        y: 1525
+        width: 103
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc88f345dfcd0160800000000000000
+      internalID: 6993474311251594432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee749046a7acd60800000000000000
+      internalID: 7911270265500724857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8756a7d1dd9df9c90800000000000000
+      internalID: -7160765338790238856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_28
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520aae645cfe83360800000000000000
+      internalID: 7149728039028039717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_29
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6046a661241b0d760800000000000000
+      internalID: 7480673878464422918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_30
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b6e9087868aafa0800000000000000
+      internalID: -5788666454494778592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_31
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c09ce145ba71cd00800000000000000
+      internalID: 991208311911911618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1282
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f154e146a96b88c20800000000000000
+      internalID: 3209015508722402591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_33
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1285
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5631837b038a537f0800000000000000
+      internalID: -633415245389884571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_34
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1291
+        width: 70
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a41aed3d808c120800000000000000
+      internalID: 2434205304659987025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_35
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1296
+        width: 69
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72273b44b43037460800000000000000
+      internalID: 7238132647924560423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_36
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1292
+        width: 69
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efda1fe9562a49870800000000000000
+      internalID: 8688748138446564862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_37
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 1254
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a762c0d3f807d0b20800000000000000
+      internalID: 3102259478834980474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_38
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 1250
+        width: 75
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4ceb26042b40be0800000000000000
+      internalID: -1511887585285323538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_39
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1240
+        width: 101
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586be92df89926380800000000000000
+      internalID: -8979445864030357883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_40
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 1230
+        width: 136
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d450b579d1dba960800000000000000
+      internalID: 7614410326912554194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_41
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1282
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04693e018d3701ef0800000000000000
+      internalID: -139484216615004608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_42
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1258
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6250d09f672f45240800000000000000
+      internalID: 4779711697345381670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_43
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927856eb0ef32560800000000000000
+      internalID: 7287947949078246045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_44
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b79f906987c1e20800000000000000
+      internalID: 3322663210900355960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_45
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38445eb7a2a335240800000000000000
+      internalID: 4779227583711888515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_46
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1933806b6c77db720800000000000000
+      internalID: 2863576633418724241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_47
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1258
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd674b237ee16c30800000000000000
+      internalID: 4351020893431360967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_48
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1042
+        width: 103
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e96f812000713d0800000000000000
+      internalID: -3236117798233661894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_49
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1046
+        width: 97
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60670bcb9b0fcbf50800000000000000
+      internalID: 6898653409750054406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_50
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1051
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e9a26b6d3ad3620800000000000000
+      internalID: 2755538689595186717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_51
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1056
+        width: 65
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198ba44a40ddcb290800000000000000
+      internalID: -7873175036544501615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_52
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1052
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b30aa7ddbd5b4d70800000000000000
+      internalID: 9028412947942736821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_53
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1016
+        width: 97
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e85b4908bcf1e50800000000000000
+      internalID: 6782363316954435101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_54
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1010
+        width: 103
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673caa4c7c2bb4560800000000000000
+      internalID: 7299124192151782262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_55
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 1000
+        width: 114
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e63a4c20917840800000000000000
+      internalID: 5220111962997188183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_56
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 990
+        width: 136
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7392a3abfb55b0750800000000000000
+      internalID: 6272201187995035959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_57
+      rect:
+        serializedVersion: 2
+        x: 2217
+        y: 1042
+        width: 103
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fd6e5699a4234b0800000000000000
+      internalID: -5462221375346909413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_58
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1018
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1176f3a9d6d6bfe20800000000000000
+      internalID: 3385419862405768977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_59
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5027efde97ce540800000000000000
+      internalID: 5038536146203837944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_60
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42ccc734c5252a90800000000000000
+      internalID: -7339418493050371508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_61
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2765fbaa642fbe240800000000000000
+      internalID: 4822214211356546674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_62
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90836e6e68eeaa170800000000000000
+      internalID: 8190621135493543945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_63
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1018
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d70b7f676a897c60800000000000000
+      internalID: 7816430805134804944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_64
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 802
+        width: 138
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83899ba9c39cd5a0800000000000000
+      internalID: -6495154068198423670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_65
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 806
+        width: 130
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3b7282996021ce0800000000000000
+      internalID: -1436078076304313401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_66
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 812
+        width: 94
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc12012aa238a550800000000000000
+      internalID: 6172238995590880437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_67
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 817
+        width: 65
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb02899e623c67e40800000000000000
+      internalID: 5653920954105471163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_68
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 814
+        width: 84
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215971f5c18a986e0800000000000000
+      internalID: -1834750533368834798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_69
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 778
+        width: 130
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748e639f6639f6460800000000000000
+      internalID: 7237165196684748871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_70
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 770
+        width: 137
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79608bc9c02d1d940800000000000000
+      internalID: 5319263586512012951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_71
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 760
+        width: 140
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e212f3613e5cfb0800000000000000
+      internalID: -4628043357365391798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_72
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 750
+        width: 140
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba8c5b115d026fe0800000000000000
+      internalID: -1197379908924568908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_73
+      rect:
+        serializedVersion: 2
+        x: 2211
+        y: 802
+        width: 138
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266f2a09c9259f560800000000000000
+      internalID: 7347995099426649698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_74
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 778
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019a857ad5b1ac6c0800000000000000
+      internalID: -4122452419850753776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_75
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb751a4174758790800000000000000
+      internalID: -7528483172156867642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_76
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c91ab457cce30500800000000000000
+      internalID: 361392735983901128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_77
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62b59857e817a3d0800000000000000
+      internalID: -3195558028693360020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_78
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e86417ee7320ef0800000000000000
+      internalID: -143490740880241011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_79
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 778
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055d703740beb4960800000000000000
+      internalID: 7587416401578022224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_80
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 538
+        width: 103
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9ddac82ef4c33a0800000000000000
+      internalID: -6684379912483251737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_81
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 564
+        width: 97
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8d51633c7daa510800000000000000
+      internalID: 1561297454263294202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_82
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 571
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d21744b90efc8290800000000000000
+      internalID: -7886649529799863598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_83
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 577
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bcab945a113f4a0800000000000000
+      internalID: -6560880830544426228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_84
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 574
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4eb1580d960680e0800000000000000
+      internalID: -2268118090815259058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_85
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 536
+        width: 97
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74fb10f95eca550800000000000000
+      internalID: 6173561660309981123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_86
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 530
+        width: 103
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5935ac220495ab7b0800000000000000
+      internalID: -5207751887104093291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_87
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 520
+        width: 115
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a824bc5c6b3e96010800000000000000
+      internalID: 1182726751303451274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_88
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 510
+        width: 136
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43c4cc2335a965a0800000000000000
+      internalID: -6527504545683815606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_89
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 538
+        width: 103
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9fc76738b590420800000000000000
+      internalID: 2596707280342546930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_90
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64da3b72252109140800000000000000
+      internalID: 4724296153174355270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_91
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf32fd033ff11640800000000000000
+      internalID: 5049097252001431467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_92
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af81b642c7f0307a0800000000000000
+      internalID: -6412264418584094470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_93
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044c2572c8fd2d980800000000000000
+      internalID: -8515498152356035520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_94
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 298
+        width: 70
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0ab9cd33e1eb180800000000000000
+      internalID: -9097800989148471061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_95
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 324
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd3a861f8fafe230800000000000000
+      internalID: 3670345250423586225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_96
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 331
+        width: 69
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22819ca8054e755c0800000000000000
+      internalID: -4226658690686969822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_97
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 337
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138987d6f2372e970800000000000000
+      internalID: 8782708870863165489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_98
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 334
+        width: 70
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321f7d426d1b424b0800000000000000
+      internalID: -5466048514421690077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_99
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 294
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59639e426446ad540800000000000000
+      internalID: 5033445785969702549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_100
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 290
+        width: 75
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db85fbab139560f0800000000000000
+      internalID: -1124330784900674607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_101
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 280
+        width: 101
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85a26aaf3023a0d0800000000000000
+      internalID: -3412848634803083894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_102
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 270
+        width: 136
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a32c29a49eef7250800000000000000
+      internalID: 5944732355413156776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_103
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 298
+        width: 70
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7773cb4b2a48da30800000000000000
+      internalID: 4240220598984472443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_104
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b50926af2400070800000000000000
+      internalID: 8070524175410813726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_105
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7a6995dcdaefd60800000000000000
+      internalID: 7925963491701598183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_106
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0dd0601f09a3180800000000000000
+      internalID: -9134829529304542986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_107
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9540616f8cb252510800000000000000
+      internalID: 1523672191056872537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_108
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 82
+        width: 103
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc71a9f620df3ea0800000000000000
+      internalID: -5890760921761874744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_109
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 86
+        width: 97
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269e61ce9a88ede60800000000000000
+      internalID: 7988973052393613666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_110
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 93
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede7277cff09d4f10800000000000000
+      internalID: 2255618416619716318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_111
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 99
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d12571d53f90770800000000000000
+      internalID: 8577654546452585798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_112
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 96
+        width: 73
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3b222cf757dda90800000000000000
+      internalID: -7287539430437243982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_113
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 58
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270bbbfbb1cb3ed90800000000000000
+      internalID: -7069600162674659214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_114
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 50
+        width: 103
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3c5e68355a94f90800000000000000
+      internalID: -6968857170215058444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_115
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 40
+        width: 115
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941e7275d32e88cb0800000000000000
+      internalID: -4861387044663336631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_116
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 30
+        width: 136
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9010de8ad218240800000000000000
+      internalID: 4792161682052942267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_117
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 82
+        width: 103
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a609af2185874ddc0800000000000000
+      internalID: -3615132281200799638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_118
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 58
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea57a9209a3ecec70800000000000000
+      internalID: 9001820070239434158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_119
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c866d55cf94ca030800000000000000
+      internalID: 3507259557935474883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_120
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a94854646787280800000000000000
+      internalID: -9045349807387534816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_121
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a78ab804e2a2f30800000000000000
+      internalID: 4551501228167166471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_122
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e327537f1085448c0800000000000000
+      internalID: -4015988202241953218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_special_123
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 58
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc8436195bf5eea0800000000000000
+      internalID: -5843988581400146742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gargoyle_special_0: 4161985902498996684
+      Gargoyle_special_1: -6206415249647294297
+      Gargoyle_special_10: 3480435913000271079
+      Gargoyle_special_100: -1124330784900674607
+      Gargoyle_special_101: -3412848634803083894
+      Gargoyle_special_102: 5944732355413156776
+      Gargoyle_special_103: 4240220598984472443
+      Gargoyle_special_104: 8070524175410813726
+      Gargoyle_special_105: 7925963491701598183
+      Gargoyle_special_106: -9134829529304542986
+      Gargoyle_special_107: 1523672191056872537
+      Gargoyle_special_108: -5890760921761874744
+      Gargoyle_special_109: 7988973052393613666
+      Gargoyle_special_11: 2916578897803501699
+      Gargoyle_special_110: 2255618416619716318
+      Gargoyle_special_111: 8577654546452585798
+      Gargoyle_special_112: -7287539430437243982
+      Gargoyle_special_113: -7069600162674659214
+      Gargoyle_special_114: -6968857170215058444
+      Gargoyle_special_115: -4861387044663336631
+      Gargoyle_special_116: 4792161682052942267
+      Gargoyle_special_117: -3615132281200799638
+      Gargoyle_special_118: 9001820070239434158
+      Gargoyle_special_119: 3507259557935474883
+      Gargoyle_special_12: -8149481351410808663
+      Gargoyle_special_120: -9045349807387534816
+      Gargoyle_special_121: 4551501228167166471
+      Gargoyle_special_122: -4015988202241953218
+      Gargoyle_special_123: -5843988581400146742
+      Gargoyle_special_13: 501536225657789118
+      Gargoyle_special_14: -3587701529019340094
+      Gargoyle_special_15: -1541473650057425031
+      Gargoyle_special_16: -414141406276713393
+      Gargoyle_special_17: 1548996492493789607
+      Gargoyle_special_18: 4411028428019705147
+      Gargoyle_special_19: -8656198026132160158
+      Gargoyle_special_2: -3573574448133933133
+      Gargoyle_special_20: 796619766052846870
+      Gargoyle_special_21: -7669643702732319306
+      Gargoyle_special_22: -3432018889117807839
+      Gargoyle_special_23: 4820977320548947383
+      Gargoyle_special_24: 1671237917607553243
+      Gargoyle_special_25: 6993474311251594432
+      Gargoyle_special_26: 7911270265500724857
+      Gargoyle_special_27: -7160765338790238856
+      Gargoyle_special_28: 7149728039028039717
+      Gargoyle_special_29: 7480673878464422918
+      Gargoyle_special_3: -4040897093310347412
+      Gargoyle_special_30: -5788666454494778592
+      Gargoyle_special_31: 991208311911911618
+      Gargoyle_special_32: 3209015508722402591
+      Gargoyle_special_33: -633415245389884571
+      Gargoyle_special_34: 2434205304659987025
+      Gargoyle_special_35: 7238132647924560423
+      Gargoyle_special_36: 8688748138446564862
+      Gargoyle_special_37: 3102259478834980474
+      Gargoyle_special_38: -1511887585285323538
+      Gargoyle_special_39: -8979445864030357883
+      Gargoyle_special_4: 2355312737779390786
+      Gargoyle_special_40: 7614410326912554194
+      Gargoyle_special_41: -139484216615004608
+      Gargoyle_special_42: 4779711697345381670
+      Gargoyle_special_43: 7287947949078246045
+      Gargoyle_special_44: 3322663210900355960
+      Gargoyle_special_45: 4779227583711888515
+      Gargoyle_special_46: 2863576633418724241
+      Gargoyle_special_47: 4351020893431360967
+      Gargoyle_special_48: -3236117798233661894
+      Gargoyle_special_49: 6898653409750054406
+      Gargoyle_special_5: -2341788822425841204
+      Gargoyle_special_50: 2755538689595186717
+      Gargoyle_special_51: -7873175036544501615
+      Gargoyle_special_52: 9028412947942736821
+      Gargoyle_special_53: 6782363316954435101
+      Gargoyle_special_54: 7299124192151782262
+      Gargoyle_special_55: 5220111962997188183
+      Gargoyle_special_56: 6272201187995035959
+      Gargoyle_special_57: -5462221375346909413
+      Gargoyle_special_58: 3385419862405768977
+      Gargoyle_special_59: 5038536146203837944
+      Gargoyle_special_6: 187670657503911130
+      Gargoyle_special_60: -7339418493050371508
+      Gargoyle_special_61: 4822214211356546674
+      Gargoyle_special_62: 8190621135493543945
+      Gargoyle_special_63: 7816430805134804944
+      Gargoyle_special_64: -6495154068198423670
+      Gargoyle_special_65: -1436078076304313401
+      Gargoyle_special_66: 6172238995590880437
+      Gargoyle_special_67: 5653920954105471163
+      Gargoyle_special_68: -1834750533368834798
+      Gargoyle_special_69: 7237165196684748871
+      Gargoyle_special_7: 7421899164512727367
+      Gargoyle_special_70: 5319263586512012951
+      Gargoyle_special_71: -4628043357365391798
+      Gargoyle_special_72: -1197379908924568908
+      Gargoyle_special_73: 7347995099426649698
+      Gargoyle_special_74: -4122452419850753776
+      Gargoyle_special_75: -7528483172156867642
+      Gargoyle_special_76: 361392735983901128
+      Gargoyle_special_77: -3195558028693360020
+      Gargoyle_special_78: -143490740880241011
+      Gargoyle_special_79: 7587416401578022224
+      Gargoyle_special_8: -3828091001649110982
+      Gargoyle_special_80: -6684379912483251737
+      Gargoyle_special_81: 1561297454263294202
+      Gargoyle_special_82: -7886649529799863598
+      Gargoyle_special_83: -6560880830544426228
+      Gargoyle_special_84: -2268118090815259058
+      Gargoyle_special_85: 6173561660309981123
+      Gargoyle_special_86: -5207751887104093291
+      Gargoyle_special_87: 1182726751303451274
+      Gargoyle_special_88: -6527504545683815606
+      Gargoyle_special_89: 2596707280342546930
+      Gargoyle_special_9: 2640941747902075033
+      Gargoyle_special_90: 4724296153174355270
+      Gargoyle_special_91: 5049097252001431467
+      Gargoyle_special_92: -6412264418584094470
+      Gargoyle_special_93: -8515498152356035520
+      Gargoyle_special_94: -9097800989148471061
+      Gargoyle_special_95: 3670345250423586225
+      Gargoyle_special_96: -4226658690686969822
+      Gargoyle_special_97: 8782708870863165489
+      Gargoyle_special_98: -5466048514421690077
+      Gargoyle_special_99: 5033445785969702549
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

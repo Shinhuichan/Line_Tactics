@@ -1,0 +1,2366 @@
+fileFormatVersion: 2
+guid: cefec82dc6ed9e540bc91a7100e55812
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1754548854865019617
+    second: Worker_attack_0
+  - first:
+      213: 7132565510055415374
+    second: Worker_attack_1
+  - first:
+      213: -8692766988505787795
+    second: Worker_attack_2
+  - first:
+      213: 882114982551467389
+    second: Worker_attack_3
+  - first:
+      213: 3780108169347787447
+    second: Worker_attack_4
+  - first:
+      213: 2380996552172480965
+    second: Worker_attack_5
+  - first:
+      213: 5427463510413739929
+    second: Worker_attack_6
+  - first:
+      213: 1777257273287296992
+    second: Worker_attack_7
+  - first:
+      213: 2375919910045561814
+    second: Worker_attack_8
+  - first:
+      213: 6169656274560632760
+    second: Worker_attack_9
+  - first:
+      213: 6893941754563683457
+    second: Worker_attack_10
+  - first:
+      213: 4985701259503114276
+    second: Worker_attack_11
+  - first:
+      213: -5951760778518655683
+    second: Worker_attack_12
+  - first:
+      213: -7598438258287024493
+    second: Worker_attack_13
+  - first:
+      213: -5071750608977237813
+    second: Worker_attack_14
+  - first:
+      213: -660969382570744553
+    second: Worker_attack_15
+  - first:
+      213: 2291483199186793211
+    second: Worker_attack_16
+  - first:
+      213: -3159397590598328066
+    second: Worker_attack_17
+  - first:
+      213: 2918144072196639408
+    second: Worker_attack_18
+  - first:
+      213: -9216387734716845005
+    second: Worker_attack_19
+  - first:
+      213: 7555190501041522936
+    second: Worker_attack_20
+  - first:
+      213: 9159331094406156024
+    second: Worker_attack_21
+  - first:
+      213: -60568866166050701
+    second: Worker_attack_22
+  - first:
+      213: 2626880187393444678
+    second: Worker_attack_23
+  - first:
+      213: -7474610918766849995
+    second: Worker_attack_24
+  - first:
+      213: -2508881864329734018
+    second: Worker_attack_25
+  - first:
+      213: -8725661510731113442
+    second: Worker_attack_26
+  - first:
+      213: -7156113021677495315
+    second: Worker_attack_27
+  - first:
+      213: 8685379154923096426
+    second: Worker_attack_28
+  - first:
+      213: 7229453967978219537
+    second: Worker_attack_29
+  - first:
+      213: 268683135084872960
+    second: Worker_attack_30
+  - first:
+      213: -6524420998980002480
+    second: Worker_attack_31
+  - first:
+      213: 4645977327484521435
+    second: Worker_attack_32
+  - first:
+      213: -3204264982106750597
+    second: Worker_attack_33
+  - first:
+      213: -4574190735055246005
+    second: Worker_attack_34
+  - first:
+      213: -8872431793881386129
+    second: Worker_attack_35
+  - first:
+      213: -6220208233872306573
+    second: Worker_attack_36
+  - first:
+      213: -7961499434339651072
+    second: Worker_attack_37
+  - first:
+      213: -3429192580825699910
+    second: Worker_attack_38
+  - first:
+      213: -6674151161417959003
+    second: Worker_attack_39
+  - first:
+      213: -1360872975113066230
+    second: Worker_attack_40
+  - first:
+      213: -7626632634832092819
+    second: Worker_attack_41
+  - first:
+      213: 9089449441229644759
+    second: Worker_attack_42
+  - first:
+      213: 700826824138940150
+    second: Worker_attack_43
+  - first:
+      213: -4740257276025612863
+    second: Worker_attack_44
+  - first:
+      213: -2581108997703065166
+    second: Worker_attack_45
+  - first:
+      213: 6912746249683155453
+    second: Worker_attack_46
+  - first:
+      213: 5756541783413039131
+    second: Worker_attack_47
+  - first:
+      213: -4723800505171739997
+    second: Worker_attack_48
+  - first:
+      213: 4228462735278191414
+    second: Worker_attack_49
+  - first:
+      213: 9089330576697268914
+    second: Worker_attack_50
+  - first:
+      213: 1802731031934342310
+    second: Worker_attack_51
+  - first:
+      213: -6127449813726819523
+    second: Worker_attack_52
+  - first:
+      213: 8801386725582434744
+    second: Worker_attack_53
+  - first:
+      213: 2425189263946607542
+    second: Worker_attack_54
+  - first:
+      213: 107627456208916460
+    second: Worker_attack_55
+  - first:
+      213: -7001363074871420191
+    second: Worker_attack_56
+  - first:
+      213: 160717069573082828
+    second: Worker_attack_57
+  - first:
+      213: 4835806040987840587
+    second: Worker_attack_58
+  - first:
+      213: 3268911357568175750
+    second: Worker_attack_59
+  - first:
+      213: -6334285374872604608
+    second: Worker_attack_60
+  - first:
+      213: 8107480169119824379
+    second: Worker_attack_61
+  - first:
+      213: 6217660517676496580
+    second: Worker_attack_62
+  - first:
+      213: -6834791981830407834
+    second: Worker_attack_63
+  - first:
+      213: 2245764327432613113
+    second: Worker_attack_64
+  - first:
+      213: 1649701755389288710
+    second: Worker_attack_65
+  - first:
+      213: -1645212314994171589
+    second: Worker_attack_66
+  - first:
+      213: 9096728908796661515
+    second: Worker_attack_67
+  - first:
+      213: -5663164643778845176
+    second: Worker_attack_68
+  - first:
+      213: -5320891544765870197
+    second: Worker_attack_69
+  - first:
+      213: 7688092184317874080
+    second: Worker_attack_70
+  - first:
+      213: -6248403822439158464
+    second: Worker_attack_71
+  - first:
+      213: -1506220739311799629
+    second: Worker_attack_72
+  - first:
+      213: -336720230881967648
+    second: Worker_attack_73
+  - first:
+      213: -522026320179847710
+    second: Worker_attack_74
+  - first:
+      213: 6516161275713055662
+    second: Worker_attack_75
+  - first:
+      213: -1788213851677315194
+    second: Worker_attack_76
+  - first:
+      213: 2544059672512859632
+    second: Worker_attack_77
+  - first:
+      213: 8017610017400108864
+    second: Worker_attack_78
+  - first:
+      213: -655713964141713447
+    second: Worker_attack_79
+  - first:
+      213: 6839340135501153943
+    second: Worker_attack_80
+  - first:
+      213: -7260803412014977208
+    second: Worker_attack_81
+  - first:
+      213: -6865657044866627341
+    second: Worker_attack_82
+  - first:
+      213: 4250745520778342271
+    second: Worker_attack_83
+  - first:
+      213: 5747900902745557225
+    second: Worker_attack_84
+  - first:
+      213: -7094866855095660593
+    second: Worker_attack_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Worker_attack_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1149
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e24c4333e8695810800000000000000
+      internalID: 1754548854865019617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1149
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e4e0c9a86fbf260800000000000000
+      internalID: 7132565510055415374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1149
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62dedeea761d5780800000000000000
+      internalID: -8692766988505787795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1200
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75b70a27e6ed3c00800000000000000
+      internalID: 882114982551467389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_4
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1149
+        width: 54
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bae6862a54a57430800000000000000
+      internalID: 3780108169347787447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_5
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1200
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9aba7cfbffa0120800000000000000
+      internalID: 2380996552172480965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_6
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1149
+        width: 53
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9970b998e49325b40800000000000000
+      internalID: 5427463510413739929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_7
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1149
+        width: 57
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7c4c0e2161aa810800000000000000
+      internalID: 1777257273287296992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1149
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d33b0de196f8f020800000000000000
+      internalID: 2375919910045561814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1136
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7427781b50f9550800000000000000
+      internalID: 6169656274560632760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1132
+        width: 52
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184600700833caf50800000000000000
+      internalID: 6893941754563683457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1190
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42896e051e4c03540800000000000000
+      internalID: 4985701259503114276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_12
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1149
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d0b401b19176da0800000000000000
+      internalID: -5951760778518655683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_13
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396601f89acec8690800000000000000
+      internalID: -7598438258287024493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_14
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 991
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc86a8241b58d99b0800000000000000
+      internalID: -5071750608977237813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_15
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 991
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715267839d3c3d6f0800000000000000
+      internalID: -660969382570744553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_16
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 991
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2fd4034dbfccf10800000000000000
+      internalID: 2291483199186793211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_17
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 991
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0692c61a09724d0800000000000000
+      internalID: -3159397590598328066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_18
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 991
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba41ba92945f7820800000000000000
+      internalID: 2918144072196639408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 991
+        width: 59
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3347fef8f20d81080800000000000000
+      internalID: -9216387734716845005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 983
+        width: 63
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f84cf84bbd69d860800000000000000
+      internalID: 7555190501041522936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 979
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fec4462a1b7c1f70800000000000000
+      internalID: 9159331094406156024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 991
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37079b7efe0d82ff0800000000000000
+      internalID: -60568866166050701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_23
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b0915dc9d847420800000000000000
+      internalID: 2626880187393444678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_24
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53055a8b8f8d44890800000000000000
+      internalID: -7474610918766849995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_25
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 831
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78d43dac39ae2dd0800000000000000
+      internalID: -2508881864329734018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_26
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 831
+        width: 49
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cd296261938e680800000000000000
+      internalID: -8725661510731113442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_27
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 831
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb9d5a1f1160bc90800000000000000
+      internalID: -7156113021677495315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_28
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 831
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6906c4035aa88870800000000000000
+      internalID: 8685379154923096426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 831
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1184161a41e245460800000000000000
+      internalID: 7229453967978219537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 831
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0054fd743ed8ab300800000000000000
+      internalID: 268683135084872960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 831
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d92b65ba99475a0800000000000000
+      internalID: -6524420998980002480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbcb3f83c3d97040800000000000000
+      internalID: 4645977327484521435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_33
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71cd47c9f92883d0800000000000000
+      internalID: -3204264982106750597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_34
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 671
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d2626f2c53580c0800000000000000
+      internalID: -4574190735055246005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_35
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 671
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6371d7aa4aced480800000000000000
+      internalID: -8872431793881386129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_36
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 671
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ec41f31916da9a0800000000000000
+      internalID: -6220208233872306573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_37
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 671
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00236b04272138190800000000000000
+      internalID: -7961499434339651072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_38
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 671
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9aa71348f0960d0800000000000000
+      internalID: -3429192580825699910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 671
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9fb6e31e6a063a0800000000000000
+      internalID: -6674151161417959003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 671
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09e4f54d353d1de0800000000000000
+      internalID: -1360872975113066230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 671
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d618e68b602c82690800000000000000
+      internalID: -7626632634832092819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3ad5cdb16342e70800000000000000
+      internalID: 9089449441229644759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_43
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fedddd8846d9b900800000000000000
+      internalID: 700826824138940150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_44
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c558865f19373eb0800000000000000
+      internalID: -4740257276025612863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_45
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b12859ba0f0e2cd0800000000000000
+      internalID: -2581108997703065166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_46
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 512
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df937cab6120fef50800000000000000
+      internalID: 6912746249683155453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_47
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 512
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b102707a04853ef40800000000000000
+      internalID: 5756541783413039131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_48
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 563
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa7d63e770b17eb0800000000000000
+      internalID: -4723800505171739997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_49
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 512
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633bb3254748eaa30800000000000000
+      internalID: 4228462735278191414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 512
+        width: 59
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba132e800ac32e70800000000000000
+      internalID: 9089330576697268914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 512
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a415008256940910800000000000000
+      internalID: 1802731031934342310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 572
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b87c9ebdce6faa0800000000000000
+      internalID: -6127449813726819523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 512
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1fd2d589ec42a70800000000000000
+      internalID: 8801386725582434744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbe0ae49c008a120800000000000000
+      internalID: 2425189263946607542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_55
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 351
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef4967e99e5e7100800000000000000
+      internalID: 107627456208916460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_56
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 351
+        width: 49
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea90c2d06926de90800000000000000
+      internalID: -7001363074871420191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_57
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 351
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccece31c25bfa3200800000000000000
+      internalID: 160717069573082828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_58
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 351
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40b4cb19fb3c1340800000000000000
+      internalID: 4835806040987840587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_59
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 351
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e471e6f818d5d20800000000000000
+      internalID: 3268911357568175750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_60
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 351
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04034c413091818a0800000000000000
+      internalID: -6334285374872604608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 351
+        width: 59
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf939ef224e838070800000000000000
+      internalID: 8107480169119824379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 351
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6341a5c41994650800000000000000
+      internalID: 6217660517676496580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 351
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6697f41a7e0f521a0800000000000000
+      internalID: -6834791981830407834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 351
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc6dd9d1ce8a2f10800000000000000
+      internalID: 2245764327432613113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_65
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601215b810be4e610800000000000000
+      internalID: 1649701755389288710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_66
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 191
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31aca0cd180b29e0800000000000000
+      internalID: -1645212314994171589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_67
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 191
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f0adafeb21e3e70800000000000000
+      internalID: 9096728908796661515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_68
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 191
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806a20fd2c56861b0800000000000000
+      internalID: -5663164643778845176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_69
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 191
+        width: 51
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fc9d1d4556826b0800000000000000
+      internalID: -5320891544765870197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_70
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 191
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af49bebb1791ba60800000000000000
+      internalID: 7688092184317874080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_71
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 191
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d225634d53949a0800000000000000
+      internalID: -6248403822439158464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 191
+        width: 75
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b27ef7c734d81be0800000000000000
+      internalID: -1506220739311799629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 191
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1c799ebbab35bf0800000000000000
+      internalID: -336720230881967648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed964ed3d361c8f0800000000000000
+      internalID: -522026320179847710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_75
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 29
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab680af72e0e6a50800000000000000
+      internalID: 6516161275713055662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_76
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 29
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f275ce9fcfe27e0800000000000000
+      internalID: -1788213851677315194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_77
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 29
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd868b0bc05e4320800000000000000
+      internalID: 2544059672512859632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_78
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 29
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0473fbae4d5444f60800000000000000
+      internalID: 8017610017400108864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_79
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 29
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7e11daf9f66e6f0800000000000000
+      internalID: -655713964141713447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_80
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 29
+        width: 48
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7964e9aed973aee50800000000000000
+      internalID: 6839340135501153943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 29
+        width: 61
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f27e224c17c3b90800000000000000
+      internalID: -7260803412014977208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 24
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f801132b4948b0a0800000000000000
+      internalID: -6865657044866627341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 29
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f639c978eadfa30800000000000000
+      internalID: 4250745520778342271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 21
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8cb48da65a4cf40800000000000000
+      internalID: 5747900902745557225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 29
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf845d7f28f98d90800000000000000
+      internalID: -7094866855095660593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Worker_attack_0: 1754548854865019617
+      Worker_attack_1: 7132565510055415374
+      Worker_attack_10: 6893941754563683457
+      Worker_attack_11: 4985701259503114276
+      Worker_attack_12: -5951760778518655683
+      Worker_attack_13: -7598438258287024493
+      Worker_attack_14: -5071750608977237813
+      Worker_attack_15: -660969382570744553
+      Worker_attack_16: 2291483199186793211
+      Worker_attack_17: -3159397590598328066
+      Worker_attack_18: 2918144072196639408
+      Worker_attack_19: -9216387734716845005
+      Worker_attack_2: -8692766988505787795
+      Worker_attack_20: 7555190501041522936
+      Worker_attack_21: 9159331094406156024
+      Worker_attack_22: -60568866166050701
+      Worker_attack_23: 2626880187393444678
+      Worker_attack_24: -7474610918766849995
+      Worker_attack_25: -2508881864329734018
+      Worker_attack_26: -8725661510731113442
+      Worker_attack_27: -7156113021677495315
+      Worker_attack_28: 8685379154923096426
+      Worker_attack_29: 7229453967978219537
+      Worker_attack_3: 882114982551467389
+      Worker_attack_30: 268683135084872960
+      Worker_attack_31: -6524420998980002480
+      Worker_attack_32: 4645977327484521435
+      Worker_attack_33: -3204264982106750597
+      Worker_attack_34: -4574190735055246005
+      Worker_attack_35: -8872431793881386129
+      Worker_attack_36: -6220208233872306573
+      Worker_attack_37: -7961499434339651072
+      Worker_attack_38: -3429192580825699910
+      Worker_attack_39: -6674151161417959003
+      Worker_attack_4: 3780108169347787447
+      Worker_attack_40: -1360872975113066230
+      Worker_attack_41: -7626632634832092819
+      Worker_attack_42: 9089449441229644759
+      Worker_attack_43: 700826824138940150
+      Worker_attack_44: -4740257276025612863
+      Worker_attack_45: -2581108997703065166
+      Worker_attack_46: 6912746249683155453
+      Worker_attack_47: 5756541783413039131
+      Worker_attack_48: -4723800505171739997
+      Worker_attack_49: 4228462735278191414
+      Worker_attack_5: 2380996552172480965
+      Worker_attack_50: 9089330576697268914
+      Worker_attack_51: 1802731031934342310
+      Worker_attack_52: -6127449813726819523
+      Worker_attack_53: 8801386725582434744
+      Worker_attack_54: 2425189263946607542
+      Worker_attack_55: 107627456208916460
+      Worker_attack_56: -7001363074871420191
+      Worker_attack_57: 160717069573082828
+      Worker_attack_58: 4835806040987840587
+      Worker_attack_59: 3268911357568175750
+      Worker_attack_6: 5427463510413739929
+      Worker_attack_60: -6334285374872604608
+      Worker_attack_61: 8107480169119824379
+      Worker_attack_62: 6217660517676496580
+      Worker_attack_63: -6834791981830407834
+      Worker_attack_64: 2245764327432613113
+      Worker_attack_65: 1649701755389288710
+      Worker_attack_66: -1645212314994171589
+      Worker_attack_67: 9096728908796661515
+      Worker_attack_68: -5663164643778845176
+      Worker_attack_69: -5320891544765870197
+      Worker_attack_7: 1777257273287296992
+      Worker_attack_70: 7688092184317874080
+      Worker_attack_71: -6248403822439158464
+      Worker_attack_72: -1506220739311799629
+      Worker_attack_73: -336720230881967648
+      Worker_attack_74: -522026320179847710
+      Worker_attack_75: 6516161275713055662
+      Worker_attack_76: -1788213851677315194
+      Worker_attack_77: 2544059672512859632
+      Worker_attack_78: 8017610017400108864
+      Worker_attack_79: -655713964141713447
+      Worker_attack_8: 2375919910045561814
+      Worker_attack_80: 6839340135501153943
+      Worker_attack_81: -7260803412014977208
+      Worker_attack_82: -6865657044866627341
+      Worker_attack_83: 4250745520778342271
+      Worker_attack_84: 5747900902745557225
+      Worker_attack_85: -7094866855095660593
+      Worker_attack_9: 6169656274560632760
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

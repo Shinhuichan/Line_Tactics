@@ -1,0 +1,2314 @@
+fileFormatVersion: 2
+guid: 259d8116e67e61741b60869d7c820f4f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1786897471211899015
+    second: Corpse_special_0
+  - first:
+      213: 1839380811903630855
+    second: Corpse_special_1
+  - first:
+      213: -5300366673676723366
+    second: Corpse_special_2
+  - first:
+      213: 9174028587848157665
+    second: Corpse_special_3
+  - first:
+      213: 1576791305617367785
+    second: Corpse_special_4
+  - first:
+      213: -8633474354322237352
+    second: Corpse_special_5
+  - first:
+      213: 5397943268724511306
+    second: Corpse_special_6
+  - first:
+      213: 830815401484047720
+    second: Corpse_special_7
+  - first:
+      213: -838833876449834685
+    second: Corpse_special_8
+  - first:
+      213: -6961605216378397505
+    second: Corpse_special_9
+  - first:
+      213: -8216970235866186794
+    second: Corpse_special_10
+  - first:
+      213: 7620197496477248394
+    second: Corpse_special_11
+  - first:
+      213: -7036785821261033620
+    second: Corpse_special_12
+  - first:
+      213: 3632457607393724808
+    second: Corpse_special_13
+  - first:
+      213: -4902270683429161103
+    second: Corpse_special_14
+  - first:
+      213: 6401829761073899824
+    second: Corpse_special_15
+  - first:
+      213: -3687685706929098671
+    second: Corpse_special_16
+  - first:
+      213: 5262036137012753304
+    second: Corpse_special_17
+  - first:
+      213: -1939673139744631796
+    second: Corpse_special_18
+  - first:
+      213: -1486000093132605825
+    second: Corpse_special_19
+  - first:
+      213: 7527280564323358466
+    second: Corpse_special_20
+  - first:
+      213: -8201480741333862595
+    second: Corpse_special_21
+  - first:
+      213: -2275851414145078372
+    second: Corpse_special_22
+  - first:
+      213: 5605532845364658011
+    second: Corpse_special_23
+  - first:
+      213: -6843594945357173647
+    second: Corpse_special_24
+  - first:
+      213: 8572392203017842909
+    second: Corpse_special_25
+  - first:
+      213: 5432576333917985864
+    second: Corpse_special_26
+  - first:
+      213: 5680425746796446960
+    second: Corpse_special_27
+  - first:
+      213: 7046518010579989649
+    second: Corpse_special_28
+  - first:
+      213: 502513282619508287
+    second: Corpse_special_29
+  - first:
+      213: -6524296298590901610
+    second: Corpse_special_30
+  - first:
+      213: -60807297529688589
+    second: Corpse_special_31
+  - first:
+      213: -4614143624910525719
+    second: Corpse_special_32
+  - first:
+      213: -2527943772679197381
+    second: Corpse_special_33
+  - first:
+      213: -4550222050240444461
+    second: Corpse_special_34
+  - first:
+      213: 731300502060144069
+    second: Corpse_special_35
+  - first:
+      213: 8334672578315427601
+    second: Corpse_special_36
+  - first:
+      213: -6237093566770017624
+    second: Corpse_special_37
+  - first:
+      213: 2320663766425800049
+    second: Corpse_special_38
+  - first:
+      213: 5563195268121968779
+    second: Corpse_special_39
+  - first:
+      213: 2860387021420860717
+    second: Corpse_special_40
+  - first:
+      213: 4198895485094713300
+    second: Corpse_special_41
+  - first:
+      213: -2661766106955115241
+    second: Corpse_special_42
+  - first:
+      213: -6997844295684135131
+    second: Corpse_special_43
+  - first:
+      213: 9106585402582142581
+    second: Corpse_special_44
+  - first:
+      213: 7495821349033828659
+    second: Corpse_special_45
+  - first:
+      213: 2491272100489176913
+    second: Corpse_special_46
+  - first:
+      213: 8595376233020363195
+    second: Corpse_special_47
+  - first:
+      213: -8086584527168939236
+    second: Corpse_special_48
+  - first:
+      213: 8542625918231095503
+    second: Corpse_special_49
+  - first:
+      213: -738046258899388109
+    second: Corpse_special_50
+  - first:
+      213: 1863417102380551128
+    second: Corpse_special_51
+  - first:
+      213: -4478191765757491873
+    second: Corpse_special_52
+  - first:
+      213: -8745750589756085684
+    second: Corpse_special_53
+  - first:
+      213: -5467723293819942513
+    second: Corpse_special_54
+  - first:
+      213: -2276411343490605697
+    second: Corpse_special_55
+  - first:
+      213: 2357870111577898811
+    second: Corpse_special_56
+  - first:
+      213: 1424835876443526417
+    second: Corpse_special_57
+  - first:
+      213: 1506467231273974265
+    second: Corpse_special_58
+  - first:
+      213: -3255084875382904112
+    second: Corpse_special_59
+  - first:
+      213: -8501405027964089598
+    second: Corpse_special_60
+  - first:
+      213: -5591631516284914255
+    second: Corpse_special_61
+  - first:
+      213: 3334498341636838842
+    second: Corpse_special_62
+  - first:
+      213: 6885988376048499662
+    second: Corpse_special_63
+  - first:
+      213: -2880428753605879002
+    second: Corpse_special_64
+  - first:
+      213: 2116067494461674710
+    second: Corpse_special_65
+  - first:
+      213: -6828968093978491235
+    second: Corpse_special_66
+  - first:
+      213: 5597295454033088411
+    second: Corpse_special_67
+  - first:
+      213: 3884177125990137446
+    second: Corpse_special_68
+  - first:
+      213: 5319058159795657620
+    second: Corpse_special_69
+  - first:
+      213: -4771528826393215898
+    second: Corpse_special_70
+  - first:
+      213: -6253688282895009851
+    second: Corpse_special_71
+  - first:
+      213: 7806524907394587398
+    second: Corpse_special_72
+  - first:
+      213: 7630489244007887946
+    second: Corpse_special_73
+  - first:
+      213: 2283564148619287031
+    second: Corpse_special_74
+  - first:
+      213: 1358712506945571494
+    second: Corpse_special_75
+  - first:
+      213: 3605119764692593060
+    second: Corpse_special_76
+  - first:
+      213: -1426904633167460803
+    second: Corpse_special_77
+  - first:
+      213: 8952210353478460463
+    second: Corpse_special_78
+  - first:
+      213: -6798545610474859796
+    second: Corpse_special_79
+  - first:
+      213: -2047665980430810796
+    second: Corpse_special_80
+  - first:
+      213: 8242931654964259983
+    second: Corpse_special_81
+  - first:
+      213: 1455851743228260412
+    second: Corpse_special_82
+  - first:
+      213: -3132963109684783601
+    second: Corpse_special_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corpse_special_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1751
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977fe52a73aa337e0800000000000000
+      internalID: -1786897471211899015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_1
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1751
+        width: 64
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e7f2c5a1bc68910800000000000000
+      internalID: 1839380811903630855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_2
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1751
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b1e24c7905176b0800000000000000
+      internalID: -5300366673676723366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_3
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1751
+        width: 86
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9c7f10562b05f70800000000000000
+      internalID: 9174028587848157665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_4
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1736
+        width: 97
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e26f389653e1e510800000000000000
+      internalID: 1576791305617367785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_5
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1724
+        width: 130
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8589d2d11dcbf2880800000000000000
+      internalID: -8633474354322237352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_6
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1727
+        width: 131
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42190aadc859ea40800000000000000
+      internalID: 5397943268724511306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_7
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 1727
+        width: 141
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865516fa436a78b00800000000000000
+      internalID: 830815401484047720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_8
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1727
+        width: 145
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349c4a0a80ddb54f0800000000000000
+      internalID: -838833876449834685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_9
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 1737
+        width: 95
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc524b90f8636f90800000000000000
+      internalID: -6961605216378397505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbfc391b1577fd80800000000000000
+      internalID: -8216970235866186794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_11
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1511
+        width: 57
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8be8dfdf3160c960800000000000000
+      internalID: 7620197496477248394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_12
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1511
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f0b3bf390585e90800000000000000
+      internalID: -7036785821261033620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_13
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1510
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8894e56c2f4196230800000000000000
+      internalID: 3632457607393724808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_14
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1500
+        width: 92
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177b46969c2a7fbb0800000000000000
+      internalID: -4902270683429161103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_15
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1485
+        width: 137
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0396555df3ed7d850800000000000000
+      internalID: 6401829761073899824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_16
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 1486
+        width: 143
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150b4334365b2dcc0800000000000000
+      internalID: -3687685706929098671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_17
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 1487
+        width: 133
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893f9e5bcf1860940800000000000000
+      internalID: 5262036137012753304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_18
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 1487
+        width: 125
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0497256e85e415e0800000000000000
+      internalID: -1939673139744631796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_19
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 1505
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7632a8d9caa06be0800000000000000
+      internalID: -1486000093132605825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_20
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1270
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2071231cac5467860800000000000000
+      internalID: 7527280564323358466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_21
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1270
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37769418bc7e2e80800000000000000
+      internalID: -8201480741333862595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_22
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1270
+        width: 50
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bef42623d8a60e0800000000000000
+      internalID: -2275851414145078372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_23
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1269
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fbeb86c6adacd40800000000000000
+      internalID: 5605532845364658011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_24
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1285
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ca357f7aaa601a0800000000000000
+      internalID: -6843594945357173647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_25
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1303
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0f4384a4147f670800000000000000
+      internalID: 8572392203017842909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_26
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1253
+        width: 79
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c10668463646b40800000000000000
+      internalID: 5432576333917985864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_27
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1242
+        width: 126
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f409cade1de4de40800000000000000
+      internalID: 5680425746796446960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_28
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1245
+        width: 125
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194330cebc24ac160800000000000000
+      internalID: 7046518010579989649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_29
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1243
+        width: 134
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3683790b2949f600800000000000000
+      internalID: 502513282619508287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_30
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1246
+        width: 144
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ae719651b0575a0800000000000000
+      internalID: -6524296298590901610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_31
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1264
+        width: 98
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdcdf6c518f72ff0800000000000000
+      internalID: -60807297529688589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1031
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea2396e1d447ffb0800000000000000
+      internalID: -4614143624910525719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_33
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1031
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dab494880faecd0800000000000000
+      internalID: -2527943772679197381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_34
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1031
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7c446472d5ad0c0800000000000000
+      internalID: -4550222050240444461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_35
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1031
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c51c599ee9162a00800000000000000
+      internalID: 731300502060144069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_36
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1020
+        width: 88
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f1ead0d84baa370800000000000000
+      internalID: 8334672578315427601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_37
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1003
+        width: 133
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa8cc152746179a0800000000000000
+      internalID: -6237093566770017624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_38
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 996
+        width: 144
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d0ee07667a43020800000000000000
+      internalID: 2320663766425800049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_39
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 1001
+        width: 139
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b804b8c0f90743d40800000000000000
+      internalID: 5563195268121968779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_40
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1005
+        width: 132
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d259deb47d222b720800000000000000
+      internalID: 2860387021420860717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_41
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 1018
+        width: 94
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7df0e6239754a30800000000000000
+      internalID: 4198895485094713300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_42
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 791
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71514cf04d18f0bd0800000000000000
+      internalID: -2661766106955115241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_43
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 791
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527e04270b9a2ee90800000000000000
+      internalID: -6997844295684135131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_44
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 791
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e8aa5cc27116e70800000000000000
+      internalID: 9106585402582142581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_45
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 791
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33163f86dc1860860800000000000000
+      internalID: 7495821349033828659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_46
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 783
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157af7ca6c6c29220800000000000000
+      internalID: 2491272100489176913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_47
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 765
+        width: 130
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb19308c429e84770800000000000000
+      internalID: 8595376233020363195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_48
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 765
+        width: 131
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bdce3973ea6cf80800000000000000
+      internalID: -8086584527168939236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_49
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 760
+        width: 140
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8a53903018d8670800000000000000
+      internalID: 8542625918231095503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_50
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 756
+        width: 145
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339fe7e76dee1c5f0800000000000000
+      internalID: -738046258899388109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_51
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 777
+        width: 86
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbc7c75bff2cd910800000000000000
+      internalID: 1863417102380551128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_52
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 816
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5502f5c0544ad1c0800000000000000
+      internalID: -4478191765757491873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_53
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 551
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aec63fc2ad0a680800000000000000
+      internalID: -8745750589756085684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_54
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 551
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89cbbd22aebe14b0800000000000000
+      internalID: -5467723293819942513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_55
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 551
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d929ca1ff8860e0800000000000000
+      internalID: -2276411343490605697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_56
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 551
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f7c1bbf56d8b020800000000000000
+      internalID: 2357870111577898811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_57
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 545
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11516a63ea806c310800000000000000
+      internalID: 1424835876443526417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_58
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 529
+        width: 137
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9f9d917fb08e410800000000000000
+      internalID: 1506467231273974265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_59
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 526
+        width: 143
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da2e015d8d93d2d0800000000000000
+      internalID: -3255084875382904112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_60
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 523
+        width: 133
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b0b706b21f40a80800000000000000
+      internalID: -8501405027964089598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_61
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 525
+        width: 125
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b575fcf2c88662b0800000000000000
+      internalID: -5591631516284914255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_62
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 536
+        width: 92
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab594652394864e20800000000000000
+      internalID: 3334498341636838842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_63
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 310
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbf6d9c1f1ff8f50800000000000000
+      internalID: 6885988376048499662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_64
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 310
+        width: 55
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b108c4f49a608d0800000000000000
+      internalID: -2880428753605879002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_65
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 310
+        width: 50
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d49320cc28cd5d10800000000000000
+      internalID: 2116067494461674710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_66
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 310
+        width: 58
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d968fef23b1aa31a0800000000000000
+      internalID: -6828968093978491235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_67
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 303
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f0d884f869dad40800000000000000
+      internalID: 5597295454033088411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_68
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 289
+        width: 126
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ef65f448e57e530800000000000000
+      internalID: 3884177125990137446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_69
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 287
+        width: 125
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b534af63711d940800000000000000
+      internalID: 5319058159795657620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_70
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 287
+        width: 134
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cbb4320df18cdb0800000000000000
+      internalID: -4771528826393215898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_71
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 287
+        width: 144
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c73502e3af6639a0800000000000000
+      internalID: -6253688282895009851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_72
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 299
+        width: 94
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b5e73ea09565c60800000000000000
+      internalID: 7806524907394587398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_73
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 330
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4477831a81f4e960800000000000000
+      internalID: 7630489244007887946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_74
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 71
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9154c8e79d0bf10800000000000000
+      internalID: 2283564148619287031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_75
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 71
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa0f5883dd1bd210800000000000000
+      internalID: 1358712506945571494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_76
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 71
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9ed334355f70230800000000000000
+      internalID: 3605119764692593060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_77
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 68
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36c1b3dbcd923ce0800000000000000
+      internalID: -1426904633167460803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_78
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 55
+        width: 88
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2468a9b2e3ac3c70800000000000000
+      internalID: 8952210353478460463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_79
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 43
+        width: 133
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2da5a99c6b6a1a0800000000000000
+      internalID: -6798545610474859796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_80
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 47
+        width: 144
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45105c9c3aa3593e0800000000000000
+      internalID: -2047665980430810796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_81
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 47
+        width: 138
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ca7f1daa6c46270800000000000000
+      internalID: 8242931654964259983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_82
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 47
+        width: 132
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30f0c07279343410800000000000000
+      internalID: 1455851743228260412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_special_83
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 56
+        width: 94
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06d5d0a6aa7584d0800000000000000
+      internalID: -3132963109684783601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corpse_special_0: -1786897471211899015
+      Corpse_special_1: 1839380811903630855
+      Corpse_special_10: -8216970235866186794
+      Corpse_special_11: 7620197496477248394
+      Corpse_special_12: -7036785821261033620
+      Corpse_special_13: 3632457607393724808
+      Corpse_special_14: -4902270683429161103
+      Corpse_special_15: 6401829761073899824
+      Corpse_special_16: -3687685706929098671
+      Corpse_special_17: 5262036137012753304
+      Corpse_special_18: -1939673139744631796
+      Corpse_special_19: -1486000093132605825
+      Corpse_special_2: -5300366673676723366
+      Corpse_special_20: 7527280564323358466
+      Corpse_special_21: -8201480741333862595
+      Corpse_special_22: -2275851414145078372
+      Corpse_special_23: 5605532845364658011
+      Corpse_special_24: -6843594945357173647
+      Corpse_special_25: 8572392203017842909
+      Corpse_special_26: 5432576333917985864
+      Corpse_special_27: 5680425746796446960
+      Corpse_special_28: 7046518010579989649
+      Corpse_special_29: 502513282619508287
+      Corpse_special_3: 9174028587848157665
+      Corpse_special_30: -6524296298590901610
+      Corpse_special_31: -60807297529688589
+      Corpse_special_32: -4614143624910525719
+      Corpse_special_33: -2527943772679197381
+      Corpse_special_34: -4550222050240444461
+      Corpse_special_35: 731300502060144069
+      Corpse_special_36: 8334672578315427601
+      Corpse_special_37: -6237093566770017624
+      Corpse_special_38: 2320663766425800049
+      Corpse_special_39: 5563195268121968779
+      Corpse_special_4: 1576791305617367785
+      Corpse_special_40: 2860387021420860717
+      Corpse_special_41: 4198895485094713300
+      Corpse_special_42: -2661766106955115241
+      Corpse_special_43: -6997844295684135131
+      Corpse_special_44: 9106585402582142581
+      Corpse_special_45: 7495821349033828659
+      Corpse_special_46: 2491272100489176913
+      Corpse_special_47: 8595376233020363195
+      Corpse_special_48: -8086584527168939236
+      Corpse_special_49: 8542625918231095503
+      Corpse_special_5: -8633474354322237352
+      Corpse_special_50: -738046258899388109
+      Corpse_special_51: 1863417102380551128
+      Corpse_special_52: -4478191765757491873
+      Corpse_special_53: -8745750589756085684
+      Corpse_special_54: -5467723293819942513
+      Corpse_special_55: -2276411343490605697
+      Corpse_special_56: 2357870111577898811
+      Corpse_special_57: 1424835876443526417
+      Corpse_special_58: 1506467231273974265
+      Corpse_special_59: -3255084875382904112
+      Corpse_special_6: 5397943268724511306
+      Corpse_special_60: -8501405027964089598
+      Corpse_special_61: -5591631516284914255
+      Corpse_special_62: 3334498341636838842
+      Corpse_special_63: 6885988376048499662
+      Corpse_special_64: -2880428753605879002
+      Corpse_special_65: 2116067494461674710
+      Corpse_special_66: -6828968093978491235
+      Corpse_special_67: 5597295454033088411
+      Corpse_special_68: 3884177125990137446
+      Corpse_special_69: 5319058159795657620
+      Corpse_special_7: 830815401484047720
+      Corpse_special_70: -4771528826393215898
+      Corpse_special_71: -6253688282895009851
+      Corpse_special_72: 7806524907394587398
+      Corpse_special_73: 7630489244007887946
+      Corpse_special_74: 2283564148619287031
+      Corpse_special_75: 1358712506945571494
+      Corpse_special_76: 3605119764692593060
+      Corpse_special_77: -1426904633167460803
+      Corpse_special_78: 8952210353478460463
+      Corpse_special_79: -6798545610474859796
+      Corpse_special_8: -838833876449834685
+      Corpse_special_80: -2047665980430810796
+      Corpse_special_81: 8242931654964259983
+      Corpse_special_82: 1455851743228260412
+      Corpse_special_83: -3132963109684783601
+      Corpse_special_9: -6961605216378397505
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

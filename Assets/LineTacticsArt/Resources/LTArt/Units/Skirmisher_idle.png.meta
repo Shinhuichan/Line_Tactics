@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: b30e12bf171c52647bfa58069466fd95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7389704930600645966
+    second: Skirmisher_idle_0
+  - first:
+      213: 3712171859479811238
+    second: Skirmisher_idle_1
+  - first:
+      213: 8839110706807952076
+    second: Skirmisher_idle_2
+  - first:
+      213: -5504236801050961237
+    second: Skirmisher_idle_3
+  - first:
+      213: 275595391919385970
+    second: Skirmisher_idle_4
+  - first:
+      213: -3668451006102293822
+    second: Skirmisher_idle_5
+  - first:
+      213: -3560379161744456436
+    second: Skirmisher_idle_6
+  - first:
+      213: -4640584431667271383
+    second: Skirmisher_idle_7
+  - first:
+      213: -5335998452595636534
+    second: Skirmisher_idle_8
+  - first:
+      213: 4724315314188562155
+    second: Skirmisher_idle_9
+  - first:
+      213: 7870064824596744589
+    second: Skirmisher_idle_10
+  - first:
+      213: -2807009747524690691
+    second: Skirmisher_idle_11
+  - first:
+      213: -7951786226006674033
+    second: Skirmisher_idle_12
+  - first:
+      213: -8010120240877512962
+    second: Skirmisher_idle_13
+  - first:
+      213: 299995693027184404
+    second: Skirmisher_idle_14
+  - first:
+      213: 1138754244916771829
+    second: Skirmisher_idle_15
+  - first:
+      213: -444082391847346482
+    second: Skirmisher_idle_16
+  - first:
+      213: -4129762802864688762
+    second: Skirmisher_idle_17
+  - first:
+      213: 5618418864196083513
+    second: Skirmisher_idle_18
+  - first:
+      213: -3674184218354980208
+    second: Skirmisher_idle_19
+  - first:
+      213: 4606284800417490086
+    second: Skirmisher_idle_20
+  - first:
+      213: 1089663528398944821
+    second: Skirmisher_idle_21
+  - first:
+      213: 8414568130047029488
+    second: Skirmisher_idle_22
+  - first:
+      213: 5697522792819819464
+    second: Skirmisher_idle_23
+  - first:
+      213: 8625807992449072530
+    second: Skirmisher_idle_24
+  - first:
+      213: 1358539262583624073
+    second: Skirmisher_idle_25
+  - first:
+      213: 4329146110425828777
+    second: Skirmisher_idle_26
+  - first:
+      213: 5365158230182358088
+    second: Skirmisher_idle_27
+  - first:
+      213: -3946876702844058656
+    second: Skirmisher_idle_28
+  - first:
+      213: -8718885476004677824
+    second: Skirmisher_idle_29
+  - first:
+      213: -8804851223416595910
+    second: Skirmisher_idle_30
+  - first:
+      213: -8590324506582083788
+    second: Skirmisher_idle_31
+  - first:
+      213: -4286411058007605713
+    second: Skirmisher_idle_32
+  - first:
+      213: -8568581890376662181
+    second: Skirmisher_idle_33
+  - first:
+      213: 6400030100504385216
+    second: Skirmisher_idle_34
+  - first:
+      213: -816479454780535593
+    second: Skirmisher_idle_35
+  - first:
+      213: 1500595355123964548
+    second: Skirmisher_idle_36
+  - first:
+      213: 1213464358665989234
+    second: Skirmisher_idle_37
+  - first:
+      213: -5563138317178703752
+    second: Skirmisher_idle_38
+  - first:
+      213: 2083449757019030510
+    second: Skirmisher_idle_39
+  - first:
+      213: 1068490966969669804
+    second: Skirmisher_idle_40
+  - first:
+      213: -4419959065487542462
+    second: Skirmisher_idle_41
+  - first:
+      213: -7862178387134856407
+    second: Skirmisher_idle_42
+  - first:
+      213: 7998792048794904821
+    second: Skirmisher_idle_43
+  - first:
+      213: -2769770098761572929
+    second: Skirmisher_idle_44
+  - first:
+      213: -6891236342809927225
+    second: Skirmisher_idle_45
+  - first:
+      213: -4571448386054499624
+    second: Skirmisher_idle_46
+  - first:
+      213: -7075836997079048841
+    second: Skirmisher_idle_47
+  - first:
+      213: -2932637309817517972
+    second: Skirmisher_idle_48
+  - first:
+      213: -6881719109567723325
+    second: Skirmisher_idle_49
+  - first:
+      213: 6900266845197872751
+    second: Skirmisher_idle_50
+  - first:
+      213: -7819908097129755844
+    second: Skirmisher_idle_51
+  - first:
+      213: 4291015009267273964
+    second: Skirmisher_idle_52
+  - first:
+      213: 2637809415072900904
+    second: Skirmisher_idle_53
+  - first:
+      213: -6647922487147170980
+    second: Skirmisher_idle_54
+  - first:
+      213: 8582035712431198382
+    second: Skirmisher_idle_55
+  - first:
+      213: -4115221598317660626
+    second: Skirmisher_idle_56
+  - first:
+      213: 376507746009410601
+    second: Skirmisher_idle_57
+  - first:
+      213: -4008842133332510908
+    second: Skirmisher_idle_58
+  - first:
+      213: 4392433514486693292
+    second: Skirmisher_idle_59
+  - first:
+      213: -7094406867807708876
+    second: Skirmisher_idle_60
+  - first:
+      213: -5900096974273223140
+    second: Skirmisher_idle_61
+  - first:
+      213: 6105838973909665435
+    second: Skirmisher_idle_62
+  - first:
+      213: -6615356525686750882
+    second: Skirmisher_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skirmisher_idle_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1156
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4577676b718d8660800000000000000
+      internalID: 7389704930600645966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1156
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4de7563a8448330800000000000000
+      internalID: 3712171859479811238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_2
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1156
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2d3a13b54daaa70800000000000000
+      internalID: 8839110706807952076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_3
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1156
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa99b9cac50d93b0800000000000000
+      internalID: -5504236801050961237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1156
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27de61d7c8c13d300800000000000000
+      internalID: 275595391919385970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_5
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1156
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c239590f3b071dc0800000000000000
+      internalID: -3668451006102293822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1156
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05c48e140ef69ec0800000000000000
+      internalID: -3560379161744456436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1156
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929a348db05599fb0800000000000000
+      internalID: -4640584431667271383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_8
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 995
+        width: 74
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6c00fbda9b2f5b0800000000000000
+      internalID: -5335998452595636534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_9
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 995
+        width: 72
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beea52d6fb3209140800000000000000
+      internalID: 4724315314188562155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_10
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 995
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89c265b246183d60800000000000000
+      internalID: 7870064824596744589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_11
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 995
+        width: 66
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc5bbdb18f7b09d0800000000000000
+      internalID: -2807009747524690691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 995
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85370dce8495a190800000000000000
+      internalID: -7951786226006674033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_13
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 995
+        width: 70
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef65452941656d090800000000000000
+      internalID: -8010120240877512962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 995
+        width: 75
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f480d4e7cc92400800000000000000
+      internalID: 299995693027184404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 995
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb7bbec3faadcf00800000000000000
+      internalID: 1138754244916771829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_16
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 834
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecedeeeda6d46d9f0800000000000000
+      internalID: -444082391847346482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_17
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 834
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681f0a87c9220b6c0800000000000000
+      internalID: -4129762802864688762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_18
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 834
+        width: 79
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fd2c77032a8fd40800000000000000
+      internalID: 5618418864196083513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_19
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 834
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aea998beca20dc0800000000000000
+      internalID: -3674184218354980208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_20
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 834
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a46a2fee9fccef30800000000000000
+      internalID: 4606284800417490086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_21
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 834
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53afaeea4334f1f00800000000000000
+      internalID: 1089663528398944821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_22
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 834
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0b6c9c12d86c470800000000000000
+      internalID: 8414568130047029488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 834
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c387b51bcaa11f40800000000000000
+      internalID: 5697522792819819464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_24
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29df6aaeaa605b770800000000000000
+      internalID: 8625807992449072530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_25
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 675
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d7bfe2408ad210800000000000000
+      internalID: 1358539262583624073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_26
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 675
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad02bc5377341c30800000000000000
+      internalID: 4329146110425828777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_27
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 675
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c68c90cfed47a40800000000000000
+      internalID: 5365158230182358088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_28
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 675
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e307badc80e939c0800000000000000
+      internalID: -3946876702844058656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_29
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 675
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047bd6daadb400780800000000000000
+      internalID: -8718885476004677824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 675
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a17106672eec580800000000000000
+      internalID: -8804851223416595910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 675
+        width: 64
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43797dfef5909c880800000000000000
+      internalID: -8590324506582083788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_32
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 516
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e76266adb9384c0800000000000000
+      internalID: -4286411058007605713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_33
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 516
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5301434b28461980800000000000000
+      internalID: -8568581890376662181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_34
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 516
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c61f54b77971d850800000000000000
+      internalID: 6400030100504385216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_35
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 516
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcc66303484ba4f0800000000000000
+      internalID: -816479454780535593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_36
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 516
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ad3c5668f23d410800000000000000
+      internalID: 1500595355123964548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_37
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 516
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c22eda76717d010800000000000000
+      internalID: 1213464358665989234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 516
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870f230ec23cbc2b0800000000000000
+      internalID: -5563138317178703752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 516
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee34e72f386e9ec10800000000000000
+      internalID: 2083449757019030510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_40
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 355
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8d0f39fda04de00800000000000000
+      internalID: 1068490966969669804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_41
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 355
+        width: 72
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247f8dbd5a629a2c0800000000000000
+      internalID: -4419959065487542462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_42
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 355
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923c21a996ee3e290800000000000000
+      internalID: -7862178387134856407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_43
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 355
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8a3ac2dfa610f60800000000000000
+      internalID: 7998792048794904821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_44
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 355
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd51d125cccf89d0800000000000000
+      internalID: -2769770098761572929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_45
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 355
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16d8bbe096d50a0800000000000000
+      internalID: -6891236342809927225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 355
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d25038d9e3fe80c0800000000000000
+      internalID: -4571448386054499624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 355
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d59849db39dcd90800000000000000
+      internalID: -7075836997079048841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_48
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68054d87ed2d47d0800000000000000
+      internalID: -2932637309817517972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_49
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8c2364ee83f70a0800000000000000
+      internalID: -6881719109567723325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_50
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6eac63f22ca2cf50800000000000000
+      internalID: 6900266845197872751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_51
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b416e640b1a7390800000000000000
+      internalID: -7819908097129755844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_52
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0de398a6fbc8b30800000000000000
+      internalID: 4291015009267273964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_53
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 194
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827e992ffa16b9420800000000000000
+      internalID: 2637809415072900904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 194
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53f24b58b5ddb3a0800000000000000
+      internalID: -6647922487147170980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 194
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea09d29c204891770800000000000000
+      internalID: 8582035712431198382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 35
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26b24c72cbc3e6c0800000000000000
+      internalID: -4115221598317660626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_57
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 35
+        width: 69
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ce218dccf993500800000000000000
+      internalID: 376507746009410601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 35
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447b81ac15bbd58c0800000000000000
+      internalID: -4008842133332510908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_59
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 35
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadff72620f05fc30800000000000000
+      internalID: 4392433514486693292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_60
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 35
+        width: 74
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439da30aa8a9b8d90800000000000000
+      internalID: -7094406867807708876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_61
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 35
+        width: 70
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16661cdf05ae1ea0800000000000000
+      internalID: -5900096974273223140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 35
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b960f97523c4cb450800000000000000
+      internalID: 6105838973909665435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 35
+        width: 64
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5101ef1a488134a0800000000000000
+      internalID: -6615356525686750882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skirmisher_idle_0: 7389704930600645966
+      Skirmisher_idle_1: 3712171859479811238
+      Skirmisher_idle_10: 7870064824596744589
+      Skirmisher_idle_11: -2807009747524690691
+      Skirmisher_idle_12: -7951786226006674033
+      Skirmisher_idle_13: -8010120240877512962
+      Skirmisher_idle_14: 299995693027184404
+      Skirmisher_idle_15: 1138754244916771829
+      Skirmisher_idle_16: -444082391847346482
+      Skirmisher_idle_17: -4129762802864688762
+      Skirmisher_idle_18: 5618418864196083513
+      Skirmisher_idle_19: -3674184218354980208
+      Skirmisher_idle_2: 8839110706807952076
+      Skirmisher_idle_20: 4606284800417490086
+      Skirmisher_idle_21: 1089663528398944821
+      Skirmisher_idle_22: 8414568130047029488
+      Skirmisher_idle_23: 5697522792819819464
+      Skirmisher_idle_24: 8625807992449072530
+      Skirmisher_idle_25: 1358539262583624073
+      Skirmisher_idle_26: 4329146110425828777
+      Skirmisher_idle_27: 5365158230182358088
+      Skirmisher_idle_28: -3946876702844058656
+      Skirmisher_idle_29: -8718885476004677824
+      Skirmisher_idle_3: -5504236801050961237
+      Skirmisher_idle_30: -8804851223416595910
+      Skirmisher_idle_31: -8590324506582083788
+      Skirmisher_idle_32: -4286411058007605713
+      Skirmisher_idle_33: -8568581890376662181
+      Skirmisher_idle_34: 6400030100504385216
+      Skirmisher_idle_35: -816479454780535593
+      Skirmisher_idle_36: 1500595355123964548
+      Skirmisher_idle_37: 1213464358665989234
+      Skirmisher_idle_38: -5563138317178703752
+      Skirmisher_idle_39: 2083449757019030510
+      Skirmisher_idle_4: 275595391919385970
+      Skirmisher_idle_40: 1068490966969669804
+      Skirmisher_idle_41: -4419959065487542462
+      Skirmisher_idle_42: -7862178387134856407
+      Skirmisher_idle_43: 7998792048794904821
+      Skirmisher_idle_44: -2769770098761572929
+      Skirmisher_idle_45: -6891236342809927225
+      Skirmisher_idle_46: -4571448386054499624
+      Skirmisher_idle_47: -7075836997079048841
+      Skirmisher_idle_48: -2932637309817517972
+      Skirmisher_idle_49: -6881719109567723325
+      Skirmisher_idle_5: -3668451006102293822
+      Skirmisher_idle_50: 6900266845197872751
+      Skirmisher_idle_51: -7819908097129755844
+      Skirmisher_idle_52: 4291015009267273964
+      Skirmisher_idle_53: 2637809415072900904
+      Skirmisher_idle_54: -6647922487147170980
+      Skirmisher_idle_55: 8582035712431198382
+      Skirmisher_idle_56: -4115221598317660626
+      Skirmisher_idle_57: 376507746009410601
+      Skirmisher_idle_58: -4008842133332510908
+      Skirmisher_idle_59: 4392433514486693292
+      Skirmisher_idle_6: -3560379161744456436
+      Skirmisher_idle_60: -7094406867807708876
+      Skirmisher_idle_61: -5900096974273223140
+      Skirmisher_idle_62: 6105838973909665435
+      Skirmisher_idle_63: -6615356525686750882
+      Skirmisher_idle_7: -4640584431667271383
+      Skirmisher_idle_8: -5335998452595636534
+      Skirmisher_idle_9: 4724315314188562155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

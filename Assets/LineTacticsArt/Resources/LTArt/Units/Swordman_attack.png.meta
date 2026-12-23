@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 5e2e7eabfebabf041971b8758f7ed3c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7990103794714513429
+    second: Swordman_attack_0
+  - first:
+      213: -1464389049011950471
+    second: Swordman_attack_1
+  - first:
+      213: -4023795184905205945
+    second: Swordman_attack_2
+  - first:
+      213: 2466045296879269366
+    second: Swordman_attack_3
+  - first:
+      213: -6017315452222047722
+    second: Swordman_attack_4
+  - first:
+      213: 2949675471734555170
+    second: Swordman_attack_5
+  - first:
+      213: 1424845565050439045
+    second: Swordman_attack_6
+  - first:
+      213: 1401983632026456223
+    second: Swordman_attack_7
+  - first:
+      213: 5565463522407227249
+    second: Swordman_attack_8
+  - first:
+      213: -359643918426888915
+    second: Swordman_attack_9
+  - first:
+      213: 3751414178373147101
+    second: Swordman_attack_10
+  - first:
+      213: 125576601112850552
+    second: Swordman_attack_11
+  - first:
+      213: 5948902805426434771
+    second: Swordman_attack_12
+  - first:
+      213: 7345024370916084333
+    second: Swordman_attack_13
+  - first:
+      213: 2173059547485215979
+    second: Swordman_attack_14
+  - first:
+      213: -7116251065347863971
+    second: Swordman_attack_15
+  - first:
+      213: -7074788505473482682
+    second: Swordman_attack_16
+  - first:
+      213: 8547783054439548254
+    second: Swordman_attack_17
+  - first:
+      213: -1477611590362734221
+    second: Swordman_attack_18
+  - first:
+      213: 5780884692265519127
+    second: Swordman_attack_19
+  - first:
+      213: 1777374638515382275
+    second: Swordman_attack_20
+  - first:
+      213: 2457198774237372183
+    second: Swordman_attack_21
+  - first:
+      213: 1942161374794365421
+    second: Swordman_attack_22
+  - first:
+      213: -4470590968671112240
+    second: Swordman_attack_23
+  - first:
+      213: 756605546338346557
+    second: Swordman_attack_24
+  - first:
+      213: 8837883525081879962
+    second: Swordman_attack_25
+  - first:
+      213: 1444249499915537368
+    second: Swordman_attack_26
+  - first:
+      213: -797470338992305382
+    second: Swordman_attack_27
+  - first:
+      213: -7514367100680017524
+    second: Swordman_attack_28
+  - first:
+      213: 104989749036171604
+    second: Swordman_attack_29
+  - first:
+      213: 8808293661487145258
+    second: Swordman_attack_30
+  - first:
+      213: -5266279870500919420
+    second: Swordman_attack_31
+  - first:
+      213: 503131718113356956
+    second: Swordman_attack_32
+  - first:
+      213: -8364648091976000471
+    second: Swordman_attack_33
+  - first:
+      213: 8625518825450204545
+    second: Swordman_attack_34
+  - first:
+      213: 7727582752863485626
+    second: Swordman_attack_35
+  - first:
+      213: -3785027394404286608
+    second: Swordman_attack_36
+  - first:
+      213: -8470596101247964812
+    second: Swordman_attack_37
+  - first:
+      213: 7414276145311079958
+    second: Swordman_attack_38
+  - first:
+      213: 300536560853929673
+    second: Swordman_attack_39
+  - first:
+      213: -314003117587030327
+    second: Swordman_attack_40
+  - first:
+      213: 4251578449439890444
+    second: Swordman_attack_41
+  - first:
+      213: 2115978636202470021
+    second: Swordman_attack_42
+  - first:
+      213: -8537531567383741584
+    second: Swordman_attack_43
+  - first:
+      213: -7093663022506524357
+    second: Swordman_attack_44
+  - first:
+      213: 3957916307530342965
+    second: Swordman_attack_45
+  - first:
+      213: 7376595758136129315
+    second: Swordman_attack_46
+  - first:
+      213: 749868102134104809
+    second: Swordman_attack_47
+  - first:
+      213: -4414712456665017056
+    second: Swordman_attack_48
+  - first:
+      213: 1989665363479674793
+    second: Swordman_attack_49
+  - first:
+      213: 3818407087886543913
+    second: Swordman_attack_50
+  - first:
+      213: -344865423407845569
+    second: Swordman_attack_51
+  - first:
+      213: -2447474359556828219
+    second: Swordman_attack_52
+  - first:
+      213: -6823291821017198708
+    second: Swordman_attack_53
+  - first:
+      213: -2344373900626379427
+    second: Swordman_attack_54
+  - first:
+      213: 7957756435565049700
+    second: Swordman_attack_55
+  - first:
+      213: -5134244775807876735
+    second: Swordman_attack_56
+  - first:
+      213: -2832599216627102585
+    second: Swordman_attack_57
+  - first:
+      213: 6179256680861098347
+    second: Swordman_attack_58
+  - first:
+      213: -2557583840295278266
+    second: Swordman_attack_59
+  - first:
+      213: 8123154051021455309
+    second: Swordman_attack_60
+  - first:
+      213: 5432557993055076426
+    second: Swordman_attack_61
+  - first:
+      213: -1452814768487141611
+    second: Swordman_attack_62
+  - first:
+      213: -1043441481593372519
+    second: Swordman_attack_63
+  - first:
+      213: 9032701118923676585
+    second: Swordman_attack_64
+  - first:
+      213: -7016634848931949269
+    second: Swordman_attack_65
+  - first:
+      213: -5571766621690466968
+    second: Swordman_attack_66
+  - first:
+      213: 2226889489441164091
+    second: Swordman_attack_67
+  - first:
+      213: -6875708307909934784
+    second: Swordman_attack_68
+  - first:
+      213: -3079023907929297743
+    second: Swordman_attack_69
+  - first:
+      213: 5787487843088559223
+    second: Swordman_attack_70
+  - first:
+      213: 760617931936673152
+    second: Swordman_attack_71
+  - first:
+      213: -1075405740122245177
+    second: Swordman_attack_72
+  - first:
+      213: 211456701975625889
+    second: Swordman_attack_73
+  - first:
+      213: -1498399118558145719
+    second: Swordman_attack_74
+  - first:
+      213: 7984782094196665313
+    second: Swordman_attack_75
+  - first:
+      213: 5897736768240275289
+    second: Swordman_attack_76
+  - first:
+      213: 4853042929505845914
+    second: Swordman_attack_77
+  - first:
+      213: 299227760965078566
+    second: Swordman_attack_78
+  - first:
+      213: 8019259172947091452
+    second: Swordman_attack_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Swordman_attack_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1452
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef6a8d9ee27d1190800000000000000
+      internalID: -7990103794714513429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1452
+        width: 79
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97caba82be17dabe0800000000000000
+      internalID: -1464389049011950471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_2
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1452
+        width: 92
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7474cca299b9828c0800000000000000
+      internalID: -4023795184905205945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_3
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1452
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5f280c127293220800000000000000
+      internalID: 2466045296879269366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_4
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1451
+        width: 96
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61af5d03a733e7ca0800000000000000
+      internalID: -6017315452222047722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1436
+        width: 127
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222cb67a63a5fe820800000000000000
+      internalID: 2949675471734555170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1436
+        width: 111
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5854f940e7116c310800000000000000
+      internalID: 1424845565050439045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 1439
+        width: 101
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9059df6fa8d47310800000000000000
+      internalID: 1401983632026456223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1450
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f1a77269f7c3d40800000000000000
+      internalID: 5565463522407227249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 1452
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25298cf2c9420bf0800000000000000
+      internalID: -359643918426888915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1252
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd99b43c153bf0430800000000000000
+      internalID: 3751414178373147101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_11
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1252
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870be6dd0432eb100800000000000000
+      internalID: 125576601112850552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_12
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1252
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d274c8359fbe8250800000000000000
+      internalID: 5948902805426434771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_13
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1252
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a4a0fefb4cee560800000000000000
+      internalID: 7345024370916084333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_14
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1252
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec90a32522482e10800000000000000
+      internalID: 2173059547485215979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1238
+        width: 123
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a027d0c5ffd3d90800000000000000
+      internalID: -7116251065347863971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 1240
+        width: 104
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6408c3e865d41dd90800000000000000
+      internalID: -7074788505473482682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1252
+        width: 104
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5509f06663df9670800000000000000
+      internalID: 8547783054439548254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1252
+        width: 105
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371ed6856187e7be0800000000000000
+      internalID: -1477611590362734221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1252
+        width: 68
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718caf9cff3d93050800000000000000
+      internalID: 5780884692265519127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1052
+        width: 99
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3086f7911d08aa810800000000000000
+      internalID: 1777374638515382275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_21
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1052
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f91f03449b91220800000000000000
+      internalID: 2457198774237372183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_22
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1052
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de93a19fa71f3fa10800000000000000
+      internalID: 1942161374794365421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_23
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1052
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3f940433545f1c0800000000000000
+      internalID: -4470590968671112240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_24
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1052
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3666985cb0008a00800000000000000
+      internalID: 756605546338346557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1044
+        width: 110
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9558cead3876aa70800000000000000
+      internalID: 8837883525081879962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1052
+        width: 111
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db4089a4410b0410800000000000000
+      internalID: 1444249499915537368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1052
+        width: 106
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b047da3f0dee4f0800000000000000
+      internalID: -797470338992305382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1052
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89e51c4fea97b790800000000000000
+      internalID: -7514367100680017524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1052
+        width: 101
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451cb58de9ff47100800000000000000
+      internalID: 104989749036171604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_30
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 852
+        width: 99
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a212442ba685d3a70800000000000000
+      internalID: 8808293661487145258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 852
+        width: 105
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487a0071c5a6ae6b0800000000000000
+      internalID: -5266279870500919420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_32
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 852
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ce065c1ab7bf600800000000000000
+      internalID: 503131718113356956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_33
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 852
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c1f9ec0eccaeb80800000000000000
+      internalID: -8364648091976000471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_34
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 852
+        width: 86
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d676afbaff3b770800000000000000
+      internalID: 8625518825450204545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 851
+        width: 103
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abefcdc3293ed3b60800000000000000
+      internalID: 7727582752863485626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 851
+        width: 121
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ff86383a1e87bc0800000000000000
+      internalID: -3785027394404286608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 851
+        width: 85
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4796e4d99b5627a80800000000000000
+      internalID: -8470596101247964812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 852
+        width: 49
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e5be32fdcc4e660800000000000000
+      internalID: 7414276145311079958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 852
+        width: 91
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce47b7e868bb2400800000000000000
+      internalID: 300536560853929673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 652
+        width: 57
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce1cd504df64abf0800000000000000
+      internalID: -314003117587030327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_41
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 652
+        width: 79
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c129de214a00b30800000000000000
+      internalID: 4251578449439890444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_42
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 652
+        width: 92
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ae923db577d5d10800000000000000
+      internalID: 2115978636202470021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_43
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 652
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b7863f548948980800000000000000
+      internalID: -8537531567383741584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_44
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 652
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31cc2b901f3e8d90800000000000000
+      internalID: -7093663022506524357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 652
+        width: 127
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532621969e75de630800000000000000
+      internalID: 3957916307530342965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 652
+        width: 110
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3277b5752ceee5660800000000000000
+      internalID: 7376595758136129315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 652
+        width: 101
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e28910e011186a00800000000000000
+      internalID: 749868102134104809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 652
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0255dfa296acbb2c0800000000000000
+      internalID: -4414712456665017056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 652
+        width: 46
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afba1c3b16bc9b10800000000000000
+      internalID: 1989665363479674793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_50
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 452
+        width: 59
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92caf410405bdf430800000000000000
+      internalID: 3818407087886543913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_51
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 452
+        width: 51
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fe57e79bac63bf0800000000000000
+      internalID: -344865423407845569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_52
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 452
+        width: 74
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c31db98903d80ed0800000000000000
+      internalID: -2447474359556828219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_53
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 452
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f01797d3cce41a0800000000000000
+      internalID: -6823291821017198708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_54
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 452
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5db770cb5c177fd0800000000000000
+      internalID: -2344373900626379427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 452
+        width: 123
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467feeee051af6e60800000000000000
+      internalID: 7957756435565049700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_56
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 452
+        width: 104
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181011c249f7fb8b0800000000000000
+      internalID: -5134244775807876735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 452
+        width: 104
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c44ed250690b8d0800000000000000
+      internalID: -2832599216627102585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 452
+        width: 105
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b616fae463121c550800000000000000
+      internalID: 6179256680861098347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 452
+        width: 68
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649abe34c03a18cd0800000000000000
+      internalID: -2557583840295278266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_60
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 252
+        width: 99
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb8e2329d3bb070800000000000000
+      internalID: 8123154051021455309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_61
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 252
+        width: 82
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40c1c536b2546b40800000000000000
+      internalID: 5432557993055076426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_62
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 252
+        width: 56
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fe1e75aa096dbe0800000000000000
+      internalID: -1452814768487141611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_63
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 252
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99048b93083f481f0800000000000000
+      internalID: -1043441481593372519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_64
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 252
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab18b37fc99a5d70800000000000000
+      internalID: 9032701118923676585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 251
+        width: 111
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25d8c6d7c7ef9e90800000000000000
+      internalID: -7016634848931949269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 240
+        width: 111
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86de2ce27cb1da2b0800000000000000
+      internalID: -5571766621690466968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 243
+        width: 105
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b013c213087ee10800000000000000
+      internalID: 2226889489441164091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 252
+        width: 88
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04183d719b39490a0800000000000000
+      internalID: -6875708307909934784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 252
+        width: 101
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc60f0b11c1545d0800000000000000
+      internalID: -3079023907929297743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_70
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 52
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c6f25a789415050800000000000000
+      internalID: 5787487843088559223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_71
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 52
+        width: 105
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da0eaaaf14e8a00800000000000000
+      internalID: 760617931936673152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_72
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 52
+        width: 78
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7f8965d246311f0800000000000000
+      internalID: -1075405740122245177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_73
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 52
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a002a600ce3fe200800000000000000
+      internalID: 211456701975625889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_74
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 50
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9435596c0fd943be0800000000000000
+      internalID: -1498399118558145719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 36
+        width: 103
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebed7d6205afce60800000000000000
+      internalID: 7984782094196665313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 38
+        width: 121
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fc8b9d758f8d150800000000000000
+      internalID: 5897736768240275289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 38
+        width: 84
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92cae4f4d8795340800000000000000
+      internalID: 4853042929505845914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 45
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e424f2012172400800000000000000
+      internalID: 299227760965078566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 52
+        width: 92
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffdd4ddab12a4f60800000000000000
+      internalID: 8019259172947091452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Swordman_attack_0: -7990103794714513429
+      Swordman_attack_1: -1464389049011950471
+      Swordman_attack_10: 3751414178373147101
+      Swordman_attack_11: 125576601112850552
+      Swordman_attack_12: 5948902805426434771
+      Swordman_attack_13: 7345024370916084333
+      Swordman_attack_14: 2173059547485215979
+      Swordman_attack_15: -7116251065347863971
+      Swordman_attack_16: -7074788505473482682
+      Swordman_attack_17: 8547783054439548254
+      Swordman_attack_18: -1477611590362734221
+      Swordman_attack_19: 5780884692265519127
+      Swordman_attack_2: -4023795184905205945
+      Swordman_attack_20: 1777374638515382275
+      Swordman_attack_21: 2457198774237372183
+      Swordman_attack_22: 1942161374794365421
+      Swordman_attack_23: -4470590968671112240
+      Swordman_attack_24: 756605546338346557
+      Swordman_attack_25: 8837883525081879962
+      Swordman_attack_26: 1444249499915537368
+      Swordman_attack_27: -797470338992305382
+      Swordman_attack_28: -7514367100680017524
+      Swordman_attack_29: 104989749036171604
+      Swordman_attack_3: 2466045296879269366
+      Swordman_attack_30: 8808293661487145258
+      Swordman_attack_31: -5266279870500919420
+      Swordman_attack_32: 503131718113356956
+      Swordman_attack_33: -8364648091976000471
+      Swordman_attack_34: 8625518825450204545
+      Swordman_attack_35: 7727582752863485626
+      Swordman_attack_36: -3785027394404286608
+      Swordman_attack_37: -8470596101247964812
+      Swordman_attack_38: 7414276145311079958
+      Swordman_attack_39: 300536560853929673
+      Swordman_attack_4: -6017315452222047722
+      Swordman_attack_40: -314003117587030327
+      Swordman_attack_41: 4251578449439890444
+      Swordman_attack_42: 2115978636202470021
+      Swordman_attack_43: -8537531567383741584
+      Swordman_attack_44: -7093663022506524357
+      Swordman_attack_45: 3957916307530342965
+      Swordman_attack_46: 7376595758136129315
+      Swordman_attack_47: 749868102134104809
+      Swordman_attack_48: -4414712456665017056
+      Swordman_attack_49: 1989665363479674793
+      Swordman_attack_5: 2949675471734555170
+      Swordman_attack_50: 3818407087886543913
+      Swordman_attack_51: -344865423407845569
+      Swordman_attack_52: -2447474359556828219
+      Swordman_attack_53: -6823291821017198708
+      Swordman_attack_54: -2344373900626379427
+      Swordman_attack_55: 7957756435565049700
+      Swordman_attack_56: -5134244775807876735
+      Swordman_attack_57: -2832599216627102585
+      Swordman_attack_58: 6179256680861098347
+      Swordman_attack_59: -2557583840295278266
+      Swordman_attack_6: 1424845565050439045
+      Swordman_attack_60: 8123154051021455309
+      Swordman_attack_61: 5432557993055076426
+      Swordman_attack_62: -1452814768487141611
+      Swordman_attack_63: -1043441481593372519
+      Swordman_attack_64: 9032701118923676585
+      Swordman_attack_65: -7016634848931949269
+      Swordman_attack_66: -5571766621690466968
+      Swordman_attack_67: 2226889489441164091
+      Swordman_attack_68: -6875708307909934784
+      Swordman_attack_69: -3079023907929297743
+      Swordman_attack_7: 1401983632026456223
+      Swordman_attack_70: 5787487843088559223
+      Swordman_attack_71: 760617931936673152
+      Swordman_attack_72: -1075405740122245177
+      Swordman_attack_73: 211456701975625889
+      Swordman_attack_74: -1498399118558145719
+      Swordman_attack_75: 7984782094196665313
+      Swordman_attack_76: 5897736768240275289
+      Swordman_attack_77: 4853042929505845914
+      Swordman_attack_78: 299227760965078566
+      Swordman_attack_79: 8019259172947091452
+      Swordman_attack_8: 5565463522407227249
+      Swordman_attack_9: -359643918426888915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

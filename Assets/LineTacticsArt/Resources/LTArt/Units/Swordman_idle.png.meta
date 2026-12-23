@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 818430b964853824ba0d3cce06d4d0e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2706856975953588259
+    second: Swordman_idle_0
+  - first:
+      213: -480922468468184430
+    second: Swordman_idle_1
+  - first:
+      213: 145839004645530721
+    second: Swordman_idle_2
+  - first:
+      213: 9165330573772886891
+    second: Swordman_idle_3
+  - first:
+      213: 6818371604066560542
+    second: Swordman_idle_4
+  - first:
+      213: -1584598622204878351
+    second: Swordman_idle_5
+  - first:
+      213: 7892041770501967260
+    second: Swordman_idle_6
+  - first:
+      213: 4625855486700008062
+    second: Swordman_idle_7
+  - first:
+      213: -4011102570708594825
+    second: Swordman_idle_8
+  - first:
+      213: -1171186851137283881
+    second: Swordman_idle_9
+  - first:
+      213: -6718375305088049971
+    second: Swordman_idle_10
+  - first:
+      213: 1499635803005519693
+    second: Swordman_idle_11
+  - first:
+      213: 2601487548684005291
+    second: Swordman_idle_12
+  - first:
+      213: -6449130106101310848
+    second: Swordman_idle_13
+  - first:
+      213: 8547976864156449216
+    second: Swordman_idle_14
+  - first:
+      213: -6822890643133693537
+    second: Swordman_idle_15
+  - first:
+      213: 3543137638192339920
+    second: Swordman_idle_16
+  - first:
+      213: -1721217693141640780
+    second: Swordman_idle_17
+  - first:
+      213: 8392275991548961081
+    second: Swordman_idle_18
+  - first:
+      213: -4761757546524434407
+    second: Swordman_idle_19
+  - first:
+      213: 5922827231501361140
+    second: Swordman_idle_20
+  - first:
+      213: -5037924273881071943
+    second: Swordman_idle_21
+  - first:
+      213: 7036741589387236964
+    second: Swordman_idle_22
+  - first:
+      213: -1031381121944741234
+    second: Swordman_idle_23
+  - first:
+      213: -2414628793598351901
+    second: Swordman_idle_24
+  - first:
+      213: -1222384093291395865
+    second: Swordman_idle_25
+  - first:
+      213: -1815214453792294489
+    second: Swordman_idle_26
+  - first:
+      213: -2250412689481875221
+    second: Swordman_idle_27
+  - first:
+      213: 371572211713659135
+    second: Swordman_idle_28
+  - first:
+      213: -921947322965453684
+    second: Swordman_idle_29
+  - first:
+      213: 3119497608670413931
+    second: Swordman_idle_30
+  - first:
+      213: -893226707824853605
+    second: Swordman_idle_31
+  - first:
+      213: 4259768623984857230
+    second: Swordman_idle_32
+  - first:
+      213: -5204475198492706698
+    second: Swordman_idle_33
+  - first:
+      213: 1884864570323064096
+    second: Swordman_idle_34
+  - first:
+      213: -8590818761227958569
+    second: Swordman_idle_35
+  - first:
+      213: 7176577842028312541
+    second: Swordman_idle_36
+  - first:
+      213: 8865014852504921506
+    second: Swordman_idle_37
+  - first:
+      213: -5355900451185343324
+    second: Swordman_idle_38
+  - first:
+      213: -687525012807269896
+    second: Swordman_idle_39
+  - first:
+      213: 4916336384814816051
+    second: Swordman_idle_40
+  - first:
+      213: -169726609638325722
+    second: Swordman_idle_41
+  - first:
+      213: 8720774978248957142
+    second: Swordman_idle_42
+  - first:
+      213: -6759597568830514784
+    second: Swordman_idle_43
+  - first:
+      213: 2890605426703283861
+    second: Swordman_idle_44
+  - first:
+      213: 8707457345300654696
+    second: Swordman_idle_45
+  - first:
+      213: -3127007863603796779
+    second: Swordman_idle_46
+  - first:
+      213: 407412677738823858
+    second: Swordman_idle_47
+  - first:
+      213: -8159755919308903840
+    second: Swordman_idle_48
+  - first:
+      213: 7870824514462651796
+    second: Swordman_idle_49
+  - first:
+      213: -5171338928299322508
+    second: Swordman_idle_50
+  - first:
+      213: 1046810628268898539
+    second: Swordman_idle_51
+  - first:
+      213: 62949650304508063
+    second: Swordman_idle_52
+  - first:
+      213: 3574841265181847936
+    second: Swordman_idle_53
+  - first:
+      213: -1915690140219419635
+    second: Swordman_idle_54
+  - first:
+      213: 3380262954071456161
+    second: Swordman_idle_55
+  - first:
+      213: -2834202678129454973
+    second: Swordman_idle_56
+  - first:
+      213: -2660652053755682730
+    second: Swordman_idle_57
+  - first:
+      213: 6030207049541852950
+    second: Swordman_idle_58
+  - first:
+      213: 4573544888313733899
+    second: Swordman_idle_59
+  - first:
+      213: -7880549638583932380
+    second: Swordman_idle_60
+  - first:
+      213: 7267131042946906442
+    second: Swordman_idle_61
+  - first:
+      213: 1672213686660137414
+    second: Swordman_idle_62
+  - first:
+      213: 635528082223281162
+    second: Swordman_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Swordman_idle_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1452
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320708df310b09520800000000000000
+      internalID: 2706856975953588259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1452
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a237e109b6359f0800000000000000
+      internalID: -480922468468184430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_2
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1452
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c1b425dcf160200800000000000000
+      internalID: 145839004645530721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_3
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1452
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6392cac89bc13f70800000000000000
+      internalID: 9165330573772886891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_4
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1452
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a6ffe39d8bf9e50800000000000000
+      internalID: 6818371604066560542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1452
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1a7ebd2ff520ae0800000000000000
+      internalID: -1584598622204878351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1452
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d805b2d2a268d60800000000000000
+      internalID: 7892041770501967260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1452
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72bb0b6e07523040800000000000000
+      internalID: 4625855486700008062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_8
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1252
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f0243b673b558c0800000000000000
+      internalID: -4011102570708594825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_9
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1252
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d89a5c93cb1fbfe0800000000000000
+      internalID: -1171186851137283881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_10
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1252
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc5878614983c2a0800000000000000
+      internalID: -6718375305088049971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_11
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1252
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d470a9241d6cfc410800000000000000
+      internalID: 1499635803005519693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_12
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1252
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf69ea64275a1420800000000000000
+      internalID: 2601487548684005291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1252
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08add8366561086a0800000000000000
+      internalID: -6449130106101310848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1252
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c97d483ba380a670800000000000000
+      internalID: 8547976864156449216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1252
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f910eaafb193051a0800000000000000
+      internalID: -6822890643133693537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_16
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1051
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db55cad8e0cb2130800000000000000
+      internalID: 3543137638192339920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1051
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9dc23a0a10d18e0800000000000000
+      internalID: -1721217693141640780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1051
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931a055dc8a577470800000000000000
+      internalID: 8392275991548961081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_19
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1051
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91020e48db6daedb0800000000000000
+      internalID: -4761757546524434407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_20
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1051
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff16af8cfb123250800000000000000
+      internalID: 5922827231501361140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1051
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be3002a092b51ab0800000000000000
+      internalID: -5037924273881071943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1051
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466d4ab713787a160800000000000000
+      internalID: 7036741589387236964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1051
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a9076855ccfa1f0800000000000000
+      internalID: -1031381121944741234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 852
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5e32dc7e38d7ed0800000000000000
+      internalID: -2414628793598351901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 852
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e44744c428390fe0800000000000000
+      internalID: -1222384093291395865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_26
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 852
+        width: 70
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a93e8a52101fc6e0800000000000000
+      internalID: -1815214453792294489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_27
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 852
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0c665059de4c0e0800000000000000
+      internalID: -2250412689481875221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_28
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 852
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0599735f6182500800000000000000
+      internalID: 371572211713659135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 852
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8495016bc59433f0800000000000000
+      internalID: -921947322965453684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 852
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b640b7a1c8eaa4b20800000000000000
+      internalID: 3119497608670413931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 852
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d3530ba0f9a93f0800000000000000
+      internalID: -893226707824853605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 652
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80d8f98efcbd1b30800000000000000
+      internalID: 4259768623984857230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 652
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678f287a16df5c7b0800000000000000
+      internalID: -5204475198492706698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_34
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 652
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02553db1752682a10800000000000000
+      internalID: 1884864570323064096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_35
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 652
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d60f3f4ad747c880800000000000000
+      internalID: -8590818761227958569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_36
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 652
+        width: 63
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd779013683589360800000000000000
+      internalID: 7176577842028312541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 652
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a52e1c1a0cd60b70800000000000000
+      internalID: 8865014852504921506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 652
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a44eba9ae40ca5b0800000000000000
+      internalID: -5355900451185343324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 652
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f14d6db4ab6576f0800000000000000
+      internalID: -687525012807269896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 452
+        width: 47
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b1735e4e55a3440800000000000000
+      internalID: 4916336384814816051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_41
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 452
+        width: 47
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622839b3c8205adf0800000000000000
+      internalID: -169726609638325722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_42
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 452
+        width: 47
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcd4a853aa660970800000000000000
+      internalID: 8720774978248957142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_43
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 452
+        width: 47
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9534533d51132a0800000000000000
+      internalID: -6759597568830514784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_44
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 452
+        width: 47
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596377c025e7d1820800000000000000
+      internalID: 2890605426703283861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 452
+        width: 47
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ae28b425a17d870800000000000000
+      internalID: 8707457345300654696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 452
+        width: 47
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4ea086ae2aa94d0800000000000000
+      internalID: -3127007863603796779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 452
+        width: 47
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b00d9dfbab67a500800000000000000
+      internalID: 407412677738823858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_48
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 251
+        width: 49
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06aa3bf3939b2ce80800000000000000
+      internalID: -8159755919308903840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_49
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 251
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4959bf9c139ca3d60800000000000000
+      internalID: 7870824514462651796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_50
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 251
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473d195c4a6bb38b0800000000000000
+      internalID: -5171338928299322508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_51
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 251
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8321d58b4078e00800000000000000
+      internalID: 1046810628268898539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_52
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 251
+        width: 49
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90a2299f54afd000800000000000000
+      internalID: 62949650304508063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 251
+        width: 49
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081729bb0336c9130800000000000000
+      internalID: 3574841265181847936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 251
+        width: 49
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04d08c97f91a65e0800000000000000
+      internalID: -1915690140219419635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 251
+        width: 49
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a977d05f3b19ee20800000000000000
+      internalID: 3380262954071456161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 52
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38012a43ea3eaa8d0800000000000000
+      internalID: -2834202678129454973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_57
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 52
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650aaf8cd07731bd0800000000000000
+      internalID: -2660652053755682730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_58
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 52
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f9ff5bc599fa350800000000000000
+      internalID: 6030207049541852950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_59
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 52
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b036e3028de787f30800000000000000
+      internalID: 4573544888313733899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_60
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 52
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a2f5d4bd9a2a290800000000000000
+      internalID: -7880549638583932380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 52
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49701f3e290ad460800000000000000
+      internalID: 7267131042946906442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 52
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c18cedfc75e43710800000000000000
+      internalID: 1672213686660137414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 52
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0434b17c69d1d800800000000000000
+      internalID: 635528082223281162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Swordman_idle_0: 2706856975953588259
+      Swordman_idle_1: -480922468468184430
+      Swordman_idle_10: -6718375305088049971
+      Swordman_idle_11: 1499635803005519693
+      Swordman_idle_12: 2601487548684005291
+      Swordman_idle_13: -6449130106101310848
+      Swordman_idle_14: 8547976864156449216
+      Swordman_idle_15: -6822890643133693537
+      Swordman_idle_16: 3543137638192339920
+      Swordman_idle_17: -1721217693141640780
+      Swordman_idle_18: 8392275991548961081
+      Swordman_idle_19: -4761757546524434407
+      Swordman_idle_2: 145839004645530721
+      Swordman_idle_20: 5922827231501361140
+      Swordman_idle_21: -5037924273881071943
+      Swordman_idle_22: 7036741589387236964
+      Swordman_idle_23: -1031381121944741234
+      Swordman_idle_24: -2414628793598351901
+      Swordman_idle_25: -1222384093291395865
+      Swordman_idle_26: -1815214453792294489
+      Swordman_idle_27: -2250412689481875221
+      Swordman_idle_28: 371572211713659135
+      Swordman_idle_29: -921947322965453684
+      Swordman_idle_3: 9165330573772886891
+      Swordman_idle_30: 3119497608670413931
+      Swordman_idle_31: -893226707824853605
+      Swordman_idle_32: 4259768623984857230
+      Swordman_idle_33: -5204475198492706698
+      Swordman_idle_34: 1884864570323064096
+      Swordman_idle_35: -8590818761227958569
+      Swordman_idle_36: 7176577842028312541
+      Swordman_idle_37: 8865014852504921506
+      Swordman_idle_38: -5355900451185343324
+      Swordman_idle_39: -687525012807269896
+      Swordman_idle_4: 6818371604066560542
+      Swordman_idle_40: 4916336384814816051
+      Swordman_idle_41: -169726609638325722
+      Swordman_idle_42: 8720774978248957142
+      Swordman_idle_43: -6759597568830514784
+      Swordman_idle_44: 2890605426703283861
+      Swordman_idle_45: 8707457345300654696
+      Swordman_idle_46: -3127007863603796779
+      Swordman_idle_47: 407412677738823858
+      Swordman_idle_48: -8159755919308903840
+      Swordman_idle_49: 7870824514462651796
+      Swordman_idle_5: -1584598622204878351
+      Swordman_idle_50: -5171338928299322508
+      Swordman_idle_51: 1046810628268898539
+      Swordman_idle_52: 62949650304508063
+      Swordman_idle_53: 3574841265181847936
+      Swordman_idle_54: -1915690140219419635
+      Swordman_idle_55: 3380262954071456161
+      Swordman_idle_56: -2834202678129454973
+      Swordman_idle_57: -2660652053755682730
+      Swordman_idle_58: 6030207049541852950
+      Swordman_idle_59: 4573544888313733899
+      Swordman_idle_6: 7892041770501967260
+      Swordman_idle_60: -7880549638583932380
+      Swordman_idle_61: 7267131042946906442
+      Swordman_idle_62: 1672213686660137414
+      Swordman_idle_63: 635528082223281162
+      Swordman_idle_7: 4625855486700008062
+      Swordman_idle_8: -4011102570708594825
+      Swordman_idle_9: -1171186851137283881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

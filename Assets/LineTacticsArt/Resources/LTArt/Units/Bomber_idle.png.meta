@@ -1,0 +1,1820 @@
+fileFormatVersion: 2
+guid: c8468756f580fc14bb32b664b889efc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8546314493449342598
+    second: Bomber_idle_0
+  - first:
+      213: -6139632820303098781
+    second: Bomber_idle_1
+  - first:
+      213: 9109388582376644917
+    second: Bomber_idle_2
+  - first:
+      213: -2746939705429407801
+    second: Bomber_idle_3
+  - first:
+      213: -9184856816567464301
+    second: Bomber_idle_4
+  - first:
+      213: 1817870044028125194
+    second: Bomber_idle_5
+  - first:
+      213: -2912148201503449405
+    second: Bomber_idle_6
+  - first:
+      213: 1876772180478607544
+    second: Bomber_idle_7
+  - first:
+      213: -4628731760493556465
+    second: Bomber_idle_8
+  - first:
+      213: -172578681837955021
+    second: Bomber_idle_9
+  - first:
+      213: -4208882062780189772
+    second: Bomber_idle_10
+  - first:
+      213: 7098317394400735458
+    second: Bomber_idle_11
+  - first:
+      213: -1772832926082852786
+    second: Bomber_idle_12
+  - first:
+      213: -1018162410393036922
+    second: Bomber_idle_13
+  - first:
+      213: -7194969662246546594
+    second: Bomber_idle_14
+  - first:
+      213: 3607390851517544266
+    second: Bomber_idle_15
+  - first:
+      213: -3556522644689267845
+    second: Bomber_idle_16
+  - first:
+      213: 3626211994578709119
+    second: Bomber_idle_17
+  - first:
+      213: -3675194258023969920
+    second: Bomber_idle_18
+  - first:
+      213: 8629191056492966119
+    second: Bomber_idle_19
+  - first:
+      213: -2100886955830486695
+    second: Bomber_idle_20
+  - first:
+      213: -2495505168928845454
+    second: Bomber_idle_21
+  - first:
+      213: -8816128523007900682
+    second: Bomber_idle_22
+  - first:
+      213: -8166975512515805584
+    second: Bomber_idle_23
+  - first:
+      213: -7745147517521815207
+    second: Bomber_idle_24
+  - first:
+      213: -5602321300597786886
+    second: Bomber_idle_25
+  - first:
+      213: 6005802805694262033
+    second: Bomber_idle_26
+  - first:
+      213: -3181667729214313032
+    second: Bomber_idle_27
+  - first:
+      213: -9206814206846704319
+    second: Bomber_idle_28
+  - first:
+      213: -7988402097714896593
+    second: Bomber_idle_29
+  - first:
+      213: 6182505453760643698
+    second: Bomber_idle_30
+  - first:
+      213: 374837820036931711
+    second: Bomber_idle_31
+  - first:
+      213: 7281902179599887398
+    second: Bomber_idle_32
+  - first:
+      213: 7757638038862682857
+    second: Bomber_idle_33
+  - first:
+      213: 5844200853349609019
+    second: Bomber_idle_34
+  - first:
+      213: -3130908251321148136
+    second: Bomber_idle_35
+  - first:
+      213: 5770959377230902039
+    second: Bomber_idle_36
+  - first:
+      213: -6904685941836592422
+    second: Bomber_idle_37
+  - first:
+      213: -816199182067489021
+    second: Bomber_idle_38
+  - first:
+      213: -7952549579413020280
+    second: Bomber_idle_39
+  - first:
+      213: 4064081457470240917
+    second: Bomber_idle_40
+  - first:
+      213: 7897823223906251107
+    second: Bomber_idle_41
+  - first:
+      213: 6587781792753933716
+    second: Bomber_idle_42
+  - first:
+      213: 3339889170980743767
+    second: Bomber_idle_43
+  - first:
+      213: 3553728040127283226
+    second: Bomber_idle_44
+  - first:
+      213: 6251015574550929553
+    second: Bomber_idle_45
+  - first:
+      213: -3655064034540069084
+    second: Bomber_idle_46
+  - first:
+      213: -6832112250374313452
+    second: Bomber_idle_47
+  - first:
+      213: -4909273571283785013
+    second: Bomber_idle_48
+  - first:
+      213: 6690871835342206887
+    second: Bomber_idle_49
+  - first:
+      213: 6535442189951823407
+    second: Bomber_idle_50
+  - first:
+      213: -5986977904208067387
+    second: Bomber_idle_51
+  - first:
+      213: 3186177555399533217
+    second: Bomber_idle_52
+  - first:
+      213: 5956703437289328229
+    second: Bomber_idle_53
+  - first:
+      213: 2475894405300333178
+    second: Bomber_idle_54
+  - first:
+      213: -2286926023178817089
+    second: Bomber_idle_55
+  - first:
+      213: -2862206755618376010
+    second: Bomber_idle_56
+  - first:
+      213: 4833632053533645625
+    second: Bomber_idle_57
+  - first:
+      213: -4413479363876800457
+    second: Bomber_idle_58
+  - first:
+      213: 1126973492437372248
+    second: Bomber_idle_59
+  - first:
+      213: -262980566710220577
+    second: Bomber_idle_60
+  - first:
+      213: -4483462026645993760
+    second: Bomber_idle_61
+  - first:
+      213: 1321658042520535760
+    second: Bomber_idle_62
+  - first:
+      213: -4513099769328961479
+    second: Bomber_idle_63
+  - first:
+      213: -3554532814088576491
+    second: Bomber_idle_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomber_idle_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1750
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e02d060cb9a9670800000000000000
+      internalID: 8546314493449342598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1750
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c0186aa74abcaa0800000000000000
+      internalID: -6139632820303098781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1750
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5312f8de6ac0b6e70800000000000000
+      internalID: 9109388582376644917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1750
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c67e44e8e0e9d0800000000000000
+      internalID: -2746939705429407801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1750
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ecba78365d88080800000000000000
+      internalID: -9184856816567464301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1750
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00ce1e6c2f5a3910800000000000000
+      internalID: 1817870044028125194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1750
+        width: 75
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce1814d3a8f597d0800000000000000
+      internalID: -2912148201503449405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 1799
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b043c5ca52ab0a10800000000000000
+      internalID: 1876772180478607544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_8
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1750
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d8637ecf073cfb0800000000000000
+      internalID: -4628731760493556465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1509
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3385e3d6a90ea9df0800000000000000
+      internalID: -172578681837955021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1509
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b33972401c0795c0800000000000000
+      internalID: -4208882062780189772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_11
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1509
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e07b3ccf0a428260800000000000000
+      internalID: 7098317394400735458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_12
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1509
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4817bab8d1a567e0800000000000000
+      internalID: -1772832926082852786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1509
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6871ed4aea2ced1f0800000000000000
+      internalID: -1018162410393036922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 1509
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5315187635562c90800000000000000
+      internalID: -7194969662246546594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1509
+        width: 71
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4772beddd6001230800000000000000
+      internalID: 3607390851517544266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_16
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1509
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73d9a77f71b4aec0800000000000000
+      internalID: -3556522644689267845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_17
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1269
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aef19b894e25230800000000000000
+      internalID: 3626211994578709119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_18
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1269
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b0de95b461ffcc0800000000000000
+      internalID: -3675194258023969920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_19
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1269
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0bd35eb8b01c770800000000000000
+      internalID: 8629191056492966119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_20
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1269
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959d874d17628d2e0800000000000000
+      internalID: -2100886955830486695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1269
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27158d6454f2e5dd0800000000000000
+      internalID: -2495505168928845454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1269
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3cce371d1d6a580800000000000000
+      internalID: -8816128523007900682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 1269
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e7e27ba0319ae80800000000000000
+      internalID: -8166975512515805584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_24
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1269
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9591d1d4e55b38490800000000000000
+      internalID: -7745147517521815207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_25
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1029
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6b340a57e8042b0800000000000000
+      internalID: -5602321300597786886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_26
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1029
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b6378e4d5e85350800000000000000
+      internalID: 6005802805694262033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_27
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1029
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd6bd6be0278d3d0800000000000000
+      internalID: -3181667729214313032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_28
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1029
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145e1e73243da3080800000000000000
+      internalID: -9206814206846704319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1029
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21e7b2dd9e732190800000000000000
+      internalID: -7988402097714896593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1029
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272815134fbacc550800000000000000
+      internalID: 6182505453760643698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1029
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70eea7e201b33500800000000000000
+      internalID: 374837820036931711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_32
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1029
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ca13083738e0560800000000000000
+      internalID: 7281902179599887398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_33
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 790
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ead772d1baa8ab60800000000000000
+      internalID: 7757638038862682857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 790
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e20f356b5ca1150800000000000000
+      internalID: 5844200853349609019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_35
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 790
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dd9af9887cc84d0800000000000000
+      internalID: -3130908251321148136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 790
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713be0d4af0961050800000000000000
+      internalID: 5770959377230902039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 790
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada423fe7b0ad20a0800000000000000
+      internalID: -6904685941836592422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 790
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30727e61b274ca4f0800000000000000
+      internalID: -816199182067489021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 790
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881a76cba4ed2a190800000000000000
+      internalID: -7952549579413020280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_40
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 790
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598f3ca9d84866830800000000000000
+      internalID: 4064081457470240917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_41
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 549
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36133cfa064ba9d60800000000000000
+      internalID: 7897823223906251107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_42
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 549
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d52ee03a08c6b50800000000000000
+      internalID: 6587781792753933716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_43
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 549
+        width: 62
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a2b79618ba95e20800000000000000
+      internalID: 3339889170980743767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_44
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 549
+        width: 62
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10c124f2d0615130800000000000000
+      internalID: 3553728040127283226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 549
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190ea86bb8110c650800000000000000
+      internalID: 6251015574550929553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 549
+        width: 67
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fdeed30aa964dc0800000000000000
+      internalID: -3655064034540069084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 549
+        width: 70
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a28da3b167f21a0800000000000000
+      internalID: -6832112250374313452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_48
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 549
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaaa6682b1cedbb0800000000000000
+      internalID: -4909273571283785013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_49
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 309
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7fc370c70cadc50800000000000000
+      internalID: 6690871835342206887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_50
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 309
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eed26ab0e82ba50800000000000000
+      internalID: 6535442189951823407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_51
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 309
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c095015bf9eca0800000000000000
+      internalID: -5986977904208067387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_52
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 309
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a269e40b93973c20800000000000000
+      internalID: 3186177555399533217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 309
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e8afb57367aa250800000000000000
+      internalID: 5956703437289328229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 309
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7aad4108d42c5220800000000000000
+      internalID: 2475894405300333178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 309
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb174d806e43340e0800000000000000
+      internalID: -2286926023178817089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_56
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 309
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6b4a1de166748d0800000000000000
+      internalID: -2862206755618376010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_57
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 69
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b90d53eb2841340800000000000000
+      internalID: 4833632053533645625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_58
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 69
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7383b94f6eb20c2c0800000000000000
+      internalID: -4413479363876800457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_59
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 69
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dc200ab60d3af00800000000000000
+      internalID: 1126973492437372248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_60
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 69
+        width: 72
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd808626194b95cf0800000000000000
+      internalID: -262980566710220577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 69
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e600d98a0b87c1c0800000000000000
+      internalID: -4483462026645993760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 69
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d289fabcf8775210800000000000000
+      internalID: 1321658042520535760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 69
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938ff35dbaf3e51c0800000000000000
+      internalID: -4513099769328961479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_idle_64
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 69
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512e7c10d33cbaec0800000000000000
+      internalID: -3554532814088576491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomber_idle_0: 8546314493449342598
+      Bomber_idle_1: -6139632820303098781
+      Bomber_idle_10: -4208882062780189772
+      Bomber_idle_11: 7098317394400735458
+      Bomber_idle_12: -1772832926082852786
+      Bomber_idle_13: -1018162410393036922
+      Bomber_idle_14: -7194969662246546594
+      Bomber_idle_15: 3607390851517544266
+      Bomber_idle_16: -3556522644689267845
+      Bomber_idle_17: 3626211994578709119
+      Bomber_idle_18: -3675194258023969920
+      Bomber_idle_19: 8629191056492966119
+      Bomber_idle_2: 9109388582376644917
+      Bomber_idle_20: -2100886955830486695
+      Bomber_idle_21: -2495505168928845454
+      Bomber_idle_22: -8816128523007900682
+      Bomber_idle_23: -8166975512515805584
+      Bomber_idle_24: -7745147517521815207
+      Bomber_idle_25: -5602321300597786886
+      Bomber_idle_26: 6005802805694262033
+      Bomber_idle_27: -3181667729214313032
+      Bomber_idle_28: -9206814206846704319
+      Bomber_idle_29: -7988402097714896593
+      Bomber_idle_3: -2746939705429407801
+      Bomber_idle_30: 6182505453760643698
+      Bomber_idle_31: 374837820036931711
+      Bomber_idle_32: 7281902179599887398
+      Bomber_idle_33: 7757638038862682857
+      Bomber_idle_34: 5844200853349609019
+      Bomber_idle_35: -3130908251321148136
+      Bomber_idle_36: 5770959377230902039
+      Bomber_idle_37: -6904685941836592422
+      Bomber_idle_38: -816199182067489021
+      Bomber_idle_39: -7952549579413020280
+      Bomber_idle_4: -9184856816567464301
+      Bomber_idle_40: 4064081457470240917
+      Bomber_idle_41: 7897823223906251107
+      Bomber_idle_42: 6587781792753933716
+      Bomber_idle_43: 3339889170980743767
+      Bomber_idle_44: 3553728040127283226
+      Bomber_idle_45: 6251015574550929553
+      Bomber_idle_46: -3655064034540069084
+      Bomber_idle_47: -6832112250374313452
+      Bomber_idle_48: -4909273571283785013
+      Bomber_idle_49: 6690871835342206887
+      Bomber_idle_5: 1817870044028125194
+      Bomber_idle_50: 6535442189951823407
+      Bomber_idle_51: -5986977904208067387
+      Bomber_idle_52: 3186177555399533217
+      Bomber_idle_53: 5956703437289328229
+      Bomber_idle_54: 2475894405300333178
+      Bomber_idle_55: -2286926023178817089
+      Bomber_idle_56: -2862206755618376010
+      Bomber_idle_57: 4833632053533645625
+      Bomber_idle_58: -4413479363876800457
+      Bomber_idle_59: 1126973492437372248
+      Bomber_idle_6: -2912148201503449405
+      Bomber_idle_60: -262980566710220577
+      Bomber_idle_61: -4483462026645993760
+      Bomber_idle_62: 1321658042520535760
+      Bomber_idle_63: -4513099769328961479
+      Bomber_idle_64: -3554532814088576491
+      Bomber_idle_7: 1876772180478607544
+      Bomber_idle_8: -4628731760493556465
+      Bomber_idle_9: -172578681837955021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 5e24fb06aa9031546b4610d026372bfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4342094016040240623
+    second: FlagBearer_idle_0
+  - first:
+      213: -5904398708203644640
+    second: FlagBearer_idle_1
+  - first:
+      213: -1877658864380088107
+    second: FlagBearer_idle_2
+  - first:
+      213: 7736547079842847243
+    second: FlagBearer_idle_3
+  - first:
+      213: 4162588402338441493
+    second: FlagBearer_idle_4
+  - first:
+      213: 1023440388103746929
+    second: FlagBearer_idle_5
+  - first:
+      213: -5125021051115921062
+    second: FlagBearer_idle_6
+  - first:
+      213: 4241094137103930746
+    second: FlagBearer_idle_7
+  - first:
+      213: -5278414781923764776
+    second: FlagBearer_idle_8
+  - first:
+      213: -6105212491045378918
+    second: FlagBearer_idle_9
+  - first:
+      213: 5027949530912371690
+    second: FlagBearer_idle_10
+  - first:
+      213: -5890822800075096485
+    second: FlagBearer_idle_11
+  - first:
+      213: 4478071946834162146
+    second: FlagBearer_idle_12
+  - first:
+      213: -6070421903988877093
+    second: FlagBearer_idle_13
+  - first:
+      213: 8867203169996882331
+    second: FlagBearer_idle_14
+  - first:
+      213: 4992601624754349179
+    second: FlagBearer_idle_15
+  - first:
+      213: -1886606275926929790
+    second: FlagBearer_idle_16
+  - first:
+      213: 5231965256414344178
+    second: FlagBearer_idle_17
+  - first:
+      213: -6922106494677961749
+    second: FlagBearer_idle_18
+  - first:
+      213: -8929463482708002024
+    second: FlagBearer_idle_19
+  - first:
+      213: -1558965044651087728
+    second: FlagBearer_idle_20
+  - first:
+      213: 674004382821850611
+    second: FlagBearer_idle_21
+  - first:
+      213: 236113961795264265
+    second: FlagBearer_idle_22
+  - first:
+      213: -4457896716524668032
+    second: FlagBearer_idle_23
+  - first:
+      213: -3777170707767969036
+    second: FlagBearer_idle_24
+  - first:
+      213: -1351591099455950406
+    second: FlagBearer_idle_25
+  - first:
+      213: 5799500261985918827
+    second: FlagBearer_idle_26
+  - first:
+      213: 626157289436908905
+    second: FlagBearer_idle_27
+  - first:
+      213: 7504343951765043981
+    second: FlagBearer_idle_28
+  - first:
+      213: 5894260758355381012
+    second: FlagBearer_idle_29
+  - first:
+      213: 3315339633129820946
+    second: FlagBearer_idle_30
+  - first:
+      213: -8591266330076969214
+    second: FlagBearer_idle_31
+  - first:
+      213: 1442003211685209324
+    second: FlagBearer_idle_32
+  - first:
+      213: -6604783789116663506
+    second: FlagBearer_idle_33
+  - first:
+      213: 3448436033094557148
+    second: FlagBearer_idle_34
+  - first:
+      213: -5048997378211937133
+    second: FlagBearer_idle_35
+  - first:
+      213: 3111445871132953622
+    second: FlagBearer_idle_36
+  - first:
+      213: -2360296309983591314
+    second: FlagBearer_idle_37
+  - first:
+      213: -8781670008396959003
+    second: FlagBearer_idle_38
+  - first:
+      213: -8088694738924252276
+    second: FlagBearer_idle_39
+  - first:
+      213: -9099479416755310424
+    second: FlagBearer_idle_40
+  - first:
+      213: 1268286650972297436
+    second: FlagBearer_idle_41
+  - first:
+      213: -1999070987161826582
+    second: FlagBearer_idle_42
+  - first:
+      213: 5657023548516318272
+    second: FlagBearer_idle_43
+  - first:
+      213: 8837825878383192127
+    second: FlagBearer_idle_44
+  - first:
+      213: 6803857293249103501
+    second: FlagBearer_idle_45
+  - first:
+      213: -5521276062327747818
+    second: FlagBearer_idle_46
+  - first:
+      213: -7251580819184217075
+    second: FlagBearer_idle_47
+  - first:
+      213: -8563774747713449997
+    second: FlagBearer_idle_48
+  - first:
+      213: -5059480290248454101
+    second: FlagBearer_idle_49
+  - first:
+      213: -7369923007186681863
+    second: FlagBearer_idle_50
+  - first:
+      213: -8299145606509072239
+    second: FlagBearer_idle_51
+  - first:
+      213: 7923749756354996495
+    second: FlagBearer_idle_52
+  - first:
+      213: -4046591125534221960
+    second: FlagBearer_idle_53
+  - first:
+      213: -6535575050734210894
+    second: FlagBearer_idle_54
+  - first:
+      213: 8496285970168100911
+    second: FlagBearer_idle_55
+  - first:
+      213: 3755830499932037099
+    second: FlagBearer_idle_56
+  - first:
+      213: -6713147296982354971
+    second: FlagBearer_idle_57
+  - first:
+      213: 6089329109494270858
+    second: FlagBearer_idle_58
+  - first:
+      213: -5890284958130606210
+    second: FlagBearer_idle_59
+  - first:
+      213: 8766765576885567762
+    second: FlagBearer_idle_60
+  - first:
+      213: 2074213538530060435
+    second: FlagBearer_idle_61
+  - first:
+      213: -702796970570066657
+    second: FlagBearer_idle_62
+  - first:
+      213: -5127816827245067989
+    second: FlagBearer_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagBearer_idle_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1729
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe58d6f8087324c30800000000000000
+      internalID: 4342094016040240623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1726
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0291f3168ac5f0ea0800000000000000
+      internalID: -5904398708203644640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1723
+        width: 102
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0f24b063731f5e0800000000000000
+      internalID: -1877658864380088107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1732
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a5e12449cbd5b60800000000000000
+      internalID: 7736547079842847243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1729
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5192b8bf81c74c930800000000000000
+      internalID: 4162588402338441493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1726
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17536bd4c9df33e00800000000000000
+      internalID: 1023440388103746929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1723
+        width: 102
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5126dde18440e8b0800000000000000
+      internalID: -5125021051115921062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1732
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75521db5a46bda30800000000000000
+      internalID: 4241094137103930746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_8
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1489
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5534ad8bd4fb6b0800000000000000
+      internalID: -5278414781923764776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_9
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1486
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9466f0169de54ba0800000000000000
+      internalID: -6105212491045378918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_10
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1483
+        width: 102
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3bf9a857dd6c540800000000000000
+      internalID: 5027949530912371690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_11
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1492
+        width: 74
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e70cecfd79f3ea0800000000000000
+      internalID: -5890822800075096485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1489
+        width: 84
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e131b5b5be452e30800000000000000
+      internalID: 4478071946834162146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1486
+        width: 92
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd81ef7d07781cba0800000000000000
+      internalID: -6070421903988877093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1483
+        width: 102
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91c1ea7d42ae0b70800000000000000
+      internalID: 8867203169996882331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1492
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74658cc9b8494540800000000000000
+      internalID: 4992601624754349179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_16
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1249
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e4a54769d61d5e0800000000000000
+      internalID: -1886606275926929790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_17
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1246
+        width: 92
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f333c93eacab9840800000000000000
+      internalID: 5231965256414344178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_18
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1243
+        width: 102
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3bb4761dcbfef90800000000000000
+      internalID: -6922106494677961749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_19
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1252
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bfd56d54c241480800000000000000
+      internalID: -8929463482708002024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1249
+        width: 84
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09822583d817d5ae0800000000000000
+      internalID: -1558965044651087728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1246
+        width: 92
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd17274a6b8a5900800000000000000
+      internalID: 674004382821850611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1243
+        width: 102
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f1153b568d64300800000000000000
+      internalID: 236113961795264265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1252
+        width: 74
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bba262e8e5222c0800000000000000
+      internalID: -4457896716524668032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_24
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1009
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faba7be04bc49bc0800000000000000
+      internalID: -3777170707767969036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_25
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1006
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1395b5e0f2e3de0800000000000000
+      internalID: -1351591099455950406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_26
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1003
+        width: 102
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f947ed2c6fb7050800000000000000
+      internalID: 5799500261985918827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_27
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1012
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d886abcbe80b800800000000000000
+      internalID: 626157289436908905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1009
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b7e4d7019c42860800000000000000
+      internalID: 7504343951765043981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1006
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b0c4b3eee9cc150800000000000000
+      internalID: 5894260758355381012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1003
+        width: 102
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2131a76b4d3720e20800000000000000
+      internalID: 3315339633129820946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1012
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2070df09ac0b5c880800000000000000
+      internalID: -8591266330076969214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_32
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 769
+        width: 84
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4287de746030410800000000000000
+      internalID: 1442003211685209324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_33
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 766
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29517f23281754a0800000000000000
+      internalID: -6604783789116663506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_34
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 763
+        width: 102
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd124f2d4e4bdf20800000000000000
+      internalID: 3448436033094557148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_35
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 772
+        width: 74
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3948ccf92ab5ee9b0800000000000000
+      internalID: -5048997378211937133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 769
+        width: 84
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c4cbed8831e2b20800000000000000
+      internalID: 3111445871132953622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 766
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6443cee20b8e3fd0800000000000000
+      internalID: -2360296309983591314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 763
+        width: 102
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e23cc697ad312680800000000000000
+      internalID: -8781670008396959003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 772
+        width: 74
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8359dd9dfe2fbf80800000000000000
+      internalID: -8088694738924252276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 529
+        width: 84
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0325b7ea728b180800000000000000
+      internalID: -9099479416755310424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_41
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 526
+        width: 92
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8d2984dfbd99110800000000000000
+      internalID: 1268286650972297436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_42
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 523
+        width: 102
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea0e69578fd144e0800000000000000
+      internalID: -1999070987161826582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_43
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 532
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cb557f1f8c18e40800000000000000
+      internalID: 5657023548516318272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 529
+        width: 84
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38e8c3cfc346aa70800000000000000
+      internalID: 8837825878383192127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 526
+        width: 92
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86409ae8282c6e50800000000000000
+      internalID: 6803857293249103501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 523
+        width: 102
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b461e9cac7063b0800000000000000
+      internalID: -5521276062327747818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 532
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d041d7c5aa53d5b90800000000000000
+      internalID: -7251580819184217075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_48
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 289
+        width: 84
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff44126d3c572980800000000000000
+      internalID: -8563774747713449997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_49
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 286
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2096a77b7d19c9b0800000000000000
+      internalID: -5059480290248454101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_50
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 283
+        width: 102
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb8ae8216c8b990800000000000000
+      internalID: -7369923007186681863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_51
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 292
+        width: 74
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19078c8aa0383dc80800000000000000
+      internalID: -8299145606509072239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 289
+        width: 84
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09a0aceb60d6fd60800000000000000
+      internalID: 7923749756354996495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 286
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879d843afce97d7c0800000000000000
+      internalID: -4046591125534221960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 283
+        width: 102
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0f41a4e19fc45a0800000000000000
+      internalID: -6535575050734210894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 292
+        width: 74
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28310a131fd8e570800000000000000
+      internalID: 8496285970168100911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_56
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 49
+        width: 84
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befd601c0f36f1430800000000000000
+      internalID: 3755830499932037099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_57
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 46
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e33e76e91c16d2a0800000000000000
+      internalID: -6713147296982354971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_58
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 43
+        width: 102
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b0adbff84a18450800000000000000
+      internalID: 6089329109494270858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_59
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 52
+        width: 74
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f6cc4e901814ea0800000000000000
+      internalID: -5890284958130606210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 49
+        width: 84
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211036708dec9a970800000000000000
+      internalID: 8766765576885567762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 46
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398e360493619cc10800000000000000
+      internalID: 2074213538530060435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 43
+        width: 102
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1553fbf0e92f36f0800000000000000
+      internalID: -702796970570066657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 52
+        width: 74
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2189c293c556d8b0800000000000000
+      internalID: -5127816827245067989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagBearer_idle_0: 4342094016040240623
+      FlagBearer_idle_1: -5904398708203644640
+      FlagBearer_idle_10: 5027949530912371690
+      FlagBearer_idle_11: -5890822800075096485
+      FlagBearer_idle_12: 4478071946834162146
+      FlagBearer_idle_13: -6070421903988877093
+      FlagBearer_idle_14: 8867203169996882331
+      FlagBearer_idle_15: 4992601624754349179
+      FlagBearer_idle_16: -1886606275926929790
+      FlagBearer_idle_17: 5231965256414344178
+      FlagBearer_idle_18: -6922106494677961749
+      FlagBearer_idle_19: -8929463482708002024
+      FlagBearer_idle_2: -1877658864380088107
+      FlagBearer_idle_20: -1558965044651087728
+      FlagBearer_idle_21: 674004382821850611
+      FlagBearer_idle_22: 236113961795264265
+      FlagBearer_idle_23: -4457896716524668032
+      FlagBearer_idle_24: -3777170707767969036
+      FlagBearer_idle_25: -1351591099455950406
+      FlagBearer_idle_26: 5799500261985918827
+      FlagBearer_idle_27: 626157289436908905
+      FlagBearer_idle_28: 7504343951765043981
+      FlagBearer_idle_29: 5894260758355381012
+      FlagBearer_idle_3: 7736547079842847243
+      FlagBearer_idle_30: 3315339633129820946
+      FlagBearer_idle_31: -8591266330076969214
+      FlagBearer_idle_32: 1442003211685209324
+      FlagBearer_idle_33: -6604783789116663506
+      FlagBearer_idle_34: 3448436033094557148
+      FlagBearer_idle_35: -5048997378211937133
+      FlagBearer_idle_36: 3111445871132953622
+      FlagBearer_idle_37: -2360296309983591314
+      FlagBearer_idle_38: -8781670008396959003
+      FlagBearer_idle_39: -8088694738924252276
+      FlagBearer_idle_4: 4162588402338441493
+      FlagBearer_idle_40: -9099479416755310424
+      FlagBearer_idle_41: 1268286650972297436
+      FlagBearer_idle_42: -1999070987161826582
+      FlagBearer_idle_43: 5657023548516318272
+      FlagBearer_idle_44: 8837825878383192127
+      FlagBearer_idle_45: 6803857293249103501
+      FlagBearer_idle_46: -5521276062327747818
+      FlagBearer_idle_47: -7251580819184217075
+      FlagBearer_idle_48: -8563774747713449997
+      FlagBearer_idle_49: -5059480290248454101
+      FlagBearer_idle_5: 1023440388103746929
+      FlagBearer_idle_50: -7369923007186681863
+      FlagBearer_idle_51: -8299145606509072239
+      FlagBearer_idle_52: 7923749756354996495
+      FlagBearer_idle_53: -4046591125534221960
+      FlagBearer_idle_54: -6535575050734210894
+      FlagBearer_idle_55: 8496285970168100911
+      FlagBearer_idle_56: 3755830499932037099
+      FlagBearer_idle_57: -6713147296982354971
+      FlagBearer_idle_58: 6089329109494270858
+      FlagBearer_idle_59: -5890284958130606210
+      FlagBearer_idle_6: -5125021051115921062
+      FlagBearer_idle_60: 8766765576885567762
+      FlagBearer_idle_61: 2074213538530060435
+      FlagBearer_idle_62: -702796970570066657
+      FlagBearer_idle_63: -5127816827245067989
+      FlagBearer_idle_7: 4241094137103930746
+      FlagBearer_idle_8: -5278414781923764776
+      FlagBearer_idle_9: -6105212491045378918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

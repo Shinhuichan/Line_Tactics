@@ -1,0 +1,3198 @@
+fileFormatVersion: 2
+guid: 49e2e46afdd742d43ac84186d7b6ddb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5636834758565861693
+    second: Succubus_idle_0
+  - first:
+      213: 2113967802619828023
+    second: Succubus_idle_1
+  - first:
+      213: 4388275031288167876
+    second: Succubus_idle_2
+  - first:
+      213: 7424422798815521946
+    second: Succubus_idle_3
+  - first:
+      213: -1225986498944376890
+    second: Succubus_idle_4
+  - first:
+      213: 8592895107616982771
+    second: Succubus_idle_5
+  - first:
+      213: 8452398924738789322
+    second: Succubus_idle_6
+  - first:
+      213: 3660350272333969306
+    second: Succubus_idle_7
+  - first:
+      213: -7022365843320365829
+    second: Succubus_idle_8
+  - first:
+      213: -2212289016604098241
+    second: Succubus_idle_9
+  - first:
+      213: -7193132071823175309
+    second: Succubus_idle_10
+  - first:
+      213: 1925041186933973881
+    second: Succubus_idle_11
+  - first:
+      213: -1375050108271053890
+    second: Succubus_idle_12
+  - first:
+      213: 4505274779919768396
+    second: Succubus_idle_13
+  - first:
+      213: 1425086108599308487
+    second: Succubus_idle_14
+  - first:
+      213: 5049141444732450276
+    second: Succubus_idle_15
+  - first:
+      213: -3338137081426779475
+    second: Succubus_idle_16
+  - first:
+      213: -6519385059424444249
+    second: Succubus_idle_17
+  - first:
+      213: -7750686013018638823
+    second: Succubus_idle_18
+  - first:
+      213: 8297314558088233423
+    second: Succubus_idle_19
+  - first:
+      213: -4921131789187919325
+    second: Succubus_idle_20
+  - first:
+      213: 9074378828497438749
+    second: Succubus_idle_21
+  - first:
+      213: 8130504784475538847
+    second: Succubus_idle_22
+  - first:
+      213: 843367804799548868
+    second: Succubus_idle_23
+  - first:
+      213: -4370146290062332623
+    second: Succubus_idle_24
+  - first:
+      213: -5837973528116469909
+    second: Succubus_idle_25
+  - first:
+      213: 3794496189457140200
+    second: Succubus_idle_26
+  - first:
+      213: 3555247029515587186
+    second: Succubus_idle_27
+  - first:
+      213: -1212749893576131564
+    second: Succubus_idle_28
+  - first:
+      213: -7226108613009293721
+    second: Succubus_idle_29
+  - first:
+      213: 157505429989644163
+    second: Succubus_idle_30
+  - first:
+      213: -7527089363195324505
+    second: Succubus_idle_31
+  - first:
+      213: 3600240056018307851
+    second: Succubus_idle_32
+  - first:
+      213: -4554886080657866168
+    second: Succubus_idle_33
+  - first:
+      213: -2968136477864856082
+    second: Succubus_idle_34
+  - first:
+      213: -3637060315017842776
+    second: Succubus_idle_35
+  - first:
+      213: 5980587317289176422
+    second: Succubus_idle_36
+  - first:
+      213: -8110611130638646991
+    second: Succubus_idle_37
+  - first:
+      213: -9009109810544959210
+    second: Succubus_idle_38
+  - first:
+      213: 4927369257040812384
+    second: Succubus_idle_39
+  - first:
+      213: 6311045271464839152
+    second: Succubus_idle_40
+  - first:
+      213: -3654413644284491737
+    second: Succubus_idle_41
+  - first:
+      213: -2488586084807597159
+    second: Succubus_idle_42
+  - first:
+      213: -8891674499657983207
+    second: Succubus_idle_43
+  - first:
+      213: 3529009484019767822
+    second: Succubus_idle_44
+  - first:
+      213: 8153590771472828802
+    second: Succubus_idle_45
+  - first:
+      213: 4485464545290933400
+    second: Succubus_idle_46
+  - first:
+      213: 8571536939055890238
+    second: Succubus_idle_47
+  - first:
+      213: 4442493691807918344
+    second: Succubus_idle_48
+  - first:
+      213: -7436478212821183174
+    second: Succubus_idle_49
+  - first:
+      213: -4498858225167529148
+    second: Succubus_idle_50
+  - first:
+      213: -4581750386345901272
+    second: Succubus_idle_51
+  - first:
+      213: -1773886885004524264
+    second: Succubus_idle_52
+  - first:
+      213: -5685610339258343420
+    second: Succubus_idle_53
+  - first:
+      213: -8824323630660813305
+    second: Succubus_idle_54
+  - first:
+      213: 8396884164413424357
+    second: Succubus_idle_55
+  - first:
+      213: 2861993845810998646
+    second: Succubus_idle_56
+  - first:
+      213: -5913609846033572772
+    second: Succubus_idle_57
+  - first:
+      213: -2448050816037538828
+    second: Succubus_idle_58
+  - first:
+      213: 8205240198952329555
+    second: Succubus_idle_59
+  - first:
+      213: 7726464242465486302
+    second: Succubus_idle_60
+  - first:
+      213: -6261963734009076023
+    second: Succubus_idle_61
+  - first:
+      213: 749181015202868831
+    second: Succubus_idle_62
+  - first:
+      213: -2498377564788979750
+    second: Succubus_idle_63
+  - first:
+      213: 7792585306186299594
+    second: Succubus_idle_64
+  - first:
+      213: 1840502688397974432
+    second: Succubus_idle_65
+  - first:
+      213: 9060363643284975637
+    second: Succubus_idle_66
+  - first:
+      213: 1757022454132642467
+    second: Succubus_idle_67
+  - first:
+      213: 2185444793660060279
+    second: Succubus_idle_68
+  - first:
+      213: 1176827909011147891
+    second: Succubus_idle_69
+  - first:
+      213: 7859479246093163140
+    second: Succubus_idle_70
+  - first:
+      213: -570742254775609057
+    second: Succubus_idle_71
+  - first:
+      213: 200378036676968251
+    second: Succubus_idle_72
+  - first:
+      213: 7068308432466270933
+    second: Succubus_idle_73
+  - first:
+      213: -8078237478469251722
+    second: Succubus_idle_74
+  - first:
+      213: 6545426759675102247
+    second: Succubus_idle_75
+  - first:
+      213: 8247575426972223005
+    second: Succubus_idle_76
+  - first:
+      213: -2711450677909906149
+    second: Succubus_idle_77
+  - first:
+      213: 5926363645187169690
+    second: Succubus_idle_78
+  - first:
+      213: 4867274495733351378
+    second: Succubus_idle_79
+  - first:
+      213: -2242891093795935177
+    second: Succubus_idle_80
+  - first:
+      213: -716408222323930558
+    second: Succubus_idle_81
+  - first:
+      213: 1316784657261286134
+    second: Succubus_idle_82
+  - first:
+      213: -7779634894446527402
+    second: Succubus_idle_83
+  - first:
+      213: 5254138450263412348
+    second: Succubus_idle_84
+  - first:
+      213: -4311595087807630012
+    second: Succubus_idle_85
+  - first:
+      213: 3879860443386409992
+    second: Succubus_idle_86
+  - first:
+      213: 7195232426355415121
+    second: Succubus_idle_87
+  - first:
+      213: 7670431115186117376
+    second: Succubus_idle_88
+  - first:
+      213: 5080892494337763241
+    second: Succubus_idle_89
+  - first:
+      213: -1780285310665365405
+    second: Succubus_idle_90
+  - first:
+      213: -8796668679743327388
+    second: Succubus_idle_91
+  - first:
+      213: -6498477325586283754
+    second: Succubus_idle_92
+  - first:
+      213: -4010724344873375246
+    second: Succubus_idle_93
+  - first:
+      213: -2958854711740036980
+    second: Succubus_idle_94
+  - first:
+      213: -8556883017576266652
+    second: Succubus_idle_95
+  - first:
+      213: -6074848973438456610
+    second: Succubus_idle_96
+  - first:
+      213: 2228116058824122752
+    second: Succubus_idle_97
+  - first:
+      213: -8277651900476367203
+    second: Succubus_idle_98
+  - first:
+      213: -104826290278160868
+    second: Succubus_idle_99
+  - first:
+      213: 6784041014283910693
+    second: Succubus_idle_100
+  - first:
+      213: 5497031777666537734
+    second: Succubus_idle_101
+  - first:
+      213: 22000942327799514
+    second: Succubus_idle_102
+  - first:
+      213: 2547250086744562561
+    second: Succubus_idle_103
+  - first:
+      213: 6839660868650814614
+    second: Succubus_idle_104
+  - first:
+      213: -4211315338322320790
+    second: Succubus_idle_105
+  - first:
+      213: 266112916329569108
+    second: Succubus_idle_106
+  - first:
+      213: 7763448088555236309
+    second: Succubus_idle_107
+  - first:
+      213: -8935037982409397350
+    second: Succubus_idle_108
+  - first:
+      213: -1061363136371870015
+    second: Succubus_idle_109
+  - first:
+      213: -4547611286178817755
+    second: Succubus_idle_110
+  - first:
+      213: 6039554318387572774
+    second: Succubus_idle_111
+  - first:
+      213: -1869032739820165158
+    second: Succubus_idle_112
+  - first:
+      213: 2517006525554466019
+    second: Succubus_idle_113
+  - first:
+      213: -3360970860996293385
+    second: Succubus_idle_114
+  - first:
+      213: 88592330850522132
+    second: Succubus_idle_115
+  - first:
+      213: 610021991589153770
+    second: Succubus_idle_116
+  - first:
+      213: -281003086896168895
+    second: Succubus_idle_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Succubus_idle_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1619
+        width: 112
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c66b1ef6a0f5c1b0800000000000000
+      internalID: -5636834758565861693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1621
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73794c52482565d10800000000000000
+      internalID: 2113967802619828023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_2
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1622
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdb5a014e846ec30800000000000000
+      internalID: 4388275031288167876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_3
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1621
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ce5b10339d80760800000000000000
+      internalID: 7424422798815521946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1619
+        width: 112
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfdef656cb6cfee0800000000000000
+      internalID: -1225986498944376890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1617
+        width: 116
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6c3b1c298104770800000000000000
+      internalID: 8592895107616982771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1616
+        width: 112
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acff2f01a04fc4570800000000000000
+      internalID: 8452398924738789322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1617
+        width: 116
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9778f7ed2d2cc230800000000000000
+      internalID: 3660350272333969306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_8
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc9d0ab87b8b8e90800000000000000
+      internalID: -7022365843320365829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3180d05cde5c41e0800000000000000
+      internalID: -2212289016604098241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3719284dd7cdc2c90800000000000000
+      internalID: -7193132071823175309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_11
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973223d92ce17ba10800000000000000
+      internalID: 1925041186933973881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_12
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3342c3637daece0800000000000000
+      internalID: -1375050108271053890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd4a8da83f58e30800000000000000
+      internalID: 4505274779919768396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0d76de34ce6c310800000000000000
+      internalID: 1425086108599308487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5faf97467221640800000000000000
+      internalID: 5049141444732450276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1399
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da26ff9b20e8ca1d0800000000000000
+      internalID: -3338137081426779475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_17
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1401
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0640364dd7685a0800000000000000
+      internalID: -6519385059424444249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_18
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1402
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9167f64d228007490800000000000000
+      internalID: -7750686013018638823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_19
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1401
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1c68821abf52370800000000000000
+      internalID: 8297314558088233423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_20
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1399
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322529406b0a4bbb0800000000000000
+      internalID: -4921131789187919325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1397
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184ae5677baeed70800000000000000
+      internalID: 9074378828497438749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 1396
+        width: 85
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f954743360b55d070800000000000000
+      internalID: 8130504784475538847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1397
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdf314dc8e34bb00800000000000000
+      internalID: 843367804799548868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_24
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13de75c6a1f1a53c0800000000000000
+      internalID: -4370146290062332623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_25
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fdb70d10a5bfea0800000000000000
+      internalID: -5837973528116469909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_26
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e98a222e22c8a430800000000000000
+      internalID: 3794496189457140200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_27
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e0a0b3656c65130800000000000000
+      internalID: 3555247029515587186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_28
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c7000b5627b2fe0800000000000000
+      internalID: -1212749893576131564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eb0358084b7bb90800000000000000
+      internalID: -7226108613009293721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3875ab4aa529f2200800000000000000
+      internalID: 157505429989644163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a71f1aba186a8790800000000000000
+      internalID: -7527089363195324505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1182
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b8a1d814f96f130800000000000000
+      internalID: 3600240056018307851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_33
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1184
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84244021e3bc9c0c0800000000000000
+      internalID: -4554886080657866168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_34
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1185
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee57cf7699f0fc6d0800000000000000
+      internalID: -2968136477864856082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_35
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1184
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afe0b8d9e0968dc0800000000000000
+      internalID: -3637060315017842776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_36
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1182
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d4a338a705ff250800000000000000
+      internalID: 5980587317289176422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 1154
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13144f60622517f80800000000000000
+      internalID: -8110611130638646991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1154
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6112bff0c5639f280800000000000000
+      internalID: -9009109810544959210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1154
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0691913ab38816440800000000000000
+      internalID: 4927369257040812384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_40
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7021fac36559750800000000000000
+      internalID: 6311045271464839152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_41
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7280516072ae84dc0800000000000000
+      internalID: -3654413644284491737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_42
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99320161424c67dd0800000000000000
+      internalID: -2488586084807597159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_43
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b9c75172d6a9480800000000000000
+      internalID: -8891674499657983207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_44
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a9bff9d6f89f030800000000000000
+      internalID: 3529009484019767822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_45
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 960
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2898a896b9f572170800000000000000
+      internalID: 8153590771472828802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_46
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 963
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894dcaa2d329f3e30800000000000000
+      internalID: 4485464545290933400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_47
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 964
+        width: 63
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fb09f9e6734f670800000000000000
+      internalID: 8571536939055890238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_48
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 963
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809ef11b978e6ad30800000000000000
+      internalID: 4442493691807918344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_49
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 960
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a359cd037725cc890800000000000000
+      internalID: -7436478212821183174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_50
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 951
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b8b0ab748d091c0800000000000000
+      internalID: -4498858225167529148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_51
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 944
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823085c7c4a5a60c0800000000000000
+      internalID: -4581750386345901272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 951
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815c49bc643e167e0800000000000000
+      internalID: -1773886885004524264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_53
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400e7352587a811b0800000000000000
+      internalID: -5685610339258343420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_54
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e70634964b98580800000000000000
+      internalID: -8824323630660813305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_55
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e207ffa8a9b78470800000000000000
+      internalID: 8396884164413424357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_56
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d2be04d38d7b720800000000000000
+      internalID: 2861993845810998646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_57
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c9aea3d23aeeda0800000000000000
+      internalID: -5913609846033572772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_58
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f33afdc0c6c60ed0800000000000000
+      internalID: -2448050816037538828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_59
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3512f4bdc7eded170800000000000000
+      internalID: 8205240198952329555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5b9edba4ae93b60800000000000000
+      internalID: 7726464242465486302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_61
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 737
+        width: 112
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6a20649290919a0800000000000000
+      internalID: -6261963734009076023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_62
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 740
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e22abf920a56a00800000000000000
+      internalID: 749181015202868831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_63
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 741
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad782ff77daf35dd0800000000000000
+      internalID: -2498377564788979750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_64
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 740
+        width: 94
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8b9219c03d42c60800000000000000
+      internalID: 7792585306186299594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_65
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 737
+        width: 112
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abdc169177ca8910800000000000000
+      internalID: 1840502688397974432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_66
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 714
+        width: 116
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5107dddcab0ecbd70800000000000000
+      internalID: 9060363643284975637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_67
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 714
+        width: 112
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a216f8ec92326810800000000000000
+      internalID: 1757022454132642467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_68
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 714
+        width: 116
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772b55af572445e10800000000000000
+      internalID: 2185444793660060279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_69
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c00668fbee45010800000000000000
+      internalID: 1176827909011147891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_70
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a10f6abba721d60800000000000000
+      internalID: 7859479246093163140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_71
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f195bc571f05418f0800000000000000
+      internalID: -570742254775609057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_72
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fbbe043c2e7c200800000000000000
+      internalID: 200378036676968251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_73
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dadc00e11da71260800000000000000
+      internalID: 7068308432466270933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_74
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 516
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dc79c40d554ef80800000000000000
+      internalID: -8078237478469251722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_75
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 518
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72445c175f606da50800000000000000
+      internalID: 6545426759675102247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_76
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 520
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d168bee3726457270800000000000000
+      internalID: 8247575426972223005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_77
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 518
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d103d69fdfe5ad0800000000000000
+      internalID: -2711450677909906149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_78
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 516
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d9b29065cae3250800000000000000
+      internalID: 5926363645187169690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_79
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 511
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3418ead580c8340800000000000000
+      internalID: 4867274495733351378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_80
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 494
+        width: 85
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ce76cfe66afd0e0800000000000000
+      internalID: -2242891093795935177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_81
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 511
+        width: 87
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a863a748ece06f0800000000000000
+      internalID: -716408222323930558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_82
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f25ebd4ba8264210800000000000000
+      internalID: 1316784657261286134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_83
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cf742284f290490800000000000000
+      internalID: -7779634894446527402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_84
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e0ca835137ae840800000000000000
+      internalID: 5254138450263412348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_85
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44538e78c132a24c0800000000000000
+      internalID: -4311595087807630012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_86
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804f222548808d530800000000000000
+      internalID: 3879860443386409992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_87
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158594115c99ad360800000000000000
+      internalID: 7195232426355415121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_88
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b95c6a578d27a60800000000000000
+      internalID: 7670431115186117376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_89
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 296
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a763facdc4f28640800000000000000
+      internalID: 5080892494337763241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_90
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 299
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368e1fa31f72b47e0800000000000000
+      internalID: -1780285310665365405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_91
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 300
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46338194174fbe580800000000000000
+      internalID: -8796668679743327388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_92
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 299
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613cf738d45c0d5a0800000000000000
+      internalID: -6498477325586283754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_93
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 296
+        width: 56
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9afc3457b0758c0800000000000000
+      internalID: -4010724344873375246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_94
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 274
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c888ebcf05900f6d0800000000000000
+      internalID: -2958854711740036980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_95
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 274
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4644bc85b38df3980800000000000000
+      internalID: -8556883017576266652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_96
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 274
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edced0a6b0dc1bba0800000000000000
+      internalID: -6074848973438456610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_97
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0812e8c10cbdbee10800000000000000
+      internalID: 2228116058824122752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_98
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ed4c1147fdf1d80800000000000000
+      internalID: -8277651900476367203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_99
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1629dc5b059b8ef0800000000000000
+      internalID: -104826290278160868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_100
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52eb21eeb51c52e50800000000000000
+      internalID: 6784041014283910693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_101
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60919daf641694c40800000000000000
+      internalID: 5497031777666537734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_102
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 78
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade1c209db92e4000800000000000000
+      internalID: 22000942327799514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_103
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 80
+        width: 71
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b1e7e3576a95320800000000000000
+      internalID: 2547250086744562561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_104
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 81
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c421c625b5bee50800000000000000
+      internalID: 6839660868650814614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_105
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 80
+        width: 71
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62e42623076e85c0800000000000000
+      internalID: -4211315338322320790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_106
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 78
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b97f7994c61b300800000000000000
+      internalID: 266112916329569108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_107
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 76
+        width: 87
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db258e67ee4dbb60800000000000000
+      internalID: 7763448088555236309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_108
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 74
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b6ddb7b4e500480800000000000000
+      internalID: -8935037982409397350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_109
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 76
+        width: 87
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c63cdec9d74541f0800000000000000
+      internalID: -1061363136371870015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_110
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52911c621a3a3e0c0800000000000000
+      internalID: -4547611286178817755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_111
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620fa2557aec0d350800000000000000
+      internalID: 6039554318387572774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_112
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7a17d20acdf06e0800000000000000
+      internalID: -1869032739820165158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_113
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec930d69143ee220800000000000000
+      internalID: 2517006525554466019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_114
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc80e12fce6b51d0800000000000000
+      internalID: -3360970860996293385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_115
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4145b2a614eba3100800000000000000
+      internalID: 88592330850522132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_116
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 54
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb09d1f4cb377800800000000000000
+      internalID: 610021991589153770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_idle_117
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14004c86e2da91cf0800000000000000
+      internalID: -281003086896168895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Succubus_idle_0: -5636834758565861693
+      Succubus_idle_1: 2113967802619828023
+      Succubus_idle_10: -7193132071823175309
+      Succubus_idle_100: 6784041014283910693
+      Succubus_idle_101: 5497031777666537734
+      Succubus_idle_102: 22000942327799514
+      Succubus_idle_103: 2547250086744562561
+      Succubus_idle_104: 6839660868650814614
+      Succubus_idle_105: -4211315338322320790
+      Succubus_idle_106: 266112916329569108
+      Succubus_idle_107: 7763448088555236309
+      Succubus_idle_108: -8935037982409397350
+      Succubus_idle_109: -1061363136371870015
+      Succubus_idle_11: 1925041186933973881
+      Succubus_idle_110: -4547611286178817755
+      Succubus_idle_111: 6039554318387572774
+      Succubus_idle_112: -1869032739820165158
+      Succubus_idle_113: 2517006525554466019
+      Succubus_idle_114: -3360970860996293385
+      Succubus_idle_115: 88592330850522132
+      Succubus_idle_116: 610021991589153770
+      Succubus_idle_117: -281003086896168895
+      Succubus_idle_12: -1375050108271053890
+      Succubus_idle_13: 4505274779919768396
+      Succubus_idle_14: 1425086108599308487
+      Succubus_idle_15: 5049141444732450276
+      Succubus_idle_16: -3338137081426779475
+      Succubus_idle_17: -6519385059424444249
+      Succubus_idle_18: -7750686013018638823
+      Succubus_idle_19: 8297314558088233423
+      Succubus_idle_2: 4388275031288167876
+      Succubus_idle_20: -4921131789187919325
+      Succubus_idle_21: 9074378828497438749
+      Succubus_idle_22: 8130504784475538847
+      Succubus_idle_23: 843367804799548868
+      Succubus_idle_24: -4370146290062332623
+      Succubus_idle_25: -5837973528116469909
+      Succubus_idle_26: 3794496189457140200
+      Succubus_idle_27: 3555247029515587186
+      Succubus_idle_28: -1212749893576131564
+      Succubus_idle_29: -7226108613009293721
+      Succubus_idle_3: 7424422798815521946
+      Succubus_idle_30: 157505429989644163
+      Succubus_idle_31: -7527089363195324505
+      Succubus_idle_32: 3600240056018307851
+      Succubus_idle_33: -4554886080657866168
+      Succubus_idle_34: -2968136477864856082
+      Succubus_idle_35: -3637060315017842776
+      Succubus_idle_36: 5980587317289176422
+      Succubus_idle_37: -8110611130638646991
+      Succubus_idle_38: -9009109810544959210
+      Succubus_idle_39: 4927369257040812384
+      Succubus_idle_4: -1225986498944376890
+      Succubus_idle_40: 6311045271464839152
+      Succubus_idle_41: -3654413644284491737
+      Succubus_idle_42: -2488586084807597159
+      Succubus_idle_43: -8891674499657983207
+      Succubus_idle_44: 3529009484019767822
+      Succubus_idle_45: 8153590771472828802
+      Succubus_idle_46: 4485464545290933400
+      Succubus_idle_47: 8571536939055890238
+      Succubus_idle_48: 4442493691807918344
+      Succubus_idle_49: -7436478212821183174
+      Succubus_idle_5: 8592895107616982771
+      Succubus_idle_50: -4498858225167529148
+      Succubus_idle_51: -4581750386345901272
+      Succubus_idle_52: -1773886885004524264
+      Succubus_idle_53: -5685610339258343420
+      Succubus_idle_54: -8824323630660813305
+      Succubus_idle_55: 8396884164413424357
+      Succubus_idle_56: 2861993845810998646
+      Succubus_idle_57: -5913609846033572772
+      Succubus_idle_58: -2448050816037538828
+      Succubus_idle_59: 8205240198952329555
+      Succubus_idle_6: 8452398924738789322
+      Succubus_idle_60: 7726464242465486302
+      Succubus_idle_61: -6261963734009076023
+      Succubus_idle_62: 749181015202868831
+      Succubus_idle_63: -2498377564788979750
+      Succubus_idle_64: 7792585306186299594
+      Succubus_idle_65: 1840502688397974432
+      Succubus_idle_66: 9060363643284975637
+      Succubus_idle_67: 1757022454132642467
+      Succubus_idle_68: 2185444793660060279
+      Succubus_idle_69: 1176827909011147891
+      Succubus_idle_7: 3660350272333969306
+      Succubus_idle_70: 7859479246093163140
+      Succubus_idle_71: -570742254775609057
+      Succubus_idle_72: 200378036676968251
+      Succubus_idle_73: 7068308432466270933
+      Succubus_idle_74: -8078237478469251722
+      Succubus_idle_75: 6545426759675102247
+      Succubus_idle_76: 8247575426972223005
+      Succubus_idle_77: -2711450677909906149
+      Succubus_idle_78: 5926363645187169690
+      Succubus_idle_79: 4867274495733351378
+      Succubus_idle_8: -7022365843320365829
+      Succubus_idle_80: -2242891093795935177
+      Succubus_idle_81: -716408222323930558
+      Succubus_idle_82: 1316784657261286134
+      Succubus_idle_83: -7779634894446527402
+      Succubus_idle_84: 5254138450263412348
+      Succubus_idle_85: -4311595087807630012
+      Succubus_idle_86: 3879860443386409992
+      Succubus_idle_87: 7195232426355415121
+      Succubus_idle_88: 7670431115186117376
+      Succubus_idle_89: 5080892494337763241
+      Succubus_idle_9: -2212289016604098241
+      Succubus_idle_90: -1780285310665365405
+      Succubus_idle_91: -8796668679743327388
+      Succubus_idle_92: -6498477325586283754
+      Succubus_idle_93: -4010724344873375246
+      Succubus_idle_94: -2958854711740036980
+      Succubus_idle_95: -8556883017576266652
+      Succubus_idle_96: -6074848973438456610
+      Succubus_idle_97: 2228116058824122752
+      Succubus_idle_98: -8277651900476367203
+      Succubus_idle_99: -104826290278160868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

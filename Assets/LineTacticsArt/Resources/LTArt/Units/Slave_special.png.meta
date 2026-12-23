@@ -1,0 +1,2600 @@
+fileFormatVersion: 2
+guid: 9a550fca0f6c6d84a9536b025a6a116e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -403087738919816912
+    second: Slave_special_0
+  - first:
+      213: -4584841352601244583
+    second: Slave_special_1
+  - first:
+      213: -1221223129502966781
+    second: Slave_special_2
+  - first:
+      213: -1178680452227050967
+    second: Slave_special_3
+  - first:
+      213: -4272376426075482223
+    second: Slave_special_4
+  - first:
+      213: -3474539961841142363
+    second: Slave_special_5
+  - first:
+      213: -5649517469221423255
+    second: Slave_special_6
+  - first:
+      213: 6938536374250640906
+    second: Slave_special_7
+  - first:
+      213: -6007999113589519503
+    second: Slave_special_8
+  - first:
+      213: 1777566109210218358
+    second: Slave_special_9
+  - first:
+      213: -3837199685753136007
+    second: Slave_special_10
+  - first:
+      213: -921890749233268482
+    second: Slave_special_11
+  - first:
+      213: 5044099440274219286
+    second: Slave_special_12
+  - first:
+      213: -1456072416716188182
+    second: Slave_special_13
+  - first:
+      213: -1381246676746552939
+    second: Slave_special_14
+  - first:
+      213: -3537014785390329118
+    second: Slave_special_15
+  - first:
+      213: -3385354538712325276
+    second: Slave_special_16
+  - first:
+      213: -3950775446237537441
+    second: Slave_special_17
+  - first:
+      213: 5491767529786218939
+    second: Slave_special_18
+  - first:
+      213: -3470205792470024781
+    second: Slave_special_19
+  - first:
+      213: 8132818508319152660
+    second: Slave_special_20
+  - first:
+      213: 3846040521836231384
+    second: Slave_special_21
+  - first:
+      213: -6222043860021495023
+    second: Slave_special_22
+  - first:
+      213: -3257724316845492730
+    second: Slave_special_23
+  - first:
+      213: 6850067704423640058
+    second: Slave_special_24
+  - first:
+      213: -1075302644889812897
+    second: Slave_special_25
+  - first:
+      213: -5404656239396569230
+    second: Slave_special_26
+  - first:
+      213: -2264843405392243919
+    second: Slave_special_27
+  - first:
+      213: 4725328846081666764
+    second: Slave_special_28
+  - first:
+      213: -4014947102825532348
+    second: Slave_special_29
+  - first:
+      213: -6784892201419114178
+    second: Slave_special_30
+  - first:
+      213: 1477956215223486124
+    second: Slave_special_31
+  - first:
+      213: -247614632342756684
+    second: Slave_special_32
+  - first:
+      213: 7317557787960912055
+    second: Slave_special_33
+  - first:
+      213: 3342255527394908714
+    second: Slave_special_34
+  - first:
+      213: 4424709085157367968
+    second: Slave_special_35
+  - first:
+      213: -3348864135182235241
+    second: Slave_special_36
+  - first:
+      213: 1310757551942580381
+    second: Slave_special_37
+  - first:
+      213: 6256649949883727268
+    second: Slave_special_38
+  - first:
+      213: 7608565509001868089
+    second: Slave_special_39
+  - first:
+      213: -7610083053588914630
+    second: Slave_special_40
+  - first:
+      213: -3178728339402425895
+    second: Slave_special_41
+  - first:
+      213: -7622815014525583743
+    second: Slave_special_42
+  - first:
+      213: 8275944570304460761
+    second: Slave_special_43
+  - first:
+      213: 37694076164090414
+    second: Slave_special_44
+  - first:
+      213: -68760533679656760
+    second: Slave_special_45
+  - first:
+      213: 1040132844772086079
+    second: Slave_special_46
+  - first:
+      213: 7641795611040724518
+    second: Slave_special_47
+  - first:
+      213: 6370873390576076671
+    second: Slave_special_48
+  - first:
+      213: -3858227802097409494
+    second: Slave_special_49
+  - first:
+      213: 714256503572103343
+    second: Slave_special_50
+  - first:
+      213: -4866293895450253527
+    second: Slave_special_51
+  - first:
+      213: 8618945197472794994
+    second: Slave_special_52
+  - first:
+      213: 7235891101579398170
+    second: Slave_special_53
+  - first:
+      213: 7377170728299683842
+    second: Slave_special_54
+  - first:
+      213: -1944588003498917829
+    second: Slave_special_55
+  - first:
+      213: 17868484694893515
+    second: Slave_special_56
+  - first:
+      213: 5248224124772131158
+    second: Slave_special_57
+  - first:
+      213: 3660115920253628569
+    second: Slave_special_58
+  - first:
+      213: 2379705957461584868
+    second: Slave_special_59
+  - first:
+      213: 5452553733512842644
+    second: Slave_special_60
+  - first:
+      213: 102028292108140824
+    second: Slave_special_61
+  - first:
+      213: -1101374500009447942
+    second: Slave_special_62
+  - first:
+      213: -3752306453050080185
+    second: Slave_special_63
+  - first:
+      213: -245247877400312939
+    second: Slave_special_64
+  - first:
+      213: 4901960829617027977
+    second: Slave_special_65
+  - first:
+      213: -1750895825066223675
+    second: Slave_special_66
+  - first:
+      213: -5828289356094134497
+    second: Slave_special_67
+  - first:
+      213: 1575653248499136354
+    second: Slave_special_68
+  - first:
+      213: -5010576021131323841
+    second: Slave_special_69
+  - first:
+      213: -3589680520309383799
+    second: Slave_special_70
+  - first:
+      213: 2259526611274532319
+    second: Slave_special_71
+  - first:
+      213: 2788453936135448541
+    second: Slave_special_72
+  - first:
+      213: 2360061102212443904
+    second: Slave_special_73
+  - first:
+      213: -350746782916157051
+    second: Slave_special_74
+  - first:
+      213: -2907183132165958304
+    second: Slave_special_75
+  - first:
+      213: -2497272546361911665
+    second: Slave_special_76
+  - first:
+      213: 1874350838254644851
+    second: Slave_special_77
+  - first:
+      213: -4490362768265257437
+    second: Slave_special_78
+  - first:
+      213: 1655076663765505314
+    second: Slave_special_79
+  - first:
+      213: 3525887670765146389
+    second: Slave_special_80
+  - first:
+      213: -7486367123456202195
+    second: Slave_special_81
+  - first:
+      213: -2963549037447679763
+    second: Slave_special_82
+  - first:
+      213: 5312187844758474867
+    second: Slave_special_83
+  - first:
+      213: 5780567659343909041
+    second: Slave_special_84
+  - first:
+      213: -6673723275441666091
+    second: Slave_special_85
+  - first:
+      213: 7879781470515299623
+    second: Slave_special_86
+  - first:
+      213: -3525709328605623592
+    second: Slave_special_87
+  - first:
+      213: -8004153212417268828
+    second: Slave_special_88
+  - first:
+      213: -8262724697928975409
+    second: Slave_special_89
+  - first:
+      213: 2104813513889687665
+    second: Slave_special_90
+  - first:
+      213: 1841077033868065599
+    second: Slave_special_91
+  - first:
+      213: -2139020509859393672
+    second: Slave_special_92
+  - first:
+      213: 668912497957985904
+    second: Slave_special_93
+  - first:
+      213: -3202820013038107063
+    second: Slave_special_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slave_special_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1201
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0317e5c46d1f76af0800000000000000
+      internalID: -403087738919816912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1152
+        width: 54
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c6ea2d41f5f50c0800000000000000
+      internalID: -4584841352601244583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1152
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c1c76b8085d0fe0800000000000000
+      internalID: -1221223129502966781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_3
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1202
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9225f45af5c74afe0800000000000000
+      internalID: -1178680452227050967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_4
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1152
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1979409c64875b4c0800000000000000
+      internalID: -4272376426075482223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_5
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1152
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a53f884054f7cfc0800000000000000
+      internalID: -3474539961841142363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_6
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1132
+        width: 53
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96771be4bc1e891b0800000000000000
+      internalID: -5649517469221423255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_7
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1152
+        width: 49
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0616580212aa4060800000000000000
+      internalID: 6938536374250640906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_8
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1199
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b82af43ac4f9ca0800000000000000
+      internalID: -6007999113589519503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_9
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1152
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f8f3855fe2ba810800000000000000
+      internalID: 1777566109210218358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_10
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1202
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c917657378fbac0800000000000000
+      internalID: -3837199685753136007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_11
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1152
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef87b3a7f39c433f0800000000000000
+      internalID: -921890749233268482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_12
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1200
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611aa4557bd300640800000000000000
+      internalID: 5044099440274219286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_13
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1136
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae513620addfacbe0800000000000000
+      internalID: -1456072416716188182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_14
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1201
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59935553773d4dce0800000000000000
+      internalID: -1381246676746552939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_15
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1152
+        width: 54
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e24187eacff9eec0800000000000000
+      internalID: -3537014785390329118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_16
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1188
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463ab41cbfdc401d0800000000000000
+      internalID: -3385354538712325276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_17
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1190
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b1dabe9a60c29c0800000000000000
+      internalID: -3950775446237537441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_18
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1183
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb99ee1c87da63c40800000000000000
+      internalID: 5491767529786218939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_19
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd325ab73a57dfc0800000000000000
+      internalID: -3470205792470024781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_20
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 991
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ad51308539dd070800000000000000
+      internalID: 8132818508319152660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_21
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 991
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da7ec73a71ef5530800000000000000
+      internalID: 3846040521836231384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_22
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 991
+        width: 58
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bb48a331cd6a9a0800000000000000
+      internalID: -6222043860021495023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_23
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 979
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606b5467efc3ac2d0800000000000000
+      internalID: -3257724316845492730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_24
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 991
+        width: 51
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbeb81b844501f50800000000000000
+      internalID: 6850067704423640058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_25
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 991
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f500e4111f1c311f0800000000000000
+      internalID: -1075302644889812897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_26
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 991
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f3bad09cdcef4b0800000000000000
+      internalID: -5404656239396569230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_27
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 983
+        width: 63
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13395b52ce8a190e0800000000000000
+      internalID: -2264843405392243919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_28
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 991
+        width: 50
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceaa95bc8db39140800000000000000
+      internalID: 4725328846081666764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_29
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444b910d1ea0848c0800000000000000
+      internalID: -4014947102825532348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_30
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 45
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39781f9d7837d1a0800000000000000
+      internalID: -6784892201419114178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_31
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 831
+        width: 49
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca60af1e851c28410800000000000000
+      internalID: 1477956215223486124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_32
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 831
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b26506cdcb409cf0800000000000000
+      internalID: -247614632342756684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_33
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 831
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8adceb9003d8560800000000000000
+      internalID: 7317557787960912055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_34
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 831
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a95f2b1b3126e20800000000000000
+      internalID: 3342255527394908714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_35
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 831
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0af374879b76d30800000000000000
+      internalID: 4424709085157367968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_36
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 831
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799ca65efc17681d0800000000000000
+      internalID: -3348864135182235241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_37
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 831
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98b23e7c0fb03210800000000000000
+      internalID: 1310757551942580381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_38
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adf8c2faf514d650800000000000000
+      internalID: 6256649949883727268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_39
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933785eb40e079960800000000000000
+      internalID: 7608565509001868089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_40
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 671
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3edc9f58cd836690800000000000000
+      internalID: -7610083053588914630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_41
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 671
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9737cba63e2e3d0800000000000000
+      internalID: -3178728339402425895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_42
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 671
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e30b6b122563690800000000000000
+      internalID: -7622815014525583743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_43
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 671
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7f1d52dbf0ad270800000000000000
+      internalID: 8275944570304460761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_44
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 671
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aa5e3009ae58000800000000000000
+      internalID: 37694076164090414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_45
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 671
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0357fa8a6bb0ff0800000000000000
+      internalID: -68760533679656760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_46
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 671
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f315bdbbf4b4f6e00800000000000000
+      internalID: 1040132844772086079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_47
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 671
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626b83ace9c1d0a60800000000000000
+      internalID: 7641795611040724518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_48
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77864a2893e96850800000000000000
+      internalID: 6370873390576076671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_49
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22a2797142d47ac0800000000000000
+      internalID: -3858227802097409494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_50
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa08de5718c89e900800000000000000
+      internalID: 714256503572103343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_51
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927290d1c73777cb0800000000000000
+      internalID: -4866293895450253527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_52
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 512
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279cce1fdf4ac9770800000000000000
+      internalID: 8618945197472794994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_53
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 573
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ccc079e9c0b6460800000000000000
+      internalID: 7235891101579398170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_54
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 512
+        width: 53
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20066b301b9f06660800000000000000
+      internalID: 7377170728299683842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_55
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 571
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3006f0838f6305e0800000000000000
+      internalID: -1944588003498917829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_56
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 512
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e9eaca4b7f3000800000000000000
+      internalID: 17868484694893515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_57
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 567
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651ada2090075d840800000000000000
+      internalID: 5248224124772131158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_58
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 512
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990387f89085bc230800000000000000
+      internalID: 3660115920253628569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_59
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 567
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebe068c5f9660120800000000000000
+      internalID: 2379705957461584868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_60
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d43c45bbc5bab40800000000000000
+      internalID: 5452553733512842644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_61
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 574
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811452ce03a7a6100800000000000000
+      internalID: 102028292108140824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_62
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 512
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd63424ab127b0f0800000000000000
+      internalID: -1101374500009447942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_63
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 512
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7444b8959212debc0800000000000000
+      internalID: -3752306453050080185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_64
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 351
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593c2a9da54b89cf0800000000000000
+      internalID: -245247877400312939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_65
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 351
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bb3302763470440800000000000000
+      internalID: 4901960829617027977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_66
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 351
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c79634168193b7e0800000000000000
+      internalID: -1750895825066223675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_67
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 351
+        width: 58
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17a1d1d5b1cd1fa0800000000000000
+      internalID: -5828289356094134497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_68
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 351
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2673bf50848ddd510800000000000000
+      internalID: 1575653248499136354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_69
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 351
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36906ce7abd67ab0800000000000000
+      internalID: -5010576021131323841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_70
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 351
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dd1d1f594ee2ec0800000000000000
+      internalID: -3589680520309383799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_71
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 351
+        width: 52
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd58f814b737b5f10800000000000000
+      internalID: 2259526611274532319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_72
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 351
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7a4efb41492b620800000000000000
+      internalID: 2788453936135448541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_73
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 351
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fe69d711f90c020800000000000000
+      internalID: 2360061102212443904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_74
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581eb26c8a5e12bf0800000000000000
+      internalID: -350746782916157051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_75
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 191
+        width: 45
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0659d3e185c97a7d0800000000000000
+      internalID: -2907183132165958304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_76
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 191
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8653c6a9d7e75dd0800000000000000
+      internalID: -2497272546361911665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_77
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 191
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37eaf9a1828030a10800000000000000
+      internalID: 1874350838254644851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_78
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 191
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ed8ec6ad60fa1c0800000000000000
+      internalID: -4490362768265257437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_79
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 191
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22518cbe47308f610800000000000000
+      internalID: 1655076663765505314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_80
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 191
+        width: 46
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511d2e5d7287ee030800000000000000
+      internalID: 3525887670765146389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_81
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 191
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aea3404c41b1890800000000000000
+      internalID: -7486367123456202195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_82
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 191
+        width: 75
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0fa7c1adb5fd6d0800000000000000
+      internalID: -2963549037447679763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_83
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 191
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3701afa13bea8b940800000000000000
+      internalID: 5312187844758474867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_84
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 31
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b01e4fc8a3b83050800000000000000
+      internalID: 5780567659343909041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_85
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 31
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d70b063a0c2263a0800000000000000
+      internalID: -6673723275441666091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_86
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 31
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72505c1af7b9a5d60800000000000000
+      internalID: 7879781470515299623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_87
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 31
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4e2fab0a221fc0800000000000000
+      internalID: -3525709328605623592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_88
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 30
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a32116af098be090800000000000000
+      internalID: -8004153212417268828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_89
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 21
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbb81f3aa7e45d80800000000000000
+      internalID: -8262724697928975409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_90
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 31
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17826d53dbcc53d10800000000000000
+      internalID: 2104813513889687665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_91
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 31
+        width: 48
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bf5dfcec1dc8910800000000000000
+      internalID: 1841077033868065599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_92
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 31
+        width: 47
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f4e86ed2ca052e0800000000000000
+      internalID: -2139020509859393672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_93
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 24
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07eda927f54784900800000000000000
+      internalID: 668912497957985904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_special_94
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 31
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9460a5bda2c4d83d0800000000000000
+      internalID: -3202820013038107063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slave_special_0: -403087738919816912
+      Slave_special_1: -4584841352601244583
+      Slave_special_10: -3837199685753136007
+      Slave_special_11: -921890749233268482
+      Slave_special_12: 5044099440274219286
+      Slave_special_13: -1456072416716188182
+      Slave_special_14: -1381246676746552939
+      Slave_special_15: -3537014785390329118
+      Slave_special_16: -3385354538712325276
+      Slave_special_17: -3950775446237537441
+      Slave_special_18: 5491767529786218939
+      Slave_special_19: -3470205792470024781
+      Slave_special_2: -1221223129502966781
+      Slave_special_20: 8132818508319152660
+      Slave_special_21: 3846040521836231384
+      Slave_special_22: -6222043860021495023
+      Slave_special_23: -3257724316845492730
+      Slave_special_24: 6850067704423640058
+      Slave_special_25: -1075302644889812897
+      Slave_special_26: -5404656239396569230
+      Slave_special_27: -2264843405392243919
+      Slave_special_28: 4725328846081666764
+      Slave_special_29: -4014947102825532348
+      Slave_special_3: -1178680452227050967
+      Slave_special_30: -6784892201419114178
+      Slave_special_31: 1477956215223486124
+      Slave_special_32: -247614632342756684
+      Slave_special_33: 7317557787960912055
+      Slave_special_34: 3342255527394908714
+      Slave_special_35: 4424709085157367968
+      Slave_special_36: -3348864135182235241
+      Slave_special_37: 1310757551942580381
+      Slave_special_38: 6256649949883727268
+      Slave_special_39: 7608565509001868089
+      Slave_special_4: -4272376426075482223
+      Slave_special_40: -7610083053588914630
+      Slave_special_41: -3178728339402425895
+      Slave_special_42: -7622815014525583743
+      Slave_special_43: 8275944570304460761
+      Slave_special_44: 37694076164090414
+      Slave_special_45: -68760533679656760
+      Slave_special_46: 1040132844772086079
+      Slave_special_47: 7641795611040724518
+      Slave_special_48: 6370873390576076671
+      Slave_special_49: -3858227802097409494
+      Slave_special_5: -3474539961841142363
+      Slave_special_50: 714256503572103343
+      Slave_special_51: -4866293895450253527
+      Slave_special_52: 8618945197472794994
+      Slave_special_53: 7235891101579398170
+      Slave_special_54: 7377170728299683842
+      Slave_special_55: -1944588003498917829
+      Slave_special_56: 17868484694893515
+      Slave_special_57: 5248224124772131158
+      Slave_special_58: 3660115920253628569
+      Slave_special_59: 2379705957461584868
+      Slave_special_6: -5649517469221423255
+      Slave_special_60: 5452553733512842644
+      Slave_special_61: 102028292108140824
+      Slave_special_62: -1101374500009447942
+      Slave_special_63: -3752306453050080185
+      Slave_special_64: -245247877400312939
+      Slave_special_65: 4901960829617027977
+      Slave_special_66: -1750895825066223675
+      Slave_special_67: -5828289356094134497
+      Slave_special_68: 1575653248499136354
+      Slave_special_69: -5010576021131323841
+      Slave_special_7: 6938536374250640906
+      Slave_special_70: -3589680520309383799
+      Slave_special_71: 2259526611274532319
+      Slave_special_72: 2788453936135448541
+      Slave_special_73: 2360061102212443904
+      Slave_special_74: -350746782916157051
+      Slave_special_75: -2907183132165958304
+      Slave_special_76: -2497272546361911665
+      Slave_special_77: 1874350838254644851
+      Slave_special_78: -4490362768265257437
+      Slave_special_79: 1655076663765505314
+      Slave_special_8: -6007999113589519503
+      Slave_special_80: 3525887670765146389
+      Slave_special_81: -7486367123456202195
+      Slave_special_82: -2963549037447679763
+      Slave_special_83: 5312187844758474867
+      Slave_special_84: 5780567659343909041
+      Slave_special_85: -6673723275441666091
+      Slave_special_86: 7879781470515299623
+      Slave_special_87: -3525709328605623592
+      Slave_special_88: -8004153212417268828
+      Slave_special_89: -8262724697928975409
+      Slave_special_9: 1777566109210218358
+      Slave_special_90: 2104813513889687665
+      Slave_special_91: 1841077033868065599
+      Slave_special_92: -2139020509859393672
+      Slave_special_93: 668912497957985904
+      Slave_special_94: -3202820013038107063
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

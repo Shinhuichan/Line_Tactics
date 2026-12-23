@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 4f265d395aabd194795538bf0dd8afc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7117826805228663092
+    second: BaseArcher_idle_0
+  - first:
+      213: 8721399019376046396
+    second: BaseArcher_idle_1
+  - first:
+      213: -4313460537880447358
+    second: BaseArcher_idle_2
+  - first:
+      213: -2874324666044498716
+    second: BaseArcher_idle_3
+  - first:
+      213: -6396576154866845657
+    second: BaseArcher_idle_4
+  - first:
+      213: -6363310430140239334
+    second: BaseArcher_idle_5
+  - first:
+      213: -5048506965961850204
+    second: BaseArcher_idle_6
+  - first:
+      213: 5608521650697350395
+    second: BaseArcher_idle_7
+  - first:
+      213: 1168785770732980024
+    second: BaseArcher_idle_8
+  - first:
+      213: 3076228831190584408
+    second: BaseArcher_idle_9
+  - first:
+      213: -7873997433554249776
+    second: BaseArcher_idle_10
+  - first:
+      213: 5712021027796080979
+    second: BaseArcher_idle_11
+  - first:
+      213: -8458401736246807535
+    second: BaseArcher_idle_12
+  - first:
+      213: -6784568182857028351
+    second: BaseArcher_idle_13
+  - first:
+      213: 3037944955180725913
+    second: BaseArcher_idle_14
+  - first:
+      213: -3562313664725988905
+    second: BaseArcher_idle_15
+  - first:
+      213: 3236283737714468269
+    second: BaseArcher_idle_16
+  - first:
+      213: -1700598587384105833
+    second: BaseArcher_idle_17
+  - first:
+      213: -6490999777098411740
+    second: BaseArcher_idle_18
+  - first:
+      213: -3929017505242636159
+    second: BaseArcher_idle_19
+  - first:
+      213: 6193757075746298171
+    second: BaseArcher_idle_20
+  - first:
+      213: -3857593732348294627
+    second: BaseArcher_idle_21
+  - first:
+      213: -9041310870878878021
+    second: BaseArcher_idle_22
+  - first:
+      213: 7035337737332431187
+    second: BaseArcher_idle_23
+  - first:
+      213: 3500957194439176744
+    second: BaseArcher_idle_24
+  - first:
+      213: 6471529484198598425
+    second: BaseArcher_idle_25
+  - first:
+      213: 5993628149597685025
+    second: BaseArcher_idle_26
+  - first:
+      213: -8225070396231842766
+    second: BaseArcher_idle_27
+  - first:
+      213: -6395976301912161584
+    second: BaseArcher_idle_28
+  - first:
+      213: 3423080584888173376
+    second: BaseArcher_idle_29
+  - first:
+      213: -3767840986382856682
+    second: BaseArcher_idle_30
+  - first:
+      213: 8371680852543138044
+    second: BaseArcher_idle_31
+  - first:
+      213: -6920881531230715517
+    second: BaseArcher_idle_32
+  - first:
+      213: 5279159230950710473
+    second: BaseArcher_idle_33
+  - first:
+      213: 3474982468654202905
+    second: BaseArcher_idle_34
+  - first:
+      213: 7886023590384391411
+    second: BaseArcher_idle_35
+  - first:
+      213: -7660508230985667763
+    second: BaseArcher_idle_36
+  - first:
+      213: 2403010341050785774
+    second: BaseArcher_idle_37
+  - first:
+      213: 960529487108423220
+    second: BaseArcher_idle_38
+  - first:
+      213: -4647264074665741836
+    second: BaseArcher_idle_39
+  - first:
+      213: -5607011467290796457
+    second: BaseArcher_idle_40
+  - first:
+      213: -721203483700961158
+    second: BaseArcher_idle_41
+  - first:
+      213: 4165290763565094284
+    second: BaseArcher_idle_42
+  - first:
+      213: -1451151433622067890
+    second: BaseArcher_idle_43
+  - first:
+      213: 8396913082962501972
+    second: BaseArcher_idle_44
+  - first:
+      213: -4979361518696555671
+    second: BaseArcher_idle_45
+  - first:
+      213: -1234730805284806623
+    second: BaseArcher_idle_46
+  - first:
+      213: -3797984409681767140
+    second: BaseArcher_idle_47
+  - first:
+      213: -4322432391533836153
+    second: BaseArcher_idle_48
+  - first:
+      213: -5513739961397893108
+    second: BaseArcher_idle_49
+  - first:
+      213: 3762077810572497533
+    second: BaseArcher_idle_50
+  - first:
+      213: -2615635118352882836
+    second: BaseArcher_idle_51
+  - first:
+      213: -7015339226879283011
+    second: BaseArcher_idle_52
+  - first:
+      213: 394426450681078744
+    second: BaseArcher_idle_53
+  - first:
+      213: -8789709888331561191
+    second: BaseArcher_idle_54
+  - first:
+      213: -2862320861330928275
+    second: BaseArcher_idle_55
+  - first:
+      213: 5817594405386611428
+    second: BaseArcher_idle_56
+  - first:
+      213: -876219025491545895
+    second: BaseArcher_idle_57
+  - first:
+      213: 4701168232958553520
+    second: BaseArcher_idle_58
+  - first:
+      213: 1327795440354344848
+    second: BaseArcher_idle_59
+  - first:
+      213: -864778684734518192
+    second: BaseArcher_idle_60
+  - first:
+      213: -1336114034912478585
+    second: BaseArcher_idle_61
+  - first:
+      213: 4169050059968948163
+    second: BaseArcher_idle_62
+  - first:
+      213: 9116907341446972769
+    second: BaseArcher_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseArcher_idle_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1148
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431786a74c997c260800000000000000
+      internalID: 7117826805228663092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1148
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31795e3332a80970800000000000000
+      internalID: 8721399019376046396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_2
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1148
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28678f69e728324c0800000000000000
+      internalID: -4313460537880447358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1148
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec364fe1f85c18d0800000000000000
+      internalID: -2874324666044498716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_4
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1148
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7287d6ea0ebca37a0800000000000000
+      internalID: -6396576154866845657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_5
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1148
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12f3f7c0eaf0b7a0800000000000000
+      internalID: -6363310430140239334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1148
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a242cf99a910f9b0800000000000000
+      internalID: -5048506965961850204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1148
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc27e0e9b875dd40800000000000000
+      internalID: 5608521650697350395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 980
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837021b477c583010800000000000000
+      internalID: 1168785770732980024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 980
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c0eeac2d5f0ba20800000000000000
+      internalID: 3076228831190584408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_10
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 980
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d759aa6d01f9b290800000000000000
+      internalID: -7873997433554249776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_11
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 980
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359d8577cdc254f40800000000000000
+      internalID: 5712021027796080979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_12
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 980
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11436777f68bd9a80800000000000000
+      internalID: -8458401736246807535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_13
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 980
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10da3621f2f58d1a0800000000000000
+      internalID: -6784568182857028351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_14
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 980
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996bcbc47d2f82a20800000000000000
+      internalID: 3037944955180725913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 980
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9cc7b889e109ec0800000000000000
+      internalID: -3562313664725988905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_16
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 824
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da528d2b9e699ec20800000000000000
+      internalID: 3236283737714468269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_17
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 824
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794707d48924668e0800000000000000
+      internalID: -1700598587384105833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_18
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 824
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421d8e0f7165be5a0800000000000000
+      internalID: -6490999777098411740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_19
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 824
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180a8b355635979c0800000000000000
+      internalID: -3929017505242636159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_20
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 824
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b399be49e35a4f550800000000000000
+      internalID: 6193757075746298171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_21
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 824
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a4b9750f2177ac0800000000000000
+      internalID: -3857593732348294627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 824
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb603657aafc68280800000000000000
+      internalID: -9041310870878878021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 824
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3599994b56a82a160800000000000000
+      internalID: 7035337737332431187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822356cf406e59030800000000000000
+      internalID: 3500957194439176744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_25
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917df1b37cd7fc950800000000000000
+      internalID: 6471529484198598425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_26
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1254d84eb05ad2350800000000000000
+      internalID: 5993628149597685025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_27
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234050c8d0eaadd80800000000000000
+      internalID: -8225070396231842766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_28
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d285b4d07dec37a0800000000000000
+      internalID: -6395976301912161584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_29
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 660
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043cbcbd7a9318f20800000000000000
+      internalID: 3423080584888173376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_30
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 660
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e0e74f590f5bbc0800000000000000
+      internalID: -3767840986382856682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 660
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8e5cc516f2e2470800000000000000
+      internalID: 8371680852543138044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_32
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3818e6e6ae614ff90800000000000000
+      internalID: -6920881531230715517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc9a81b957534940800000000000000
+      internalID: 5279159230950710473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_34
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91008dcd42e993030800000000000000
+      internalID: 3474982468654202905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_35
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4563b6ca8c07d60800000000000000
+      internalID: 7886023590384391411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_36
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ba42dd95860b590800000000000000
+      internalID: -7660508230985667763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_37
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef1ce96c25395120800000000000000
+      internalID: 2403010341050785774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 508
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eb26bba7c745d00800000000000000
+      internalID: 960529487108423220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 508
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f13d1442f9918fb0800000000000000
+      internalID: -4647264074665741836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e179817c4ef22b0800000000000000
+      internalID: -5607011467290796457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_41
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70ea3fa045cdf5f0800000000000000
+      internalID: -721203483700961158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_42
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85538c71e51ec930800000000000000
+      internalID: 4165290763565094284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_43
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4568aba5797cdbe0800000000000000
+      internalID: -1451151433622067890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_44
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4516fcfc5f3d78470800000000000000
+      internalID: 8396913082962501972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_45
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 340
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b97dd9411c5eab0800000000000000
+      internalID: -4979361518696555671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_46
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 340
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12064cddfda5ddee0800000000000000
+      internalID: -1234730805284806623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 340
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15527e4d49da4bc0800000000000000
+      internalID: -3797984409681767140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_48
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 184
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788cbf024a2a304c0800000000000000
+      internalID: -4322432391533836153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_49
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 184
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08a009d7b24b73b0800000000000000
+      internalID: -5513739961397893108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_50
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 184
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729d8c16d5953430800000000000000
+      internalID: 3762077810572497533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_51
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 184
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c632a84d7b563bbd0800000000000000
+      internalID: -2615635118352882836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_52
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 184
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db03ffa542284ae90800000000000000
+      internalID: -7015339226879283011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_53
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 184
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d32dd264c8497500800000000000000
+      internalID: 394426450681078744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 184
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917424b2d6da40680800000000000000
+      internalID: -8789709888331561191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 184
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d0e23875ef648d0800000000000000
+      internalID: -2862320861330928275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_56
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 20
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea6e5ce94f3cb050800000000000000
+      internalID: 5817594405386611428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_57
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 20
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d03320507b07d3f0800000000000000
+      internalID: -876219025491545895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_58
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 20
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd68da9997ed3140800000000000000
+      internalID: 4701168232958553520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_59
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 20
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f34b40be64d6210800000000000000
+      internalID: 1327795440354344848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_60
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 20
+        width: 84
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cc1173e50bff3f0800000000000000
+      internalID: -864778684734518192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_61
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 20
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ab0a14d5b257de0800000000000000
+      internalID: -1336114034912478585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_62
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 20
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c72543e0f07bd930800000000000000
+      internalID: 4169050059968948163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 20
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16509117ce2c58e70800000000000000
+      internalID: 9116907341446972769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseArcher_idle_0: 7117826805228663092
+      BaseArcher_idle_1: 8721399019376046396
+      BaseArcher_idle_10: -7873997433554249776
+      BaseArcher_idle_11: 5712021027796080979
+      BaseArcher_idle_12: -8458401736246807535
+      BaseArcher_idle_13: -6784568182857028351
+      BaseArcher_idle_14: 3037944955180725913
+      BaseArcher_idle_15: -3562313664725988905
+      BaseArcher_idle_16: 3236283737714468269
+      BaseArcher_idle_17: -1700598587384105833
+      BaseArcher_idle_18: -6490999777098411740
+      BaseArcher_idle_19: -3929017505242636159
+      BaseArcher_idle_2: -4313460537880447358
+      BaseArcher_idle_20: 6193757075746298171
+      BaseArcher_idle_21: -3857593732348294627
+      BaseArcher_idle_22: -9041310870878878021
+      BaseArcher_idle_23: 7035337737332431187
+      BaseArcher_idle_24: 3500957194439176744
+      BaseArcher_idle_25: 6471529484198598425
+      BaseArcher_idle_26: 5993628149597685025
+      BaseArcher_idle_27: -8225070396231842766
+      BaseArcher_idle_28: -6395976301912161584
+      BaseArcher_idle_29: 3423080584888173376
+      BaseArcher_idle_3: -2874324666044498716
+      BaseArcher_idle_30: -3767840986382856682
+      BaseArcher_idle_31: 8371680852543138044
+      BaseArcher_idle_32: -6920881531230715517
+      BaseArcher_idle_33: 5279159230950710473
+      BaseArcher_idle_34: 3474982468654202905
+      BaseArcher_idle_35: 7886023590384391411
+      BaseArcher_idle_36: -7660508230985667763
+      BaseArcher_idle_37: 2403010341050785774
+      BaseArcher_idle_38: 960529487108423220
+      BaseArcher_idle_39: -4647264074665741836
+      BaseArcher_idle_4: -6396576154866845657
+      BaseArcher_idle_40: -5607011467290796457
+      BaseArcher_idle_41: -721203483700961158
+      BaseArcher_idle_42: 4165290763565094284
+      BaseArcher_idle_43: -1451151433622067890
+      BaseArcher_idle_44: 8396913082962501972
+      BaseArcher_idle_45: -4979361518696555671
+      BaseArcher_idle_46: -1234730805284806623
+      BaseArcher_idle_47: -3797984409681767140
+      BaseArcher_idle_48: -4322432391533836153
+      BaseArcher_idle_49: -5513739961397893108
+      BaseArcher_idle_5: -6363310430140239334
+      BaseArcher_idle_50: 3762077810572497533
+      BaseArcher_idle_51: -2615635118352882836
+      BaseArcher_idle_52: -7015339226879283011
+      BaseArcher_idle_53: 394426450681078744
+      BaseArcher_idle_54: -8789709888331561191
+      BaseArcher_idle_55: -2862320861330928275
+      BaseArcher_idle_56: 5817594405386611428
+      BaseArcher_idle_57: -876219025491545895
+      BaseArcher_idle_58: 4701168232958553520
+      BaseArcher_idle_59: 1327795440354344848
+      BaseArcher_idle_6: -5048506965961850204
+      BaseArcher_idle_60: -864778684734518192
+      BaseArcher_idle_61: -1336114034912478585
+      BaseArcher_idle_62: 4169050059968948163
+      BaseArcher_idle_63: 9116907341446972769
+      BaseArcher_idle_7: 5608521650697350395
+      BaseArcher_idle_8: 1168785770732980024
+      BaseArcher_idle_9: 3076228831190584408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

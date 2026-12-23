@@ -1,0 +1,3198 @@
+fileFormatVersion: 2
+guid: 581f8fdbb0bd9684babd9604ebfb0292
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8373463440835663925
+    second: Balloon_walk_0
+  - first:
+      213: -2507946429811324813
+    second: Balloon_walk_1
+  - first:
+      213: 9245538112502649
+    second: Balloon_walk_2
+  - first:
+      213: -3956463268720645523
+    second: Balloon_walk_3
+  - first:
+      213: 350904085562522612
+    second: Balloon_walk_4
+  - first:
+      213: 5220596294782988783
+    second: Balloon_walk_5
+  - first:
+      213: -6554590185145190768
+    second: Balloon_walk_6
+  - first:
+      213: -5917401567200806736
+    second: Balloon_walk_7
+  - first:
+      213: -8811445334848243322
+    second: Balloon_walk_8
+  - first:
+      213: -9167638715336470250
+    second: Balloon_walk_9
+  - first:
+      213: -5933447036604900962
+    second: Balloon_walk_10
+  - first:
+      213: -1418241676977011568
+    second: Balloon_walk_11
+  - first:
+      213: -7467042706687411815
+    second: Balloon_walk_12
+  - first:
+      213: 6957250781464870394
+    second: Balloon_walk_13
+  - first:
+      213: 3399429528155084123
+    second: Balloon_walk_14
+  - first:
+      213: -6582296159752020025
+    second: Balloon_walk_15
+  - first:
+      213: 6764301163302683630
+    second: Balloon_walk_16
+  - first:
+      213: 4204186481596223657
+    second: Balloon_walk_17
+  - first:
+      213: -7465349378163479415
+    second: Balloon_walk_18
+  - first:
+      213: 8027387872675027681
+    second: Balloon_walk_19
+  - first:
+      213: -3048098879731631451
+    second: Balloon_walk_20
+  - first:
+      213: -574916957713054552
+    second: Balloon_walk_21
+  - first:
+      213: 8138084651862043586
+    second: Balloon_walk_22
+  - first:
+      213: -5966752741498040160
+    second: Balloon_walk_23
+  - first:
+      213: 1801246343554521669
+    second: Balloon_walk_24
+  - first:
+      213: -91510334309480412
+    second: Balloon_walk_25
+  - first:
+      213: -2729034886865812185
+    second: Balloon_walk_26
+  - first:
+      213: -5722923650829031175
+    second: Balloon_walk_27
+  - first:
+      213: -8552817355387525950
+    second: Balloon_walk_28
+  - first:
+      213: 1640932334194686927
+    second: Balloon_walk_29
+  - first:
+      213: 420118497115301055
+    second: Balloon_walk_30
+  - first:
+      213: 8922562758910764521
+    second: Balloon_walk_31
+  - first:
+      213: 3233698525663167276
+    second: Balloon_walk_32
+  - first:
+      213: -5486010360059913346
+    second: Balloon_walk_33
+  - first:
+      213: 3960359733316267390
+    second: Balloon_walk_34
+  - first:
+      213: -6683132203925019104
+    second: Balloon_walk_35
+  - first:
+      213: -4959511281144533166
+    second: Balloon_walk_36
+  - first:
+      213: 6922933572549136452
+    second: Balloon_walk_37
+  - first:
+      213: 4758176223144362252
+    second: Balloon_walk_38
+  - first:
+      213: 2193183831197046969
+    second: Balloon_walk_39
+  - first:
+      213: 6623371006586592191
+    second: Balloon_walk_40
+  - first:
+      213: 8366949286780471548
+    second: Balloon_walk_41
+  - first:
+      213: -8208898438679938941
+    second: Balloon_walk_42
+  - first:
+      213: -7059855835600138296
+    second: Balloon_walk_43
+  - first:
+      213: 3320851378965442518
+    second: Balloon_walk_44
+  - first:
+      213: 6533623570147252415
+    second: Balloon_walk_45
+  - first:
+      213: 212041349061645867
+    second: Balloon_walk_46
+  - first:
+      213: -477486062101952191
+    second: Balloon_walk_47
+  - first:
+      213: 256107476594079819
+    second: Balloon_walk_48
+  - first:
+      213: -3396651188093883426
+    second: Balloon_walk_49
+  - first:
+      213: -4249959951661815086
+    second: Balloon_walk_50
+  - first:
+      213: -1730048458828141468
+    second: Balloon_walk_51
+  - first:
+      213: -8590430693271997245
+    second: Balloon_walk_52
+  - first:
+      213: -5819188308931108544
+    second: Balloon_walk_53
+  - first:
+      213: 2285127615028727751
+    second: Balloon_walk_54
+  - first:
+      213: -3030314450954277573
+    second: Balloon_walk_55
+  - first:
+      213: 2155886506828434354
+    second: Balloon_walk_56
+  - first:
+      213: 4842632521057920885
+    second: Balloon_walk_57
+  - first:
+      213: 7380614805344719593
+    second: Balloon_walk_58
+  - first:
+      213: 2726083291400994586
+    second: Balloon_walk_59
+  - first:
+      213: -4331610364016147762
+    second: Balloon_walk_60
+  - first:
+      213: -6220790166459346599
+    second: Balloon_walk_61
+  - first:
+      213: -6123716687528053719
+    second: Balloon_walk_62
+  - first:
+      213: 4949559284669615332
+    second: Balloon_walk_63
+  - first:
+      213: 685655154521237568
+    second: Balloon_walk_64
+  - first:
+      213: -8261977099850167849
+    second: Balloon_walk_65
+  - first:
+      213: -6727213854447731725
+    second: Balloon_walk_66
+  - first:
+      213: -6475267918208277267
+    second: Balloon_walk_67
+  - first:
+      213: -747272153074787368
+    second: Balloon_walk_68
+  - first:
+      213: -3174929570875371108
+    second: Balloon_walk_69
+  - first:
+      213: -3221675363469814679
+    second: Balloon_walk_70
+  - first:
+      213: -8869704964247750657
+    second: Balloon_walk_71
+  - first:
+      213: -7218923001982496762
+    second: Balloon_walk_72
+  - first:
+      213: -4052654007655276639
+    second: Balloon_walk_73
+  - first:
+      213: 1377633166220082084
+    second: Balloon_walk_74
+  - first:
+      213: 242749063987349534
+    second: Balloon_walk_75
+  - first:
+      213: -1252161387190724932
+    second: Balloon_walk_76
+  - first:
+      213: -6777320083968835336
+    second: Balloon_walk_77
+  - first:
+      213: 4527802596872965347
+    second: Balloon_walk_78
+  - first:
+      213: 5683696788768283587
+    second: Balloon_walk_79
+  - first:
+      213: -6966389261597490176
+    second: Balloon_walk_80
+  - first:
+      213: -1444685365889671284
+    second: Balloon_walk_81
+  - first:
+      213: -8161357794349710095
+    second: Balloon_walk_82
+  - first:
+      213: 5920520258632389539
+    second: Balloon_walk_83
+  - first:
+      213: -7269033789651522775
+    second: Balloon_walk_84
+  - first:
+      213: -8864999605133778720
+    second: Balloon_walk_85
+  - first:
+      213: -829896593940390302
+    second: Balloon_walk_86
+  - first:
+      213: -709048307272254523
+    second: Balloon_walk_87
+  - first:
+      213: -2907875470359830000
+    second: Balloon_walk_88
+  - first:
+      213: -4833631177581558273
+    second: Balloon_walk_89
+  - first:
+      213: 8108872516208499993
+    second: Balloon_walk_90
+  - first:
+      213: 948301002564031816
+    second: Balloon_walk_91
+  - first:
+      213: -4139864416986648178
+    second: Balloon_walk_92
+  - first:
+      213: -1943811448694738073
+    second: Balloon_walk_93
+  - first:
+      213: -1215917544806343261
+    second: Balloon_walk_94
+  - first:
+      213: 5466940203288095194
+    second: Balloon_walk_95
+  - first:
+      213: -2612390671630164136
+    second: Balloon_walk_96
+  - first:
+      213: -2936692215702222155
+    second: Balloon_walk_97
+  - first:
+      213: -110443436494636496
+    second: Balloon_walk_98
+  - first:
+      213: 4597937725647457187
+    second: Balloon_walk_99
+  - first:
+      213: 1654533919178915099
+    second: Balloon_walk_100
+  - first:
+      213: 374073213488391728
+    second: Balloon_walk_101
+  - first:
+      213: -8891965424916468909
+    second: Balloon_walk_102
+  - first:
+      213: -5571849255729185204
+    second: Balloon_walk_103
+  - first:
+      213: 3984563829733829779
+    second: Balloon_walk_104
+  - first:
+      213: 8063106094806873021
+    second: Balloon_walk_105
+  - first:
+      213: -7480935101804909251
+    second: Balloon_walk_106
+  - first:
+      213: -5556980396102375288
+    second: Balloon_walk_107
+  - first:
+      213: 3375218505825670359
+    second: Balloon_walk_108
+  - first:
+      213: 8428774402351276371
+    second: Balloon_walk_109
+  - first:
+      213: -8755686878687997251
+    second: Balloon_walk_110
+  - first:
+      213: 8200020199154296607
+    second: Balloon_walk_111
+  - first:
+      213: 5306657878421592310
+    second: Balloon_walk_112
+  - first:
+      213: -2647913777447163083
+    second: Balloon_walk_113
+  - first:
+      213: -8449429732794254498
+    second: Balloon_walk_114
+  - first:
+      213: -3481978063369750059
+    second: Balloon_walk_115
+  - first:
+      213: 5571377514114904029
+    second: Balloon_walk_116
+  - first:
+      213: -4333380845663333960
+    second: Balloon_walk_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Balloon_walk_0
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2392
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc725457d5b7bcb80800000000000000
+      internalID: -8373463440835663925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_1
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 2394
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378036f720cf13dd0800000000000000
+      internalID: -2507946429811324813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_2
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 2392
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bf3f694c8d02000800000000000000
+      internalID: 9245538112502649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_3
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 2391
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a660d8e91d719c0800000000000000
+      internalID: -3956463268720645523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2392
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbff2a1869aed400800000000000000
+      internalID: 350904085562522612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 2394
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1b2429ba8437840800000000000000
+      internalID: 5220596294782988783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_6
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 2392
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b82e44fa6905a0800000000000000
+      internalID: -6554590185145190768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_7
+      rect:
+        serializedVersion: 2
+        x: 2394
+        y: 2391
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8f7a950aa21eda0800000000000000
+      internalID: -5917401567200806736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_8
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689f89a272577b580800000000000000
+      internalID: -8811445334848243322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_9
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611504f192106c080800000000000000
+      internalID: -9167638715336470250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_10
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9912916b5928ada0800000000000000
+      internalID: -5933447036604900962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_11
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094812e75b4615ce0800000000000000
+      internalID: -1418241676977011568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999b939683cbf5890800000000000000
+      internalID: -7467042706687411815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdb58289be1d8060800000000000000
+      internalID: 6957250781464870394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_14
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5558a815233d2f20800000000000000
+      internalID: 3399429528155084123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_15
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 2362
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf1097648cf6a4a0800000000000000
+      internalID: -6582296159752020025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_16
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2063
+        width: 92
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee30b68b110afdd50800000000000000
+      internalID: 6764301163302683630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_17
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0da0d8455485a30800000000000000
+      internalID: 4204186481596223657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 2065
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ce16e2b40c56890800000000000000
+      internalID: -7465349378163479415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_19
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ead2114db2076f60800000000000000
+      internalID: 8027387872675027681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_20
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2063
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa7459e73af2b5d0800000000000000
+      internalID: -3048098879731631451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_21
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a44a20b21c7508f0800000000000000
+      internalID: -574916957713054552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 2062
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbab4a9fd840f070800000000000000
+      internalID: 8138084651862043586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0db6caef5d13da0800000000000000
+      internalID: -5966752741498040160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_24
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 2063
+        width: 92
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ad98c81005ff810800000000000000
+      internalID: 1801246343554521669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_25
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428c436f5d3eabef0800000000000000
+      internalID: -91510334309480412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_26
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 2065
+        width: 92
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72507bcba35802ad0800000000000000
+      internalID: -2729034886865812185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_27
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f867abc2471490b0800000000000000
+      internalID: -5722923650829031175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_28
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 2063
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4a4571ee94e4980800000000000000
+      internalID: -8552817355387525950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_29
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb70209343c5c610800000000000000
+      internalID: 1640932334194686927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_30
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 2061
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4e0281c8f84d500800000000000000
+      internalID: 420118497115301055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_31
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 2037
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e561033e8f43db70800000000000000
+      internalID: 8922562758910764521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1712
+        width: 93
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c238bdc1da760ec20800000000000000
+      internalID: 3233698525663167276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_33
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1712
+        width: 93
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b1486c4a6cdd3b0800000000000000
+      internalID: -5486010360059913346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_34
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1712
+        width: 93
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7da31fc13606f630800000000000000
+      internalID: 3960359733316267390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_35
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1712
+        width: 92
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02663165baeb043a0800000000000000
+      internalID: -6683132203925019104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1712
+        width: 93
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f66d334c64c2bb0800000000000000
+      internalID: -4959511281144533166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 1712
+        width: 93
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440da6ba763331060800000000000000
+      internalID: 6922933572549136452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_38
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1712
+        width: 92
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01ca37a010780240800000000000000
+      internalID: 4758176223144362252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_39
+      rect:
+        serializedVersion: 2
+        x: 2403
+        y: 1712
+        width: 93
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b851a11311cf6e10800000000000000
+      internalID: 2193183831197046969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_40
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1413
+        width: 92
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb173f96d0faeb50800000000000000
+      internalID: 6623371006586592191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_41
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8024cdb006d1470800000000000000
+      internalID: 8366949286780471548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_42
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1415
+        width: 93
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3883935dc52241e80800000000000000
+      internalID: -8208898438679938941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_43
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfc591b58a560e90800000000000000
+      internalID: -7059855835600138296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_44
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1413
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfe91b0cb8061e20800000000000000
+      internalID: 3320851378965442518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_45
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb81fba35081caa50800000000000000
+      internalID: 6533623570147252415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 1387
+        width: 92
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b269388cb7251f200800000000000000
+      internalID: 212041349061645867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 1413
+        width: 92
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1498633d4f0af59f0800000000000000
+      internalID: -477486062101952191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_48
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4836be9460ed8300800000000000000
+      internalID: 256107476594079819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_49
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 1415
+        width: 92
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb61cb9dbbacd0d0800000000000000
+      internalID: -3396651188093883426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_50
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daaf83f0fb1505c0800000000000000
+      internalID: -4249959951661815086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_51
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1413
+        width: 93
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c2657c712adf7e0800000000000000
+      internalID: -1730048458828141468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_52
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1387
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4f8eb6cc8a8c880800000000000000
+      internalID: -8590430693271997245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_53
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 1387
+        width: 92
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0412e0d70171e3fa0800000000000000
+      internalID: -5819188308931108544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_54
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1095
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf0930757766bf10800000000000000
+      internalID: 2285127615028727751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_55
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1096
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d2329ef0922f5d0800000000000000
+      internalID: -3030314450954277573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_56
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1095
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb01970b5f3bed10800000000000000
+      internalID: 2155886506828434354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_57
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1093
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577696bde9c743340800000000000000
+      internalID: 4842632521057920885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_58
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1095
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e29f80bf063d6660800000000000000
+      internalID: 7380614805344719593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1096
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f75146f4ef4d520800000000000000
+      internalID: 2726083291400994586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_60
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 1095
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2ca63e25703e3c0800000000000000
+      internalID: -4331610364016147762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_61
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 1093
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95192f18d405ba9a0800000000000000
+      internalID: -6220790166459346599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_62
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92432c61e10340ba0800000000000000
+      internalID: -6123716687528053719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_63
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec087d02fd50b440800000000000000
+      internalID: 4949559284669615332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_64
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04867a3fabfe38900800000000000000
+      internalID: 685655154521237568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_65
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9c40df99f875d80800000000000000
+      internalID: -8261977099850167849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_66
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb7e8544a224a2a0800000000000000
+      internalID: -6727213854447731725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_67
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de466b5c22a3326a0800000000000000
+      internalID: -6475267918208277267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_68
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db9f6d9fe721a5f0800000000000000
+      internalID: -747272153074787368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_69
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1062
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c911715706260f3d0800000000000000
+      internalID: -3174929570875371108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_70
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 769
+        width: 92
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96411ca735f4a43d0800000000000000
+      internalID: -3221675363469814679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_71
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 771
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff77e77245a78e480800000000000000
+      internalID: -8869704964247750657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_72
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 770
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600dfe5f6cb31db90800000000000000
+      internalID: -7218923001982496762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_73
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 768
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afd424e6a412c7c0800000000000000
+      internalID: -4052654007655276639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_74
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 769
+        width: 92
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab385fc0165e1310800000000000000
+      internalID: 1377633166220082084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_75
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 771
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e184680dcfa6e5300800000000000000
+      internalID: 242749063987349534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_76
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 769
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb659034add6f9ee0800000000000000
+      internalID: -1252161387190724932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_77
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 767
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0cae99a4f12f1a0800000000000000
+      internalID: -6777320083968835336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_78
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec44b7f87cf5de30800000000000000
+      internalID: 4527802596872965347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_79
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbdf89ad1c80ee40800000000000000
+      internalID: 5683696788768283587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_80
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c26740e9625f90800000000000000
+      internalID: -6966389261597490176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_81
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fd0f1605273fbe0800000000000000
+      internalID: -1444685365889671284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_82
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f48be6a3580dbe80800000000000000
+      internalID: -8161357794349710095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_83
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a399459ec9e92250800000000000000
+      internalID: 5920520258632389539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_84
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b628308443f1b90800000000000000
+      internalID: -7269033789651522775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_85
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 737
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0e502f3d139f480800000000000000
+      internalID: -8864999605133778720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_86
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 443
+        width: 93
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e50edd17d9b74f0800000000000000
+      internalID: -829896593940390302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_87
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 445
+        width: 93
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbf17c3254f826f0800000000000000
+      internalID: -709048307272254523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_88
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 444
+        width: 92
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01261229aa625a7d0800000000000000
+      internalID: -2907875470359830000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_89
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 442
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff58ffcbd0e7becb0800000000000000
+      internalID: -4833631177581558273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_90
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 443
+        width: 93
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d19814790888070800000000000000
+      internalID: 8108872516208499993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_91
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 445
+        width: 93
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845d9fdccba092d00800000000000000
+      internalID: 948301002564031816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_92
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 443
+        width: 92
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e813b372f3f3c86c0800000000000000
+      internalID: -4139864416986648178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_93
+      rect:
+        serializedVersion: 2
+        x: 2380
+        y: 441
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763763249c13605e0800000000000000
+      internalID: -1943811448694738073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_94
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad17a96f61302fe0800000000000000
+      internalID: -1215917544806343261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_95
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9e94956297edb40800000000000000
+      internalID: 5466940203288095194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_96
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f90f2768ceebbd0800000000000000
+      internalID: -2612390671630164136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_97
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba0a643df5ce37d0800000000000000
+      internalID: -2936692215702222155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_98
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ab6f79740a77ef0800000000000000
+      internalID: -110443436494636496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_99
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab859420082fcf30800000000000000
+      internalID: 4597937725647457187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_100
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d7e7955d516f610800000000000000
+      internalID: 1654533919178915099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_101
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 412
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036e6f11b99f03500800000000000000
+      internalID: 374073213488391728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_102
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 117
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b6cc4ce84699480800000000000000
+      internalID: -8891965424916468909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_103
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 119
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ebc327f90dca2b0800000000000000
+      internalID: -5571849255729185204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_104
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 118
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ca72821b30c4730800000000000000
+      internalID: 3984563829733829779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_105
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 116
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db33047e548e5ef60800000000000000
+      internalID: 8063106094806873021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_106
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 117
+        width: 92
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dea2d19216e2890800000000000000
+      internalID: -7480935101804909251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_107
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 119
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888228a95c3a1e2b0800000000000000
+      internalID: -5556980396102375288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_108
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 117
+        width: 93
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4501f295f27de20800000000000000
+      internalID: 3375218505825670359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_109
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 116
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351ad0059a509f470800000000000000
+      internalID: 8428774402351276371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_110
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2d0476c2d8d7680800000000000000
+      internalID: -8755686878687997251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_111
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17ae91fce25cc170800000000000000
+      internalID: 8200020199154296607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_112
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d8db793905a940800000000000000
+      internalID: 5306657878421592310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_113
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b266bd278b04bd0800000000000000
+      internalID: -2647913777447163083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_114
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bbc2ecc689dba80800000000000000
+      internalID: -8449429732794254498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_115
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9b42156678dafc0800000000000000
+      internalID: -3481978063369750059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_116
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfea66a452815d40800000000000000
+      internalID: 5571377514114904029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_walk_117
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 87
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b151c1841dbcd3c0800000000000000
+      internalID: -4333380845663333960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Balloon_walk_0: -8373463440835663925
+      Balloon_walk_1: -2507946429811324813
+      Balloon_walk_10: -5933447036604900962
+      Balloon_walk_100: 1654533919178915099
+      Balloon_walk_101: 374073213488391728
+      Balloon_walk_102: -8891965424916468909
+      Balloon_walk_103: -5571849255729185204
+      Balloon_walk_104: 3984563829733829779
+      Balloon_walk_105: 8063106094806873021
+      Balloon_walk_106: -7480935101804909251
+      Balloon_walk_107: -5556980396102375288
+      Balloon_walk_108: 3375218505825670359
+      Balloon_walk_109: 8428774402351276371
+      Balloon_walk_11: -1418241676977011568
+      Balloon_walk_110: -8755686878687997251
+      Balloon_walk_111: 8200020199154296607
+      Balloon_walk_112: 5306657878421592310
+      Balloon_walk_113: -2647913777447163083
+      Balloon_walk_114: -8449429732794254498
+      Balloon_walk_115: -3481978063369750059
+      Balloon_walk_116: 5571377514114904029
+      Balloon_walk_117: -4333380845663333960
+      Balloon_walk_12: -7467042706687411815
+      Balloon_walk_13: 6957250781464870394
+      Balloon_walk_14: 3399429528155084123
+      Balloon_walk_15: -6582296159752020025
+      Balloon_walk_16: 6764301163302683630
+      Balloon_walk_17: 4204186481596223657
+      Balloon_walk_18: -7465349378163479415
+      Balloon_walk_19: 8027387872675027681
+      Balloon_walk_2: 9245538112502649
+      Balloon_walk_20: -3048098879731631451
+      Balloon_walk_21: -574916957713054552
+      Balloon_walk_22: 8138084651862043586
+      Balloon_walk_23: -5966752741498040160
+      Balloon_walk_24: 1801246343554521669
+      Balloon_walk_25: -91510334309480412
+      Balloon_walk_26: -2729034886865812185
+      Balloon_walk_27: -5722923650829031175
+      Balloon_walk_28: -8552817355387525950
+      Balloon_walk_29: 1640932334194686927
+      Balloon_walk_3: -3956463268720645523
+      Balloon_walk_30: 420118497115301055
+      Balloon_walk_31: 8922562758910764521
+      Balloon_walk_32: 3233698525663167276
+      Balloon_walk_33: -5486010360059913346
+      Balloon_walk_34: 3960359733316267390
+      Balloon_walk_35: -6683132203925019104
+      Balloon_walk_36: -4959511281144533166
+      Balloon_walk_37: 6922933572549136452
+      Balloon_walk_38: 4758176223144362252
+      Balloon_walk_39: 2193183831197046969
+      Balloon_walk_4: 350904085562522612
+      Balloon_walk_40: 6623371006586592191
+      Balloon_walk_41: 8366949286780471548
+      Balloon_walk_42: -8208898438679938941
+      Balloon_walk_43: -7059855835600138296
+      Balloon_walk_44: 3320851378965442518
+      Balloon_walk_45: 6533623570147252415
+      Balloon_walk_46: 212041349061645867
+      Balloon_walk_47: -477486062101952191
+      Balloon_walk_48: 256107476594079819
+      Balloon_walk_49: -3396651188093883426
+      Balloon_walk_5: 5220596294782988783
+      Balloon_walk_50: -4249959951661815086
+      Balloon_walk_51: -1730048458828141468
+      Balloon_walk_52: -8590430693271997245
+      Balloon_walk_53: -5819188308931108544
+      Balloon_walk_54: 2285127615028727751
+      Balloon_walk_55: -3030314450954277573
+      Balloon_walk_56: 2155886506828434354
+      Balloon_walk_57: 4842632521057920885
+      Balloon_walk_58: 7380614805344719593
+      Balloon_walk_59: 2726083291400994586
+      Balloon_walk_6: -6554590185145190768
+      Balloon_walk_60: -4331610364016147762
+      Balloon_walk_61: -6220790166459346599
+      Balloon_walk_62: -6123716687528053719
+      Balloon_walk_63: 4949559284669615332
+      Balloon_walk_64: 685655154521237568
+      Balloon_walk_65: -8261977099850167849
+      Balloon_walk_66: -6727213854447731725
+      Balloon_walk_67: -6475267918208277267
+      Balloon_walk_68: -747272153074787368
+      Balloon_walk_69: -3174929570875371108
+      Balloon_walk_7: -5917401567200806736
+      Balloon_walk_70: -3221675363469814679
+      Balloon_walk_71: -8869704964247750657
+      Balloon_walk_72: -7218923001982496762
+      Balloon_walk_73: -4052654007655276639
+      Balloon_walk_74: 1377633166220082084
+      Balloon_walk_75: 242749063987349534
+      Balloon_walk_76: -1252161387190724932
+      Balloon_walk_77: -6777320083968835336
+      Balloon_walk_78: 4527802596872965347
+      Balloon_walk_79: 5683696788768283587
+      Balloon_walk_8: -8811445334848243322
+      Balloon_walk_80: -6966389261597490176
+      Balloon_walk_81: -1444685365889671284
+      Balloon_walk_82: -8161357794349710095
+      Balloon_walk_83: 5920520258632389539
+      Balloon_walk_84: -7269033789651522775
+      Balloon_walk_85: -8864999605133778720
+      Balloon_walk_86: -829896593940390302
+      Balloon_walk_87: -709048307272254523
+      Balloon_walk_88: -2907875470359830000
+      Balloon_walk_89: -4833631177581558273
+      Balloon_walk_9: -9167638715336470250
+      Balloon_walk_90: 8108872516208499993
+      Balloon_walk_91: 948301002564031816
+      Balloon_walk_92: -4139864416986648178
+      Balloon_walk_93: -1943811448694738073
+      Balloon_walk_94: -1215917544806343261
+      Balloon_walk_95: 5466940203288095194
+      Balloon_walk_96: -2612390671630164136
+      Balloon_walk_97: -2936692215702222155
+      Balloon_walk_98: -110443436494636496
+      Balloon_walk_99: 4597937725647457187
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

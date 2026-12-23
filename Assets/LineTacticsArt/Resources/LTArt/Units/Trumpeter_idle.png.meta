@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 42bee6366fbff9f4c8ac520ee2597055
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3433625689151945209
+    second: Trumpeter_idle_0
+  - first:
+      213: -5761038347960386193
+    second: Trumpeter_idle_1
+  - first:
+      213: -4095986521417871032
+    second: Trumpeter_idle_2
+  - first:
+      213: 1355709562968640548
+    second: Trumpeter_idle_3
+  - first:
+      213: -5713280401284286427
+    second: Trumpeter_idle_4
+  - first:
+      213: -6117347555089096868
+    second: Trumpeter_idle_5
+  - first:
+      213: 6642111652787742649
+    second: Trumpeter_idle_6
+  - first:
+      213: 1579441977916917021
+    second: Trumpeter_idle_7
+  - first:
+      213: 5499682158477055969
+    second: Trumpeter_idle_8
+  - first:
+      213: 5796181264323624875
+    second: Trumpeter_idle_9
+  - first:
+      213: -5946222175206181693
+    second: Trumpeter_idle_10
+  - first:
+      213: 1010410698150248945
+    second: Trumpeter_idle_11
+  - first:
+      213: -5449198122996111613
+    second: Trumpeter_idle_12
+  - first:
+      213: -5923931098995201486
+    second: Trumpeter_idle_13
+  - first:
+      213: -2143017249900662063
+    second: Trumpeter_idle_14
+  - first:
+      213: -6364433752707915897
+    second: Trumpeter_idle_15
+  - first:
+      213: -2280384789556331379
+    second: Trumpeter_idle_16
+  - first:
+      213: -629680235825153530
+    second: Trumpeter_idle_17
+  - first:
+      213: -1646127514773707742
+    second: Trumpeter_idle_18
+  - first:
+      213: -7194653935454978500
+    second: Trumpeter_idle_19
+  - first:
+      213: 3704191063536851072
+    second: Trumpeter_idle_20
+  - first:
+      213: -7453678200521864685
+    second: Trumpeter_idle_21
+  - first:
+      213: 5275282754075084013
+    second: Trumpeter_idle_22
+  - first:
+      213: 6956590042504752247
+    second: Trumpeter_idle_23
+  - first:
+      213: -6529473840627497539
+    second: Trumpeter_idle_24
+  - first:
+      213: -2469609337754124136
+    second: Trumpeter_idle_25
+  - first:
+      213: -3925829546120154699
+    second: Trumpeter_idle_26
+  - first:
+      213: -35185078087969845
+    second: Trumpeter_idle_27
+  - first:
+      213: -2844583066109108993
+    second: Trumpeter_idle_28
+  - first:
+      213: -2964473164824379919
+    second: Trumpeter_idle_29
+  - first:
+      213: 5521154785291462671
+    second: Trumpeter_idle_30
+  - first:
+      213: -3507472509605909734
+    second: Trumpeter_idle_31
+  - first:
+      213: 5101655392158130064
+    second: Trumpeter_idle_32
+  - first:
+      213: 4638984749054701542
+    second: Trumpeter_idle_33
+  - first:
+      213: 6519580442931278718
+    second: Trumpeter_idle_34
+  - first:
+      213: 1064281441359916479
+    second: Trumpeter_idle_35
+  - first:
+      213: 166653733778080658
+    second: Trumpeter_idle_36
+  - first:
+      213: -8934691995648639985
+    second: Trumpeter_idle_37
+  - first:
+      213: 1383463964774474776
+    second: Trumpeter_idle_38
+  - first:
+      213: 964448818998161067
+    second: Trumpeter_idle_39
+  - first:
+      213: -1562763972119510555
+    second: Trumpeter_idle_40
+  - first:
+      213: -6584506658899466519
+    second: Trumpeter_idle_41
+  - first:
+      213: -3772597171346934127
+    second: Trumpeter_idle_42
+  - first:
+      213: -7641706323109839818
+    second: Trumpeter_idle_43
+  - first:
+      213: 8734097542110175857
+    second: Trumpeter_idle_44
+  - first:
+      213: -729690316446551423
+    second: Trumpeter_idle_45
+  - first:
+      213: 8754623523841446169
+    second: Trumpeter_idle_46
+  - first:
+      213: 6226142289714830295
+    second: Trumpeter_idle_47
+  - first:
+      213: -338361981774449450
+    second: Trumpeter_idle_48
+  - first:
+      213: -9055268629924112312
+    second: Trumpeter_idle_49
+  - first:
+      213: 4372183457387233822
+    second: Trumpeter_idle_50
+  - first:
+      213: -7946784043320313032
+    second: Trumpeter_idle_51
+  - first:
+      213: -5549734598139783279
+    second: Trumpeter_idle_52
+  - first:
+      213: 7933187810226194512
+    second: Trumpeter_idle_53
+  - first:
+      213: -2079752495198313434
+    second: Trumpeter_idle_54
+  - first:
+      213: 7221963336308459361
+    second: Trumpeter_idle_55
+  - first:
+      213: 7246656536488131854
+    second: Trumpeter_idle_56
+  - first:
+      213: -5421499909696036490
+    second: Trumpeter_idle_57
+  - first:
+      213: -4358921852967581293
+    second: Trumpeter_idle_58
+  - first:
+      213: -5977718373646994524
+    second: Trumpeter_idle_59
+  - first:
+      213: 7566913234642293711
+    second: Trumpeter_idle_60
+  - first:
+      213: 5769519770066222112
+    second: Trumpeter_idle_61
+  - first:
+      213: 5715405410560440054
+    second: Trumpeter_idle_62
+  - first:
+      213: -1970252155872623333
+    second: Trumpeter_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trumpeter_idle_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1452
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9be854f50b6af20800000000000000
+      internalID: 3433625689151945209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_1
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dfa64552eac00b0800000000000000
+      internalID: -5761038347960386193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8419912d5f12827c0800000000000000
+      internalID: -4095986521417871032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_3
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c88572aa270d210800000000000000
+      internalID: 1355709562968640548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1452
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528bf3bceb956b0b0800000000000000
+      internalID: -5713280401284286427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1452
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f5f4b4fc0da1ba0800000000000000
+      internalID: -6117347555089096868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1452
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b765e65b558d2c50800000000000000
+      internalID: 6642111652787742649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1452
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1504155c1e4be510800000000000000
+      internalID: 1579441977916917021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1251
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e71499d8cbc25c40800000000000000
+      internalID: 5499682158477055969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_9
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1251
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafb8c1862c207050800000000000000
+      internalID: 5796181264323624875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_10
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1251
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4f843af66ca7da0800000000000000
+      internalID: -5946222175206181693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_11
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1251
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f100843d23b50e00800000000000000
+      internalID: 1010410698150248945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_12
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1251
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3076710ad2f8064b0800000000000000
+      internalID: -5449198122996111613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1251
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a60824d08f9cda0800000000000000
+      internalID: -5923931098995201486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1251
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2f2285a297242e0800000000000000
+      internalID: -2143017249900662063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1251
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f965dd83dfca7a0800000000000000
+      internalID: -6364433752707915897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1051
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c7a4bad127a50e0800000000000000
+      internalID: -2280384789556331379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1051
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60abe85692de247f0800000000000000
+      internalID: -629680235825153530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_18
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1051
+        width: 81
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224aae23fb7c729e0800000000000000
+      internalID: -1646127514773707742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1051
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ef6575d54772c90800000000000000
+      internalID: -7194653935454978500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_20
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1051
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0885a4a852ee76330800000000000000
+      internalID: 3704191063536851072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1051
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a42dbfa273f8890800000000000000
+      internalID: -7453678200521864685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 1051
+        width: 81
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4c36617b1953940800000000000000
+      internalID: 5275282754075084013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1051
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ce38b39c5ca8060800000000000000
+      internalID: 6956590042504752247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_24
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 851
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db54137f226a265a0800000000000000
+      internalID: -6529473840627497539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_25
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 851
+        width: 81
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8908d21546f2abdd0800000000000000
+      internalID: -2469609337754124136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_26
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 851
+        width: 83
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b176c6e3d6a489c0800000000000000
+      internalID: -3925829546120154699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_27
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 851
+        width: 85
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc31c2f9b5ff28ff0800000000000000
+      internalID: -35185078087969845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_28
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 851
+        width: 83
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc997ac5c20688d0800000000000000
+      internalID: -2844583066109108993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 851
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdf670fc531cd6d0800000000000000
+      internalID: -2964473164824379919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 851
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08ee3f56051f9c40800000000000000
+      internalID: 5521154785291462671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 851
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bed7df554f25fc0800000000000000
+      internalID: -3507472509605909734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_32
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f9a08ac88bcc640800000000000000
+      internalID: 5101655392158130064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_33
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef2cd50d0cf06040800000000000000
+      internalID: 4638984749054701542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_34
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73b081eed33a7a50800000000000000
+      internalID: 6519580442931278718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_35
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd6c45055615ce00800000000000000
+      internalID: 1064281441359916479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_36
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293c55a10b2105200800000000000000
+      internalID: 166653733778080658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c36ddc7f8910480800000000000000
+      internalID: -8934691995648639985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814afe3652d033310800000000000000
+      internalID: 1383463964774474776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae2e6c4719626d00800000000000000
+      internalID: 964448818998161067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_40
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 451
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1c90e7272ff4ae0800000000000000
+      internalID: -1562763972119510555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_41
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 451
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e66a1774122f94a0800000000000000
+      internalID: -6584506658899466519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_42
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 451
+        width: 48
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196f8395cda05abc0800000000000000
+      internalID: -3772597171346934127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_43
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 451
+        width: 47
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c7e2d269433f590800000000000000
+      internalID: -7641706323109839818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_44
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 451
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172e617707fb53970800000000000000
+      internalID: 8734097542110175857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 451
+        width: 54
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1823924f58e9fd5f0800000000000000
+      internalID: -729690316446551423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 451
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91119d006bbae7970800000000000000
+      internalID: 8754623523841446169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 451
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db5d7bcc63b76650800000000000000
+      internalID: 6226142289714830295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_48
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 251
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d436def195ed4bf0800000000000000
+      internalID: -338361981774449450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_49
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 251
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84892af6829355280800000000000000
+      internalID: -9055268629924112312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 251
+        width: 81
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12c76e80bd1dac30800000000000000
+      internalID: 4372183457387233822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_51
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 251
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b7627340a57b190800000000000000
+      internalID: -7946784043320313032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_52
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 251
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197de2869c16bf2b0800000000000000
+      internalID: -5549734598139783279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 251
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058cdf41848581e60800000000000000
+      internalID: 7933187810226194512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 251
+        width: 81
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624e8f6ef1c3323e0800000000000000
+      internalID: -2079752495198313434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 251
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1678f890461993460800000000000000
+      internalID: 7221963336308459361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_56
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 51
+        width: 77
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d33aab9bb419460800000000000000
+      internalID: 7246656536488131854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_57
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 51
+        width: 81
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67161c47e86f2c4b0800000000000000
+      internalID: -5421499909696036490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_58
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 51
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3990e265baff183c0800000000000000
+      internalID: -4358921852967581293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_59
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 51
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3f17b7fc0ea0da0800000000000000
+      internalID: -5977718373646994524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_60
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 51
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc35e05ee73130960800000000000000
+      internalID: 7566913234642293711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 51
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cf363a9a3711050800000000000000
+      internalID: 5769519770066222112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 51
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6fccb70f2315f40800000000000000
+      internalID: 5715405410560440054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 51
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15c3436a1248a4e0800000000000000
+      internalID: -1970252155872623333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Trumpeter_idle_0: 3433625689151945209
+      Trumpeter_idle_1: -5761038347960386193
+      Trumpeter_idle_10: -5946222175206181693
+      Trumpeter_idle_11: 1010410698150248945
+      Trumpeter_idle_12: -5449198122996111613
+      Trumpeter_idle_13: -5923931098995201486
+      Trumpeter_idle_14: -2143017249900662063
+      Trumpeter_idle_15: -6364433752707915897
+      Trumpeter_idle_16: -2280384789556331379
+      Trumpeter_idle_17: -629680235825153530
+      Trumpeter_idle_18: -1646127514773707742
+      Trumpeter_idle_19: -7194653935454978500
+      Trumpeter_idle_2: -4095986521417871032
+      Trumpeter_idle_20: 3704191063536851072
+      Trumpeter_idle_21: -7453678200521864685
+      Trumpeter_idle_22: 5275282754075084013
+      Trumpeter_idle_23: 6956590042504752247
+      Trumpeter_idle_24: -6529473840627497539
+      Trumpeter_idle_25: -2469609337754124136
+      Trumpeter_idle_26: -3925829546120154699
+      Trumpeter_idle_27: -35185078087969845
+      Trumpeter_idle_28: -2844583066109108993
+      Trumpeter_idle_29: -2964473164824379919
+      Trumpeter_idle_3: 1355709562968640548
+      Trumpeter_idle_30: 5521154785291462671
+      Trumpeter_idle_31: -3507472509605909734
+      Trumpeter_idle_32: 5101655392158130064
+      Trumpeter_idle_33: 4638984749054701542
+      Trumpeter_idle_34: 6519580442931278718
+      Trumpeter_idle_35: 1064281441359916479
+      Trumpeter_idle_36: 166653733778080658
+      Trumpeter_idle_37: -8934691995648639985
+      Trumpeter_idle_38: 1383463964774474776
+      Trumpeter_idle_39: 964448818998161067
+      Trumpeter_idle_4: -5713280401284286427
+      Trumpeter_idle_40: -1562763972119510555
+      Trumpeter_idle_41: -6584506658899466519
+      Trumpeter_idle_42: -3772597171346934127
+      Trumpeter_idle_43: -7641706323109839818
+      Trumpeter_idle_44: 8734097542110175857
+      Trumpeter_idle_45: -729690316446551423
+      Trumpeter_idle_46: 8754623523841446169
+      Trumpeter_idle_47: 6226142289714830295
+      Trumpeter_idle_48: -338361981774449450
+      Trumpeter_idle_49: -9055268629924112312
+      Trumpeter_idle_5: -6117347555089096868
+      Trumpeter_idle_50: 4372183457387233822
+      Trumpeter_idle_51: -7946784043320313032
+      Trumpeter_idle_52: -5549734598139783279
+      Trumpeter_idle_53: 7933187810226194512
+      Trumpeter_idle_54: -2079752495198313434
+      Trumpeter_idle_55: 7221963336308459361
+      Trumpeter_idle_56: 7246656536488131854
+      Trumpeter_idle_57: -5421499909696036490
+      Trumpeter_idle_58: -4358921852967581293
+      Trumpeter_idle_59: -5977718373646994524
+      Trumpeter_idle_6: 6642111652787742649
+      Trumpeter_idle_60: 7566913234642293711
+      Trumpeter_idle_61: 5769519770066222112
+      Trumpeter_idle_62: 5715405410560440054
+      Trumpeter_idle_63: -1970252155872623333
+      Trumpeter_idle_7: 1579441977916917021
+      Trumpeter_idle_8: 5499682158477055969
+      Trumpeter_idle_9: 5796181264323624875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

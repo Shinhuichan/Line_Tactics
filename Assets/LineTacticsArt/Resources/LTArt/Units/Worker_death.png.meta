@@ -1,0 +1,2210 @@
+fileFormatVersion: 2
+guid: 0415dcf13bf5f69479015076ed6ee5e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9015832291362327085
+    second: Worker_death_0
+  - first:
+      213: 3544005177274047902
+    second: Worker_death_1
+  - first:
+      213: -4879696012096915752
+    second: Worker_death_2
+  - first:
+      213: -2306143569576392704
+    second: Worker_death_3
+  - first:
+      213: -4062618792968985157
+    second: Worker_death_4
+  - first:
+      213: -4029339489133926661
+    second: Worker_death_5
+  - first:
+      213: 3759925566459554968
+    second: Worker_death_6
+  - first:
+      213: 8967263580178592839
+    second: Worker_death_7
+  - first:
+      213: 3482014648250614546
+    second: Worker_death_8
+  - first:
+      213: 1691182793705406053
+    second: Worker_death_9
+  - first:
+      213: -7043003778613526221
+    second: Worker_death_10
+  - first:
+      213: -4070111116281837650
+    second: Worker_death_11
+  - first:
+      213: 5881907991991350202
+    second: Worker_death_12
+  - first:
+      213: -8573402491693529657
+    second: Worker_death_13
+  - first:
+      213: 6902606928398557262
+    second: Worker_death_14
+  - first:
+      213: 7546322278267775096
+    second: Worker_death_15
+  - first:
+      213: -4823529622509549190
+    second: Worker_death_16
+  - first:
+      213: 601160546468111810
+    second: Worker_death_17
+  - first:
+      213: 1278589713360460291
+    second: Worker_death_18
+  - first:
+      213: 7097659194899100612
+    second: Worker_death_19
+  - first:
+      213: 4410081025667493827
+    second: Worker_death_20
+  - first:
+      213: 7041977255779480182
+    second: Worker_death_21
+  - first:
+      213: 4134937673804737060
+    second: Worker_death_22
+  - first:
+      213: 2331109253830957548
+    second: Worker_death_23
+  - first:
+      213: 1916690739866674822
+    second: Worker_death_24
+  - first:
+      213: -2761127136411658123
+    second: Worker_death_25
+  - first:
+      213: -7648206144596349078
+    second: Worker_death_26
+  - first:
+      213: -209351637456035888
+    second: Worker_death_27
+  - first:
+      213: 7192217974027881537
+    second: Worker_death_28
+  - first:
+      213: -4987419248685537986
+    second: Worker_death_29
+  - first:
+      213: -3560550603412417643
+    second: Worker_death_30
+  - first:
+      213: -2718509511097968932
+    second: Worker_death_31
+  - first:
+      213: 948213872811272790
+    second: Worker_death_32
+  - first:
+      213: -1745123527253311667
+    second: Worker_death_33
+  - first:
+      213: 7490894113614255526
+    second: Worker_death_34
+  - first:
+      213: -9061643248191695659
+    second: Worker_death_35
+  - first:
+      213: 4153021306488090990
+    second: Worker_death_36
+  - first:
+      213: -6640615427526596252
+    second: Worker_death_37
+  - first:
+      213: 7041960197293805785
+    second: Worker_death_38
+  - first:
+      213: -7447141088429382153
+    second: Worker_death_39
+  - first:
+      213: 3174926326427683253
+    second: Worker_death_40
+  - first:
+      213: -3029255197045842138
+    second: Worker_death_41
+  - first:
+      213: 8683038521264186835
+    second: Worker_death_42
+  - first:
+      213: 8721761561363266435
+    second: Worker_death_43
+  - first:
+      213: -4944850394096931507
+    second: Worker_death_44
+  - first:
+      213: -8336612071686501813
+    second: Worker_death_45
+  - first:
+      213: 2559896400892266971
+    second: Worker_death_46
+  - first:
+      213: 5772574649247265461
+    second: Worker_death_47
+  - first:
+      213: 8970774613514859782
+    second: Worker_death_48
+  - first:
+      213: -7256774975716699259
+    second: Worker_death_49
+  - first:
+      213: -4587395442743331743
+    second: Worker_death_50
+  - first:
+      213: 9149056896088191552
+    second: Worker_death_51
+  - first:
+      213: 5561631637852756603
+    second: Worker_death_52
+  - first:
+      213: 9075495934617481250
+    second: Worker_death_53
+  - first:
+      213: -4948634825836582888
+    second: Worker_death_54
+  - first:
+      213: 1226738981077273204
+    second: Worker_death_55
+  - first:
+      213: 7513868796146169539
+    second: Worker_death_56
+  - first:
+      213: -4781479477420934102
+    second: Worker_death_57
+  - first:
+      213: 1091457238829467942
+    second: Worker_death_58
+  - first:
+      213: -5508216528427106106
+    second: Worker_death_59
+  - first:
+      213: 4437326856722803226
+    second: Worker_death_60
+  - first:
+      213: -3730490845086583163
+    second: Worker_death_61
+  - first:
+      213: 4288956723422220905
+    second: Worker_death_62
+  - first:
+      213: -8652832938078001087
+    second: Worker_death_63
+  - first:
+      213: 3179528487317054525
+    second: Worker_death_64
+  - first:
+      213: -7740359439299864842
+    second: Worker_death_65
+  - first:
+      213: 4627077407091528474
+    second: Worker_death_66
+  - first:
+      213: 8527352528682791513
+    second: Worker_death_67
+  - first:
+      213: 4926230551354491404
+    second: Worker_death_68
+  - first:
+      213: -2774798712716308244
+    second: Worker_death_69
+  - first:
+      213: 8231182000821636119
+    second: Worker_death_70
+  - first:
+      213: 3876574851066072597
+    second: Worker_death_71
+  - first:
+      213: 5828613663139462113
+    second: Worker_death_72
+  - first:
+      213: 6464209802661881402
+    second: Worker_death_73
+  - first:
+      213: -1218242862768167700
+    second: Worker_death_74
+  - first:
+      213: -7299348126151007601
+    second: Worker_death_75
+  - first:
+      213: -4053515200196087201
+    second: Worker_death_76
+  - first:
+      213: 6112442466657403120
+    second: Worker_death_77
+  - first:
+      213: -7988868260304332999
+    second: Worker_death_78
+  - first:
+      213: -3963949386678252720
+    second: Worker_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Worker_death_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1152
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d53ad68c4451e280800000000000000
+      internalID: -9015832291362327085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1152
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d90998ee5de2130800000000000000
+      internalID: 3544005177274047902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_2
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1152
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6b21ba456d74cb0800000000000000
+      internalID: -4879696012096915752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_3
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1147
+        width: 82
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008095654aeeeffd0800000000000000
+      internalID: -2306143569576392704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_4
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1143
+        width: 90
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5e1438bbdae97c0800000000000000
+      internalID: -4062618792968985157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_5
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1142
+        width: 91
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6e7be3519e418c0800000000000000
+      internalID: -4029339489133926661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_6
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 1142
+        width: 91
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c2bbab160fd2430800000000000000
+      internalID: 3759925566459554968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_7
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1141
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744b7df27be127c70800000000000000
+      internalID: 8967263580178592839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_8
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 1141
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2134fa3cfd9925030800000000000000
+      internalID: 3482014648250614546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_9
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1141
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e30156ac9487710800000000000000
+      internalID: 1691182793705406053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_10
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 46
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331c108f069324e90800000000000000
+      internalID: -7043003778613526221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 991
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea707ad018f0487c0800000000000000
+      internalID: -4070111116281837650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_12
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 991
+        width: 57
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3fc20b72cb0a150800000000000000
+      internalID: 5881907991991350202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_13
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 989
+        width: 75
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5882e8bd7250980800000000000000
+      internalID: -8573402491693529657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_14
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 985
+        width: 88
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40a8570e6cfacf50800000000000000
+      internalID: 6902606928398557262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_15
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 983
+        width: 91
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87864c4412ce9b860800000000000000
+      internalID: 7546322278267775096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_16
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 983
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a798ebe4d516f0db0800000000000000
+      internalID: -4823529622509549190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_17
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 983
+        width: 92
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c52639f450c75800800000000000000
+      internalID: 601160546468111810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_18
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 983
+        width: 92
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a915ee1967eb110800000000000000
+      internalID: 1278589713360460291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_19
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 983
+        width: 92
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3feb8ce63ff7260800000000000000
+      internalID: 7097659194899100612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfe995c351c33d30800000000000000
+      internalID: 4410081025667493827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_21
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 831
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672bd1f01012ab160800000000000000
+      internalID: 7041977255779480182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_22
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 831
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae28f08ef326930800000000000000
+      internalID: 4134937673804737060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_23
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 831
+        width: 72
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9583ff383c95020800000000000000
+      internalID: 2331109253830957548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_24
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 826
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686a806a214799a10800000000000000
+      internalID: 1916690739866674822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_25
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 816
+        width: 87
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578dd7e9f718ea9d0800000000000000
+      internalID: -2761127136411658123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_26
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 819
+        width: 87
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fef5e880d1cd590800000000000000
+      internalID: -7648206144596349078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_27
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 814
+        width: 88
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df59408bcb381df0800000000000000
+      internalID: -209351637456035888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_28
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 814
+        width: 88
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c8c113424efc360800000000000000
+      internalID: 7192217974027881537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_29
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 814
+        width: 88
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3527282e9029cab0800000000000000
+      internalID: -4987419248685537986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_30
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 671
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593dcce3712669ec0800000000000000
+      internalID: -3560550603412417643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_31
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 671
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd61c70c00ae54ad0800000000000000
+      internalID: -2718509511097968932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_32
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 671
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a63045e7bb82d00800000000000000
+      internalID: 948213872811272790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_33
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 669
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fb3e4e56318c7e0800000000000000
+      internalID: -1745123527253311667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_34
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 667
+        width: 76
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5da04028005f760800000000000000
+      internalID: 7490894113614255526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 658
+        width: 77
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d49736f9739e3280800000000000000
+      internalID: -9061643248191695659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_36
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 661
+        width: 77
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61f9d5efde72a930800000000000000
+      internalID: 4153021306488090990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_37
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 656
+        width: 78
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4696c40c37bc7d3a0800000000000000
+      internalID: -6640615427526596252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_38
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 656
+        width: 78
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d013225d711ab160800000000000000
+      internalID: 7041960197293805785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_39
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 656
+        width: 78
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f563fff2a076a890800000000000000
+      internalID: -7447141088429382153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_40
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b902c22caa9f0c20800000000000000
+      internalID: 3174926326427683253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_41
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 512
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f931ea27ce5f5d0800000000000000
+      internalID: -3029255197045842138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_42
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d52cf6c789508870800000000000000
+      internalID: 8683038521264186835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_43
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 507
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bb6b02eebe90970800000000000000
+      internalID: 8721761561363266435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_44
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 503
+        width: 90
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4de668f3cc506bb0800000000000000
+      internalID: -4944850394096931507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_45
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 502
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a84e47d776e4c80800000000000000
+      internalID: -8336612071686501813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_46
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 503
+        width: 91
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd90cf4b634968320800000000000000
+      internalID: 2559896400892266971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_47
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 499
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2fecf1f0e4c1050800000000000000
+      internalID: 5772574649247265461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_48
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 499
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60535a65bf79e7c70800000000000000
+      internalID: 8970774613514859782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_49
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 499
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583567d8b91ca4b90800000000000000
+      internalID: -7256774975716699259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_50
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 351
+        width: 46
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164b90f562c4650c0800000000000000
+      internalID: -4587395442743331743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_51
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 351
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042bc21f5caf7fe70800000000000000
+      internalID: 9149056896088191552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_52
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 351
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a99c10282ee2d40800000000000000
+      internalID: 5561631637852756603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_53
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 349
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220706fe773a2fd70800000000000000
+      internalID: 9075495934617481250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_54
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 347
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81822ea48dae25bb0800000000000000
+      internalID: -4948634825836582888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_55
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 346
+        width: 91
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a4c3f8a90460110800000000000000
+      internalID: 1226738981077273204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_56
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 346
+        width: 91
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c63f232cdf964860800000000000000
+      internalID: 7513868796146169539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_57
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 343
+        width: 92
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3187afb5c4adb0800000000000000
+      internalID: -4781479477420934102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_58
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 343
+        width: 92
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62985ff6392a52f00800000000000000
+      internalID: 1091457238829467942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_59
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 343
+        width: 92
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0ca2d4042ee83b0800000000000000
+      internalID: -5508216528427106106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_60
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 191
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a6347244d849d30800000000000000
+      internalID: 4437326856722803226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_61
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 191
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58674c46752aa3cc0800000000000000
+      internalID: -3730490845086583163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_62
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 191
+        width: 57
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962da948a6f658b30800000000000000
+      internalID: 4288956723422220905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 191
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148af099946fae780800000000000000
+      internalID: -8652832938078001087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_64
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 191
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34a4c73054ff1c20800000000000000
+      internalID: 3179528487317054525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_65
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 191
+        width: 87
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f690b2a918b49490800000000000000
+      internalID: -7740359439299864842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_66
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 191
+        width: 87
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a131dede26ea63040800000000000000
+      internalID: 4627077407091528474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_67
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 190
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952baaae1fd375670800000000000000
+      internalID: 8527352528682791513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_68
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 190
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02492f069c7d5440800000000000000
+      internalID: 4926230551354491404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_69
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 190
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce05555b54fed79d0800000000000000
+      internalID: -2774798712716308244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_70
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 31
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c00984b680b3270800000000000000
+      internalID: 8231182000821636119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_71
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 31
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e810fb94c5cc530800000000000000
+      internalID: 3876574851066072597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_72
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 31
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb7a6cce3563e050800000000000000
+      internalID: 5828613663139462113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_73
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 29
+        width: 72
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a366241119c75b950800000000000000
+      internalID: 6464209802661881402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_74
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 27
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce46c82229ee71fe0800000000000000
+      internalID: -1218242862768167700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_75
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 26
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f822bd88d8183ba90800000000000000
+      internalID: -7299348126151007601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_76
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 26
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f527aa0e6650fb7c0800000000000000
+      internalID: -4053515200196087201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_77
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 26
+        width: 78
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0802fc902c3d450800000000000000
+      internalID: 6112442466657403120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_78
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 26
+        width: 78
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937da23e4a6d12190800000000000000
+      internalID: -7988868260304332999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_death_79
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 26
+        width: 78
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b4a63e8093df8c0800000000000000
+      internalID: -3963949386678252720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Worker_death_0: -9015832291362327085
+      Worker_death_1: 3544005177274047902
+      Worker_death_10: -7043003778613526221
+      Worker_death_11: -4070111116281837650
+      Worker_death_12: 5881907991991350202
+      Worker_death_13: -8573402491693529657
+      Worker_death_14: 6902606928398557262
+      Worker_death_15: 7546322278267775096
+      Worker_death_16: -4823529622509549190
+      Worker_death_17: 601160546468111810
+      Worker_death_18: 1278589713360460291
+      Worker_death_19: 7097659194899100612
+      Worker_death_2: -4879696012096915752
+      Worker_death_20: 4410081025667493827
+      Worker_death_21: 7041977255779480182
+      Worker_death_22: 4134937673804737060
+      Worker_death_23: 2331109253830957548
+      Worker_death_24: 1916690739866674822
+      Worker_death_25: -2761127136411658123
+      Worker_death_26: -7648206144596349078
+      Worker_death_27: -209351637456035888
+      Worker_death_28: 7192217974027881537
+      Worker_death_29: -4987419248685537986
+      Worker_death_3: -2306143569576392704
+      Worker_death_30: -3560550603412417643
+      Worker_death_31: -2718509511097968932
+      Worker_death_32: 948213872811272790
+      Worker_death_33: -1745123527253311667
+      Worker_death_34: 7490894113614255526
+      Worker_death_35: -9061643248191695659
+      Worker_death_36: 4153021306488090990
+      Worker_death_37: -6640615427526596252
+      Worker_death_38: 7041960197293805785
+      Worker_death_39: -7447141088429382153
+      Worker_death_4: -4062618792968985157
+      Worker_death_40: 3174926326427683253
+      Worker_death_41: -3029255197045842138
+      Worker_death_42: 8683038521264186835
+      Worker_death_43: 8721761561363266435
+      Worker_death_44: -4944850394096931507
+      Worker_death_45: -8336612071686501813
+      Worker_death_46: 2559896400892266971
+      Worker_death_47: 5772574649247265461
+      Worker_death_48: 8970774613514859782
+      Worker_death_49: -7256774975716699259
+      Worker_death_5: -4029339489133926661
+      Worker_death_50: -4587395442743331743
+      Worker_death_51: 9149056896088191552
+      Worker_death_52: 5561631637852756603
+      Worker_death_53: 9075495934617481250
+      Worker_death_54: -4948634825836582888
+      Worker_death_55: 1226738981077273204
+      Worker_death_56: 7513868796146169539
+      Worker_death_57: -4781479477420934102
+      Worker_death_58: 1091457238829467942
+      Worker_death_59: -5508216528427106106
+      Worker_death_6: 3759925566459554968
+      Worker_death_60: 4437326856722803226
+      Worker_death_61: -3730490845086583163
+      Worker_death_62: 4288956723422220905
+      Worker_death_63: -8652832938078001087
+      Worker_death_64: 3179528487317054525
+      Worker_death_65: -7740359439299864842
+      Worker_death_66: 4627077407091528474
+      Worker_death_67: 8527352528682791513
+      Worker_death_68: 4926230551354491404
+      Worker_death_69: -2774798712716308244
+      Worker_death_7: 8967263580178592839
+      Worker_death_70: 8231182000821636119
+      Worker_death_71: 3876574851066072597
+      Worker_death_72: 5828613663139462113
+      Worker_death_73: 6464209802661881402
+      Worker_death_74: -1218242862768167700
+      Worker_death_75: -7299348126151007601
+      Worker_death_76: -4053515200196087201
+      Worker_death_77: 6112442466657403120
+      Worker_death_78: -7988868260304332999
+      Worker_death_79: -3963949386678252720
+      Worker_death_8: 3482014648250614546
+      Worker_death_9: 1691182793705406053
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
