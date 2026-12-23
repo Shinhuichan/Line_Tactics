@@ -46,7 +46,7 @@ public static class LaneMap
             var other = groups.Count > 1 ? groups[1] : Object.Instantiate(groups[0].gameObject).transform;
             Move(groups[0], -LANE_X, false, at.x);
             Move(other, LANE_X, true, at.x);
-            // 가운데 거점은 매장량이 두 배인 대규모 자원지
+            // 가운데 거점은 대규모 자원지다. 씬의 매장량이 이미 다른 거점의 두 배라서 크게 보이게만 한다.
             if (Mathf.Abs(at.y) < 3f) { Enrich(groups[0]); Enrich(other); }
         }
     }
@@ -78,8 +78,6 @@ public static class LaneMap
     {
         foreach (var node in group.GetComponentsInChildren<ResourceNode>())
         {
-            node.maxAmount *= 2;
-            node.currentAmount = node.maxAmount;
             node.transform.localScale *= 1.3f;
         }
     }
