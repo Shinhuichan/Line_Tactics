@@ -30,6 +30,7 @@ public class EnemyBot : MonoBehaviour
 
     private Queue<BuildStep> executionQueue = new Queue<BuildStep>();
     private bool isInitialized = false;
+    private StrategyDirector director;
     private bool isOpeningFinished = false;
     private bool hasLoadedOpening = false; 
     
@@ -102,7 +103,13 @@ public class EnemyBot : MonoBehaviour
 
         List<BotStrategyData> targetPool = (myRace == UnitRace.Demonic) ? demonicStrategyPool : humanicStrategyPool;
 
-        if (useDebugOverrides && forceSpecificStrategy != null)
+        if (!(useDebugOverrides && forceSpecificStrategy != null))
+        {
+            director = GetComponent<StrategyDirector>();
+            if (director == null) director = gameObject.AddComponent<StrategyDirector>();
+            activeStrategy = director.Begin(this, myRace);
+        }
+        else if (useDebugOverrides && forceSpecificStrategy != null)
         {
             activeStrategy = forceSpecificStrategy;
             Debug.LogWarning($"🤖 [EnemyBot] Strategy Forced: {activeStrategy.name}");
@@ -111,7 +118,7 @@ public class EnemyBot : MonoBehaviour
         {
             if (targetPool != null && targetPool.Count > 0)
             {
-                int rnd = Random.Range(0, Difficulty.StrategyCount(targetPool.Count));
+                int rnd = Random.Range(0, targetPool.Count);
                 activeStrategy = targetPool[rnd];
                 Debug.Log($"🤖 EnemyBot Selected Strategy: {activeStrategy.name} (Race: {myRace})");
             }
@@ -147,6 +154,7 @@ public class EnemyBot : MonoBehaviour
         tactics.OnUpdate();
         production.OnUpdate();
 
+        if (director != null) director.Tick(gameTime);
         CheckAttackWaves();
         FillProductionQueue();
         MonitorStrategyStatus();
@@ -231,7 +239,7 @@ public class EnemyBot : MonoBehaviour
         }
     }
 
-    void SwitchStrategy(BotStrategyData newStrategy, string reason)
+    public void SwitchStrategy(BotStrategyData newStrategy, string reason)
     {
         if (newStrategy == null) return;
         activeStrategy = newStrategy;

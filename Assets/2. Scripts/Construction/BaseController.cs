@@ -248,8 +248,7 @@ public class BaseController : MonoBehaviour
 
         if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
         {
-            if (CompareTag("Player")) ReleaseUnheld();
-            else ReleaseAllGarrisoned();
+            ReleaseUnheld();
         }
     }
 
@@ -294,7 +293,8 @@ public class BaseController : MonoBehaviour
         for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
         {
             UnitController unit = garrisonedUnits[i];
-            if (unit != null && LaneHold.IsHeld(unit.holdLane)) continue;
+            bool stays = unit != null && (CompareTag("Player") ? LaneHold.IsHeld(unit.holdLane) : StrategyDirector.IsHeld(unit.holdLane));
+            if (stays) continue;
             garrisonedUnits.RemoveAt(i);
             if (unit != null) Release(unit);
         }

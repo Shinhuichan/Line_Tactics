@@ -310,6 +310,7 @@ public partial class UnitController : MonoBehaviour
         assignedSquad = null;
         squadSlot = -1;
         holdLane = -1;
+        botLane = -1;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;
 
@@ -1545,7 +1546,9 @@ public partial class UnitController : MonoBehaviour
         {
             if (EnemyBot.enemyState == TacticalState.Attack) 
             {
-                MoveToEnemy();
+                var via = StrategyDirector.Waypoint(this);
+                if (via.HasValue) MoveToPosition(via.Value);
+                else MoveToEnemy();
             }
             else if (EnemyBot.enemyState == TacticalState.Siege) 
             {

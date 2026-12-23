@@ -391,7 +391,7 @@ public class GameHUD : MonoBehaviour
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
-            "F1 봇 상태 보기   F2 이 도움말   M 소리 끄기\n" +
+            "F1 봇 상태 보기   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
             "아군 거점 오른쪽 클릭: 생산 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
@@ -408,6 +408,7 @@ public class GameHUD : MonoBehaviour
         GUILayout.Label($"생산한 유닛  {produced}");
         GUILayout.Label($"처치한 적  {killed}");
         GUILayout.Label($"잃은 유닛  {lost}");
+        if (StrategyDirector.EnemyPlanName.Length > 0) GUILayout.Label($"적의 전략  {StrategyDirector.EnemyPlanName}");
         GUILayout.Space(10);
         if (GUILayout.Button("다시 시작 (R)", GUILayout.Height(40))) GameManager.I.RestartGame();
         GUILayout.EndArea();

@@ -94,12 +94,8 @@ public class EnemyProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        myWorkerId = (int)UnitType.Worker;
-        if (brain.Strategy != null && brain.Strategy.openingBuildOrder.Count > 0)
-        {
-            if ((int)brain.Strategy.openingBuildOrder[0].unitType >= 100)
-                myWorkerId = (int)UnitType.Slave;
-        }
+        bool demonic = GameManager.I != null && GameManager.I.enemyRace == UnitRace.Demonic;
+        myWorkerId = (int)(demonic ? UnitType.Slave : UnitType.Worker);
     }
 
     public void EnqueueStep(BuildStep step)

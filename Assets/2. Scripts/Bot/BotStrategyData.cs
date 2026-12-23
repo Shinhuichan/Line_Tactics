@@ -34,6 +34,8 @@ public struct AttackWave
     public float timing;
     public float requiredPowerRatio;
     public List<UnitCountPair> requiredUnits;
+    [Tooltip("종류와 상관없이 필요한 전투 병력 수")]
+    public int requiredArmy;
 
     // 🏳️ [신규] 후퇴 임계점 (0.0 ~ 1.0)
     // 0.0: 전멸할 때까지 싸움 (Power <= 0)

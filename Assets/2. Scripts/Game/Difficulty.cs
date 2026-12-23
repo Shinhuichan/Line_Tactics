@@ -16,7 +16,6 @@ public static class Difficulty
     public static int MaxOutposts => Current == Level.Easy ? 1 : 6;
     public static bool Defends => Current != Level.Easy;
     public static bool Researches => Current != Level.Easy;
-    public static int StrategyCount(int pool) => Current == Level.Easy ? Mathf.Min(3, pool) : pool;
 
     public static void Reset() => nextAction = 0f;
     public static bool Ready => Time.time >= nextAction;
