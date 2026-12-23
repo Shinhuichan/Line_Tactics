@@ -86,7 +86,7 @@ public class EnemyScoutManager : MonoBehaviour
     // ⚡ [수정] 성채 유닛(장궁병, 시체병)은 형세 판단에서 완전히 제외 (0점 처리)
     float CalculateUnitPower(UnitController unit)
     {
-        if (UnitKinds.IsCastle(unit.unitType))
+        if (UnitKinds.IsFixed(unit.unitType))
         {
             return 0f; // 전력 계산에 포함하지 않음
         }

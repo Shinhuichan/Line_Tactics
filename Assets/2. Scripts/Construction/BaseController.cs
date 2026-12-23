@@ -364,7 +364,7 @@ public class BaseController : MonoBehaviour
         {
             UnitController unit = garrisonedUnits[i];
             if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
-            bool stays = unit != null && (CompareTag("Player") ? LaneHold.IsHeld(unit.holdLane) : StrategyDirector.IsHeld(unit.holdLane));
+            bool stays = unit != null && LaneHold.IsHeld(this);
             if (CompareTag("Player") && unit != null && ArmySquads.Get(unit.squadSlot) is { order: ArmySquads.Order.Hold }) stays = true;
             if (stays) continue;
             garrisonedUnits.RemoveAt(i);
@@ -374,7 +374,8 @@ public class BaseController : MonoBehaviour
 
     private void Release(UnitController unit)
     {
-        unit.holdLane = -1;
+        unit.holdBase = null;
+        unit.holding = false;
         unit.gameObject.SetActive(true);
         unit.MarkSortie();
         unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;

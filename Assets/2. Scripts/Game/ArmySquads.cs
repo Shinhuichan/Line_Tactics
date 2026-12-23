@@ -11,7 +11,7 @@ public static class ArmySquads
 
     // 거점 자리: 0 = 내 본진, 1~3 = 갈래의 거점, 4 = 적 본진
     public const int LAST_STEP = 4;
-    private static readonly float[] STEP_Y = { -36f, -18f, 0f, 18f, 36f };
+    private static readonly float[] STEP_Y = { -LaneMap.END, -LaneMap.BEND, 0f, LaneMap.BEND, LaneMap.END };
 
     public static Vector3 Point(int lane, int step) =>
         new Vector3(step <= 0 || step >= LAST_STEP ? 0f : (lane == LaneMap.LEFT ? -1f : 1f) * LaneMap.LANE_X, STEP_Y[Mathf.Clamp(step, 0, LAST_STEP)], 0f);

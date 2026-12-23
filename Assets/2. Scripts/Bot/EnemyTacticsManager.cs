@@ -144,7 +144,7 @@ public class EnemyTacticsManager : MonoBehaviour
             if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
             
             if (UnitKinds.IsWorker(unit.unitType)) continue;
-            if (UnitKinds.IsCastle(unit.unitType)) continue;
+            if (UnitKinds.IsFixed(unit.unitType)) continue;
 
             float distToFront = Vector3.Distance(unit.transform.position, enemyFrontLinePos);
             
@@ -227,7 +227,7 @@ public class EnemyTacticsManager : MonoBehaviour
             if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
             {
                 if (!UnitKinds.IsWorker(unit.unitType) && 
-                    !UnitKinds.IsCastle(unit.unitType))
+                    !UnitKinds.IsFixed(unit.unitType))
                 {
                     Vector3 target = brain.scout.primaryTargetPos;
                     unit.SetStateToAttackMove(target);
@@ -324,7 +324,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (UnitKinds.IsCastle(unit.unitType))
+        if (UnitKinds.IsFixed(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;

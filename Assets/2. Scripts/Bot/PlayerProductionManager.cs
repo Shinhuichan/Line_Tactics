@@ -93,6 +93,7 @@ public class PlayerProductionManager : MonoBehaviour
     // 일꾼은 전략의 생산 순서와 따로, 병력보다 먼저 챙긴다.
     private void CareForWorkers()
     {
+        RoadWorks.BotTick(brain.myTeamTag);
         WorkerBalance.Run(brain.myTeamTag); // 고갈에 맞춰 철재·기름 인원을 다시 나눈다
         CareForWorkerCount();
     }

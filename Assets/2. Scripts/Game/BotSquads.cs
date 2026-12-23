@@ -139,7 +139,7 @@ public static class BotSquads
         // 위아래 갈래를 번갈아, 상대 쪽 거점 자리와 가운데 자리를 본다.
         int step = scoutStep[team]++ % 4;
         float x = step % 2 == 0 ? -LaneMap.LANE_X : LaneMap.LANE_X;
-        float y = (step < 2 ? 18f : 0f) * (team == 0 ? 1f : -1f);
+        float y = (step < 2 ? LaneMap.BEND : 0f) * (team == 0 ? 1f : -1f);
         best.scoutPoint = new Vector3(x, y, 0f);
         best.scoutUntil = Time.time + 35f;
         best.botLane = x < 0f ? LaneMap.LEFT : LaneMap.RIGHT;

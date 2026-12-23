@@ -90,7 +90,7 @@ public static class Angelic
     }
 
     // 기존 유닛 틀에서 고유 능력만 떼어 새 틀을 만든다. 일꾼 능력은 남긴다.
-    private static void Register(PoolManager pool, UnitType type, UnitType source)
+    public static void Register(PoolManager pool, UnitType type, UnitType source)
     {
         var info = pool.poolSetupList.Find(p => p.type == source);
         if (info.prefab == null) return;

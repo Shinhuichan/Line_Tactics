@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 // 월드에 놓인 체력바와 이름표는 화면에서 바로 서도록 함께 돌린다.
 public class HorizontalView : MonoBehaviour
 {
-    public const float ROLL = 90f, SIZE = 28f, SHIFT = 6f, HALF_LENGTH = 46f;
+    public const float ROLL = 90f, SIZE = 28f, SHIFT = 6f, HALF_LENGTH = 50f;
 
     private readonly Dictionary<Transform, float> heights = new Dictionary<Transform, float>();
 

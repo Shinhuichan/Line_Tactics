@@ -1,10 +1,10 @@
 ﻿using UnityEngine;
 
-// 두 갈래 길: 본진(y=-36, 36)에서 갈라져 x=±12를 지난다. 지상 유닛은 이 길을 따라 걷는다.
+// 두 갈래 길: 본진(y=±LaneMap.END)에서 갈라져 x=±12를 지난다. 지상 유닛은 이 길을 따라 걷는다.
 public static class RoadPath
 {
     public static bool Enabled = true;
-    private const float HALF_WIDTH = 3f, NEAR = 7f, END = 36f, BEND = 18f, STEP = 4f;
+    private const float HALF_WIDTH = 3f, NEAR = 7f, END = LaneMap.END, BEND = LaneMap.BEND, STEP = 4f;
 
     public static float X(int side, float y) => side * LaneMap.LANE_X * Mathf.Clamp01((END - Mathf.Abs(y)) / (END - BEND));
 

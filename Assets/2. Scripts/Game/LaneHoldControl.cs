@@ -33,7 +33,7 @@ public class LaneHoldControl : MonoBehaviour
         if (source == null) return;
 
         float x = LaneMap.LANE_X, z = road.position.z;
-        var path = new[] { new Vector2(0, -36), new Vector2(x, -18), new Vector2(x, 18), new Vector2(0, 36) };
+        var path = new[] { new Vector2(0, -LaneMap.END), new Vector2(x, -LaneMap.BEND), new Vector2(x, LaneMap.BEND), new Vector2(0, LaneMap.END) };
         for (int side = -1; side <= 1; side += 2)
             for (int i = 0; i + 1 < path.Length; i++)
             {
@@ -72,6 +72,12 @@ public class LaneHoldControl : MonoBehaviour
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 
         Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        if (RoadWorks.Placing)
+        {
+            if (rally) RoadWorks.CancelPlacing();
+            else RoadWorks.PlaceAt(point, Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift));
+            return;
+        }
         var spawn = SpawnManager.I;
         if (spawn != null && spawn.PlacingDefense)
         {
@@ -87,8 +93,7 @@ public class LaneHoldControl : MonoBehaviour
         {
             if (b == null || !b.CompareTag("Player")) continue;
             if (Vector2.Distance(point, b.transform.position) > (b.isOutpost ? 2.5f : 4f)) continue;
-            if (rally) Rally(b);
-            else Press(b);
+            if (rally) Rally(b); // 버티기는 거점 위의 버튼이나 Q/E로
             return;
         }
     }
@@ -105,17 +110,9 @@ public class LaneHoldControl : MonoBehaviour
 
     private void Press(BaseController b)
     {
-        if (b == null) return;
-        bool done = LaneHold.Toggle(b);
-        string text = "버티기는 갈래의 맨 앞 거점에서";
-        if (done)
-        {
-            bool left = LaneHold.Front(LaneMap.LEFT) == b, right = LaneHold.Front(LaneMap.RIGHT) == b;
-            bool on = left ? LaneHold.IsHeld(LaneMap.LEFT) : LaneHold.IsHeld(LaneMap.RIGHT);
-            string where = left && right ? "양쪽" : left ? "위쪽" : "아래쪽";
-            text = on ? where + " 버티기!" : where + " 버티기 해제";
-        }
-        if (FloatingTextManager.I != null) FloatingTextManager.I.ShowText(b.transform.position, text, Color.white, 36);
+        if (!LaneHold.Toggle(b)) return;
+        if (FloatingTextManager.I != null)
+            FloatingTextManager.I.ShowText(b.transform.position, LaneHold.IsHeld(b) ? "버티기!" : "버티기 해제", Color.white, 36);
         Tag();
     }
 
@@ -141,15 +138,13 @@ public class LaneHoldControl : MonoBehaviour
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
 
-            bool left = LaneHold.Front(LaneMap.LEFT) == b, right = LaneHold.Front(LaneMap.RIGHT) == b;
-            bool on = (left && LaneHold.IsHeld(LaneMap.LEFT)) || (right && LaneHold.IsHeld(LaneMap.RIGHT));
-            string keys = left && right ? "Q/E" : left ? "Q" : "E";
+            bool on = LaneHold.IsHeld(b);
             int inside = b.garrisonedUnits.Count, hidden = 0;
             foreach (var u in b.garrisonedUnits)
                 if (u != null && UnitKinds.IsWorker(u.unitType)) hidden++;
             inside -= hidden;
             string workers = hidden > 0 ? $" · 일꾼 {hidden}" : "";
-            tag.text = on && b.Sallying ? $"버티기: 이길 만해 나가서 싸우는 중{workers}" : on ? $"버티는 중(무적) · {inside}명{workers}" : left || right ? $"누르면 버티기 ({keys}){workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
+            tag.text = on && b.Sallying ? $"이길 만해 나가서 싸우는 중{workers}" : on ? $"버티는 중(무적) · {inside}명{workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
             if (ProductionRally.Target == b) tag.text = tag.text.Length > 0 ? "[집결지] " + tag.text : "[집결지]";
             if (Spectator.Active) tag.text = ""; // 관전 중에는 누를 수 없는 안내를 띄우지 않는다.
             tag.color = on ? new Color32(255, 190, 60, 255) : new Color32(235, 235, 235, 200);

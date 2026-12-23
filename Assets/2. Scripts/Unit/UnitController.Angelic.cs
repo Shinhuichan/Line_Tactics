@@ -57,7 +57,7 @@ public partial class UnitController
 
     public bool CanHit(UnitController target)
     {
-        if (target.IsStaticUnit) return false; // 성채 유닛은 대상이 될 수 없다
+        if (UnitKinds.IsCastle(target.unitType)) return false; // 성채 유닛은 대상이 될 수 없다
         if (target.isFlyingUnit) return isRangedUnit || unitType == UnitType.SkyBlade;
         return unitType != UnitType.SkyBlade;
     }

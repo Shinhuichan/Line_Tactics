@@ -23,7 +23,6 @@ public class StrategyDirector : MonoBehaviour
     public static string EnemyPlanName => planNames[1];
     public static string PlayerPlanName => planNames[0];
 
-    private static readonly bool[,] held = new bool[2, 2];
     private static readonly bool[] attacking = new bool[2];
     private static readonly bool[] split = new bool[2];
     private static readonly int[] attackLane = new int[2];
@@ -36,7 +35,6 @@ public class StrategyDirector : MonoBehaviour
         {
             attacking[team] = split[team] = false;
             regroupUntil[team] = 0f;
-            held[team, 0] = held[team, 1] = false;
         }
     }
 
@@ -46,7 +44,6 @@ public class StrategyDirector : MonoBehaviour
     private float judgeTimer;
     private int losing;
 
-    public static bool IsHeld(int lane) => lane >= 0 && lane < 2 && held[1, lane];
 
     private IStrategyBot brain;
     private StrategyBook.Plan plan;
@@ -71,7 +68,7 @@ public class StrategyDirector : MonoBehaviour
         planNames[team] = plan.name;
         attackLane[team] = Random.Range(0, 2);
         attacking[team] = split[team] = false;
-        held[team, 0] = held[team, 1] = false;
+        ClearHolds();
         return StrategyBook.Build(plan, 0, race);
     }
 
@@ -193,10 +190,15 @@ public class StrategyDirector : MonoBehaviour
     }
 
     // 그 갈래에서 상대에게 가장 가까운 내 거점. 없으면 본진.
-    private BaseController Front(int lane)
+    private BaseController Front(int lane) => FrontFor(lane, team);
+
+    public static BaseController FrontOf(int lane) => FrontFor(lane, 1);
+
+    private static BaseController FrontFor(int lane, int team)
     {
         BaseController home = null, best = null;
         float toward = team == 1 ? -1f : 1f;
+        string MyTag = team == 1 ? "Enemy" : "Player";
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.CompareTag(MyTag)) continue;
@@ -211,46 +213,35 @@ public class StrategyDirector : MonoBehaviour
         u == null || u.isDead || u.IsStaticUnit || u.isDecoy || UnitKinds.IsWorker(u.unitType)
             ? 0f : u.currentHP * 0.1f + u.attackDamage;
 
-    // 맨 앞 거점 주변 전력이 상대의 절반 아래면 그 갈래만 버틴다. 상대가 물러나면 푼다.
+    // 거점마다 따로 판단한다: 둘레 전력이 상대의 절반 아래면 그 거점만 버틴다. 상대가 물러나면 푼다.
     private void DecideHold()
     {
-        for (int lane = 0; lane < 2; lane++)
+        bool allowed = Level != Difficulty.Level.Easy && brain.State != TacticalState.Attack;
+        foreach (var home in BaseController.activeBases)
         {
-            var front = Level == Difficulty.Level.Easy || brain.State == TacticalState.Attack ? null : Front(lane);
+            if (home == null || !home.isConstructed || !home.CompareTag(MyTag)) continue;
             bool hold = false;
-            if (front != null)
+            if (allowed)
             {
                 float theirs = 0f, mine = 0f;
                 foreach (var u in UnitController.activeUnits)
                 {
-                    if (u == null || Vector3.Distance(u.transform.position, front.transform.position) > 10f) continue;
+                    if (u == null || Vector3.Distance(u.transform.position, home.transform.position) > 10f) continue;
                     if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
                 }
-                foreach (var u in front.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
-                hold = held[team, lane] ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
+                foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
+                hold = LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
             }
-            held[team, lane] = hold;
-            if (team == 0) LaneHold.Set(lane, hold); // 내 편은 플레이어의 버티기와 같은 것을 쓴다
+            LaneHold.Set(home, hold); // 내 편 봇은 플레이어의 버티기와 같은 것을 쓴다
         }
     }
 
-    public static int Resolve(int current, float x)
+    private void ClearHolds()
     {
-        if (current >= 0) return held[1, current] ? current : -1;
-        int side = LaneMap.LaneOf(x);
-        if (side >= 0) return held[1, side] ? side : -1;
-        // 본진 앞(가운데)의 병력은 거점이 없는 갈래의 버티기에 함께 들어간다.
-        for (int i = 0; i < 2; i++)
-        {
-            if (!held[1, i]) continue;
-            bool outpost = false;
-            foreach (var b in BaseController.activeBases)
-                if (b != null && b.isOutpost && b.isConstructed && b.CompareTag("Enemy") && LaneMap.LaneOf(b.transform.position.x) == i)
-                    outpost = true;
-            if (!outpost) return i;
-        }
-        return -1;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag(MyTag)) LaneHold.Set(b, false);
     }
+
 
     private void ChooseLanes()
     {

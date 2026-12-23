@@ -147,7 +147,7 @@ public class PlayerTacticsManager : MonoBehaviour
         {
             if (unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
             if (UnitKinds.IsWorker(unit.unitType) ||
-                UnitKinds.IsCastle(unit.unitType)) continue;
+                UnitKinds.IsFixed(unit.unitType)) continue;
             unit.SetStateToAttackMove(target.transform.position);
         }
     }
@@ -218,7 +218,7 @@ public class PlayerTacticsManager : MonoBehaviour
             {
                 // 일꾼 및 고정형 유닛 제외
                 if (!UnitKinds.IsWorker(unit.unitType) && 
-                    !UnitKinds.IsCastle(unit.unitType))
+                    !UnitKinds.IsFixed(unit.unitType))
                 {
                     // Scout Manager가 분석한 적의 주요 위치(주로 적 기지)를 타겟으로 설정
                     Vector3 target = brain.scout.primaryTargetPos;
@@ -305,7 +305,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (UnitKinds.IsCastle(unit.unitType))
+        if (UnitKinds.IsFixed(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;

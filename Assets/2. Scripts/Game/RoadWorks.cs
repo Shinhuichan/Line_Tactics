@@ -1,0 +1,195 @@
+using System.Collections.Generic;
+using UnityEngine.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 길목 건물: 거점이나 본진에 붙은 길목의 한가운데에 짓는다. 세 종족 모두 철 150.
+// 휴머닉 목책(적 지상 유닛을 막는다), 데모닉 포탑(공중까지 쏜다), 엔젤릭 신전(길목의 엔젤릭 보호막을 채운다).
+public static class RoadWorks
+{
+    public const int PRICE = 150;
+    public const float BUILD_SECONDS = 8f, SHRINE_RADIUS = 8f, SHRINE_RATE = 12f;
+    private const float HOME_RADIUS = 8f, SPOT_RADIUS = 7f;
+
+    public class Segment
+    {
+        public Vector3 a, b, at;   // 양 끝 거점 자리와 길목 한가운데
+        public Vector3 along;      // 길을 따라가는 방향(길이 1)
+        public int lane;
+        public UnitController work;
+        public bool Occupied => work != null && !work.isDead && work.gameObject.activeSelf && work.roadWork == this;
+    }
+
+    private static List<Segment> segments;
+    private static readonly UnitData[] data = new UnitData[3];
+    private static PoolManager installed;
+    private static readonly float[] nextBot = new float[2];
+
+    public static bool Placing { get; private set; }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode) => Reset();
+
+    public static void Reset()
+    {
+        segments = null;
+        Placing = false;
+        nextBot[0] = nextBot[1] = 0f;
+    }
+
+    public static List<Segment> Segments
+    {
+        get
+        {
+            if (segments != null) return segments;
+            segments = new List<Segment>();
+            float[] rows = { -LaneMap.END, -LaneMap.BEND, 0f, LaneMap.BEND, LaneMap.END };
+            for (int lane = 0; lane < 2; lane++)
+            {
+                float x = lane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X;
+                for (int i = 0; i + 1 < rows.Length; i++)
+                {
+                    var seg = new Segment
+                    {
+                        lane = lane,
+                        a = new Vector3(i == 0 ? 0f : x, rows[i], 0f),
+                        b = new Vector3(i + 1 == rows.Length - 1 ? 0f : x, rows[i + 1], 0f),
+                    };
+                    Vector3 d = seg.b - seg.a;
+                    float length = d.magnitude;
+                    seg.along = d / length;
+                    // 원(본진 8, 거점 7) 사이에 남는 길의 한가운데
+                    float from = i == 0 ? HOME_RADIUS : SPOT_RADIUS, to = i + 1 == rows.Length - 1 ? HOME_RADIUS : SPOT_RADIUS;
+                    seg.at = seg.a + seg.along * (from + (length - from - to) * 0.5f);
+                    segments.Add(seg);
+                }
+            }
+            return segments;
+        }
+    }
+
+    public static UnitData DataOf(UnitRace race) => data[(int)race];
+    public static string NameOf(UnitRace race) => race == UnitRace.Humanic ? "목책" : race == UnitRace.Demonic ? "포탑" : "신전";
+
+    private static UnitRace Race(string team) => team == "Enemy" ? GameManager.I.enemyRace : GameManager.I.playerRace;
+
+    private static UnitData Make(UnitRace race, UnitType type, string name, string about, float hp, float defense, float attack, float range)
+    {
+        var d = ScriptableObject.CreateInstance<UnitData>();
+        d.name = d.unitName = name;
+        d.type = type; d.race = race; d.description = about;
+        d.hp = hp; d.defense = defense; d.attackDamage = attack; d.attackCooldown = 1f;
+        d.attackRange = Mathf.Max(0.5f, range); d.detectRange = Mathf.Max(6f, range);
+        d.moveSpeed = 0f; d.ironCost = PRICE; d.oilCost = 0;
+        d.isRangedUnit = range > 1f; d.isMechanical = true;
+        return d;
+    }
+
+    // 게임 장면마다 한 번
+    public static void Install()
+    {
+        var pool = PoolManager.I;
+        if (pool == null || pool == installed) return;
+        installed = pool;
+        data[0] = Make(UnitRace.Humanic, UnitType.Palisade, "목책", "적의 지상 유닛이 길목을 지나지 못합니다. 부숴야 지나갑니다.", 1100f, 10f, 0f, 0f);
+        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", "길목의 적을 멀리서 쏩니다. 공중 유닛도 공격합니다.", 550f, 5f, 18f, 7f);
+        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", "길목에 있는 엔젤릭 유닛의 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
+        Angelic.Register(pool, UnitType.Palisade, UnitType.Archer);
+        Angelic.Register(pool, UnitType.Turret, UnitType.Archer);
+        Angelic.Register(pool, UnitType.Shrine, UnitType.Archer);
+    }
+
+    private static bool Owns(string team, Vector3 end)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isConstructed && b.CompareTag(team) && (b.transform.position - end).sqrMagnitude < 9f) return true;
+        return false;
+    }
+
+    public static bool CanBuild(string team, Segment seg) => !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
+
+    public static bool Affordable(string team) =>
+        team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(PRICE, 0)
+                        : ResourceManager.I != null && ResourceManager.I.CheckCost(PRICE, 0);
+
+    public static bool Build(string team, Segment seg)
+    {
+        if (GameManager.I == null || PoolManager.I == null || seg == null || !CanBuild(team, seg) || !Affordable(team)) return false;
+        var unitData = DataOf(Race(team));
+        if (unitData == null) return false;
+        var go = PoolManager.I.Get(unitData.type);
+        if (go == null) return false;
+        if (team == "Enemy") EnemyResourceManager.I.SpendResource(PRICE, 0);
+        else ResourceManager.I.SpendResource(PRICE, 0);
+        go.transform.position = seg.at;
+        go.transform.rotation = Quaternion.identity;
+        var unit = go.GetComponent<UnitController>();
+        unit.Initialize(unitData, team);
+        unit.BeginWork(seg);
+        seg.work = unit;
+        return true;
+    }
+
+    public static void BeginPlacing()
+    {
+        if (Placing) { Placing = false; return; }
+        if (!Affordable("Player"))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {PRICE})");
+            return;
+        }
+        if (!Segments.Exists(s => CanBuild("Player", s)))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast("지을 수 있는 길목이 없습니다");
+            return;
+        }
+        if (SpawnManager.I != null) SpawnManager.I.CancelDefensePlacement();
+        Placing = true;
+    }
+
+    public static void CancelPlacing() => Placing = false;
+
+    // 눌러서 고른 길목에 짓는다. keep이면 연속 배치.
+    public static bool PlaceAt(Vector2 point, bool keep)
+    {
+        foreach (var seg in Segments)
+        {
+            if (Vector2.Distance(point, seg.at) > 4f || !Build("Player", seg)) continue;
+            Placing = keep && Affordable("Player");
+            return true;
+        }
+        return false;
+    }
+
+    // 봇: 첫 거점을 잡은 뒤 여유가 있으면 적에게 가까운 길목부터 짓는다.
+    public static void BotTick(string team)
+    {
+        if (SpawnManager.I == null || GameManager.I == null) return;
+        int index = team == "Enemy" ? 1 : 0;
+        float now = SpawnManager.I.MatchSeconds;
+        if (now < nextBot[index] && nextBot[index] - now < 30f) return;
+        nextBot[index] = now + 12f;
+        if (now < 150f) return;
+
+        int limit = Difficulty.Of(index) == Difficulty.Level.Easy ? 1 : 3;
+        int owned = 0, outposts = 0;
+        foreach (var s in Segments) if (s.Occupied && s.work.CompareTag(team)) owned++;
+        foreach (var b in BaseController.activeBases) if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(team)) outposts++;
+        if (owned >= limit || outposts == 0) return;
+        int iron = team == "Enemy" ? (EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0)
+                                   : (ResourceManager.I != null ? ResourceManager.I.currentIron : 0);
+        if (iron < PRICE + 200) return;
+
+        float forward = team == "Enemy" ? -1f : 1f;
+        Segment best = null;
+        foreach (var s in Segments)
+            if (CanBuild(team, s) && (best == null || s.at.y * forward > best.at.y * forward)) best = s;
+        if (best != null) Build(team, best);
+    }
+}

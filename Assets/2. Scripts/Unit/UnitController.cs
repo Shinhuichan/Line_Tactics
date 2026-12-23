@@ -41,7 +41,7 @@ public enum UnitType
     Giant = 111,
     BaseCorpse = 112,
     // 엔젤릭 (그림 시트가 이름으로 연결된다)
-    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing,
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine,
 
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
@@ -314,7 +314,8 @@ public partial class UnitController : MonoBehaviour
         isAttackMoving = false;
         assignedSquad = null;
         squadSlot = -1;
-        holdLane = -1;
+        holdBase = null;
+        holding = false;
         botLane = -1;
         botSquad = -1;
         scoutPoint = null;
@@ -345,6 +346,7 @@ public partial class UnitController : MonoBehaviour
     {
         activeUnits.Add(this);
         sheltered = false; // 밖으로 나오면 다시 맞는다
+        hasBarrierFrom = false;
         if (UpgradeManager.I != null) UpgradeManager.I.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
         // (기존 OnEnable 내용이 있다면 여기에 유지, 현재 보내주신 파일엔 없어서 추가함)
@@ -379,6 +381,7 @@ public partial class UnitController : MonoBehaviour
     {
         ResetPooledState();
         castleHome = null;
+        ResetWork();
 
         // 🌟 [신규] 데이터 캐싱
         this._linkedData = data;
@@ -391,7 +394,7 @@ public partial class UnitController : MonoBehaviour
         this.baseAttackDamage = data.attackDamage;
         this.baseAttackCooldown = data.attackCooldown;
         this.isMechanical = data.isMechanical;
-        if (hpSlider != null) hpSlider.gameObject.SetActive(!IsStaticUnit);
+        if (hpSlider != null) hpSlider.gameObject.SetActive(!UnitKinds.IsCastle(unitType));
         
         this.attackRange = data.attackRange;
         this.detectRange = data.detectRange;
@@ -590,6 +593,7 @@ public partial class UnitController : MonoBehaviour
     {
         if (isDead) return;
         KeepOnRoad();
+        Barrier();
 
         // 1. 상태 이상 및 버프 관리
         HandleBurnStatus();
@@ -608,6 +612,8 @@ public partial class UnitController : MonoBehaviour
             return;
         }
 
+        if (roadWork != null) { TickWork(); return; }
+
         // 2. 종족 특성
         HandleRaceTraits();
         if (TickAngel()) return;
@@ -616,6 +622,7 @@ public partial class UnitController : MonoBehaviour
         // 3. 농성(Siege) 명령 최우선 처리
         if (CheckAndProcessSiege()) return;
         if (CheckLaneHold()) return;
+        if (BreakBarrier()) return;
 
         // 4. 스킬(Ability) 업데이트
         if (myAbility != null)
@@ -893,7 +900,7 @@ public partial class UnitController : MonoBehaviour
 
     // 🐍 [신규] 회복 불가 부여 (메두사 등에서 호출)
     // 성채 유닛은 어떤 상태 이상에도 걸리지 않는다.
-    public bool Immune => UnitKinds.IsCastle(unitType);
+    public bool Immune => UnitKinds.IsFixed(unitType);
 
     public void ApplyUnhealable(float duration)
     {
@@ -1538,7 +1545,7 @@ public partial class UnitController : MonoBehaviour
 
     void LateUpdate()
     {
-        if (!isDead) KeepOnRoad();
+        if (!isDead) { KeepOnRoad(); Barrier(); }
         // 체력이 바뀌는 길이 여러 곳(재사용, 회복, 강화)이라, 막대의 길이와 색은 여기서 한 번에 맞춘다.
         // 다시 꺼내 쓴 유닛이 가득 찬 체력인데도 빨간 막대로 남는 일이 있었다.
         if (!isDead && hpSlider != null)
@@ -2219,7 +2226,7 @@ public partial class UnitController : MonoBehaviour
     // -----------------------------------------------------------
     public void TakeDamage(float rawDamage, bool isTrueDamage = false)
     {
-        if (isDead || sheltered || IsStaticUnit) return; // 성채 유닛은 무적
+        if (isDead || sheltered || UnitKinds.IsCastle(unitType)) return; // 성채 유닛은 무적
 
         // 💤 수면 중이었다면? -> 즉시 기상!
         if (isSleeping)
@@ -2480,7 +2487,7 @@ public partial class UnitController : MonoBehaviour
     // 이동 로직에서 이들을 한 번에 걸러내기 위함입니다.
     public bool IsStaticUnit 
     {
-        get { return UnitKinds.IsCastle(unitType); }
+        get { return UnitKinds.IsFixed(unitType); }
     }
 
     // ==================================================================================
@@ -2514,6 +2521,7 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [신규] 통합 이동 함수 (모든 이동은 이 함수를 통함)
     public void MoveToPosition(Vector3 targetPos)
     {
+        if (IsStaticUnit) return;
         // 다 온 자리에서는 멈춘다. 한 걸음보다 가까우면 지나쳤다 돌아오기를 되풀이한다.
         if (((Vector2)(targetPos - transform.position)).sqrMagnitude < 0.04f) { StopMoving(); return; }
         targetPos = Route(targetPos);

@@ -204,7 +204,7 @@ public class SquadPanel : MonoBehaviour
             float hp = 0f, max = 0f;
             int held = 0;
             foreach (var u in ArmySquads.All())
-                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holdLane >= 0) held++; }
+                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; }
             card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
             // 끌거나 고른 것이 있으면 놓을 수 있는 칸을 밝힌다.
             card.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);

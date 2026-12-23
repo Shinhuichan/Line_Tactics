@@ -70,6 +70,7 @@ public class GameManager : SingletonBehaviour<GameManager>
     public void SelectRaceAndStart(string raceName)
     {
         Angelic.Install();
+        RoadWorks.Install();
         Arena.Picked = raceName;
 
         // 1. 플레이어 종족

@@ -67,7 +67,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Spawned(UnitController u)
     {
-        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType)) return;
+        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.made, u);
         if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
@@ -77,7 +77,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Died(UnitController u)
     {
-        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType)) return;
+        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.died, u);
         if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else side.lostArmy++;

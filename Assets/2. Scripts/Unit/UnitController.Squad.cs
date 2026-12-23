@@ -5,7 +5,8 @@ public partial class UnitController
 {
     [System.NonSerialized] public int squadSlot = -1;
 
-    [System.NonSerialized] public int holdLane = -1;
+    [System.NonSerialized] public BaseController holdBase;
+    [System.NonSerialized] public bool holding;           // 버티기에 묶인 병력
     [System.NonSerialized] public int botLane = -1;   // 적 봇이 공격할 때 지나는 갈래
 
     // 버티기: 분대 명령이면 정해 둔 거점으로, 갈래 버티기면 가장 가까운 아군 거점으로 가서 들어간다.
@@ -16,12 +17,10 @@ public partial class UnitController
         if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
         else
         {
-            if (ArmySquads.IsArmy(this)) holdLane = LaneHold.Resolve(holdLane, transform.position.x);
-            else if (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType))
-                holdLane = StrategyDirector.Resolve(holdLane, transform.position.x);
-            else return false;
-            if (holdLane < 0) return false;
-            shelter = FindNearestBase();
+            bool fighter = ArmySquads.IsArmy(this) || (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType));
+            holdBase = fighter ? LaneHold.ShelterFor(this, holdBase) : null;
+            holding = holdBase != null;
+            shelter = holdBase;
         }
         if (shelter == null) return false;
         if (shelter.Sallying)

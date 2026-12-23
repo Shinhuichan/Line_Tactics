@@ -7,6 +7,9 @@ using UnityEngine;
 public static class LaneMap
 {
     public const float LANE_X = 12f;
+    // 거점 원 사이의 길목이 모두 같은 길이(7)가 되도록 정한 거점 줄과 본진 위치
+    public const float BEND = 21f, END = 39.4f;
+    private const float SCENE_BEND = 18f, SCENE_END = 36f; // 씬 파일에 놓인 값
     public const float CENTER = 3f;     // 이 안쪽은 어느 갈래도 아니다(본진 앞)
     public const int LEFT = 0, RIGHT = 1;
 
@@ -19,6 +22,7 @@ public static class LaneMap
         var centers = spots.FindAll(s => s != null && Mathf.Abs(s.transform.position.x) <= CENTER);
         if (centers.Count == 0) return;
         var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);
+        Stretch(centers, nodes);
 
         foreach (var spot in centers)
         {
@@ -44,6 +48,29 @@ public static class LaneMap
             Move(other, LANE_X, true, at.x);
             // 가운데 거점은 매장량이 두 배인 대규모 자원지
             if (Mathf.Abs(at.y) < 3f) { Enrich(groups[0]); Enrich(other); }
+        }
+    }
+
+    // 본진, 거점 자리, 그 자원을 늘어난 길이만큼 바깥으로 옮긴다.
+    private static void Stretch(List<ConstructionSpot> spots, ResourceNode[] nodes)
+    {
+        foreach (var node in nodes)
+        {
+            Vector3 p = node.transform.position;
+            float shift = Mathf.Abs(p.y) > (SCENE_BEND + SCENE_END) / 2f ? END - SCENE_END
+                        : Mathf.Abs(p.y) > SCENE_BEND / 2f ? BEND - SCENE_BEND : 0f;
+            if (shift > 0f) node.transform.position = new Vector3(p.x, p.y + (p.y < 0f ? -1f : 1f) * shift, p.z);
+        }
+        foreach (var spot in spots)
+        {
+            Vector3 p = spot.transform.position;
+            if (Mathf.Abs(p.y) > SCENE_BEND / 2f) spot.transform.position = new Vector3(p.x, (p.y < 0f ? -1f : 1f) * BEND, p.z);
+        }
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.isOutpost) continue;
+            Vector3 p = b.transform.position;
+            if (Mathf.Abs(p.y) > SCENE_BEND) b.transform.position = new Vector3(p.x, (p.y < 0f ? -1f : 1f) * END, p.z);
         }
     }
 

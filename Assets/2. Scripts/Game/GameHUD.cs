@@ -99,7 +99,8 @@ public class GameHUD : MonoBehaviour
             foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = debugOpen;
         }
 
-        if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
+        if (Input.GetKeyDown(KeyCode.Escape) && RoadWorks.Placing) RoadWorks.CancelPlacing();
+        else if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
             SpawnManager.I.CancelDefensePlacement();
         else if (Input.GetKeyDown(KeyCode.Escape))
         {
@@ -120,7 +121,8 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
             if (Input.GetKeyDown(KeyCode.G)) OrderLane();
             if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
-            if (Input.GetKeyDown(KeyCode.T) && SpawnManager.I != null) SpawnManager.I.BeginDefensePlacement();
+            if (Input.GetKeyDown(KeyCode.T) && SpawnManager.I != null) { RoadWorks.CancelPlacing(); SpawnManager.I.BeginDefensePlacement(); }
+            if (Input.GetKeyDown(KeyCode.R)) RoadWorks.BeginPlacing();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
@@ -145,7 +147,7 @@ public class GameHUD : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
         {
             if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
-                UnitKinds.IsCastle(u.unitType) || UnitKinds.IsDrone(u.unitType)) continue;
+                UnitKinds.IsFixed(u.unitType) || UnitKinds.IsDrone(u.unitType)) continue;
             // 안개: 상대는 본 병력만 센다.
             if (FogView.Active && u.CompareTag("Enemy") && !FogOfWar.Remembers(0, u)) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;
@@ -360,7 +362,7 @@ public class GameHUD : MonoBehaviour
         TakeCommand();
         int lane = TacticalCommandManager.I.currentLane;
         if (LaneHold.Toggle(LaneHold.Front(lane)))
-            AddAlert(LaneHold.IsHeld(lane) ? $"{LaneMap.Name(lane)} 갈래 버티기" : $"{LaneMap.Name(lane)} 갈래 버티기 해제");
+            AddAlert(LaneHold.IsHeld(lane) ? $"{LaneMap.Name(lane)} 갈래 맨 앞 거점 버티기" : $"{LaneMap.Name(lane)} 갈래 맨 앞 거점 버티기 해제");
     }
 
     private void OrderAdvance()
@@ -434,6 +436,8 @@ public class GameHUD : MonoBehaviour
         guideHeight = !Spectator.Active && !helpOpen ? FirstGuide.Draw(width, 66f) : 0f;
         DrawAlerts();
         DrawPlacement(width);
+        DrawWorkPlacement(width);
+        DrawHoldButtons();
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
         else leaveArmed = false;
         if (helpOpen) DrawHelp(width);
@@ -454,6 +458,43 @@ public class GameHUD : MonoBehaviour
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
             GUI.Box(rect, count > 0 ? $"▼ 여기에 배치 ({count})" : "▼ 여기에 배치");
+            GUI.color = old;
+        }
+    }
+
+    // 길목 건물 배치 중: 지을 수 있는 길목 한가운데에 표시를 띄운다.
+    private void DrawWorkPlacement(float width)
+    {
+        if (!RoadWorks.Placing || Camera.main == null) return;
+        string name = RoadWorks.NameOf(GameManager.I.playerRace);
+        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.PRICE}) · Shift 연속 · 우클릭/Esc 취소");
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!RoadWorks.CanBuild("Player", seg)) continue;
+            Vector3 at = Camera.main.WorldToScreenPoint(seg.at);
+            var rect = new Rect(at.x / scale - 60f, (Screen.height - at.y) / scale - 20f, 120f, 40f);
+            Color old = GUI.color;
+            if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
+            GUI.Box(rect, $"▼ {name}");
+            GUI.color = old;
+        }
+    }
+
+    // 아군 본진과 거점마다 위에 버티기 버튼을 둔다.
+    private void DrawHoldButtons()
+    {
+        if (Spectator.Locked || helpOpen || Camera.main == null || RoadWorks.Placing) return;
+        if (SpawnManager.I != null && SpawnManager.I.PlacingDefense) return;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
+            Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position + Camera.main.transform.up * (b.isOutpost ? 4.2f : 5.8f));
+            if (at.x < 0f || at.x > Screen.width) continue;
+            bool on = LaneHold.IsHeld(b);
+            var rect = new Rect(at.x / scale - 70f, (Screen.height - at.y) / scale - 18f, 140f, 36f);
+            Color old = GUI.color;
+            if (on) GUI.color = new Color(1f, 0.75f, 0.25f);
+            if (GUI.Button(rect, on ? "버티기 해제" : "버티기")) LaneHold.Toggle(b);
             GUI.color = old;
         }
     }
@@ -538,10 +579,10 @@ public class GameHUD : MonoBehaviour
             "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
-            "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
+            "거점 위 버튼: 그 거점만 버티기   Q/E: 갈래 맨 앞 거점\n" +
             "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
-            "T 성채 유닛 배치 (Shift+클릭: 연속 배치)\n" +
+            "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +

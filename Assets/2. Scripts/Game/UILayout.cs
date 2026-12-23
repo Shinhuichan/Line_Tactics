@@ -355,6 +355,16 @@ public class UILayout : MonoBehaviour
         var upgrade = bar.parent.Find("Btn_Upgrade") as RectTransform;
         if (outpost != null) { Place(outpost, MARGIN, SIDE_Y, 180f, 70f); Track(outpost); }
         if (upgrade != null) { Place(upgrade, MARGIN, SIDE_Y + 76f, 180f, 70f); Track(upgrade); }
+        // 거점 건설 버튼 위에 길목 건물 버튼을 둔다.
+        if (outpost != null && GameManager.I != null && bar.parent.Find("LtkRoadWork") == null)
+        {
+            var holder = new GameObject("LtkRoadWork", typeof(RectTransform)).GetComponent<RectTransform>();
+            holder.SetParent(bar.parent, false);
+            Place(holder, MARGIN, SIDE_Y + 152f, 180f, 70f);
+            Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)} (R)\n철 {RoadWorks.PRICE}", Ltk.Gold, Ltk.Ink,
+                       () => { if (!Spectator.Locked) RoadWorks.BeginPlacing(); }, 22f);
+            Track(holder);
+        }
     }
 
     // 유닛 정보 창은 원래 화면 아래로 벗어나 있었다. 생산 버튼 바로 위에 둔다.
