@@ -128,7 +128,8 @@ public class SquadPanel : MonoBehaviour
     {
         if (!picked.HasValue) return;
         ArmySquads.Assign(index, picked.Value);
-        picked = null;
+        // 놓는 순간 끌던 조각이 사라지면 끝 신호(OnEndDrag)가 오지 않으므로 여기서 잔상을 지운다.
+        EndDrag();
         Refresh();
     }
 
@@ -178,6 +179,7 @@ public class SquadPanel : MonoBehaviour
     private void Update()
     {
         current = this;
+        if (ghost != null && !Input.GetMouseButton(0)) EndDrag(); // 칸 밖에 놓는 등 어떤 경우에도 남지 않게
         if (awaiting >= 0) { pickFrame = Time.frameCount; PickBase(); }
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;

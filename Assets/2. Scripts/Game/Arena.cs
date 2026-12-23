@@ -1,0 +1,22 @@
+﻿// 봇 대 봇 설정과 전적. 로비에서 정하고, 다시 시작해도 유지된다.
+public static class Arena
+{
+    public static bool Enabled;
+    public static readonly int[] Plan = { -1, -1 };   // 0 = 내 편, 1 = 적. -1이면 무작위
+    public static int Games = 1;
+    public static float Speed = 4f;
+
+    public static int Played, MyWins, EnemyWins;
+    public static bool Running;                        // 연속 대전 중
+    public static string Race;
+
+    public static void Begin(string race) { Race = race; Played = MyWins = EnemyWins = 0; Running = true; }
+
+    public static void Record(bool mine)
+    {
+        Played++;
+        if (mine) MyWins++; else EnemyWins++;
+    }
+
+    public static bool HasNext => Running && Enabled && Played < Games;
+}

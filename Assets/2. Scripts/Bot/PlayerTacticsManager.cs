@@ -161,6 +161,15 @@ public class PlayerTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (wave.requiredArmy > 0)
+        {
+            int army = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
+                    u.unitType != UnitType.Worker && u.unitType != UnitType.Slave) army++;
+            if (army < wave.requiredArmy) return false;
+        }
+
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)
         {
             foreach (var pair in wave.requiredUnits)

@@ -48,6 +48,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         LaneHold.Reset();
         ProductionRally.Reset();
         Difficulty.Reset();
+        StrategyDirector.ResetAll();
         FindSpawnPoints();
     }
 

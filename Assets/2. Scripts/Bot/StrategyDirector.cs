@@ -1,43 +1,71 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-// 적 봇의 전략을 고르고 단계에 따라 바꾼다.
-// 쉬움: 앞의 세 전략 중 하나를 끝까지, 한 갈래 공격. 보통: 일곱 중 하나, 비행 대응, 갈래를 번갈아.
-// 어려움: 상대 병력을 보고 중반·후반을 다른 전략 것으로 바꾸고, 두 갈래로 나눠 공격.
+// 전략을 따라 움직이는 봇. 내 편 봇(봇 대 봇)과 적 봇이 같은 방식을 쓴다.
+public interface IStrategyBot
+{
+    int Team { get; }              // 0 = 내 편, 1 = 적
+    TacticalState State { get; }
+    int Queued { get; }
+    void Enqueue(BuildStep step);
+    void SwitchStrategy(BotStrategyData data, string reason);
+}
+
+// 전략을 고르고 단계에 따라 바꾼다.
+// 쉬움: 약한 세 전략 중 하나, 한 갈래 공격. 보통: 일곱 중 하나, 비행 대응, 갈래를 번갈아.
+// 어려움: 강한 전략, 상대 병력을 보고 중반·후반 갈아타기, 병력이 넉넉하면 두 갈래.
+// 내 편 봇은 늘 보통으로 둔다.
 public class StrategyDirector : MonoBehaviour
 {
-    // 시험할 때 특정 전략을 고정한다. -1이면 무작위.
-    public static int Forced = -1;
-    public static string EnemyPlanName { get; private set; } = "";
+    private static readonly string[] planNames = { "", "" };
+    public static string EnemyPlanName => planNames[1];
+    public static string PlayerPlanName => planNames[0];
 
-    private static int attackLane;
-    private static bool split;
+    private static readonly bool[,] held = new bool[2, 2];
+    private static readonly bool[] attacking = new bool[2];
+    private static readonly bool[] split = new bool[2];
+    private static readonly int[] attackLane = new int[2];
     private static int assigned;
 
-    private EnemyBot brain;
+    public static void ResetAll()
+    {
+        for (int team = 0; team < 2; team++)
+        {
+            attacking[team] = split[team] = false;
+            held[team, 0] = held[team, 1] = false;
+        }
+    }
+
+    public static bool IsHeld(int lane) => lane >= 0 && lane < 2 && held[1, lane];
+
+    private IStrategyBot brain;
     private StrategyBook.Plan plan;
     private UnitRace race;
-    private int phase;
+    private int team, phase;
     private float airTimer, holdTimer;
-    private static readonly bool[] held = new bool[2];
-    public static bool IsHeld(int lane) => lane >= 0 && lane < 2 && held[lane];
-    private bool attacking;
 
-    public BotStrategyData Begin(EnemyBot bot, UnitRace enemyRace)
+    private Difficulty.Level Level => team == 1 ? Difficulty.Current : Difficulty.Level.Normal;
+    private string MyTag => team == 1 ? "Enemy" : "Player";
+
+    public BotStrategyData Begin(IStrategyBot bot, UnitRace myRace)
     {
         brain = bot;
-        race = enemyRace;
+        team = bot.Team;
+        race = myRace;
         var plans = StrategyBook.Of(race);
-        var pool = StrategyBook.Pool(race, Difficulty.Current);
-        int index = Forced >= 0 ? Forced % plans.Length : pool[Random.Range(0, pool.Length)];
-        plan = plans[index];
+        var pool = StrategyBook.Pool(race, Level);
+        int forced = Arena.Plan[team];
+        plan = plans[forced >= 0 ? forced % plans.Length : pool[Random.Range(0, pool.Length)]];
         phase = 0;
-        EnemyPlanName = plan.name;
-        attackLane = Random.Range(0, 2);
-        split = false;
-        held[0] = held[1] = false;
+        planNames[team] = plan.name;
+        attackLane[team] = Random.Range(0, 2);
+        attacking[team] = split[team] = false;
+        held[team, 0] = held[team, 1] = false;
         return StrategyBook.Build(plan, 0, race);
     }
+
+    // 직접 지휘로 넘어갈 때 봇이 정한 갈래를 버린다.
+    public void Stop() => attacking[team] = false;
 
     public void Tick(float gameTime)
     {
@@ -47,8 +75,8 @@ public class StrategyDirector : MonoBehaviour
         if (now != phase)
         {
             phase = now;
-            var next = Difficulty.Current == Difficulty.Level.Hard ? CounterPlan() : plan;
-            if (next != plan) EnemyPlanName += " → " + next.name;
+            var next = Level == Difficulty.Level.Hard ? CounterPlan() : plan;
+            if (next != plan) planNames[team] += " → " + next.name;
             plan = next;
             brain.SwitchStrategy(StrategyBook.Build(plan, phase, race), "단계 전환");
         }
@@ -60,28 +88,29 @@ public class StrategyDirector : MonoBehaviour
             DecideHold();
         }
 
-        bool attackNow = brain.tactics.currentState == TacticalState.Attack;
-        if (attackNow && !attacking) ChooseLanes();
-        attacking = attackNow;
+        bool attackNow = brain.State == TacticalState.Attack;
+        if (attackNow && !attacking[team]) ChooseLanes();
+        attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
-        if (airTimer >= 20f && Difficulty.Current != Difficulty.Level.Easy)
+        if (airTimer >= 20f && Level != Difficulty.Level.Easy)
         {
             airTimer = 0f;
             AnswerAir();
         }
     }
 
-    // 그 갈래에서 플레이어에게 가장 가까운 적 거점. 없으면 적 본진.
-    private static BaseController Front(int lane)
+    // 그 갈래에서 상대에게 가장 가까운 내 거점. 없으면 본진.
+    private BaseController Front(int lane)
     {
         BaseController home = null, best = null;
+        float toward = team == 1 ? -1f : 1f;
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || !b.CompareTag("Enemy")) continue;
+            if (b == null || !b.CompareTag(MyTag)) continue;
             if (!b.isOutpost) { home = b; continue; }
             if (!b.isConstructed || LaneMap.LaneOf(b.transform.position.x) != lane) continue;
-            if (best == null || b.transform.position.y < best.transform.position.y) best = b;
+            if (best == null || b.transform.position.y * toward > best.transform.position.y * toward) best = b;
         }
         return best != null ? best : home;
     }
@@ -95,28 +124,38 @@ public class StrategyDirector : MonoBehaviour
     {
         for (int lane = 0; lane < 2; lane++)
         {
-            var front = Difficulty.Current == Difficulty.Level.Easy || brain.tactics.currentState == TacticalState.Attack ? null : Front(lane);
-            if (front == null) { held[lane] = false; continue; }
-            float theirs = 0f, mine = 0f;
-            foreach (var u in UnitController.activeUnits)
+            var front = Level == Difficulty.Level.Easy || brain.State == TacticalState.Attack ? null : Front(lane);
+            bool hold = false;
+            if (front != null)
             {
-                if (u == null || Vector3.Distance(u.transform.position, front.transform.position) > 10f) continue;
-                if (u.CompareTag("Player")) theirs += Power(u); else mine += Power(u);
+                float theirs = 0f, mine = 0f;
+                foreach (var u in UnitController.activeUnits)
+                {
+                    if (u == null || Vector3.Distance(u.transform.position, front.transform.position) > 10f) continue;
+                    if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
+                }
+                foreach (var u in front.garrisonedUnits) mine += Power(u);
+                hold = held[team, lane] ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
             }
-            foreach (var u in front.garrisonedUnits) mine += Power(u);
-            held[lane] = held[lane] ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
+            held[team, lane] = hold;
+            if (team == 0) LaneHold.Set(lane, hold); // 내 편은 플레이어의 버티기와 같은 것을 쓴다
         }
     }
 
     public static int Resolve(int current, float x)
     {
-        if (current >= 0) return held[current] ? current : -1;
+        if (current >= 0) return held[1, current] ? current : -1;
         int side = LaneMap.LaneOf(x);
-        if (side >= 0) return held[side] ? side : -1;
+        if (side >= 0) return held[1, side] ? side : -1;
+        // 본진 앞(가운데)의 병력은 거점이 없는 갈래의 버티기에 함께 들어간다.
         for (int i = 0; i < 2; i++)
         {
-            var front = held[i] ? Front(i) : null;
-            if (front != null && !front.isOutpost) return i;
+            if (!held[1, i]) continue;
+            bool outpost = false;
+            foreach (var b in BaseController.activeBases)
+                if (b != null && b.isOutpost && b.isConstructed && b.CompareTag("Enemy") && LaneMap.LaneOf(b.transform.position.x) == i)
+                    outpost = true;
+            if (!outpost) return i;
         }
         return -1;
     }
@@ -126,41 +165,44 @@ public class StrategyDirector : MonoBehaviour
         // 병력이 적을 때 둘로 나누면 각개격파당하므로 넉넉할 때만 두 갈래로 간다.
         int army = 0;
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag("Enemy") && Power(u) > 0f) army++;
-        split = Difficulty.Current == Difficulty.Level.Hard && army >= 20;
-        if (Difficulty.Current == Difficulty.Level.Normal) attackLane = 1 - attackLane;
+            if (u != null && u.CompareTag(MyTag) && Power(u) > 0f) army++;
+        split[team] = Level == Difficulty.Level.Hard && army >= 20;
+        if (Level == Difficulty.Level.Normal) attackLane[team] = 1 - attackLane[team];
         // 말려 죽이기는 상대 병력이 적은 갈래로 돌아간다.
-        if (plan.finisher == "말려 죽이기" && Difficulty.Current != Difficulty.Level.Easy)
+        if (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy)
         {
             int left = 0, right = 0;
             foreach (var u in UnitController.activeUnits)
             {
-                if (u == null || u.isDead || !u.CompareTag("Player")) continue;
+                if (u == null || u.isDead || u.CompareTag(MyTag)) continue;
                 int side = LaneMap.LaneOf(u.transform.position.x);
                 if (side == LaneMap.LEFT) left++; else if (side == LaneMap.RIGHT) right++;
             }
-            attackLane = left <= right ? LaneMap.LEFT : LaneMap.RIGHT;
-            split = false;
+            attackLane[team] = left <= right ? LaneMap.LEFT : LaneMap.RIGHT;
+            split[team] = false;
         }
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag("Enemy")) u.botLane = -1;
+            if (u != null && u.CompareTag(MyTag)) u.botLane = -1;
     }
 
-    // 공격 중인 적 병력이 먼저 지나갈 곳. 중앙선을 넘었으면 없다.
+    // 공격 중인 봇 병력이 먼저 지나갈 곳. 중앙선을 넘었거나 직접 지휘 중이면 없다.
     public static Vector3? Waypoint(UnitController unit)
     {
-        if (unit.transform.position.y <= 3f) return null;
-        if (unit.botLane < 0) unit.botLane = split ? assigned++ % 2 : attackLane;
+        int t = unit.CompareTag("Enemy") ? 1 : 0;
+        if (!attacking[t]) return null;
+        float y = unit.transform.position.y;
+        if (t == 1 ? y <= 3f : y >= -3f) return null;
+        if (unit.botLane < 0) unit.botLane = split[t] ? assigned++ % 2 : attackLane[t];
         float x = unit.botLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X;
         return new Vector3(x, 0f, 0f);
     }
 
-    private void CountPlayer(out int melee, out int ranged, out int flying)
+    private void CountOpponent(out int melee, out int ranged, out int flying)
     {
         melee = ranged = flying = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag("Player") || u.IsStaticUnit) continue;
+            if (u == null || u.isDead || u.CompareTag(MyTag) || u.IsStaticUnit) continue;
             if (u.unitType == UnitType.Worker || u.unitType == UnitType.Slave) continue;
             if (u.isFlyingUnit) flying++; else if (u.isRangedUnit) ranged++; else melee++;
         }
@@ -169,23 +211,23 @@ public class StrategyDirector : MonoBehaviour
     // 상대가 가장 많이 가진 것에 맞는 전략. 맞는 것이 지금 전략이면 그대로 간다.
     private StrategyBook.Plan CounterPlan()
     {
-        CountPlayer(out int melee, out int ranged, out int flying);
+        CountOpponent(out int melee, out int ranged, out int flying);
         if (melee + ranged + flying < 4) return plan;
         var want = flying >= 3 ? StrategyBook.Counter.Flying
                  : ranged > melee ? StrategyBook.Counter.Ranged : StrategyBook.Counter.Melee;
         if (plan.counter == want) return plan;
         var fits = new List<StrategyBook.Plan>();
         var all = StrategyBook.Of(race);
-        foreach (int i in StrategyBook.Pool(race, Difficulty.Current))
+        foreach (int i in StrategyBook.Pool(race, Level))
             if (all[i].counter == want) fits.Add(all[i]);
         return fits.Count > 0 ? fits[Random.Range(0, fits.Count)] : plan;
     }
 
     private void AnswerAir()
     {
-        CountPlayer(out _, out _, out int flying);
-        if (flying < 2 || brain.production.GetQueueCount() > 4) return;
+        CountOpponent(out _, out _, out int flying);
+        if (flying < 2 || brain.Queued > 4) return;
         var type = race == UnitRace.Demonic ? UnitType.Medusa : UnitType.Archer;
-        brain.production.EnqueueStep(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
+        brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
     }
 }

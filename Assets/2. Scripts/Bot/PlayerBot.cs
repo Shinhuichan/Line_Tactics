@@ -1,8 +1,14 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class PlayerBot : MonoBehaviour
+public class PlayerBot : MonoBehaviour, IStrategyBot
 {
+    public int Team => 0;
+    public TacticalState State => TacticalCommandManager.I != null ? TacticalCommandManager.I.currentState : TacticalState.Defend;
+    public int Queued => production.GetQueueCount();
+    public void Enqueue(BuildStep step) => production.EnqueueStep(step);
+    private StrategyDirector director;
+
     [HideInInspector] public PlayerProductionManager production;
     [HideInInspector] public PlayerTacticsManager tactics;
     [HideInInspector] public PlayerScoutManager scout;
@@ -82,7 +88,12 @@ public class PlayerBot : MonoBehaviour
 
         List<BotStrategyData> targetPool = (myRace == UnitRace.Demonic) ? demonicStrategyPool : humanicStrategyPool;
 
-        if (useDebugOverrides && forceSpecificStrategy != null)
+        if (!(useDebugOverrides && forceSpecificStrategy != null))
+        {
+            director = FindDirector();
+            activeStrategy = director.Begin(this, myRace);
+        }
+        else if (useDebugOverrides && forceSpecificStrategy != null)
         {
             activeStrategy = forceSpecificStrategy;
             Debug.LogWarning($"🤖 [PlayerBot] Strategy Forced: {activeStrategy.name}");
@@ -126,6 +137,7 @@ public class PlayerBot : MonoBehaviour
         // 플레이어는 직접 조작한다. 봇 대 봇 시험 때만 autoPlay를 켠다.
         if (!autoPlay)
         {
+            if (director != null) director.Stop();
             tactics.OnManualUpdate();
             ManageIdleWorkers(); // 자원이 바닥난 일꾼을 가까운 기지로 옮기는 편의만 남긴다.
             return;
@@ -134,6 +146,7 @@ public class PlayerBot : MonoBehaviour
         tactics.OnUpdate();
         production.OnUpdate();
 
+        if (director != null) director.Tick(gameTime);
         CheckAttackWaves();
         FillProductionQueue();
         MonitorStrategyStatus();
@@ -220,7 +233,15 @@ public class PlayerBot : MonoBehaviour
         }
     }
 
-    void SwitchStrategy(BotStrategyData newStrategy, string reason)
+    // 두 봇이 같은 오브젝트에 있어도 편마다 하나씩 쓰도록 따로 붙인다.
+    private StrategyDirector FindDirector()
+    {
+        var holder = new GameObject("[PlayerStrategy]");
+        holder.transform.SetParent(transform);
+        return holder.AddComponent<StrategyDirector>();
+    }
+
+    public void SwitchStrategy(BotStrategyData newStrategy, string reason)
     {
         if (newStrategy == null) return;
         activeStrategy = newStrategy;

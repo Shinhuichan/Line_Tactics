@@ -289,6 +289,51 @@ public class GameHUD : MonoBehaviour
     }
 
     // ───────── 화면 ─────────
+    // 로비 왼쪽: 봇 대 봇 설정. 켠 뒤 종족을 누르면 내 편도 봇이 조작한다.
+    private void DrawArenaSetup()
+    {
+        var box = new Rect(24, 140, 380, Arena.Enabled ? 330 : 64);
+        GUI.Box(box, "");
+        if (GUI.Button(new Rect(36, 150, 356, 44), Arena.Enabled ? "봇 대 봇: 켬" : "봇 대 봇: 끔"))
+        {
+            Arena.Enabled = !Arena.Enabled;
+            Arena.Running = false;
+        }
+        if (!Arena.Enabled) return;
+
+        PlanRow(208, "내 편", 0);
+        PlanRow(262, "적", 1);
+        Choice(316, "판 수", $"{Arena.Games}판", () => Arena.Games = Arena.Games == 1 ? 5 : Arena.Games == 5 ? 10 : Arena.Games == 10 ? 30 : 1);
+        Choice(370, "배속", $"{(int)Arena.Speed}배", () => Arena.Speed = Arena.Speed >= 8f ? 1f : Arena.Speed * 2f);
+        GUI.Label(new Rect(36, 428, 360, 30), "이제 종족을 누르면 시작합니다");
+    }
+
+    private void Choice(float y, string label, string value, System.Action next)
+    {
+        GUI.Label(new Rect(40, y + 8, 90, 30), label);
+        if (GUI.Button(new Rect(132, y, 260, 44), value)) next();
+    }
+
+    // 전략은 번호로 고른다. 종족에 따라 이름이 달라 둘 다 보여 준다.
+    private void PlanRow(float y, string label, int team)
+    {
+        int pick = Arena.Plan[team];
+        string name = pick < 0 ? "무작위" : $"{StrategyBook.Humanic[pick].name} / {StrategyBook.Demonic[pick].name}";
+        GUI.skin.button.fontSize = 15;
+        Choice(y, label, name, () => Arena.Plan[team] = pick >= 6 ? -1 : pick + 1);
+        GUI.skin.button.fontSize = 20;
+    }
+
+    // 봇 대 봇 중에는 위쪽에 전략과 전적을 보여 준다.
+    private void DrawArenaScore(float width)
+    {
+        if (!Arena.Enabled || !Arena.Running && Arena.Played == 0) return;
+        var rect = new Rect((width - 640) * 0.5f, 130, 640, 66);
+        GUI.Box(rect, "");
+        GUI.Label(new Rect(rect.x + 12, rect.y + 4, 620, 28), $"{StrategyDirector.PlayerPlanName}  vs  {StrategyDirector.EnemyPlanName}");
+        GUI.Label(new Rect(rect.x + 12, rect.y + 34, 620, 28), $"봇 대 봇 {Arena.Played}/{Arena.Games}판 끝   내 편 {Arena.MyWins}승 : 적 {Arena.EnemyWins}승");
+    }
+
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
     private void DrawDifficulty(float width)
     {
@@ -314,8 +359,9 @@ public class GameHUD : MonoBehaviour
         GUI.skin.box.fontSize = 20;
         GUI.skin.label.wordWrap = false;
         float width = Screen.width / scale;
+        DrawArenaScore(width);
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); return; }
+        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); DrawArenaSetup(); return; }
 
         DrawSituation(width);
         DrawSpeedBar(width);

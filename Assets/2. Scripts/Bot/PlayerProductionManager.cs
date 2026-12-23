@@ -9,7 +9,7 @@ public class PlayerProductionManager : MonoBehaviour
     private Queue<BuildStep> buildQueue = new Queue<BuildStep>();
     
     private float spawnTimer = 0f;
-    private const float SPAWN_INTERVAL = 2.0f; 
+    private const float SPAWN_INTERVAL = 1.0f; // 적 보통 난이도와 같은 행동 간격 
     private int myWorkerId = -1;
 
     private float economyTimer = 0f;
@@ -92,12 +92,8 @@ public class PlayerProductionManager : MonoBehaviour
 
     void IdentifyMyWorkerType()
     {
-        myWorkerId = (int)UnitType.Worker;
-        if (brain.Strategy != null && brain.Strategy.openingBuildOrder.Count > 0)
-        {
-            if ((int)brain.Strategy.openingBuildOrder[0].unitType >= 100)
-                myWorkerId = (int)UnitType.Slave;
-        }
+        bool demonic = GameManager.I != null && GameManager.I.playerRace == UnitRace.Demonic;
+        myWorkerId = (int)(demonic ? UnitType.Slave : UnitType.Worker);
     }
 
     public void EnqueueStep(BuildStep step)

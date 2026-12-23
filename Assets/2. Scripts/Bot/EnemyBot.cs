@@ -6,8 +6,13 @@ using System.Linq;
 public enum BotResponsiveness { Stubborn, Reactive }
 public enum ExpansionPolicy { ForwardBase, SafeExpand }
 
-public class EnemyBot : MonoBehaviour
+public class EnemyBot : MonoBehaviour, IStrategyBot
 {
+    public int Team => 1;
+    public TacticalState State => tactics.currentState;
+    public int Queued => production.GetQueueCount();
+    public void Enqueue(BuildStep step) => production.EnqueueStep(step);
+
     [HideInInspector] public EnemyProductionManager production;
     [HideInInspector] public EnemyTacticsManager tactics;
     [HideInInspector] public EnemyScoutManager scout;
@@ -105,8 +110,9 @@ public class EnemyBot : MonoBehaviour
 
         if (!(useDebugOverrides && forceSpecificStrategy != null))
         {
-            director = GetComponent<StrategyDirector>();
-            if (director == null) director = gameObject.AddComponent<StrategyDirector>();
+            var holder = new GameObject("[EnemyStrategy]");
+            holder.transform.SetParent(transform);
+            director = holder.AddComponent<StrategyDirector>();
             activeStrategy = director.Begin(this, myRace);
         }
         else if (useDebugOverrides && forceSpecificStrategy != null)

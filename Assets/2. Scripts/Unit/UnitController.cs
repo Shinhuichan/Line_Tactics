@@ -671,8 +671,9 @@ public partial class UnitController : MonoBehaviour
         }
         else if (isAttackMoving) // 🌟 [추가] 공격 이동 상태 확인
         {
-            // 적이 없으면 목표 지점으로 이동
-            MoveToPosition(attackMoveTarget);
+            // 적이 없으면 목표 지점으로 이동. 봇의 공격은 정한 갈래를 먼저 지난다.
+            var lanePoint = StrategyDirector.Waypoint(this);
+            MoveToPosition(lanePoint ?? attackMoveTarget);
             
             // 목표 도달 시 Attack Move 해제 (선택 사항)
             if (Vector3.Distance(transform.position, attackMoveTarget) < 1.0f)

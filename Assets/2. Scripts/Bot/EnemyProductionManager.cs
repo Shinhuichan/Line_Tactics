@@ -9,7 +9,6 @@ public class EnemyProductionManager : MonoBehaviour
     private Queue<BuildStep> buildQueue = new Queue<BuildStep>();
     
     private float spawnTimer = 0f;
-    private const float SPAWN_INTERVAL = 2.0f; 
     private int myWorkerId = -1;
 
     private float economyTimer = 0f;
@@ -128,7 +127,7 @@ public class EnemyProductionManager : MonoBehaviour
     private void ProcessProductionQueue()
     {
         spawnTimer += Time.deltaTime;
-        if (spawnTimer < SPAWN_INTERVAL || !Difficulty.Ready) return; // 난이도별 행동 간격
+        if (spawnTimer < Difficulty.Interval || !Difficulty.Ready) return; // 난이도별 행동 간격 2/1/0.5초
 
         bool queueSuccess = false;
         int reservedIron = 0; 
