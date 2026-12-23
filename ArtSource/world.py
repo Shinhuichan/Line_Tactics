@@ -1,7 +1,7 @@
 """resource profile portraits, outpost zone textures and the lobby illustration"""
 import os,sys,math,random,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-import kit,units,all,props,icons
+import kit,units,all,props,icons,angelic
 from kit import Scene
 S,C,pi=math.sin,math.cos,math.pi
 RES='/home/user/line_tactics/Assets/LineTacticsArt/Resources/LTArt'
@@ -63,6 +63,7 @@ def lobby():
         px,py=rnd.randrange(W),rnd.randrange(hz+110,H); k=(py-hz)/(H-hz)
         if abs(px-960)<60+330*k: continue
         for q in(-1,0,1): d.line([(px+q*6*k*2,py),(px+q*11*k*2,py-(18-abs(q)*6)*k*1.6)],fill=(118,140,78,255) if px<960 else (112,80,62,255),width=max(2,int(4*k)))
+    glow=Image.new('RGBA',(W,H)); g=ImageDraw.Draw(glow); g.ellipse([700,60,1220,540],fill=(255,240,190,150)); g.polygon([(890,200),(1030,200),(1180,hz+80),(740,hz+80)],fill=(255,244,200,90)); im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(45))); d=ImageDraw.Draw(im)
     def put(img,cx,foot,scale,frac):
         s=int(img.width*scale); r=img.resize((s,s),Image.LANCZOS); im.alpha_composite(r,(int(cx-s/2),int(foot-s*frac)))
     put(prop('Castle_Humanic',1000,'hero/castle_h.png'),330,690,.86,.66)
@@ -73,10 +74,16 @@ def lobby():
     for n,a,f,di,cx,gy,k in sorted(heroes,key=lambda h:h[5]):
         img,c=unit(n,a,f,di,640,'u_'+n); foot=.5+c.cz*C(38*pi/180)/c.ortho
         world=c.ortho*78*k; put(img,cx,gy,world/img.width,foot)
+    put(Image.open('hero/sanctum.png').convert('RGBA'),960,446,.45,.81)
+    for n,di,cx,gy,k in(('Radiant','SE',1100,890,.98),('Warden','SW',1210,985,1.02),('Bulwark','SE',735,985,1.04),('Seraph','S',955,1055,1.0)):
+        c=getattr(angelic,n); path=f'hero/u_{n}_l.png'
+        if not os.path.exists(path):
+            kit.STYLE='color'; kit.LINE=.035*c.ortho/3.8*.8; sc=Scene(640,c.ortho,c.cz); un=c(sc); un.apply('idle',0,units.YAW[di]); sc.shot(path)
+        put(Image.open(path).convert('RGBA'),cx,gy,c.ortho*80*k/640,.5+c.cz*C(38*pi/180)/c.ortho)
     font=lambda s:ImageFont.truetype('/home/user/line_tactics/Assets/Resource/YogiUDDae/Jalnan2/Jalnan2TTF.ttf',s)
-    d=ImageDraw.Draw(im); f=font(150)
-    d.text((960,180),'LINE TACTICS',font=f,anchor='mm',fill=(36,34,44),stroke_width=18,stroke_fill=(36,34,44))
-    d.text((960,170),'LINE TACTICS',font=f,anchor='mm',fill=(255,214,96),stroke_width=9,stroke_fill=(36,34,44))
+    d=ImageDraw.Draw(im); f=font(122)
+    d.text((960,110),'LINE TACTICS',font=f,anchor='mm',fill=(36,34,44),stroke_width=18,stroke_fill=(36,34,44))
+    d.text((960,102),'LINE TACTICS',font=f,anchor='mm',fill=(255,214,96),stroke_width=9,stroke_fill=(36,34,44))
     im.convert('RGB').save(f'{RES}/World/lobby.png')
 if __name__=='__main__':
     for a in sys.argv[1:]: globals()[a]()
