@@ -93,10 +93,10 @@ public class Spectator : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
         if (Input.GetKeyDown(KeyCode.F7)) panels = !panels;
 
-        // 1, 2: 내 본진, 적 본진으로 바로 가기
+        // Z, X: 내 본진, 적 본진으로 바로 가기
         for (int team = 0; team < 2; team++)
         {
-            if (!Input.GetKeyDown(team == 0 ? KeyCode.Alpha1 : KeyCode.Alpha2)) continue;
+            if (!Input.GetKeyDown(team == 0 ? KeyCode.Z : KeyCode.X)) continue;
             var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(team == 0 ? "Player" : "Enemy"));
             if (home == null) continue;
             mode = View.Free;
@@ -165,7 +165,7 @@ public class Spectator : MonoBehaviour
             body[team] = Ltk.Text(rect, 16f, 60f, 308f, 548f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
             body[team].enableAutoSizing = true;
         }
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "1·2 본진   F5 전체 보기   F6 싸움 따라가기   F7 정보창   휠 확대   WASD·오른쪽 끌기 이동",
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "Z·X 본진   F5 전체 보기   F6 싸움 따라가기   F7 정보창   휠 확대   WASD·오른쪽 끌기 이동",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
