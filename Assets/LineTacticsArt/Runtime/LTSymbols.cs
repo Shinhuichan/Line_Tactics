@@ -16,6 +16,7 @@ namespace LineTacticsArt
 
         readonly Dictionary<string, Sprite> sprites = new Dictionary<string, Sprite>();
         readonly Dictionary<string, Sprite> portraits = new Dictionary<string, Sprite>();
+        ConstructionManager construction;
         bool marksDone;
         float next;
 
@@ -52,6 +53,7 @@ namespace LineTacticsArt
             next = Time.unscaledTime + 0.5f;
             Buildings();
             Upgrades();
+            BuildingData();
             foreach (var rect in FindObjectsByType<RectTransform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 Decorate(rect);
         }
@@ -83,6 +85,28 @@ namespace LineTacticsArt
                     portraits[name] = icon = Resources.Load<Sprite>("LTArt/Icons/" + name);
                 if (icon != null) data.icon = icon;
             }
+        }
+
+        // 백과사전처럼 건물 데이터의 아이콘을 읽는 곳. 엔젤릭 건물 데이터는 실행 중에 만들어진다.
+        void BuildingData()
+        {
+            if (construction == null) construction = FindFirstObjectByType<ConstructionManager>();
+            if (construction == null) return;
+            SetIcon(construction.humanicMainBaseData, "Castle_Humanic");
+            SetIcon(construction.demonicMainBaseData, "Castle_Demonic");
+            SetIcon(construction.angelicMainBaseData, "Castle_Angelic");
+            SetIcon(construction.humanicOutpostData, "Hut_Humanic");
+            SetIcon(construction.demonicOutpostData, "Hut_Demonic");
+            SetIcon(construction.angelicOutpostData, "Hut_Angelic");
+        }
+
+        void SetIcon(UnitData data, string building)
+        {
+            if (data == null) return;
+            string name = "Building_" + building;
+            if (!portraits.TryGetValue(name, out var portrait))
+                portraits[name] = portrait = Resources.Load<Sprite>("LTArt/Icons/" + name);
+            if (portrait != null) data.icon = portrait;
         }
 
         void Decorate(RectTransform rect)
