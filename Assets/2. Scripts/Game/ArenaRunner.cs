@@ -7,6 +7,9 @@ public class ArenaRunner : MonoBehaviour
     private bool started, recorded;
     private float wait;
 
+    // 연속 대전에서 다음 판이 저절로 시작될 때까지 남은 초(대기 중이 아니면 0)
+    public static int Countdown { get; private set; }
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Hook()
     {
@@ -41,6 +44,7 @@ public class ArenaRunner : MonoBehaviour
         if (!started)
         {
             started = true;
+            Countdown = 0;
             if (!Arena.Running) Arena.Begin(game.playerRace.ToString());
             var bot = FindFirstObjectByType<PlayerBot>();
             if (bot != null) bot.autoPlay = true;
@@ -55,8 +59,9 @@ public class ArenaRunner : MonoBehaviour
             wait = 0f;
             Arena.Record(game.PlayerWon);
         }
-        if (!Arena.HasNext) { Arena.Running = false; return; }
+        if (!Arena.HasNext) { Arena.Running = false; Countdown = 0; return; }
         wait += Time.unscaledDeltaTime;
+        Countdown = Mathf.Max(1, Mathf.CeilToInt(10f - wait));
         if (wait >= 10f) game.RestartGame(); // 결과표를 읽을 시간
     }
 }

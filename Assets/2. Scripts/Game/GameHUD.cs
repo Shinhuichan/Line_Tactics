@@ -48,6 +48,7 @@ public class GameHUD : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        career = null;
         playTime = 0f;
         bot = null;
         alerts.Clear();
@@ -77,6 +78,7 @@ public class GameHUD : MonoBehaviour
 
     private void Update()
     {
+        if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.F1))
         {
@@ -372,8 +374,10 @@ public class GameHUD : MonoBehaviour
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 540),
+        GUI.Box(new Rect((width - 640) * 0.5f, 210, 640, 580),
             "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
+            "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
+            "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
@@ -400,7 +404,7 @@ public class GameHUD : MonoBehaviour
         var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline, title);
-        GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}", cell);
+        GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
 
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
         // 글자색은 스타일에서 정한다. 테마의 어두운 글자에 GUI.color를 곱하면 색이 보이지 않는다.
@@ -437,13 +441,27 @@ public class GameHUD : MonoBehaviour
         Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);
 
         // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
-        string again = Arena.HasNext ? "다음 판 (R)" : "다시 시작 (R)";
+        string again = !Arena.HasNext ? "다시 시작 (R)" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초 (R)" : "다음 판 (R)";
         if (GUI.Button(new Rect(box.x + 110f, box.yMax - 62f, 260f, 46f), again)) GameManager.I.RestartGame();
-        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 62f, 260f, 46f), "로비로"))
-        {
-            Arena.Running = false; // 남은 판을 이어서 시작하지 않는다
-            GameManager.I.RestartGame();
-        }
+        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 62f, 260f, 46f), "로비로 (L)")) BackToLobby();
+    }
+
+    // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.
+    private static void BackToLobby()
+    {
+        Arena.Running = false;
+        GameManager.I.RestartGame();
+    }
+
+    private string career;
+
+    // 내 편 종족의 통산 전적. 결과 화면에서 한 번만 파일을 읽는다.
+    private string Career()
+    {
+        if (career != null) return career;
+        string race = RaceName(GameManager.I.playerRace);
+        var total = StatsDatabase.Total(StatsDatabase.Load(), race, Arena.Enabled ? StatsDatabase.BOT : StatsDatabase.PLAYED);
+        return career = $"{race} 통산 {total.wins}승 {total.losses}패";
     }
 
     private static GUIStyle Tinted(GUIStyle style, Color color)

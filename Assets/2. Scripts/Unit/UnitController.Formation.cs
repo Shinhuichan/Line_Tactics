@@ -14,6 +14,7 @@ public partial class UnitController
         public Vector3 anchor, forward, goal;
         public float pace, speed;
         public bool engaged, started;
+        public int joining;
         public ArmySquads.Order order;
         public readonly Dictionary<UnitController, Vector2> offsets = new Dictionary<UnitController, Vector2>();
     }
@@ -26,6 +27,9 @@ public partial class UnitController
 
     // 진형을 지키며 걷는 중인가. 이때는 돌진 같은 개인 행동을 하지 않는다.
     public bool IsMarching => Time.frameCount - marchedFrame <= 1;
+
+    // 플레이어 분대에서 본대에 아직 합류하지 못한 인원(걷는 중이 아니면 0)
+    public static int Joining(int squad) => Time.frameCount - marches[squad].lastFrame <= 10 ? marches[squad].joining : 0;
 
     private static March[] NewMarches()
     {
@@ -149,6 +153,7 @@ public partial class UnitController
         // 적이 가까우면 진형을 풀고 싸운다. 후퇴할 때는 끝까지 함께 간다.
         march.engaged = false;
         march.pace = float.MaxValue;
+        march.joining = 0;
         float lag = 0f;
         Vector3 side = new Vector3(march.forward.y, -march.forward.x, 0f);
         foreach (var u in members)
@@ -156,7 +161,7 @@ public partial class UnitController
             var o = march.offsets[u];
             o.y -= depth;
             march.offsets[u] = o;
-            if (Vector2.Distance(u.transform.position, march.anchor) > STRAGGLER) continue; // 합류 중인 유닛은 따지지 않는다.
+            if (Vector2.Distance(u.transform.position, march.anchor) > STRAGGLER) { march.joining++; continue; } // 합류 중인 유닛은 따지지 않는다.
             float own = u.moveSpeed * u.DoctrineSpeed();
             if (own > 0.1f) march.pace = Mathf.Min(march.pace, own);
             Vector3 behind = march.anchor + side * o.x - march.forward * o.y - u.transform.position;

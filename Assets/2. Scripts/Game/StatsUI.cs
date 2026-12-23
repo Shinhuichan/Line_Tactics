@@ -10,12 +10,13 @@ public class StatsUI : MonoBehaviour
     private RectTransform root;
     private int tab, who;
     private string note = "";
+    private bool confirming;
 
     public bool Open => root != null;
 
     public void Show(Canvas canvas)
     {
-        Hide();
+        Close();
         GameSettings.MenuOpen = true;
         var dim = Ltk.Box(canvas.transform, 0f, 0f, 0f, 0f, new Color(0.08f, 0.07f, 0.1f, 0.75f), false);
         root = (RectTransform)dim.transform;
@@ -55,7 +56,7 @@ public class StatsUI : MonoBehaviour
                 var total = StatsDatabase.Total(data, races[r], control);
                 var card = Ltk.Box(window, x, 138f, 440f, 640f, Ltk.Card).transform;
                 if (total.games == 0) Ltk.Text(card, 10f, 280f, 420f, 40f, "아직 기록이 없습니다", 24f, Ltk.Purple, TextAlignmentOptions.Center);
-                else if (tab == 0) Summary(card, total);
+                else if (tab == 0) Summary(card, total, data, control);
                 else Units(card, total);
             }
         }
@@ -66,10 +67,25 @@ public class StatsUI : MonoBehaviour
             note = folder != null ? "저장한 곳: " + folder : "저장하지 못했습니다. 열어 둔 CSV 파일을 닫아 주세요.";
             Show(canvas);
         }, 22f);
-        Ltk.Text(window, 290f, 804f, 1080f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
+        Ltk.Button(window, 290f, 798f, 200f, 46f, "폴더 열기", Ltk.Card, Ltk.Ink,
+                   () => Application.OpenURL(new System.Uri(StatsDatabase.Folder).AbsoluteUri), 22f);
+        Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 새로 시작" : "새로 기록하기", confirming ? Ltk.Red : Ltk.Shade,
+                   confirming ? Ltk.Cream : Ltk.Ink, () =>
+        {
+            if (confirming) { StatsDatabase.Archive(); note = "이전 기록은 날짜가 붙은 파일로 남겼습니다."; }
+            confirming = !confirming;
+            Show(canvas);
+        }, 22f);
+        Ltk.Text(window, 506f, 804f, 590f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
     }
 
     public void Hide()
+    {
+        confirming = false;
+        Close();
+    }
+
+    private void Close()
     {
         if (root == null) return;
         Destroy(root.gameObject);
@@ -83,7 +99,7 @@ public class StatsUI : MonoBehaviour
         Ltk.Text(card, 222f, y, 200f, 32f, value, 24f, Ltk.Ink, TextAlignmentOptions.Right);
     }
 
-    private static void Summary(Transform card, StatsDatabase.RaceRow t)
+    private static void Summary(Transform card, StatsDatabase.RaceRow t, StatsDatabase.Data data, string control)
     {
         long average = t.seconds / t.games;
         string[,] rows =
@@ -102,7 +118,17 @@ public class StatsUI : MonoBehaviour
             { "잃은 거점", $"{t.outpostsLost:N0}" },
             { "한 판 최대 병력", $"{t.peakArmy:N0}" },
         };
-        for (int i = 0; i < rows.GetLength(0); i++) Row(card, 14f + i * 46f, rows[i, 0], rows[i, 1]);
+        for (int i = 0; i < rows.GetLength(0); i++) Row(card, 10f + i * 40f, rows[i, 0], rows[i, 1]);
+
+        // 내 편으로 뛴 최근 경기에서 상대 종족별 승패
+        Ltk.Text(card, 18f, 546f, 400f, 30f, "상대 종족별 (최근 경기)", 24f, Ltk.Purple);
+        var line = new System.Text.StringBuilder();
+        foreach (var enemy in new[] { "휴머닉", "데모닉", "엔젤릭" })
+        {
+            StatsDatabase.Against(data, t.race, control, enemy, out int wins, out int losses);
+            line.Append($"{enemy} {wins}-{losses}   ");
+        }
+        Ltk.Text(card, 18f, 586f, 404f, 34f, line.ToString(), 24f, Ltk.Ink);
     }
 
     private static void Units(Transform card, StatsDatabase.RaceRow t)

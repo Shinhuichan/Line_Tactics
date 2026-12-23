@@ -216,6 +216,8 @@ public class SquadPanel : MonoBehaviour
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
+            int joining = UnitController.Joining(i);
+            if (joining > 0) status += $" (합류 {joining})";
             card.status.text = status;
             card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }
