@@ -276,7 +276,7 @@ namespace LineTacticsArt
             corpse.AddComponent<Corpse>().Init(sheet, direction);
         }
 
-        static Sprite Ring()
+        internal static Sprite Ring()
         {
             if (ringSprite != null) return ringSprite;
             const int size = 64;
