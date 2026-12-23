@@ -14,7 +14,7 @@ public class FlagBearerAbility : UnitAbility
     public GameObject protectionPrefab; 
 
     private List<UnitController> buffedUnits = new List<UnitController>();
-    private Dictionary<int, float> shieldTimers = new Dictionary<int, float>();
+    private Dictionary<EntityId, float> shieldTimers = new Dictionary<EntityId, float>();
 
     public override void Initialize(UnitController unit)
     {
@@ -85,7 +85,7 @@ public class FlagBearerAbility : UnitAbility
 
     void TryApplyShield(UnitController ally)
     {
-        int id = ally.gameObject.GetInstanceID();
+        EntityId id = ally.gameObject.GetEntityId();
         float lastTime = 0f;
 
         if (shieldTimers.TryGetValue(id, out lastTime))
