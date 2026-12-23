@@ -463,6 +463,8 @@ public class UILayout : MonoBehaviour
             var canvas = text.GetComponentInParent<Canvas>(true);
             if (canvas == null || canvas.rootCanvas.renderMode == RenderMode.WorldSpace) continue;
             string name = text.name;
+            // 떠오르는 숫자와 안내 문구는 저마다 크기를 정해 쓰므로 그대로 둔다.
+            if (name.Contains("Floating") || (text.transform.parent != null && text.transform.parent.name.Contains("Floating"))) continue;
             if (name == "CostLabel" || name == "CountLabel" || name == "TimeLabel" || name == "QueueText" || name == "PopulationText") continue;
 
             if (font != null && text.font != font) text.font = font;

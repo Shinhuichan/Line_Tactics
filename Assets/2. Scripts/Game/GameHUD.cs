@@ -263,6 +263,7 @@ public class GameHUD : MonoBehaviour
         DrawSituation(width);
         DrawSpeedBar(width);
         DrawAlerts();
+        if (Time.timeScale == 0f && !helpOpen) GUI.Box(new Rect((width - 420f) * 0.5f, 440f, 420f, 44f), "일시정지 (Space로 계속)");
         if (helpOpen) DrawHelp(width);
     }
 
