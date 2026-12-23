@@ -80,6 +80,11 @@ namespace LineTacticsArt
             ResetState();
         }
 
+        /// <summary>머리 위 표시를 놓을 자리.</summary>
+        public Vector3 Head => body != null && body.enabled
+            ? body.transform.position + Vector3.up * (1.9f * body.transform.localScale.y * transform.lossyScale.y)
+            : transform.position + Vector3.up * 1.2f;
+
         SpriteRenderer NewRenderer(string objectName)
         {
             var child = new GameObject(objectName);
