@@ -4,6 +4,19 @@ using UnityEngine;
 // 기본 강화 3단계(세 종족)와 엔젤릭의 업그레이드. 설계 문서 7장, 8장의 값.
 public static class RaceUpgrades
 {
+    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째 능력" };
+    private static readonly HashSet<string> second = new HashSet<string>();
+
+    // 업그레이드 창과 백과사전의 탭: 0 기본·종족, 1 유닛 능력, 2 두 번째 능력
+    public static int Tab(UpgradeData d)
+    {
+        if (second.Contains(d.id)) return 2;
+        if (d.isCommonUpgrade) return 0;
+        if (d.id != null && d.id.StartsWith("lt.") && !unitAbility.Contains(d.id)) return 0;
+        return 1;
+    }
+    private static readonly HashSet<string> unitAbility = new HashSet<string>(); // 엔젤릭의 첫 번째 능력
+
     public static void Install(UpgradeManager m)
     {
         Add(m, "HUMAN_ATK_1", "단조 무기 1", "모든 유닛의 공격력 +8%", UnitRace.Humanic, 75, 25, null, null, false);
@@ -21,9 +34,9 @@ public static class RaceUpgrades
         Add(m, "ANGEL_ATK_1", "빛의 날 1", "모든 유닛의 공격력 +8%", UnitRace.Angelic, 75, 25, null, null, false);
         Add(m, "ANGEL_ATK_2", "빛의 날 2", "모든 유닛의 공격력 +16%", UnitRace.Angelic, 125, 75, "ANGEL_ATK_1", null, false);
         Add(m, "ANGEL_ATK_3", "빛의 날 3", "모든 유닛의 공격력 +24%", UnitRace.Angelic, 200, 125, "ANGEL_ATK_2", null, false);
-        Add(m, "ANGEL_SHIELD_1", "짙은 성막 1", "모든 유닛의 보호막 최대치 +10%", UnitRace.Angelic, 75, 25, null, null, false);
-        Add(m, "ANGEL_SHIELD_2", "짙은 성막 2", "모든 유닛의 보호막 최대치 +20%", UnitRace.Angelic, 125, 75, "ANGEL_SHIELD_1", null, false);
-        Add(m, "ANGEL_SHIELD_3", "짙은 성막 3", "모든 유닛의 보호막 최대치 +30%", UnitRace.Angelic, 200, 125, "ANGEL_SHIELD_2", null, false);
+        Add(m, "ANGEL_SHIELD_1", "짙은 성막 1", "유닛과 건물의 보호막 +10%", UnitRace.Angelic, 75, 25, null, null, false);
+        Add(m, "ANGEL_SHIELD_2", "짙은 성막 2", "유닛과 건물의 보호막 +20%", UnitRace.Angelic, 125, 75, "ANGEL_SHIELD_1", null, false);
+        Add(m, "ANGEL_SHIELD_3", "짙은 성막 3", "유닛과 건물의 보호막 +30%", UnitRace.Angelic, 200, 125, "ANGEL_SHIELD_2", null, false);
         Add(m, "SHIELD_CYCLE", "성광 순환", "보호막 재생 대기 5초에서 3초", UnitRace.Angelic, 150, 50, null, null, false);
         Add(m, "SANCTUARY", "성역", "아군 거점 6칸 안에서 보호막 재생 2배", UnitRace.Angelic, 125, 50, null, null, false);
         Add(m, "RETURN_LIGHT", "귀환의 빛", "후퇴 중 이동 속도 +20%, 대기 없이 보호막 재생", UnitRace.Angelic, 100, 75, null, null, false);
@@ -44,7 +57,7 @@ public static class RaceUpgrades
         Add(m, "ARK_REPAIR", "귀환 수리", "빛날개 재생 5초", UnitRace.Angelic, 150, 75, "ARK_WINGS", "Ark", false);
         Add(m, "SERAPH_FLAME", "꺼지지 않는 빛", "세라핌이 체력 전부를 갖고 부활", UnitRace.Angelic, 250, 100, null, "Seraph", false);
         Add(m, "COCOON_WARMTH", "따뜻한 고치", "고치 주변 아군 보호막 초당 +10", UnitRace.Angelic, 150, 100, "SERAPH_FLAME", "Seraph", false);
-        Add(m, "LIGHT_FOUNDATION", "빛의 토대", "짓는 중인 거점에 보호막 200", UnitRace.Angelic, 75, 25, null, "AngelServant", false);
+        Add(m, "LIGHT_FOUNDATION", "빛의 토대", "짓는 중인 거점에 보호막 1000", UnitRace.Angelic, 75, 25, null, "AngelServant", false);
         Add(m, "LAST_BARRIER", "마지막 방벽", "수호자가 쓰러질 때 주변 아군 보호막 50% 충전", UnitRace.Angelic, 100, 50, null, "Guardian", false);
 
         Add(m, "LOGISTICS", "병참", "유닛 생산 시간 -15%", UnitRace.Humanic, 150, 50, null, null, false);
@@ -90,6 +103,11 @@ public static class RaceUpgrades
     private static void Add(UpgradeManager m, string key, string title, string about, UnitRace race, int iron, int oil,
                             string before, string unit, bool needsOutpost)
     {
+        if (unit != null)
+        {
+            if (race != UnitRace.Angelic || before != null || key == "LIGHT_FOUNDATION" || key == "LAST_BARRIER") second.Add("lt." + key);
+            else unitAbility.Add("lt." + key);
+        }
         if (Find(m, key) != null) return;
         var d = ScriptableObject.CreateInstance<UpgradeData>();
         d.name = "Upgrade_" + key;

@@ -117,6 +117,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         {
             // 2. 체력 표시
             sb.Append(FormatStat("체력", Mathf.RoundToInt(baseCtrl.currentHP), $" / {Mathf.RoundToInt(baseCtrl.maxHP)}"));
+            if (baseCtrl.MaxShield > 0f) sb.Append("   " + FormatStat("보호막", Mathf.RoundToInt(baseCtrl.currentShield), $" / {Mathf.RoundToInt(baseCtrl.MaxShield)}"));
             sb.AppendLine();
 
             // 3. 작업 상태 or 주둔 병력

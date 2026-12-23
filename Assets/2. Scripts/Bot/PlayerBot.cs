@@ -7,6 +7,8 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
     public TacticalState State => TacticalCommandManager.I != null ? TacticalCommandManager.I.currentState : TacticalState.Defend;
     public int Queued => production.GetQueueCount();
     public void Enqueue(BuildStep step) => production.EnqueueStep(step);
+    public void Retreat() { if (TacticalCommandManager.I != null) TacticalCommandManager.I.SetState(TacticalState.Defend); }
+    public bool Advance() => tactics.TryTriggerWave(new AttackWave());
     private StrategyDirector director;
 
     [HideInInspector] public PlayerProductionManager production;

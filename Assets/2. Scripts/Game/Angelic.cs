@@ -40,15 +40,15 @@ public static class Angelic
         Sentinel = Make("성소 파수꾼", UnitType.Sentinel, 150, 100, 30, 1.2f, 9f, 10, 0f, 300, 0, true, false, "성채를 지키는 원거리 수호병입니다. 살 때마다 비싸집니다.");
     }
 
-    private static UnitData Building(UnitData like, string name, string about)
+    private static UnitData Building(UnitData like, string name, string about, float hp, float shield, string profile)
     {
         var d = ScriptableObject.CreateInstance<UnitData>();
-        d.type = like.type; d.hp = like.hp; d.defense = like.defense; d.isMechanical = like.isMechanical;
+        d.type = like.type; d.hp = hp; d.shield = shield; d.defense = like.defense; d.isMechanical = like.isMechanical;
         d.constructionTime = like.constructionTime; d.ironCost = like.ironCost; d.oilCost = like.oilCost;
         d.attackRange = like.attackRange; d.detectRange = like.detectRange;
         d.name = d.unitName = name;
         d.race = UnitRace.Angelic; d.description = about;
-        d.worldSprite = null; d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_Sentinel");
+        d.worldSprite = null; d.icon = Resources.Load<Sprite>("LTArt/Icons/" + profile);
         return d;
     }
 
@@ -66,8 +66,8 @@ public static class Angelic
         if (!spawn.baseDefenseUnits.Exists(u => u.race == UnitRace.Angelic)) spawn.baseDefenseUnits.Add(Sentinel);
         else spawn.baseDefenseUnits[spawn.baseDefenseUnits.FindIndex(u => u.race == UnitRace.Angelic)] = Sentinel;
 
-        MainBase = Building(build.humanicMainBaseData, "대성소", "엔젤릭의 본진입니다.");
-        Outpost = Building(build.humanicOutpostData, "성소 초소", "엔젤릭의 확장 거점입니다.");
+        MainBase = Building(build.humanicMainBaseData, "대성소", "엔젤릭의 본진입니다.", 7000f, 4000f, "Building_Castle_Angelic");
+        Outpost = Building(build.humanicOutpostData, "성소 초소", "엔젤릭의 확장 거점입니다.", 3500f, 2000f, "Building_Hut_Angelic");
         build.angelicMainBaseData = MainBase;
         build.angelicOutpostData = Outpost;
 

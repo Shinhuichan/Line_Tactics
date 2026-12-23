@@ -185,6 +185,8 @@ public class BaseController : MonoBehaviour
 
         this.baseName = data.unitName;
         this.maxHP = data.hp;
+        baseShield = data.race == UnitRace.Angelic ? data.shield : 0f;
+        if (isConstructed) currentShield = MaxShield;
         this.constructionTime = data.constructionTime; 
         this.buildingRace = data.race;
         this.icon = data.icon; 
@@ -241,6 +243,7 @@ public class BaseController : MonoBehaviour
 
     void Update()
     {
+        TickShield();
         if (isConstructed)
         {
             HandleRaceTraits();
@@ -368,13 +371,45 @@ public class BaseController : MonoBehaviour
             FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(amount)}", Color.green, 25);
     }
 
-    private float cover = 200f; // 빛의 토대: 짓는 중인 거점의 보호막
+    // 엔젤릭 건물 보호막: 맞지 않고 8초가 지나면 다시 찬다. 수리로는 차지 않는다.
+    private float baseShield;
+    [System.NonSerialized] public float currentShield;
+    private float shieldHit = -100f;
+    private bool shieldRaised, foundationRaised;
+
+    public float MaxShield
+    {
+        get
+        {
+            int level = UnitController.Researched("ANGEL_SHIELD_3", tag) ? 3 : UnitController.Researched("ANGEL_SHIELD_2", tag) ? 2 :
+                        UnitController.Researched("ANGEL_SHIELD_1", tag) ? 1 : 0;
+            return baseShield * (1f + 0.1f * level);
+        }
+    }
+
+    // 20분이 지난 본진의 보호막은 더는 다시 차지 않는다.
+    private bool Decaying() => !isOutpost && SpawnManager.I != null && GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds) > 1f;
+
+    private void TickShield()
+    {
+        if (baseShield <= 0f) return;
+        if (!isConstructed)
+        {
+            // 빛의 토대: 짓는 중에도 보호막 절반
+            if (!foundationRaised && UnitController.Researched("LIGHT_FOUNDATION", tag)) { foundationRaised = true; currentShield = 1000f; }
+            return;
+        }
+        if (!shieldRaised) { shieldRaised = true; currentShield = MaxShield; return; }
+        float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 6f : 8f;
+        if (Time.time - shieldHit < wait || Decaying()) return;
+        currentShield = Mathf.Min(MaxShield, currentShield + (isOutpost ? 20f : 40f) * Time.deltaTime);
+    }
 
     private float Cover(float damage)
     {
-        if (isConstructed || cover <= 0f || !UnitController.Researched("LIGHT_FOUNDATION", tag)) return damage;
-        float absorbed = Mathf.Min(cover, damage);
-        cover -= absorbed;
+        shieldHit = Time.time;
+        float absorbed = Mathf.Min(currentShield, damage);
+        currentShield -= absorbed;
         return damage - absorbed;
     }
 

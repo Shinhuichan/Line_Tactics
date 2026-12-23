@@ -22,7 +22,7 @@ namespace LineTacticsArt.EditorTools
             importer.maxTextureSize = 8192;
             bool ground = assetPath.Contains("/Ground/");
             if (ground) importer.wrapMode = TextureWrapMode.Repeat;
-            importer.textureCompression = assetPath.Contains("/UI/") || symbol || ground
+            importer.textureCompression = assetPath.Contains("/UI/") || assetPath.Contains("/Fx/") || symbol || ground
                 ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
         }
     }

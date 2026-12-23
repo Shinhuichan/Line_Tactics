@@ -388,6 +388,8 @@ public class UILayout : MonoBehaviour
     }
 
     // 본진이 하단 바에 가려지지 않게 카메라가 바 높이만큼 더 내려갈 수 있게 한다.
+    private const float TOP_HUD = 240f;
+
     private void OpenCamera()
     {
         if (scroller != null) return;
@@ -397,6 +399,8 @@ public class UILayout : MonoBehaviour
         if (view == null || !view.orthographic) return;
         float canvasHeight = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
         scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_SLOT) / canvasHeight;
+        // 위쪽도 정보창 높이만큼 더 올라가서 적 본진이 창 아래로 보이게 한다.
+        scroller.maxY += view.orthographicSize * 2f * TOP_HUD / canvasHeight;
     }
 
     private void BuildQueueBar()
@@ -532,7 +536,7 @@ public class UILayout : MonoBehaviour
             if (font != null && text.font != font) text.font = font;
             bool inButton = text.GetComponentInParent<Button>(true) != null;
             float size = FONT_NORMAL;
-            if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = FONT_SMALL;
+            if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = name == "Txt_Name" ? 26f : name == "Txt_Cost" ? 23f : 22f;
             else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL;
             else if (name.Contains("Title") || name == "Txt_Timer" || name == "Iron" || name == "Oil" ||
                      name == "Txt_Iron" || name == "Txt_Oil") size = FONT_LARGE;
