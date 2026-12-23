@@ -50,6 +50,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                     // Debug.Log("농성 보너스: 자원 수급 5배!");
                 }
 
+                MatchStats.Gather("Player", amountToAdd, 0);
                 currentIron += amountToAdd;
                 if (currentIron > maxIron) currentIron = maxIron;
                 UpdateUI();

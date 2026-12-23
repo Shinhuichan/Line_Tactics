@@ -46,6 +46,7 @@ public partial class UnitController
 
         Vector3 side = new Vector3(march.forward.y, -march.forward.x, 0f);
         Vector3 place = march.anchor + side * offset.x - march.forward * offset.y;
+        if (!isFlyingUnit) place = RoadPath.Clamp(place);
         Vector3 gap = place - transform.position;
         float ahead = -Vector3.Dot(gap, march.forward);
         // 앞서 나간 유닛은 되돌아가지 않고 기다린다.

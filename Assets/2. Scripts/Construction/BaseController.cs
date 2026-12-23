@@ -446,6 +446,7 @@ public class BaseController : MonoBehaviour
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
         if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 60f;
         damage = Cover(damage);
+        MatchStats.Damage(tag, Mathf.Min(damage, currentHP));
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();
@@ -478,6 +479,7 @@ public class BaseController : MonoBehaviour
                 UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);
 
         Debug.Log($"{gameObject.name} 파괴됨!");
+        if (isOutpost) MatchStats.OutpostLost(tag);
 
         // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
         if (!isOutpost && GameManager.I != null)

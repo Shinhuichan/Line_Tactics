@@ -103,6 +103,8 @@ public class ArenaUI : MonoBehaviour
     private static Color FinisherColor(string finisher) =>
         finisher == "속결" || finisher == "사냥" ? Ltk.Red : finisher == "성장" ? Ltk.Blue : finisher == "균형" ? Ltk.Green : finisher == "한 방" ? Ltk.Orange : finisher == "조이기" ? Ltk.Green : Ltk.Purple;
 
+    private int lobbyTeam;
+
     private void DrawLobby()
     {
         shown = "lobby";
@@ -114,26 +116,34 @@ public class ArenaUI : MonoBehaviour
                    () => { Arena.Enabled = !Arena.Enabled; Arena.Running = false; DrawLobby(); }, 24f);
         if (!Arena.Enabled) return;
 
+        // 세 종족의 이름을 한 칸에 쌓으면 글자가 겹친다. 편을 탭으로 고르고 종족은 열로 나눈다.
         for (int team = 0; team < 2; team++)
         {
             int side = team;
-            float x = 12f + team * 270f;
-            var head = Ltk.Box(panel, x, 76f, 262f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 8f, 4f, 246f, 32f, team == 0 ? "내 편 전략" : "적 전략", 22f, Ltk.Cream, TextAlignmentOptions.Center);
-            for (int i = -1; i < StrategyBook.Humanic.Length; i++)
+            string picked = Arena.Plan[team] < 0 ? "무작위" : $"{Arena.Plan[team] + 1}번";
+            Color color = team == 0 ? Ltk.Blue : Ltk.Red;
+            Ltk.Button(panel, 12f + team * 270f, 76f, 262f, 40f, $"{(team == 0 ? "내 편" : "적")} 전략: {picked}",
+                       lobbyTeam == team ? color : Ltk.Card, lobbyTeam == team ? Ltk.Cream : Ltk.Ink,
+                       () => { lobbyTeam = side; DrawLobby(); }, 22f);
+        }
+        StrategyBook.Plan[][] books = { StrategyBook.Humanic, StrategyBook.Demonic, StrategyBook.Angelic };
+        string[] columns = { "휴머닉", "데모닉", "엔젤릭" };
+        for (int r = 0; r < 3; r++) Ltk.Text(panel, 12f + r * 178f, 120f, 176f, 28f, columns[r], 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        for (int i = -1; i < StrategyBook.Humanic.Length; i++)
+        {
+            int plan = i;
+            bool on = Arena.Plan[lobbyTeam] == i;
+            var row = Ltk.Button(panel, 12f, 150f + (i + 1) * 53f, 532f, 51f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                 () => { Arena.Plan[lobbyTeam] = plan; DrawLobby(); }).transform;
+            if (i < 0) { Ltk.Text(row, 10f, 8f, 512f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
+            for (int r = 0; r < 3; r++)
             {
-                int plan = i;
-                bool on = Arena.Plan[team] == i;
-                var row = Ltk.Button(panel, x, 120f + (i + 1) * 53f, 262f, 51f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                     () => { Arena.Plan[side] = plan; DrawLobby(); }).transform;
-                if (i < 0) { Ltk.Text(row, 10f, 8f, 242f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
-                Line(row, 1f, StrategyBook.Humanic[i]);
-                Line(row, 17f, StrategyBook.Demonic[i]);
-                Line(row, 33f, StrategyBook.Angelic[i]);
+                var strategy = books[r][i];
+                Ltk.Text(row, 4f + r * 178f, 1f, 168f, 26f, strategy.name, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+                Ltk.Text(row, 4f + r * 178f, 26f, 168f, 24f, strategy.finisher, 20f, FinisherColor(strategy.finisher), TextAlignmentOptions.Center);
             }
         }
 
-        Ltk.Text(panel, 16f, 713f, 532f, 22f, "위부터 휴머닉, 데모닉, 엔젤릭일 때의 전략입니다", 16f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 16f, 740f, 100f, 34f, "적 종족", 20f, Ltk.Ink);
         string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)
@@ -157,13 +167,6 @@ public class ArenaUI : MonoBehaviour
             Ltk.Button(panel, 90f + i * 114f, 815f, 108f, 36f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Speed = value; DrawLobby(); }, 19f);
         }
-    }
-
-    private static void Line(Transform row, float y, StrategyBook.Plan plan)
-    {
-        var chip = Ltk.Box(row, 8f, y + 1f, 62f, 15f, FinisherColor(plan.finisher));
-        Ltk.Text(chip.transform, 2f, -1f, 58f, 17f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(row, 76f, y - 1f, 178f, 18f, plan.name, 18f, Ltk.Ink);
     }
 
     private void DrawScore()

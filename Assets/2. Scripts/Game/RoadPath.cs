@@ -10,6 +10,45 @@ public static class RoadPath
 
     private static int SideOf(float x) => x < -LaneMap.CENTER ? -1 : x > LaneMap.CENTER ? 1 : 0;
 
+    // 지상 유닛이 설 수 있는 곳: 길(가운데 선에서 EDGE 이내)과 거점 원 안. 그 밖은 풀밭이다.
+    private const float EDGE = 2.7f, SPOT = 7f, HOME = 8f;
+    private static readonly Vector2[] Path = { new Vector2(0f, -END), new Vector2(1f, -BEND), new Vector2(1f, BEND), new Vector2(0f, END) };
+
+    // 길 밖의 지점은 가장 가까운 길 위(또는 거점 원 안)로 당긴다.
+    public static Vector3 Clamp(Vector3 p)
+    {
+        if (!Enabled) return p;
+        Vector2 at = p, best = at;
+        float nearest = float.MaxValue;
+        for (int side = -1; side <= 1; side += 2)
+        {
+            for (int i = 0; i + 1 < Path.Length; i++)
+            {
+                Vector2 a = new Vector2(Path[i].x * side * LaneMap.LANE_X, Path[i].y), b = new Vector2(Path[i + 1].x * side * LaneMap.LANE_X, Path[i + 1].y);
+                Vector2 d = b - a;
+                float t = Mathf.Clamp01(((at.x - a.x) * d.x + (at.y - a.y) * d.y) / (d.x * d.x + d.y * d.y));
+                if (Within(at, a + d * t, EDGE, ref best, ref nearest)) return p;
+            }
+            for (int y = -1; y <= 1; y++)
+                if (Within(at, new Vector2(side * LaneMap.LANE_X, y * BEND), SPOT, ref best, ref nearest)) return p;
+            if (Within(at, new Vector2(0f, side * END), HOME, ref best, ref nearest)) return p;
+        }
+        return new Vector3(best.x, best.y, p.z);
+    }
+
+    private static bool Within(Vector2 at, Vector2 center, float radius, ref Vector2 best, ref float nearest)
+    {
+        float dx = at.x - center.x, dy = at.y - center.y, distance = Mathf.Sqrt(dx * dx + dy * dy);
+        if (distance <= radius) return true;
+        float over = distance - radius;
+        if (over < nearest)
+        {
+            nearest = over;
+            best = new Vector2(center.x + dx / distance * radius, center.y + dy / distance * radius);
+        }
+        return false;
+    }
+
     // from에서 to로 갈 때 지금 향해야 할 지점. preferred는 어느 갈래도 아닐 때 고를 쪽(-1, 1).
     public static Vector3 Next(Vector3 from, Vector3 to, int preferred)
     {

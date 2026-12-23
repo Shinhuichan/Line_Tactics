@@ -54,10 +54,11 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 스탯 텍스트 생성
         StringBuilder sb = new StringBuilder();
         sb.Append(FormatStat("HP", data.hp));
-        if (data.shield > 0f) sb.Append("   " + FormatStat("보호막", data.shield));
+        
         sb.Append("   "); 
         sb.Append(FormatStat("DEF", data.defense));
         sb.AppendLine();
+        if (data.shield > 0f) sb.AppendLine(FormatStat("보호막", data.shield));
 
         sb.Append(FormatStat("ATK", data.attackDamage));
         sb.Append("   ");
@@ -118,7 +119,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         {
             // 2. 체력 표시
             sb.Append(FormatStat("체력", Mathf.RoundToInt(baseCtrl.currentHP), $" / {Mathf.RoundToInt(baseCtrl.maxHP)}"));
-            if (baseCtrl.MaxShield > 0f) sb.Append("   " + FormatStat("보호막", Mathf.RoundToInt(baseCtrl.currentShield), $" / {Mathf.RoundToInt(baseCtrl.MaxShield)}"));
+            if (baseCtrl.MaxShield > 0f) sb.Append("\n" + FormatStat("보호막", Mathf.RoundToInt(baseCtrl.currentShield), $" / {Mathf.RoundToInt(baseCtrl.MaxShield)}"));
             sb.AppendLine();
 
             // 3. 작업 상태 or 주둔 병력
@@ -196,10 +197,11 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 1. 체력 (현재 / 최대) - 보기 좋게 정수로 반올림
         sb.Append(FormatStat("HP", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"));
-        if (unit.maxShield > 0f) sb.Append("   " + FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}"));
+        
         sb.Append("   "); 
         sb.Append(FormatStat("DEF", unit.defense)); // 방어력 (버프 반영됨)
         sb.AppendLine();
+        if (unit.maxShield > 0f) sb.AppendLine(FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}"));
 
         // 2. 공격력 & 이동속도 (버프/디버프 반영됨)
         sb.Append(FormatStat("ATK", unit.attackDamage));

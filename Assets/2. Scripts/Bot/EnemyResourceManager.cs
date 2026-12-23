@@ -35,6 +35,7 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
                     amountToAdd *= 5;
                 }
 
+                MatchStats.Gather("Enemy", amountToAdd, 0);
                 AddResource(amountToAdd, 0);
             }
         }

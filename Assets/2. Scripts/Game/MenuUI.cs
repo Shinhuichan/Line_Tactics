@@ -287,17 +287,19 @@ public class MenuUI : MonoBehaviour
     {
         var left = Ltk.Box(body, 0f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(left, 18f, "소리", Ltk.Orange);
-        Toggle(left, 80f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
-        Stepper(left, 148f, "음량", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
+        Toggle(left, 76f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
+        Stepper(left, 142f, "효과음 크기", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
                 d => GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f));
-        Section(left, 236f, "카메라", Ltk.Blue);
-        Stepper(left, 298f, "이동 속도", $"{GameSettings.CameraSpeed:0.00}배", (GameSettings.CameraSpeed - 0.5f) / 1.5f,
+        Stepper(left, 208f, "배경음악", GameSettings.Music > 0f ? $"{Mathf.RoundToInt(GameSettings.Music * 100f)}%" : "끔", GameSettings.Music,
+                d => GameSettings.Music = Mathf.Clamp01(Mathf.Round((GameSettings.Music + d * 0.1f) * 10f) / 10f));
+        Section(left, 280f, "카메라", Ltk.Blue);
+        Stepper(left, 336f, "이동 속도", $"{GameSettings.CameraSpeed:0.00}배", (GameSettings.CameraSpeed - 0.5f) / 1.5f,
                 d => GameSettings.CameraSpeed = Mathf.Clamp(GameSettings.CameraSpeed + d * 0.25f, 0.5f, 2f));
-        Toggle(left, 366f, "화면 가장자리 이동", GameSettings.EdgeScroll, v => GameSettings.EdgeScroll = v);
-        Toggle(left, 434f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
-        Toggle(left, 502f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
-        Section(left, 590f, "화면", Ltk.Green);
-        Toggle(left, 652f, "전체 화면", Screen.fullScreen, v => Screen.fullScreen = v);
+        Toggle(left, 402f, "화면 가장자리 이동", GameSettings.EdgeScroll, v => GameSettings.EdgeScroll = v);
+        Toggle(left, 468f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
+        Toggle(left, 534f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
+        Section(left, 608f, "화면", Ltk.Green);
+        Toggle(left, 668f, "전체 화면", Screen.fullScreen, v => Screen.fullScreen = v);
 
         var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(right, 18f, "적 난이도", Ltk.Red);
@@ -353,6 +355,7 @@ public class MenuUI : MonoBehaviour
     private static void Load()
     {
         GameSettings.Volume = PlayerPrefs.GetFloat("lt.volume", 0.8f);
+        GameSettings.Music = PlayerPrefs.GetFloat("lt.music", 0.6f);
         GameSettings.CameraSpeed = PlayerPrefs.GetFloat("lt.camera", 1f);
         GameSettings.Sound = PlayerPrefs.GetInt("lt.sound", 1) == 1;
         GameSettings.EdgeScroll = PlayerPrefs.GetInt("lt.edge", 1) == 1;
@@ -365,6 +368,7 @@ public class MenuUI : MonoBehaviour
     private static void Save()
     {
         PlayerPrefs.SetFloat("lt.volume", GameSettings.Volume);
+        PlayerPrefs.SetFloat("lt.music", GameSettings.Music);
         PlayerPrefs.SetFloat("lt.camera", GameSettings.CameraSpeed);
         PlayerPrefs.SetInt("lt.sound", GameSettings.Sound ? 1 : 0);
         PlayerPrefs.SetInt("lt.edge", GameSettings.EdgeScroll ? 1 : 0);

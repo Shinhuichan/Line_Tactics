@@ -1,0 +1,97 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 한 판의 기록. 0 = 내 편, 1 = 적. 결과 화면에서 쓴다.
+public class MatchStats : MonoBehaviour
+{
+    public class Side
+    {
+        public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost;
+        public float damage;
+        public readonly Dictionary<string, int> produced = new Dictionary<string, int>();
+
+        // 가장 많이 뽑은 병과
+        public string Favorite()
+        {
+            string best = "-";
+            int count = 0;
+            foreach (var pair in produced)
+                if (pair.Value > count) { best = $"{pair.Key} {pair.Value}"; count = pair.Value; }
+            return best;
+        }
+    }
+
+    public static readonly Side[] Sides = { new Side(), new Side() };
+    private static readonly HashSet<BaseController> built = new HashSet<BaseController>();
+    private float timer;
+
+    public static Side Of(string tag) => Sides[tag == "Enemy" ? 1 : 0];
+
+    public static void Gather(string tag, int iron, int oil)
+    {
+        var side = Of(tag);
+        side.iron += Mathf.Max(0, iron);
+        side.oil += Mathf.Max(0, oil);
+    }
+
+    public static void Damage(string victimTag, float amount) => Sides[victimTag == "Enemy" ? 0 : 1].damage += Mathf.Max(0f, amount);
+
+    public static void OutpostLost(string tag) => Of(tag).outpostsLost++;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        Reset();
+        var go = new GameObject("[MatchStats]", typeof(MatchStats));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    public static void Reset()
+    {
+        for (int i = 0; i < 2; i++) Sides[i] = new Side();
+        built.Clear();
+    }
+
+    private void OnEnable() { UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
+    private void OnDisable() { UnitController.OnSpawned -= Spawned; UnitController.OnDied -= Died; }
+
+    private static void Spawned(UnitController u)
+    {
+        if (u == null || u.isDecoy) return;
+        var side = Of(u.tag);
+        if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
+        side.army++;
+        string name = u.LinkedData != null ? u.LinkedData.unitName : u.unitType.ToString();
+        side.produced.TryGetValue(name, out int count);
+        side.produced[name] = count + 1;
+    }
+
+    private static void Died(UnitController u)
+    {
+        if (u == null || u.isDecoy) return;
+        var side = Of(u.tag);
+        if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else side.lostArmy++;
+        Sides[u.CompareTag("Enemy") ? 0 : 1].kills++;
+    }
+
+    private void Update()
+    {
+        timer -= Time.unscaledDeltaTime;
+        if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        timer = 0.5f;
+        var army = new int[2];
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsWorker(u.unitType))
+                army[u.CompareTag("Enemy") ? 1 : 0]++;
+        for (int i = 0; i < 2; i++) Sides[i].peakArmy = Mathf.Max(Sides[i].peakArmy, army[i]);
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) Of(b.tag).outpostsBuilt++;
+    }
+}

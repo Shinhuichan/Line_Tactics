@@ -12,7 +12,7 @@ public class Feedback : MonoBehaviour
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
-    private bool muted;
+    private static bool muted => GameSettings.Muted;
 
     private class Mark { public SpriteRenderer renderer; public float age, life; public bool bounce; public Vector3 at; }
     private readonly List<Mark> marks = new List<Mark>();
@@ -157,7 +157,7 @@ public class Feedback : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.M)) muted = !muted;
+        if (Input.GetKeyDown(KeyCode.M)) GameSettings.Muted = !GameSettings.Muted;
 
         for (int i = marks.Count - 1; i >= 0; i--)
         {

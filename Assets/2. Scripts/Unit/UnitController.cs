@@ -566,6 +566,9 @@ public partial class UnitController : MonoBehaviour
             currentHP = maxHP * hpRatio;
         }
 
+        // 최대치만 바꾸면 막대가 덜 찬 채로 남으므로 현재 값도 함께 넣는다.
+        if (hpSlider != null) hpSlider.value = currentHP;
+
         // 체력바 UI 색상 등 갱신
         UpdateHealthColor();
     }
@@ -582,6 +585,7 @@ public partial class UnitController : MonoBehaviour
     void Update()
     {
         if (isDead) return;
+        KeepOnRoad();
 
         // 1. 상태 이상 및 버프 관리
         HandleBurnStatus();
@@ -1520,6 +1524,7 @@ public partial class UnitController : MonoBehaviour
 
     void LateUpdate()
     {
+        if (!isDead) KeepOnRoad();
         // 체력바 회전 고정
         if (hpSlider != null)
         {
@@ -2226,6 +2231,8 @@ public partial class UnitController : MonoBehaviour
         finalDamage = AngelGuard(finalDamage);
         finalDamage = DoctrineGuard(finalDamage);
         finalDamage = SecondGuard(finalDamage);
+
+        MatchStats.Damage(tag, Mathf.Min(finalDamage, currentHP + currentShield));
 
         // 🛡️ 보호막 흡수 로직
         if (currentShield > 0)

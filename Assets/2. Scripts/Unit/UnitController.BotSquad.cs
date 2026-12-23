@@ -11,9 +11,18 @@ public partial class UnitController
     private Vector3 Route(Vector3 target)
     {
         if (isFlyingUnit) return target;
+        target = RoadPath.Clamp(target); // 갈 수 없는 곳은 가장 가까운 길 끝까지만
         int lane = botLane;
         if (lane < 0 && CompareTag("Player") && TacticalCommandManager.I != null) lane = TacticalCommandManager.I.currentLane;
         return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1);
+    }
+
+    // 밀려나거나 지름길을 타도 지상 유닛은 길 밖에 서지 않는다.
+    private void KeepOnRoad()
+    {
+        if (isFlyingUnit || IsStaticUnit) return;
+        Vector3 at = transform.position, on = RoadPath.Clamp(at);
+        if (on.x != at.x || on.y != at.y) transform.position = on;
     }
 
     private UnitController NearestWorker(float range)

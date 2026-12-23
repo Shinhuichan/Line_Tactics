@@ -13,7 +13,6 @@ public class GameHUD : MonoBehaviour
     private float playTime = 0f;
     private float slowTimer = 0f;
 
-    private int produced, lost, killed;
     private float myPower, enemyPower, myBaseHp, myBaseMax, enemyBaseHp, enemyBaseMax;
     private int myOutposts, enemyOutposts;
 
@@ -36,16 +35,12 @@ public class GameHUD : MonoBehaviour
     private void OnEnable()
     {
         SceneManager.sceneLoaded += OnSceneLoaded;
-        UnitController.OnSpawned += HandleSpawned;
-        UnitController.OnDied += HandleDied;
         UIManager.OnToast += HandleToast;
     }
 
     private void OnDisable()
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
-        UnitController.OnSpawned -= HandleSpawned;
-        UnitController.OnDied -= HandleDied;
         UIManager.OnToast -= HandleToast;
     }
 
@@ -53,7 +48,6 @@ public class GameHUD : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        produced = lost = killed = 0;
         playTime = 0f;
         bot = null;
         alerts.Clear();
@@ -69,8 +63,6 @@ public class GameHUD : MonoBehaviour
         foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = false;
     }
 
-    private void HandleSpawned(UnitController u) { if (u.CompareTag("Player")) produced++; }
-    private void HandleDied(UnitController u) { if (u.CompareTag("Player")) lost++; else if (u.CompareTag("Enemy")) killed++; }
     private void HandleToast(string message) => AddAlert(message);
 
     private void AddAlert(string text, float? y = null)
@@ -399,18 +391,64 @@ public class GameHUD : MonoBehaviour
 
     private void DrawResult(float width)
     {
+        bool watched = Arena.Enabled;
         bool win = GameManager.I.PlayerWon;
-        var rect = new Rect((width - 480) * 0.5f, 280, 480, 380);
-        GUILayout.BeginArea(rect, GUI.skin.box);
-        GUILayout.Label(win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다");
-        GUILayout.Space(10);
-        GUILayout.Label($"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}");
-        GUILayout.Label($"생산한 유닛  {produced}");
-        GUILayout.Label($"처치한 적  {killed}");
-        GUILayout.Label($"잃은 유닛  {lost}");
-        if (StrategyDirector.EnemyPlanName.Length > 0) GUILayout.Label($"적의 전략  {StrategyDirector.EnemyPlanName}");
-        GUILayout.Space(10);
-        if (GUILayout.Button("다시 시작 (R)", GUILayout.Height(40))) GameManager.I.RestartGame();
-        GUILayout.EndArea();
+        var box = new Rect((width - 760f) * 0.5f, 170f, 760f, 724f);
+        GUI.Box(box, "");
+        GUI.Box(box, ""); // 뒤의 전장이 비치지 않게 겹쳐 그린다
+
+        var title = new GUIStyle(GUI.skin.label) { fontSize = 30, alignment = TextAnchor.MiddleCenter };
+        var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
+        var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
+        string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
+        GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline, title);
+        GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}", cell);
+
+        float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
+        Color old = GUI.color;
+        GUI.color = new Color(0.55f, 0.75f, 1f);
+        GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), $"내 편 · {RaceName(GameManager.I.playerRace)}", head);
+        GUI.color = new Color(1f, 0.6f, 0.55f);
+        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"적 · {RaceName(GameManager.I.enemyRace)}", head);
+        GUI.color = old;
+
+        var a = MatchStats.Sides[0];
+        var b = MatchStats.Sides[1];
+        float y = box.y + 126f;
+        void Row(string name, string left, string right)
+        {
+            GUI.Label(new Rect(leftX, y, 270f, 30f), left, cell);
+            GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
+            GUI.Label(new Rect(rightX, y, 270f, 30f), right, cell);
+            y += 33f;
+        }
+        Row("획득한 철", $"{a.iron}", $"{b.iron}");
+        Row("획득한 기름", $"{a.oil}", $"{b.oil}");
+        Row("생산한 병력", $"{a.army}", $"{b.army}");
+        Row("생산한 일꾼", $"{a.workers}", $"{b.workers}");
+        Row("가장 많이 뽑음", a.Favorite(), b.Favorite());
+        Row("최대 병력", $"{a.peakArmy}", $"{b.peakArmy}");
+        Row("처치한 적", $"{a.kills}", $"{b.kills}");
+        Row("손실한 병력", $"{a.lostArmy}", $"{b.lostArmy}");
+        Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
+        Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
+        Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
+        Row("잃은 거점", $"{a.outpostsLost}", $"{b.outpostsLost}");
+        Row("완료한 연구", $"{Research("Player")}", $"{Research("Enemy")}");
+        Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);
+
+        if (GUI.Button(new Rect(box.x + 230f, box.yMax - 62f, 300f, 46f), "다시 시작 (R)")) GameManager.I.RestartGame();
+    }
+
+    private static string RaceName(UnitRace race) =>
+        race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉";
+
+    private static int Research(string tag)
+    {
+        int done = 0;
+        if (UpgradeManager.I != null)
+            foreach (var u in UpgradeManager.I.allUpgrades)
+                if (u != null && UpgradeManager.I.IsUnlocked(u, tag)) done++;
+        return done;
     }
 }

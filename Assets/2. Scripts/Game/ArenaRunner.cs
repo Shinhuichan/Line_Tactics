@@ -57,6 +57,6 @@ public class ArenaRunner : MonoBehaviour
         }
         if (!Arena.HasNext) { Arena.Running = false; return; }
         wait += Time.unscaledDeltaTime;
-        if (wait >= 3f) game.RestartGame();
+        if (wait >= 10f) game.RestartGame(); // 결과표를 읽을 시간
     }
 }

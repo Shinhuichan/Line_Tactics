@@ -3,6 +3,8 @@ public static class GameSettings
 {
     public static float Volume = 0.8f;
     public static bool Sound = true;
+    public static float Music = 0.6f; // 배경음악 크기, 0이면 끔
+    public static bool Muted;         // M 키: 효과음과 음악 모두
     public static float CameraSpeed = 1f;
     public static bool EdgeScroll = true;
     public static bool ScreenShake = true;
@@ -14,7 +16,7 @@ public static class GameSettings
 
     public static void Defaults()
     {
-        Volume = 0.8f; CameraSpeed = 1f;
+        Volume = 0.8f; CameraSpeed = 1f; Music = 0.6f;
         Sound = EdgeScroll = ScreenShake = ConfineCursor = true;
     }
 }
