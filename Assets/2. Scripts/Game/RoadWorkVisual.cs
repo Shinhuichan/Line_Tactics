@@ -101,6 +101,18 @@ public class RoadWorkVisual : MonoBehaviour
         return look;
     }
 
+    // 움막 그림의 바닥 너비. 움막 틀의 원래 그림 너비의 1.5배다(LTPropSkin과 같은 기준).
+    private static float outpostSize;
+
+    private static float OutpostSize()
+    {
+        if (outpostSize > 0f) return outpostSize;
+        var manager = ConstructionManager.I;
+        var renderer = manager != null && manager.outpostPrefab != null ? manager.outpostPrefab.GetComponentInChildren<SpriteRenderer>(true) : null;
+        if (renderer == null || renderer.sprite == null) return 3f;
+        return outpostSize = renderer.sprite.bounds.size.x * renderer.transform.lossyScale.x * 1.5f;
+    }
+
     private static Sprite Picture(string name, int frames, float ortho, float centerZ, int frame)
     {
         var sheet = Library.Sheet($"LTArt/Buildings/Work_{name}_idle", 1, frames, ortho, centerZ);
@@ -150,7 +162,10 @@ public class RoadWorkVisual : MonoBehaviour
             body.sprite = Picture(turret ? "Turret" : "Shrine", 8, 6.2f, 2f, Mathf.FloorToInt(Time.time * 8f));
             body.enabled = seen;
             body.color = new Color(1f, 1f, 1f, 0.45f + 0.55f * built);
-            Vector3 p = at - up * 0.6f;
+            // 포탑과 신전은 거점(움막) 그림의 0.75배쯤으로 보이게 한다.
+            float size = (turret ? 0.55f : 0.5f) * OutpostSize() / 3f;
+            body.transform.localScale = new Vector3(size, size, 1f);
+            Vector3 p = at - up * 0.35f;
             p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
             body.transform.SetPositionAndRotation(p, upright);
 
@@ -158,7 +173,7 @@ public class RoadWorkVisual : MonoBehaviour
             look.ring.enabled = seen;
             look.ring.color = team;
             look.ring.transform.SetPositionAndRotation(new Vector3(p.x, p.y, unit.transform.position.z + 0.5f), upright);
-            look.ring.transform.localScale = new Vector3(turret ? 3.8f : 4.6f, turret ? 2.3f : 2.8f, 1f);
+            look.ring.transform.localScale = new Vector3((turret ? 3.8f : 4.6f) * size, (turret ? 2.3f : 2.8f) * size, 1f);
         }
 
         // 포탑의 사거리와 신전의 회복 범위를 옅은 원으로 보여 준다.
@@ -171,7 +186,7 @@ public class RoadWorkVisual : MonoBehaviour
         // 체력 막대는 그림 위로 올린다.
         if (look.bar != null)
         {
-            Vector3 top = at + up * (unit.unitType == UnitType.Palisade ? 4.6f : 4.8f);
+            Vector3 top = at + up * (unit.unitType == UnitType.Palisade ? 4.6f : 2.9f);
             top.z = look.bar.transform.position.z;
             look.bar.transform.SetPositionAndRotation(top, upright);
             look.bar.sortingOrder = 2;
