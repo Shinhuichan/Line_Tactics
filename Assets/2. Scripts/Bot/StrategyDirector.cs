@@ -42,7 +42,7 @@ public class StrategyDirector : MonoBehaviour
     private StrategyBook.Plan plan;
     private UnitRace race;
     private int team, phase;
-    private float airTimer, holdTimer;
+    private float airTimer, holdTimer, watchTimer, lastSwitch;
 
     private Difficulty.Level Level => team == 1 ? Difficulty.Current : Difficulty.Level.Normal;
     private string MyTag => team == 1 ? "Enemy" : "Player";
@@ -57,6 +57,7 @@ public class StrategyDirector : MonoBehaviour
         int forced = Arena.Plan[team];
         plan = plans[forced >= 0 ? forced % plans.Length : pool[Random.Range(0, pool.Length)]];
         phase = 0;
+        watchTimer = lastSwitch = 0f;
         planNames[team] = plan.name;
         attackLane[team] = Random.Range(0, 2);
         attacking[team] = split[team] = false;
@@ -75,10 +76,25 @@ public class StrategyDirector : MonoBehaviour
         if (now != phase)
         {
             phase = now;
-            var next = Level == Difficulty.Level.Hard ? CounterPlan() : plan;
-            if (next != plan) planNames[team] += " → " + next.name;
-            plan = next;
+            // 보통과 쉬움은 고른 전략의 초반·중반·후반을 그대로 이어 간다.
+            if (Level == Difficulty.Level.Hard) Adopt(CounterPlan(), gameTime);
             brain.SwitchStrategy(StrategyBook.Build(plan, phase, race), "단계 전환");
+        }
+
+        // 어려움은 단계 중간에도 상대 병력을 살펴 유리한 전략으로 갈아탄다.
+        watchTimer += Time.deltaTime;
+        if (Level == Difficulty.Level.Hard && watchTimer >= 15f)
+        {
+            watchTimer = 0f;
+            if (gameTime >= 90f && gameTime - lastSwitch >= 60f)
+            {
+                var next = CounterPlan();
+                if (next != plan)
+                {
+                    Adopt(next, gameTime);
+                    brain.SwitchStrategy(StrategyBook.Build(plan, phase, race, true), "상대에 맞춰 전환");
+                }
+            }
         }
 
         holdTimer += Time.deltaTime;
@@ -93,7 +109,7 @@ public class StrategyDirector : MonoBehaviour
         attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
-        if (airTimer >= 20f && Level != Difficulty.Level.Easy)
+        if (airTimer >= 20f && Level == Difficulty.Level.Hard)
         {
             airTimer = 0f;
             AnswerAir();
@@ -208,18 +224,43 @@ public class StrategyDirector : MonoBehaviour
         }
     }
 
-    // 상대가 가장 많이 가진 것에 맞는 전략. 맞는 것이 지금 전략이면 그대로 간다.
+    private void Adopt(StrategyBook.Plan next, float gameTime)
+    {
+        if (next == plan) return;
+        plan = next;
+        lastSwitch = gameTime;
+        planNames[team] = plan.name;
+        Debug.Log($"[{MyTag}] 전략 전환: {plan.name}");
+    }
+
+    // 지금 단계의 조합 중에서 비행을 칠 수 있는 병력의 비율
+    private float AirCover(StrategyBook.Plan candidate)
+    {
+        float total = 0f, air = 0f;
+        foreach (var entry in StrategyBook.Parse(candidate.phases[phase].mix))
+        {
+            var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(entry.Key) : null;
+            total += entry.Value;
+            if (data != null && (data.isRangedUnit && data.attackDamage > 0f || entry.Key == UnitType.SkyBlade)) air += entry.Value;
+        }
+        return total > 0f ? air / total : 0f;
+    }
+
+    // 상대가 가장 많이 가진 것에 맞는 전략. 지금 전략이 이미 맞으면 그대로 간다.
     private StrategyBook.Plan CounterPlan()
     {
         CountOpponent(out int melee, out int ranged, out int flying);
         if (melee + ranged + flying < 4) return plan;
-        var want = flying >= 3 ? StrategyBook.Counter.Flying
+        bool air = flying >= 3;
+        var want = air ? StrategyBook.Counter.Flying
                  : ranged > melee ? StrategyBook.Counter.Ranged : StrategyBook.Counter.Melee;
-        if (plan.counter == want) return plan;
+        if (plan.counter == want && (!air || AirCover(plan) >= 0.3f)) return plan;
+
         var fits = new List<StrategyBook.Plan>();
-        var all = StrategyBook.Of(race);
-        foreach (int i in StrategyBook.Pool(race, Level))
-            if (all[i].counter == want) fits.Add(all[i]);
+        foreach (var candidate in StrategyBook.Of(race))
+            if (air ? AirCover(candidate) >= 0.3f && (candidate.counter == want || AirCover(candidate) >= 0.5f)
+                    : candidate.counter == want)
+                fits.Add(candidate);
         return fits.Count > 0 ? fits[Random.Range(0, fits.Count)] : plan;
     }
 

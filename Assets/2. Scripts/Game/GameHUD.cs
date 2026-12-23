@@ -129,7 +129,7 @@ public class GameHUD : MonoBehaviour
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || UnitKinds.IsWorker(u.unitType) ||
+            if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
                 UnitKinds.IsCastle(u.unitType)) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;
             if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }

@@ -5,7 +5,7 @@ using UnityEngine;
 public static class BotHelpers
 {
     static bool IsCombat(UnitController u) =>
-        !UnitKinds.IsWorker(u.unitType) &&
+        !u.isDecoy && !UnitKinds.IsWorker(u.unitType) &&
         !UnitKinds.IsCastle(u.unitType);
 
     // 적이 근처에 온 아군 기지 중 가장 위험한 곳. 없으면 null.

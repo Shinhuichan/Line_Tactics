@@ -184,7 +184,7 @@ public static class StrategyBook
     public static UpgradeData Upgrade(string name) =>
         UpgradeManager.I != null ? UpgradeManager.I.allUpgrades.Find(u => u != null && u.name == "Upgrade_" + name) : null;
 
-    public static BotStrategyData Build(Plan plan, int index, UnitRace race)
+    public static BotStrategyData Build(Plan plan, int index, UnitRace race, bool midGame = false)
     {
         var phase = plan.phases[index];
         // 중반과 후반에는 종족 강화와 교리도 연구한다. 이미 끝났거나 못 여는 것은 봇이 건너뛴다.
@@ -201,7 +201,7 @@ public static class StrategyBook
         data.attackWaves = new List<AttackWave>();
 
         var mix = Parse(phase.mix);
-        if (index == 0)
+        if (index == 0 && !midGame) // 도중에 갈아탈 때는 첫 빌드를 다시 밟지 않는다
             foreach (var step in Parse(plan.opening)) data.openingBuildOrder.Add(Unit(step.Key, step.Value, 1f));
         else // 단계를 넘기면 주력 몇 기를 먼저 뽑고 시작한다.
             data.openingBuildOrder.Add(Unit(mix[0].Key, 2, 1f));

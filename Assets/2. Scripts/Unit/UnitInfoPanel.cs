@@ -54,6 +54,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 스탯 텍스트 생성
         StringBuilder sb = new StringBuilder();
         sb.Append(FormatStat("HP", data.hp));
+        if (data.shield > 0f) sb.Append("   " + FormatStat("보호막", data.shield));
         sb.Append("   "); 
         sb.Append(FormatStat("DEF", data.defense));
         sb.AppendLine();
@@ -193,6 +194,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 1. 체력 (현재 / 최대) - 보기 좋게 정수로 반올림
         sb.Append(FormatStat("HP", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"));
+        if (unit.maxShield > 0f) sb.Append("   " + FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}"));
         sb.Append("   "); 
         sb.Append(FormatStat("DEF", unit.defense)); // 방어력 (버프 반영됨)
         sb.AppendLine();
