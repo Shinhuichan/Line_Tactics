@@ -15,6 +15,9 @@ public class MageAbility : UnitAbility
     public float lavaTickInterval = 0.5f;
     public GameObject lavaPrefab; 
 
+    // 용암지대는 길을 가로지르는 직사각형이다(가로 화면에서 세로로 길다).
+    public const float LAVA_ACROSS = 5f, LAVA_ALONG = 1f;
+
     [Header("디버그 설정 (테스트용)")]
     public bool debugForceActive = false; // 🌟 체크하면 업그레이드 무시하고 발동
 
@@ -94,6 +97,10 @@ public class MageAbility : UnitAbility
         {
             GameObject lava = Instantiate(lavaPrefab, targetPos, Quaternion.identity);
             
+            lava.transform.localScale = new Vector3(LAVA_ACROSS, LAVA_ALONG, 1f);
+            var area = lava.GetComponent<BoxCollider2D>();
+            if (area != null) { area.isTrigger = true; area.size = Vector2.one; } // 막는 벽이 아니라 지나가는 장판
+
             LavaZoneController zone = lava.GetComponent<LavaZoneController>();
             if (zone == null) zone = lava.AddComponent<LavaZoneController>();
 
@@ -116,18 +123,32 @@ public class MageAbility : UnitAbility
         if (owner == null) return null;
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, owner.attackRange);
+        // 장판 안에 가장 많은 적이 들어오는 자리를 고른다.
+        GameObject best = null;
+        int most = 0;
         foreach (var hit in hits)
         {
-            if (hit.CompareTag(owner.enemyTag) || hit.CompareTag(owner.targetBaseTag))
+            if (!IsTarget(hit)) continue;
+            int count = 0;
+            Vector3 at = hit.transform.position;
+            foreach (var other in hits)
             {
-                UnitController u = hit.GetComponent<UnitController>();
-                if (u != null && u.isStealthed) continue;
-                return hit.gameObject; 
+                if (!IsTarget(other)) continue;
+                Vector3 d = other.transform.position - at;
+                if (Mathf.Abs(d.x) <= LAVA_ACROSS * 0.5f && Mathf.Abs(d.y) <= LAVA_ALONG * 0.5f) count++;
             }
+            if (count > most) { most = count; best = hit.gameObject; }
         }
-        return null;
+        return best;
     }
     
+    private bool IsTarget(Collider2D hit)
+    {
+        if (!hit.CompareTag(owner.enemyTag) && !hit.CompareTag(owner.targetBaseTag)) return false;
+        var u = hit.GetComponent<UnitController>();
+        return u == null || !u.isStealthed;
+    }
+
     // ... (나머지 OnAttack 등 기존 코드 유지) ...
     public override bool OnAttack(GameObject target)
     {

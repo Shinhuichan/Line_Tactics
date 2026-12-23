@@ -248,6 +248,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
         int lane = !useSearchOrigin && TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : -1;
         ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);
+        // 봇은 자원이 두 배인 중앙 거점이 비어 있고 위험하지 않으면 그곳부터 잡는다.
+        if (useSearchOrigin) bestSpot = GetRichSpot(teamTag, origin) ?? bestSpot;
 
         if (bestSpot == null) return false;
 
@@ -293,6 +295,33 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         newBase.linkedSpot = spot;
 
         DispatchWorker(newBase, teamTag);
+    }
+
+    public static int RichTeams = 3; // 0번 비트 = 내 편, 1번 비트 = 적. 모의 시험에서 비교할 때만 바꾼다.
+    private const float CENTER_ROW = 9f, DANGER = 12f;
+
+    ConstructionSpot GetRichSpot(string teamTag, Vector3 origin)
+    {
+        if ((RichTeams & (teamTag == "Enemy" ? 2 : 1)) == 0) return null;
+        ConstructionSpot best = null;
+        float minDst = Mathf.Infinity;
+        foreach (var spot in constructionSpots)
+        {
+            if (spot.isOccupied || Mathf.Abs(spot.transform.position.y) >= CENTER_ROW) continue;
+            if (Threatened(teamTag, spot.transform.position)) continue;
+            float dst = Vector3.Distance(origin, spot.transform.position) + Random.Range(0f, 0.4f);
+            if (dst < minDst) { minDst = dst; best = spot; }
+        }
+        return best;
+    }
+
+    // 그 자리 가까이에 상대 전투 병력이 있는가
+    private static bool Threatened(string teamTag, Vector3 at)
+    {
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && !u.IsStaticUnit && !u.CompareTag(teamTag) && !UnitKinds.IsWorker(u.unitType) &&
+                FogOfWar.Sees(teamTag, u.transform.position) && (u.transform.position - at).sqrMagnitude < DANGER * DANGER) return true;
+        return false;
     }
 
     ConstructionSpot GetNearestFreeSpot(Vector3 fromPos, int lane)

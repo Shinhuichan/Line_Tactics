@@ -27,7 +27,7 @@ public class LavaZoneController : MonoBehaviour
         {
             BoxCollider2D col = gameObject.AddComponent<BoxCollider2D>();
             col.isTrigger = true;
-            col.size = new Vector2(1.5f, 0.5f);
+            col.size = Vector2.one; // 크기는 부르는 쪽의 배율로 정한다
         }
 
         // ⏳ 3. 지속시간 후 사라짐 (요청사항 3번 반영)

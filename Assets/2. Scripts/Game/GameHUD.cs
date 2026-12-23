@@ -44,7 +44,11 @@ public class GameHUD : MonoBehaviour
         UIManager.OnToast -= HandleToast;
     }
 
-    private void Start() => HideDebugOverlay();
+    private void Start()
+    {
+        Arena.DirectEnemy = Mathf.Clamp(PlayerPrefs.GetInt("lt.enemy", -1), -1, 2);
+        HideDebugOverlay();
+    }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
@@ -55,6 +59,9 @@ public class GameHUD : MonoBehaviour
         lastAlertY = null;
         decayStage = 0;
         found.Clear();
+        watched.Clear();
+        announced = false;
+        FirstGuide.NewGame();
         HideDebugOverlay();
     }
 
@@ -68,7 +75,8 @@ public class GameHUD : MonoBehaviour
 
     private void AddAlert(string text, float? y = null)
     {
-        if (text.StartsWith("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
+        text = $"[{(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}] " + text;
+        if (text.Contains("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
         alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, hasPlace = y.HasValue });
         if (alerts.Count > 6) alerts.RemoveAt(0);
         if (y.HasValue) lastAlertY = y;
@@ -79,6 +87,7 @@ public class GameHUD : MonoBehaviour
     private void Update()
     {
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
+        if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.F1))
         {
@@ -105,7 +114,9 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
             if (Input.GetKeyDown(KeyCode.G)) OrderLane();
             if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
-            if (Input.GetKeyDown(KeyCode.Backspace)) CancelLastOrder();
+            bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+            if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
+            if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
         }
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
@@ -157,6 +168,9 @@ public class GameHUD : MonoBehaviour
         WarnDecay();
         WarnEconomy();
         ReportScouting();
+        ReportBases();
+        ReportPopulation();
+        ReportMatchup();
 
         baseAlertCooldown -= 0.5f;
         if (baseAlertCooldown <= 0f)
@@ -169,6 +183,67 @@ public class GameHUD : MonoBehaviour
             }
         }
 
+    }
+
+    private void CancelAllOrders()
+    {
+        if (SpawnManager.I == null) return;
+        for (int i = SpawnManager.I.Orders("Player").Count - 1; i >= 0; i--) SpawnManager.I.CancelOrder("Player", i);
+    }
+
+    private void LookAtEnemyHome()
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost && b.CompareTag("Enemy")) { LookAt(b.transform.position.y); return; }
+    }
+
+    private class Watched { public string name; public bool mine, built; public float y; public Vector3 at; }
+    private readonly Dictionary<BaseController, Watched> watched = new Dictionary<BaseController, Watched>();
+    private readonly List<BaseController> gone = new List<BaseController>();
+    private float populationCooldown;
+    private bool announced;
+
+    // 내 거점의 완공, 그리고 내가 아는 거점이 부서진 것을 알려 준다.
+    private void ReportBases()
+    {
+        gone.Clear();
+        foreach (var pair in watched)
+            if (pair.Key == null || !pair.Key.gameObject.activeInHierarchy || !BaseController.activeBases.Contains(pair.Key)) gone.Add(pair.Key);
+        foreach (var b in gone)
+        {
+            var seen = watched[b];
+            watched.Remove(b);
+            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다", seen.y);
+            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y);
+        }
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isOutpost) continue;
+            bool mine = b.CompareTag("Player");
+            if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
+            if (!watched.TryGetValue(b, out var w))
+                watched[b] = w = new Watched { name = BaseNames.Of(b), mine = mine, built = b.isConstructed, y = b.transform.position.y, at = b.transform.position };
+            if (mine && !w.built && b.isConstructed) AddAlert($"{w.name} 완공", w.y);
+            w.built = b.isConstructed;
+        }
+    }
+
+    private void ReportPopulation()
+    {
+        populationCooldown -= 0.5f;
+        if (populationCooldown > 0f || SpawnManager.I == null) return;
+        if (SpawnManager.I.UsedPopulation("Player") < SpawnManager.I.PopulationCap("Player")) return;
+        AddAlert("인구가 가득 찼습니다. 거점을 늘리면 상한이 올라갑니다");
+        populationCooldown = 60f;
+    }
+
+    private void ReportMatchup()
+    {
+        if (announced) return;
+        announced = true;
+        var mine = GameManager.I.playerRace;
+        var theirs = GameManager.I.enemyRace;
+        AddAlert($"{RaceName(mine)} 대 {RaceName(theirs)}{(mine == theirs ? " (미러전)" : "")}");
     }
 
     private void CancelLastOrder()
@@ -262,6 +337,7 @@ public class GameHUD : MonoBehaviour
         TakeCommand();
         TacticalCommandManager.I.SetState(TacticalState.Defend);
         TacticalCommandManager.I.OrderAdvance();
+        FirstGuide.Advanced = true;
     }
 
     private void OrderRetreat()
@@ -284,12 +360,23 @@ public class GameHUD : MonoBehaviour
     private void DrawDifficulty(float width)
     {
         float left = (width - 700) * 0.5f;
-        GUI.Box(new Rect(left, 16, 700, 108), "난이도 (자원은 모두 같습니다)");
+        GUI.Box(new Rect(left, 16, 700, 108), "");
+        GUI.Label(new Rect(left + 14, 28, 100, 30), "난이도");
         for (int i = 0; i < 3; i++)
         {
             var level = (Difficulty.Level)i;
             string label = (Difficulty.Current == level ? "▶ " : "") + Difficulty.Name(level);
-            if (GUI.Button(new Rect(left + 20 + i * 225, 56, 210, 52), label)) Difficulty.Current = level;
+            if (GUI.Button(new Rect(left + 120 + i * 190, 22, 182, 44), label)) Difficulty.Current = level;
+        }
+        // 상대 종족도 고른다. 봇 대 봇 관전은 왼쪽 판의 설정을 따른다.
+        if (Arena.Enabled) return;
+        GUI.Label(new Rect(left + 14, 78, 100, 30), "상대 종족");
+        for (int i = -1; i < 3; i++)
+        {
+            string label = (Arena.DirectEnemy == i ? "▶ " : "") + (i < 0 ? "무작위" : RaceName((UnitRace)i));
+            if (!GUI.Button(new Rect(left + 120 + (i + 1) * 142, 72, 136, 44), label)) continue;
+            Arena.DirectEnemy = i;
+            PlayerPrefs.SetInt("lt.enemy", i);
         }
     }
 
@@ -312,6 +399,7 @@ public class GameHUD : MonoBehaviour
 
         DrawSituation(width);
         DrawSpeedBar(width);
+        guideHeight = !Spectator.Active && !helpOpen ? FirstGuide.Draw(width, 66f) : 0f;
         DrawAlerts();
         if (Time.timeScale == 0f && !helpOpen) GUI.Box(new Rect((width - 420f) * 0.5f, 440f, 420f, 44f), "일시정지 (Space로 계속)");
         if (helpOpen) DrawHelp(width);
@@ -355,6 +443,7 @@ public class GameHUD : MonoBehaviour
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
 
     private UpgradeUI upgradeWindow;
+    private float guideHeight;
 
     private void DrawAlerts()
     {
@@ -362,7 +451,7 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow == null) upgradeWindow = FindFirstObjectByType<UpgradeUI>();
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
-        float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f; // 대결 현황판 아래
+        float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f + guideHeight; // 대결 현황판이나 첫 게임 안내 아래
         foreach (var alert in alerts)
         {
             if (Time.unscaledTime - alert.time > 8f) continue;
@@ -384,14 +473,15 @@ public class GameHUD : MonoBehaviour
             "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
-            "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +
+            "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
-            "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
+            "Shift+클릭 5개 예약   Backspace 취소   Shift+Backspace 모두 취소\n" +
             "I 백과사전   F1 봇 상태   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
             "아군 거점 오른쪽 클릭: 병력과 일꾼의 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
+        if (GUI.Button(new Rect((width - 320f) * 0.5f, 730f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
     }
 
     private void DrawResult(float width)
@@ -405,9 +495,10 @@ public class GameHUD : MonoBehaviour
         var title = new GUIStyle(GUI.skin.label) { fontSize = 30, alignment = TextAnchor.MiddleCenter };
         var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
         var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
+        string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
         if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
-        GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline, title);
+        GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
 
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;

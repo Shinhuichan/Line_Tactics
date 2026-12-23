@@ -84,10 +84,9 @@ public class GameManager : SingletonBehaviour<GameManager>
                 playerRace = UnitRace.Humanic;
         }
 
-        // 2. 적 종족 (반대 종족 or 랜덤)
-        // 봇 대 봇에서 적 종족을 고르면 그 종족, 아니면 나머지 둘 중 하나
-        enemyRace = Arena.Enabled && Arena.EnemyRace >= 0 ? (UnitRace)Arena.EnemyRace
-                  : (UnitRace)(((int)playerRace + 1 + Random.Range(0, 2)) % 3);
+        // 2. 적 종족: 로비에서 고른 종족, 고르지 않았으면 셋 중 무작위(같은 종족끼리의 미러전 포함)
+        int chosen = Arena.Enabled ? Arena.EnemyRace : Arena.DirectEnemy;
+        enemyRace = chosen >= 0 ? (UnitRace)chosen : (UnitRace)Random.Range(0, 3);
 
         StartGame();
     }
