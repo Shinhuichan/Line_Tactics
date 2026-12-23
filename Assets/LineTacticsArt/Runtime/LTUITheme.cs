@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Reflection;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -19,6 +20,7 @@ namespace LineTacticsArt
         readonly HashSet<Image> done = new HashSet<Image>();
         readonly Dictionary<string, Sprite> sprites = new Dictionary<string, Sprite>();
         readonly Dictionary<string, Texture2D> textures = new Dictionary<string, Texture2D>();
+        readonly Dictionary<Material, Material> flat = new Dictionary<Material, Material>();
         float next;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -93,18 +95,14 @@ namespace LineTacticsArt
             var button = image.GetComponent<Button>();
             if (button != null)
             {
-                // 코드가 색을 바꾸는 버튼은 흰 바탕을 써야 색이 그대로 보인다.
-                bool tinted = image.GetComponentInParent<WorkerSlotUI>(true) != null ||
-                              image.GetComponent<UniversalHover>() != null ||
-                              image.GetComponent<UnitSpawnButton>() != null || !White(color);
-                kind = tinted ? "button_plain" : "button";
-                if (!tinted && button.transition == Selectable.Transition.ColorTint)
-                {
-                    button.transition = Selectable.Transition.SpriteSwap;
-                    var state = button.spriteState;
-                    state.pressedSprite = Slice("button_down");
-                    button.spriteState = state;
-                }
+                // 일꾼 관리 버튼은 코드가 색으로 상태를 알려 주므로 색을 그대로 둔다.
+                bool logicColor = image.GetComponentInParent<WorkerSlotUI>(true) != null;
+                // 씬에 있는 회색 버튼은 새 그림을 탁하게 만들어서 흰색으로 되돌린다.
+                if (!logicColor && Grey(color)) Whiten(image, color.a);
+                bool plain = logicColor || image.GetComponent<UniversalHover>() != null ||
+                             image.GetComponent<UnitSpawnButton>() != null || !White(image.color);
+                kind = plain ? "button_plain" : "button";
+                // 버튼의 transition 은 바꾸지 않는다. 비활성 상태에서 바꾸면 흐린 색이 남는다.
             }
             else
             {
@@ -119,12 +117,48 @@ namespace LineTacticsArt
             image.type = Image.Type.Sliced;
         }
 
+        static bool Grey(Color c) =>
+            c.r > 0.4f && c.r < 0.95f && Mathf.Abs(c.r - c.g) < 0.02f && Mathf.Abs(c.g - c.b) < 0.02f;
+
+        static void Whiten(Image image, float alpha)
+        {
+            var white = new Color(1f, 1f, 1f, alpha);
+            image.color = white;
+            // 마우스를 뗄 때 예전 회색으로 돌아가지 않게 한다.
+            var hover = image.GetComponent<UniversalHover>();
+            if (hover != null && HoverColor != null) HoverColor.SetValue(hover, white);
+        }
+
+        static readonly FieldInfo HoverColor =
+            typeof(UniversalHover).GetField("originalColor", BindingFlags.NonPublic | BindingFlags.Instance);
+
         static bool White(Color c) => c.r > 0.95f && c.g > 0.95f && c.b > 0.95f;
 
         // 제목 띠 위의 글자는 흰색, 밝은 판 위의 흰 글자는 먹색으로. 다른 색은 뜻이 있으니 둔다.
-        static void Recolor(TMP_Text text)
+        void Recolor(TMP_Text text)
         {
             if (!OnScreen(text)) return;
+            RecolorGrey(text);
+            Color now = text.color;
+            if (now.r * 0.3f + now.g * 0.59f + now.b * 0.11f < 0.6f) Flatten(text);
+        }
+
+        void Flatten(TMP_Text text)
+        {
+            var source = text.fontSharedMaterial;
+            if (source == null || !source.HasProperty("_OutlineWidth") || source.GetFloat("_OutlineWidth") <= 0f) return;
+            if (!flat.TryGetValue(source, out var material))
+            {
+                material = new Material(source);
+                material.SetFloat("_OutlineWidth", 0f);
+                material.DisableKeyword("OUTLINE_ON");
+                flat[source] = material;
+            }
+            text.fontSharedMaterial = material;
+        }
+
+        static void RecolorGrey(TMP_Text text)
+        {
             bool onTitle = false;
             for (Transform t = text.transform.parent; t != null; t = t.parent)
             {

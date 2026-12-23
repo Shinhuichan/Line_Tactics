@@ -19,7 +19,9 @@ namespace LineTacticsArt.EditorTools
             importer.mipmapEnabled = false;
             importer.wrapMode = TextureWrapMode.Clamp;
             importer.maxTextureSize = 8192;
-            importer.textureCompression = assetPath.Contains("/UI/")
+            bool ground = assetPath.Contains("/Ground/");
+            if (ground) importer.wrapMode = TextureWrapMode.Repeat;
+            importer.textureCompression = assetPath.Contains("/UI/") || ground
                 ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
         }
     }
