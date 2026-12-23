@@ -138,18 +138,19 @@ public class SquadPanel : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
             if (ArmySquads.IsArmy(u) && u.squadSlot == index) u.squadSlot = -1;
         ArmySquads.SetOrder(index, ArmySquads.Order.None);
+        ArmySquads.Get(index).choice = -1;
         Refresh();
     }
 
     // 분대 칸을 누르면 그 분대가 있는 곳을 비춘다.
     private void Watch(int index)
     {
-        float sum = 0f;
+        float sum = 0f, across = 0f;
         int n = 0;
         foreach (var u in UnitController.activeUnits)
-            if (ArmySquads.IsArmy(u) && u.squadSlot == index) { sum += u.transform.position.y; n++; }
+            if (ArmySquads.IsArmy(u) && u.squadSlot == index) { sum += u.transform.position.y; across += u.transform.position.x; n++; }
         var view = FindFirstObjectByType<VerticalScrollCamera>();
-        if (n > 0 && view != null) view.JumpTo(sum / n);
+        if (n > 0 && view != null) view.JumpTo(across / n, sum / n);
     }
 
     private void BeginDrag(Chip chip)

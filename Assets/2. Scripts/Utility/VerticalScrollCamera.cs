@@ -48,6 +48,16 @@ public class VerticalScrollCamera : MonoBehaviour
         ClampTarget();
     }
 
+    // 가로 화면: 확대해 보는 중에는 갈래(x)까지 맞춰 비춘다.
+    public void JumpTo(float x, float y)
+    {
+        // 전체 보기에서는 위아래가 다 보이므로 좌우로만 옮긴다.
+        if (Turned && _view != null && _view.orthographicSize < _baseSize - 0.1f) _targetPosition.x = x;
+        JumpTo(y);
+    }
+
+    private static float _keptZoom = 1f; // 확대 배율은 다음 판에도 이어진다
+
     void Start()
     {
         // 시작 시 현재 카메라 위치를 목표 지점으로 설정 (튀는 현상 방지)
@@ -55,6 +65,7 @@ public class VerticalScrollCamera : MonoBehaviour
         _view = GetComponent<Camera>();
         if (_view != null) _baseSize = _view.orthographicSize;
         _baseX = transform.position.x;
+        if (_view != null && Turned) _view.orthographicSize = Mathf.Max(MIN_SIZE, _baseSize * _keptZoom);
 
         if (confineCursor && GameSettings.ConfineCursor)
         {
@@ -79,6 +90,7 @@ public class VerticalScrollCamera : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Home))
         {
             _view.orthographicSize = _baseSize;
+            _keptZoom = 1f;
             _targetPosition.x = _baseX;
             ClampTarget();
             return;
@@ -92,6 +104,7 @@ public class VerticalScrollCamera : MonoBehaviour
         Vector3 shift = (pointed - transform.position) * (1f - after / before);
         shift.z = 0f;
         _view.orthographicSize = after;
+        _keptZoom = after / _baseSize;
         _targetPosition = transform.position + shift;
         ClampTarget();
         transform.position = _targetPosition;
@@ -115,6 +128,7 @@ public class VerticalScrollCamera : MonoBehaviour
             }
         }
         float zoom = _view != null && _baseSize > 0f ? _view.orthographicSize / _baseSize : 1f;
+        if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) push *= 2f;
         push *= GameSettings.CameraSpeed * zoom * Time.unscaledDeltaTime; // 배속과 일시정지에 영향받지 않는다
 
         if (!Turned) { _targetPosition += Vector3.up * push.y; }

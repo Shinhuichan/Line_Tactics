@@ -621,7 +621,7 @@ public class UILayout : MonoBehaviour
         foreach (var group in inGameOnly)
         {
             if (group == null) continue;
-            bool shown = started && !Spectator.Active; // 관전 중에는 조작 창을 치운다
+            bool shown = started && !Spectator.Active && !GameHUD.Clean; // 관전 중이거나 U 키로 숨기면 조작 창을 치운다
             group.alpha = shown ? 1f : 0f;
             group.blocksRaycasts = shown;
             group.interactable = shown;
@@ -638,7 +638,15 @@ public class UILayout : MonoBehaviour
             if (list == null) list = workerRows.gameObject.AddComponent<CanvasGroup>();
             list.alpha = workersOpen ? 1f : 0f;
             list.blocksRaycasts = list.interactable = workersOpen;
-            if (foldLabel != null) foldLabel.text = workersOpen ? "▼ 접기 (Z)" : "▲ 펼치기 (Z)";
+            if (foldLabel != null)
+            {
+                foldLabel.text = workersOpen ? "▼ 접기 (Z)" : "▲ 펼치기 (Z)";
+                // 접어 둔 동안 쉬는 일꾼이 생기면 단추가 붉어진다.
+                var count = dashboard.Find("TitleUI/Txt_IdleWorker");
+                var idle = count != null ? count.GetComponent<TMP_Text>() : null;
+                var face = foldLabel.transform.parent.GetComponent<Image>();
+                if (face != null) face.color = !workersOpen && idle != null && !idle.text.EndsWith(" 0") ? Ltk.Red : Ltk.Gold;
+            }
         }
 
         StyleTexts();

@@ -17,10 +17,12 @@ public class GameHUD : MonoBehaviour
     private float myPower, enemyPower, myBaseHp, myBaseMax, enemyBaseHp, enemyBaseMax;
     private int myOutposts, enemyOutposts;
 
-    private struct Alert { public string text; public float time; public float y; public bool hasPlace; }
+    private struct Alert { public string text; public float time; public float y, x; public bool hasPlace; }
     private readonly List<Alert> alerts = new List<Alert>();
     private float baseAlertCooldown = 0f;
     private float? lastAlertY;
+    private float lastAlertX;
+    public static bool Clean; // U 키: 조작 창을 모두 숨기고 지도만 본다
     private int decayStage;
     private float idleCooldown, fullCooldown, oilCooldown;
     private bool baseWarned, leaveArmed;
@@ -60,6 +62,7 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         lastAlertY = null;
         works.Clear();
+        Clean = false;
         stocked.Clear();
         workHp.Clear();
         decayStage = 0;
@@ -79,15 +82,15 @@ public class GameHUD : MonoBehaviour
 
     private void HandleToast(string message) => AddAlert(message);
 
-    private void AddAlert(string text, float? y = null)
+    private void AddAlert(string text, float? y = null, float x = 0f)
     {
         // 같은 알림이 아직 떠 있으면 쌓지 않고 새 것으로 바꾼다.
         alerts.RemoveAll(old => Time.unscaledTime - old.time <= 8f && old.text.EndsWith("] " + text));
         text = $"[{(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}] " + text;
         if (text.Contains("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
-        alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, hasPlace = y.HasValue });
+        alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, x = x, hasPlace = y.HasValue });
         if (alerts.Count > 6) alerts.RemoveAt(0);
-        if (y.HasValue) lastAlertY = y;
+        if (y.HasValue) { lastAlertY = y; lastAlertX = x; }
     }
 
     private static bool Playing => GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
@@ -97,6 +100,7 @@ public class GameHUD : MonoBehaviour
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
+        if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen && !Spectator.Active) Clean = !Clean;
         if (Input.GetKeyDown(KeyCode.F1))
         {
             debugOpen = !debugOpen;
@@ -135,6 +139,14 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
+            // 9: 모든 분대 전진, 0: 모든 분대 후퇴
+            if (Input.GetKeyDown(KeyCode.Alpha9) || Input.GetKeyDown(KeyCode.Alpha0))
+            {
+                bool back = Input.GetKeyDown(KeyCode.Alpha0);
+                TakeCommand();
+                for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, back ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);
+                AddAlert(back ? "모든 분대 후퇴" : "모든 분대 전진");
+            }
             // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴, Ctrl과 함께 누르면 갈래 바꾸기
             for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
                 if (Input.GetKeyDown(KeyCode.Alpha5 + i))
@@ -144,10 +156,11 @@ public class GameHUD : MonoBehaviour
                         ArmySquads.SwitchLane(i);
                         AddAlert($"분대 {i + 1}: {LaneMap.Name(ArmySquads.Lane(i))} 갈래");
                     }
+                    else if (Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt)) LookAtSquad(i);
                     else OrderSquad(i, shift);
                 }
         }
-        if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
+        if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value, lastAlertX);
 
         slowTimer += Time.unscaledDeltaTime;
         if (slowTimer >= 0.5f)
@@ -209,11 +222,20 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
+                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
                 baseAlertCooldown = 15f;
             }
         }
 
+    }
+
+    private void LookAtSquad(int index)
+    {
+        Vector3 sum = Vector3.zero;
+        int n = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (ArmySquads.IsArmy(u) && u.squadSlot == index) { sum += u.transform.position; n++; }
+        if (n > 0) LookAt(sum.y / n, sum.x / n);
     }
 
     private void OrderSquad(int index, bool retreat)
@@ -252,8 +274,8 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y);
-            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y);
+            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y, seen.at.x);
+            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
         foreach (var b in BaseController.activeBases)
         {
@@ -262,7 +284,7 @@ public class GameHUD : MonoBehaviour
             if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
             if (!watched.TryGetValue(b, out var w))
                 watched[b] = w = new Watched { name = BaseNames.Of(b), mine = mine, built = b.isConstructed, y = b.transform.position.y, at = b.transform.position };
-            if (mine && !w.built && b.isConstructed) AddAlert(ConstructionManager.IsCenter(w.at) ? $"{w.name} 확보: 이곳 자원은 2배입니다" : $"{w.name} 완공", w.y);
+            if (mine && !w.built && b.isConstructed) AddAlert(ConstructionManager.IsCenter(w.at) ? $"{w.name} 확보: 이곳 자원은 2배입니다" : $"{w.name} 완공", w.y, w.at.x);
             if (mine && !w.built && b.isConstructed) Signals.Raise(Signals.Kind.Done, Vector3.zero);
             w.built = b.isConstructed;
             w.castles = SpawnManager.CastleCount(b);
@@ -283,18 +305,18 @@ public class GameHUD : MonoBehaviour
             if (!mine)
             {
                 if (RoadWorks.Demolished == seg) { RoadWorks.Demolished = null; works.Remove(seg); }
-                else if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y); }
+                else if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y, seg.at.x); }
                 continue;
             }
             bool now = !seg.work.UnderConstruction;
             float hp = seg.work.currentHP;
             if (now && workHp.TryGetValue(seg, out var last) && hp < last.hp - 0.5f && playTime >= last.quiet)
             {
-                AddAlert($"⚠ {place}이(가) 공격받고 있습니다", seg.at.y);
+                AddAlert($"⚠ {place}이(가) 공격받고 있습니다", seg.at.y, seg.at.x);
                 workHp[seg] = (hp, playTime + 15f);
             }
             else workHp[seg] = (hp, workHp.TryGetValue(seg, out var keep) ? keep.quiet : 0f);
-            if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y); Signals.Raise(Signals.Kind.Done, seg.at); }
+            if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y, seg.at.x); Signals.Raise(Signals.Kind.Done, seg.at); }
             works[seg] = now;
         }
     }
@@ -309,8 +331,8 @@ public class GameHUD : MonoBehaviour
             int now = (b.GetSurroundingResourceAmount(ResourceType.Iron) > 0 ? 1 : 0) | (b.GetSurroundingResourceAmount(ResourceType.Oil) > 0 ? 2 : 0);
             if (stocked.TryGetValue(b, out int before))
             {
-                if ((before & 1) != 0 && (now & 1) == 0) AddAlert($"{BaseNames.Of(b)}의 철이 바닥났습니다", b.transform.position.y);
-                if ((before & 2) != 0 && (now & 2) == 0) AddAlert($"{BaseNames.Of(b)}의 기름이 바닥났습니다", b.transform.position.y);
+                if ((before & 1) != 0 && (now & 1) == 0) AddAlert($"{BaseNames.Of(b)}의 철이 바닥났습니다", b.transform.position.y, b.transform.position.x);
+                if ((before & 2) != 0 && (now & 2) == 0) AddAlert($"{BaseNames.Of(b)}의 기름이 바닥났습니다", b.transform.position.y, b.transform.position.x);
             }
             stocked[b] = now;
         }
@@ -347,7 +369,7 @@ public class GameHUD : MonoBehaviour
         if (!FogView.Active) return;
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.CompareTag("Enemy") && FogOfWar.Knows(0, b) && found.Add(b))
-                AddAlert($"정찰: {BaseNames.Of(b)} 발견{(ConstructionManager.IsCenter(b.transform.position) ? " (자원 2배 중앙)" : "")} (N으로 이동)", b.transform.position.y);
+                AddAlert($"정찰: {BaseNames.Of(b)} 발견{(ConstructionManager.IsCenter(b.transform.position) ? " (자원 2배 중앙)" : "")} (N으로 이동)", b.transform.position.y, b.transform.position.x);
     }
 
     private void WarnDecay()
@@ -388,10 +410,10 @@ public class GameHUD : MonoBehaviour
         }
     }
 
-    private void LookAt(float y)
+    private void LookAt(float y, float x = 0f)
     {
         var cam = FindFirstObjectByType<VerticalScrollCamera>();
-        if (cam != null) cam.JumpTo(y);
+        if (cam != null) cam.JumpTo(x, y);
     }
 
     private void LookAtHome()
@@ -497,6 +519,12 @@ public class GameHUD : MonoBehaviour
 
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
+        if (Clean && !Spectator.Active)
+        {
+            GUI.Box(new Rect(width - 250f, 8f, 240f, 34f), "U: 조작 창 다시 보기");
+            return;
+        }
+
         DrawSituation(width);
         DrawSpeedBar(width);
         guideHeight = !Spectator.Active && !helpOpen ? FirstGuide.Draw(width, 66f) : 0f;
@@ -504,6 +532,7 @@ public class GameHUD : MonoBehaviour
         DrawPlacement(width);
         DrawWorkPlacement(width);
         DrawHoldButtons();
+        DrawOffscreenThreat(width);
         DrawWorkTip();
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
         else leaveArmed = false;
@@ -557,6 +586,23 @@ public class GameHUD : MonoBehaviour
         bool on = mine.Exists(b => !LaneHold.IsHeld(b));
         foreach (var b in mine) LaneHold.Set(b, on);
         AddAlert(on ? "모든 거점 버티기" : "모든 거점 버티기 해제");
+    }
+
+    // 확대해서 보는 동안 화면 밖의 아군 건물이 공격받으면 가장자리에 방향을 알려 준다.
+    private void DrawOffscreenThreat(float width)
+    {
+        if (Spectator.Active || helpOpen || Camera.main == null) return;
+        var b = BotHelpers.FindThreatenedBase("Player");
+        if (b == null) return;
+        Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position);
+        if (at.x >= 0f && at.x <= Screen.width && at.y >= 0f && at.y <= Screen.height) return;
+        bool left = at.x < Screen.width * 0.5f;
+        float y = Mathf.Clamp((Screen.height - at.y) / scale, 330f, 620f);
+        var rect = new Rect(left ? 10f : width - 330f, y, 320f, 40f);
+        Color old = GUI.color;
+        GUI.color = new Color(1f, 0.45f, 0.4f);
+        if (GUI.Button(rect, $"{(left ? "◀" : "▶")} {BaseNames.Of(b)} 공격받음")) LookAt(b.transform.position.y, b.transform.position.x);
+        GUI.color = old;
     }
 
     // 화면 위 정보창·안내 줄, 또는 아래의 조작 창과 겹치는 자리인가
@@ -706,9 +752,11 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
         float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f + guideHeight; // 대결 현황판이나 첫 게임 안내 아래
+        // 지도를 덜 가리도록 최신 세 줄만 6초 동안 보여 준다.
+        int older = alerts.FindAll(a => Time.unscaledTime - a.time <= 6f).Count - 3;
         foreach (var alert in alerts)
         {
-            if (Time.unscaledTime - alert.time > 8f) continue;
+            if (Time.unscaledTime - alert.time > 6f || older-- > 0) continue;
             // 글자가 잘리지 않게 길이에 맞춰 넓히고, 화면보다 길면 두 줄로 접는다.
             float screen = Screen.width / scale;
             var style = new GUIStyle(GUI.skin.button) { wordWrap = true };
@@ -716,7 +764,7 @@ public class GameHUD : MonoBehaviour
             float wide = new GUIStyle(style) { wordWrap = false }.CalcSize(content).x + 32f;
             float w = Mathf.Min(screen - 40f, Mathf.Max(600f, wide));
             float h = Mathf.Max(36f, style.CalcHeight(content, w) + 6f);
-            if (GUI.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style) && alert.hasPlace) LookAt(alert.y);
+            if (GUI.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style) && alert.hasPlace) LookAt(alert.y, alert.x);
             y += h + 4f;
         }
     }
@@ -729,6 +777,7 @@ public class GameHUD : MonoBehaviour
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "거점 위 버튼: 그 거점만 버티기   Q/E: 맨 앞   Shift+F: 모두\n" +
             "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +
+            "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
             "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
