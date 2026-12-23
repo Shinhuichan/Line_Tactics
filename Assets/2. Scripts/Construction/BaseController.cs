@@ -312,6 +312,7 @@ public class BaseController : MonoBehaviour
         if (!garrisonedUnits.Contains(unit))
         {
             garrisonedUnits.Add(unit);
+            unit.sheltered = true;
             unit.gameObject.SetActive(false);
         }
     }

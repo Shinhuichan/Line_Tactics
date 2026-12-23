@@ -388,7 +388,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
         float weight = activeStrategy.expansionBaseWeight;
         float scarcity = Mathf.Max(0, (outpostCost * 3) - (currentIron + remainingIron)); 
         weight += scarcity * activeStrategy.expansionSensitivity;
-        return Mathf.Max(1f, weight * Difficulty.ExpansionWeight(0)); 
+        return Mathf.Max(1f, weight * Difficulty.ExpansionWeight(0) * (ConstructionManager.I != null && ConstructionManager.I.WantsCenter("Player") ? 1.8f : 1f)); 
     }
 
     void UpdateWeightsForNextWave(BuildStep pickedStep)

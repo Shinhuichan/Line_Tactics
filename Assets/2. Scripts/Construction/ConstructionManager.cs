@@ -248,7 +248,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
         int lane = !useSearchOrigin && TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : -1;
         ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);
-        // 봇은 자원이 두 배인 중앙 거점이 비어 있고 위험하지 않으면 그곳부터 잡는다.
+        // 봇은 갈래마다 가까운 순서를 지키되, 한 갈래의 앞자리를 잡았으면 다른 갈래를 열기 전에 그 갈래의 중앙을 선점한다.
         if (useSearchOrigin) bestSpot = GetRichSpot(teamTag, origin) ?? bestSpot;
 
         if (bestSpot == null) return false;
@@ -307,12 +307,37 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         float minDst = Mathf.Infinity;
         foreach (var spot in constructionSpots)
         {
-            if (spot.isOccupied || Mathf.Abs(spot.transform.position.y) >= CENTER_ROW) continue;
-            if (Threatened(teamTag, spot.transform.position)) continue;
-            float dst = Vector3.Distance(origin, spot.transform.position) + Random.Range(0f, 0.4f);
+            Vector3 at = spot.transform.position;
+            if (spot.isOccupied || !IsCenter(at) || !HasStepTo(teamTag, origin, at) || Threatened(teamTag, at)) continue;
+            float dst = Vector3.Distance(origin, at) + Random.Range(0f, 0.4f);
             if (dst < minDst) { minDst = dst; best = spot; }
         }
         return best;
+    }
+
+    public static bool IsCenter(Vector3 at) => Mathf.Abs(at.y) < CENTER_ROW;
+
+    // 그 갈래에서 중앙보다 가까운 자리를 모두 내가 지었는가
+    private bool HasStepTo(string teamTag, Vector3 origin, Vector3 center)
+    {
+        int lane = LaneMap.LaneOf(center.x);
+        float far = Vector3.Distance(origin, center);
+        foreach (var spot in constructionSpots)
+        {
+            Vector3 at = spot.transform.position;
+            if (LaneMap.LaneOf(at.x) != lane || Vector3.Distance(origin, at) >= far - 0.5f) continue;
+            if (!spot.isOccupied || spot.currentBuilding == null || !spot.currentBuilding.CompareTag(teamTag)) return false;
+        }
+        return true;
+    }
+
+    // 중앙 거점을 하나도 못 가졌고 빈 중앙 자리가 남아 있으면 확장을 서두른다.
+    public bool WantsCenter(string teamTag)
+    {
+        if (BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag(teamTag) && IsCenter(b.transform.position))) return false;
+        foreach (var spot in constructionSpots)
+            if (!spot.isOccupied && IsCenter(spot.transform.position)) return true;
+        return false;
     }
 
     // 그 자리 가까이에 상대 전투 병력이 있는가

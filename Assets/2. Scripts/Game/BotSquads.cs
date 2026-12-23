@@ -91,6 +91,9 @@ public static class BotSquads
             if (retreating) { squad.task = Task.Retreat; squad.target = Front(team, squad.lane); }
             else if (threatened != null && (state != TacticalState.Attack || (i == FLANK && flankReady)))
             { squad.task = Task.Defend; squad.target = threatened; }
+            // 공격을 나가도 병력이 넉넉하면 별동대는 남아서 중앙 거점을 지킨다.
+            else if (state == TacticalState.Attack && i == FLANK && flankReady && army >= 16 && Rich(team) != null)
+            { squad.task = Task.Hold; squad.target = Rich(team); squad.lane = LaneMap.LaneOf(squad.target.transform.position.x); }
             else if (state == TacticalState.Attack) { squad.task = Task.Attack; squad.target = Objective(team, squad.lane); }
             else { squad.task = Task.Hold; squad.target = Front(team, squad.lane); }
             squad.size = 0;
@@ -178,6 +181,15 @@ public static class BotSquads
 
     // 일꾼이 셋 이상인 확장 거점은 수비가 센 본진보다 먼저 노린다.
     private static int Prey(BaseController b) => b.assignedWorkers.Count + (b.isOutpost && b.assignedWorkers.Count >= 3 ? 100 : 0);
+
+    // 내가 가진 중앙 거점
+    private static BaseController Rich(int team)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(team == 1 ? "Enemy" : "Player") &&
+                ConstructionManager.IsCenter(b.transform.position)) return b;
+        return null;
+    }
 
     private static BaseController Workers(int team)
     {

@@ -58,6 +58,7 @@ public class ArenaUI : MonoBehaviour
         if (loaded) return;
         loaded = true;
         Arena.Enabled = PlayerPrefs.GetInt("lt.arena", 0) == 1;
+        Arena.MyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.myrace", -1), -1, 2);
         Arena.EnemyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.race", -1), -1, 2);
         Arena.Plan[0] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan0", -1), -1, 9);
         Arena.Plan[1] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan1", -1), -1, 9);
@@ -69,6 +70,7 @@ public class ArenaUI : MonoBehaviour
     private static void SaveChoices()
     {
         PlayerPrefs.SetInt("lt.arena", Arena.Enabled ? 1 : 0);
+        PlayerPrefs.SetInt("lt.arena.myrace", Arena.MyRace);
         PlayerPrefs.SetInt("lt.arena.race", Arena.EnemyRace);
         PlayerPrefs.SetInt("lt.arena.plan0", Arena.Plan[0]);
         PlayerPrefs.SetInt("lt.arena.plan1", Arena.Plan[1]);
@@ -178,20 +180,22 @@ public class ArenaUI : MonoBehaviour
             }
         }
 
-        Ltk.Text(panel, 16f, 697f, 120f, 34f, (lobbyTeam == 0 ? "내 편" : "적") + " 난이도", 20f, Ltk.Ink);
+        Ltk.Text(panel, 12f, 697f, 122f, 34f, (lobbyTeam == 0 ? "내 편" : "적") + " 난이도", 20f, Ltk.Ink);
         for (int i = 0; i < 3; i++)
         {
             var level = (Difficulty.Level)i;
             Ltk.Button(panel, 140f + i * 135f, 694f, 129f, 38f, Difficulty.Name(level), Arena.Levels[lobbyTeam] == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Levels[lobbyTeam] = level; DrawLobby(); }, 20f);
         }
-        Ltk.Text(panel, 16f, 740f, 100f, 34f, "적 종족", 20f, Ltk.Ink);
-        string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
+        // 고른 편 탭의 종족을 정한다. 내 편의 '카드대로'는 시작할 때 누른 종족을 쓴다.
+        bool mine = lobbyTeam == 0;
+        Ltk.Text(panel, 12f, 740f, 76f, 34f, mine ? "내 종족" : "적 종족", 20f, Ltk.Ink);
+        string[] races = { mine ? "카드대로" : "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)
         {
             int value = i - 1;
-            Ltk.Button(panel, 90f + i * 114f, 737f, 108f, 36f, races[i], Arena.EnemyRace == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { Arena.EnemyRace = value; DrawLobby(); }, 19f);
+            Ltk.Button(panel, 94f + i * 113f, 737f, 107f, 36f, races[i], (mine ? Arena.MyRace : Arena.EnemyRace) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { if (mine) Arena.MyRace = value; else Arena.EnemyRace = value; DrawLobby(); }, 19f);
         }
         Ltk.Text(panel, 16f, 779f, 70f, 34f, "판 수", 20f, Ltk.Ink);
         int[] games = { 1, 5, 10, 30 };

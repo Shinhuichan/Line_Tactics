@@ -160,6 +160,7 @@ public partial class UnitController : MonoBehaviour
     public const float SHOCK_INTERVAL = 0.5f;
     [Header("보호막 (Shield)")]
     public float currentShield = 0f;
+    [System.NonSerialized] public bool sheltered; // 거점 안: 대상이 될 수 없고 피해와 상태 이상을 받지 않는다
     private GameObject shieldInstance; // 생성된 보호막 프리팹 인스턴스
     private GameObject racialShieldPrefab; // 🛡️ 데이터에서 받아올 프리팹 저장
 
@@ -343,6 +344,7 @@ public partial class UnitController : MonoBehaviour
     void OnEnable()
     {
         activeUnits.Add(this);
+        sheltered = false; // 밖으로 나오면 다시 맞는다
         if (UpgradeManager.I != null) UpgradeManager.I.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
         // (기존 OnEnable 내용이 있다면 여기에 유지, 현재 보내주신 파일엔 없어서 추가함)
@@ -965,6 +967,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyPetrify(float durationBeforeBreak = 1.5f)
     {
+        if (sheltered) return;
         if (Immune) return;
         if (isDead || isPetrified) return; // 이미 죽었거나 돌이면 무시
 
@@ -1016,6 +1019,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplySleep()
     {
+        if (sheltered) return;
         if (Immune) return;
         if (isDead) return;
 
@@ -1045,6 +1049,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyStun(float duration)
     {
+        if (sheltered) return;
         if (Immune) return;
         if (isDead) return;
 
@@ -1134,6 +1139,7 @@ public partial class UnitController : MonoBehaviour
     // 🐢 [신규] 둔화 적용 (강한 효과 우선 법칙)
     public void ApplySlow(float intensity)
     {
+        if (sheltered) return;
         if (Immune) return;
         if (isDead) return;
 
@@ -1388,6 +1394,7 @@ public partial class UnitController : MonoBehaviour
     // ☠️ 외부에서 독을 걸 때 호출
     public void ApplyPoison()
     {
+        if (sheltered) return;
         if (Immune) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 중독 면역
         if (isMechanical) return;
@@ -1438,6 +1445,7 @@ public partial class UnitController : MonoBehaviour
     // 🔥 [수정] 매개변수 제거 (상수 사용)
     public void ApplyBurn()
     {
+        if (sheltered) return;
         if (Immune) return;
         isBurning = true;
         burnTimer = BURN_DURATION; // 상수값 3.0f 사용
@@ -2149,6 +2157,7 @@ public partial class UnitController : MonoBehaviour
     // 안개 속의 적은 고를 수 없다. 본진 자리와 한 번 본 거점은 알고 있다.
     private bool Unseen(GameObject target)
     {
+        if (!target.activeInHierarchy) return true; // 건물 안으로 숨은 적
         if (!target.CompareTag(enemyTag)) return false;
         var building = target.GetComponent<BaseController>();
         return building != null ? !FogOfWar.Knows(FogOfWar.Team(tag), building) : !FogOfWar.Sees(tag, target.transform.position);
@@ -2177,6 +2186,7 @@ public partial class UnitController : MonoBehaviour
         if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir) return; // 🛑 공격 불가
         if (unitType == UnitType.Shielder) return;
 
+        if (!target.activeInHierarchy) return;
         UnitController targetUnit = target.GetComponent<UnitController>();
         if (targetUnit != null && !CanHit(targetUnit)) return; 
 
@@ -2205,7 +2215,7 @@ public partial class UnitController : MonoBehaviour
     // -----------------------------------------------------------
     public void TakeDamage(float rawDamage, bool isTrueDamage = false)
     {
-        if (isDead) return;
+        if (isDead || sheltered) return;
 
         // 💤 수면 중이었다면? -> 즉시 기상!
         if (isSleeping)

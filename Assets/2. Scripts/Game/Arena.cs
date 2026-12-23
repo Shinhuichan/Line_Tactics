@@ -1,6 +1,7 @@
 ﻿// 봇 대 봇 설정과 전적. 로비에서 정하고, 다시 시작해도 유지된다.
 public static class Arena
 {
+    public static int MyRace = -1;      // -1이면 누른 종족 카드대로
     public static int EnemyRace = -1;   // -1 무작위
     public static bool Enabled;
     public static int DirectEnemy = -1; // 직접 플레이의 상대 종족. -1 무작위

@@ -20,12 +20,17 @@ public static class BotHelpers
             foreach (var u in UnitController.activeUnits)
             {
                 if (u == null || u.isDead || u.CompareTag(myTag) || !IsCombat(u) || !FogOfWar.Sees(myTag, u.transform.position)) continue;
-                if (Vector3.Distance(u.transform.position, b.transform.position) <= radius) count++;
+                // 자원이 두 배인 중앙 거점은 더 멀리서부터 경계한다.
+                if (Vector3.Distance(u.transform.position, b.transform.position) <= (IsRich(b) ? radius * 1.5f : radius)) count++;
             }
-            if (count > worstCount) { worst = b; worstCount = count; }
+            // 정찰병 하나는 무시하되, 둘 이상이면 중앙 거점을 다른 곳보다 먼저 지킨다.
+            int weight = count > 1 && IsRich(b) ? count * 3 : count;
+            if (weight > worstCount) { worst = b; worstCount = weight; }
         }
         return worst;
     }
+
+    private static bool IsRich(BaseController b) => b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
 
     // 성채 방어 유닛 가격은 1.5배씩 올라 창고 한도를 넘을 수 있다. 그러면 대기열에서 버려야 생산이 멈추지 않는다.
     public static bool IsNeverAffordable(UnitType type, string teamTag)
