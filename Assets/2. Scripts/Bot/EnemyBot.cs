@@ -111,7 +111,7 @@ public class EnemyBot : MonoBehaviour
         {
             if (targetPool != null && targetPool.Count > 0)
             {
-                int rnd = Random.Range(0, targetPool.Count);
+                int rnd = Random.Range(0, Difficulty.StrategyCount(targetPool.Count));
                 activeStrategy = targetPool[rnd];
                 Debug.Log($"🤖 EnemyBot Selected Strategy: {activeStrategy.name} (Race: {myRace})");
             }
@@ -258,7 +258,8 @@ public class EnemyBot : MonoBehaviour
             if (tactics.currentState == TacticalState.Attack) return;
         }
 
-        float earliestTime = isRepeating ? lastWaveTime + activeStrategy.repeatWaveInterval : nextWave.timing;
+        float earliestTime = isRepeating ? lastWaveTime + activeStrategy.repeatWaveInterval * Difficulty.WaveTiming
+                                         : nextWave.timing * Difficulty.WaveTiming;
 
         if (gameTime >= earliestTime)
         {
@@ -368,7 +369,7 @@ public class EnemyBot : MonoBehaviour
         float weight = activeStrategy.expansionBaseWeight;
         float scarcity = Mathf.Max(0, (outpostCost * 3) - (currentIron + remainingIron)); 
         weight += scarcity * activeStrategy.expansionSensitivity;
-        return Mathf.Max(1f, weight); 
+        return Mathf.Max(1f, weight * Difficulty.ExpansionWeight); 
     }
 
     void UpdateWeightsForNextWave(BuildStep pickedStep)

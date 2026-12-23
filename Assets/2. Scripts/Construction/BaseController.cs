@@ -385,6 +385,7 @@ public class BaseController : MonoBehaviour
     void DestroyBase()
     {
         isDestroyed = true;
+        Signals.Raise(Signals.Kind.BaseDown, transform.position);
 
         for (int i = assignedWorkers.Count - 1; i >= 0; i--)
         {

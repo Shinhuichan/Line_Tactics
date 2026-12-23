@@ -65,7 +65,7 @@ public class EnemyTacticsManager : MonoBehaviour
     void UpdateFrontline()
     {
         // 1. 건설 중인 아군 기지가 있는지 먼저 확인 (최우선 순위)
-        if (currentState == TacticalState.Defend)
+        if (currentState == TacticalState.Defend && Difficulty.Defends)
         {
             BaseController threatened = BotHelpers.FindThreatenedBase(brain.myTeamTag);
             if (threatened != null)
@@ -165,6 +165,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (!Difficulty.Ready) return false;
         // 1. 유닛 수량 충족 여부 확인
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)
         {
@@ -193,6 +194,7 @@ public class EnemyTacticsManager : MonoBehaviour
         currentRetreatThreshold = wave.retreatThreshold;
 
         LaunchAllOutAttack();
+        Difficulty.Used();
         return true;
     }
 

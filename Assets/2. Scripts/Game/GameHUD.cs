@@ -77,6 +77,7 @@ public class GameHUD : MonoBehaviour
 
     private void AddAlert(string text, float? y = null)
     {
+        if (text.StartsWith("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
         alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, hasPlace = y.HasValue });
         if (alerts.Count > 6) alerts.RemoveAt(0);
         if (y.HasValue) lastAlertY = y;
@@ -233,7 +234,11 @@ public class GameHUD : MonoBehaviour
         if (bot == null) return;
         TakeCommand();
         bot.tactics.OrderAllOutAttack();
+        // 가장 나중에 내린 명령이 이긴다. 총공격은 분대에 내린 명령을 거둔다.
+        for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, ArmySquads.Order.None);
         AddAlert("전군 총공격!");
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost && b.CompareTag("Enemy")) Signals.Raise(Signals.Kind.Command, b.transform.position);
     }
 
     private void OrderAdvance()
@@ -284,6 +289,19 @@ public class GameHUD : MonoBehaviour
     }
 
     // ───────── 화면 ─────────
+    // 종족을 고르기 전에 적 봇의 난이도를 정한다.
+    private void DrawDifficulty(float width)
+    {
+        float left = (width - 700) * 0.5f;
+        GUI.Box(new Rect(left, 16, 700, 108), "난이도 (자원은 모두 같습니다)");
+        for (int i = 0; i < 3; i++)
+        {
+            var level = (Difficulty.Level)i;
+            string label = (Difficulty.Current == level ? "▶ " : "") + Difficulty.Name(level);
+            if (GUI.Button(new Rect(left + 20 + i * 225, 56, 210, 52), label)) Difficulty.Current = level;
+        }
+    }
+
     private void OnGUI()
     {
         if (GameManager.I == null) return;
@@ -297,7 +315,7 @@ public class GameHUD : MonoBehaviour
         GUI.skin.label.wordWrap = false;
         float width = Screen.width / scale;
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) return;
+        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); return; }
 
         DrawSituation(width);
         DrawSpeedBar(width);
@@ -336,7 +354,7 @@ public class GameHUD : MonoBehaviour
         GUI.color = new Color(1f, 0.35f, 0.3f);
         GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 50, (w - 24) * (1f - share), 12), Texture2D.whiteTexture);
         GUI.color = old;
-        GUI.Label(new Rect(x + 14, 68, w - 20, 30), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}");
+        GUI.Label(new Rect(x + 14, 68, w - 20, 30), $"병력 {myArmy}명 : {enemyArmy}명   |   전투력 {(int)myPower} : {(int)enemyPower}   |   {Difficulty.Name(Difficulty.Current)}");
     }
 
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
@@ -364,7 +382,7 @@ public class GameHUD : MonoBehaviour
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 510),
+        GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 540),
             "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "Q/E 또는 맨 앞 거점 누르기: 왼쪽/오른쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
@@ -373,7 +391,8 @@ public class GameHUD : MonoBehaviour
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   오른쪽 클릭/Backspace 예약 취소\n" +
-            "F1 봇 상태 보기   F2 이 도움말\n\n" +
+            "F1 봇 상태 보기   F2 이 도움말   M 소리 끄기\n" +
+            "아군 거점 오른쪽 클릭: 생산 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
     }

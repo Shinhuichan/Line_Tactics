@@ -632,7 +632,7 @@ public partial class UnitController : MonoBehaviour
 
         // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
         if (isAttackMoving && CompareTag("Player") && TacticalCommandManager.I != null
-            && TacticalCommandManager.I.currentState != TacticalState.Attack)
+            && (TacticalCommandManager.I.currentState != TacticalState.Attack || Rallying() || SquadOrder() != null))
         {
             CancelAttackMove();
         }
@@ -2182,6 +2182,7 @@ public partial class UnitController : MonoBehaviour
         }
 
         lastDamageTime = Time.time;
+        Signals.Raise(Signals.Kind.Hit, transform.position);
 
         float finalDamage = rawDamage;
         if (myAbility != null) finalDamage = myAbility.OnTakeDamage(rawDamage, null);

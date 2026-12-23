@@ -79,6 +79,26 @@ public static class ArmySquads
         if ((order == Order.Move || order == Order.Retreat) && target == null) return;
         slot.order = order;
         slot.target = target;
+        Announce(index, target);
+    }
+
+    // 명령이 받아들여졌다는 소리와 깃발, 분대에서 목적지까지의 화살표
+    private static void Announce(int index, BaseController target)
+    {
+        Vector3 sum = Vector3.zero;
+        int n = 0;
+        foreach (var u in All())
+            if (IsArmy(u) && u.squadSlot == index) { sum += u.transform.position; n++; }
+        if (n == 0) return;
+        Vector3 from = sum / n;
+        if (target == null) // 공격: 가장 가까운 적 거점
+        {
+            float best = float.MaxValue;
+            foreach (var b in BaseController.activeBases)
+                if (b != null && b.CompareTag("Enemy") && Vector3.Distance(from, b.transform.position) < best)
+                { best = Vector3.Distance(from, b.transform.position); target = b; }
+        }
+        if (target != null) Signals.Raise(Signals.Kind.Command, target.transform.position, from);
     }
 
     // 지나온 길(분대 아래쪽)에 있는 아군 거점 중 적에게 가장 가까운 곳. 없으면 본진.

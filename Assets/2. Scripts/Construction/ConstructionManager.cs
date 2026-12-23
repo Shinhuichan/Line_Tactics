@@ -181,6 +181,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
         
         if (enemyBase == null) return false;
+        if (BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Enemy")) >= Difficulty.MaxOutposts) return false;
 
         switch (policy)
         {

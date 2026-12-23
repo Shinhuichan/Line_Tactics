@@ -38,14 +38,27 @@ public partial class UnitController
                Vector3.Distance(transform.position, slot.target.transform.position) > 6f;
     }
 
+    // 집결지가 정해지면 대기 병력은 전체 명령 대신 거기서 기다린다.
+    private bool Rallying() => squadSlot < 0 && ProductionRally.Target != null && ArmySquads.IsArmy(this);
+
     private bool DriveSquad()
     {
+        if (Rallying()) { Guard(ProductionRally.Target); return true; }
         var slot = SquadOrder();
         if (slot == null) return false;
 
         if (slot.order == ArmySquads.Order.Attack) { MoveToEnemy(); return true; }
 
-        if (slot.order == ArmySquads.Order.Move && HasEnemyInDetectRange())
+        if (slot.order == ArmySquads.Order.Move) { Guard(slot.target); return true; }
+
+        MoveToRallyPoint(slot.target.transform);
+        return true;
+    }
+
+    // 거점에서 대기하며 가까이 온 적만 상대한다.
+    private void Guard(BaseController post)
+    {
+        if (HasEnemyInDetectRange())
         {
             GameObject target = FindEnemyInDetectRange();
             if (target != null)
@@ -53,10 +66,9 @@ public partial class UnitController
                 RotateTowards(target.transform.position);
                 transform.Translate(Vector3.up * moveSpeed * Time.deltaTime);
             }
-            return true;
+            return;
         }
 
-        MoveToRallyPoint(slot.target.transform);
-        return true;
+        MoveToRallyPoint(post.transform);
     }
 }

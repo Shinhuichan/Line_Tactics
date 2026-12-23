@@ -53,7 +53,8 @@ public class LaneHoldControl : MonoBehaviour
         if (GameManager.I == null || GameManager.I.IsGameOver) return;
         if (Input.GetKeyDown(KeyCode.Q)) Press(LaneHold.Front(LaneMap.LEFT));
         if (Input.GetKeyDown(KeyCode.E)) Press(LaneHold.Front(LaneMap.RIGHT));
-        if (Input.GetMouseButtonDown(0)) Click();
+        if (Input.GetMouseButtonDown(0)) Click(false);
+        if (Input.GetMouseButtonDown(1)) Click(true);
 
         timer += Time.unscaledDeltaTime;
         if (timer < 0.25f) return;
@@ -61,7 +62,8 @@ public class LaneHoldControl : MonoBehaviour
         Tag();
     }
 
-    private void Click()
+    // 왼쪽: 버티기, 오른쪽: 생산 집결지
+    private void Click(bool rally)
     {
         if (Camera.main == null || SquadPanel.IsPicking) return;
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
@@ -71,9 +73,20 @@ public class LaneHoldControl : MonoBehaviour
         {
             if (b == null || !b.CompareTag("Player")) continue;
             if (Vector2.Distance(point, b.transform.position) > (b.isOutpost ? 2.5f : 4f)) continue;
-            Press(b);
+            if (rally) Rally(b);
+            else Press(b);
             return;
         }
+    }
+
+    private void Rally(BaseController b)
+    {
+        if (!b.isConstructed) return;
+        bool on = ProductionRally.Toggle(b);
+        if (on) Signals.Raise(Signals.Kind.Command, b.transform.position);
+        if (FloatingTextManager.I != null)
+            FloatingTextManager.I.ShowText(b.transform.position, on ? "대기 병력 집결지" : "집결지 해제 (전체 명령 따름)", Color.white, 32);
+        Tag();
     }
 
     private void Press(BaseController b)
@@ -119,6 +132,7 @@ public class LaneHoldControl : MonoBehaviour
             string keys = left && right ? "Q/E" : left ? "Q" : "E";
             int inside = b.garrisonedUnits.Count;
             tag.text = on ? $"버티는 중 · {inside}명" : left || right ? $"누르면 버티기 ({keys})" : inside > 0 ? $"{inside}명" : "";
+            if (ProductionRally.Target == b) tag.text = tag.text.Length > 0 ? "[집결지] " + tag.text : "[집결지]";
             tag.color = on ? new Color32(255, 190, 60, 255) : new Color32(235, 235, 235, 200);
         }
     }

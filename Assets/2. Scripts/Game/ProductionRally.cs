@@ -1,0 +1,17 @@
+﻿// 새로 생산된 병력과 대기 병력이 가서 기다릴 아군 거점. 없으면 아래 전술 창의 전체 명령을 따른다.
+public static class ProductionRally
+{
+    private static BaseController target;
+
+    public static BaseController Target => target != null ? target : null;
+
+    public static void Reset() => target = null;
+
+    // 같은 거점을 다시 고르면 해제한다. 켜졌으면 true.
+    public static bool Toggle(BaseController b)
+    {
+        if (b == null || !b.isConstructed || !b.CompareTag("Player")) return false;
+        target = target == b ? null : b;
+        return target != null;
+    }
+}
