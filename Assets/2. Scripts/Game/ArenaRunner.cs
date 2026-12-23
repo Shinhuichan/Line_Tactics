@@ -31,7 +31,7 @@ public class ArenaRunner : MonoBehaviour
 
         if (!game.isGameStarted)
         {
-            // 연속 대전의 다음 판은 종족 선택 없이 같은 종족으로 시작한다.
+            // 연속 대전의 다음 판은 처음 누른 카드 그대로 시작한다(무작위는 판마다 새로 뽑는다).
             if (!Arena.HasNext || Arena.Played == 0) return;
             wait += Time.unscaledDeltaTime;
             if (wait < 0.5f) return;
@@ -45,7 +45,7 @@ public class ArenaRunner : MonoBehaviour
         {
             started = true;
             Countdown = 0;
-            if (!Arena.Running) Arena.Begin(game.playerRace.ToString());
+            if (!Arena.Running) Arena.Begin(Arena.Picked ?? game.playerRace.ToString());
             var bot = FindFirstObjectByType<PlayerBot>();
             if (bot != null) bot.autoPlay = true;
             Time.timeScale = Arena.Speed;

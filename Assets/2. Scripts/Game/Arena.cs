@@ -12,7 +12,8 @@ public static class Arena
 
     public static int Played, MyWins, EnemyWins;
     public static bool Running;                        // 연속 대전 중
-    public static string Race;
+    public static string Race;                          // 누른 종족 카드("Random"이면 판마다 다시 뽑는다)
+    public static string Picked;
 
     public static void Begin(string race) { Race = race; Played = MyWins = EnemyWins = 0; Running = true; }
 
