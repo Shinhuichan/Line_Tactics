@@ -1,0 +1,12 @@
+# LINE TACTICS 새 그래픽
+
+유닛 27종(8방향, 대기/이동/공격/특수/사망), 건물과 자원 6종, 아이콘 52개입니다.
+기존 코드, 씬, 데이터는 바꾸지 않았습니다. 플레이를 시작하면 유닛과 건물에 자동으로 붙습니다.
+
+**Unity에서 아직 실행해 보지 않았습니다.** 스텁을 써서 C# 컴파일만 확인했습니다.
+
+- 끄기: `Runtime/LTArtBootstrap.cs`의 `Art.Enabled`를 `false`로 바꾸거나 이 폴더를 지웁니다.
+- 크기 조절: 같은 파일의 `Art.WorldPerModelUnit` (전체), `Runtime/LTArtTable.cs` (유닛별).
+- 아이콘: 메뉴 `LineTactics Art > 새 아이콘 적용`을 누르면 UnitData/UpgradeData의 아이콘이 바뀝니다. 누르기 전에는 바뀌지 않습니다.
+- 팀 구분: 발밑 고리 색으로 표시합니다. 유닛 색은 종족 색입니다.
+- `.meta` 파일은 Unity에서 처음 열 때 생깁니다. 생긴 뒤 함께 커밋해 주세요.
