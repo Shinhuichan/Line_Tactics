@@ -53,7 +53,9 @@ public class HorizontalView : MonoBehaviour
             if (b == null) continue;
             if (b.hpSlider != null) Stand(b.transform, b.hpSlider.transform, turn, up);
             if (b.constructionSlider != null) Stand(b.transform, b.constructionSlider.transform, turn, up);
-            Tag(b.transform, "NameTag", -(b.isOutpost ? 2.2f : 3.6f), turn, up);
+            // 아군 이름표는 자원 줄이 있어 두 줄이므로 반 줄만큼 더 내려 건물을 가리지 않게 한다.
+            float extra = b.isConstructed && b.CompareTag("Player") ? 0.5f : 0f;
+            Tag(b.transform, "NameTag", -((b.isOutpost ? 2.2f : 3.6f) + extra), turn, up);
             Tag(b.transform, "HoldTag", b.isOutpost ? 2.4f : 4f, turn, up);
         }
     }
