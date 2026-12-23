@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 
@@ -30,10 +31,17 @@ namespace LineTacticsArt
         int direction;
         UnitType builtFor;
 
+        static readonly List<UnitSkin> Defenders = new List<UnitSkin>();
+        BaseController post;
+        int slot;
+        Canvas bars;
+        float barHeight;
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics()
         {
             quitting = false;
+            Defenders.Clear();
             Application.quitting -= OnQuit;
             Application.quitting += OnQuit;
         }
@@ -43,7 +51,7 @@ namespace LineTacticsArt
         void Build()
         {
             unit = GetComponent<UnitController>();
-            if (unit == null || !Table.Units.TryGetValue(unit.unitType, out sheet)) return;
+            if (unit == null || !Table.Find(unit.unitType, out sheet)) return;
             builtFor = unit.unitType;
 
             if (original == null) original = GetComponent<SpriteRenderer>();
@@ -61,8 +69,12 @@ namespace LineTacticsArt
                 ring = NewRenderer("LTTeamRing");
                 ring.sprite = Ring();
                 // 체력바가 그림에 가려지지 않게 한다.
-                var bars = GetComponentInChildren<Canvas>(true);
-                if (bars != null) bars.sortingOrder = 2;
+                bars = GetComponentInChildren<Canvas>(true);
+                if (bars != null)
+                {
+                    bars.sortingOrder = 2;
+                    barHeight = Mathf.Abs(bars.transform.position.y - transform.position.y);
+                }
             }
             ready = true;
             ResetState();
@@ -80,6 +92,7 @@ namespace LineTacticsArt
         void ResetState()
         {
             current = Anim.Idle;
+            LeavePost();
             started = Time.time + Random.value;
             holdUntil = 0f;
             lastAttack = ReadLastAttack();
@@ -249,6 +262,14 @@ namespace LineTacticsArt
             float depth = feet.y * 0.002f - (unit.isFlyingUnit ? 0.3f : 0f);
             feet.z = transform.position.z + depth;
 
+            bool onBuilding = IsDefender && ManPost(ref feet);
+            if (onBuilding)
+            {
+                // 건물 그림에 맞춘 크기. 성채 유닛은 건물보다 작아 보이게 한다.
+                world = post.GetComponent<PropSkin>().ModelScale * DefenderSize;
+                local = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
+            }
+
             Transform b = body.transform;
             b.SetPositionAndRotation(feet, Quaternion.identity);
             b.localScale = local;
@@ -259,10 +280,87 @@ namespace LineTacticsArt
             r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
             ring.sortingOrder = 1;
             ring.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+            if (onBuilding) ring.enabled = false; // 건물의 고리가 이미 팀을 알려 준다.
+            if (onBuilding && bars != null)
+                bars.transform.position = new Vector3(feet.x, feet.y + 0.4f * world + barHeight, bars.transform.position.z);
+        }
+
+        // ───────── 성채 유닛: 건물 위에 세우기 ─────────
+        const float DefenderSize = 0.62f;
+
+        bool IsDefender => unit.IsStaticUnit || unit.unitType.ToString() == "Sentinel";
+
+        bool ManPost(ref Vector3 feet)
+        {
+            if (post == null || !post.isActiveAndEnabled)
+            {
+                LeavePost();
+                float best = 16f; // 4 유닛 안의 가장 가까운 아군 건물
+                foreach (var b in BaseController.activeBases)
+                {
+                    if (b == null || !b.CompareTag(gameObject.tag)) continue;
+                    float d = ((Vector2)(b.transform.position - transform.position)).sqrMagnitude;
+                    if (d < best) { best = d; post = b; }
+                }
+                if (post == null) return false;
+                slot = 0;
+                while (Defenders.Exists(o => o != this && o.post == post && o.slot == slot)) slot++;
+                Defenders.Add(this);
+            }
+
+            var prop = post.GetComponent<PropSkin>();
+            if (prop == null || prop.ModelScale <= 0f) return false;
+            Vector3 spot = Spot(prop.Sheet.name, slot);
+            // 38도 카메라로 구운 그림이므로 모형 좌표를 같은 각도로 화면에 옮긴다.
+            float up = spot.y * Mathf.Sin(Library.Elevation * Mathf.Deg2Rad) + spot.z * Mathf.Cos(Library.Elevation * Mathf.Deg2Rad);
+            feet = prop.Ground + new Vector3(spot.x, up, 0f) * prop.ModelScale;
+            feet.z = prop.Ground.z - 0.02f + up * 0.001f; // 건물보다 앞, 아래쪽일수록 더 앞
+            return true;
+        }
+
+        /// <summary>건물 그림에서 slot 번째 성채 유닛이 설 자리(모형 좌표).</summary>
+        static Vector3 Spot(string building, int slot)
+        {
+            Vector3[] spots;
+            if (building == "Castle_Humanic") spots = CastleSpots;
+            else if (building == "Castle_Demonic") spots = FortressSpots;
+            else if (building == "Castle_Angelic") spots = SanctumSpots;
+            else spots = HutSpots;
+            if (slot < spots.Length) return spots[slot];
+            int extra = slot - spots.Length; // 자리가 차면 앞마당에 줄지어 선다.
+            return new Vector3(((extra % 5) - 2) * 1.1f, -3.2f - 0.7f * (extra / 5), 0f);
+        }
+
+        static readonly Vector3[] CastleSpots =
+        {
+            new Vector3(0f, -1.85f, 1.75f), new Vector3(-1.3f, -1.75f, 1.25f), new Vector3(1.3f, -1.75f, 1.25f),
+            new Vector3(-1.95f, -0.4f, 1.25f), new Vector3(1.95f, -0.4f, 1.25f), new Vector3(0f, 0.55f, 2.7f)
+        };
+        static readonly Vector3[] FortressSpots =
+        {
+            new Vector3(-1.3f, -2.1f, 0.3f), new Vector3(1.3f, -2.1f, 0.3f), new Vector3(-2.4f, -1.1f, 0.4f),
+            new Vector3(2.4f, -1.1f, 0.4f), new Vector3(0f, -2.9f, 0.1f), new Vector3(0f, -1.0f, 2.0f)
+        };
+        static readonly Vector3[] SanctumSpots =
+        {
+            new Vector3(0f, -1.6f, 1.0f), new Vector3(-1.3f, -1.3f, 0.8f), new Vector3(1.3f, -1.3f, 0.8f),
+            new Vector3(-2.4f, -0.5f, 0.8f), new Vector3(2.4f, -0.5f, 0.8f)
+        };
+        static readonly Vector3[] HutSpots =
+        {
+            new Vector3(-1.6f, -1.3f, 0f), new Vector3(1.6f, -1.3f, 0f), new Vector3(0f, -2.1f, 0f),
+            new Vector3(-2.2f, 0.1f, 0f), new Vector3(2.2f, 0.1f, 0f)
+        };
+
+        void LeavePost()
+        {
+            Defenders.Remove(this);
+            post = null;
         }
 
         void OnDisable()
         {
+            LeavePost();
             // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
             if (!ready || quitting || unit == null || !unit.isDead || !gameObject.scene.isLoaded) return;
             if (unit.unitType == UnitType.Bomber || body == null) return;

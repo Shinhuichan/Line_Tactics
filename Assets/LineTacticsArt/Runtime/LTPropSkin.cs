@@ -10,6 +10,11 @@ namespace LineTacticsArt
         PropSheet sheet;
         float worldPerModel, offset;
 
+        /// <summary>성채 유닛을 세울 때 쓰는, 그림의 바닥 중심과 모형 1 유닛의 월드 크기.</summary>
+        public Vector3 Ground { get; private set; }
+        public float ModelScale { get; private set; }
+        public PropSheet Sheet => sheet;
+
         void Start()
         {
             building = GetComponent<BaseController>();
@@ -42,9 +47,12 @@ namespace LineTacticsArt
         {
             if (building != null)
             {
-                bool demon = building.buildingRace == UnitRace.Demonic;
-                sheet = building.isOutpost ? (demon ? Table.HutDemonic : Table.HutHumanic)
-                                           : (demon ? Table.CastleDemonic : Table.CastleHumanic);
+                switch (building.buildingRace)
+                {
+                    case UnitRace.Demonic: sheet = building.isOutpost ? Table.HutDemonic : Table.CastleDemonic; break;
+                    case UnitRace.Angelic: sheet = building.isOutpost ? Table.HutAngelic : Table.CastleAngelic; break;
+                    default: sheet = building.isOutpost ? Table.HutHumanic : Table.CastleHumanic; break;
+                }
             }
 
             Sprite sprite = Library.Building(sheet, Mathf.FloorToInt(Time.time * 8f));
@@ -61,6 +69,8 @@ namespace LineTacticsArt
             Vector3 ground = transform.position + Vector3.up * (offset * 0.4f);
             ground.z += ground.y * 0.002f;
             t.SetPositionAndRotation(ground, Quaternion.identity);
+            Ground = ground;
+            ModelScale = world;
             t.localScale = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
             body.sortingOrder = 1;
 
