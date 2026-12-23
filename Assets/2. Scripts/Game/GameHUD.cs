@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 
 // 씬을 고치지 않고 실행 중에 만들어지는 전황 표시, 시간 조절, 알림, 결과 화면.
@@ -134,9 +135,17 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
-            // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴
+            // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴, Ctrl과 함께 누르면 갈래 바꾸기
             for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
-                if (Input.GetKeyDown(KeyCode.Alpha5 + i)) OrderSquad(i, shift);
+                if (Input.GetKeyDown(KeyCode.Alpha5 + i))
+                {
+                    if (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl))
+                    {
+                        ArmySquads.SwitchLane(i);
+                        AddAlert($"분대 {i + 1}: {LaneMap.Name(ArmySquads.Lane(i))} 갈래");
+                    }
+                    else OrderSquad(i, shift);
+                }
         }
         if (Input.GetKeyDown(KeyCode.N) && lastAlertY.HasValue) LookAt(lastAlertY.Value);
 
@@ -537,6 +546,8 @@ public class GameHUD : MonoBehaviour
             GUI.Box(rect, mine ? "✕ 철거" : $"▼ {name}");
             GUI.color = old;
         }
+        var data = RoadWorks.DataOf(GameManager.I.playerRace);
+        if (data != null) GUI.Box(new Rect((Screen.width / scale - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
     }
 
     // 하나라도 풀려 있으면 모두 버티고, 모두 버티는 중이면 모두 푼다.
@@ -546,6 +557,32 @@ public class GameHUD : MonoBehaviour
         bool on = mine.Exists(b => !LaneHold.IsHeld(b));
         foreach (var b in mine) LaneHold.Set(b, on);
         AddAlert(on ? "모든 거점 버티기" : "모든 거점 버티기 해제");
+    }
+
+    // 화면 위 정보창·안내 줄, 또는 아래의 조작 창과 겹치는 자리인가
+    private readonly List<RaycastResult> hits = new List<RaycastResult>();
+
+    private bool Covers(Rect rect)
+    {
+        if (rect.y < 66f + guideHeight + 4f || rect.yMax > Screen.height / scale - 4f) return true;
+        var events = EventSystem.current;
+        if (events == null) return false;
+        var probe = new PointerEventData(events);
+        for (int i = 0; i < 5; i++)
+        {
+            float x = i == 4 ? rect.center.x : i % 2 == 0 ? rect.x : rect.xMax;
+            float y = i == 4 ? rect.center.y : i < 2 ? rect.y : rect.yMax;
+            probe.position = new Vector2(x * scale, Screen.height - y * scale);
+            hits.Clear();
+            events.RaycastAll(probe, hits);
+            // 월드에 놓인 체력바 같은 것은 빼고 화면에 고정된 창만 따진다.
+            foreach (var hit in hits)
+            {
+                var canvas = hit.gameObject != null ? hit.gameObject.GetComponentInParent<Canvas>() : null;
+                if (canvas != null && canvas.rootCanvas.renderMode != RenderMode.WorldSpace) return true;
+            }
+        }
+        return false;
     }
 
     // 아군 본진과 거점마다 위에 버티기 버튼을 둔다.
@@ -560,6 +597,12 @@ public class GameHUD : MonoBehaviour
             if (at.x < 0f || at.x > Screen.width) continue;
             bool on = LaneHold.IsHeld(b);
             var rect = new Rect(at.x / scale - 80f, (Screen.height - at.y) / scale - 18f, 160f, 36f);
+            if (Covers(rect))
+            {
+                Vector3 below = Camera.main.WorldToScreenPoint(b.transform.position - Camera.main.transform.up * (b.isOutpost ? 4.8f : 6.4f));
+                rect.y = (Screen.height - below.y) / scale - 18f;
+                if (Covers(rect)) continue;
+            }
             Color old = GUI.color;
             int inside = 0;
             foreach (var u in b.garrisonedUnits)
@@ -574,8 +617,6 @@ public class GameHUD : MonoBehaviour
             if (GUI.Button(rect, label)) LaneHold.Toggle(b);
             GUI.color = old;
         }
-        var data = RoadWorks.DataOf(GameManager.I.playerRace);
-        if (data != null) GUI.Box(new Rect((Screen.width / scale - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
     }
 
     // 길목 건물에 마우스를 올리면 유닛과 같은 정보창에 보여 준다. 따로 뜨는 상자는 없다.
@@ -687,11 +728,12 @@ public class GameHUD : MonoBehaviour
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "거점 위 버튼: 그 거점만 버티기   Q/E: 맨 앞   Shift+F: 모두\n" +
+            "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +
             "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
-            "W/S 또는 화면 가장자리: 카메라 이동\n" +
+            "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +

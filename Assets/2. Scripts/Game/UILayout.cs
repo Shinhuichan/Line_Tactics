@@ -187,9 +187,34 @@ public class UILayout : MonoBehaviour
         {
             Place(dashboard, MARGIN, SIDE_Y, DASHBOARD_WIDTH, DASHBOARD_MIN_HEIGHT, true); // 아래 자리는 분대 창이 쓴다
             ui.TryGetValue("SimpleUI_IG", out workerRows);
+            BuildFold();
         }
         // Command_Btn은 일꾼 현황 위에 뜨게 한다.
         if (ui.TryGetValue("Command_Btn", out var command)) Place(command, MARGIN + DASHBOARD_WIDTH + 10f, SIDE_Y, 200f, 200f, true);
+    }
+
+    // 일꾼 창은 맵을 가리므로 평소에는 제목 줄만 두고, 단추나 Z 키로 펼친다.
+    private static bool workersOpen;
+    private TextMeshProUGUI foldLabel;
+
+    private void BuildFold()
+    {
+        workersOpen = PlayerPrefs.GetInt("lt.workers", 0) == 1;
+        if (dashboard.Find("LtkFold") != null) return;
+        var holder = new GameObject("LtkFold", typeof(RectTransform)).GetComponent<RectTransform>();
+        holder.SetParent(dashboard, false);
+        holder.anchorMin = holder.anchorMax = holder.pivot = new Vector2(1f, 1f);
+        holder.anchoredPosition = new Vector2(-10f, -7f);
+        holder.sizeDelta = new Vector2(140f, 36f);
+        var button = Ltk.Button(holder, 0f, 0f, 140f, 36f, "", Ltk.Gold, Ltk.Ink, ToggleWorkers).transform;
+        foldLabel = Ltk.Text(button, 4f, 2f, 132f, 32f, "", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+    }
+
+    private void ToggleWorkers()
+    {
+        workersOpen = !workersOpen;
+        PlayerPrefs.SetInt("lt.workers", workersOpen ? 1 : 0);
+        timer = 1f; // 바로 다시 맞춘다
     }
 
     private SpawnSlot MakeSlot(UnitSpawnButton unit, RectTransform button)
@@ -400,6 +425,8 @@ public class UILayout : MonoBehaviour
     // 본진이 하단 바에 가려지지 않게 카메라가 바 높이만큼 더 내려갈 수 있게 한다.
     private const float TOP_HUD = 240f;
 
+    private const float DASHBOARD_FOLDED = 52f;
+
     private void OpenCamera()
     {
         if (scroller != null) return;
@@ -580,6 +607,8 @@ public class UILayout : MonoBehaviour
 
     private void Update()
     {
+        if (Input.GetKeyDown(KeyCode.Z) && !Spectator.Active && !GameSettings.MenuOpen && dashboard != null &&
+            GameManager.I != null && GameManager.I.isGameStarted) ToggleWorkers();
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;
         timer = 0f;
@@ -604,7 +633,12 @@ public class UILayout : MonoBehaviour
             int rows = 0;
             for (int i = 0; i < workerRows.childCount; i++)
                 if (workerRows.GetChild(i).gameObject.activeSelf) rows++;
-            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, Mathf.Max(DASHBOARD_MIN_HEIGHT, 60f + rows * DASHBOARD_ROW));
+            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, 60f + rows * DASHBOARD_ROW) : DASHBOARD_FOLDED);
+            var list = workerRows.GetComponent<CanvasGroup>();
+            if (list == null) list = workerRows.gameObject.AddComponent<CanvasGroup>();
+            list.alpha = workersOpen ? 1f : 0f;
+            list.blocksRaycasts = list.interactable = workersOpen;
+            if (foldLabel != null) foldLabel.text = workersOpen ? "▼ 접기 (Z)" : "▲ 펼치기 (Z)";
         }
 
         StyleTexts();

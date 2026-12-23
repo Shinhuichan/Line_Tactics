@@ -1,9 +1,10 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class VerticalScrollCamera : MonoBehaviour
 {
     [Header("🎮 이동 설정")]
-    [Tooltip("W/S 키를 눌렀을 때의 이동 속도입니다.")]
+    [Tooltip("WASD 키를 눌렀을 때의 이동 속도입니다.")]
     public float keyboardSpeed = 20f;
 
     [Tooltip("마우스를 화면 가장자리에 댔을 때의 이동 속도입니다.")]
@@ -33,15 +34,27 @@ public class VerticalScrollCamera : MonoBehaviour
     private Vector3 _targetPosition;
     private Vector3 _currentVelocity; // SmoothDamp용 참조 변수
 
+    private const float MIN_SIZE = 12f, SPARE = 4f; // 가장 크게 볼 때의 화면 높이 절반, 조작 창 뒤를 볼 수 있는 여유
+    private Camera _view;
+    private float _baseSize, _baseX;
+    private Vector3 _lastMouse;
+
+    // 가로 화면(카메라를 90도 돌린 상태)인가
+    private bool Turned => Mathf.Abs(transform.eulerAngles.z) > 1f;
+
     public void JumpTo(float y)
     {
-        _targetPosition.y = Mathf.Clamp(y, minY, maxY);
+        _targetPosition.y = y;
+        ClampTarget();
     }
 
     void Start()
     {
         // 시작 시 현재 카메라 위치를 목표 지점으로 설정 (튀는 현상 방지)
         _targetPosition = transform.position;
+        _view = GetComponent<Camera>();
+        if (_view != null) _baseSize = _view.orthographicSize;
+        _baseX = transform.position.x;
 
         if (confineCursor && GameSettings.ConfineCursor)
         {
@@ -52,58 +65,87 @@ public class VerticalScrollCamera : MonoBehaviour
     void Update()
     {
         if (GameSettings.MenuOpen) return;
+        Zoom();
         HandleInput();
         MoveCamera();
     }
 
+    private static bool OverUI => EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+
+    // 마우스 휠로 확대·축소한다. 마우스가 가리키는 곳이 제자리에 남는다. Home 키는 전체 보기.
+    void Zoom()
+    {
+        if (!Turned || _view == null || !_view.orthographic) return;
+        if (Input.GetKeyDown(KeyCode.Home))
+        {
+            _view.orthographicSize = _baseSize;
+            _targetPosition.x = _baseX;
+            ClampTarget();
+            return;
+        }
+        float wheel = Input.mouseScrollDelta.y;
+        if (Mathf.Abs(wheel) < 0.01f || OverUI) return;
+        float before = _view.orthographicSize;
+        float after = Mathf.Clamp(before * (1f - wheel * 0.12f), Mathf.Min(MIN_SIZE, _baseSize), _baseSize);
+        if (Mathf.Approximately(before, after)) return;
+        Vector3 pointed = _view.ScreenToWorldPoint(Input.mousePosition);
+        Vector3 shift = (pointed - transform.position) * (1f - after / before);
+        shift.z = 0f;
+        _view.orthographicSize = after;
+        _targetPosition = transform.position + shift;
+        ClampTarget();
+        transform.position = _targetPosition;
+        _currentVelocity = Vector3.zero;
+    }
+
     void HandleInput()
     {
-        float moveY = 0f;
-
-        // 1. 키보드 입력 (W/S 또는 화살표 위/아래)
-        float vInput = Input.GetAxisRaw("Vertical"); // -1, 0, 1
-        if (vInput != 0)
-        {
-            moveY += vInput * keyboardSpeed * GameSettings.CameraSpeed;
-        }
-
-        // 2. 마우스 엣지 스크롤 (화면 가장자리)
+        // x는 화면 오른쪽, y는 화면 위쪽. 키보드(WASD, 화살표)와 화면 가장자리.
+        Vector2 push = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")) * keyboardSpeed;
         if (useEdgeScrolling && GameSettings.EdgeScroll)
         {
-            Vector3 mousePos = Input.mousePosition;
-            
-            // 화면 상단 (위로 이동)
-            if (mousePos.y >= Screen.height - edgeThickness)
+            Vector3 mouse = Input.mousePosition;
+            if (mouse.x >= Screen.width - edgeThickness) push.x += edgeScrollSpeed;
+            else if (mouse.x <= edgeThickness) push.x -= edgeScrollSpeed;
+            // 위아래 가장자리에는 버튼이 있으므로 창 위에서는 밀지 않는다.
+            if (!OverUI)
             {
-                moveY += edgeScrollSpeed * GameSettings.CameraSpeed;
-            }
-            // 화면 하단 (아래로 이동)
-            else if (mousePos.y <= edgeThickness)
-            {
-                moveY -= edgeScrollSpeed * GameSettings.CameraSpeed;
+                if (mouse.y >= Screen.height - edgeThickness) push.y += edgeScrollSpeed;
+                else if (mouse.y <= edgeThickness) push.y -= edgeScrollSpeed;
             }
         }
+        float zoom = _view != null && _baseSize > 0f ? _view.orthographicSize / _baseSize : 1f;
+        push *= GameSettings.CameraSpeed * zoom * Time.unscaledDeltaTime; // 배속과 일시정지에 영향받지 않는다
 
-        // 가로 화면에서는 A/D, 좌우 화살표, 좌우 가장자리로도 움직인다.
-        if (Mathf.Abs(transform.eulerAngles.z) > 1f)
+        if (!Turned) { _targetPosition += Vector3.up * push.y; }
+        else
         {
-            moveY += Input.GetAxisRaw("Horizontal") * keyboardSpeed * GameSettings.CameraSpeed;
-            if (useEdgeScrolling && GameSettings.EdgeScroll)
+            _targetPosition += transform.rotation * (Vector3)push;
+            // 가운데 버튼을 누른 채 끌면 지도를 잡아 옮긴다.
+            if (Input.GetMouseButtonDown(2)) _lastMouse = Input.mousePosition;
+            if (Input.GetMouseButton(2) && _view != null)
             {
-                float x = Input.mousePosition.x;
-                if (x >= Screen.width - edgeThickness) moveY += edgeScrollSpeed * GameSettings.CameraSpeed;
-                else if (x <= edgeThickness) moveY -= edgeScrollSpeed * GameSettings.CameraSpeed;
+                _targetPosition -= transform.rotation * (Input.mousePosition - _lastMouse) * (2f * _view.orthographicSize / Screen.height);
+                _lastMouse = Input.mousePosition;
             }
         }
+        ClampTarget();
+    }
 
-        // 3. 목표 위치 갱신 (프레임 보정 적용)
-        // X, Z는 현재 위치 고정, Y만 변경
-        _targetPosition += Vector3.up * moveY * Time.unscaledDeltaTime; // 배속과 일시정지에 영향받지 않는다
-
-        // 4. 맵 밖으로 나가지 않게 가두기 (Clamp)
-        _targetPosition.y = Mathf.Clamp(_targetPosition.y, minY, maxY);
-        _targetPosition.x = transform.position.x; // 좌우 고정
+    // 맵 밖으로 나가지 않게 가둔다. 확대할수록 움직일 수 있는 범위가 넓어진다.
+    private void ClampTarget()
+    {
         _targetPosition.z = transform.position.z; // 깊이 고정
+        if (!Turned || _view == null)
+        {
+            _targetPosition.y = Mathf.Clamp(_targetPosition.y, minY, maxY);
+            _targetPosition.x = transform.position.x;
+            return;
+        }
+        float size = _view.orthographicSize, free = Mathf.Max(0f, _baseSize - size) + SPARE;
+        _targetPosition.x = Mathf.Clamp(_targetPosition.x, _baseX - free, _baseX + free);
+        float room = Mathf.Max(0f, HorizontalView.HALF_LENGTH - size * _view.aspect);
+        _targetPosition.y = Mathf.Clamp(_targetPosition.y, -room, room);
     }
 
     void MoveCamera()

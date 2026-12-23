@@ -25,7 +25,7 @@ public class SquadPanel : MonoBehaviour
 
     private class Card
     {
-        public TextMeshProUGUI title, status;
+        public TextMeshProUGUI title, status, lane;
         public Image back;
         public RectTransform health; // 분대의 남은 체력
         public int size;
@@ -97,7 +97,10 @@ public class SquadPanel : MonoBehaviour
             bar.GetComponent<Image>().color = new Color32(70, 170, 80, 255);
             card.health = bar;
 
-            card.title = Text(root, 4f, HEIGHT - 30f, CARD - 8f, 26f, 20f);
+            card.title = Text(root, 4f, HEIGHT - 30f, CARD - 70f, 26f, 20f);
+            var turn = Box("SquadCommand", root, CARD - 62f, HEIGHT - 31f, 56f, 28f, true);
+            turn.gameObject.AddComponent<Button>().onClick.AddListener(() => { ArmySquads.SwitchLane(index); Refresh(); });
+            card.lane = Text(turn, 0f, 0f, 56f, 28f, 18f);
             for (int c = 0; c < CHIPS; c++)
             {
                 var chip = card.chips[c] = MakeChip(root, 6f + (c % 4) * 43f, 114f - (c / 4) * 43f, 41f);
@@ -176,6 +179,7 @@ public class SquadPanel : MonoBehaviour
     {
         current = this;
         if (ghost != null && !Input.GetMouseButton(0)) EndDrag(); // 칸 밖에 놓는 등 어떤 경우에도 남지 않게
+        ArmySquads.Tick();
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;
         timer = 0f;
@@ -211,7 +215,9 @@ public class SquadPanel : MonoBehaviour
             card.title.text = total > 0 ? $"분대 {i + 1} · {total}명" : $"분대 {i + 1}";
 
             var slot = ArmySquads.Get(i);
-            string status = slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
+            card.lane.text = ArmySquads.Lane(i) == LaneMap.LEFT ? "▲ 위" : "▼ 아래";
+            string status = slot.viaHome ? $"{LaneMap.Name(slot.lane)} 갈래로 (본진 경유)"
+                          : slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
