@@ -316,6 +316,7 @@ public partial class UnitController : MonoBehaviour
         holdLane = -1;
         botLane = -1;
         botSquad = -1;
+        scoutPoint = null;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;
 
@@ -1303,7 +1304,10 @@ public partial class UnitController : MonoBehaviour
         }
         else
         {
-            StopMoving();
+            // 보이는 적이 없으면 위치를 아는 적 본진으로 간다.
+            var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(enemyTag));
+            if (home != null) MoveToPosition(home.transform.position);
+            else StopMoving();
         }
     }
 
@@ -1483,6 +1487,7 @@ public partial class UnitController : MonoBehaviour
         {
             if (col.CompareTag(enemyTag) || col.CompareTag(targetBaseTag))
             {
+                if (!FogOfWar.Sees(tag, col.transform.position)) continue;
                 UnitController targetUnit = col.GetComponent<UnitController>();
                 if (targetUnit != null)
                 {
@@ -2100,6 +2105,7 @@ public partial class UnitController : MonoBehaviour
 
         foreach (GameObject enemy in enemies)
         {
+            if (Unseen(enemy)) continue;
             UnitController targetUnit = enemy.GetComponent<UnitController>();
             if (targetUnit != null)
             {
@@ -2125,6 +2131,14 @@ public partial class UnitController : MonoBehaviour
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg - 90f;
         Quaternion targetRotation = Quaternion.AngleAxis(angle, Vector3.forward);
         transform.rotation = Quaternion.Lerp(transform.rotation, targetRotation, Time.deltaTime * 5f);
+    }
+
+    // 안개 속의 적은 고를 수 없다. 본진 자리와 한 번 본 거점은 알고 있다.
+    private bool Unseen(GameObject target)
+    {
+        if (!target.CompareTag(enemyTag)) return false;
+        var building = target.GetComponent<BaseController>();
+        return building != null ? !FogOfWar.Knows(FogOfWar.Team(tag), building) : !FogOfWar.Sees(tag, target.transform.position);
     }
 
     GameObject FindNearestTarget(string targetTag)
@@ -2347,7 +2361,7 @@ public partial class UnitController : MonoBehaviour
 
         foreach (GameObject t in candidates)
         {
-            if (t == gameObject) continue;
+            if (t == gameObject || Unseen(t)) continue;
 
             UnitController targetUnit = t.GetComponent<UnitController>();
             
@@ -2449,6 +2463,7 @@ public partial class UnitController : MonoBehaviour
     {
         // 죽은 유닛이나 UI가 없는 상태면 무시
         if (isDead || UnitInfoPanel.I == null || _linkedData == null) return;
+        if (FogView.Active && CompareTag("Enemy") && !FogOfWar.Sees(0, transform.position)) return;
 
         // 🌟 [변경] 기존 ShowUnitInfo 대신 실시간 정보를 보여주는 ShowDynamicUnitInfo 호출
         UnitInfoPanel.I.ShowDynamicUnitInfo(this);

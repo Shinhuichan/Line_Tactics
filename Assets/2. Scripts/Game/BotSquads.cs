@@ -35,6 +35,7 @@ public static class BotSquads
     public static void Reset()
     {
         foreach (var s in squads) { s.task = Task.None; s.target = null; s.size = 0; }
+        nextScout[0] = nextScout[1] = 0f;
     }
 
     public static void Release(int team)
@@ -70,11 +71,13 @@ public static class BotSquads
 
         // 전진 배치: 두 갈래 모두 앞 거점이 있으면 병력을 나눠 양쪽을 지킨다. 적이 더 몰린 쪽에 주력을 둔다.
         bool forward0 = Front(team, 0) is { isOutpost: true }, forward1 = Front(team, 1) is { isOutpost: true };
-        bool guardBoth = state != TacticalState.Attack && forward0 && forward1 && army >= 10;
+        // 안개 때문에 어느 쪽으로 올지 모르므로 수비할 때는 늘 두 갈래에 병력을 둔다.
+        bool guardBoth = state != TacticalState.Attack && army >= 6;
         int holdLane = attackLane;
         if (state != TacticalState.Attack)
         {
-            float left = Pressure(team, Front(team, 0)), right = Pressure(team, Front(team, 1));
+            // 본 병력이 몰린 쪽, 그리고 적이 확장한 것을 확인한 쪽을 더 경계한다.
+            float left = Pressure(team, Front(team, 0)) + Expansions(team, 0) * 3, right = Pressure(team, Front(team, 1)) + Expansions(team, 1) * 3;
             if (left > right) holdLane = 0; else if (right > left) holdLane = 1;
             else if (forward0 != forward1) holdLane = forward0 ? 0 : 1;
         }
@@ -108,6 +111,34 @@ public static class BotSquads
             u.botLane = lane >= 0 ? lane : squads[team, role].lane;
             squads[team, role].size++;
         }
+        if (!retreating && threatened == null && army >= 5) Scout(team, tag);
+    }
+
+    private static readonly float[] nextScout = new float[2];
+    private static readonly int[] scoutStep = new int[2];
+    private const float SCOUT_EVERY = 45f;
+
+    // 가끔 병력 하나를 보내 상대 쪽 거점 자리를 차례로 살핀다. 비행 유닛, 빠른 유닛 순으로 고른다.
+    private static void Scout(int team, string tag)
+    {
+        if (!FogOfWar.Enabled || Time.time < nextScout[team]) return;
+        UnitController best = null;
+        int bestRank = -1;
+        foreach (var u in Army(tag))
+        {
+            if (u.scoutPoint.HasValue) return;
+            int rank = u.isFlyingUnit ? 2 : Role(u) == FLANK ? 1 : 0;
+            if (rank > bestRank) { best = u; bestRank = rank; }
+        }
+        if (best == null) return;
+        nextScout[team] = Time.time + SCOUT_EVERY;
+        // 위아래 갈래를 번갈아, 상대 쪽 거점 자리와 가운데 자리를 본다.
+        int step = scoutStep[team]++ % 4;
+        float x = step % 2 == 0 ? -LaneMap.LANE_X : LaneMap.LANE_X;
+        float y = (step < 2 ? 18f : 0f) * (team == 0 ? 1f : -1f);
+        best.scoutPoint = new Vector3(x, y, 0f);
+        best.scoutUntil = Time.time + 35f;
+        best.botLane = x < 0f ? LaneMap.LEFT : LaneMap.RIGHT;
     }
 
     private static int Pressure(int team, BaseController post)
@@ -115,8 +146,18 @@ public static class BotSquads
         if (post == null || !post.isOutpost) return 0;
         int near = 0;
         foreach (var u in Army(team == 1 ? "Player" : "Enemy"))
-            if ((u.transform.position - post.transform.position).sqrMagnitude < 18f * 18f) near++;
+            if (FogOfWar.Sees(team, u.transform.position) && (u.transform.position - post.transform.position).sqrMagnitude < 18f * 18f) near++;
         return near;
+    }
+
+    // 확인한 적 확장 거점 수
+    private static int Expansions(int team, int lane)
+    {
+        int count = 0;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && !b.CompareTag(team == 1 ? "Enemy" : "Player") &&
+                LaneMap.LaneOf(b.transform.position.x) == lane && FogOfWar.Knows(team, b)) count++;
+        return count;
     }
 
     // 그 갈래에서 상대에게 가장 가까운 내 거점. 없으면 본진.
@@ -138,7 +179,7 @@ public static class BotSquads
     {
         BaseController best = null;
         foreach (var b in BaseController.activeBases)
-            if (b != null && !b.CompareTag(team == 1 ? "Enemy" : "Player") && (best == null || b.assignedWorkers.Count > best.assignedWorkers.Count))
+            if (b != null && !b.CompareTag(team == 1 ? "Enemy" : "Player") && FogOfWar.Knows(team, b) && (best == null || b.assignedWorkers.Count > best.assignedWorkers.Count))
                 best = b;
         return best;
     }
@@ -150,7 +191,7 @@ public static class BotSquads
         BaseController home = null, best = null;
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || !b.CompareTag(team == 1 ? "Player" : "Enemy")) continue;
+            if (b == null || !b.CompareTag(team == 1 ? "Player" : "Enemy") || !FogOfWar.Knows(team, b)) continue;
             if (!b.isOutpost) { home = b; continue; }
             if (LaneMap.LaneOf(b.transform.position.x) != lane) continue;
             if (best == null || b.transform.position.y * toward < best.transform.position.y * toward) best = b;

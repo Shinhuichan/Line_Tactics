@@ -157,17 +157,19 @@ public class Spectator : MonoBehaviour
         canvas = Ltk.Canvas(transform, "LtkSpectator", 390);
         for (int team = 0; team < 2; team++)
         {
-            var box = Ltk.Box(canvas.transform, 0f, 0f, 300f, 620f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
+            var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 500f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
             box.raycastTarget = false;
             var rect = (RectTransform)box.transform;
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
             rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
-            var head = Ltk.Box(rect, 10f, 10f, 280f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 8f, 4f, 264f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
-            body[team] = Ltk.Text(rect, 16f, 60f, 268f, 548f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
-            body[team].enableAutoSizing = true;
+            var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
+            Ltk.Text(head.transform, 8f, 4f, 294f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            body[team] = Ltk.Text(rect, 16f, 58f, 298f, 430f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            body[team].enableAutoSizing = true; // 글이 길면 줄여서 판 안에 담는다
+            body[team].fontSizeMin = 15f;
+            body[team].fontSizeMax = 20f;
         }
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "Z·X 본진   F5 전체 보기   F6 싸움 따라가기   F7 정보창   휠 확대   WASD·오른쪽 끌기 이동",
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "Z·X 본진   F5 전체   F6 싸움 따라가기   F7 정보창   F8 시야 바꾸기   휠 확대   WASD·오른쪽 끌기 이동",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
@@ -206,7 +208,8 @@ public class Spectator : MonoBehaviour
         int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
         int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count);
         text.AppendLine($"철 {iron}   기름 {oil}");
-        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}   숨은 병력 {hidden}");
+        text.AppendLine($"거점 {bases}   일꾼 {workers.Count}");
+        if (hidden > 0) text.AppendLine($"숨은 병력 {hidden}");
         text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
 
         text.AppendLine("\n<b>분대</b>");

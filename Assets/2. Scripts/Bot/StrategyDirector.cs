@@ -152,7 +152,7 @@ public class StrategyDirector : MonoBehaviour
         {
             float power = Power(u);
             if (power <= 0f) continue;
-            if (!u.CompareTag(MyTag)) { theirs += power; continue; }
+            if (!u.CompareTag(MyTag)) { if (FogOfWar.Remembers(team, u)) theirs += power; continue; }
             mine += power;
             army++;
             if (brain.State == TacticalState.Attack && u.HasEnemyInDetectRange()) { front += u.transform.position; fighting++; }
@@ -167,6 +167,7 @@ public class StrategyDirector : MonoBehaviour
             {
                 if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType)) continue;
                 if (Vector3.Distance(u.transform.position, front) > 12f) continue;
+                if (!u.CompareTag(MyTag) && !FogOfWar.Sees(team, u.transform.position)) continue;
                 float power = u.currentHP * 0.1f + u.attackDamage;
                 if (u.CompareTag(MyTag)) here += power; else there += power;
             }
@@ -265,15 +266,40 @@ public class StrategyDirector : MonoBehaviour
             int left = 0, right = 0;
             foreach (var u in UnitController.activeUnits)
             {
-                if (u == null || u.isDead || u.CompareTag(MyTag)) continue;
+                if (u == null || u.isDead || u.CompareTag(MyTag) || !FogOfWar.Remembers(team, u)) continue;
                 int side = LaneMap.LaneOf(u.transform.position.x);
                 if (side == LaneMap.LEFT) left++; else if (side == LaneMap.RIGHT) right++;
             }
             attackLane[team] = left <= right ? LaneMap.LEFT : LaneMap.RIGHT;
             if (plan.finisher == "말려 죽이기") split[team] = false;
         }
+        AimAtExpansions();
         foreach (var u in UnitController.activeUnits)
             if (u != null && u.CompareTag(MyTag)) u.botLane = -1;
+    }
+
+    // 확인한 적 확장 거점이 있는 갈래를 노린다. 그 갈래에 본 병력이 훨씬 많으면 돌아간다.
+    private void AimAtExpansions()
+    {
+        if (Level == Difficulty.Level.Easy) return;
+        var score = new int[2];
+        bool found = false;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isOutpost || b.CompareTag(MyTag) || !FogOfWar.Knows(team, b)) continue;
+            int side = LaneMap.LaneOf(b.transform.position.x);
+            if (side < 0) continue;
+            score[side] += 6;
+            found = true;
+        }
+        if (!found) return;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.IsStaticUnit || u.CompareTag(MyTag) || UnitKinds.IsWorker(u.unitType) || !FogOfWar.Remembers(team, u)) continue;
+            int side = LaneMap.LaneOf(u.transform.position.x);
+            if (side >= 0) score[side]--;
+        }
+        if (score[0] != score[1]) attackLane[team] = score[0] > score[1] ? LaneMap.LEFT : LaneMap.RIGHT;
     }
 
     // 공격 중인 봇 병력이 먼저 지나갈 곳. 중앙선을 넘었거나 직접 지휘 중이면 없다.
@@ -297,7 +323,7 @@ public class StrategyDirector : MonoBehaviour
         int theirs = 0, army = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || u.CompareTag(MyTag)) continue;
+            if (u == null || u.isDead || u.CompareTag(MyTag) || !FogOfWar.Remembers(team, u)) continue;
             if (UnitKinds.IsWorker(u.unitType)) theirs++; else if (!u.IsStaticUnit) army++;
         }
         if (theirs < 14 || army > theirs / 2) return;
@@ -311,7 +337,7 @@ public class StrategyDirector : MonoBehaviour
         melee = ranged = flying = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || u.CompareTag(MyTag) || u.IsStaticUnit) continue;
+            if (u == null || u.isDead || u.CompareTag(MyTag) || !FogOfWar.Remembers(team, u) || u.IsStaticUnit) continue;
             if (UnitKinds.IsWorker(u.unitType)) continue;
             if (u.isFlyingUnit) flying++; else if (u.isRangedUnit) ranged++; else melee++;
         }

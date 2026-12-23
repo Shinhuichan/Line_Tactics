@@ -4,6 +4,8 @@
 public partial class UnitController
 {
     [System.NonSerialized] public int botSquad = -1;
+    [System.NonSerialized] public Vector3? scoutPoint; // 안개 속을 살피러 가는 곳
+    [System.NonSerialized] public float scoutUntil;
 
     // 지상 유닛이 target으로 갈 때 지금 향할 지점
     private Vector3 Route(Vector3 target)
@@ -30,6 +32,11 @@ public partial class UnitController
     private bool DriveBotSquad()
     {
         if (botSquad < 0 || !BotSquads.Enabled) return false;
+        if (scoutPoint.HasValue)
+        {
+            if (Time.time > scoutUntil || Vector2.Distance(transform.position, scoutPoint.Value) < 4f) scoutPoint = null;
+            else { MoveToPosition(scoutPoint.Value); return true; }
+        }
         var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
         if (squad.task == BotSquads.Task.None || squad.target == null) return false;
         if (isAttackMoving) CancelAttackMove();

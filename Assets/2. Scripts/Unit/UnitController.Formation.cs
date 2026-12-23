@@ -30,7 +30,7 @@ public partial class UnitController
     }
 
     private int MarchKey() => squadSlot >= 0 && CompareTag("Player") ? squadSlot
-        : botSquad >= 0 ? 4 + (CompareTag("Enemy") ? BotSquads.COUNT : 0) + botSquad : -1;
+        : botSquad >= 0 && !scoutPoint.HasValue ? 4 + (CompareTag("Enemy") ? BotSquads.COUNT : 0) + botSquad : -1;
 
     private bool Marches() => unitType != UnitType.Healer && unitType != UnitType.FlagBearer &&
                               unitType != UnitType.Trumpeter && unitType != UnitType.Choir;

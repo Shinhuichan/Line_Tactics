@@ -1,0 +1,110 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 안개를 화면에 그린다: 안 보이는 땅은 어둡게 덮고, 안 보이는 적 유닛과 아직 못 본 적 거점은 감춘다.
+// 봇 대 봇 관전에서는 모두 보인다.
+public class FogView : MonoBehaviour
+{
+    private const float DARK = 0.5f;
+    private Texture2D texture;
+    private SpriteRenderer cover;
+    private Color32[] pixels;
+    private int drawn = -1, shown = -1;
+    private readonly HashSet<GameObject> hidden = new HashSet<GameObject>();
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        var go = new GameObject("[FogView]", typeof(FogView));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    // 관전 중 F8로 한 편의 시야를 겪어 볼 수 있다. -1은 전부 보기.
+    public static int Watching = -1;
+
+    private static bool Running => FogOfWar.Enabled && GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
+    public static bool Active => Running && !Spectator.Active;
+    private static int Viewer => !Running ? -1 : Spectator.Active ? Watching : 0;
+
+    private void LateUpdate()
+    {
+        if (Spectator.Active && Input.GetKeyDown(KeyCode.F8)) Watching = Watching >= 1 ? -1 : Watching + 1;
+        int me = Viewer;
+        if (me != shown)
+        {
+            foreach (var go in hidden) if (go != null) Show(go, true);
+            hidden.Clear();
+            shown = me;
+            drawn = -1;
+        }
+        if (me < 0)
+        {
+            if (cover != null) cover.enabled = false;
+            return;
+        }
+        if (cover == null) Build();
+        cover.enabled = true;
+        FogOfWar.Refresh();
+
+        string other = me == 0 ? "Enemy" : "Player";
+        foreach (var u in UnitController.activeUnits)
+            if (u != null) Apply(u.gameObject, !u.CompareTag(other) || FogOfWar.Sees(me, u.transform.position)); // 재사용된 유닛은 다시 보이게
+        foreach (var b in BaseController.activeBases)
+            if (b != null) Apply(b.gameObject, !b.CompareTag(other) || FogOfWar.Knows(me, b));
+
+        if (drawn == FogOfWar.Version) return;
+        drawn = FogOfWar.Version;
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            float goal = FogOfWar.Cell(me, i) ? 0f : DARK * 255f;
+            pixels[i].a = (byte)Mathf.MoveTowards(pixels[i].a, goal, 70f);
+        }
+        texture.SetPixels32(pixels);
+        texture.Apply(false);
+    }
+
+    // 새로 붙는 그림(그래픽 시트, 체력바)까지 매번 다시 감춘다.
+    private void Apply(GameObject go, bool visible)
+    {
+        if (visible)
+        {
+            if (hidden.Remove(go)) Show(go, true);
+        }
+        else
+        {
+            hidden.Add(go);
+            Show(go, false);
+        }
+    }
+
+    private static readonly List<Renderer> renderers = new List<Renderer>();
+    private static readonly List<Canvas> canvases = new List<Canvas>();
+
+    private static void Show(GameObject go, bool visible)
+    {
+        go.GetComponentsInChildren(true, renderers);
+        foreach (var r in renderers) r.forceRenderingOff = !visible;
+        go.GetComponentsInChildren(true, canvases);
+        foreach (var c in canvases) c.enabled = visible;
+    }
+
+    private void Build()
+    {
+        texture = new Texture2D(FogOfWar.WIDTH, FogOfWar.HEIGHT, TextureFormat.RGBA32, false)
+        { filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp };
+        pixels = new Color32[FogOfWar.WIDTH * FogOfWar.HEIGHT];
+        for (int i = 0; i < pixels.Length; i++) pixels[i] = new Color32(12, 18, 30, 0);
+        cover = new GameObject("FogCover").AddComponent<SpriteRenderer>();
+        cover.transform.SetParent(transform, false);
+        cover.sprite = Sprite.Create(texture, new Rect(0, 0, FogOfWar.WIDTH, FogOfWar.HEIGHT), Vector2.zero, 1f);
+        cover.transform.position = new Vector3(FogOfWar.Min.x, FogOfWar.Min.y, 0f);
+        cover.sortingOrder = 60;
+    }
+}

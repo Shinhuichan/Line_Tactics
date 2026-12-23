@@ -19,7 +19,7 @@ public static class BotHelpers
             int count = 0;
             foreach (var u in UnitController.activeUnits)
             {
-                if (u == null || u.isDead || u.CompareTag(myTag) || !IsCombat(u)) continue;
+                if (u == null || u.isDead || u.CompareTag(myTag) || !IsCombat(u) || !FogOfWar.Sees(myTag, u.transform.position)) continue;
                 if (Vector3.Distance(u.transform.position, b.transform.position) <= radius) count++;
             }
             if (count > worstCount) { worst = b; worstCount = count; }

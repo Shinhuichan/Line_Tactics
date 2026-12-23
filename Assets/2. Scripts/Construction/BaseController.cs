@@ -567,6 +567,7 @@ public class BaseController : MonoBehaviour
 
     private void OnMouseEnter()
     {
+        if (FogView.Active && !FogOfWar.Knows(0, this)) return;
         if (UnitInfoPanel.I != null && icon != null)
         {
             UnitInfoPanel.I.ShowBaseInfo(this);

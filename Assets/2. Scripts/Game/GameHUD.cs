@@ -59,6 +59,7 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         lastAlertY = null;
         decayStage = 0;
+        found.Clear();
         HideDebugOverlay();
     }
 
@@ -127,13 +128,15 @@ public class GameHUD : MonoBehaviour
         {
             if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
                 UnitKinds.IsCastle(u.unitType)) continue;
+            // 안개: 상대는 본 병력만 센다.
+            if (FogView.Active && u.CompareTag("Enemy") && !FogOfWar.Remembers(0, u)) continue;
             float power = u.currentHP * 0.1f + u.attackDamage;
             if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
         }
         // 거점 안에 있는 병력도 센다.
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null) continue;
+            if (b == null || (FogView.Active && b.CompareTag("Enemy"))) continue;
             foreach (var u in b.garrisonedUnits)
             {
                 if (u == null || u.isDead || UnitKinds.IsWorker(u.unitType)) continue;
@@ -143,18 +146,20 @@ public class GameHUD : MonoBehaviour
         }
 
         myOutposts = enemyOutposts = 0;
-        myBaseHp = enemyBaseHp = 0f;
+        myBaseHp = 0f;
+        if (!FogView.Active) enemyBaseHp = 0f; // 안개 속이면 마지막으로 본 값을 남긴다.
         foreach (var b in BaseController.activeBases)
         {
             if (b == null) continue;
             bool mine = b.CompareTag("Player");
-            if (b.isOutpost) { if (mine) myOutposts++; else enemyOutposts++; }
+            if (b.isOutpost) { if (mine) myOutposts++; else if (!FogView.Active || FogOfWar.Knows(0, b)) enemyOutposts++; }
             else if (mine) { myBaseHp = b.currentHP; myBaseMax = b.maxHP; }
-            else { enemyBaseHp = b.currentHP; enemyBaseMax = b.maxHP; }
+            else if (!FogView.Active || FogOfWar.Sees(0, b.transform.position)) { enemyBaseHp = b.currentHP; enemyBaseMax = b.maxHP; }
         }
 
         WarnDecay();
         WarnEconomy();
+        ReportScouting();
 
         baseAlertCooldown -= 0.5f;
         if (baseAlertCooldown <= 0f)
@@ -172,6 +177,17 @@ public class GameHUD : MonoBehaviour
     private void CancelLastOrder()
     {
         if (SpawnManager.I != null) SpawnManager.I.CancelOrder("Player", SpawnManager.I.Orders("Player").Count - 1);
+    }
+
+    private readonly HashSet<BaseController> found = new HashSet<BaseController>();
+
+    // 적의 확장 거점을 처음 보았을 때 알려 준다(이미 본 것만, 미리 알려 주지 않는다).
+    private void ReportScouting()
+    {
+        if (!FogView.Active) return;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.CompareTag("Enemy") && FogOfWar.Knows(0, b) && found.Add(b))
+                AddAlert($"정찰: {BaseNames.Of(b)} 발견 (N으로 이동)", b.transform.position.y);
     }
 
     private void WarnDecay()
@@ -327,7 +343,7 @@ public class GameHUD : MonoBehaviour
         float w = 820f, x = (width - w) * 0.5f;
         GUI.Box(new Rect(x, 4, w, 56), "");
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {Percent(enemyBaseHp, enemyBaseMax)}%  |  확장 {myOutposts} : {enemyOutposts}  |  병력 {myArmy} : {enemyArmy}  |  {Difficulty.Name(Difficulty.Current)}");
+        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {Difficulty.Name(Difficulty.Current)}");
 
         float total = myPower + enemyPower;
         float share = total > 0 ? myPower / total : 0.5f;
@@ -338,6 +354,8 @@ public class GameHUD : MonoBehaviour
         GUI.DrawTexture(new Rect(x + 12 + (w - 24) * share, 44, (w - 24) * (1f - share), 8), Texture2D.whiteTexture);
         GUI.color = old;
     }
+
+    private static string Seen => FogView.Active ? "(확인)" : "";
 
     private static int Percent(float value, float max) => max > 0 ? Mathf.CeilToInt(100f * Mathf.Clamp01(value / max)) : 0;
 
