@@ -34,6 +34,7 @@ public class MenuUI : MonoBehaviour
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
+    public static void ToggleCodex() { if (instance != null) instance.Toggle(Page.Codex); }
     public static void ToggleSettings() { if (instance != null) instance.Toggle(Page.Settings); }
     public static void CloseMenu() { if (instance != null) instance.Close(); }
 
@@ -62,7 +63,8 @@ public class MenuUI : MonoBehaviour
 
     private void Update()
     {
-        if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen);
+        if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
+            (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
     }
 

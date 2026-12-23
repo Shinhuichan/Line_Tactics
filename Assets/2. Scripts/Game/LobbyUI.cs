@@ -1,0 +1,130 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+// 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
+public class LobbyUI : MonoBehaviour
+{
+    public enum Screens { Home, Mode, Solo, Watch }
+    public static Screens Current = Screens.Home;
+
+    private Canvas canvas;
+    private RectTransform root;
+    private string shown = "";
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        Current = Screens.Home;
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        var go = new GameObject("[Lobby]", typeof(LobbyUI));
+        SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    public static void Go(Screens screen)
+    {
+        Current = screen;
+        if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
+        if (screen == Screens.Watch) Arena.Enabled = true;
+    }
+
+    // Esc: 한 단계 앞 화면으로. 첫 화면이면 false.
+    public static bool Back()
+    {
+        if (Current == Screens.Home) return false;
+        Go(Current == Screens.Mode ? Screens.Home : Screens.Mode);
+        return true;
+    }
+
+    private void Update()
+    {
+        var game = GameManager.I;
+        if (game == null || Ltk.Font == null) return;
+        if (canvas == null) canvas = Ltk.Canvas(transform, "LtkLobby", 390);
+        // 연속 대전의 다음 판은 로비를 거치지 않는다.
+        bool visible = !game.isGameStarted && !(Arena.HasNext && Arena.Played > 0);
+        canvas.gameObject.SetActive(visible);
+        if (!visible) return;
+        string key = Current + "|" + (Current == Screens.Watch ? Summary() : "");
+        if (key != shown) { shown = key; Draw(); }
+    }
+
+    private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
+
+    private static string Summary() =>
+        $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
+
+    private void Draw()
+    {
+        if (root != null) Destroy(root.gameObject);
+        root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
+        root.anchorMin = Vector2.zero; root.anchorMax = Vector2.one;
+        root.pivot = new Vector2(0.5f, 0.5f);
+        root.anchoredPosition = root.sizeDelta = Vector2.zero;
+
+        if (Current == Screens.Solo)
+        {
+            Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
+            var tip = Ltk.Box(root, 30f, 100f, 420f, 92f, Ltk.Paper).transform;
+            Ltk.Text(tip, 16f, 8f, 390f, 36f, "플레이어 대 BOT", 28f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 48f, 390f, 32f, "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
+            return;
+        }
+
+        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.17f, 0.2f, 0.19f, 1f), false).rectTransform;
+        back.anchorMin = Vector2.zero; back.anchorMax = Vector2.one;
+        back.pivot = new Vector2(0.5f, 0.5f);
+        back.anchoredPosition = back.sizeDelta = Vector2.zero;
+
+        if (Current == Screens.Watch)
+        {
+            var side = Column(1330f, 300f, 420f, 470f);
+            Ltk.Text(side, 20f, 14f, 380f, 40f, "BOT 대 BOT", 30f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(side, 20f, 70f, 380f, 130f, Summary(), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Button(side, 30f, 230f, 360f, 100f, "관전 시작", Ltk.Gold, Ltk.Ink, StartWatch, 36f);
+            Ltk.Button(side, 30f, 350f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+            return;
+        }
+
+        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 700f : 660f);
+        Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (Current == Screens.Home)
+        {
+            Ltk.Button(panel, 60f, 130f, 480f, 130f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f);
+            Ltk.Button(panel, 60f, 290f, 480f, 80f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
+            Ltk.Button(panel, 60f, 385f, 480f, 80f, "기록실", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
+            Ltk.Button(panel, 60f, 480f, 480f, 80f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
+            Ltk.Button(panel, 60f, 575f, 480f, 80f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
+            Ltk.Text(panel, 20f, 662f, 560f, 30f, $"저장된 경기 {StatsDatabase.Load().matches.Count}판", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            return;
+        }
+        Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다", Ltk.Card, () => Go(Screens.Watch));
+        Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다", Ltk.Gold, () => Go(Screens.Solo));
+        Mode(panel, 400f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
+        Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    private static void Mode(Transform panel, float y, string name, string about, Color color, UnityEngine.Events.UnityAction click)
+    {
+        var button = Ltk.Button(panel, 40f, y, 520f, 120f, "", color, Ltk.Ink, click).transform;
+        Ltk.Text(button, 10f, 14f, 500f, 50f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(button, 10f, 72f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+    }
+
+    private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
+
+    private static void StartWatch()
+    {
+        string race = Arena.MyRace == 0 ? "Humanic" : Arena.MyRace == 1 ? "Demonic" : Arena.MyRace == 2 ? "Angelic" : "Random";
+        Arena.Enabled = true;
+        var cards = FindFirstObjectByType<RaceSelectionUI>();
+        if (cards != null) cards.OnClickRace(race);
+        else GameManager.I.SelectRaceAndStart(race);
+    }
+}

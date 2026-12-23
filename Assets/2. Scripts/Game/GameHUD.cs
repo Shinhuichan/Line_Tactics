@@ -105,7 +105,7 @@ public class GameHUD : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (GameSettings.MenuOpen) MenuUI.CloseMenu();
-            else if (!CloseWindows()) MenuUI.ToggleSettings();
+            else if (!CloseWindows() && !(GameManager.I != null && !GameManager.I.isGameStarted && LobbyUI.Back())) MenuUI.ToggleSettings();
         }
         if (GameSettings.MenuOpen) return;
 
@@ -427,7 +427,7 @@ public class GameHUD : MonoBehaviour
         GUI.skin.label.wordWrap = false;
         float width = Screen.width / scale;
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) { DrawDifficulty(width); return; }
+        if (!GameManager.I.isGameStarted) { if (LobbyUI.Current == LobbyUI.Screens.Solo) DrawDifficulty(width); return; }
 
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
@@ -659,6 +659,7 @@ public class GameHUD : MonoBehaviour
     private static void BackToLobby()
     {
         Arena.Running = false;
+        LobbyUI.Current = LobbyUI.Screens.Home;
         GameManager.I.RestartGame();
     }
 
