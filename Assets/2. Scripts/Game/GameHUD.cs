@@ -596,7 +596,7 @@ public class GameHUD : MonoBehaviour
             // 목책은 길을 가로지르는 긴 모양, 나머지는 건물 몸통 둘레
             bool over = w.unitType == UnitType.Palisade
                 ? Mathf.Abs(Vector3.Dot(rel, seg.along)) < 1.3f && Mathf.Abs(rel.x * -seg.along.y + rel.y * seg.along.x) < 4.2f
-                : (rel - up * 1.4f).magnitude < 2.4f;
+                : (rel - up * 0.7f).magnitude < 1.5f;
             if (!over || (!w.CompareTag("Player") && FogView.Active && !FogOfWar.Sees(0, seg.at))) continue;
             hovered = w;
             break;
