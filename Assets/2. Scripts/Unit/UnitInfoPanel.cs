@@ -149,9 +149,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     // ========================================================================
     private void ShowGenericInfo(string title, Sprite icon, string mainText, string bottomText)
     {
-        // 1. 패널 활성화 및 페이드 인
+        // 1. 패널 활성화 및 페이드 인. 이미 떠 있으면 내용만 바꾼다(매 프레임 갱신해도 깜박이지 않게).
+        bool shown = panelRoot != null && panelRoot.activeSelf;
         if (panelRoot != null) panelRoot.SetActive(true);
-        if (canvasGroup != null)
+        if (canvasGroup != null && !shown)
         {
             if (fadeCoroutine != null) StopCoroutine(fadeCoroutine);
             fadeCoroutine = StartCoroutine(FadeIn());
@@ -190,6 +191,8 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         if (unit == null || unit.LinkedData == null) return;
 
         UnitData staticData = unit.LinkedData;
+        if (UnitKinds.IsWork(unit.unitType)) { ShowWorkInfo(unit, staticData); return; }
+        FitText(false);
 
         // 비용 정보는 변하지 않으므로 원본 데이터에서 가져옴
         string ironStr = $"<color={colorIron}>철재: {staticData.ironCost}</color>";
@@ -221,6 +224,44 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 공용 함수 호출하여 패널 갱신
         ShowGenericInfo(staticData.unitName, staticData.icon, sb.ToString(), costInfo);
+    }
+
+    // 길목 건물: 공격 0, 사거리 0.5 같은 뜻 없는 수치는 빼고 하는 일을 적는다.
+    private void ShowWorkInfo(UnitController unit, UnitData data)
+    {
+        FitText(true);
+        var sb = new StringBuilder();
+        sb.Append(FormatStat("체력", Mathf.CeilToInt(unit.currentHP), $" / {Mathf.CeilToInt(unit.maxHP)}"));
+        sb.Append("   ");
+        sb.AppendLine(FormatStat("방어", unit.defense));
+        if (unit.UnderConstruction) sb.AppendLine("<color=#c25a00>짓는 중</color>");
+        if (unit.unitType == UnitType.Palisade)
+            sb.Append("적 지상 유닛이 지나가지 못함\n<color=#6b5d4f>공중 유닛은 넘어감</color>");
+        else if (unit.unitType == UnitType.Turret)
+        {
+            sb.Append(FormatStat("공격", unit.attackDamage));
+            sb.Append("   ");
+            sb.Append(FormatStat("사거리", unit.attackRange));
+            sb.Append("\n지상과 공중을 모두 쏨");
+        }
+        else
+            sb.Append($"범위 {RoadWorks.SHRINE_RADIUS} 안의 아군 보호막\n초당 {RoadWorks.SHRINE_RATE} 회복");
+
+        string bottom = unit.CompareTag("Player") ? $"<color={colorIron}>철재: {data.ironCost}</color>   R 누른 뒤 클릭: 철거" : "적의 건물";
+        ShowGenericInfo((unit.CompareTag("Player") ? "아군 " : "적 ") + data.unitName, data.icon, sb.ToString(), bottom);
+    }
+
+    // 건물 설명은 글이 길어서 칸에 맞게 줄인다. 유닛을 볼 때는 원래대로 돌린다.
+    private float plainSize;
+
+    private void FitText(bool fit)
+    {
+        if (statsText == null) return;
+        if (plainSize <= 0f) plainSize = statsText.fontSize;
+        statsText.enableAutoSizing = fit;
+        statsText.fontSizeMin = 10f;
+        statsText.fontSizeMax = plainSize;
+        if (!fit) statsText.fontSize = plainSize;
     }
 
     IEnumerator FadeIn()

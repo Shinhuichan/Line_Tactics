@@ -114,6 +114,7 @@ namespace LineTacticsArt
             switch (rect.name)
             {
                 case "Btn_Attack": OnButton(rect, "swords"); break;
+                case "LtkRoadWork": if (GameManager.I != null && GameManager.I.isGameStarted) OnButton(rect, "work"); break;
                 case "Btn_Advance": OnButton(rect, "advance"); break;
                 case "Btn_Retreat": OnButton(rect, "retreat"); break;
                 case "Btn_Siege": OnButton(rect, "lane"); break;
@@ -149,12 +150,20 @@ namespace LineTacticsArt
             rect.sizeDelta = new Vector2(size, size);
         }
 
+        static Sprite WorkPortrait()
+        {
+            var race = GameManager.I.playerRace;
+            return Resources.Load<Sprite>("LTArt/Icons/Building_" +
+                (race == UnitRace.Demonic ? "Turret" : race == UnitRace.Angelic ? "Shrine" : "Palisade"));
+        }
+
         // 왼쪽에 그림을 두고 글자는 남은 자리에서 크기를 맞춘다.
         void OnButton(RectTransform button, string symbol)
         {
             if (button.Find(ChildName) != null || button.rect.width < 60f) return;
             var sprite = symbol == "hut"
                 ? Resources.Load<Sprite>("LTArt/Icons/Building_Hut_Humanic")
+                : symbol == "work" ? WorkPortrait()
                 : Symbol(symbol);
             if (sprite == null) return;
 

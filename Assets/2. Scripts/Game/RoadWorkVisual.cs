@@ -1,13 +1,27 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using LineTacticsArt;
 
-// 길목 건물의 그림: 씬을 고치지 않고 코드로 그린다.
+// 길목 건물의 그림. 목책은 길을 가로지르는 방향으로 말뚝을 하나씩 세워서 길의 기울기를 따르고,
+// 포탑과 신전은 화면에 똑바로 세운다. 그림은 Resources/LTArt/Buildings/Work_* (ArtSource/works.py).
 public class RoadWorkVisual : MonoBehaviour
 {
-    private static readonly Dictionary<UnitType, Sprite> art = new Dictionary<UnitType, Sprite>();
+    private const int POSTS = 13;
+    private const float SPACING = 0.6f;
+
+    private class Look
+    {
+        public GameObject root;
+        public SpriteRenderer[] body;   // 목책은 말뚝마다 하나, 나머지는 하나
+        public SpriteRenderer aura, ring;
+        public Canvas bar;
+        public bool seen;
+    }
+
     private static Sprite ring;
-    private readonly Dictionary<UnitController, SpriteRenderer[]> looks = new Dictionary<UnitController, SpriteRenderer[]>();
+    private readonly Dictionary<UnitController, Look> looks = new Dictionary<UnitController, Look>();
+    private readonly List<UnitController> gone = new List<UnitController>();
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Hook()
@@ -47,93 +61,138 @@ public class RoadWorkVisual : MonoBehaviour
     private void LateUpdate()
     {
         DimButton();
+        foreach (var look in looks.Values) look.seen = false;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || !UnitKinds.IsWork(unit.unitType)) continue;
-            if (!looks.TryGetValue(unit, out var look) || look[0] == null)
+            if (unit == null || unit.isDead || !UnitKinds.IsWork(unit.unitType) || unit.roadWork == null) continue;
+            if (!looks.TryGetValue(unit, out var look)) looks[unit] = look = Create(unit);
+            look.seen = true;
+            Draw(unit, look);
+        }
+
+        gone.Clear();
+        foreach (var pair in looks)
+            if (!pair.Value.seen) gone.Add(pair.Key);
+        foreach (var unit in gone)
+        {
+            if (looks[unit].root != null) Destroy(looks[unit].root);
+            looks.Remove(unit);
+        }
+    }
+
+    private Look Create(UnitController unit)
+    {
+        var look = new Look { root = new GameObject("LtkWork") };
+        look.root.transform.SetParent(transform, false);
+        look.body = new SpriteRenderer[unit.unitType == UnitType.Palisade ? POSTS : 1];
+        for (int i = 0; i < look.body.Length; i++) look.body[i] = Make(look.root.transform, null, 1);
+        look.aura = Make(look.root.transform, Ring(), 1);
+        look.ring = Make(look.root.transform, null, 1);
+        look.bar = unit.GetComponentInChildren<Canvas>(true);
+        // 정보창에 건물 그림이 나오게 한다.
+        if (unit.LinkedData != null)
+            unit.LinkedData.icon = Resources.Load<Sprite>("LTArt/Icons/Building_" + unit.unitType);
+        return look;
+    }
+
+    private static Sprite Picture(string name, int frames, float ortho, float centerZ, int frame)
+    {
+        var sheet = Library.Sheet($"LTArt/Buildings/Work_{name}_idle", 1, frames, ortho, centerZ);
+        return sheet == null ? null : sheet[frame % frames];
+    }
+
+    private void Draw(UnitController unit, Look look)
+    {
+        // 예전 임시 그림과 유닛 틀의 그림은 감춘다.
+        foreach (var r in unit.GetComponentsInChildren<SpriteRenderer>()) r.enabled = false;
+
+        bool player = unit.CompareTag("Player");
+        bool seen = !FogView.Active || player || FogOfWar.Sees(0, unit.transform.position);
+        var camera = Camera.main;
+        Quaternion upright = camera != null ? camera.transform.rotation : Quaternion.identity;
+        Vector3 up = upright * Vector3.up;
+        Vector3 at = unit.roadWork.at;
+        float health = unit.maxHP > 0f ? unit.currentHP / unit.maxHP : 1f;
+        // 짓는 동안 체력은 30%에서 100%까지 오른다.
+        float built = unit.UnderConstruction ? Mathf.Clamp01((health - 0.3f) / 0.7f) : 1f;
+        Color team = player ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+
+        if (unit.unitType == UnitType.Palisade)
+        {
+            // 길에 수직인 방향으로 말뚝을 늘어놓는다. 비스듬한 길이면 목책도 함께 기운다.
+            Vector3 across = new Vector3(-unit.roadWork.along.y, unit.roadWork.along.x, 0f);
+            int shown = Mathf.Max(1, Mathf.CeilToInt(built * POSTS));
+            for (int i = 0; i < POSTS; i++)
             {
-                look = looks[unit] = new[] { Make(unit.transform, Art(unit.unitType), 5), Make(unit.transform, Ring(), 1) };
+                var post = look.body[i];
+                Vector3 p = at + across * ((i - (POSTS - 1) * 0.5f) * SPACING) - up * 0.3f;
+                bool broken = !unit.UnderConstruction &&
+                              (health < 0.25f && i % 2 == 1 || health < 0.55f && i % 4 == 2);
+                string kind = broken ? "PostBroken" : i == 0 || i == POSTS - 1 ? (player ? "PostBlue" : "PostRed") : "Post";
+                post.sprite = Picture(kind, 1, 3.2f, 1.05f, 0);
+                post.enabled = seen && i < shown;
+                post.color = new Color(1f, 1f, 1f, unit.UnderConstruction ? 0.75f : 1f);
+                p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
+                post.transform.SetPositionAndRotation(p, upright);
             }
-            var body = look[0];
-            var aura = look[1];
-            foreach (var r in unit.GetComponentsInChildren<SpriteRenderer>())
-                if (r != body && r != aura) r.enabled = false;
-
-            bool seen = !FogView.Active || unit.CompareTag("Player") || FogOfWar.Sees(0, unit.transform.position);
-            bool player = unit.CompareTag("Player");
+            look.ring.enabled = false;
+        }
+        else
+        {
+            var body = look.body[0];
+            bool turret = unit.unitType == UnitType.Turret;
+            body.sprite = Picture(turret ? "Turret" : "Shrine", 8, 6.2f, 2f, Mathf.FloorToInt(Time.time * 8f));
             body.enabled = seen;
-            // 화면이 돌아가 있으므로 카메라를 따라 세운다.
-            if (Camera.main != null) body.transform.rotation = Camera.main.transform.rotation;
-            Color team = player ? new Color(0.55f, 0.75f, 1f) : new Color(1f, 0.6f, 0.55f);
-            team.a = unit.UnderConstruction ? 0.5f : 1f; // 짓는 중에는 반투명
-            body.color = team;
+            body.color = new Color(1f, 1f, 1f, 0.45f + 0.55f * built);
+            Vector3 p = at - up * 0.6f;
+            p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
+            body.transform.SetPositionAndRotation(p, upright);
 
-            // 포탑의 사거리와 신전의 회복 범위를 옅은 원으로 보여 준다.
-            float radius = unit.unitType == UnitType.Turret ? unit.attackRange : unit.unitType == UnitType.Shrine ? RoadWorks.SHRINE_RADIUS : 0f;
-            aura.enabled = seen && radius > 0f && !unit.UnderConstruction;
-            float scale = Mathf.Max(0.01f, unit.transform.lossyScale.x);
-            aura.transform.localScale = Vector3.one * (radius * 2f / scale);
-            aura.color = player ? new Color(0.3f, 0.6f, 1f, 0.35f) : new Color(1f, 0.35f, 0.3f, 0.35f);
+            look.ring.sprite = Ring();
+            look.ring.enabled = seen;
+            look.ring.color = team;
+            look.ring.transform.SetPositionAndRotation(new Vector3(p.x, p.y, unit.transform.position.z + 0.5f), upright);
+            look.ring.transform.localScale = new Vector3(turret ? 3.8f : 4.6f, turret ? 2.3f : 2.8f, 1f);
+        }
+
+        // 포탑의 사거리와 신전의 회복 범위를 옅은 원으로 보여 준다.
+        float radius = unit.unitType == UnitType.Turret ? unit.attackRange : unit.unitType == UnitType.Shrine ? RoadWorks.SHRINE_RADIUS : 0f;
+        look.aura.enabled = seen && radius > 0f && !unit.UnderConstruction;
+        look.aura.transform.position = new Vector3(at.x, at.y, unit.transform.position.z + 0.6f);
+        look.aura.transform.localScale = Vector3.one * (radius * 2f);
+        look.aura.color = new Color(team.r, team.g, team.b, 0.35f);
+
+        // 체력 막대는 그림 위로 올린다.
+        if (look.bar != null)
+        {
+            Vector3 top = at + up * (unit.unitType == UnitType.Palisade ? 4.6f : 4.8f);
+            top.z = look.bar.transform.position.z;
+            look.bar.transform.SetPositionAndRotation(top, upright);
+            look.bar.sortingOrder = 2;
         }
     }
 
     private static SpriteRenderer Make(Transform parent, Sprite sprite, int order)
     {
-        var renderer = new GameObject("LtkWork").AddComponent<SpriteRenderer>();
+        var renderer = new GameObject("Part").AddComponent<SpriteRenderer>();
         renderer.transform.SetParent(parent, false);
         renderer.sprite = sprite;
         renderer.sortingOrder = order;
         return renderer;
     }
 
-    private static Sprite Draw(int w, int h, float perUnit, System.Func<int, int, Color> paint)
+    // 지름 1의 얇은 원
+    private static Sprite Ring()
     {
-        var texture = new Texture2D(w, h, TextureFormat.RGBA32, false);
-        for (int y = 0; y < h; y++)
-            for (int x = 0; x < w; x++) texture.SetPixel(x, y, paint(x, y));
+        if (ring != null) return ring;
+        var texture = new Texture2D(128, 128, TextureFormat.RGBA32, false);
+        for (int y = 0; y < 128; y++)
+            for (int x = 0; x < 128; x++)
+            {
+                float d = new Vector2(x - 63.5f, y - 63.5f).magnitude;
+                texture.SetPixel(x, y, d > 61f && d < 63.5f ? Color.white : Color.clear);
+            }
         texture.Apply();
-        return Sprite.Create(texture, new Rect(0, 0, w, h), new Vector2(0.5f, 0.5f), perUnit);
+        return ring = Sprite.Create(texture, new Rect(0, 0, 128, 128), new Vector2(0.5f, 0.5f), 128f);
     }
-
-    private static readonly Color Ink = new Color(0.14f, 0.13f, 0.17f, 1f);
-
-    private static Sprite Art(UnitType type)
-    {
-        if (art.TryGetValue(type, out var sprite)) return sprite;
-        if (type == UnitType.Palisade) // 길을 가로막는 통나무 울타리(화면에서 세로)
-            sprite = Draw(24, 96, 17f, (x, y) =>
-            {
-                int k = y % 16;
-                if (k >= 13) return Color.clear;
-                if (k == 0 || k == 12 || x < 2 || x > 21) return Ink;
-                return x > 14 ? new Color(0.62f, 0.42f, 0.22f) : new Color(0.82f, 0.6f, 0.34f);
-            });
-        else if (type == UnitType.Turret) // 성벽 탑
-            sprite = Draw(48, 64, 20f, (x, y) =>
-            {
-                bool top = y >= 44 && y < 62 && x >= 6 && x < 42 && (y < 54 || (x - 6) % 12 < 8);
-                bool body = y >= 2 && y < 44 && x >= 12 && x < 36;
-                if (!top && !body) return Color.clear;
-                if (y < 4 || y == 44 || x == 12 || x == 35 || (top && (x == 6 || x == 41 || y >= 60))) return Ink;
-                return y > 26 && y < 38 && x > 20 && x < 28 ? Ink : new Color(0.86f, 0.84f, 0.9f);
-            });
-        else // 빛의 신전
-            sprite = Draw(64, 64, 22f, (x, y) =>
-            {
-                bool floor = y >= 4 && y < 14 && x >= 4 && x < 60;
-                bool pillar = y >= 14 && y < 40 && x >= 8 && x < 56 && (x - 8) % 18 < 10;
-                bool roof = y >= 40 && y < 62 && Mathf.Abs(x - 32) <= (62 - y) * 30 / 22;
-                if (!floor && !pillar && !roof) return Color.clear;
-                if (y == 4 || y == 13 || y == 40 || (pillar && ((x - 8) % 18 == 0 || (x - 8) % 18 == 9))) return Ink;
-                return roof ? new Color(1f, 0.85f, 0.35f) : new Color(0.97f, 0.95f, 0.88f);
-            });
-        return art[type] = sprite;
-    }
-
-    private static Sprite Ring() =>
-        ring != null ? ring : ring = Draw(128, 128, 128f, (x, y) =>
-        {
-            float d = new Vector2(x - 63.5f, y - 63.5f).magnitude;
-            return d > 61f && d < 63.5f ? Color.white : Color.clear;
-        });
 }
