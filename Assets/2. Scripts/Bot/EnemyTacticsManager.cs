@@ -65,6 +65,18 @@ public class EnemyTacticsManager : MonoBehaviour
     void UpdateFrontline()
     {
         // 1. 건설 중인 아군 기지가 있는지 먼저 확인 (최우선 순위)
+        if (currentState == TacticalState.Defend)
+        {
+            BaseController threatened = BotHelpers.FindThreatenedBase(brain.myTeamTag);
+            if (threatened != null)
+            {
+                currentFrontBase = threatened;
+                enemyFrontLinePos = threatened.transform.position;
+                RallyTroopsToFrontline();
+                return;
+            }
+        }
+
         BaseController constructionBase = null;
         foreach (var baseCtrl in BaseController.activeBases)
         {

@@ -149,6 +149,12 @@ public class EnemyProductionManager : MonoBehaviour
 
             if (nextStep.stepType == BuildStepType.Unit)
             {
+                if (BotHelpers.IsNeverAffordable(nextStep.unitType, teamTag))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
+
                 if (nextStep.unitType == UnitType.BaseArcher || nextStep.unitType == UnitType.BaseCorpse)
                 {
                     if (CanAffordUnit((int)nextStep.unitType))

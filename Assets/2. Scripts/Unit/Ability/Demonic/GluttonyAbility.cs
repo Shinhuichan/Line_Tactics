@@ -103,7 +103,7 @@ public class GluttonyAbility : UnitAbility
         float increaseAmount = owner.maxHP * growthFactor;
 
         // 2. 최대 체력 증가 & 현재 체력 회복
-        owner.maxHP += increaseAmount;
+        owner.AddAbilityMaxHP(increaseAmount);
         owner.currentHP += increaseAmount;
 
         // 3. UI 갱신

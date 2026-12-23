@@ -134,6 +134,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     void ShowMessage(string msg)
     {
+        if (UIManager.I != null) UIManager.I.ShowToast(msg);
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(Vector3.zero, msg, Color.white, 40);
         Debug.Log(msg);

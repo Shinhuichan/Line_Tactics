@@ -49,6 +49,10 @@ public class UnitController : MonoBehaviour
 {
     // 📋 [신규] 맵에 존재하는 모든 유닛을 관리하는 정적 리스트 (최적화용)
     public static List<UnitController> activeUnits = new List<UnitController>();
+    public static event System.Action<UnitController> OnSpawned;
+    public static event System.Action<UnitController> OnDied;
+    private float abilityHpBonus = 0f;       // 폭식 성장처럼 능력이 더한 체력
+    private float abilityHpMultiplier = 1f;  // 열기구 연구처럼 능력이 곱한 체력
 
     [Header("현재 상태 (Read Only)")]
     [SerializeField] public UnitType unitType;
@@ -280,6 +284,7 @@ public class UnitController : MonoBehaviour
     // ♻️ 풀에서 다시 꺼낸 유닛에 이전 생의 상태가 남지 않도록 초기화한다.
     void ResetPooledState()
     {
+        abilityHpBonus = 0f; abilityHpMultiplier = 1f;
         // 상태 이상
         isBurning = false; burnTimer = 0f; burnTickTimer = 0f; currentBurnDps = 0f;
         isPoisoned = false; poisonTickTimer = 0f;
@@ -329,6 +334,7 @@ public class UnitController : MonoBehaviour
     void OnEnable()
     {
         activeUnits.Add(this);
+        if (UpgradeManager.I != null) UpgradeManager.I.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
         // (기존 OnEnable 내용이 있다면 여기에 유지, 현재 보내주신 파일엔 없어서 추가함)
         if (hpSlider != null) hpSlider.gameObject.SetActive(true);
@@ -430,6 +436,7 @@ public class UnitController : MonoBehaviour
         // 초기화 시점에는 체력을 가득 채움 (RecalculateStats 이후에 설정)
         this.currentHP = this.maxHP;
         if (hpSlider != null) hpSlider.value = currentHP;
+        OnSpawned?.Invoke(this);
     }
 
     // ⚔️ [신규] 공격 이동 명령 (EnemyTacticsManager에서 호출)
@@ -520,7 +527,7 @@ public class UnitController : MonoBehaviour
         }
 
         // 3. 최종 스탯 계산
-        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier;
+        maxHP = ((baseMaxHP + hpBonus) * giantGrowthMultiplier + abilityHpBonus) * abilityHpMultiplier;
         defense = baseDefense + defBonus + bonusDefenseBuff; 
         
         float rangeBase = (_linkedData != null) ? _linkedData.attackRange : attackRange;
@@ -537,7 +544,7 @@ public class UnitController : MonoBehaviour
 
         float slaughterSpeedMult = (HasTrumpeterBuff && isSlaughterBuffActive) ? 1.1f : 1.0f;
         float totalCooldownMult = multiplierCooldown * skirmisherAtkSpdMult * (1.0f + tempAttackSpeedBuffVal);
-        attackCooldown = baseAttackCooldown / totalCooldownMult;
+        attackCooldown = baseAttackCooldown / (totalCooldownMult * slaughterSpeedMult);
 
         // UI 갱신
         if (hpSlider != null) hpSlider.maxValue = maxHP;
@@ -2263,6 +2270,7 @@ public class UnitController : MonoBehaviour
     // 🌟 [수정] 최종 사망 처리
     public void FinishDeath()
     {
+        if (gameObject.activeInHierarchy) OnDied?.Invoke(this);
         // 자폭이나 석화는 Die()를 거치지 않는다. 사망 표시가 없으면 같은 유닛이 풀에 두 번 반납될 수 있다.
         isDead = true;
 
@@ -2344,10 +2352,17 @@ public class UnitController : MonoBehaviour
     }
 
     // 🌟 [신규] 외부(Ability)에서 스탯을 강제로 수정할 때 사용
+    public void AddAbilityMaxHP(float amount)
+    {
+        abilityHpBonus += amount / abilityHpMultiplier;
+        maxHP += amount;
+    }
+
     public void ApplyStatMultiplier(float hpMultiplier)
     {
         float ratio = currentHP / maxHP; // 현재 체력 비율 유지
         
+        abilityHpMultiplier *= hpMultiplier;
         maxHP *= hpMultiplier;
         currentHP = maxHP * ratio; // 비율에 맞춰 현재 체력도 증가
         

@@ -335,7 +335,7 @@ public class EnemyBot : MonoBehaviour
                     return; 
                 }
 
-                List<BuildStep> candidates = new List<BuildStep>(runtimeMidGameBuildList);
+                List<BuildStep> candidates = BotHelpers.ApplyCounterWeights(runtimeMidGameBuildList, myTeamTag);
                 float expansionWeight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost);
                 candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
 

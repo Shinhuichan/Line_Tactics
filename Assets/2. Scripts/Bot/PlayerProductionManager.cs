@@ -86,8 +86,44 @@ public class PlayerProductionManager : MonoBehaviour
 
     public void OnUpdate()
     {
-        ProcessProductionQueue();
-        ProcessEconomyBalancing();
+        if (MatchSettings.production == ProductionMode.Strategy) ProcessProductionQueue();
+        else if (MatchSettings.production == ProductionMode.CustomMix) ProcessCustomMix();
+        if (MatchSettings.autoWorkers) ProcessEconomyBalancing();
+    }
+
+    private UnitType customWanted = UnitType.None; // 일꾼을 기름/철 중 어디에 보낼지 판단하는 데 쓴다.
+
+    // 플레이어가 정한 비율대로 생산한다. 가장 모자란 병종이 살 수 있을 때까지 기다린다.
+    private void ProcessCustomMix()
+    {
+        spawnTimer += Time.deltaTime;
+        if (spawnTimer < SPAWN_INTERVAL || SpawnManager.I == null) return;
+
+        if (MatchSettings.autoWorkers && NeedMoreWorkers())
+        {
+            if (TryPurchaseUnit(myWorkerId)) { spawnTimer = 0f; return; }
+        }
+
+        UnitType best = UnitType.None;
+        float bestRatio = float.MaxValue;
+        for (int i = 0; i < MatchSettings.mixWeights.Length; i++)
+        {
+            int weight = MatchSettings.mixWeights[i];
+            if (weight <= 0) continue;
+            UnitType type = (UnitType)i;
+            UnitData data = SpawnManager.I.GetUnitDataByType(type);
+            if (data == null || data.race != GameManager.I.playerRace) continue;
+            if (BotHelpers.IsNeverAffordable(type, brain.myTeamTag)) continue;
+
+            int count = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.unitType == type && u.CompareTag(brain.myTeamTag)) count++;
+            float ratio = (count + 1f) / weight;
+            if (ratio < bestRatio) { bestRatio = ratio; best = type; }
+        }
+
+        customWanted = best;
+        if (best != UnitType.None && TryPurchaseUnit((int)best)) spawnTimer = 0f;
     }
 
     void IdentifyMyWorkerType()
@@ -125,6 +161,12 @@ public class PlayerProductionManager : MonoBehaviour
 
             if (nextStep.stepType == BuildStepType.Unit)
             {
+                if (BotHelpers.IsNeverAffordable(nextStep.unitType, teamTag))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
+
                 if (CanAffordUnit((int)nextStep.unitType))
                 {
                     if (TryPurchaseUnit((int)nextStep.unitType)) isSuccess = true;
@@ -261,12 +303,13 @@ public class PlayerProductionManager : MonoBehaviour
 
     public ResourceType? GetMissingResourceForNextItem()
     {
-        if (buildQueue.Count == 0) return null;
-
-        BuildStep next = buildQueue.Peek();
+        BuildStep next;
+        if (MatchSettings.production == ProductionMode.CustomMix && customWanted != UnitType.None)
+            next = new BuildStep { stepType = BuildStepType.Unit, unitType = customWanted };
+        else if (buildQueue.Count > 0) next = buildQueue.Peek();
+        else return null;
         int ironCost = 0;
         int oilCost = 0;
-
         CalculateStepCost(next, out ironCost, out oilCost);
 
         if (ResourceManager.I != null)

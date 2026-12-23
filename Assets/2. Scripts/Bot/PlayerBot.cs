@@ -87,7 +87,11 @@ public class PlayerBot : MonoBehaviour
         }
         else
         {
-            if (targetPool != null && targetPool.Count > 0)
+            if (targetPool != null && MatchSettings.strategyIndex >= 0 && MatchSettings.strategyIndex < targetPool.Count)
+            {
+                activeStrategy = targetPool[MatchSettings.strategyIndex];
+            }
+            else if (targetPool != null && targetPool.Count > 0)
             {
                 int rnd = Random.Range(0, targetPool.Count);
                 activeStrategy = targetPool[rnd];
@@ -99,6 +103,17 @@ public class PlayerBot : MonoBehaviour
             }
         }
         InitializeRuntimeBuildList();
+    }
+
+    public List<BotStrategyData> CurrentPool =>
+        GameManager.I != null && GameManager.I.playerRace == UnitRace.Demonic ? demonicStrategyPool : humanicStrategyPool;
+
+    // HUD에서 전략을 고른다. -1이면 지금 전략을 유지하되 자동 전환을 다시 허용한다.
+    public void ChooseStrategy(int index)
+    {
+        MatchSettings.strategyIndex = index;
+        if (isInitialized && index >= 0 && index < CurrentPool.Count)
+            SwitchStrategy(CurrentPool[index], "Player Choice");
     }
 
     void InitializeRuntimeBuildList()
@@ -121,15 +136,19 @@ public class PlayerBot : MonoBehaviour
         gameTime += Time.deltaTime;
 
         scout.OnUpdate();
-        tactics.OnUpdate();
+        if (MatchSettings.autoTactics) tactics.OnUpdate();
+        else tactics.OnManualUpdate();
         production.OnUpdate();
 
-        CheckAttackWaves();
-        FillProductionQueue();
-        MonitorStrategyStatus();
+        if (MatchSettings.autoTactics) CheckAttackWaves();
+        if (MatchSettings.production == ProductionMode.Strategy)
+        {
+            FillProductionQueue();
+            if (MatchSettings.strategyIndex < 0) MonitorStrategyStatus();
+        }
 
         // 👷 [신규] 일꾼 자동 관리 (Bot 명령)
-        ManageIdleWorkers();
+        if (MatchSettings.autoWorkers) ManageIdleWorkers();
     }
 
     // 👷 [신규] 일꾼 스마트 관리 로직 (EnemyBot과 동일)
@@ -321,7 +340,7 @@ public class PlayerBot : MonoBehaviour
                     return; 
                 }
 
-                List<BuildStep> candidates = new List<BuildStep>(runtimeMidGameBuildList);
+                List<BuildStep> candidates = BotHelpers.ApplyCounterWeights(runtimeMidGameBuildList, myTeamTag);
                 float expansionWeight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost);
                 candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
 

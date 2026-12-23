@@ -33,6 +33,11 @@ public class VerticalScrollCamera : MonoBehaviour
     private Vector3 _targetPosition;
     private Vector3 _currentVelocity; // SmoothDamp용 참조 변수
 
+    public void JumpTo(float y)
+    {
+        _targetPosition.y = Mathf.Clamp(y, minY, maxY);
+    }
+
     void Start()
     {
         // 시작 시 현재 카메라 위치를 목표 지점으로 설정 (튀는 현상 방지)

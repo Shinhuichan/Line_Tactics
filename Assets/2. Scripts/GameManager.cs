@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro; // 🌟 TMP 사용을 위해 추가
@@ -17,6 +17,7 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     // 🌟 [신규] 상태 확인용 (외부에서 읽기 가능)
     public bool IsGameOver => isGameOver;
+    public bool PlayerWon { get; private set; }
     private bool isGameOver = false;
 
     [Header("UI 연결")]
@@ -117,16 +118,8 @@ public class GameManager : SingletonBehaviour<GameManager>
     {
         if (isGameOver) return;
         isGameOver = true;
-        // 게임 종료 시 시간은 멈추지 않음 (배경 등 연출을 위해). 
-        // 하지만 Update문 조건에 의해 타이머 UI 갱신은 여기서 멈춤.
-
-        string header = isPlayerWin ? "<color=#50bcdf>VICTORY!</color>" : "<color=#ff5050>DEFEAT...</color>";
-        string content = isPlayerWin 
-            ? "적 기지를 파괴했습니다.\n<b>'R' 키를 눌러 재시작</b>" 
-            : "아군 기지가 파괴되었습니다.\n<b>'R' 키를 눌러 재시작</b>";
-
-        if (TooltipManager.I != null) 
-            TooltipManager.I.Show(content, header, true);
+        PlayerWon = isPlayerWin;
+        Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
         Debug.Log(isPlayerWin ? "승리!" : "패배...");
     }

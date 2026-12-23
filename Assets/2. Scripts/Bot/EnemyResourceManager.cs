@@ -51,8 +51,16 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
         currentOil -= oil;
     }
 
+    private float ironFraction, oilFraction;
+
     public void AddResource(int iron, int oil)
     {
+        // 난이도는 적의 수입에만 곱한다. 소수점은 버리지 않고 모은다.
+        ironFraction += iron * MatchSettings.EnemyIncomeMultiplier;
+        oilFraction += oil * MatchSettings.EnemyIncomeMultiplier;
+        iron = (int)ironFraction; ironFraction -= iron;
+        oil = (int)oilFraction; oilFraction -= oil;
+
         currentIron += iron;
         currentOil += oil;
 

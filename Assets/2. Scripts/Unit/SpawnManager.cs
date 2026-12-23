@@ -425,8 +425,16 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         UnitData data = GetUnitDataByType((UnitType)unitIdentity);
         if (data == null) return false; // GetUnitDataByType에서 이미 종족별 리스트를 다 뒤짐
-
         if (EnemyResourceManager.I == null) return false;
+
+        // 성채 방어 유닛은 플레이어와 똑같이 살 때마다 비싸진다.
+        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        {
+            CheckAndRefreshCosts();
+            if (!EnemyResourceManager.I.CheckCost(enemyDefIronCost, enemyDefOilCost)) return false;
+            TrySpawnBaseDefense("Enemy");
+            return true;
+        }
 
         if (EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost))
         {

@@ -50,6 +50,10 @@ public class PlayerTacticsManager : MonoBehaviour
 
         BaseController bestBase = null;
         float minDst = Mathf.Infinity;
+        // 공격 중이 아닐 때 기지가 습격받으면 그곳으로 병력을 돌린다.
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Defend)
+            bestBase = BotHelpers.FindThreatenedBase(brain.myTeamTag);
+        if (bestBase != null) minDst = -1f;
 
         foreach (var baseCtrl in BaseController.activeBases)
         {
@@ -108,8 +112,50 @@ public class PlayerTacticsManager : MonoBehaviour
         }
     }
 
+    private float manualOrderTimer = 0f;
+
+    // 직접 지휘 중에는 총공격 상태일 때만 새로 나온 병력에게도 공격 명령을 이어 준다.
+    public void OnManualUpdate()
+    {
+        manualOrderTimer += Time.deltaTime;
+        if (manualOrderTimer < 1f) return;
+        manualOrderTimer = 0f;
+        currentFrontBase = null; // 자동으로 되돌리면 집결지를 다시 맞춘다.
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Attack)
+            SendArmy();
+    }
+
+    public void OrderAllOutAttack()
+    {
+        if (TacticalCommandManager.I == null) return;
+        initialWavePower = CalculateMyCombatPower(); // 도중에 자동으로 바꿔도 후퇴 판단이 되도록 기록한다.
+        currentRetreatThreshold = 0.3f;
+        TacticalCommandManager.I.SetState(TacticalState.Attack);
+        SendArmy();
+    }
+
+    void SendArmy()
+    {
+        // 우리 본진에서 가장 가까운 적 기지부터 친다.
+        BaseController target = null;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.CompareTag(brain.myTeamTag)) continue;
+            if (target == null || b.transform.position.y < target.transform.position.y) target = b;
+        }
+        if (target == null) return;
+        foreach (var unit in UnitController.activeUnits)
+        {
+            if (unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
+            if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave ||
+                unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse) continue;
+            unit.SetStateToAttackMove(target.transform.position);
+        }
+    }
+
     public void ForceUpdateFrontline()
     {
+        if (!MatchSettings.autoTactics) return;
         UpdateFrontline();
         Debug.Log("⚔️ [PlayerTactics] Frontline Synced via Construction Event.");
     }
