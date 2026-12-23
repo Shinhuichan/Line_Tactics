@@ -150,8 +150,7 @@ public class EnemyTacticsManager : MonoBehaviour
             
             if (distToFront > 8.0f) 
             {
-                Vector3 rallyPoint = enemyFrontLinePos + (Vector3)Random.insideUnitCircle * 4.0f;
-                unit.SetStateToAttackMove(rallyPoint);
+                unit.SetStateToAttackMove(unit.DefendPosition(currentFrontBase.transform));
             }
         }
     }

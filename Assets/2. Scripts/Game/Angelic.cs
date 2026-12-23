@@ -19,7 +19,11 @@ public static class Angelic
         d.defense = defense; d.moveSpeed = speed; d.ironCost = iron; d.oilCost = oil;
         d.isRangedUnit = ranged; d.isFlyingUnit = flying;
         d.detectRange = Mathf.Max(6f, range + 1f);
-        d.defendDistance = 2f;
+        // 수비 위치: 휴머닉·데모닉처럼 튼튼한 근접이 앞, 원거리와 지원이 뒤
+        d.defendDistance = type == UnitType.Bulwark ? 3f : type == UnitType.Warden ? 2.75f : type == UnitType.Seraph ? 2.5f :
+            type == UnitType.Phantom ? 2.25f : type == UnitType.SkyBlade ? 2f : type == UnitType.Guardian ? 1.75f :
+            type == UnitType.Radiant || type == UnitType.Choir ? 1.5f : type == UnitType.Ark ? 1.25f :
+            type == UnitType.Sentinel ? 0f : 1f;
         d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_" + type);
         return d;
     }

@@ -196,6 +196,7 @@ public class WorkerAbility : UnitAbility
         switch (currentState)
         {
             case WorkerState.Idle:
+                ResumeWork();
                 break;
             case WorkerState.MovingToResource:
                 ProcessMoveToResource();
@@ -215,6 +216,22 @@ public class WorkerAbility : UnitAbility
             case WorkerState.Attack:
                 break;
         }
+    }
+
+    private float resumeTimer;
+
+    // 소속 거점이 채굴 중인데 손을 놓고 있으면 다시 일하러 간다.
+    private void ResumeWork()
+    {
+        resumeTimer += Time.deltaTime;
+        if (resumeTimer < 1f) return;
+        resumeTimer = 0f;
+        if (assignedBase == null || !assignedBase.isConstructed || assignedBase.currentTask == BaseTask.Idle) return;
+
+        ResourceType wanted = assignedBase.currentTask == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
+        ResourceType other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+        if (assignedBase.GetAvailableResource(wanted) != null) SetStateToMine(wanted);
+        else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
     }
 
     public void SetStateToRepair(BaseController baseTarget)
@@ -415,6 +432,13 @@ public class WorkerAbility : UnitAbility
         if (currentLoad >= currentMaxCapacity)
         {
             currentState = WorkerState.ReturningToBase;
+            return;
+        }
+
+        // 버티기에서 나왔거나 밀려난 일꾼은 자원까지 다시 걸어간다.
+        if (GetDistanceToTargetEdge(targetNodeTransform) > interactionRange + 1f)
+        {
+            currentState = WorkerState.MovingToResource;
             return;
         }
 
@@ -637,7 +661,7 @@ public class WorkerAbility : UnitAbility
     {
         if (targetConstructionSite == null)
         {
-            currentState = WorkerState.Idle;
+            SetStateToIdle();
             return;
         }
 
@@ -647,6 +671,8 @@ public class WorkerAbility : UnitAbility
             BaseController newBase = targetConstructionSite;
             TransferBase(newBase);
             targetConstructionSite = null;
+            // 건설 상태에서는 채굴 명령이 무시되므로 먼저 건설을 끝낸다.
+            currentState = WorkerState.Idle;
 
             // 2. 강제 채굴 시작 (기지 명령 따름)
             // 우선순위: 기지 명령(Oil/Iron) -> Iron(기본)

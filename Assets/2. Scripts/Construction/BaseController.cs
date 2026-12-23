@@ -244,6 +244,7 @@ public class BaseController : MonoBehaviour
     void Update()
     {
         TickShield();
+        if (!isConstructed) CallBuilder();
         if (isConstructed)
         {
             HandleRaceTraits();
@@ -253,6 +254,30 @@ public class BaseController : MonoBehaviour
         {
             ReleaseUnheld();
         }
+    }
+
+    private float builderTimer;
+
+    // 짓던 일꾼이 죽거나 다른 일을 맡으면 다른 일꾼을 부른다. 그러지 않으면 공사가 영영 멈춘다.
+    private void CallBuilder()
+    {
+        builderTimer += Time.deltaTime;
+        if (builderTimer < 3f) return;
+        builderTimer = 0f;
+        WorkerAbility nearest = null;
+        float best = float.MaxValue;
+        foreach (var worker in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
+        {
+            if (!worker.CompareTag(tag)) continue;
+            if (worker.currentState == WorkerState.Building)
+            {
+                if (worker.targetConstructionSite == this) return;
+                continue;
+            }
+            float d = Vector3.Distance(worker.transform.position, transform.position);
+            if (d < best) { best = d; nearest = worker; }
+        }
+        if (nearest != null) nearest.SetStateToBuild(this);
     }
 
     bool IsTeamInSiege()

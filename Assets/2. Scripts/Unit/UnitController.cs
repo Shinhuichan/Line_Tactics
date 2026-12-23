@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
@@ -1654,27 +1654,25 @@ public partial class UnitController : MonoBehaviour
         return false; 
     }
 
+    // 거점(본진·초소)마다 같은 규칙: 건물 앞 테두리에서 유닛 데이터의 수비 거리만큼 앞에 선다.
+    // 방패병·검사는 앞줄, 궁수·투석기는 뒷줄이 된다.
+    public Vector3 DefendPosition(Transform target)
+    {
+        Vector3 edgePos = target.position;
+        Collider2D targetCol = target.GetComponent<Collider2D>();
+        bool player = gameObject.CompareTag("Player");
+        if (targetCol != null)
+            edgePos = new Vector3(targetCol.bounds.center.x, player ? targetCol.bounds.max.y : targetCol.bounds.min.y, 0);
+
+        Vector3 destPos = edgePos + (player ? Vector3.up : Vector3.down) * defendDistance;
+        destPos.x += randomOffsetX; // 좌우 랜덤 배치
+        return destPos;
+    }
+
     // 🚩 [핵심 수정] 테두리 기준 배치 로직
     void MoveToRallyPoint(Transform target)
     {
-        // 1. 목표 지점의 테두리(Edge) 찾기
-        Vector3 edgePos = target.position;
-        Collider2D targetCol = target.GetComponent<Collider2D>();
-
-        // Player는 위(+Y)로, Enemy는 아래(-Y)로
-        Vector3 forwardDir = (gameObject.CompareTag("Player")) ? Vector3.up : Vector3.down;
-
-        if (targetCol != null)
-        {
-            // Player면 건물의 위쪽 끝(Max Y), Enemy면 건물의 아래쪽 끝(Min Y)
-            float edgeY = (gameObject.CompareTag("Player")) ? targetCol.bounds.max.y : targetCol.bounds.min.y;
-            edgePos = new Vector3(targetCol.bounds.center.x, edgeY, 0);
-        }
-
-        // 2. 테두리로부터 Defend Distance만큼 떨어지기 + 랜덤 X 분산
-        // (단, 스팟이 비어있으면 그냥 중심에서 계산됨)
-        Vector3 destPos = edgePos + (forwardDir * defendDistance);
-        destPos.x += randomOffsetX; // 좌우 랜덤 배치
+        Vector3 destPos = DefendPosition(target);
 
         // 3. 도착 판정 (이제 기지 중심이 아니라, 기지 앞마당 좌표와 비교함)
         float dist = Vector3.Distance(transform.position, destPos);

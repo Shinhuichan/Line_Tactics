@@ -239,7 +239,10 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
             return false;
         }
 
-        Vector3 origin = useSearchOrigin ? searchOrigin : teamBase.transform.position;
+        // 어느 확장 방식이든 그 갈래에서 내 본진에 가장 가까운 빈 자리부터 짓는다.
+        // (태그로 찾으면 유닛이 잡힐 수 있어 거점 목록에서 본진을 고른다)
+        BaseController main = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(teamTag));
+        Vector3 origin = main != null ? main.transform.position : teamBase.transform.position;
         // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
         int lane = !useSearchOrigin && TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : -1;
         ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);

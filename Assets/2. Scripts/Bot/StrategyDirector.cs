@@ -167,6 +167,8 @@ public class StrategyDirector : MonoBehaviour
             foreach (var b in BaseController.activeBases)
                 if (b != null && !b.isOutpost && !b.CompareTag(MyTag) && b.currentHP < b.maxHP * 0.3f &&
                     Vector3.Distance(b.transform.position, front) < 16f) { losing = 0; return; }
+            // 속결 전략은 밀어붙이는 것이 힘이라 물러나지 않는다.
+            if (plan.finisher == "속결") return;
             losing = there > here * (hard ? 1.6f : 1.9f) ? losing + 1 : 0;
             if (losing < 2) return;
             losing = 0;
