@@ -33,6 +33,7 @@ public class Music : MonoBehaviour
     {
         var game = GameManager.I;
         if (game == null || !game.isGameStarted) return "lobby";
+        if (game.IsGameOver && !Arena.Enabled) return game.PlayerWon ? "victory" : "defeat";
         if (Arena.Enabled) return "spectator";
         return game.playerRace == UnitRace.Demonic ? "demonic" : game.playerRace == UnitRace.Angelic ? "angelic" : "humanic";
     }
@@ -46,6 +47,7 @@ public class Music : MonoBehaviour
             playing = wanted;
             live = 1 - live;
             decks[live].clip = clip;
+            decks[live].loop = wanted != "victory" && wanted != "defeat"; // 결과 곡은 한 번만
             decks[live].volume = 0f;
             if (clip != null) decks[live].Play();
         }

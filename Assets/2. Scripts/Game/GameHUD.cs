@@ -415,11 +415,16 @@ public class GameHUD : MonoBehaviour
         var a = MatchStats.Sides[0];
         var b = MatchStats.Sides[1];
         float y = box.y + 126f;
+        // 두 편 가운데 더 큰 수치는 금색으로 눈에 띄게 한다.
         void Row(string name, string left, string right)
         {
+            bool numbers = int.TryParse(left, out int l) & int.TryParse(right, out int r);
+            GUI.color = numbers && l > r ? Ltk.Gold : old;
             GUI.Label(new Rect(leftX, y, 270f, 30f), left, cell);
-            GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
+            GUI.color = numbers && r > l ? Ltk.Gold : old;
             GUI.Label(new Rect(rightX, y, 270f, 30f), right, cell);
+            GUI.color = old;
+            GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
             y += 33f;
         }
         Row("획득한 철", $"{a.iron}", $"{b.iron}");

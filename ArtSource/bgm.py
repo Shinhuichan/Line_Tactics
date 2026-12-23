@@ -128,7 +128,28 @@ def render(name, s):
     print(name, f"{total / RATE:.1f}s", f"rms {np.sqrt((mix ** 2).mean()):.3f}", f"seam {abs(mix[0] - mix[-1]):.3f}")
 
 
+def jingle(name, notes, chord, lead):
+    """경기가 끝날 때 한 번만 나는 짧은 곡"""
+    mix = np.zeros(int(4.5 * RATE))
+
+    def put(at, sound, gain):
+        start = int(at * RATE)
+        part = sound[:len(mix) - start]
+        mix[start:start + len(part)] += part * gain
+
+    for i, note in enumerate(notes):
+        put(i * .28, tone(lead, note, 1.6 if i == len(notes) - 1 else .45), .3)
+    for n in chord:
+        put((len(notes) - 1) * .28, tone("pad", n, 2.8), .14)
+    mix = mix / np.abs(mix).max() * .7
+    with wave.open(os.path.join(OUT, name + ".wav"), "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(RATE)
+        f.writeframes((mix * 32767).astype("<i2").tobytes())
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
+    jingle("victory", [67, 72, 76, 79, 76, 84], (60, 64, 67, 72), "brass")
+    jingle("defeat", [69, 68, 65, 64, 60, 57], (45, 48, 52), "low")
     for n, song in SONGS.items():
         render(n, song)
