@@ -63,5 +63,7 @@ namespace LineTacticsArt
         public static readonly PropSheet HutDemonic = new PropSheet("Hut_Demonic", 6.6f, 1.15f);
         public static readonly PropSheet Iron = new PropSheet("Resource_Iron", 4.8f, 0.8f);
         public static readonly PropSheet Oil = new PropSheet("Resource_Oil", 5.4f, 1.0f);
+        public static readonly PropSheet IronBig = new PropSheet("Resource_Iron_Big", 5.5f, 1.25f);
+        public static readonly PropSheet OilBig = new PropSheet("Resource_Oil_Big", 5.9f, 1.55f);
     }
 }
