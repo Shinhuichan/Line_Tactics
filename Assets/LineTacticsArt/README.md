@@ -11,5 +11,7 @@
 - UI: 화면의 판, 버튼, 제목 띠, GameHUD 를 실행 중에 카툰 모양으로 바꿉니다. 끄려면 `Runtime/LTUITheme.cs` 의 `LTUITheme.Enabled` 를 `false` 로 둡니다.
 - 바닥: 실행 중에 `Field` 자리에 풀밭과 가운데 길을 깝니다(`Runtime/LTGround.cs`).
 - 로비 그림, 거점 구역(흰색은 빈 곳, 파랑 아군, 빨강 적), 자원 정보창 그림: `Runtime/LTWorld.cs`. 구역 크기는 `ZoneDiameter`.
+- 성채 유닛: 가까운 아군 성채나 움막 위에 세워 그립니다(자리와 크기는 `Runtime/LTUnitSkin.cs` 의 `...Spots`, `DefenderSize`). 게임 판정 위치는 그대로입니다.
+- 엔젤릭: 그림만 준비돼 있습니다. `UnitType` 에 `AngelServant, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel` 이름을 추가하면 자동으로 붙습니다(초상은 `Icons/Unit_<이름>`). 종족이 Angelic 인 성채와 움막은 전용 그림을 씁니다.
 - 팀 구분: 발밑 고리 색으로 표시합니다. 유닛 색은 종족 색입니다.
 - `.meta` 파일은 Unity에서 처음 열 때 생깁니다. 생긴 뒤 함께 커밋해 주세요.
