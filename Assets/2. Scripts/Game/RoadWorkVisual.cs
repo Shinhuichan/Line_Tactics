@@ -22,8 +22,31 @@ public class RoadWorkVisual : MonoBehaviour
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
+    private GameObject button;
+
+    private static int Mine()
+    {
+        int count = 0;
+        foreach (var seg in RoadWorks.Segments)
+            if (seg.Occupied && seg.work.CompareTag("Player")) count++;
+        return count;
+    }
+
+    private void DimButton()
+    {
+        if (button == null) button = GameObject.Find("LtkRoadWork");
+        if (button == null) return;
+        // 버튼은 종족을 고르기 전에 만들어지므로 이름은 여기서 맞춘다.
+        var label = button.GetComponentInChildren<TMPro.TMP_Text>();
+        if (label != null && GameManager.I != null) label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)} (R)\n철 {RoadWorks.PRICE}" + (Mine() > 0 ? $" · {Mine()}채" : "");
+        var group = button.GetComponent<CanvasGroup>();
+        if (group == null) group = button.AddComponent<CanvasGroup>();
+        group.alpha = RoadWorks.Affordable("Player") ? 1f : 0.5f;
+    }
+
     private void LateUpdate()
     {
+        DimButton();
         foreach (var unit in UnitController.activeUnits)
         {
             if (unit == null || !UnitKinds.IsWork(unit.unitType)) continue;

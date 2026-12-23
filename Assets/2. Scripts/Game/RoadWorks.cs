@@ -133,18 +133,20 @@ public static class RoadWorks
         unit.Initialize(unitData, team);
         unit.BeginWork(seg);
         seg.work = unit;
+        MatchStats.Of(team).works++;
         return true;
     }
 
     public static void BeginPlacing()
     {
         if (Placing) { Placing = false; return; }
-        if (!Affordable("Player"))
+        bool own = Segments.Exists(s => s.Occupied && s.work.CompareTag("Player"));
+        if (!Affordable("Player") && !own)
         {
             if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {PRICE})");
             return;
         }
-        if (!Segments.Exists(s => CanBuild("Player", s)))
+        if (!own && !Segments.Exists(s => CanBuild("Player", s)))
         {
             if (UIManager.I != null) UIManager.I.ShowToast("지을 수 있는 길목이 없습니다");
             return;
@@ -160,11 +162,23 @@ public static class RoadWorks
     {
         foreach (var seg in Segments)
         {
-            if (Vector2.Distance(point, seg.at) > 4f || !Build("Player", seg)) continue;
+            if (Vector2.Distance(point, seg.at) > 4f) continue;
+            if (seg.Occupied && seg.work.CompareTag("Player")) { Demolish(seg); Placing = false; return true; }
+            if (!Build("Player", seg)) continue;
             Placing = keep && Affordable("Player");
             return true;
         }
         return false;
+    }
+
+    // 배치 상태에서 내 건물을 누르면 헐고 값의 절반을 돌려받는다.
+    public static void Demolish(Segment seg)
+    {
+        if (seg == null || !seg.Occupied) return;
+        var work = seg.work;
+        seg.work = null;
+        if (work.CompareTag("Player")) ResourceManager.I.AddResource(PRICE / 2, 0);
+        work.FinishDeath();
     }
 
     // 봇: 첫 거점을 잡은 뒤 여유가 있으면 적에게 가까운 길목부터 짓는다.

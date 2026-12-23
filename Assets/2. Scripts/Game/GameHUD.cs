@@ -58,6 +58,7 @@ public class GameHUD : MonoBehaviour
         bot = null;
         alerts.Clear();
         lastAlertY = null;
+        works.Clear();
         decayStage = 0;
         baseWarned = leaveArmed = false;
         found.Clear();
@@ -116,7 +117,11 @@ public class GameHUD : MonoBehaviour
 
         if (!Spectator.Locked) // 관전 중에는 명령 단축키를 받지 않는다
         {
-            if (Input.GetKeyDown(KeyCode.F)) OrderHold();
+            if (Input.GetKeyDown(KeyCode.F))
+            {
+                if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) HoldEverywhere();
+                else OrderHold();
+            }
             if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
             if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
             if (Input.GetKeyDown(KeyCode.G)) OrderLane();
@@ -181,6 +186,7 @@ public class GameHUD : MonoBehaviour
         WarnEconomy();
         ReportScouting();
         ReportBases();
+        ReportWorks();
         ReportPopulation();
         ReportMatchup();
 
@@ -247,6 +253,26 @@ public class GameHUD : MonoBehaviour
             if (mine && !w.built && b.isConstructed) Signals.Raise(Signals.Kind.Done, Vector3.zero);
             w.built = b.isConstructed;
             w.castles = SpawnManager.CastleCount(b);
+        }
+    }
+
+    private readonly Dictionary<RoadWorks.Segment, bool> works = new Dictionary<RoadWorks.Segment, bool>(); // 값: 완성됨
+
+    private void ReportWorks()
+    {
+        foreach (var seg in RoadWorks.Segments)
+        {
+            bool mine = seg.Occupied && seg.work.CompareTag("Player");
+            bool had = works.TryGetValue(seg, out bool done);
+            string place = $"{LaneMap.Name(seg.lane)} 길목 {RoadWorks.NameOf(GameManager.I.playerRace)}";
+            if (!mine)
+            {
+                if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y); }
+                continue;
+            }
+            bool now = !seg.work.UnderConstruction;
+            if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y); Signals.Raise(Signals.Kind.Done, seg.at); }
+            works[seg] = now;
         }
     }
 
@@ -438,6 +464,7 @@ public class GameHUD : MonoBehaviour
         DrawPlacement(width);
         DrawWorkPlacement(width);
         DrawHoldButtons();
+        DrawWorkTip();
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
         else leaveArmed = false;
         if (helpOpen) DrawHelp(width);
@@ -470,14 +497,24 @@ public class GameHUD : MonoBehaviour
         GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.PRICE}) · Shift 연속 · 우클릭/Esc 취소");
         foreach (var seg in RoadWorks.Segments)
         {
-            if (!RoadWorks.CanBuild("Player", seg)) continue;
+            bool mine = seg.Occupied && seg.work.CompareTag("Player");
+            if (!mine && !RoadWorks.CanBuild("Player", seg)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at);
             var rect = new Rect(at.x / scale - 60f, (Screen.height - at.y) / scale - 20f, 120f, 40f);
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
-            GUI.Box(rect, $"▼ {name}");
+            GUI.Box(rect, mine ? "✕ 철거" : $"▼ {name}");
             GUI.color = old;
         }
+    }
+
+    // 하나라도 풀려 있으면 모두 버티고, 모두 버티는 중이면 모두 푼다.
+    private void HoldEverywhere()
+    {
+        var mine = BaseController.activeBases.FindAll(b => b != null && b.isConstructed && b.CompareTag("Player"));
+        bool on = mine.Exists(b => !LaneHold.IsHeld(b));
+        foreach (var b in mine) LaneHold.Set(b, on);
+        AddAlert(on ? "모든 거점 버티기" : "모든 거점 버티기 해제");
     }
 
     // 아군 본진과 거점마다 위에 버티기 버튼을 둔다.
@@ -491,11 +528,38 @@ public class GameHUD : MonoBehaviour
             Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position + Camera.main.transform.up * (b.isOutpost ? 4.2f : 5.8f));
             if (at.x < 0f || at.x > Screen.width) continue;
             bool on = LaneHold.IsHeld(b);
-            var rect = new Rect(at.x / scale - 70f, (Screen.height - at.y) / scale - 18f, 140f, 36f);
+            var rect = new Rect(at.x / scale - 80f, (Screen.height - at.y) / scale - 18f, 160f, 36f);
             Color old = GUI.color;
+            int inside = 0;
+            foreach (var u in b.garrisonedUnits)
+                if (u != null && !UnitKinds.IsWorker(u.unitType)) inside++;
+            bool threatened = false;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag("Enemy") && !u.IsStaticUnit && FogOfWar.Sees(0, u.transform.position) &&
+                    (u.transform.position - b.transform.position).sqrMagnitude < 144f) { threatened = true; break; }
             if (on) GUI.color = new Color(1f, 0.75f, 0.25f);
-            if (GUI.Button(rect, on ? "버티기 해제" : "버티기")) LaneHold.Toggle(b);
+            else if (threatened) GUI.color = new Color(1f, 0.45f, 0.4f);
+            string label = on ? (inside > 0 ? $"버티기 해제 ({inside})" : "버티기 해제") : threatened ? "⚠ 버티기" : "버티기";
+            if (GUI.Button(rect, label)) LaneHold.Toggle(b);
             GUI.color = old;
+        }
+        var data = RoadWorks.DataOf(GameManager.I.playerRace);
+        if (data != null) GUI.Box(new Rect((Screen.width / scale - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
+    }
+
+    private void DrawWorkTip()
+    {
+        if (Camera.main == null) return;
+        Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!seg.Occupied || Vector2.Distance(point, seg.at) > 3f) continue;
+            var w = seg.work;
+            bool mine = w.CompareTag("Player");
+            if (!mine && FogView.Active && !FogOfWar.Sees(0, seg.at)) continue;
+            string name = w.unitType == UnitType.Palisade ? "목책" : w.unitType == UnitType.Turret ? "포탑" : "신전";
+            var at = Event.current.mousePosition;
+            GUI.Box(new Rect(at.x + 16f, at.y + 16f, 260f, 36f), $"{(mine ? "아군" : "적")} {name}  {Mathf.CeilToInt(w.currentHP)}/{Mathf.CeilToInt(w.maxHP)}");
         }
     }
 
@@ -579,7 +643,7 @@ public class GameHUD : MonoBehaviour
             "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
-            "거점 위 버튼: 그 거점만 버티기   Q/E: 갈래 맨 앞 거점\n" +
+            "거점 위 버튼: 그 거점만 버티기   Q/E: 맨 앞   Shift+F: 모두\n" +
             "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
@@ -622,7 +686,7 @@ public class GameHUD : MonoBehaviour
 
         var a = MatchStats.Sides[0];
         var b = MatchStats.Sides[1];
-        float y = box.y + 126f;
+        float y = box.y + 122f;
         // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
         void Row(string name, string left, string right)
         {
@@ -630,7 +694,7 @@ public class GameHUD : MonoBehaviour
             GUI.Label(new Rect(leftX, y, 270f, 30f), left, numbers && l > r ? best : cell);
             GUI.Label(new Rect(rightX, y, 270f, 30f), right, numbers && r > l ? best : cell);
             GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
-            y += 33f;
+            y += 31f;
         }
         Row("획득한 철", $"{a.iron}", $"{b.iron}");
         Row("획득한 기름", $"{a.oil}", $"{b.oil}");
@@ -642,6 +706,7 @@ public class GameHUD : MonoBehaviour
         Row("손실한 병력", $"{a.lostArmy}", $"{b.lostArmy}");
         Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
         Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
+        Row("지은 길목 건물", $"{a.works}", $"{b.works}");
         Row("배치한 성채 유닛", $"{a.castles}", $"{b.castles}");
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
         Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");

@@ -34,6 +34,7 @@ public partial class UnitController
             currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * Time.deltaTime);
             return;
         }
+        if (currentHP < maxHP && Time.time - lastDamageTime > 8f) currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.01f * Time.deltaTime);
         if (unitType == UnitType.Turret)
         {
             var target = FindBestTarget();

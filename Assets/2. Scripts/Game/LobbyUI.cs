@@ -51,7 +51,12 @@ public class LobbyUI : MonoBehaviour
         bool visible = !game.isGameStarted && !(Arena.HasNext && Arena.Played > 0);
         canvas.gameObject.SetActive(visible);
         if (!visible) return;
-        string key = Current + "|" + (Current == Screens.Watch ? Summary() : "");
+        if (!GameSettings.MenuOpen && Current == Screens.Mode)
+        {
+            if (Input.GetKeyDown(KeyCode.Alpha1)) Go(Screens.Watch);
+            if (Input.GetKeyDown(KeyCode.Alpha2)) Go(Screens.Solo);
+        }
+        string key = Current + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -59,6 +64,8 @@ public class LobbyUI : MonoBehaviour
 
     private static string Summary() =>
         $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
+
+    private static string SoloSummary() => $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
 
     private void Draw()
     {
@@ -71,9 +78,10 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Solo)
         {
             Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
-            var tip = Ltk.Box(root, 30f, 100f, 420f, 92f, Ltk.Paper).transform;
+            var tip = Ltk.Box(root, 30f, 100f, 420f, 128f, Ltk.Paper).transform;
             Ltk.Text(tip, 16f, 8f, 390f, 36f, "플레이어 대 BOT", 28f, Ltk.Ink);
             Ltk.Text(tip, 16f, 48f, 390f, 32f, "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
             return;
         }
 
@@ -104,8 +112,8 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(panel, 20f, 662f, 560f, 30f, $"저장된 경기 {StatsDatabase.Load().matches.Count}판", 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
-        Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다", Ltk.Card, () => Go(Screens.Watch));
-        Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다", Ltk.Gold, () => Go(Screens.Solo));
+        Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
+        Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 400f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
         Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
