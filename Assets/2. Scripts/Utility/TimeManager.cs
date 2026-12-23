@@ -13,7 +13,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
 
     private float previousTimeScale = 1f;
     private int speedIndex = 0;
-    private readonly float[] speeds = { 1f, 2f, 4f, 10f }; // 배속 단계
+    private readonly float[] speeds = { 1f, 2f, 4f, 8f }; // 배속 단계(직접 플레이와 봇 대 봇 공통)
 
     void Start()
     {
@@ -36,11 +36,11 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         if (Input.GetKeyDown(KeyCode.Space)) TogglePause();
         if (Input.GetKeyDown(KeyCode.Tab)) CycleSpeed();
         
-        // 숫자키 1, 2, 3으로 배속 직접 지정
+        // 숫자키 1~4로 배속 직접 지정
         if (Input.GetKeyDown(KeyCode.Alpha1)) SetSpeed(0);
         if (Input.GetKeyDown(KeyCode.Alpha2)) SetSpeed(1);
         if (Input.GetKeyDown(KeyCode.Alpha3)) SetSpeed(2);
-        if (Input.GetKeyDown(KeyCode.Alpha4) && Spectator.Locked) SetSpeed(3); // 관전은 10배속까지
+        if (Input.GetKeyDown(KeyCode.Alpha4)) SetSpeed(3);
     }
 
     public void TogglePause()

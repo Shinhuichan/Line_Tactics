@@ -41,8 +41,8 @@ public class BaseDefenseButton : MonoBehaviour, IPointerEnterHandler, IPointerEx
     {
         if (SpawnManager.I != null)
         {
-            // 방어 유닛 소환 시도
-            SpawnManager.I.TrySpawnBaseDefense("Player");
+            // 배치할 본진·거점을 고르는 상태로 들어간다
+            SpawnManager.I.BeginDefensePlacement();
         }
     }
 

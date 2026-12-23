@@ -72,6 +72,17 @@ public class LaneHoldControl : MonoBehaviour
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 
         Vector3 point = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        var spawn = SpawnManager.I;
+        if (spawn != null && spawn.PlacingDefense)
+        {
+            if (rally) { spawn.CancelDefensePlacement(); return; }
+            foreach (var b in BaseController.activeBases)
+            {
+                if (b == null || !b.CompareTag("Player") || Vector2.Distance(point, b.transform.position) > (b.isOutpost ? 2.5f : 4f)) continue;
+                if (spawn.PlaceDefense(b, Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))) return;
+            }
+            return;
+        }
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.CompareTag("Player")) continue;

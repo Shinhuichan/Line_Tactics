@@ -489,6 +489,10 @@ public class BaseController : MonoBehaviour
 
         ReleaseAllGarrisoned(); 
 
+        // 이 거점의 성채 유닛은 거점과 함께 무너진다(무적이라 다른 방법으로는 사라지지 않는다).
+        foreach (var u in UnitController.activeUnits.ToArray())
+            if (u != null && u.IsStaticUnit && u.castleHome == this) u.Collapse();
+
         if (buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
             for (int i = 0; i < 6; i++)
                 UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);

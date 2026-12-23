@@ -48,7 +48,7 @@ public partial class UnitController
         UnitController best = null;
         foreach (var u in activeUnits)
         {
-            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || (fits != null && !fits(u))) continue;
+            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || u.IsStaticUnit || (fits != null && !fits(u))) continue;
             float d = Vector3.Distance(u.transform.position, transform.position);
             if (d < within) { within = d; best = u; }
         }

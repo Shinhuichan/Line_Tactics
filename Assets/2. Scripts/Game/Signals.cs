@@ -4,7 +4,7 @@ using UnityEngine;
 // 소리, 깃발, 흔들림 같은 반응을 게임 규칙에서 떼어 놓는다. 듣는 쪽은 Game/Feedback.cs.
 public static class Signals
 {
-    public enum Kind { Command, Alert, Refuse, BaseDown, Hit }
+    public enum Kind { Command, Alert, Refuse, BaseDown, Hit, Done }
 
     public static event Action<Kind, Vector3, Vector3?> Raised;
 

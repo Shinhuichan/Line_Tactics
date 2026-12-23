@@ -111,7 +111,41 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     }
 
     // ⚔️ [수정] 방어 유닛 소환
-    public void TrySpawnBaseDefense(string teamTag)
+    // 플레이어는 버튼을 누른 뒤 본진이나 거점을 눌러 성채 유닛의 자리를 정한다.
+    public bool PlacingDefense { get; private set; }
+
+    public void BeginDefensePlacement()
+    {
+        if (PlacingDefense) { PlacingDefense = false; return; } // 버튼을 다시 누르면 취소
+        CheckAndRefreshCosts();
+        if (GetBaseDefenseData("Player") == null) return;
+        if (!ResourceManager.I.CheckCost(playerDefIronCost, playerDefOilCost))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {playerDefIronCost}, 기름 {playerDefOilCost})");
+            return;
+        }
+        PlacingDefense = true;
+    }
+
+    public void CancelDefensePlacement() => PlacingDefense = false;
+    public string DefensePriceText => $"철 {playerDefIronCost} · 기름 {playerDefOilCost}";
+
+    public bool PlaceDefense(BaseController home, bool keep = false)
+    {
+        if (home == null || !home.isConstructed || !home.CompareTag("Player")) return false;
+        CheckAndRefreshCosts();
+        if (!ResourceManager.I.CheckCost(playerDefIronCost, playerDefOilCost))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {playerDefIronCost}, 기름 {playerDefOilCost})");
+            PlacingDefense = false;
+            return false;
+        }
+        TrySpawnBaseDefense("Player", home);
+        PlacingDefense = keep;
+        return true;
+    }
+
+    public void TrySpawnBaseDefense(string teamTag, BaseController chosen = null)
     {
         // 🛠️ 소환 시도 전 비용 상태 점검 (Issue 2 해결)
         CheckAndRefreshCosts();
@@ -144,7 +178,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         if (canAfford)
         {
-            SpawnBaseDefenseUnit(data, teamTag);
+            SpawnBaseDefenseUnit(data, teamTag, chosen != null ? chosen : CastleHome(teamTag));
 
             if (isPlayer)
             {
@@ -163,7 +197,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         }
     }
 
-    void SpawnBaseDefenseUnit(UnitData data, string teamTag)
+    void SpawnBaseDefenseUnit(UnitData data, string teamTag, BaseController home)
     {
         Transform spawnPoint = (teamTag == "Player") ? playerSpawnPoint : enemySpawnPoint;
         
@@ -172,8 +206,8 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
             GameObject unitObj = PoolManager.I.Get(data.type);
             if (unitObj != null)
             {
-                // 🌟 [수정] 랜덤 위치 제거 -> 기지 정확한 위치(Center)에 소환
-                unitObj.transform.position = spawnPoint.position;
+                // 고른 거점(봇은 수비가 가장 적은 곳), 본진이면 본진 자리에 소환
+                unitObj.transform.position = home != null && home.isOutpost ? home.transform.position : spawnPoint.position;
                 
                 // 회전값 설정 (Player는 정면, Enemy는 반대)
                 unitObj.transform.rotation = (teamTag == "Player") ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
@@ -182,9 +216,41 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
                 if (ctrl != null)
                 {
                     ctrl.Initialize(data, teamTag);
+                    ctrl.castleHome = home;
+                    MatchStats.Of(teamTag).castles++;
+                    if (FloatingTextManager.I != null && home != null && home.isOutpost && teamTag == "Player")
+                        FloatingTextManager.I.ShowText(home.transform.position, data.unitName + " 배치", Color.white, 32);
                 }
             }
         }
+    }
+
+    // 봇이 성채 유닛을 세울 거점: 성채 유닛이 가장 적은 곳(같으면 본진, 다음은 앞쪽).
+    public BaseController CastleHome(string teamTag)
+    {
+        BaseController main = null;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost && b.CompareTag(teamTag)) main = b;
+
+        BaseController best = main;
+        int fewest = CastleCount(main);
+        float far = 0f;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isOutpost || !b.isConstructed || !b.CompareTag(teamTag)) continue;
+            int count = CastleCount(b);
+            float d = main != null ? Vector2.Distance(main.transform.position, b.transform.position) : 0f;
+            if (count < fewest || (count == fewest && best != main && d > far)) { best = b; fewest = count; far = d; }
+        }
+        return best;
+    }
+
+    public static int CastleCount(BaseController home)
+    {
+        int n = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.IsStaticUnit && u.castleHome == home) n++;
+        return n;
     }
 
     // ==================================================================================
@@ -280,7 +346,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         // (그래야 가격 1.5배 상승 로직이 적용됨)
         if (UnitKinds.IsCastle(data.type))
         {
-            TrySpawnBaseDefense("Player");
+            BeginDefensePlacement();
             return; // 여기서 종료
         }
 

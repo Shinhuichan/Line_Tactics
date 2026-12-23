@@ -7,7 +7,7 @@ public class MatchStats : MonoBehaviour
 {
     public class Side
     {
-        public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost;
+        public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost, castles;
         public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
         public float damage;
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만

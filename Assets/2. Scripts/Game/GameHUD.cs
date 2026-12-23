@@ -21,7 +21,8 @@ public class GameHUD : MonoBehaviour
     private float baseAlertCooldown = 0f;
     private float? lastAlertY;
     private int decayStage;
-    private float idleCooldown, fullCooldown;
+    private float idleCooldown, fullCooldown, oilCooldown;
+    private bool baseWarned, leaveArmed;
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -58,6 +59,7 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         lastAlertY = null;
         decayStage = 0;
+        baseWarned = leaveArmed = false;
         found.Clear();
         watched.Clear();
         announced = false;
@@ -75,6 +77,8 @@ public class GameHUD : MonoBehaviour
 
     private void AddAlert(string text, float? y = null)
     {
+        // 같은 알림이 아직 떠 있으면 쌓지 않고 새 것으로 바꾼다.
+        alerts.RemoveAll(old => Time.unscaledTime - old.time <= 8f && old.text.EndsWith("] " + text));
         text = $"[{(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}] " + text;
         if (text.Contains("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
         alerts.Add(new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, hasPlace = y.HasValue });
@@ -95,7 +99,9 @@ public class GameHUD : MonoBehaviour
             foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = debugOpen;
         }
 
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
+            SpawnManager.I.CancelDefensePlacement();
+        else if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (GameSettings.MenuOpen) MenuUI.CloseMenu();
             else if (!CloseWindows()) MenuUI.ToggleSettings();
@@ -114,6 +120,7 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
             if (Input.GetKeyDown(KeyCode.G)) OrderLane();
             if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
+            if (Input.GetKeyDown(KeyCode.T) && SpawnManager.I != null) SpawnManager.I.BeginDefensePlacement();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
@@ -181,7 +188,7 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"⚠ {(threatened.isOutpost && ConstructionManager.IsCenter(threatened.transform.position) ? "중앙 " : "")}{BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
+                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y);
                 baseAlertCooldown = 15f;
             }
         }
@@ -208,7 +215,7 @@ public class GameHUD : MonoBehaviour
             if (b != null && !b.isOutpost && b.CompareTag("Enemy")) { LookAt(b.transform.position.y); return; }
     }
 
-    private class Watched { public string name; public bool mine, built; public float y; public Vector3 at; }
+    private class Watched { public string name; public bool mine, built; public float y; public Vector3 at; public int castles; }
     private readonly Dictionary<BaseController, Watched> watched = new Dictionary<BaseController, Watched>();
     private readonly List<BaseController> gone = new List<BaseController>();
     private float populationCooldown;
@@ -224,7 +231,7 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다", seen.y);
+            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y);
             else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y);
         }
         foreach (var b in BaseController.activeBases)
@@ -234,8 +241,10 @@ public class GameHUD : MonoBehaviour
             if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
             if (!watched.TryGetValue(b, out var w))
                 watched[b] = w = new Watched { name = BaseNames.Of(b), mine = mine, built = b.isConstructed, y = b.transform.position.y, at = b.transform.position };
-            if (mine && !w.built && b.isConstructed) AddAlert(ConstructionManager.IsCenter(w.at) ? $"중앙 거점 {w.name} 확보: 이곳 자원은 2배입니다" : $"{w.name} 완공", w.y);
+            if (mine && !w.built && b.isConstructed) AddAlert(ConstructionManager.IsCenter(w.at) ? $"{w.name} 확보: 이곳 자원은 2배입니다" : $"{w.name} 완공", w.y);
+            if (mine && !w.built && b.isConstructed) Signals.Raise(Signals.Kind.Done, Vector3.zero);
             w.built = b.isConstructed;
+            w.castles = SpawnManager.CastleCount(b);
         }
     }
 
@@ -244,7 +253,7 @@ public class GameHUD : MonoBehaviour
         populationCooldown -= 0.5f;
         if (populationCooldown > 0f || SpawnManager.I == null) return;
         if (SpawnManager.I.UsedPopulation("Player") < SpawnManager.I.PopulationCap("Player")) return;
-        AddAlert("인구가 가득 찼습니다. 거점을 늘리면 상한이 올라갑니다");
+        AddAlert($"인구가 가득 찼습니다 ({SpawnManager.I.UsedPopulation("Player")}/{SpawnManager.I.PopulationCap("Player")}). 거점을 늘리면 상한이 올라갑니다");
         populationCooldown = 60f;
     }
 
@@ -288,9 +297,21 @@ public class GameHUD : MonoBehaviour
         if (idleCooldown <= 0f)
         {
             int idle = 0;
+            float? where = null;
             foreach (var w in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
-                if (w.CompareTag("Player") && w.currentState == WorkerState.Idle) idle++;
-            if (idle > 0) { AddAlert($"쉬고 있는 일꾼이 {idle}명 있습니다"); idleCooldown = 30f; }
+                if (w.CompareTag("Player") && w.currentState == WorkerState.Idle) { idle++; where = w.transform.position.y; }
+            if (idle > 0) { AddAlert($"쉬고 있는 일꾼이 {idle}명 있습니다 (눌러서 이동)", where); idleCooldown = 30f; }
+        }
+        if (!baseWarned && myBaseMax > 0f && myBaseHp < myBaseMax * 0.35f)
+        {
+            baseWarned = true;
+            AddAlert("⚠ 아군 본진 체력이 35% 아래입니다 (B로 이동)");
+        }
+        oilCooldown -= 0.5f;
+        if (oilCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.maxOil > 0 && ResourceManager.I.currentOil >= ResourceManager.I.maxOil)
+        {
+            AddAlert("기름 창고가 가득 찼습니다");
+            oilCooldown = 60f;
         }
         if (fullCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.currentIron >= ResourceManager.I.maxIron)
         {
@@ -412,8 +433,29 @@ public class GameHUD : MonoBehaviour
         DrawSpeedBar(width);
         guideHeight = !Spectator.Active && !helpOpen ? FirstGuide.Draw(width, 66f) : 0f;
         DrawAlerts();
+        DrawPlacement(width);
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
+        else leaveArmed = false;
         if (helpOpen) DrawHelp(width);
+    }
+
+    // 성채 유닛 배치 중: 고를 수 있는 본진·거점 위에 표시를 띄운다.
+    private void DrawPlacement(float width)
+    {
+        var spawn = SpawnManager.I;
+        if (spawn == null || !spawn.PlacingDefense || Camera.main == null) return;
+        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"성채 유닛을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · 우클릭/Esc 취소");
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
+            Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position);
+            var rect = new Rect(at.x / scale - 85f, (Screen.height - at.y) / scale - 20f, 170f, 40f);
+            int count = SpawnManager.CastleCount(b);
+            Color old = GUI.color;
+            if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
+            GUI.Box(rect, count > 0 ? $"▼ 여기에 배치 ({count})" : "▼ 여기에 배치");
+            GUI.color = old;
+        }
     }
 
     private void DrawPause(float width)
@@ -421,20 +463,24 @@ public class GameHUD : MonoBehaviour
         float left = (width - 420f) * 0.5f;
         GUI.Box(new Rect(left, 440f, 420f, 44f), "일시정지 (Space로 계속)");
         if (GUI.Button(new Rect(left, 490f, 206f, 46f), "계속하기")) TimeManager.I.TogglePause();
-        if (GUI.Button(new Rect(left + 214f, 490f, 206f, 46f), "로비로")) { TimeManager.I.TogglePause(); BackToLobby(); }
+        if (GUI.Button(new Rect(left + 214f, 490f, 206f, 46f), leaveArmed ? "한 번 더: 나가기" : "로비로"))
+        {
+            if (!leaveArmed) leaveArmed = true;
+            else { leaveArmed = false; TimeManager.I.TogglePause(); BackToLobby(); }
+        }
     }
 
     // 명령 버튼은 아래쪽 전술 창에 있고, 여기에는 시간 조절과 도움말만 둔다.
     private void DrawSpeedBar(float width)
     {
-        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "?" };
+        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", "?" };
         for (int i = 0; i < labels.Length; i++)
         {
-            bool current = i >= 1 && i <= 3 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
+            bool current = i >= 1 && i <= 4 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
             var rect = new Rect(width - 10f - (labels.Length - i) * 62f, 10f, 58f, 38f);
             if (!GUI.Button(rect, current ? $"[{labels[i]}]" : labels[i])) continue;
             if (i == 0) TimeManager.I.TogglePause();
-            else if (i == 4) helpOpen = !helpOpen;
+            else if (i == 5) helpOpen = !helpOpen;
             else TimeManager.I.SetSpeed(i - 1);
         }
     }
@@ -474,24 +520,28 @@ public class GameHUD : MonoBehaviour
         foreach (var alert in alerts)
         {
             if (Time.unscaledTime - alert.time > 8f) continue;
-            var rect = new Rect((Screen.width / scale - 600f) * 0.5f, y, 600f, 36f);
-            if (GUI.Button(rect, alert.text) && alert.hasPlace)
-            {
-                LookAt(alert.y);
-            }
-            y += 40f;
+            // 글자가 잘리지 않게 길이에 맞춰 넓히고, 화면보다 길면 두 줄로 접는다.
+            float screen = Screen.width / scale;
+            var style = new GUIStyle(GUI.skin.button) { wordWrap = true };
+            var content = new GUIContent(alert.text);
+            float wide = new GUIStyle(style) { wordWrap = false }.CalcSize(content).x + 32f;
+            float w = Mathf.Min(screen - 40f, Mathf.Max(600f, wide));
+            float h = Mathf.Max(36f, style.CalcHeight(content, w) + 6f);
+            if (GUI.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style) && alert.hasPlace) LookAt(alert.y);
+            y += h + 4f;
         }
     }
 
     private void DrawHelp(float width)
     {
-        GUI.Box(new Rect((width - 640) * 0.5f, 210, 640, 580),
+        GUI.Box(new Rect((width - 640) * 0.5f, 210, 640, 610),
             "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
-            "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
+            "Space 일시정지   Tab 배속 순환   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
+            "T 성채 유닛 배치 (Shift+클릭: 연속 배치)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진   H 적 본진   N 마지막 경보   Esc 창 닫기\n" +
@@ -502,7 +552,7 @@ public class GameHUD : MonoBehaviour
             "아군 거점 오른쪽 클릭: 병력과 일꾼의 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.");
-        if (GUI.Button(new Rect((width - 320f) * 0.5f, 730f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
+        if (GUI.Button(new Rect((width - 320f) * 0.5f, 762f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
     }
 
     private void DrawResult(float width)
@@ -551,6 +601,7 @@ public class GameHUD : MonoBehaviour
         Row("손실한 병력", $"{a.lostArmy}", $"{b.lostArmy}");
         Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
         Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
+        Row("배치한 성채 유닛", $"{a.castles}", $"{b.castles}");
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
         Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");
         Row("잃은 거점", $"{a.outpostsLost}", $"{b.outpostsLost}");

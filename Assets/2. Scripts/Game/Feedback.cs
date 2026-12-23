@@ -8,7 +8,7 @@ using UnityEngine.SceneManagement;
 public class Feedback : MonoBehaviour
 {
     private AudioSource audioSource;
-    private AudioClip command, alert, refuse, crash, hit;
+    private AudioClip command, alert, refuse, crash, hit, done;
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
@@ -39,6 +39,7 @@ public class Feedback : MonoBehaviour
         refuse = Tone("refuse", 0.18f, 200f, 150f, 0f);
         crash = Tone("crash", 0.7f, 120f, 45f, 0.8f);
         hit = Tone("hit", 0.06f, 300f, 90f, 0.6f);
+        done = Tone("done", 0.28f, 520f, 1040f, 0f);
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
         chevron = Draw(32, (x, y) => Mathf.Abs(y - (24 - Mathf.Abs(x - 16))) <= 3, new Vector2(0.5f, 0.5f));
         Signals.Raised += OnSignal;
@@ -125,6 +126,7 @@ public class Feedback : MonoBehaviour
                 break;
             case Signals.Kind.Alert: Play(alert, 0.6f); break;
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
+            case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || !OnScreen(position)) break;

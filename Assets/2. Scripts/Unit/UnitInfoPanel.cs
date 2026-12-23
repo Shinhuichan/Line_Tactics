@@ -68,6 +68,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         sb.Append(FormatStat("RNG", data.attackRange));
         sb.Append("   ");
         sb.Append(FormatStat("CD", data.attackCooldown, "s"));
+        if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
 
         // 공용 함수 호출
         ShowGenericInfo(data.unitName, data.icon, sb.ToString(), costInfo);
@@ -133,6 +134,9 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
             }
         }
         
+        int castles = SpawnManager.CastleCount(baseCtrl);
+        if (castles > 0) sb.AppendLine($"성채 유닛: <color=#24222c>{castles}</color>");
+
         // 4. 할당된 일꾼 수
         sb.AppendLine($"일꾼: <color=#24222c>{baseCtrl.assignedWorkers.Count}</color>");
 

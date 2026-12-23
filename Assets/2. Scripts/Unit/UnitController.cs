@@ -378,6 +378,7 @@ public partial class UnitController : MonoBehaviour
     public void Initialize(UnitData data, string myTag)
     {
         ResetPooledState();
+        castleHome = null;
 
         // 🌟 [신규] 데이터 캐싱
         this._linkedData = data;
@@ -390,6 +391,7 @@ public partial class UnitController : MonoBehaviour
         this.baseAttackDamage = data.attackDamage;
         this.baseAttackCooldown = data.attackCooldown;
         this.isMechanical = data.isMechanical;
+        if (hpSlider != null) hpSlider.gameObject.SetActive(!IsStaticUnit);
         
         this.attackRange = data.attackRange;
         this.detectRange = data.detectRange;
@@ -2215,7 +2217,7 @@ public partial class UnitController : MonoBehaviour
     // -----------------------------------------------------------
     public void TakeDamage(float rawDamage, bool isTrueDamage = false)
     {
-        if (isDead || sheltered) return;
+        if (isDead || sheltered || IsStaticUnit) return; // 성채 유닛은 무적
 
         // 💤 수면 중이었다면? -> 즉시 기상!
         if (isSleeping)
@@ -2302,6 +2304,10 @@ public partial class UnitController : MonoBehaviour
         else if (ratio > 0.25f) hpFillImage.color = colorLow;
         else hpFillImage.color = colorCritical;
     }
+
+    // 성채 유닛이 머무는 거점. 거점이 무너지면 함께 사라진다.
+    [System.NonSerialized] public BaseController castleHome;
+    public void Collapse() { if (!isDead) Die(); }
 
     private void Die()
     {
