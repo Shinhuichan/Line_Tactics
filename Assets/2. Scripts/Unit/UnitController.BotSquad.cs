@@ -14,12 +14,31 @@ public partial class UnitController
         return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1);
     }
 
+    private UnitController NearestWorker(float range)
+    {
+        UnitController best = null;
+        float near = range * range;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || !UnitKinds.IsWorker(u.unitType) || !CanHit(u)) continue;
+            float d = (u.transform.position - transform.position).sqrMagnitude;
+            if (d < near) { near = d; best = u; }
+        }
+        return best;
+    }
+
     private bool DriveBotSquad()
     {
         if (botSquad < 0 || !BotSquads.Enabled) return false;
         var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
         if (squad.task == BotSquads.Task.None || squad.target == null) return false;
         if (isAttackMoving) CancelAttackMove();
+
+        if (squad.hunting && squad.task == BotSquads.Task.Attack)
+        {
+            var prey = NearestWorker(10f);
+            if (prey != null) { MoveToPosition(prey.transform.position); return true; }
+        }
 
         Vector3 goal = squad.target.transform.position;
         bool far = Vector3.Distance(transform.position, goal) > 8f;

@@ -90,12 +90,13 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 자원 타입에 따라 색상 다르게
         string amountColor = (node.resourceType == ResourceType.Oil) ? colorOil : colorIron;
         
-        sb.AppendLine($"<size=90%>Type: {node.resourceType}</size>");
+        bool isOil = node.resourceType == ResourceType.Oil;
+        sb.AppendLine($"<size=90%>종류: {(isOil ? "기름" : "철")}</size>");
         sb.AppendLine(); // 줄바꿈
-        sb.Append($"Amount: <color={amountColor}><b>{node.currentAmount}</b></color> / {node.maxAmount}");
+        sb.Append($"남은 양: <color={amountColor}><b>{node.currentAmount}</b></color> / {node.maxAmount}");
 
         // 비용 정보는 없음
-        ShowGenericInfo(node.nodeName, node.icon, sb.ToString(), "");
+        ShowGenericInfo((Mathf.Abs(node.transform.position.y) < 9f ? "대형 " : "") + (isOil ? "유전" : "철 광맥"), node.icon, sb.ToString(), "");
     }
 
     // ========================================================================

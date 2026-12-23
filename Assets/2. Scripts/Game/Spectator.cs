@@ -11,14 +11,14 @@ public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
 
-    private const float FULL_SIZE = 50f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
+    private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
     private enum View { Free, Whole, Follow }
 
     private Camera view;
     private VerticalScrollCamera scroller;
     private View mode = View.Whole;
     private float size = FULL_SIZE, homeSize, timer;
-    private Vector3 focus, lastMouse;
+    private Vector3 focus, lastMouse, homePosition;
     private Canvas canvas;
     private readonly TextMeshProUGUI[] body = new TextMeshProUGUI[2];
     private TextMeshProUGUI hint;
@@ -73,13 +73,14 @@ public class Spectator : MonoBehaviour
             scroller = view.GetComponent<VerticalScrollCamera>();
             if (scroller != null) scroller.enabled = false;
             homeSize = view.orthographicSize;
+            homePosition = view.transform.position;
             focus = Vector3.zero;
             size = FULL_SIZE;
             mode = View.Whole;
         }
         else
         {
-            if (view != null) view.orthographicSize = homeSize;
+            if (view != null) { view.orthographicSize = homeSize; view.transform.position = homePosition; }
             if (scroller != null) scroller.enabled = true;
             if (canvas != null) canvas.enabled = false;
             foreach (var line in arrows) if (line != null) line.enabled = false;
@@ -112,10 +113,11 @@ public class Spectator : MonoBehaviour
         }
 
         Vector3 move = new Vector3(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"), 0f) * size * 1.4f * Time.unscaledDeltaTime;
+        move = view.transform.rotation * move;
         if (Input.GetMouseButtonDown(1)) lastMouse = Input.mousePosition;
         if (Input.GetMouseButton(1))
         {
-            move -= (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
+            move -= view.transform.rotation * (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
             lastMouse = Input.mousePosition;
         }
         if (move.sqrMagnitude > 0.0001f) { mode = View.Free; focus += move; }
@@ -155,14 +157,14 @@ public class Spectator : MonoBehaviour
         canvas = Ltk.Canvas(transform, "LtkSpectator", 390);
         for (int team = 0; team < 2; team++)
         {
-            var box = Ltk.Box(canvas.transform, 0f, 0f, 340f, 620f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
+            var box = Ltk.Box(canvas.transform, 0f, 0f, 300f, 620f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
             box.raycastTarget = false;
             var rect = (RectTransform)box.transform;
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
             rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
-            var head = Ltk.Box(rect, 10f, 10f, 320f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 8f, 4f, 304f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
-            body[team] = Ltk.Text(rect, 16f, 60f, 308f, 548f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            var head = Ltk.Box(rect, 10f, 10f, 280f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
+            Ltk.Text(head.transform, 8f, 4f, 264f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            body[team] = Ltk.Text(rect, 16f, 60f, 268f, 548f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
             body[team].enableAutoSizing = true;
         }
         hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "Z·X 본진   F5 전체 보기   F6 싸움 따라가기   F7 정보창   휠 확대   WASD·오른쪽 끌기 이동",

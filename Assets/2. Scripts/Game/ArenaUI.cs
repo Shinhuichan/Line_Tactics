@@ -81,12 +81,12 @@ public class ArenaUI : MonoBehaviour
             {
                 var plan = races[r][i];
                 table.TryGetValue(plan.name, out var record);
-                var card = Ltk.Box(window, x, 142f + i * 88f, 440f, 82f, Ltk.Card).transform;
-                Ltk.Text(card, 14f, 8f, 270f, 32f, plan.name, 24f, Ltk.Ink);
-                Ltk.Text(card, 276f, 8f, 150f, 32f, record.Games > 0 ? $"{record.wins}승 {record.losses}패" : "기록 없음", 20f, Ltk.Purple, TextAlignmentOptions.Right);
-                Ltk.Box(card, 14f, 48f, 330f, 22f, Ltk.Shade);
-                if (record.wins > 0) Ltk.Box(card, 14f, 48f, Mathf.Max(30f, 330f * record.Rate), 22f, record.Rate >= 0.5f ? Ltk.Green : Ltk.Red);
-                Ltk.Text(card, 352f, 44f, 74f, 30f, record.Games > 0 ? $"{Mathf.RoundToInt(record.Rate * 100f)}%" : "-", 20f, Ltk.Ink, TextAlignmentOptions.Right);
+                var card = Ltk.Box(window, x, 140f + i * 61f, 440f, 58f, Ltk.Card).transform;
+                Ltk.Text(card, 14f, 2f, 270f, 30f, plan.name, 24f, Ltk.Ink);
+                Ltk.Text(card, 276f, 2f, 150f, 30f, record.Games > 0 ? $"{record.wins}승 {record.losses}패" : "기록 없음", 20f, Ltk.Purple, TextAlignmentOptions.Right);
+                Ltk.Box(card, 14f, 36f, 330f, 16f, Ltk.Shade);
+                if (record.wins > 0) Ltk.Box(card, 14f, 36f, Mathf.Max(30f, 330f * record.Rate), 16f, record.Rate >= 0.5f ? Ltk.Green : Ltk.Red);
+                Ltk.Text(card, 352f, 30f, 74f, 26f, record.Games > 0 ? $"{Mathf.RoundToInt(record.Rate * 100f)}%" : "-", 20f, Ltk.Ink, TextAlignmentOptions.Right);
             }
         }
         Ltk.Text(window, 30f, 762f, 1340f, 28f, "이 컴퓨터에서 끝까지 치른 경기만 셉니다. 봇 대 봇으로 여러 판 돌리면 금방 쌓입니다.", 20f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -101,7 +101,7 @@ public class ArenaUI : MonoBehaviour
     }
 
     private static Color FinisherColor(string finisher) =>
-        finisher == "속결" ? Ltk.Red : finisher == "한 방" ? Ltk.Orange : finisher == "조이기" ? Ltk.Green : Ltk.Purple;
+        finisher == "속결" || finisher == "사냥" ? Ltk.Red : finisher == "성장" ? Ltk.Blue : finisher == "균형" ? Ltk.Green : finisher == "한 방" ? Ltk.Orange : finisher == "조이기" ? Ltk.Green : Ltk.Purple;
 
     private void DrawLobby()
     {
@@ -124,12 +124,12 @@ public class ArenaUI : MonoBehaviour
             {
                 int plan = i;
                 bool on = Arena.Plan[team] == i;
-                var row = Ltk.Button(panel, x, 120f + (i + 1) * 74f, 262f, 71f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                var row = Ltk.Button(panel, x, 120f + (i + 1) * 53f, 262f, 51f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                      () => { Arena.Plan[side] = plan; DrawLobby(); }).transform;
-                if (i < 0) { Ltk.Text(row, 10f, 16f, 242f, 38f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
-                Line(row, 3f, StrategyBook.Humanic[i]);
-                Line(row, 25f, StrategyBook.Demonic[i]);
-                Line(row, 47f, StrategyBook.Angelic[i]);
+                if (i < 0) { Ltk.Text(row, 10f, 8f, 242f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
+                Line(row, 1f, StrategyBook.Humanic[i]);
+                Line(row, 17f, StrategyBook.Demonic[i]);
+                Line(row, 33f, StrategyBook.Angelic[i]);
             }
         }
 
@@ -161,9 +161,9 @@ public class ArenaUI : MonoBehaviour
 
     private static void Line(Transform row, float y, StrategyBook.Plan plan)
     {
-        var chip = Ltk.Box(row, 8f, y + 1f, 62f, 20f, FinisherColor(plan.finisher));
-        Ltk.Text(chip.transform, 2f, 0f, 58f, 20f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(row, 76f, y, 178f, 22f, plan.name, 18f, Ltk.Ink);
+        var chip = Ltk.Box(row, 8f, y + 1f, 62f, 15f, FinisherColor(plan.finisher));
+        Ltk.Text(chip.transform, 2f, -1f, 58f, 17f, plan.finisher == "말려 죽이기" ? "말리기" : plan.finisher, 14f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(row, 76f, y - 1f, 178f, 18f, plan.name, 18f, Ltk.Ink);
     }
 
     private void DrawScore()

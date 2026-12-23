@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
@@ -103,9 +103,9 @@ public class UpgradeSlot : MonoBehaviour
             
             // 기름이 필요 없는 경우 철만 표시
             if (_data.oilCost > 0)
-                costText.text = $"<color={ironColor}>{_data.ironCost}Fe</color> / <color={oilColor}>{_data.oilCost}Oil</color>";
+                costText.text = $"<color={ironColor}>철 {_data.ironCost}</color> / <color={oilColor}>기름 {_data.oilCost}</color>";
             else
-                costText.text = $"<color={ironColor}>{_data.ironCost}Fe</color>";
+                costText.text = $"<color={ironColor}>철 {_data.ironCost}</color>";
         }
         else
         {

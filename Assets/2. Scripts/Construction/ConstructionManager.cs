@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro; 
@@ -97,7 +97,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
         if (data != null)
         {
-            buildButtonInfoText.text = $"{data.unitName}\n<size=70%>Fe:{data.ironCost}</size>";
+            buildButtonInfoText.text = $"{data.unitName}\n<size=70%>철 {data.ironCost}</size>";
         }
     }
 

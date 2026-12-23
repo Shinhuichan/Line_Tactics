@@ -123,7 +123,8 @@ public class StrategyDirector : MonoBehaviour
         {
             judgeTimer = 0f;
             JudgeBattle();
-            if (Level != Difficulty.Level.Easy) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team]);
+            if (Level != Difficulty.Level.Easy) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team], plan.finisher == "사냥");
+            if (Level == Difficulty.Level.Hard) PunishBoom();
         }
 
         bool attackNow = brain.State == TacticalState.Attack;
@@ -285,6 +286,24 @@ public class StrategyDirector : MonoBehaviour
         if (unit.botLane < 0) unit.botLane = split[t] ? assigned++ % 2 : attackLane[t];
         float x = unit.botLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X;
         return new Vector3(x, 0f, 0f);
+    }
+
+    private bool punished;
+
+    private void PunishBoom()
+    {
+        float time = SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
+        if (punished || plan.finisher == "사냥" || plan.finisher == "성장" || time < 60f || time > 360f) return;
+        int theirs = 0, army = 0;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.CompareTag(MyTag)) continue;
+            if (UnitKinds.IsWorker(u.unitType)) theirs++; else if (!u.IsStaticUnit) army++;
+        }
+        if (theirs < 14 || army > theirs / 2) return;
+        punished = true;
+        Adopt(StrategyBook.Of(race)[8], time);
+        brain.SwitchStrategy(StrategyBook.Build(plan, phase, race, true), "일꾼 불리기 저격");
     }
 
     private void CountOpponent(out int melee, out int ranged, out int flying)

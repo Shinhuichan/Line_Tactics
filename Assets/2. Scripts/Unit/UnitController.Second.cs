@@ -166,7 +166,7 @@ public partial class UnitController
                                     Vector3.Distance(u.transform.position, transform.position) <= 1f) &&
             NearestFoe(1f) == null) damage *= 0.8f;
         foreach (var zone in zones)
-            if (zone.armorBreak > 0f && Time.time < zone.until && zone.team != gameObject.tag &&
+            if (!Immune && zone.armorBreak > 0f && Time.time < zone.until && zone.team != gameObject.tag &&
                 Vector3.Distance(zone.where, transform.position) <= zone.radius)
             {
                 damage *= (50f + defense) / (50f + Mathf.Max(0f, defense - zone.armorBreak));

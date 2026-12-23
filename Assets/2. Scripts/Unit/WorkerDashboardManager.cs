@@ -128,7 +128,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
             }
         }
 
-        totalIdleText.text = $"Idle Workers: {idleCount}";
+        totalIdleText.text = $"쉬는 일꾼: {idleCount}";
     }
 
     // --- 🎮 버튼 기능 구현 ---

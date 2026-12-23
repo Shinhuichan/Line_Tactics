@@ -84,6 +84,18 @@ public class VerticalScrollCamera : MonoBehaviour
             }
         }
 
+        // 가로 화면에서는 A/D, 좌우 화살표, 좌우 가장자리로도 움직인다.
+        if (Mathf.Abs(transform.eulerAngles.z) > 1f)
+        {
+            moveY += Input.GetAxisRaw("Horizontal") * keyboardSpeed * GameSettings.CameraSpeed;
+            if (useEdgeScrolling && GameSettings.EdgeScroll)
+            {
+                float x = Input.mousePosition.x;
+                if (x >= Screen.width - edgeThickness) moveY += edgeScrollSpeed * GameSettings.CameraSpeed;
+                else if (x <= edgeThickness) moveY -= edgeScrollSpeed * GameSettings.CameraSpeed;
+            }
+        }
+
         // 3. 목표 위치 갱신 (프레임 보정 적용)
         // X, Z는 현재 위치 고정, Y만 변경
         _targetPosition += Vector3.up * moveY * Time.unscaledDeltaTime; // 배속과 일시정지에 영향받지 않는다

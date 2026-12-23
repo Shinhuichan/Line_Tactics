@@ -397,7 +397,7 @@ public class GameHUD : MonoBehaviour
     {
         GUI.Box(new Rect((width - 640) * 0.5f, 230, 640, 540),
             "조작 방법\n\nF 총공격   C 전진   V 후퇴   G 갈래 바꾸기\n" +
-            "Q/E 또는 맨 앞 거점 누르기: 왼쪽/오른쪽 버티기\n" +
+            "Q/E 또는 맨 앞 거점 누르기: 위쪽/아래쪽 버티기\n" +
             "Space 일시정지   Tab 배속 순환   1/2/3 배속\n" +
             "W/S 또는 화면 가장자리: 카메라 이동\n" +
             "B 본진 보기   N 마지막 경보 위치   Esc 창 닫기\n" +

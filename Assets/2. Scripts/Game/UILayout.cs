@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -301,7 +301,7 @@ public class UILayout : MonoBehaviour
             Label("Btn_Retreat", "후퇴 (V)");
             Label("Btn_Advance", "전진 (C)");
             // 전체 버티기 단추는 갈래 고르기로 쓴다. 버티기는 거점을 눌러서 한다.
-            Label("Btn_Siege", "갈래: 왼쪽 (G)");
+            Label("Btn_Siege", "갈래: 위쪽 (G)");
             var lane = ui.TryGetValue("Btn_Siege", out var siege) ? siege.GetComponent<Button>() : null;
             if (lane != null)
             {
@@ -396,7 +396,7 @@ public class UILayout : MonoBehaviour
         scroller = FindFirstObjectByType<VerticalScrollCamera>();
         if (scroller == null) return;
         var view = scroller.GetComponent<Camera>();
-        if (view == null || !view.orthographic) return;
+        if (view == null || !view.orthographic || Mathf.Abs(view.transform.eulerAngles.z) > 1f) return; // 가로 화면은 지도 전체가 보인다
         float canvasHeight = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
         scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_SLOT) / canvasHeight;
         // 위쪽도 정보창 높이만큼 더 올라가서 적 본진이 창 아래로 보이게 한다.

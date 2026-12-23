@@ -878,8 +878,12 @@ public partial class UnitController : MonoBehaviour
     }
 
     // 🐍 [신규] 회복 불가 부여 (메두사 등에서 호출)
+    // 성채 유닛은 어떤 상태 이상에도 걸리지 않는다.
+    public bool Immune => UnitKinds.IsCastle(unitType);
+
     public void ApplyUnhealable(float duration)
     {
+        if (Immune) return;
         // 기계 유닛도 회복 불가(수리 불가) 상태는 걸릴 수 있다고 가정 (필요 시 isMechanical 체크 추가)
         isUnhealable = true;
         unhealableTimer = duration;
@@ -953,6 +957,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyPetrify(float durationBeforeBreak = 1.5f)
     {
+        if (Immune) return;
         if (isDead || isPetrified) return; // 이미 죽었거나 돌이면 무시
 
         StartCoroutine(PetrifyRoutine(durationBeforeBreak));
@@ -1003,6 +1008,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplySleep()
     {
+        if (Immune) return;
         if (isDead) return;
 
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 수면 면역
@@ -1031,6 +1037,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyStun(float duration)
     {
+        if (Immune) return;
         if (isDead) return;
 
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 기절 면역
@@ -1080,6 +1087,7 @@ public partial class UnitController : MonoBehaviour
     // 1. 넉백 (밀쳐내기)
     public void ApplyKnockback(Vector3 pushDirection, float distance, float duration = 0.2f)
     {
+        if (Immune) return;
         if (isDead) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
@@ -1089,6 +1097,7 @@ public partial class UnitController : MonoBehaviour
     // 2. 당기기 (Pull) - 작살병 전용
     public void ApplyPull(Vector3 pullSourcePos, float distance, float duration = 0.5f)
     {
+        if (Immune) return;
         if (isDead) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
@@ -1117,6 +1126,7 @@ public partial class UnitController : MonoBehaviour
     // 🐢 [신규] 둔화 적용 (강한 효과 우선 법칙)
     public void ApplySlow(float intensity)
     {
+        if (Immune) return;
         if (isDead) return;
 
         // 1. 처음 걸릴 때
@@ -1215,6 +1225,7 @@ public partial class UnitController : MonoBehaviour
     // ⚡ [신규] 감전 부여 (노포병 등에서 호출)
     public void ApplyShock(float duration)
     {
+        if (Immune) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
 
@@ -1366,6 +1377,7 @@ public partial class UnitController : MonoBehaviour
     // ☠️ 외부에서 독을 걸 때 호출
     public void ApplyPoison()
     {
+        if (Immune) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 중독 면역
         if (isMechanical) return;
 
@@ -1415,6 +1427,7 @@ public partial class UnitController : MonoBehaviour
     // 🔥 [수정] 매개변수 제거 (상수 사용)
     public void ApplyBurn()
     {
+        if (Immune) return;
         isBurning = true;
         burnTimer = BURN_DURATION; // 상수값 3.0f 사용
         
@@ -1504,7 +1517,7 @@ public partial class UnitController : MonoBehaviour
         // 체력바 회전 고정
         if (hpSlider != null)
         {
-            hpSlider.transform.rotation = Quaternion.identity;
+            hpSlider.transform.rotation = Camera.main != null ? Camera.main.transform.rotation : Quaternion.identity;
         }
     }
 
@@ -2183,7 +2196,7 @@ public partial class UnitController : MonoBehaviour
         if (isPoisoned) finalDamage *= (1.0f + POISON_AMP_RATIO);
 
         // 🩸 [핵심 수정] 살육의 나팔 패널티: 받는 피해 5% 증가
-        if (HasTrumpeterBuff && isSlaughterBuffActive)
+        if (!Immune && HasTrumpeterBuff && isSlaughterBuffActive)
         {
             finalDamage *= 1.05f; 
         }
@@ -2318,6 +2331,7 @@ public partial class UnitController : MonoBehaviour
 
     public void ApplyKnockback(Vector3 direction, float force)
     {
+        if (Immune) return;
         // 🛑 [버그 수정] 이미 죽었거나 비활성화된 상태면 넉백 코루틴 실행 불가
         if (isDead || !gameObject.activeInHierarchy) return;
 

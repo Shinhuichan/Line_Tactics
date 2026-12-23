@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
@@ -29,7 +29,7 @@ public class RaceSelectionUI : MonoBehaviour
                 raceTitleText.color = new Color(1f, 0.8f, 0.2f); // 금색
                 break;
             case "Random":
-                raceTitleText.text = "무작위 (Random)";
+                raceTitleText.text = "무작위";
                 raceDescText.text = "운명에 맡깁니다.\n자신 있는 분들만 선택하세요!";
                 raceTitleText.color = Color.white;
                 break;

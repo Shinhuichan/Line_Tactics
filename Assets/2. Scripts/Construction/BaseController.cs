@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using System.Collections.Generic;
 using System.Linq;
@@ -217,7 +217,7 @@ public class BaseController : MonoBehaviour
 
         if (string.IsNullOrEmpty(baseName))
         {
-            baseName = isOutpost ? "Outpost" : "Command Center";
+            baseName = isOutpost ? "거점" : "본진";
         }
 
         if (isConstructed)

@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 설계 문서의 종족별 전략 7개. 초반(0~5분), 중반(5~12분), 후반(12분~)마다 조합, 연구, 공격 조건이 바뀐다.
+// 설계 문서의 종족별 전략 7개와 일꾼 운영 전략 3개(성장, 사냥, 균형). 초반(0~5분), 중반(5~12분), 후반(12분~)마다 조합, 연구, 공격 조건이 바뀐다.
 // 실행할 때 기존 BotStrategyData 형태로 만들어 봇에게 넘긴다. 수치를 고치려면 이 표만 보면 된다.
 public static class StrategyBook
 {
@@ -74,6 +74,21 @@ public static class StrategyBook
             new Phase("Swordsman:4,Spearman:3,Archer:3", "Protection", 9999f, 99, 0.5f),
             new Phase("Swordsman:5,Spearman:4,Archer:5,FlagBearer:1,Healer:1", "Protection,Fury", 520f, 15, 0.2f),
             new Phase("Swordsman:6,Spearman:4,Archer:6,FlagBearer:2,Healer:2", "Shockwave,FireArrow", 730f, 18, 0.1f)),
+        new Plan("일꾼 대폭발", "성장", Counter.AntiAir, 22, 30f, false,
+            "Worker:8,Shielder:2,Worker:4",
+            new Phase("Shielder:4,Archer:3", "IronWall", 9999f, 99, 0.5f),
+            new Phase("Shielder:5,Archer:6,Ballista:2,Healer:2", "Protection", 480f, 14, 0.3f),
+            new Phase("Shielder:6,Cavalry:5,Ballista:4,Archer:6,Healer:2", "Shockwave,HitAndRun", 730f, 18, 0.2f)),
+        new Plan("일꾼 사냥", "사냥", Counter.Ranged, 12, 8f, true,
+            "Worker:4,Assassin:2,Swordsman:3,Worker:2",
+            new Phase("Assassin:4,Swordsman:5", "Assassination,Fury", 150f, 7, 0.2f),
+            new Phase("Assassin:5,Cavalry:4,Swordsman:6", "Assassination,HitAndRun", 330f, 10, 0.25f),
+            new Phase("Cavalry:6,Assassin:5,Swordsman:8,Healer:2,Ballista:2", "HitAndRun", 730f, 12, 0.25f)),
+        new Plan("수비와 일꾼", "균형", Counter.Melee, 16, 16f, false,
+            "Worker:4,BaseArcher:1,Shielder:2,Worker:3",
+            new Phase("Shielder:3,Archer:4", "IronWall", 360f, 8, 0.4f),
+            new Phase("Shielder:4,Archer:6,Spearman:4,Healer:2", "Protection,Shockwave", 500f, 14, 0.35f),
+            new Phase("Shielder:5,Archer:6,Spearman:4,Ballista:3,Healer:2", "FireArrow,Shockwave", 730f, 18, 0.25f)),
     };
 
     public static readonly Plan[] Demonic =
@@ -113,6 +128,21 @@ public static class StrategyBook
             new Phase("Gluttony:4,Corpse:3,Corpse:2", "Omnivore", 9999f, 99, 0.5f),
             new Phase("Gluttony:5,Harpooner:3,Corpse:3,Harpooner:2,Corpse:2", "Omnivore,EnhancedHarpoon", 430f, 11, 0.35f),
             new Phase("Gluttony:5,Giant:3,Harpooner:2,Corpse:3,Harpooner:3", "GiantGrowth_1", 730f, 13, 0.2f)),
+        new Plan("번식하는 둥지", "성장", Counter.AntiAir, 22, 30f, false,
+            "Slave:8,Corpse:2,Slave:4",
+            new Phase("Corpse:5,Harpooner:2", "RottenStench", 9999f, 99, 0.5f),
+            new Phase("Corpse:6,Harpooner:4,Medusa:2", "RottenStench,EnhancedHarpoon", 480f, 12, 0.3f),
+            new Phase("Giant:4,Corpse:6,Harpooner:4,Medusa:3", "GiantGrowth_1,ViperVenom", 730f, 15, 0.2f)),
+        new Plan("노예 사냥", "사냥", Counter.Ranged, 12, 8f, true,
+            "Slave:3,Skirmisher:4,Slave:2",
+            new Phase("Skirmisher:8,Bomber:2", "Frenzy", 120f, 8, 0.2f),
+            new Phase("Skirmisher:8,Bomber:4,Gargoyle:2,Corpse:4", "Frenzy,Kamikaze", 320f, 9, 0.25f),
+            new Phase("Skirmisher:8,Bomber:5,Gargoyle:3,Corpse:4", "Kamikaze", 730f, 13, 0.2f)),
+        new Plan("썩은 울타리", "균형", Counter.Melee, 16, 16f, false,
+            "Slave:4,BaseCorpse:1,Corpse:2,Slave:3",
+            new Phase("Corpse:4,Harpooner:3", "RottenStench", 360f, 7, 0.4f),
+            new Phase("Corpse:6,Harpooner:4,Medusa:2", "EnhancedHarpoon,RottenStench", 500f, 12, 0.35f),
+            new Phase("Corpse:6,Harpooner:4,Medusa:3,Trumpeter:1", "ViperVenom,SlaughterHorn", 730f, 14, 0.25f)),
     };
 
     public static readonly Plan[] Angelic =
@@ -152,6 +182,21 @@ public static class StrategyBook
             new Phase("Warden:5,Radiant:3", "SHIELD_CYCLE", 9999f, 99, 0.5f),
             new Phase("Bulwark:4,Guardian:2,Radiant:4", "SHIELD_CYCLE,ANGEL_SHIELD_1", 600f, 10, 0.3f),
             new Phase("Seraph:3,Bulwark:4,Guardian:2,Radiant:4", "SERAPH_FLAME,COCOON_WARMTH", 780f, 11, 0.2f)),
+        new Plan("성소의 번영", "성장", Counter.AntiAir, 22, 30f, false,
+            "AngelServant:8,Warden:2,AngelServant:4",
+            new Phase("Warden:4,Radiant:3", "SHIELD_CYCLE", 9999f, 99, 0.5f),
+            new Phase("Bulwark:3,Radiant:5,Guardian:2", "SHIELD_CYCLE,IRON_VOW", 480f, 10, 0.3f),
+            new Phase("Seraph:2,Bulwark:4,Radiant:6,Guardian:2", "ANGEL_SHIELD_1,FOCUS_LIGHT", 730f, 13, 0.2f)),
+        new Plan("조용한 사냥", "사냥", Counter.Ranged, 9, 6f, true,
+            "AngelServant:3,Warden:3",
+            new Phase("Warden:6", "LEAP_SEAL", 130f, 4, 0.3f),
+            new Phase("Warden:5,Phantom:5", "DEEP_SHADOW,SHADOW_SWAP", 330f, 7, 0.3f),
+            new Phase("Warden:6,Phantom:7,Choir:2", "ANGEL_ATK_1", 730f, 11, 0.25f)),
+        new Plan("성채와 봉사", "균형", Counter.Melee, 16, 16f, false,
+            "AngelServant:4,Sentinel:1,Warden:3,AngelServant:3",
+            new Phase("Warden:4,Radiant:3", "IRON_VOW", 360f, 6, 0.4f),
+            new Phase("Bulwark:3,Radiant:5,Warden:3,Choir:2", "ANGEL_ATK_1", 500f, 11, 0.35f),
+            new Phase("Bulwark:4,Radiant:6,Guardian:2,Choir:2", "ANGEL_SHIELD_1,ANGEL_ATK_2", 730f, 13, 0.25f)),
     };
 
     public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : race == UnitRace.Angelic ? Angelic : Humanic;
@@ -164,7 +209,7 @@ public static class StrategyBook
             return level == Difficulty.Level.Easy ? new[] { 0, 1, 6 } : new[] { 0, 2, 3, 4 };
         if (level == Difficulty.Level.Easy) return demonic ? new[] { 3, 5, 6 } : new[] { 0, 4, 6 };
         if (level == Difficulty.Level.Hard) return demonic ? new[] { 0, 1, 2, 4 } : new[] { 1, 2, 3, 5 };
-        return new[] { 0, 1, 2, 3, 4, 5, 6 };
+        return new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
     }
 
     public static int PhaseAt(float seconds) => seconds < MID_START ? 0 : seconds < LATE_START ? 1 : 2;

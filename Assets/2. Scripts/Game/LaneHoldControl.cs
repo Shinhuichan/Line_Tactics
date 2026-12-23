@@ -98,7 +98,7 @@ public class LaneHoldControl : MonoBehaviour
         {
             bool left = LaneHold.Front(LaneMap.LEFT) == b, right = LaneHold.Front(LaneMap.RIGHT) == b;
             bool on = left ? LaneHold.IsHeld(LaneMap.LEFT) : LaneHold.IsHeld(LaneMap.RIGHT);
-            string where = left && right ? "양쪽" : left ? "왼쪽" : "오른쪽";
+            string where = left && right ? "양쪽" : left ? "위쪽" : "아래쪽";
             text = on ? where + " 버티기!" : where + " 버티기 해제";
         }
         if (FloatingTextManager.I != null) FloatingTextManager.I.ShowText(b.transform.position, text, Color.white, 36);

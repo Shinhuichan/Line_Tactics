@@ -88,12 +88,30 @@ public class Feedback : MonoBehaviour
         renderer.sprite = sprite;
         renderer.color = color;
         renderer.sortingOrder = 90;
+        if (Camera.main != null) renderer.transform.rotation = Camera.main.transform.rotation;
         return renderer;
     }
 
+    // 배속하면 같은 소리가 몇 배로 몰려 뒤로 밀려 들린다. 소리마다 통로를 하나만 두어 새 소리가 앞 소리를 끊고,
+    // 실제 시간 기준으로 최소 간격을 둔다.
+    private readonly System.Collections.Generic.Dictionary<AudioClip, AudioSource> voices = new System.Collections.Generic.Dictionary<AudioClip, AudioSource>();
+    private readonly System.Collections.Generic.Dictionary<AudioClip, float> ready = new System.Collections.Generic.Dictionary<AudioClip, float>();
+
     private void Play(AudioClip clip, float volume)
     {
-        if (!muted && GameSettings.Sound && audioSource != null && clip != null) audioSource.PlayOneShot(clip, volume * GameSettings.Volume * 1.25f);
+        if (muted || !GameSettings.Sound || clip == null) return;
+        ready.TryGetValue(clip, out float at);
+        if (Time.unscaledTime < at) return;
+        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash ? 0.6f : clip == hit ? 0.15f : 0.2f);
+        if (!voices.TryGetValue(clip, out var voice))
+        {
+            voices[clip] = voice = gameObject.AddComponent<AudioSource>();
+            voice.playOnAwake = false;
+            voice.clip = clip;
+        }
+        voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f);
+        voice.Stop();
+        voice.Play();
     }
 
     private void OnSignal(Signals.Kind kind, Vector3 position, Vector3? from)
@@ -154,7 +172,7 @@ public class Feedback : MonoBehaviour
             var color = mark.renderer.color;
             color.a = Mathf.Clamp01((mark.life - mark.age) * 3f);
             mark.renderer.color = color;
-            if (mark.bounce) mark.renderer.transform.position = mark.at + Vector3.up * Mathf.Abs(Mathf.Sin(mark.age * 9f)) * (1.6f - mark.age);
+            if (mark.bounce) mark.renderer.transform.position = mark.at + Camera.main.transform.up * Mathf.Abs(Mathf.Sin(mark.age * 9f)) * (1.6f - mark.age);
         }
 
         // 생산 집결지에는 깃발을 계속 세워 둔다.
@@ -163,7 +181,10 @@ public class Feedback : MonoBehaviour
         if (rallyFlag != null)
         {
             rallyFlag.enabled = rally != null;
-            if (rally != null) rallyFlag.transform.position = rally.transform.position + new Vector3(2f, 0.5f, 0f);
+            if (rally != null) {
+                var turn = Camera.main.transform.rotation;
+                rallyFlag.transform.SetPositionAndRotation(rally.transform.position + turn * new Vector3(2f, 0.5f, 0f), turn);
+            }
         }
     }
 
