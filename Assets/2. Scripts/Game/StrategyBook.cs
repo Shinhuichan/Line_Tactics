@@ -201,13 +201,13 @@ public static class StrategyBook
 
     public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : race == UnitRace.Angelic ? Angelic : Humanic;
 
-    // 쉬움과 어려움이 고르는 전략. 보통 난이도 모의 대전(전략마다 5판, 2026-12-24)에서 많이 진 셋과 많이 이긴 넷이다.
+    // 쉬움과 어려움이 고르는 전략. 보통 난이도 모의 대전(전략마다 72판 이상, 2026-12-24)에서 많이 진 셋과 많이 이긴 넷이다.
     // 전략 자체는 바꾸지 않는다. 어려움은 상대에 맞춰 갈아탈 때도 이 넷 안에서만 고른다.
     public static int[] Pool(UnitRace race, Difficulty.Level level)
     {
         bool demonic = race == UnitRace.Demonic, angelic = race == UnitRace.Angelic;
-        if (level == Difficulty.Level.Easy) return angelic ? new[] { 5, 6, 7 } : demonic ? new[] { 3, 7, 9 } : new[] { 3, 6, 7 };
-        if (level == Difficulty.Level.Hard) return angelic ? new[] { 0, 1, 3, 8 } : demonic ? new[] { 0, 4, 5, 8 } : new[] { 1, 4, 5, 8 };
+        if (level == Difficulty.Level.Easy) return angelic ? new[] { 6, 7, 9 } : demonic ? new[] { 1, 3, 7 } : new[] { 1, 7, 9 };
+        if (level == Difficulty.Level.Hard) return angelic ? new[] { 0, 1, 4, 8 } : demonic ? new[] { 0, 2, 4, 6 } : new[] { 2, 4, 5, 8 };
         return new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
     }
 

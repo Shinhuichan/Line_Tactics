@@ -126,7 +126,7 @@ public class PlayerProductionManager : MonoBehaviour
 
     public void EnqueueStep(BuildStep step)
     {
-        buildQueue.Enqueue(step);
+        buildQueue.Enqueue(BotHelpers.Useful(step, brain.myTeamTag));
     }
 
     private void ProcessProductionQueue()
@@ -222,6 +222,15 @@ public class PlayerProductionManager : MonoBehaviour
                         else { buildQueue.Dequeue(); return; }
                     }
                 }
+            }
+
+            // 기름을 기다리는 동안 남는 철은 놀리지 않고 철만 드는 병력에 쓴다.
+            if (!isSuccess && nextStep.stepType != BuildStepType.Expansion &&
+                BotHelpers.SpareUnit(teamTag, reservedIron, reservedOil, out var spare) && TryPurchaseUnit((int)spare))
+            {
+                spawnTimer = 0f;
+                Difficulty.Used(0);
+                return;
             }
 
             if (isSuccess)
