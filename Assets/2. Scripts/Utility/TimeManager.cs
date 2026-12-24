@@ -36,6 +36,8 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         if (Input.GetKeyDown(KeyCode.Space)) TogglePause();
         if (Input.GetKeyDown(KeyCode.Tab)) CycleSpeed();
         
+        if (ProductionKeys.Held) return; // Y를 누른 동안 숫자키는 생산에 쓴다
+
         // 숫자키 1~4로 배속 직접 지정
         if (Input.GetKeyDown(KeyCode.Alpha1)) SetSpeed(0);
         if (Input.GetKeyDown(KeyCode.Alpha2)) SetSpeed(1);

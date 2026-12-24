@@ -747,7 +747,9 @@ public class UILayout : MonoBehaviour
             string blocked = slot.unit == null ? null
                 : SpawnManager.I.Orders("Player").Count >= GameRules.QUEUE_LIMIT ? "예약 가득"
                 : SpawnManager.I.IsPopulationFull("Player", data.type) ? "인구 초과" : null;
-            if (blocked != null) slot.label.text = $"{data.unitName}\n<color=#c0271a>{blocked}</color>";
+            string key = slot.unit != null && ProductionKeys.Held ? ProductionKeys.Name(slot.unit.unitIndex) : null;
+            if (key != null) slot.label.text = $"<color=#1553c0>[{key}]</color> {slot.label.text}";
+            if (blocked != null) slot.label.text = $"{(key != null ? $"<color=#1553c0>[{key}]</color> " : "")}{data.unitName}\n<color=#c0271a>{blocked}</color>";
             slot.time.text = seconds > 0f ? $"{seconds}초" : "";
 
             float ratio = iron > 0 ? Mathf.Clamp01((float)ResourceManager.I.currentIron / iron) : 1f;

@@ -191,34 +191,39 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
             if (Input.GetKeyDown(KeyCode.K)) ChangeMiniMap();
-            if (Input.GetKeyDown(KeyCode.Alpha9) && (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)))
+            int card = ProductionKeys.Pressed();
+            if (card >= 0) ProduceByKey(card, shift);
+            if (!ProductionKeys.Held)
             {
-                int next = 1 - ArmySquads.Lane(0);
-                for (int i = 0; i < ArmySquads.COUNT; i++)
-                    if (ArmySquads.Lane(i) != next) ArmySquads.SwitchLane(i);
-                AddAlert($"모든 분대: {LaneMap.Name(next)} 갈래");
-            }
-            else
-            // 9: 모든 분대 전진, 0: 모든 분대 후퇴
-            if (Input.GetKeyDown(KeyCode.Alpha9) || Input.GetKeyDown(KeyCode.Alpha0))
-            {
-                bool back = Input.GetKeyDown(KeyCode.Alpha0);
-                TakeCommand();
-                for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, back ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);
-                AddAlert(back ? "모든 분대 후퇴" : "모든 분대 전진");
-            }
-            // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴, Ctrl과 함께 누르면 갈래 바꾸기
-            for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
-                if (Input.GetKeyDown(KeyCode.Alpha5 + i))
+                if (Input.GetKeyDown(KeyCode.Alpha9) && (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)))
                 {
-                    if (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl))
-                    {
-                        ArmySquads.SwitchLane(i);
-                        AddAlert($"분대 {i + 1}: {LaneMap.Name(ArmySquads.Lane(i))} 갈래");
-                    }
-                    else if (Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt)) LookAtSquad(i);
-                    else OrderSquad(i, shift);
+                    int next = 1 - ArmySquads.Lane(0);
+                    for (int i = 0; i < ArmySquads.COUNT; i++)
+                        if (ArmySquads.Lane(i) != next) ArmySquads.SwitchLane(i);
+                    AddAlert($"모든 분대: {LaneMap.Name(next)} 갈래");
                 }
+                else
+                // 9: 모든 분대 전진, 0: 모든 분대 후퇴
+                if (Input.GetKeyDown(KeyCode.Alpha9) || Input.GetKeyDown(KeyCode.Alpha0))
+                {
+                    bool back = Input.GetKeyDown(KeyCode.Alpha0);
+                    TakeCommand();
+                    for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, back ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);
+                    AddAlert(back ? "모든 분대 후퇴" : "모든 분대 전진");
+                }
+                // 5~8: 분대 1~4 전진, Shift와 함께 누르면 후퇴, Ctrl과 함께 누르면 갈래 바꾸기
+                for (int i = 0; i < ArmySquads.COUNT && i < 4; i++)
+                    if (Input.GetKeyDown(KeyCode.Alpha5 + i))
+                    {
+                        if (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl))
+                        {
+                            ArmySquads.SwitchLane(i);
+                            AddAlert($"분대 {i + 1}: {LaneMap.Name(ArmySquads.Lane(i))} 갈래");
+                        }
+                        else if (Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt)) LookAtSquad(i);
+                        else OrderSquad(i, shift);
+                    }
+            }
         }
         if (Input.GetKeyDown(KeyCode.N) && places.Count > 0)
         {
@@ -551,6 +556,12 @@ public class GameHUD : MonoBehaviour
             AddAlert("철재 창고가 가득 찼습니다");
             fullCooldown = 45f;
         }
+    }
+
+    private void ProduceByKey(int index, bool five)
+    {
+        if (SpawnManager.I == null || SpawnManager.I.GetUnitData(index) == null) return;
+        for (int i = 0; i < (five ? 5 : 1); i++) SpawnManager.I.SpawnUnit(index);
     }
 
     private void ChangeMiniMap()
@@ -979,6 +990,7 @@ public class GameHUD : MonoBehaviour
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
+            "Y 누른 채 1~9, 0: 생산 (Shift: 5개)\n" +
             "K 작은 지도(확대할 때, 항상, 끔)   작은 지도 누르기·끌기: 그곳 보기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
