@@ -15,8 +15,11 @@ public static class NetSnapshot
     // 마지막으로 보낸 뒤 쓰러진 유닛. 0 = 상대에게, 1 = 관전자에게 보낼 것
     private static readonly List<int>[] fallen = { new List<int>(), new List<int>() };
 
+    public static bool Recording; // 다시 보기를 담는 중(Game/Replay.cs)
+
     public static void Reset()
     {
+        Recording = false;
         fallen[0].Clear();
         fallen[1].Clear();
         UnitController.OnDied -= Note;
@@ -25,7 +28,7 @@ public static class NetSnapshot
 
     private static void Note(UnitController u)
     {
-        if (!Versus.Hosting || u == null) return;
+        if (!Versus.Hosting && !Recording || u == null) return;
         foreach (var list in fallen) if (list.Count < 500) list.Add(u.netId);
     }
 
@@ -206,10 +209,11 @@ public static class NetSnapshot
         WriteResearch(w, team);
 
         var command = TacticalCommandManager.Of(team);
-        w.Write((byte)command.currentState);
-        w.Write((byte)Mathf.Clamp(command.currentRallyIndex, 0, 10));
-        w.Write((byte)command.currentLane);
-        w.Write((byte)((command.watching ? 1 : 0) | (command.retreating ? 2 : 0)));
+        // 혼자 하는 판을 다시 보기로 담을 때 적 편(봇)에는 명령 객체가 없다.
+        w.Write((byte)(command != null ? command.currentState : default));
+        w.Write((byte)Mathf.Clamp(command != null ? command.currentRallyIndex : 0, 0, 10));
+        w.Write((byte)(command != null ? command.currentLane : 0));
+        w.Write((byte)(command != null ? (command.watching ? 1 : 0) | (command.retreating ? 2 : 0) : 0));
 
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {

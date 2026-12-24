@@ -132,7 +132,8 @@ public class GameHUD : MonoBehaviour
         {
             greeted = true;
             muted = GameSettings.Muted;
-            if (Versus.Active) AddAlert(Versus.Watching ? $"방장 {RaceName(GameManager.I.playerRace)} 대 참가자 {RaceName(GameManager.I.enemyRace)}" : $"상대: {RaceName(GameManager.I.enemyRace)} · 멀티 대전");
+            if (Replay.Playing) AddAlert("경기 다시 보기: Space 정지, 1~4 배속, [ ] 30초 이동");
+            else if (Versus.Active) AddAlert(Versus.Watching ? $"방장 {RaceName(GameManager.I.playerRace)} 대 참가자 {RaceName(GameManager.I.enemyRace)}" : $"상대: {RaceName(GameManager.I.enemyRace)} · 멀티 대전");
             else if (!Arena.Enabled) AddAlert($"상대: {RaceName(GameManager.I.enemyRace)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
         }
         if (greeted && muted != GameSettings.Muted)
@@ -1164,6 +1165,7 @@ public class GameHUD : MonoBehaviour
 
     private void DrawVersusBar(float width)
     {
+        if (Replay.Playing) { DrawReplayBar(width); return; }
         bool watching = Versus.Watching;
         if (HudBlock.Button(new Rect(width - 68f, 10f, 58f, Bar), TouchInput.Active ? "메뉴" : "?"))
         {
@@ -1179,6 +1181,25 @@ public class GameHUD : MonoBehaviour
         if (watching) return;
         if (HudBlock.Button(new Rect(width - 386f, 10f, 130f, Bar), Versus.PausedBy == 0 ? "계속" : $"정지 ({Versus.PausesLeft[0]})")) TimeManager.I.TogglePause();
         if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+    }
+
+    // 다시 보기의 위쪽 단추와 지금 시각
+    private void DrawReplayBar(float width)
+    {
+        if (HudBlock.Button(new Rect(width - 108f, 10f, 98f, Bar), "나가기")) Replay.Stop();
+        if (HudBlock.Button(new Rect(width - 178f, 10f, 64f, Bar), "+30초")) Replay.Jump(Replay.JUMP);
+        if (HudBlock.Button(new Rect(width - 248f, 10f, 64f, Bar), $"x{Replay.Speeds[Replay.Speed]:0}")) Replay.SetSpeed((Replay.Speed + 1) % Replay.Speeds.Length);
+        if (HudBlock.Button(new Rect(width - 328f, 10f, 74f, Bar), Replay.Paused ? "재생" : "정지")) Replay.TogglePause();
+        if (HudBlock.Button(new Rect(width - 398f, 10f, 64f, Bar), "-30초")) Replay.Jump(-Replay.JUMP);
+        var box = new Rect(width - 398f, 62f, 388f, 36f);
+        HudBlock.Add(box);
+        GUI.Box(box, "");
+        float done = Replay.Length > 0f ? Mathf.Clamp01(Replay.At / Replay.Length) : 0f;
+        GUI.color = new Color(1f, 0.85f, 0.3f, 0.55f);
+        GUI.DrawTexture(new Rect(box.x + 4f, box.y + 4f, (box.width - 8f) * done, box.height - 8f), Texture2D.whiteTexture);
+        GUI.color = Color.white;
+        GUI.Label(new Rect(box.x, box.y + 3f, box.width, 30f), $"다시 보기  {Clock(Replay.At)} / {Clock(Replay.Length)}",
+                  new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter });
     }
 
     private static bool AutoPause
@@ -1389,7 +1410,8 @@ public class GameHUD : MonoBehaviour
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
         if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
         if (Modes.Active && Modes.Result.Length > 0) headline = Modes.Result;
-        if (Versus.Active) headline = Versus.Headline(win);
+        if (Replay.Playing) headline = win ? "다시 보기 끝: 내 편 승리" : "다시 보기 끝: 적 편 승리";
+        else if (Versus.Active) headline = Versus.Headline(win);
         else if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
@@ -1408,7 +1430,8 @@ public class GameHUD : MonoBehaviour
         string tip = watched || Versus.Active || Practice.Active ? null : MatchStats.NextTip(playTime, Research("Player"));
         var fresh = Achievements.Fresh;
         // 새 업적이 있으면 그 줄에 업적을 보여 주고, 없을 때만 다음에 해 볼 것을 알려 준다.
-        string note = Versus.Active ? Versus.RoomLine
+        string note = Replay.Playing ? "지난 경기를 다시 본 것입니다. 전적에는 남지 않습니다."
+            : Versus.Active ? Versus.RoomLine
             : !watched && fresh.Count > 0
             ? $"새 업적({Achievements.Count}/{Achievements.All.Length}): " + string.Join(", ", fresh.GetRange(0, Mathf.Min(3, fresh.Count))) + (fresh.Count > 3 ? $" 외 {fresh.Count - 3}개" : "")
             : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
@@ -1549,6 +1572,14 @@ public class GameHUD : MonoBehaviour
 
     private void DrawResultButtons(Rect box)
     {
+        if (Replay.Playing)
+        {
+            if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
+            if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), "처음부터 다시 보기")) Replay.Play();
+            if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로 (L)")) Replay.Stop();
+            return;
+        }
+        if (!Versus.Active && Replay.Available && HudBlock.Button(new Rect(box.x, box.y - 44f, 260f, 38f), "이 경기 다시 보기")) Replay.Play();
         if (Versus.Active)
         {
             if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
@@ -1574,6 +1605,7 @@ public class GameHUD : MonoBehaviour
     // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.
     private static void BackToLobby()
     {
+        if (Replay.Playing) { Replay.Stop(); return; }
         if (Versus.Active) { Versus.Quit(); return; }
         Arena.Running = false;
         LobbyUI.Go(LobbyUI.Screens.Home);
@@ -1586,6 +1618,7 @@ public class GameHUD : MonoBehaviour
     private string Career()
     {
         if (career != null) return career;
+        if (Replay.Playing) return career = "다시 보기";
         if (Versus.Watching) return career = "멀티 관전";
         if (Versus.Active) return career = $"멀티 전적 {VersusRecord.Line()}";
         string race = RaceName(GameManager.I.playerRace);

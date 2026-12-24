@@ -16,7 +16,7 @@ public class Spectator : MonoBehaviour
     public static bool Locked => (Arena.Enabled || Versus.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
 
     // 두 편을 부르는 말. 멀티 대전 관전에서는 어느 편도 '내 편'이 아니다.
-    public static string SideName(int team) => Versus.Watching ? team == 0 ? "방장" : "참가자" : team == 0 ? "내 편" : "적";
+    public static string SideName(int team) => Versus.Watching && !Replay.Playing ? team == 0 ? "방장" : "참가자" : team == 0 ? "내 편" : "적";
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
     private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto, Unit } // MyMain, EnemyMain: 한 편의 본대 따라보기
@@ -1099,7 +1099,7 @@ public class Spectator : MonoBehaviour
     {
         string tag = team == 0 ? "Player" : "Enemy";
         var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
-        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b>" + (Versus.Watching ? "" : $" · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
+        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b>" + (Replay.Playing ? Replay.ArenaTape || team == 1 ? $" · {Replay.Plan(team)}" : "" : Versus.Watching ? "" : $" · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
         int iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
         int oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
 
@@ -1137,7 +1137,7 @@ public class Spectator : MonoBehaviour
 
         for (int i = 0; i < SQUADS; i++) DrawSquad(team, i, army);
         var guards = army.Where(u => u.botTower).ToList();
-        if (Versus.Watching) towerLine[team].text = NetMirror.Rest(team).Length > 0 ? "<b>그 밖</b>  " + NetMirror.Rest(team) : "";
+        if (Versus.Watching && !(Replay.Playing && Replay.ArenaTape)) towerLine[team].text = NetMirror.Rest(team).Length > 0 ? "<b>그 밖</b>  " + NetMirror.Rest(team) : "";
         else towerLine[team].text = guards.Count == 0 ? "" : "<b>감시탑 분견대</b>  " + string.Join(", ", guards.GroupBy(u => u.unitType).Select(g => $"{Name(g.Key)} {g.Count()}"));
 
         var orders = SpawnManager.I.Orders(tag);
@@ -1157,7 +1157,7 @@ public class Spectator : MonoBehaviour
         }
     }
 
-    private static string SquadName(int team, int index) => Versus.Watching ? NetMirror.SquadName(team, index) : BotSquads.Names[index];
+    private static string SquadName(int team, int index) => Versus.Watching && !(Replay.Playing && Replay.ArenaTape) ? NetMirror.SquadName(team, index) : BotSquads.Names[index];
 
     // 분대 한 칸: 할 일과 구성원. 구성원은 종류별 초상과 수로 보여 준다.
     private void DrawSquad(int team, int index, List<UnitController> army)

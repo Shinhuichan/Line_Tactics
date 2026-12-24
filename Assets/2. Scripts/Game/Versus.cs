@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 // 1대1 멀티 대전의 진행: 누가 어느 자리에 있는지, 명령을 어디로 보낼지, 일시정지, 끊김, 끝.
 // 방장 PC(Host)가 모든 계산을 한다. 상대(Guest)와 관전자(Watcher)의 PC는 받은 상태를 그리기만 한다(Puppet).
 // 상대 PC에서는 편이 뒤바뀌어 자기가 "Player"로 보이므로, 혼자 할 때의 화면을 그대로 쓴다.
-public static class Versus
+public static partial class Versus
 {
     public enum Side { None, Host, Guest, Watcher }
     public static Side Me { get; private set; }
@@ -17,6 +17,18 @@ public static class Versus
     public static bool Hosting => Me == Side.Host;
     public static bool Puppet => Me == Side.Guest || Me == Side.Watcher;
     public static bool Watching => Me == Side.Watcher;
+
+    // 다시 보기(Game/Replay.cs): 방 없이 관전 화면처럼 그린다.
+    public static void AsViewer()
+    {
+        Me = Side.Watcher;
+        Room = null;
+        Received = Voided = false;
+        PausedBy = -1;
+        WaitTime = PauseTime = lostFor = 0f;
+        Ending = Cause.Razed;
+    }
+    public static void Seen() => Received = true;
 
     // 그 편을 사람이 지휘하는가
     public static bool Human(string team) => team == "Enemy" ? Hosting : !PlayerBot.AutoPlaying;

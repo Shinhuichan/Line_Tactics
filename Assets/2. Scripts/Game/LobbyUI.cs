@@ -134,8 +134,11 @@ public class LobbyUI : MonoBehaviour
             Ltk.Button(panel, 60f, 278f, 480f, 76f, $"도전 과제 ({Challenge.Cleared}/{Challenge.All.Length})", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
             Ltk.Button(panel, 60f, 364f, 480f, 76f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
             Ltk.Button(panel, 60f, 450f, 480f, 76f, $"기록실 · 업적 {Achievements.Count}/{Achievements.All.Length}", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
-            Ltk.Button(panel, 60f, 536f, 480f, 76f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
-            Ltk.Button(panel, 60f, 622f, 480f, 76f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
+            // 다시 볼 경기가 있으면 백과사전과 환경설정을 한 줄로 모은다.
+            bool tape = Replay.Available;
+            Ltk.Button(panel, 60f, 536f, tape ? 236f : 480f, 76f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
+            Ltk.Button(panel, tape ? 304f : 60f, tape ? 536f : 622f, tape ? 236f : 480f, 76f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
+            if (tape) Ltk.Button(panel, 60f, 622f, 480f, 76f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink, () => Replay.Play(), 30f);
             Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
