@@ -304,12 +304,17 @@ public class MenuUI : MonoBehaviour
         image.raycastTarget = false;
     }
 
+    private bool detailed; // 능력치 대신 자세한 설명
+
     private void Detail(Entry entry, List<Entry> all)
     {
         var d = entry.data;
         var card = Ltk.Box(body, 676f, 60f, 692f, 690f, Ltk.Card).transform;
         Icon(card, 22f, 22f, 150f, d.icon);
-        Ltk.Text(card, 190f, 22f, 480f, 48f, d.unitName, 34f, Ltk.Ink);
+        Ltk.Text(card, 190f, 22f, 300f, 48f, d.unitName, 34f, Ltk.Ink);
+        string guide = entry.kind == "본진" || entry.kind == "확장 거점" ? UnitGuide.Base(entry.kind == "확장 거점", d.race) : UnitGuide.Of(d.type);
+        if (guide != null)
+            Ltk.Button(card, 500f, 22f, 170f, 46f, detailed ? "능력치 보기" : "자세한 설명", Ltk.Gold, Ltk.Ink, () => { detailed = !detailed; Draw(); }, 20f);
 
         var tags = new List<(string, Color)> { (entry.kind, Ltk.Purple) };
         bool idle = UnitKinds.CannotAttack(d.type) || entry.kind == "본진" || entry.kind == "확장 거점";
@@ -343,14 +348,25 @@ public class MenuUI : MonoBehaviour
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
 
+        if (detailed && guide != null)
+        {
+            var guideText = Ltk.Text(card, 22f, 176f, 648f, 500f, guide, 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            guideText.textWrappingMode = TextWrappingModes.Normal;
+            guideText.enableAutoSizing = true;
+            guideText.fontSizeMin = 17f;
+            guideText.fontSizeMax = 20f;
+            return;
+        }
+
         var about = Ltk.Text(card, 22f, 188f, 648f, 110f,
                              (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + Source(d.type), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         about.textWrappingMode = TextWrappingModes.Normal;
 
         // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
         float y = 314f;
-        Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
-        if (d.shield > 0f) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
+        if (UnitKinds.IsCastle(d.type)) { Ltk.Text(card, 22f, y, 648f, 32f, "무적이라 체력과 보호막이 없습니다", 20f, Ltk.Ink); y += 36f; }
+        else Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
+        if (d.shield > 0f && !UnitKinds.IsCastle(d.type)) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
         Bar(card, ref y, "방어력", d.defense, Max(all, building, u => u.defense), Ltk.Blue, $"{d.defense:0}");
         if (building) return;
         if (idle)
@@ -462,7 +478,7 @@ public class MenuUI : MonoBehaviour
             { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞, 모든 거점 버티기 (안에서 회복)" },
             { $"{Hotkeys.Name(Hotkeys.Act.Advance)} / {Hotkeys.Name(Hotkeys.Act.Retreat)}", "전진, 후퇴" }, { Hotkeys.Name(Hotkeys.Act.Lane), "갈래 바꾸기" },
             { $"{Hotkeys.Name(Hotkeys.Act.HoldTop)} / {Hotkeys.Name(Hotkeys.Act.HoldBottom)}", "위쪽, 아래쪽 버티기" },
-            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { $"{Hotkeys.Name(Hotkeys.Act.Tower)} / {Hotkeys.Name(Hotkeys.Act.Stance)}", "감시탑으로, 교전 방식" }, { "Space / Tab", "일시정지, 배속" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 수비병" }, { $"{Hotkeys.Name(Hotkeys.Act.Tower)} / {Hotkeys.Name(Hotkeys.Act.Stance)}", "감시탑으로, 교전 방식" }, { "Space / Tab", "일시정지, 배속" },
             { "WASD / 휠 / X", "이동, 확대·축소, 중앙" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
             { $"{Hotkeys.Name(Hotkeys.Act.Produce)}+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };

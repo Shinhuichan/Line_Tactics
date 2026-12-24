@@ -106,8 +106,10 @@ public class PlayerProductionManager : MonoBehaviour
         workerTimer += Time.deltaTime;
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
+        if (brain.autoPlay) CastleCare.Run(brain.myTeamTag);
+        if (brain.autoPlay && Difficulty.Researches(0)) RaceUpgrades.BotStorage(brain.myTeamTag);
         savingForBase = brain.autoPlay && ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
-        bool mayHire = !savingForBase || care.Count < WorkerCare.CORE_WORKERS;
+        bool mayHire = !savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag);
         savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
         if (bought) {  }
     }

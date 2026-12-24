@@ -8,11 +8,23 @@ public class WorkerCare
     public const int MAIN_WORKERS = 12, OUTPOST_WORKERS = 8, RICH_OUTPOST_WORKERS = 12, MAX_WORKERS = 40;
     private const float SAVE_AFTER = 15f;
     public const int CORE_WORKERS = 10;
+    public const int CORE_PER_OUTPOST = 6; // 거점이 완공될 때마다 병력과 따지지 않고 뽑는 일꾼이 이만큼 는다
+    public static int GrowTeams = 3;       // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
     private const int CORE_ARMY = 6;
 
     private readonly string team;
     private float careTimer, lastBought;
     private readonly List<WorkerAbility> workers = new List<WorkerAbility>();
+
+    // 병력 수와 상관없이 먼저 채우는 일꾼 수
+    public static int Core(string team)
+    {
+        if ((GrowTeams & (team == "Enemy" ? 2 : 1)) == 0) return CORE_WORKERS;
+        int outposts = 0;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(team) && Productive(b)) outposts++;
+        return CORE_WORKERS + CORE_PER_OUTPOST * outposts;
+    }
 
     public int Target { get; private set; }
     public int Count { get; private set; } // 살아 있는 일꾼과 예약 중인 일꾼
@@ -109,7 +121,8 @@ public class WorkerCare
         if (Count >= Target) { lastBought = Time.time; return false; }
 
         // 기본 인원을 채운 뒤에는 병력도 함께 는다. 일꾼 값이 비싼 종족이 일꾼만 뽑다 무너지지 않게.
-        if (Count >= CORE_WORKERS && ArmyCount() < Count - CORE_WORKERS + CORE_ARMY) return false;
+        int core = Core(team);
+        if (Count >= core && ArmyCount() < Count - core + CORE_ARMY) return false;
 
         // 절반 아래로 떨어지면 비상: 한꺼번에 여럿 예약하고 병력보다 먼저 만든다.
         bool crisis = Count < Target / 2;

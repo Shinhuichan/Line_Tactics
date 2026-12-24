@@ -53,7 +53,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 스탯 텍스트 생성: 항목마다 한 줄
         StringBuilder sb = new StringBuilder();
-        AppendStats(sb, data.type, FormatStat("체력", data.hp), data.shield > 0f ? FormatStat("보호막", data.shield) : null,
+        AppendStats(sb, data.type, UnitKinds.IsCastle(data.type) ? "<color=#c25a00>무적</color>" : FormatStat("체력", data.hp), !UnitKinds.IsCastle(data.type) && data.shield > 0f ? FormatStat("보호막", data.shield) : null,
                     data.attackDamage, data.defense, data.moveSpeed, data.attackRange, data.attackCooldown, data.detectRange);
         if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type)) AppendAir(sb, data);
         if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
@@ -126,7 +126,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         }
         
         int castles = SpawnManager.CastleCount(baseCtrl);
-        if (castles > 0) sb.AppendLine($"성채 유닛: <color=#24222c>{castles}</color>");
+        if (castles > 0) sb.AppendLine($"수비병: <color=#24222c>{castles}명</color>");
 
         // 4. 할당된 일꾼 수
         sb.AppendLine($"일꾼: <color=#24222c>{baseCtrl.assignedWorkers.Count}</color>");
@@ -191,8 +191,9 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 실시간 스탯: 버프와 연구가 반영된 값을 항목마다 한 줄씩
         StringBuilder sb = new StringBuilder();
-        AppendStats(sb, unit.unitType, FormatStat("체력", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"),
-                    unit.maxShield > 0f ? FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}") : null,
+        bool guard = UnitKinds.IsCastle(unit.unitType);
+        AppendStats(sb, unit.unitType, guard ? "<color=#c25a00>무적</color>" : FormatStat("체력", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"),
+                    !guard && unit.maxShield > 0f ? FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}") : null,
                     unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange);
         if (!UnitKinds.CannotAttack(unit.unitType) && !UnitKinds.IsWorker(unit.unitType)) AppendAir(sb, staticData);
         if (ArmyPower.Counts(unit)) sb.Append($"\n<color=#6b5d4f>전투력 {ArmyPower.Of(unit, 0f):0}</color>");

@@ -19,7 +19,7 @@ public static class Achievements
         new Entry("population", "대군", "인구 120 도달"),
         new Entry("doctrine", "두 갈래 가르침", "한 종족의 교리 두 가지를 모두 연구해 보기 (두 판에 걸쳐)"),
         new Entry("workers", "빈틈없는 살림", "일꾼을 한 명도 잃지 않고 승리"),
-        new Entry("nocastle", "맨몸의 성", "성채 유닛 없이 승리"),
+        new Entry("nocastle", "맨몸의 성", "수비병 없이 승리"),
         new Entry("hard", "강적을 넘어", "어려움 난이도에서 승리"),
         new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
         new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),

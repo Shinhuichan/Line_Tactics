@@ -393,10 +393,11 @@ public static class NetSnapshot
         {
             var s = MatchStats.Sides[t];
             foreach (int v in new[] { s.iron, s.oil, s.army, s.workers, s.lostArmy, s.lostWorkers, s.kills, s.peakArmy, s.outpostsBuilt, s.outpostsLost, s.castles, s.works, s.razed, s.peakOutposts, s.peakPopulation }) w.Write(v);
-            foreach (float v in new[] { s.centerSeconds, s.towerSeconds, s.firstOutpost, s.damage, s.repaired, s.powerNow, s.peakPower, s.idleSeconds, s.fullSeconds }) w.Write(v);
+            foreach (float v in new[] { s.centerSeconds, s.towerSeconds, s.firstOutpost, s.damage, s.repaired, s.powerNow, s.peakPower, s.idleSeconds, s.fullSeconds, s.outputNow, s.peakOutput }) w.Write(v);
             w.Write(s.history.Count); foreach (int v in s.history) w.Write(v);
             w.Write(s.lostMarks.Count); foreach (int v in s.lostMarks) w.Write(v);
             w.Write(s.power.Count); foreach (float v in s.power) w.Write(v);
+            w.Write(s.output.Count); foreach (float v in s.output) w.Write(v);
             foreach (var table in new[] { s.produced, s.made, s.died })
             {
                 w.Write(table.Count);
@@ -419,11 +420,12 @@ public static class NetSnapshot
                 kills = r.ReadInt32(), peakArmy = r.ReadInt32(), outpostsBuilt = r.ReadInt32(), outpostsLost = r.ReadInt32(), castles = r.ReadInt32(),
                 works = r.ReadInt32(), razed = r.ReadInt32(), peakOutposts = r.ReadInt32(), peakPopulation = r.ReadInt32(),
                 centerSeconds = r.ReadSingle(), towerSeconds = r.ReadSingle(), firstOutpost = r.ReadSingle(), damage = r.ReadSingle(), repaired = r.ReadSingle(),
-                powerNow = r.ReadSingle(), peakPower = r.ReadSingle(), idleSeconds = r.ReadSingle(), fullSeconds = r.ReadSingle()
+                powerNow = r.ReadSingle(), peakPower = r.ReadSingle(), idleSeconds = r.ReadSingle(), fullSeconds = r.ReadSingle(), outputNow = r.ReadSingle(), peakOutput = r.ReadSingle()
             };
             for (int n = r.ReadInt32(); n > 0; n--) s.history.Add(r.ReadInt32());
             for (int n = r.ReadInt32(); n > 0; n--) s.lostMarks.Add(r.ReadInt32());
             for (int n = r.ReadInt32(); n > 0; n--) s.power.Add(r.ReadSingle());
+            for (int n = r.ReadInt32(); n > 0; n--) s.output.Add(r.ReadSingle());
             foreach (var table in new[] { s.produced, s.made, s.died })
                 for (int n = r.ReadInt32(); n > 0; n--) { string name = r.ReadString(); table[name] = r.ReadInt32(); }
             MatchStats.Sides[side] = s;

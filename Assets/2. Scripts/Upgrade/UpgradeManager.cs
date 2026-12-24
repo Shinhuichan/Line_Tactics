@@ -131,6 +131,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         {
             if (!string.IsNullOrEmpty(data.specialAbilityKey))
                 faction.activeAbilityKeys.Add(data.specialAbilityKey);
+            RaceUpgrades.Expand(teamTag, data.specialAbilityKey);
         }
 
         if (teamTag == "Player" && announce) { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Upgrade, Vector3.zero); }

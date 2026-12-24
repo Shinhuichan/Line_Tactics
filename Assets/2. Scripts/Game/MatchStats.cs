@@ -18,6 +18,9 @@ public class MatchStats : MonoBehaviour
         public readonly List<int> lostMarks = new List<int>(); // 거점을 잃은 때(병력 기록의 몇 번째인지)
         public readonly List<float> power = new List<float>(); // 5초마다의 전투력
         public float powerNow, peakPower;
+        public readonly List<float> output = new List<float>(); // 5초마다의 생산력(분당 캐낸 철재와 기름)
+        public float outputNow, peakOutput;
+        public readonly Queue<Vector2> gathered = new Queue<Vector2>(); // (경기 시간, 그때까지 캔 양)
         public float idleSeconds, fullSeconds; // 돈이 있는데 생산이 쉰 시간, 인구가 막힌 시간(내 편만)
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
@@ -76,6 +79,19 @@ public class MatchStats : MonoBehaviour
         float a = Vector2.Distance(at, mine.transform.position), c = Vector2.Distance(at, theirs.transform.position);
         float lean = a / Mathf.Max(0.01f, a + c);
         return lean < 0.38f ? "내 진영" : lean > 0.62f ? "적 진영" : "가운데";
+    }
+
+    public const float OUTPUT_WINDOW = 30f;
+
+    // 최근 30초 동안 캔 양을 1분치로 바꾼다. 쓴 것과는 상관없다.
+    public static void Output(Side side, float now)
+    {
+        side.gathered.Enqueue(new Vector2(now, side.iron + side.oil));
+        while (side.gathered.Count > 1 && now - side.gathered.Peek().x > OUTPUT_WINDOW) side.gathered.Dequeue();
+        var first = side.gathered.Peek();
+        float span = now - first.x;
+        side.outputNow = span < 5f ? 0f : (side.iron + side.oil - first.y) * 60f / span;
+        side.peakOutput = Mathf.Max(side.peakOutput, side.outputNow);
     }
 
     // 본진이 절반 아래로 깎인 때와 무너진 때
@@ -277,6 +293,9 @@ public class MatchStats : MonoBehaviour
             Sides[i].peakPower = Mathf.Max(Sides[i].peakPower, Sides[i].powerNow);
         }
         Lead(Sides[0].powerNow, Sides[1].powerNow, army[0] + army[1]);
+        for (int i = 0; i < 2; i++) Output(Sides[i], elapsed);
+        if (elapsed >= Sides[0].output.Count * 5f)
+            for (int i = 0; i < 2; i++) Sides[i].output.Add(Sides[i].outputNow);
         if (elapsed >= Sides[0].power.Count * 5f)
             for (int i = 0; i < 2; i++) Sides[i].power.Add(Sides[i].powerNow);
         foreach (var b in BaseController.activeBases)

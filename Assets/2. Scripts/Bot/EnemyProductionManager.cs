@@ -106,9 +106,11 @@ public class EnemyProductionManager : MonoBehaviour
         workerTimer += Time.deltaTime;
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
+        CastleCare.Run(brain.myTeamTag);
+        if (Difficulty.Researches(1)) RaceUpgrades.BotStorage(brain.myTeamTag);
         savingForBase = ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
         // 거점 값을 모으는 동안에는 기본 인원이 찬 일꾼 생산도 잠시 미룬다.
-        bool mayHire = Difficulty.Ready(1) && (!savingForBase || care.Count < WorkerCare.CORE_WORKERS);
+        bool mayHire = Difficulty.Ready(1) && (!savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag));
         savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
         if (bought) { Difficulty.Used(1); }
     }

@@ -661,7 +661,7 @@ public class UILayout : MonoBehaviour
             if (details && b.Cracked) tag.text += " · 균열(수리 불가)";
             else if (details && Time.time - b.workerRepairAt < 0.5f) tag.text += " · 수리 중";
             int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
-            if (guards > 0) tag.text += $" · 성채 {guards}";
+            if (guards > 0) tag.text += $" · 수비병 {guards}명";
             bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
             if (rich && !details) tag.text += "\n<size=75%>자원 2배</size>";
             // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 관전할 때만 적는다.

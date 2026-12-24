@@ -1,5 +1,4 @@
 using UnityEngine;
-using System.Collections.Generic;
 
 public class SuccubusAbility : UnitAbility
 {
@@ -7,17 +6,6 @@ public class SuccubusAbility : UnitAbility
     public float scanRange = 8.0f;     
     public float scanInterval = 0.5f;  
     private float scanTimer = 0f;
-
-    [Header("업그레이드: 수확 (Harvest)")]
-    public string harvestUpgradeKey = "HARVEST"; // 🌟 업그레이드 키
-    public float harvestRange = 4.0f;            // 사용 범위
-    public int harvestConditionCount = 3;        // 발동 조건 (수면 상태 3명 이상)
-    private const float HARVEST_COOLDOWN = 12f;  // 재운 적을 깨우지 않는 대신 드물게 쓴다. 프리팹에 저장된 옛 값(1초)은 쓰지 않는다.
-
-    private float harvestTimer = 0f;
-
-    [Header("이펙트")]
-    public GameObject harvestEffect; // 수확 발동 시 이펙트
 
     // 현재 노리고 있는 "가장 건강한" 타겟
     private GameObject priorityTarget;
@@ -35,94 +23,6 @@ public class SuccubusAbility : UnitAbility
         {
             scanTimer = 0f;
             FindHealthiestTarget();
-        }
-
-        // 2. 🌙 [신규] 수확(Harvest) 로직 체크
-        HandleHarvest();
-    }
-
-    // 🌙 수확 로직 구현
-    void HandleHarvest()
-    {
-        // 업그레이드 확인
-        if (UpgradeManager.I == null || !UpgradeManager.I.IsAbilityActive(harvestUpgradeKey, owner.tag))
-            return;
-
-        // 쿨타임 체크
-        if (harvestTimer > 0)
-        {
-            harvestTimer -= Time.deltaTime;
-            return;
-        }
-
-        // 발동 조건 체크 (범위 4 안의 수면 상태 적 3명 이상)
-        List<UnitController> sleepingEnemies = GetSleepingEnemiesInRange();
-
-        if (sleepingEnemies.Count >= harvestConditionCount)
-        {
-            CastHarvest(sleepingEnemies);
-            harvestTimer = HARVEST_COOLDOWN; // 쿨타임 적용
-        }
-    }
-
-    List<UnitController> GetSleepingEnemiesInRange()
-    {
-        List<UnitController> sleepers = new List<UnitController>();
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, harvestRange);
-
-        foreach (var hit in hits)
-        {
-            // 적군인지 확인
-            if (hit.CompareTag(owner.enemyTag))
-            {
-                UnitController enemy = hit.GetComponent<UnitController>();
-                // 살아있고 + 수면 상태인지 확인
-                if (enemy != null && !enemy.isDead && enemy.isSleeping)
-                {
-                    sleepers.Add(enemy);
-                }
-            }
-        }
-        return sleepers;
-    }
-
-    void CastHarvest(List<UnitController> targets)
-    {
-        float totalDamageDealt = 0f;
-        float damageAmount = owner.attackDamage;
-
-        foreach (var enemy in targets)
-        {
-            if (enemy == null || enemy.isDead) continue;
-
-            float hpBefore = enemy.currentHP;
-
-            // 피해 입힘 (방어력 적용됨). 깨우면 재운 보람이 없어 연구할수록 손해였다.
-            enemy.TakeDamageAsleep(damageAmount);
-
-            // 실제 입힌 피해량 계산 (방어력 등으로 깎인 수치 반영)
-            // 적이 죽었을 경우(hpBefore -> 0 이하)도 포함
-            float actualDamage = Mathf.Max(0, hpBefore - enemy.currentHP);
-            totalDamageDealt += actualDamage;
-
-            // (선택) 개별 타격 이펙트가 있다면 여기서 생성
-        }
-
-        // 💗 체력 회복 (준 피해만큼)
-        if (totalDamageDealt > 0)
-        {
-            owner.Heal(totalDamageDealt, true);
-        }
-
-        // 시각 효과
-        if (harvestEffect != null)
-        {
-            Instantiate(harvestEffect, transform.position, Quaternion.identity);
-        }
-
-        if (FloatingTextManager.I != null)
-        {
-            FloatingTextManager.I.ShowText(transform.position + Vector3.up, "Harvest!", new Color(1f, 0.4f, 0.7f), 35);
         }
     }
 
@@ -173,7 +73,7 @@ public class SuccubusAbility : UnitAbility
         if (enemy != null)
         {
             enemy.TakeDamage(owner.attackDamage, false);
-            enemy.ApplySleep();
+            enemy.ApplySleep(owner);
         }
         else
         {
@@ -190,8 +90,5 @@ public class SuccubusAbility : UnitAbility
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(transform.position, scanRange);
 
-        // 수확 범위 (분홍)
-        Gizmos.color = new Color(1f, 0.4f, 0.7f);
-        Gizmos.DrawWireSphere(transform.position, harvestRange);
     }
 }

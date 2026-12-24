@@ -267,7 +267,7 @@ public class BaseController : MonoBehaviour
 
         sallyTimer -= Time.deltaTime;
         if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
-        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType));
+        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType) && !u.recovering);
 
         if (garrisonedUnits.Count > 0) RecoverGarrison();
 
@@ -290,9 +290,12 @@ public class BaseController : MonoBehaviour
         {
             if (unit == null || unit.isDead) continue;
             if (unit.RegenInShelter(Time.deltaTime)) { any = true; Recoveries++; }
-            if (unit.shelterTime >= SHELTER_RECOVER) continue;
-            unit.shelterTime += Time.deltaTime;
-            if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
+            if (unit.shelterTime < SHELTER_RECOVER)
+            {
+                unit.shelterTime += Time.deltaTime;
+                if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
+            }
+            if (unit.recovering && unit.RecoveryDone) unit.EndRecovery();
         }
         if (!any) return;
         // 효과는 병력마다가 아니라 건물마다 한 번
@@ -432,7 +435,7 @@ public class BaseController : MonoBehaviour
         {
             UnitController unit = garrisonedUnits[i];
             if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
-            bool stays = unit != null && LaneHold.IsHeld(this);
+            bool stays = unit != null && (LaneHold.IsHeld(this) || unit.recovering);
             if (unit != null && (CompareTag("Player") || Versus.Hosting) && ArmySquads.Get(unit.squadSlot, tag) is { order: ArmySquads.Order.Hold }) stays = true;
             if (stays) continue;
             garrisonedUnits.RemoveAt(i);

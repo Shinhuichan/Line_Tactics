@@ -442,7 +442,7 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y, seen.at.x);
+            if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (수비병 {seen.castles}명 함께 잃음)" : "")}", seen.y, seen.at.x);
             else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
         // 수리가 끝난 내 건물은 한 번 알려 준다.
@@ -835,12 +835,56 @@ public class GameHUD : MonoBehaviour
         }
         DrawOffscreenThreat(width);
         DrawWorkTip();
+        DrawGarrisonTip(width);
         DrawMiniMap();
         if (notebook && !helpOpen && !Spectator.Active) DrawNotebook(width);
         if (Versus.Active) DrawNotice(width);
         else if (Time.timeScale == 0f && !helpOpen && !notebook) DrawPause(width);
         else leaveArmed = surrenderArmed = false;
         if (helpOpen) DrawHelp(width);
+    }
+
+    private readonly System.Collections.Generic.Dictionary<string, int> inside = new System.Collections.Generic.Dictionary<string, int>();
+
+    // 거점·본진에 마우스를 대면 안에서 버티는 병력과 수비병을 보여 준다. 적의 거점은 관전할 때만.
+    private void DrawGarrisonTip(float width)
+    {
+        if (helpOpen || notebook || Time.timeScale == 0f || Camera.main == null || GameSettings.MenuOpen) return;
+        Vector3 mouse = Input.mousePosition;
+        if (HudBlock.Over(mouse) || UnityEngine.EventSystems.EventSystem.current != null && UnityEngine.EventSystems.EventSystem.current.IsPointerOverGameObject()) return;
+        Vector2 point = Camera.main.ScreenToWorldPoint(mouse);
+        BaseController over = null;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isConstructed && (b.CompareTag("Player") || Spectator.Active) &&
+                Vector2.Distance(point, b.transform.position) <= (b.isOutpost ? 2.5f : 4f)) over = b;
+        if (over == null) return;
+
+        inside.Clear();
+        void Count(UnitController u)
+        {
+            string name = u.LinkedData != null ? u.LinkedData.unitName : u.unitType.ToString();
+            inside.TryGetValue(name, out int n);
+            inside[name] = n + 1;
+        }
+        foreach (var u in over.garrisonedUnits)
+            if (u != null && !u.isDead) Count(u);
+        int sheltered = 0;
+        foreach (var pair in inside) sheltered += pair.Value;
+        int guards = SpawnManager.CastleCount(over);
+        if (sheltered == 0 && guards == 0) return;
+
+        var text = new System.Text.StringBuilder(sheltered > 0 ? $"안에서 버티는 중 {sheltered}명" : "버티는 병력 없음");
+        foreach (var pair in inside) text.Append('\n').Append(pair.Key).Append(' ').Append(pair.Value);
+        if (guards > 0) text.Append($"\n수비병 {guards}명");
+
+        var style = new GUIStyle(GUI.skin.box) { fontSize = 18, alignment = TextAnchor.UpperLeft, wordWrap = false, padding = new RectOffset(12, 12, 8, 8) };
+        var content = new GUIContent(text.ToString());
+        Vector2 size = style.CalcSize(content);
+        float tall = Screen.height / scale;
+        float x = mouse.x / scale + 24f, y = (Screen.height - mouse.y) / scale + 24f;
+        if (x + size.x > width - 8f) x -= size.x + 48f;
+        if (y + size.y > tall - 8f) y -= size.y + 48f;
+        GUI.Box(new Rect(x, y, size.x, size.y), content, style);
     }
 
     private readonly List<Vector2> pings = new List<Vector2>();
@@ -860,7 +904,7 @@ public class GameHUD : MonoBehaviour
     {
         var spawn = SpawnManager.I;
         if (spawn == null || !spawn.PlacingDefense || Camera.main == null) return;
-        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"성채 유닛을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · 우클릭/Esc 취소");
+        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"수비병을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · 우클릭/Esc 취소");
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
@@ -1227,7 +1271,7 @@ public class GameHUD : MonoBehaviour
             "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
             "Space 일시정지   Tab 배속 (Shift: 거꾸로)   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
-            $"{Hotkeys.Name(Hotkeys.Act.Castle)} 성채 유닛 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
+            $"{Hotkeys.Name(Hotkeys.Act.Castle)} 수비병 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
             "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 18칸이 보임 (오른쪽 클릭: 생산 병력 집결)\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
@@ -1338,7 +1382,7 @@ public class GameHUD : MonoBehaviour
         Row("수리한 체력", $"{Mathf.RoundToInt(a.repaired)}", $"{Mathf.RoundToInt(b.repaired)}");
         Row("지은 길목 건물", $"{a.works}", $"{b.works}");
         Row("부순 길목 건물", $"{a.razed}", $"{b.razed}");
-        Row("배치한 성채 유닛", $"{a.castles}", $"{b.castles}");
+        Row("배치한 수비병", $"{a.castles}", $"{b.castles}");
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
         Row("첫 거점 시각", Clock(a.firstOutpost), Clock(b.firstOutpost));
         Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");

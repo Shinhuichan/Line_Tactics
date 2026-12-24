@@ -21,6 +21,7 @@ public class NecromancerAbility : UnitAbility
     [Header("상태 (Read Only)")]
     public List<SkeletonAbility> mySkeletons = new List<SkeletonAbility>();
     private float cooldownTimer = 0f;
+    public const float SUMMON_PACE = 0.8f; // 소환 간격을 공격 간격보다 짧게
 
     public override void Initialize(UnitController unit)
     {
@@ -59,7 +60,7 @@ public class NecromancerAbility : UnitAbility
         if (mySkeletons.Count >= currentLimit || cooldownTimer > 0) return;
 
         SummonProcess();
-        cooldownTimer = owner.attackCooldown; 
+        cooldownTimer = owner.attackCooldown * SUMMON_PACE; 
     }
 
     void SummonProcess()
