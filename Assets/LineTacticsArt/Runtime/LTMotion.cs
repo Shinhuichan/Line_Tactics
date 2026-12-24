@@ -286,13 +286,44 @@ namespace LineTacticsArt
         }
 
         /// <summary>
-        /// 버티기로 들어간 병력이 상태를 모두 회복했을 때 건물에서 부른다. at 은 건물의 위치.
+        /// 버티기로 들어간 병력의 상태 이상이 풀렸을 때 건물에서 부른다. at 은 건물의 위치.
         /// </summary>
         public static void Recover(Vector3 at)
         {
-            Color green = new Color(0.45f, 1f, 0.5f);
-            Shockwave(at - View.Up * 0.3f, 0.8f, 4f, 0.5f, green);
-            Sparkle(at + View.Up * 0.8f, 1.4f, 12, green);
+            Color clear = new Color(0.75f, 0.97f, 1f);
+            Shockwave(at - View.Up * 0.3f, 0.8f, 4f, 0.5f, clear);
+            Sparkle(at + View.Up * 0.8f, 1.4f, 10, clear);
+        }
+
+        /// <summary>안에서 체력과 보호막이 차오르는 동안 피어오르는 십자 표시.</summary>
+        public static void Mend(Vector3 at, Color color)
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                Vector3 offset = View.Right * ((i - 1) * 0.8f + Random.Range(-0.25f, 0.25f)) + View.Up * Random.Range(0.4f, 1.3f);
+                Puff p = Emit(at + offset + Vector3.back * 0.5f, View.Up * Random.Range(0.8f, 1.3f), 0.55f, 0.4f, Random.Range(0.8f, 1.1f), color, 0f, Plus());
+                if (p != null) { p.soft = true; Apply(p); }
+            }
+        }
+
+        static Sprite plus;
+
+        static Sprite Plus()
+        {
+            if (plus != null) return plus;
+            const int size = 24;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = Mathf.Abs(x + 0.5f - size / 2f), dy = Mathf.Abs(y + 0.5f - size / 2f);
+                    bool inside = (dx < 4f && dy < 10f) || (dy < 4f && dx < 10f);
+                    bool edge = (dx < 6f && dy < 12f) || (dy < 6f && dx < 12f);
+                    tex.SetPixel(x, y, inside ? Color.white : edge ? new Color(0.08f, 0.2f, 0.12f, 1f) : Color.clear);
+                }
+            tex.Apply();
+            plus = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size);
+            return plus;
         }
 
         static float cloudAt, leafAt;

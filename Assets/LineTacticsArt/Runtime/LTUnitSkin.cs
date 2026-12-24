@@ -628,9 +628,16 @@ namespace LineTacticsArt
         void OnDisable()
         {
             LeavePost();
-            // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
-            if (!ready || quitting || unit == null || !unit.isDead || !gameObject.scene.isLoaded) return;
+            if (!ready || quitting || unit == null || !gameObject.scene.isLoaded) return;
             if (body == null || View.Fogged(transform.position)) return;
+            if (!unit.isDead)
+            {
+                // 죽지 않고 꺼지면 거점 안으로 들어가는 것이다. 먼지와 옅은 잔상을 남긴다.
+                LTMotion.Dust(transform.position, 0.8f, 3);
+                LTMotion.Ghost(body, body.transform.position, new Color(1f, 1f, 1f, 0.45f), 0.3f);
+                return;
+            }
+            // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
             if (unit.unitType == UnitType.Bomber || unit.unitType == UnitType.Balloon)
             {
                 // 자폭병과 열기구는 크게 터진다.

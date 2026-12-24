@@ -44,4 +44,4 @@
 - 4차: 순간 이동 잔상, 질주 잔상, 회복 빛, 보호막 물결과 파편, 화상·독·기절 입자, 부서져 가는 기계의 연기, 일꾼이 지고 가는 자원과 납품 반짝임, 연구 완료 빛, 승리 색종이와 패배 재.
 - 6차: 탈것·기계·비행 유닛에도 두 번째 공격(`ArtSource/rigatk.py`), 새 연구 4종 아이콘.
 - 5차(다듬기): 방향 전환에 여유를 두어 깜빡임 제거, 걷기 판정과 발 빠르기를 실제 이동에 맞춤, 화면 밖 효과는 만들지 않음, 붐비거나 멀리 볼 때 꾸밈 효과 생략, 매 프레임 글자 생성 제거.
-- 관전 아이콘: `Symbols/army, squad, iron, oil, base, worker`(`ArtSource/staticons.py`). 버티기 회복 효과는 `LineTacticsArt.LTMotion.Recover(건물 위치)`.
+- 관전 아이콘: `Symbols/army, squad, iron, oil, base, worker`(`ArtSource/staticons.py`). 버티기 상태 해제 효과는 `LineTacticsArt.LTMotion.Recover(건물 위치)`, 체력·보호막이 서서히 차는 동안의 십자 표시와 균열·입성 효과는 자동.

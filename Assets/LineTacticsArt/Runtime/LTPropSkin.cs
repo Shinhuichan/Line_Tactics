@@ -15,6 +15,8 @@ namespace LineTacticsArt
         float dugAt = -10f;
         float dustAt, finishedAt = -10f;
         bool wasUnfinished, quitting;
+        float careAt, crackAt, lastMissing;
+        int lastInside;
 
         /// <summary>성채 유닛을 세울 때 쓰는, 그림의 바닥 중심과 모형 1 유닛의 월드 크기.</summary>
         public Vector3 Ground { get; private set; }
@@ -95,7 +97,7 @@ namespace LineTacticsArt
             ModelScale = world;
             t.localScale = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
             body.sortingOrder = 1;
-            if (building != null && LTMotion.Enabled) Raise(ground, world, unfinished);
+            if (building != null && LTMotion.Enabled) { Raise(ground, world, unfinished); Shelter(ground, world); }
 
             if (team != null)
             {
@@ -109,6 +111,32 @@ namespace LineTacticsArt
 
             body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
                        : wear.Hurting ? new Color(1f, 0.78f, 0.74f) : Color.white;
+        }
+
+        /// <summary>안의 병력이 차오르면 십자 표시가 피어오르고, 균열이 난 동안에는 성벽에서 돌이 떨어진다.</summary>
+        void Shelter(Vector3 ground, float world)
+        {
+            float now = Time.time;
+            if (building.Cracked && now >= crackAt)
+            {
+                crackAt = now + 0.45f;
+                Vector3 at = ground + View.Up * (world * Random.Range(0.5f, 1.2f)) + View.Right * (world * Random.Range(-0.8f, 0.8f));
+                LTMotion.Chips(at, 0.3f, 3, new Color(0.55f, 0.4f, 0.7f));
+            }
+            if (now < careAt) return;
+            careAt = now + 0.9f;
+            float missing = 0f;
+            int inside = 0;
+            foreach (var u in building.garrisonedUnits)
+            {
+                if (u == null || u.isDead) continue;
+                inside++;
+                missing += Mathf.Max(0f, u.maxHP - u.currentHP) + Mathf.Max(0f, u.maxShield - u.currentShield);
+            }
+            // 드나든 직후에는 합계가 바뀌므로 인원이 그대로일 때만 회복으로 본다.
+            if (inside > 0 && inside == lastInside && missing < lastMissing - 0.5f) LTMotion.Mend(ground, new Color(0.45f, 1f, 0.5f));
+            lastInside = inside;
+            lastMissing = missing;
         }
 
         /// <summary>캘 때마다 자원 더미가 살짝 흔들리고 조각이 튄다. 흔들릴 폭을 돌려준다.</summary>
