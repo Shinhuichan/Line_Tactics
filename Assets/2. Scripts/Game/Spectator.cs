@@ -240,7 +240,9 @@ public class Spectator : MonoBehaviour
 
     // 전투력 그래프: 오른쪽 아래에 작게, G로 크게.
     private PowerGraph smallGraph, bigGraph, outputGraph;
-    private bool showOutput; // 크게 볼 때: 전투력 대신 생산력
+    private RawImage outputImage;
+    private TextMeshProUGUI outputTitle, outputScale;
+    private RectTransform cursorLine2;
     private GameObject smallBox, bigBox;
     private RawImage smallImage, bigImage;
     private TextMeshProUGUI smallTitle, bigTitle, bigScale, bigTime;
@@ -282,22 +284,29 @@ public class Spectator : MonoBehaviour
         if (cursorBox == null) return;
         bool on = bigOpen && canvas.enabled &&
                   RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var at) &&
-                  at.x >= 0f && at.x <= 960f && at.y <= 0f && at.y >= -380f;
+                  at.x >= 0f && at.x <= 960f && at.y <= 0f && at.y >= -BOTH_HEIGHT;
         cursorBox.SetActive(on);
         if (!on) return;
         RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var point);
-        var mine = showOutput ? MatchStats.Sides[0].output : MatchStats.Sides[0].power;
-        var theirs = showOutput ? MatchStats.Sides[1].output : MatchStats.Sides[1].power;
-        int count = Mathf.Min(mine.Count, theirs.Count) + 1; // 맨 끝은 지금 값
+        var left = MatchStats.Sides[0];
+        var right = MatchStats.Sides[1];
+        int count = Mathf.Min(left.power.Count, right.power.Count) + 1; // 맨 끝은 지금 값
         int i = Mathf.Clamp(Mathf.RoundToInt(point.x / 960f * (count - 1)), 0, count - 1);
-        float a = i < count - 1 ? mine[i] : showOutput ? MatchStats.Sides[0].outputNow : MatchStats.Sides[0].powerNow;
-        float b = i < count - 1 ? theirs[i] : showOutput ? MatchStats.Sides[1].outputNow : MatchStats.Sides[1].powerNow;
+        bool now = i >= count - 1;
+        float a = now ? left.powerNow : left.power[i], b = now ? right.powerNow : right.power[i];
+        float c = now || i >= left.output.Count ? left.outputNow : left.output[i];
+        float d = now || i >= right.output.Count ? right.outputNow : right.output[i];
         float x = count > 1 ? 960f * i / (count - 1) : 0f;
-        cursorLine.anchoredPosition = new Vector2(20f + x - 1f, -74f);
-        cursorText.rectTransform.anchoredPosition = new Vector2(Mathf.Clamp(20f + x + 8f, 20f, 740f), -80f);
-        string when = i < count - 1 ? $"{i * 5 / 60}:{i * 5 % 60:00}" : "지금";
-        cursorText.text = $"<b>{when}</b>  <color=#{ColorUtility.ToHtmlStringRGB(PowerGraph.Mine)}>{a:0}</color> : <color=#{ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs)}>{b:0}</color>";
+        cursorLine.anchoredPosition = new Vector2(20f + x - 1f, -POWER_TOP);
+        cursorLine2.anchoredPosition = new Vector2(20f + x - 1f, -OUTPUT_TOP);
+        cursorText.rectTransform.anchoredPosition = new Vector2(Mathf.Clamp(20f + x + 8f, 20f, 520f), -(POWER_TOP + 6f));
+        string when = now ? "지금" : $"{i * 5 / 60}:{i * 5 % 60:00}";
+        string blue = ColorUtility.ToHtmlStringRGB(PowerGraph.Mine), red = ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs);
+        cursorText.text = $"<b>{when}</b>  전투력 <color=#{blue}>{a:0}</color> : <color=#{red}>{b:0}</color>   생산력 <color=#{blue}>{c:0}</color> : <color=#{red}>{d:0}</color>";
     }
+
+    private const float POWER_TOP = 74f, POWER_HIGH = 250f, OUTPUT_TOP = 392f, OUTPUT_HIGH = 200f;
+    private const float BOTH_HEIGHT = OUTPUT_TOP + OUTPUT_HIGH - POWER_TOP;
 
     private void BuildGraph()
     {
@@ -308,25 +317,33 @@ public class Spectator : MonoBehaviour
         smallBox = box.gameObject;
         smallTitle = Ltk.Text(box.transform, 8f, 4f, 314f, 26f, "", 18f, Ltk.Cream);
         smallImage = Picture(box.transform, 8f, 30f, 314f, 128f);
+        Clickable(box, true); // 작은 그래프를 누르면 크게
         smallGraph = new PowerGraph(314, 128);
 
-        var large = Ltk.Box(canvas.transform, 0f, 0f, 1000f, 500f, new Color(0.12f, 0.12f, 0.19f, 0.97f));
+        var large = Ltk.Box(canvas.transform, 0f, 0f, 1000f, 636f, new Color(0.12f, 0.12f, 0.19f, 0.97f));
+        Clickable(large, false);
         var middle = (RectTransform)large.transform;
         middle.anchorMin = middle.anchorMax = middle.pivot = new Vector2(0.5f, 0.5f);
         middle.anchoredPosition = new Vector2(0f, 20f);
         bigBox = large.gameObject;
         bigTitle = Ltk.Text(large.transform, 20f, 12f, 960f, 32f, "", 24f, Ltk.Cream);
         bigScale = Ltk.Text(large.transform, 20f, 46f, 700f, 26f, "", 18f, Ltk.Cream);
-        bigImage = Picture(large.transform, 20f, 74f, 960f, 380f);
-        bigGraph = new PowerGraph(960, 380);
-        outputGraph = new PowerGraph(960, 380, true);
-        bigTime = Ltk.Text(large.transform, 20f, 460f, 960f, 28f, "", 18f, Ltk.Cream);
-        var layer = Ltk.Area(large.transform, 0f, 0f, 1000f, 500f, "Cursor");
+        bigImage = Picture(large.transform, 20f, POWER_TOP, 960f, POWER_HIGH);
+        outputTitle = Ltk.Text(large.transform, 20f, 332f, 960f, 30f, "", 22f, Ltk.Cream);
+        outputScale = Ltk.Text(large.transform, 20f, 362f, 960f, 26f, "", 18f, Ltk.Cream);
+        outputImage = Picture(large.transform, 20f, OUTPUT_TOP, 960f, OUTPUT_HIGH);
+        bigGraph = new PowerGraph(960, (int)POWER_HIGH);
+        outputGraph = new PowerGraph(960, (int)OUTPUT_HIGH, true);
+        bigTime = Ltk.Text(large.transform, 20f, 600f, 960f, 28f, "", 18f, Ltk.Cream);
+        var layer = Ltk.Area(large.transform, 0f, 0f, 1000f, 636f, "Cursor");
         cursorBox = layer.gameObject;
-        var line = Ltk.Box(layer, 20f, 74f, 2f, 380f, new Color(1f, 1f, 1f, 0.7f), false);
+        var line = Ltk.Box(layer, 20f, POWER_TOP, 2f, POWER_HIGH, new Color(1f, 1f, 1f, 0.7f), false);
         line.raycastTarget = false;
         cursorLine = line.rectTransform;
-        cursorText = Ltk.Text(layer, 30f, 80f, 250f, 28f, "", 20f, Ltk.Cream);
+        var line2 = Ltk.Box(layer, 20f, OUTPUT_TOP, 2f, OUTPUT_HIGH, new Color(1f, 1f, 1f, 0.7f), false);
+        line2.raycastTarget = false;
+        cursorLine2 = line2.rectTransform;
+        cursorText = Ltk.Text(layer, 30f, 80f, 460f, 28f, "", 20f, Ltk.Cream);
         cursorBox.SetActive(false);
         bigBox.SetActive(false);
     }
@@ -344,24 +361,25 @@ public class Spectator : MonoBehaviour
         smallBox.SetActive(!bigOpen);
         bigBox.SetActive(bigOpen);
         if (!bigOpen) { smallGraph.Refresh(); smallImage.texture = smallGraph.Picture; return; }
-        if (showOutput)
-        {
-            outputGraph.Refresh();
-            bigImage.texture = outputGraph.Picture;
-            float total = mine.outputNow + theirs.outputNow;
-            int part = total > 0f ? Mathf.RoundToInt(100f * mine.outputNow / total) : 50;
-            bigTitle.text = $"<b>생산력 흐름</b>    <color=#{blue}>● 내 편 {mine.outputNow:0}</color>    <color=#{red}>● 적 {theirs.outputNow:0}</color>    우세 {part} : {100 - part}";
-            bigScale.text = $"분당 캐낸 자원   세로 맨 위 {outputGraph.Top:0}   최고 <color=#{blue}>{mine.peakOutput:0}</color> / <color=#{red}>{theirs.peakOutput:0}</color>";
-            int sec = mine.output.Count * 5;
-            bigTime.text = $"0분  →  지금 {sec / 60}:{sec % 60:00}      아래 띠: 위로 솟으면 내 편, 아래로 뻗으면 적이 앞섬      G: 닫기";
-            return;
-        }
         bigGraph.Refresh();
         bigImage.texture = bigGraph.Picture;
+        outputGraph.Refresh();
+        outputImage.texture = outputGraph.Picture;
         bigTitle.text = $"<b>전투력 흐름</b>    <color=#{blue}>● 내 편 {mine.powerNow:0}</color>    <color=#{red}>● 적 {theirs.powerNow:0}</color>    우세 {share} : {100 - share}";
         bigScale.text = $"세로 맨 위 {bigGraph.Top:0}   최고 <color=#{blue}>{mine.peakPower:0}</color> / <color=#{red}>{theirs.peakPower:0}</color>   점선: 거점을 잃은 때";
+        float total = mine.outputNow + theirs.outputNow;
+        int part = total > 0f ? Mathf.RoundToInt(100f * mine.outputNow / total) : 50;
+        outputTitle.text = $"<b>생산력 흐름</b>    <color=#{blue}>● 내 편 {mine.outputNow:0}</color>    <color=#{red}>● 적 {theirs.outputNow:0}</color>    우세 {part} : {100 - part}";
+        outputScale.text = $"분당 캐낸 자원   세로 맨 위 {outputGraph.Top:0}   최고 <color=#{blue}>{mine.peakOutput:0}</color> / <color=#{red}>{theirs.peakOutput:0}</color>";
         int seconds = mine.power.Count * 5;
-        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 내 편, 아래로 뻗으면 적이 앞섬      G: 생산력 보기";
+        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 내 편, 아래로 뻗으면 적이 앞섬      G 또는 누르기: 닫기";
+    }
+
+    private void Clickable(Image shape, bool open)
+    {
+        shape.raycastTarget = true;
+        var button = shape.gameObject.AddComponent<Button>();
+        button.onClick.AddListener(() => { bigOpen = open; DrawGraph(); });
     }
 
     // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
@@ -497,13 +515,7 @@ public class Spectator : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
-        if (Input.GetKeyDown(KeyCode.G)) // 닫힘 → 전투력 → 생산력 → 닫힘
-        {
-            if (!bigOpen) { bigOpen = true; showOutput = false; }
-            else if (!showOutput) showOutput = true;
-            else bigOpen = false;
-            DrawGraph();
-        }
+        if (Input.GetKeyDown(KeyCode.G)) { bigOpen = !bigOpen; DrawGraph(); }
         if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
         if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 

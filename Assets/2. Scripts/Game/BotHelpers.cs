@@ -30,7 +30,7 @@ public static class BotHelpers
         return worst;
     }
 
-    // 비행 적만 칠 수 있는 유닛은 비행 적을 본 뒤에만 뽑는다. 그 전에는 같은 값어치를 하는 지상 병력으로 바꾼다.
+    // 비행 적과 거인병만 칠 수 있는 유닛은 그런 적을 본 뒤에만 뽑는다. 그 전에는 같은 값어치를 하는 지상 병력으로 바꾼다.
     public static BuildStep Useful(BuildStep step, string team)
     {
         if (step.stepType != BuildStepType.Unit || step.unitType != UnitType.SkyBlade) return step;
@@ -39,7 +39,7 @@ public static class BotHelpers
         {
             if (u == null || u.isDead) continue;
             if (u.CompareTag(team)) { if (u.unitType == UnitType.SkyBlade) have++; }
-            else if (u.isFlyingUnit && !UnitKinds.IsDrone(u.unitType) && FogOfWar.Remembers(side, u)) flying++;
+            else if ((u.isFlyingUnit || UnitController.Tall(u)) && !UnitKinds.IsDrone(u.unitType) && FogOfWar.Remembers(side, u)) flying++;
         }
         if (have < flying) return step;
         step.unitType = UnitType.Warden;
