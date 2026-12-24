@@ -99,6 +99,15 @@ public static class MiniMap
 
         var blue = new Color(0.35f, 0.65f, 1f);
         var red = new Color(1f, 0.38f, 0.33f);
+        // 감시탑: 속이 빈 네모. 보이지 않는 곳의 주인은 표시하지 않는다.
+        for (int i = 0; i < Watchtower.COUNT; i++)
+        {
+            var at = Watchtower.At(i);
+            var p = Place(at.x, at.y);
+            bool known = !FogView.Active || FogOfWar.Sees("Player", at);
+            Color color = !known || Watchtower.Owner[i] == Watchtower.NONE ? new Color(0.92f, 0.9f, 0.8f) : Watchtower.Owner[i] == 0 ? blue : red;
+            Frame(new Rect(p.x - 5f, p.y - 5f, 10f, 10f), 2f, color);
+        }
         bool blink = Mathf.Repeat(Time.unscaledTime, 0.6f) < 0.3f;
         var threatened = Spectator.Active ? null : BotHelpers.FindThreatenedBase("Player");
 

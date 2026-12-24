@@ -35,6 +35,7 @@ public static class FogOfWar
     public static void Reset()
     {
         last = -1f;
+        Watchtower.Reset();
         for (int t = 0; t < 2; t++)
         {
             System.Array.Clear(seen[t], 0, seen[t].Length);
@@ -83,10 +84,14 @@ public static class FogOfWar
     {
         if (last >= 0f && Time.time >= last && Time.time - last < STEP) return;
         if (Time.time < last) Reset();
+        float passed = last >= 0f ? Time.time - last : 0f;
         last = Time.time;
+        Watchtower.Tick(passed);
         Version++;
         for (int t = 0; t < 2; t++) System.Array.Clear(seen[t], 0, seen[t].Length);
 
+        for (int i = 0; i < Watchtower.COUNT; i++)
+            if (Watchtower.Owner[i] != Watchtower.NONE) Light(Watchtower.Owner[i], Watchtower.At(i), Watchtower.SIGHT);
         foreach (var b in BaseController.activeBases)
             if (b != null) Light(Team(b.tag), b.transform.position, b.isConstructed || !b.isOutpost ? BASE_SIGHT : BUILDING_SIGHT);
         foreach (var u in UnitController.activeUnits)

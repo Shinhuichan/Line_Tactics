@@ -987,12 +987,13 @@ public class GameHUD : MonoBehaviour
             "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
             "Space 일시정지   Tab 배속 (Shift: 거꾸로)   1~4 배속(1, 2, 4, 8배)\n" +
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
-            "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
+            $"{Hotkeys.Name(Hotkeys.Act.Castle)} 성채 유닛 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
+            "감시탑: 병력이 머물거나 지나가면 차지, 둘레 12칸이 보임\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
-            "Y 누른 채 1~9, 0: 생산 (Shift: 5개)\n" +
+            $"{Hotkeys.Name(Hotkeys.Act.Produce)} 누른 채 1~9, 0: 생산 (Shift: 5개)\n" +
             "K 작은 지도(확대할 때, 항상, 끔)   작은 지도 누르기·끌기: 그곳 보기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
