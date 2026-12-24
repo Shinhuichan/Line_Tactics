@@ -13,7 +13,7 @@ public static class Difficulty
     public static Level Of(int team) => Arena.Enabled ? Arena.Levels[team] : team == 1 ? (Challenge.EasyEnemy ? Level.Easy : Modes.Active ? Modes.Level : Current) : Level.Normal;
 
     public static string Name(Level level) => level == Level.Easy ? "쉬움" : level == Level.Hard ? "어려움" : "보통";
-    public static string Label => Arena.Enabled ? $"{Name(Of(0))} 대 {Name(Of(1))}" : Name(Current);
+    public static string Label => Arena.Enabled ? $"{Name(Of(0))} 대 {Name(Of(1))}" : Name(Of(1));
     public static float Interval(int team) => Of(team) == Level.Easy ? 2f : Of(team) == Level.Hard ? 0.5f : 1f;
     public static float WaveTiming(int team) => Of(team) == Level.Easy ? 1.4f : 1f;
     public static float ExpansionWeight(int team) => Of(team) == Level.Easy ? 0.5f : Of(team) == Level.Hard ? 1.5f : 1f;
