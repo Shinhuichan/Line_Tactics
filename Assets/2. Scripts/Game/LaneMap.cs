@@ -20,15 +20,15 @@ public static class LaneMap
     public static Transform CastleOf(string tag, int lane)
     {
         if (!Team) return null;
-        Transform any = null;
-        foreach (var b in BaseController.activeBases)
-        {
-            if (b == null || b.isOutpost || !b.CompareTag(tag)) continue;
-            if (LaneOf(b.transform.position.x) == lane) return b.transform;
-            any = b.transform;
-        }
-        return any;
+        var castle = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.isConstructed && !b.IsDestroyed &&
+                                                          b.CompareTag(tag) && LaneOf(b.transform.position.x) == lane);
+        return castle != null ? castle.transform : null;
     }
+
+    // 팀전에서 플레이어와 기존 BOT의 본진(위쪽 왕성)이 무너진 상태인가. 1대1은 왕성이 무너지면 끝난다.
+    public static bool MainCastleDown(string tag) => Team && CastleOf(tag, LEFT) == null;
+
+    public static Vector3 HomeOf(string tag, int lane) => new Vector3(HomeX(lane), tag == "Player" ? -END : END, 0f);
     public static float HomeX(int lane) => !Team ? 0f : lane == LEFT ? -LANE_X : LANE_X;
 
     public static int LaneOf(float x) => x < -CENTER ? LEFT : x > CENTER ? RIGHT : -1;

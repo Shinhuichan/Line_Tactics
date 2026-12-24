@@ -116,7 +116,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         UnitRace race = GameManager.I.playerRace;
         UnitData data = GetOutpostData(race);
 
-        if (data != null)
+        if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.LEFT) == null)
+            buildButtonInfoText.text = $"본진 재건\n<size=70%>철 {data.ironCost}</size>";
+        else if (data != null)
         {
             buildButtonInfoText.text = $"{data.unitName}\n<size=70%>철 {data.ironCost}</size>";
         }
@@ -164,8 +166,61 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     }
 
     // 사람이 누른 확장: 멈춘 공사부터 잇고, 없으면 고른 갈래에서 본진에 가까운 빈 자리에 짓는다.
-    public bool Expand(string teamTag) =>
-        TryResumeAbandonedConstruction(teamTag) || TryBuildOutpost(teamTag, Vector3.zero, false);
+    public bool Expand(string teamTag)
+    {
+        if (TryResumeAbandonedConstruction(teamTag)) return true;
+        // 팀전에서 본진이 무너졌으면 본진부터 다시 짓는다.
+        if (LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.LEFT) == null) return RebuildCastle(teamTag);
+        return TryBuildOutpost(teamTag, Vector3.zero, false);
+    }
+
+    // 다시 짓는 중인 왕성
+    public BaseController CastleSite(string teamTag, int lane) => BaseController.activeBases.Find(b =>
+        b != null && !b.isOutpost && !b.IsDestroyed && b.CompareTag(teamTag) && LaneMap.LaneOf(b.transform.position.x) == lane);
+
+    // 플레이어나 기존 BOT의 본진을 제자리에 다시 짓는다. 값은 거점 하나와 같고 일꾼이 와서 지어야 한다.
+    private bool RebuildCastle(string teamTag)
+    {
+        var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        var cost = GetOutpostData(race);
+        if (cost == null) return false;
+        if (teamTag == "Player")
+        {
+            if (!ResourceManager.I.CheckCost(cost.ironCost, cost.oilCost)) return false;
+            if (!BuildCastle(teamTag, LaneMap.LEFT)) return false;
+            ResourceManager.I.SpendResource(cost.ironCost, cost.oilCost);
+        }
+        else
+        {
+            if (!EnemyResourceManager.I.CheckCost(cost.ironCost, cost.oilCost)) return false;
+            if (!BuildCastle(teamTag, LaneMap.LEFT)) return false;
+            EnemyResourceManager.I.SpendResource(cost.ironCost, cost.oilCost);
+        }
+        return true;
+    }
+
+    public bool RebuildEnemyCastle() =>
+        LaneMap.MainCastleDown("Enemy") && CastleSite("Enemy", LaneMap.LEFT) == null && RebuildCastle("Enemy");
+
+    // 값은 부른 쪽이 치른다.
+    public bool BuildCastle(string teamTag, int lane)
+    {
+        if (GameManager.I == null || outpostPrefab == null || CastleSite(teamTag, lane) != null) return false;
+        var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        UnitData data = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;
+        var outpost = GetOutpostData(race);
+        if (data == null || outpost == null) return false;
+        var made = Instantiate(outpostPrefab, LaneMap.HomeOf(teamTag, lane), teamTag == "Player" ? Quaternion.identity : Quaternion.Euler(0, 0, 180));
+        var castle = made.GetComponent<BaseController>();
+        made.tag = teamTag;
+        castle.isOutpost = false;
+        castle.Initialize(data, teamTag);
+        castle.constructionTime = outpost.constructionTime; // 거점을 짓는 만큼 걸린다
+        var standing = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b != castle);
+        if (standing != null) castle.resourceScanRange = standing.resourceScanRange;
+        DispatchWorker(castle, teamTag);
+        return true;
+    }
 
     // 고른 빈 자리에 내 거점을 짓는다. 병력을 먼저 보낸 곳에 지을 때 쓴다.
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")

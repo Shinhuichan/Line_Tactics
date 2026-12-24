@@ -378,7 +378,7 @@ public class BaseController : MonoBehaviour
         float best = float.MaxValue;
         foreach (var worker in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!worker.CompareTag(tag)) continue;
+            if (!worker.CompareTag(tag) || LaneMap.Team && worker.IsMate != TeamMate.Owns(this)) continue;
             if (worker.currentState == WorkerState.Building)
             {
                 if (worker.targetConstructionSite == this) return;
@@ -641,7 +641,9 @@ public class BaseController : MonoBehaviour
 
         // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
         // 팀전은 편의 왕성 둘이 모두 무너져야 진다.
-        bool standing = LaneMap.Team && activeBases.Exists(b => b != null && b != this && !b.isOutpost && !b.isDestroyed && b.CompareTag(tag));
+        bool standing = LaneMap.Team && activeBases.Exists(b => b != null && b != this && !b.isOutpost && b.isConstructed && !b.isDestroyed && b.CompareTag(tag));
+        if (standing && !isOutpost && CompareTag("Player") && !TeamMate.Owns(this) && UIManager.I != null)
+            UIManager.I.ShowToast("본진이 무너졌습니다. 건설 버튼으로 다시 지을 수 있습니다");
         if (!isOutpost && !standing && GameManager.I != null)
         {
             GameManager.I.OnGameEnd(CompareTag("Enemy"));

@@ -73,8 +73,23 @@ public class TeamMate : MonoBehaviour
         think -= Time.deltaTime;
         if (think > 0f) return;
         think = 1f;
+        Rebuild();
         Economy();
         Command();
+    }
+
+    // 무너진 왕성을 다시 짓는다. 적 편은 기존 BOT의 본진도 여기서 챙긴다. 플레이어의 건설 버튼 글자도 맞춘다.
+    private void Rebuild()
+    {
+        var build = ConstructionManager.I;
+        if (build == null) return;
+        if (team == "Enemy") build.RebuildEnemyCastle();
+        else build.UpdateBuildButtonUI();
+        if (Castle != null || build.CastleSite(team, LANE) != null) return;
+        var cost = build.GetOutpostData(Race);
+        if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, LANE)) return;
+        iron -= cost.ironCost;
+        oil -= cost.oilCost;
     }
 
     private void Spawn()
@@ -157,15 +172,15 @@ public class TeamMate : MonoBehaviour
     private void Expand()
     {
         var data = ConstructionManager.I.GetOutpostData(Race);
-        var castle = Castle;
-        if (data == null || castle == null || iron < data.ironCost + 150 || oil < data.oilCost) return;
+        var home = LaneMap.HomeOf(team, LANE);
+        if (data == null || Castle == null || iron < data.ironCost + 150 || oil < data.oilCost) return;
         ConstructionSpot best = null;
         foreach (var spot in ConstructionManager.I.constructionSpots)
         {
             if (spot == null || spot.isOccupied) continue;
             Vector3 p = spot.transform.position;
             if (LaneMap.LaneOf(p.x) != LANE || p.y * Forward > 1f || Threat(p, 12f)) continue;
-            if (best == null || Vector3.Distance(p, castle.position) < Vector3.Distance(best.transform.position, castle.position)) best = spot;
+            if (best == null || Vector3.Distance(p, home) < Vector3.Distance(best.transform.position, home)) best = spot;
         }
         if (best == null || !ConstructionManager.I.BuildFor(best, team, data)) return;
         iron -= data.ironCost;

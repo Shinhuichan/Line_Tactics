@@ -76,6 +76,7 @@ public partial class SpawnManager
         bool isPlayer = teamTag == "Player";
         var orders = isPlayer ? playerOrders : enemyOrders;
 
+        if (LaneMap.MainCastleDown(teamTag)) return Refuse(teamTag, "본진이 없습니다. 먼저 다시 지으세요");
         if (orders.Count >= GameRules.QUEUE_LIMIT) return Refuse(teamTag, $"예약은 {GameRules.QUEUE_LIMIT}칸까지입니다");
         if (IsPopulationFull(teamTag, data.type)) return Refuse(teamTag, "인구가 가득 찼습니다. 확장 기지를 지으세요");
 
@@ -172,7 +173,7 @@ public partial class SpawnManager
     // 대기열의 맨 앞 하나만 만든다.
     private void Produce(List<Order> orders, string teamTag)
     {
-        if (orders.Count == 0) return;
+        if (orders.Count == 0 || LaneMap.MainCastleDown(teamTag)) return; // 예약은 본진을 다시 지으면 이어진다
         orders[0].remaining -= Time.deltaTime;
         if (orders[0].remaining > 0f) return;
 

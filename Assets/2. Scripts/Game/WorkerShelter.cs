@@ -78,7 +78,7 @@ public static class WorkerShelter
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.isConstructed) continue;
-            bool losing = pushed.Contains(b), holding = Holding(b);
+            bool losing = pushed.Contains(b), holding = !(b.CompareTag("Player") && TeamMate.Owns(b)) && Holding(b); // 내 버티기 명령은 아군 일꾼에게 닿지 않는다
             var safe = losing ? Safe(b) : null;
 
             foreach (var w in b.assignedWorkers.ToArray())

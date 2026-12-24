@@ -67,7 +67,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         BaseController[] bases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
         foreach (var b in bases)
         {
-            if (b.CompareTag("Player") && b.isConstructed)
+            if (b.CompareTag("Player") && b.isConstructed && !TeamMate.Owns(b))
             {
                 list.Add(b);
             }

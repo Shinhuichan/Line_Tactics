@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public partial class SpawnManager : SingletonBehaviour<SpawnManager>
@@ -151,6 +151,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     public bool BuyDefense(string teamTag, BaseController home)
     {
         if (home == null || !home.isConstructed || !home.CompareTag(teamTag) || GetBaseDefenseData(teamTag) == null) return false;
+        if (LaneMap.MainCastleDown(teamTag)) return Refuse(teamTag, "본진이 없습니다. 먼저 다시 지으세요");
         CheckAndRefreshCosts();
         bool mine = teamTag == "Player";
         int iron = mine ? playerDefIronCost : enemyDefIronCost, oil = mine ? playerDefOilCost : enemyDefOilCost;
@@ -162,6 +163,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
     public void TrySpawnBaseDefense(string teamTag, BaseController chosen = null)
     {
+        if (LaneMap.MainCastleDown(teamTag)) return;
         // 🛠️ 소환 시도 전 비용 상태 점검 (Issue 2 해결)
         CheckAndRefreshCosts();
 
@@ -428,6 +430,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
     // 🏰 [수정] 특정 위치 성채 소환 (봇 전용 - baseDefenseUnits 사용)
     public bool TrySpawnBaseArcherAt(string teamTag, Vector3 spawnPos)
     {
+        if (LaneMap.MainCastleDown(teamTag)) return false;
         if (GameManager.I == null) return false;
         // 🛠️ 여기서도 비용 체크 전 초기화 확인
         CheckAndRefreshCosts();

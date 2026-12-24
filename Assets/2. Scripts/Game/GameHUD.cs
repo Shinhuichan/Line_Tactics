@@ -993,7 +993,8 @@ public class GameHUD : MonoBehaviour
         if (at.x >= 0f && at.x <= Screen.width && at.y >= 0f && at.y <= Screen.height) return;
         bool left = at.x < Screen.width * 0.5f;
         float y = Mathf.Clamp((Screen.height - at.y) / scale, 330f, 620f);
-        var rect = new Rect(left ? 10f : width - 330f, y, 320f, 40f);
+        var rect = new Rect(left ? 210f : width - 330f, y, 320f, 40f); // 왼쪽 끝은 건설 버튼 자리
+        for (int i = 0; i < 8 && Covers(rect); i++) rect.y -= 46f;          // 다른 창과 겹치면 위로 비킨다
         Color old = GUI.color;
         GUI.color = new Color(1f, 0.45f, 0.4f);
         if (HudBlock.Button(rect, $"{(left ? "◀" : "▶")} {BaseNames.Of(b)} 공격받음")) LookAt(b.transform.position.y, b.transform.position.x);
@@ -1037,7 +1038,7 @@ public class GameHUD : MonoBehaviour
         if (data == null || ResourceManager.I == null) return;
         foreach (var spot in build.constructionSpots)
         {
-            if (spot == null || spot.isOccupied || !ArmyAt(spot.transform.position)) continue;
+            if (spot == null || spot.isOccupied || TeamMate.Owns(spot) || !ArmyAt(spot.transform.position)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(spot.transform.position);
             if (at.x < 0f || at.x > Screen.width) continue;
             var rect = new Rect(at.x / scale - 120f, (Screen.height - at.y) / scale - 22f, 240f, 44f);
