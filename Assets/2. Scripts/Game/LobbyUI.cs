@@ -6,7 +6,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition }
     public static Screens Current = Screens.Home;
 
     private Canvas canvas;
@@ -33,6 +33,9 @@ public class LobbyUI : MonoBehaviour
         Current = screen;
         Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
         Practice.Current = -1;
+        Modes.Current = Modes.Kind.None;
+        if (screen == Screens.Daily || screen == Screens.Expedition) { Arena.Enabled = false; Arena.Running = false; }
+        if (screen == Screens.Expedition) Modes.SettleAbandoned();
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Watch) Arena.Enabled = true;
     }
@@ -112,8 +115,10 @@ public class LobbyUI : MonoBehaviour
 
         if (Current == Screens.Challenges) { DrawChallenges(); return; }
         if (Current == Screens.Courses) { DrawCourses(); return; }
+        if (Current == Screens.Daily) { DrawDaily(); return; }
+        if (Current == Screens.Expedition) { DrawExpedition(); return; }
 
-        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 660f);
+        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 780f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
         if (Current == Screens.Home)
         {
@@ -130,7 +135,75 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 330f, "연습 과정", $"적이 공격하지 않는 짧은 연습 ({Practice.DoneCount}/{Practice.All.Length} 완료)", Ltk.Card, () => Go(Screens.Courses));
         Mode(panel, 440f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
-        Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Mode(panel, 550f, "오늘의 전장", "날마다 정해지는 조합. 가장 빠른 승리를 남깁니다", Ltk.Card, () => Go(Screens.Daily));
+        Mode(panel, 660f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다", Ltk.Card, () => Go(Screens.Expedition));
+        Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
+    }
+
+    private void DrawDaily()
+    {
+        var day = Modes.Of(Modes.Today);
+        var panel = Column(510f, 180f, 900f, 640f);
+        Ltk.Text(panel, 30f, 24f, 840f, 56f, "오늘의 전장", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 90f, 840f, 34f, $"{day.seed / 10000}년 {day.seed / 100 % 100}월 {day.seed % 100}일 · 난이도 보통", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 160f, 840f, 40f, $"내 종족 {Modes.RaceName(day.mine)}   ·   상대 {Modes.RaceName(day.enemy)}", 32f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 60f, 230f, 780f, 80f, Modes.RuleText(day.rule), 28f, Ltk.Purple, TextAlignmentOptions.Center);
+        int best = Modes.Best(day.seed);
+        Ltk.Text(panel, 30f, 340f, 840f, 34f, best > 0 ? $"오늘의 가장 빠른 승리 {best / 60}:{best % 60:00}" : "오늘은 아직 이기지 못했습니다", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 200f, 420f, 500f, 90f, "도전 시작", Ltk.Gold, Ltk.Ink, () => { Modes.StartDaily(); StartMode(); }, 34f);
+        Ltk.Button(panel, 300f, 540f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    private void DrawExpedition()
+    {
+        Modes.SettleAbandoned(); // 도중에 로비로 나온 판
+        var panel = Column(410f, 110f, 1100f, 820f);
+        Ltk.Text(panel, 30f, 20f, 1040f, 56f, "원정", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (!Modes.Running)
+        {
+            Ltk.Text(panel, 30f, 100f, 1040f, 34f, "종족을 하나 골라 여섯 판을 이어서 이깁니다. 지면 원정 전체에서 한 번만 다시 할 수 있습니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            for (int i = 0; i < 3; i++)
+            {
+                int race = i;
+                Ltk.Button(panel, 70f + i * 330f, 200f, 300f, 140f, Modes.RaceName(i) + (Modes.Cleared(i) ? "\n<size=70%>원정 완료</size>" : "\n<size=70%>새 원정</size>"),
+                           Modes.Cleared(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Modes.NewExpedition(race); edits++; }, 34f);
+            }
+            Ltk.Button(panel, 400f, 730f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+            return;
+        }
+        int step = Modes.Step;
+        Ltk.Text(panel, 30f, 84f, 1040f, 34f, $"{Modes.RaceName(Modes.Race)} · 남은 재도전 {Modes.Retries}번", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        for (int i = 0; i < Modes.STAGES; i++)
+        {
+            var row = Ltk.Box(panel, 40f, 134f + i * 66f, 1020f, 60f, i == step ? Ltk.Gold : i < step ? Ltk.Shade : Ltk.Card).transform;
+            var choices = Modes.Choices(i);
+            string rule = choices != null && i > step ? $"{Challenge.All[choices[0]].name} 또는 {Challenge.All[choices[1]].name}" :
+                          Modes.StepRule(i) < 0 ? "규칙 없음" : Challenge.All[Modes.StepRule(i)].name;
+            Ltk.Text(row, 20f, 14f, 100f, 34f, $"{i + 1}전", 26f, Ltk.Ink);
+            Ltk.Text(row, 130f, 14f, 330f, 34f, $"{Difficulty.Name(Modes.StepLevel(i))} {Modes.RaceName(Modes.StepEnemy(i))}", 24f, Ltk.Ink);
+            Ltk.Text(row, 480f, 14f, 400f, 34f, rule, 24f, Ltk.Ink);
+            Ltk.Text(row, 890f, 14f, 110f, 34f, i < step ? "승리" : i == step ? "지금" : "", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+        }
+        var now = Modes.Choices(step);
+        if (now != null)
+            for (int i = 0; i < now.Length; i++)
+            {
+                int rule = now[i];
+                Ltk.Button(panel, 110f + i * 450f, 540f, 430f, 64f, (Modes.StepRule(step) == rule ? "▶ " : "") + Challenge.All[rule].name,
+                           Modes.StepRule(step) == rule ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Modes.Choose(step, rule); edits++; }, 26f);
+            }
+        Ltk.Text(panel, 30f, 612f, 1040f, 34f, Modes.StepRule(step) < 0 ? "이번 판은 규칙 없이 싸웁니다" : Challenge.All[Modes.StepRule(step)].rule, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 300f, 652f, 500f, 70f, $"{step + 1}전 시작", Ltk.Gold, Ltk.Ink, () => { if (Modes.StartExpedition()) StartMode(); else edits++; }, 32f);
+        Ltk.Button(panel, 200f, 736f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Button(panel, 600f, 736f, 300f, 60f, "새 원정 (종족 바꾸기)", Ltk.Shade, Ltk.Ink, () => { PlayerPrefs.SetInt("lt.exp.race", -1); PlayerPrefs.Save(); edits++; }, 22f);
+    }
+
+    private static void StartMode()
+    {
+        string race = Modes.MyRace == 0 ? "Humanic" : Modes.MyRace == 1 ? "Demonic" : "Angelic";
+        var cards = FindFirstObjectByType<RaceSelectionUI>();
+        if (cards != null) cards.OnClickRace(race);
+        else GameManager.I.SelectRaceAndStart(race);
     }
 
     private void DrawChallenges()

@@ -1235,6 +1235,7 @@ public class GameHUD : MonoBehaviour
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
         if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
+        if (Modes.Active && Modes.Result.Length > 0) headline = Modes.Result;
         if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);

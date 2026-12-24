@@ -23,7 +23,7 @@ public class Challenge : MonoBehaviour
         new Entry("검은 하늘", "적이 비행 병력을 앞세운 전략을 씁니다"),
         new Entry("세 종족", "휴머닉, 데모닉, 엔젤릭을 이어서 이기기"),
     };
-    private const int FIRST = 0, TWIN = 1, POOR = 2, ELITE = 3, CENTER = 4, SURVIVE = 5, RUSH = 6, ROADS = 7, SKY = 8, THREE = 9;
+    public const int FIRST = 0, TWIN = 1, POOR = 2, ELITE = 3, CENTER = 4, SURVIVE = 5, RUSH = 6, ROADS = 7, SKY = 8, THREE = 9;
     private const int FIRST_IRON = 600;
     private const int ELITE_CAP = 45, ELITE_ATTACK = 18;
     private const float SURVIVE_SECONDS = 900f, RUSH_SECONDS = 600f, CENTER_SECONDS = 180f;
@@ -31,6 +31,8 @@ public class Challenge : MonoBehaviour
     public static int Current = -1; // -1 = 보통 경기
     public static bool Active => Current >= 0 && !Arena.Enabled;
     public static string Name => Active ? All[Current].name : "";
+    // 지금 판에 걸린 규칙. 오늘의 전장과 원정은 규칙만 빌려 쓴다.
+    public static int Rule => Arena.Enabled ? -1 : Active ? Current : Modes.Rule;
 
     public static int Stage; // 세 종족 도전에서 지금 상대할 차례
 
@@ -42,7 +44,7 @@ public class Challenge : MonoBehaviour
     // 이 도전이 정한 적 전략. 정하지 않으면 -1
     public static int EnemyPlan(UnitRace race)
     {
-        if (!Active || Current != SKY) return -1;
+        if (Rule != SKY) return Modes.EnemyPlan;
         string wanted = race == UnitRace.Humanic ? "그림자와 하늘" : race == UnitRace.Demonic ? "고르곤의 시선" : "천검의 제공권";
         var plans = StrategyBook.Of(race);
         for (int i = 0; i < plans.Length; i++)
@@ -58,13 +60,13 @@ public class Challenge : MonoBehaviour
     private static int waves;
 
     // 두 갈래 도전에서 이번 공격이 갈 갈래. 상관없으면 -1
-    public static int NextLane() => Active && Current == TWIN ? waves++ % 2 : -1;
+    public static int NextLane() => Rule == TWIN ? waves++ % 2 : -1;
 
-    public static float BuildScale => Active && Current == ROADS ? 2f : 1f;
-    public static int WorkPrice(int price) => Active && Current == ROADS ? price / 2 : price;
-    public static int ArmyLimit => Active && Current == ELITE ? ELITE_CAP : int.MaxValue;
+    public static float BuildScale => Rule == ROADS ? 2f : 1f;
+    public static int WorkPrice(int price) => Rule == ROADS ? price / 2 : price;
+    public static int ArmyLimit => Rule == ELITE ? ELITE_CAP : int.MaxValue;
     // 병력 상한이 있는 판에서는 봇도 더 적은 병력으로 출발한다.
-    public static int AttackArmy(int needed) => Active && Current == ELITE ? Mathf.Min(needed, ELITE_ATTACK) : needed;
+    public static int AttackArmy(int needed) => Rule == ELITE ? Mathf.Min(needed, ELITE_ATTACK) : needed;
 
     // 이긴 난이도 중 가장 높은 것. 0 = 아직 못 깸, 1 쉬움, 2 보통, 3 어려움
     public static int Best(int index) => PlayerPrefs.GetInt("lt.challenge." + index, 0);
@@ -115,7 +117,7 @@ public class Challenge : MonoBehaviour
     {
         get
         {
-            if (!Active) return null;
+            if (!Active) return Modes.Line;
             string head = "도전 · " + Name + "   ";
             if (Current == SURVIVE) return head + "남은 시간 " + Clock(SURVIVE_SECONDS - shownPlayed);
             if (Current == RUSH) return head + "남은 시간 " + Clock(RUSH_SECONDS - shownPlayed);
@@ -140,7 +142,7 @@ public class Challenge : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (!Active || game == null || !game.isGameStarted || game.IsGameOver) return;
+        if ((!Active && !Modes.Active) || game == null || !game.isGameStarted || game.IsGameOver) return;
         float now = Time.time;
         float passed = lastTime > 0f && now > lastTime ? now - lastTime : 0f;
         lastTime = now;
@@ -151,6 +153,7 @@ public class Challenge : MonoBehaviour
         if (!begun && played >= 1f) Begin();
         if (!begun) return;
 
+        if (!Active) return;
         if (Current == CENTER) HoldCenter(passed);
         else if (Current == SURVIVE) { Remind(SURVIVE_SECONDS, "버티기"); if (played >= SURVIVE_SECONDS) game.OnGameEnd(true); }
         else if (Current == RUSH) { Remind(RUSH_SECONDS, "제한 시간"); if (played >= RUSH_SECONDS) game.OnGameEnd(false); }
@@ -159,14 +162,15 @@ public class Challenge : MonoBehaviour
     private void Begin()
     {
         begun = true;
-        if (Current == FIRST && ResourceManager.I != null) ResourceManager.I.AddResource(FIRST_IRON, 0);
-        if (Current == POOR)
+        if (Rule == FIRST && ResourceManager.I != null) ResourceManager.I.AddResource(FIRST_IRON, 0);
+        if (Rule == POOR)
             foreach (var node in Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
             {
                 node.maxAmount /= 2;
                 node.currentAmount = Mathf.Min(node.currentAmount, node.maxAmount);
             }
-        Toast($"도전 · {All[Current].name}: {All[Current].rule}");
+        if (Active) Toast($"도전 · {All[Current].name}: {All[Current].rule}");
+        else if (Rule >= 0) Toast(Modes.RuleText(Rule));
     }
 
     // 남은 시간이 5분, 1분일 때 한 번씩 알려 준다.
