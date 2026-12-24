@@ -6,7 +6,7 @@ public static class FirstGuide
     private const string KEY = "lt.guide";
     public static bool Advanced; // 이번 경기에서 전진 명령을 내렸는가
     public static bool UsedHotkey, UsedMap;
-    private static readonly bool[] done = new bool[10];
+    private static readonly bool[] done = new bool[11];
     private static readonly string[] steps =
     {
         "일꾼을 1명 더 생산해 보세요 (아래 생산 버튼)",
@@ -14,6 +14,7 @@ public static class FirstGuide
         "대기 병력 아이콘을 분대 칸에 끌어 놓아 보세요",
         "거점을 하나 확장해 보세요",
         "자원이 두 배인 중앙 거점을 지어 보세요",
+        "{감시탑} 키를 눌러 새로 열린 연결 길의 감시탑에 병력을 보내 보세요",
         "{위} 또는 {아래} 키를 눌러 맨 앞 거점에서 버티기를 해 보세요",
         "{전진} 키를 눌러 분대를 전진시켜 보세요",
         "{길목} 키를 눌러 거점 옆 길목에 건물을 지어 보세요 (일꾼이 가서 짓습니다)",
@@ -43,10 +44,11 @@ public static class FirstGuide
                 return false;
             case 3: return BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag("Player"));
             case 4: return BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag("Player") && ConstructionManager.IsCenter(b.transform.position));
-            case 5: return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
-            case 6: return Advanced;
-            case 7: return MatchStats.Sides[0].works > 0;
-            case 8: return UsedHotkey;
+            case 5: return TacticalCommandManager.I != null && TacticalCommandManager.I.watching || Watchtower.Owner[0] == 0;
+            case 6: return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
+            case 7: return Advanced;
+            case 8: return MatchStats.Sides[0].works > 0;
+            case 9: return UsedHotkey;
             default: return UsedMap;
         }
     }

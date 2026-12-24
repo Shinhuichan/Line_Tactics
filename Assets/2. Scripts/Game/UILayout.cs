@@ -401,8 +401,16 @@ public class UILayout : MonoBehaviour
         if (towerButton == null) return;
         bool open = RoadPath.CrossOpen("Player"), watching = TacticalCommandManager.I.watching;
         towerButton.interactable = open;
-        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 지킴 ({Hotkeys.Name(Hotkeys.Act.Tower)})" : $"감시탑으로 ({Hotkeys.Name(Hotkeys.Act.Tower)})";
+        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 {AtTower()}명 ({Hotkeys.Name(Hotkeys.Act.Tower)})" : $"감시탑으로 ({Hotkeys.Name(Hotkeys.Act.Tower)})";
         towerLabel.color = !open ? new Color32(120, 115, 110, 255) : watching ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
+    }
+
+    private static int AtTower()
+    {
+        int count = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (ArmySquads.IsArmy(u) && ((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < 25f) count++;
+        return count;
     }
 
     private void Label(string button, string text)
