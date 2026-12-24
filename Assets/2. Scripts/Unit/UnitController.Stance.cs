@@ -72,4 +72,41 @@ public partial class UnitController
         }
         if (elbow != Vector3.zero && !IsMarching) transform.position += elbow * SPREAD_SPEED * Time.deltaTime;
     }
+    [System.NonSerialized] public float shelterTime; // 거점 안에서 지낸 시간
+
+    // 체력과 보호막을 가득 채우고 모든 상태 이상을 푼다. 달라진 것이 있으면 true.
+    public bool RecoverAll()
+    {
+        if (isDead) return false;
+        bool changed = currentHP < maxHP || currentShield < maxShield || isBurning || isPoisoned || isShocked ||
+                       isSlowed || isStunned || isSleeping || isPetrified || isUnhealable;
+        if (!changed) return false;
+
+        isUnhealable = false; unhealableTimer = 0f;
+        isBurning = false; burnTimer = 0f; burnTickTimer = 0f; currentBurnDps = 0f;
+        isPoisoned = false; poisonTickTimer = 0f;
+        isShocked = false; shockTimer = 0f; shockTickTimer = 0f;
+        isSlowed = false; slowTimer = 0f; currentSlowIntensity = 0f;
+        isStunned = false; stunTimer = 0f;
+        isSleeping = false; // 안에서 깨는 것은 악몽을 옮기지 않는다
+        if (isPetrified) Unpetrify(); // 숨는 순간 코루틴이 멈추므로 직접 되돌린다
+
+        currentHP = maxHP;
+        currentShield = Mathf.Max(currentShield, maxShield);
+        if (hpSlider != null) hpSlider.value = currentHP;
+        UpdateHealthColor();
+        UpdateShieldVisual(currentShield > 0f);
+        return true;
+    }
+
+    private void Unpetrify()
+    {
+        isPetrified = false;
+        var sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null) sr.color = defaultColor;
+        var anim = GetComponentInChildren<Animator>();
+        if (anim != null) anim.speed = 1f;
+        var body = GetComponent<Rigidbody2D>();
+        if (body != null) body.bodyType = defaultBodyType;
+    }
 }

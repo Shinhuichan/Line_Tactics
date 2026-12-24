@@ -261,10 +261,31 @@ public class BaseController : MonoBehaviour
         if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
         if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType));
 
+        if (garrisonedUnits.Count > 0) RecoverGarrison();
+
         if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
         {
             ReleaseUnheld();
         }
+    }
+
+    // 안에서 3초를 버틴 유닛은 체력, 보호막, 상태 이상이 모두 회복된다.
+    public const float SHELTER_RECOVER = 3f;
+    public static int RecoverTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
+    public int Recoveries { get; private set; } // 모의 시험에서 센다
+
+    private void RecoverGarrison()
+    {
+        if ((RecoverTeams & (CompareTag("Player") ? 1 : 2)) == 0) return;
+        bool any = false;
+        foreach (var unit in garrisonedUnits)
+        {
+            if (unit == null || unit.isDead || unit.shelterTime >= SHELTER_RECOVER) continue;
+            unit.shelterTime += Time.deltaTime;
+            if (unit.shelterTime >= SHELTER_RECOVER && unit.RecoverAll()) { any = true; Recoveries++; }
+        }
+        // 효과는 병력마다가 아니라 건물마다 한 번
+        if (any) LineTacticsArt.LTMotion.Recover(transform.position);
     }
 
     // 버티기 중이라도 이길 만한 적이 오면 숨지 않고 나가서 싸운다.
@@ -358,6 +379,7 @@ public class BaseController : MonoBehaviour
         if (!garrisonedUnits.Contains(unit))
         {
             garrisonedUnits.Add(unit);
+            unit.shelterTime = 0f;
             unit.sheltered = true;
             unit.gameObject.SetActive(false);
         }
