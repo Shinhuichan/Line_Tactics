@@ -26,6 +26,21 @@ public class Spectator : MonoBehaviour
     private TextMeshProUGUI hint;
     private readonly LineRenderer[] arrows = new LineRenderer[2 * BotSquads.COUNT];
     private bool panels = true;
+
+    // 최근 10초(게임 시간) 동안 번 양으로 초당 채굴량을 낸다.
+    private const float WINDOW = 10f;
+    private readonly System.Collections.Generic.Queue<Vector3>[] earned =
+        { new System.Collections.Generic.Queue<Vector3>(), new System.Collections.Generic.Queue<Vector3>() }; // 시각, 철, 기름
+
+    private Vector2 Income(int team, int iron, int oil)
+    {
+        var log = earned[team];
+        log.Enqueue(new Vector3(Time.time, iron, oil));
+        while (log.Count > 1 && Time.time - log.Peek().x > WINDOW) log.Dequeue();
+        var first = log.Peek();
+        float span = Time.time - first.x;
+        return span < 1f ? Vector2.zero : new Vector2((iron - first.y) / span, (oil - first.z) / span);
+    }
     private readonly int[] lost = new int[2];
 
     private void OnEnable() => UnitController.OnDied += Count;
@@ -246,6 +261,8 @@ public class Spectator : MonoBehaviour
         var strategy = team == 0 ? FindFirstObjectByType<PlayerBot>()?.Strategy : FindFirstObjectByType<EnemyBot>()?.Strategy;
         int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;
         text.AppendLine($"철 {iron}   기름 {oil}");
+        var rate = Income(team, total.iron, total.oil);
+        text.AppendLine($"<b>초당</b> 철 {rate.x:0.0}   기름 {rate.y:0.0}");
         text.AppendLine($"누적 {total.iron} / {total.oil}");
         int rich = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position));
         text.AppendLine($"거점 {bases}(중앙 {rich})   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));

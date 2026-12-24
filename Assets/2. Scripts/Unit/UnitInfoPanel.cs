@@ -203,7 +203,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         }
 
         // 공용 함수 호출하여 패널 갱신
-        ShowGenericInfo(staticData.unitName, staticData.icon, sb.ToString(), costInfo);
+        // 해골 궁수는 이름과 초상이 따로다.
+        bool bow = unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
+        Sprite portrait = bow ? Resources.Load<Sprite>("LTArt/Icons/Unit_SkeletonArcher") : null;
+        ShowGenericInfo(bow ? "해골 궁수" : staticData.unitName, portrait != null ? portrait : staticData.icon, sb.ToString(), costInfo);
     }
 
     // 길목 건물: 공격 0, 사거리 0.5 같은 뜻 없는 수치는 빼고 하는 일을 적는다.

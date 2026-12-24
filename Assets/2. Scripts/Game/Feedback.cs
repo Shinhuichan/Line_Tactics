@@ -9,6 +9,7 @@ public class Feedback : MonoBehaviour
 {
     private AudioSource audioSource;
     private AudioClip command, alert, refuse, crash, hit, done;
+    private AudioClip shot, thud, boom, born, hammer, fanfare, click;
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
@@ -40,12 +41,57 @@ public class Feedback : MonoBehaviour
         crash = Tone("crash", 0.7f, 120f, 45f, 0.8f);
         hit = Tone("hit", 0.06f, 300f, 90f, 0.6f);
         done = Tone("done", 0.28f, 520f, 1040f, 0f);
+        shot = Tone("shot", 0.07f, 1400f, 500f, 0.35f);    // 화살이 날아가는 소리
+        thud = Tone("thud", 0.16f, 170f, 60f, 0.35f);      // 아군이 쓰러짐
+        boom = Tone("boom", 0.45f, 110f, 35f, 0.85f);      // 자폭
+        born = Tone("born", 0.14f, 440f, 700f, 0f);        // 병력 생산
+        hammer = Tone("hammer", 0.1f, 820f, 260f, 0.5f);   // 거점 완공
+        fanfare = Notes("fanfare", 0.13f, 523f, 659f, 784f, 1046f); // 감시탑 점령
+        click = Tone("click", 0.035f, 1100f, 900f, 0f);    // 단추
+        UnitController.OnSpawned += OnBorn;
+        UnitController.OnDied += OnFallen;
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
         chevron = Draw(32, (x, y) => Mathf.Abs(y - (24 - Mathf.Abs(x - 16))) <= 3, new Vector2(0.5f, 0.5f));
         Signals.Raised += OnSignal;
     }
 
-    private void OnDestroy() => Signals.Raised -= OnSignal;
+    private void OnDestroy()
+    {
+        Signals.Raised -= OnSignal;
+        UnitController.OnSpawned -= OnBorn;
+        UnitController.OnDied -= OnFallen;
+    }
+
+    private void OnBorn(UnitController unit)
+    {
+        var game = GameManager.I;
+        if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f) return;
+        if (unit != null && unit.CompareTag("Player") && !unit.IsStaticUnit && !UnitKinds.IsDrone(unit.unitType)) Play(born, 0.3f);
+    }
+
+    private void OnFallen(UnitController unit)
+    {
+        if (unit == null || !OnScreen(unit.transform.position)) return;
+        if (unit.unitType == UnitType.Bomber) Play(boom, 0.6f);
+        else if (unit.CompareTag("Player")) Play(thud, 0.3f);
+    }
+
+    // 음을 차례로 잇는 짧은 가락
+    private static AudioClip Notes(string name, float each, params float[] pitches)
+    {
+        const int rate = 22050;
+        int length = (int)(rate * each);
+        var data = new float[length * pitches.Length];
+        for (int n = 0; n < pitches.Length; n++)
+            for (int i = 0; i < length; i++)
+            {
+                float t = i / (float)length;
+                data[n * length + i] = Mathf.Sin(i * pitches[n] / rate * 2f * Mathf.PI) * (1f - t * 0.7f) * Mathf.Min(1f, i / 80f);
+            }
+        var clip = AudioClip.Create(name, data.Length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
 
     private static AudioClip Tone(string name, float seconds, float from, float to, float noise)
     {
@@ -103,7 +149,7 @@ public class Feedback : MonoBehaviour
         if (muted || !GameSettings.Sound || clip == null) return;
         ready.TryGetValue(clip, out float at);
         if (Time.unscaledTime < at) return;
-        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash ? 0.6f : clip == hit ? 0.15f : 0.2f);
+        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud ? 0.15f : clip == click ? 0.05f : 0.2f);
         if (!voices.TryGetValue(clip, out var voice))
         {
             voices[clip] = voice = gameObject.AddComponent<AudioSource>();
@@ -128,6 +174,9 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
+            case Signals.Kind.Shot: if (OnScreen(position)) Play(shot, 0.12f); break;
+            case Signals.Kind.Capture: Play(fanfare, 0.5f); break;
+            case Signals.Kind.Build: Play(hammer, 0.5f); break;
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
                 nextHit = Time.unscaledTime + 0.12f;
@@ -160,6 +209,9 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.M)) GameSettings.Muted = !GameSettings.Muted;
+        // 화면의 단추나 창을 누를 때
+        var events = UnityEngine.EventSystems.EventSystem.current;
+        if (Input.GetMouseButtonDown(0) && events != null && events.IsPointerOverGameObject()) Play(click, 0.3f);
 
         for (int i = marks.Count - 1; i >= 0; i--)
         {

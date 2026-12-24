@@ -34,7 +34,7 @@ public class WatchtowerView : MonoBehaviour
         wasOpen = open;
         int owner = Watchtower.Owner[0];
         if (owner == lastOwner) return;
-        if (owner == 0) UIManager.I.ShowToast("감시탑을 차지했습니다");
+        if (owner == 0) { UIManager.I.ShowToast("감시탑을 차지했습니다"); Signals.Raise(Signals.Kind.Capture, Watchtower.At(0)); }
         else if (lastOwner == 0) { UIManager.I.ShowToast("감시탑을 빼앗겼습니다"); Signals.Raise(Signals.Kind.Alert, Watchtower.At(0)); }
         lastOwner = owner;
     }
