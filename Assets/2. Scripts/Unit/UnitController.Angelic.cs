@@ -62,11 +62,12 @@ public partial class UnitController
     private void Splash(UnitController center, float damage)
     {
         Vector3 at = center.transform.position;
-        for (int i = activeUnits.Count - 1; i >= 0; i--)
+        int hit = 0; // 둘레 피해는 한 번에 최대 6기
+        for (int i = activeUnits.Count - 1; i >= 0 && hit < 6; i--)
         {
             var u = activeUnits[i];
             if (u == null || u == center || u.isDead || u.CompareTag(tag) || u.IsStaticUnit) continue;
-            if ((u.transform.position - at).sqrMagnitude <= 2.25f) u.TakeDamage(damage, false);
+            if ((u.transform.position - at).sqrMagnitude <= 2.25f) { u.TakeDamage(damage, false); hit++; }
         }
         Signals.Raise(Signals.Kind.Hit, at);
     }
