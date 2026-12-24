@@ -6,13 +6,15 @@ using UnityEngine;
 public class TeamMate : MonoBehaviour
 {
     private int Lane => LaneMap.MateLane(team);
-    private const int WORKERS = 14, WORKERS_PER_OUTPOST = 6, FIRST_WAVE = 8, WAVE_STEP = 3;
+    private const int WORKERS_PER_OUTPOST = 6;
 
     private static readonly Dictionary<string, TeamMate> mates = new Dictionary<string, TeamMate>();
 
     public string team;
     public int iron, oil;
-    private int maxIron, maxOil, regen, wave = FIRST_WAVE, pick;
+    private int maxIron, maxOil, regen, grown;
+    private UnitRace race;
+    private StrategyBook.Plan plan;
     private float regenEvery = 1f, regenTimer, think, left;
     private bool ready, attacking;
     private UnitData making;
@@ -24,6 +26,12 @@ public class TeamMate : MonoBehaviour
         LaneMap.LaneOf(b.transform.position.x) == LaneMap.MateLane(side ?? (b.CompareTag("Enemy") ? "Enemy" : "Player"));
     public Vector3 Goal => goal;
     public bool Attacking => attacking;
+    public UnitRace Race => race;
+    public string PlanName => plan != null ? plan.name : "";
+
+    private int Side => team == "Player" ? 0 : 1;
+    private Difficulty.Level Level => Arena.MateLevels[Side];
+    private StrategyBook.Phase Phase => plan.phases[StrategyBook.PhaseAt(SpawnManager.I.MatchSeconds)];
 
     public static void Create()
     {
@@ -38,11 +46,16 @@ public class TeamMate : MonoBehaviour
 
     private float Forward => team == "Player" ? 1f : -1f;
     private Transform Castle => LaneMap.CastleOf(team, Lane);
-    private UnitRace Race => team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
 
     private void Setup()
     {
         ready = true;
+        race = Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
+        var plans = StrategyBook.Of(race);
+        var pool = StrategyBook.Pool(race, Level);
+        plan = plans[Arena.MatePlan[Side] >= 0 ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
+        // 팀원의 왕성은 팀원 종족의 것이다.
+        if (Castle != null && ConstructionManager.I != null) ConstructionManager.I.ApplyBaseData(Castle.GetComponent<BaseController>(), race, team);
         var mine = ResourceManager.I;
         var foe = EnemyResourceManager.I;
         bool player = team == "Player";
@@ -74,7 +87,7 @@ public class TeamMate : MonoBehaviour
         if (making != null && (left -= Time.deltaTime) <= 0f) Spawn();
         think -= Time.deltaTime;
         if (think > 0f) return;
-        think = 1f;
+        think = Difficulty.Level.Easy == Level ? 2f : Level == Difficulty.Level.Hard ? 0.5f : 1f;
         Rebuild();
         Economy();
         Command();
@@ -89,7 +102,7 @@ public class TeamMate : MonoBehaviour
         if (team == "Player") build.UpdateBuildButtonUI();
         if (Castle != null || build.CastleSite(team, Lane) != null) return;
         var cost = build.GetOutpostData(Race);
-        if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, Lane)) return;
+        if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, Lane, race)) return;
         iron -= cost.ironCost;
         oil -= cost.oilCost;
     }
@@ -144,22 +157,29 @@ public class TeamMate : MonoBehaviour
         if (making != null) used += GameRules.Population(making.type);
         int cap = Mathf.Min(GameRules.BASE_POPULATION + outposts * GameRules.OUTPOST_POPULATION, GameRules.MAX_POPULATION);
 
-        if (!building && workers >= 10 && ConstructionManager.I != null) Expand();
+        int limit = Level == Difficulty.Level.Easy ? 1 : 6;
+        if (!building && outposts < limit && workers >= 10 && ConstructionManager.I != null) Expand();
+        if (Level != Difficulty.Level.Easy) Research();
         if (making != null || Castle == null) return;
 
         var units = SpawnManager.I.UnitsOf(Race);
         UnitData next = null;
-        if (workers < WORKERS + outposts * WORKERS_PER_OUTPOST) next = units.Find(d => d != null && UnitKinds.IsWorker(d.type));
+        if (workers < plan.workers + outposts * WORKERS_PER_OUTPOST) next = units.Find(d => d != null && UnitKinds.IsWorker(d.type));
         if (next == null)
         {
-            var fighters = units.FindAll(d => d != null && !UnitKinds.IsWorker(d.type) && !UnitKinds.IsCastle(d.type) && !UnitKinds.IsDrone(d.type));
-            if (fighters.Count == 0) return;
-            // 차례대로 고르되, 비싸서 오래 못 사는 종류는 건너뛴다.
-            for (int i = 0; i < fighters.Count && next == null; i++)
+            if (Level == Difficulty.Level.Easy && army >= Difficulty.EASY_ARMY_POPULATION / 2) return;
+            // 전략의 조합에서 비율에 비해 가장 모자란 종류를 뽑는다.
+            float least = float.MaxValue;
+            foreach (var part in StrategyBook.Parse(Phase.mix))
             {
-                var candidate = fighters[(pick + i) % fighters.Count];
-                if (candidate.ironCost <= maxIron && candidate.oilCost <= oil) next = candidate;
+                var data = units.Find(d => d != null && d.type == part.Key);
+                if (data == null || UnitKinds.IsCastle(data.type) || data.ironCost > maxIron || data.oilCost > oil) continue;
+                float share = Count(data.type) / (float)part.Value;
+                if (share < least) { least = share; next = data; }
             }
+            if (next == null) // 조합의 유닛을 살 수 없으면(기름 부족 등) 살 수 있는 병력이라도 뽑는다.
+                next = units.Find(d => d != null && !UnitKinds.IsWorker(d.type) && !UnitKinds.IsCastle(d.type) && !UnitKinds.IsDrone(d.type) &&
+                                       d.ironCost <= maxIron && d.oilCost <= oil);
             if (next == null) return;
         }
         if (used + GameRules.Population(next.type) > cap || iron < next.ironCost || oil < next.oilCost) return;
@@ -167,7 +187,29 @@ public class TeamMate : MonoBehaviour
         oil -= next.oilCost;
         making = next;
         left = GameRules.BuildSeconds(next.type);
-        if (!UnitKinds.IsWorker(next.type)) pick++;
+    }
+
+    private int Count(UnitType type)
+    {
+        int count = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.mate && u.unitType == type && u.CompareTag(team)) count++;
+        return count;
+    }
+
+    // 본진과 종족이 다르면 편 공용 연구에 내 종족 것이 없으므로 내 돈으로 연구한다.
+    private void Research()
+    {
+        if (UpgradeManager.I == null || race == (team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace)) return;
+        foreach (var name in Phase.upgrades.Split(','))
+        {
+            var upgrade = StrategyBook.Upgrade(name);
+            if (upgrade == null || iron < upgrade.ironCost + 100 || oil < upgrade.oilCost) continue;
+            if (!UpgradeManager.I.StartPaid(upgrade, team)) continue;
+            iron -= upgrade.ironCost;
+            oil -= upgrade.oilCost;
+            return;
+        }
     }
 
     // 자기 갈래의 빈 거점 자리를 왕성에서 가까운 순서로, 가운데까지 넓힌다.
@@ -203,8 +245,12 @@ public class TeamMate : MonoBehaviour
         int army = 0;
         foreach (var u in UnitController.activeUnits)
             if (u != null && !u.isDead && u.mate && u.CompareTag(team) && !UnitKinds.IsWorker(u.unitType)) army++;
-        if (!attacking && army >= wave) attacking = true;
-        else if (attacking && army <= 2) { attacking = false; wave = Mathf.Min(wave + WAVE_STEP, 24); }
+        var phase = Phase;
+        // 전략이 공격하지 않는 때(army 99)에도 병력이 아주 많아지면 나간다. 실패할 때마다 조금 더 모은다.
+        int wave = Level == Difficulty.Level.Easy ? Difficulty.EASY_ATTACK_ARMY : Mathf.Min(Mathf.Min(phase.army, 24) + grown, 30);
+        bool time = SpawnManager.I.MatchSeconds >= Mathf.Min(phase.attackAt, StrategyBook.LATE_START);
+        if (!attacking && army >= wave && time) attacking = true;
+        else if (attacking && army <= 2) { attacking = false; grown = Mathf.Min(grown + 2, 8); }
 
         BaseController help = null, front = null, target = null;
         foreach (var b in BaseController.activeBases)

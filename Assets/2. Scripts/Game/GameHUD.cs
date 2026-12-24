@@ -806,6 +806,7 @@ public class GameHUD : MonoBehaviour
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
     private void DrawDifficulty(float width)
     {
+        if (GameSettings.MenuOpen) return; // 설정 창 위에 겹쳐 그리지 않는다
         float left = (width - 700) * 0.5f;
         GUI.Box(new Rect(left, 16, 700, 108), "");
         GUI.Label(new Rect(left + 14, 28, 100, 30), "난이도");

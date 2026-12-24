@@ -73,7 +73,13 @@ public class ArenaUI : MonoBehaviour
         Arena.Plan[1] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan1", -1), -1, 9);
         Arena.Games = Mathf.Max(1, PlayerPrefs.GetInt("lt.arena.games", 1));
         Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
-        for (int t = 0; t < 2; t++) Arena.Levels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.level" + t, 1), 0, 2);
+        for (int t = 0; t < 2; t++)
+        {
+            Arena.Levels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.level" + t, 1), 0, 2);
+            Arena.MateRace[t] = Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.race" + t, -1), -1, 2);
+            Arena.MatePlan[t] = Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.plan" + t, -1), -1, 9);
+            Arena.MateLevels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.level" + t, 1), 0, 2);
+        }
     }
 
     private static void SaveChoices()
@@ -85,7 +91,13 @@ public class ArenaUI : MonoBehaviour
         PlayerPrefs.SetInt("lt.arena.plan1", Arena.Plan[1]);
         PlayerPrefs.SetInt("lt.arena.games", Arena.Games);
         PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
-        for (int t = 0; t < 2; t++) PlayerPrefs.SetInt("lt.arena.level" + t, (int)Arena.Levels[t]);
+        for (int t = 0; t < 2; t++)
+        {
+            PlayerPrefs.SetInt("lt.arena.level" + t, (int)Arena.Levels[t]);
+            PlayerPrefs.SetInt("lt.mate.race" + t, Arena.MateRace[t]);
+            PlayerPrefs.SetInt("lt.mate.plan" + t, Arena.MatePlan[t]);
+            PlayerPrefs.SetInt("lt.mate.level" + t, (int)Arena.MateLevels[t]);
+        }
         PlayerPrefs.Save();
     }
 
@@ -146,23 +158,85 @@ public class ArenaUI : MonoBehaviour
     private static Color FinisherColor(string finisher) =>
         finisher == "속결" || finisher == "사냥" ? Ltk.Red : finisher == "성장" ? Ltk.Blue : finisher == "균형" ? Ltk.Green : finisher == "한 방" ? Ltk.Orange : finisher == "조이기" ? Ltk.Green : Ltk.Purple;
 
-    private int lobbyTeam;
+    // 자리: 0 = 내 편 본진, 1 = 내 편 팀원, 2 = 적 본진, 3 = 적 팀원. 팀원 자리는 2대2에만 있다.
+    private int seat;
+    private bool direct; // 직접 플레이 화면의 2대2 설정 창(내 자리는 사람이라 빼고 보여 준다)
+
+    private static string SeatName(int s) => LaneMap.Team ? (s < 2 ? "내 편 " : "적 ") + (s % 2 + 1) : s < 2 ? "내 편" : "적";
+    private int PlanOf(int s) => s % 2 == 0 ? Arena.Plan[s / 2] : Arena.MatePlan[s / 2];
+    private Difficulty.Level LevelOf(int s) => s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
+    private int RaceOf(int s) => s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
+
+    private void SetPlan(int value) { if (seat % 2 == 0) Arena.Plan[seat / 2] = value; else Arena.MatePlan[seat / 2] = value; }
+
+    private void SetLevel(Difficulty.Level value)
+    {
+        if (seat % 2 == 1) Arena.MateLevels[seat / 2] = value;
+        else if (direct) { Difficulty.Current = value; PlayerPrefs.SetInt("lt.difficulty", (int)value); }
+        else Arena.Levels[seat / 2] = value;
+    }
+
+    private void SetRace(int value)
+    {
+        if (seat % 2 == 1) Arena.MateRace[seat / 2] = value;
+        else if (seat == 0) Arena.MyRace = value;
+        else if (direct) { Arena.DirectEnemy = value; PlayerPrefs.SetInt("lt.enemy", value); }
+        else Arena.EnemyRace = value;
+    }
+
+    public static void OpenSeats()
+    {
+        if (instance == null || instance.canvas == null) return;
+        instance.HideRecords();
+        instance.direct = true;
+        instance.seat = 1;
+        instance.DrawSeats();
+    }
+
+    private void DrawSeats()
+    {
+        if (records != null) Destroy(records.gameObject);
+        GameSettings.MenuOpen = true;
+        var dim = Ltk.Box(canvas.transform, 0f, 0f, 0f, 0f, new Color(0.08f, 0.07f, 0.1f, 0.75f), false);
+        records = (RectTransform)dim.transform;
+        records.anchorMin = Vector2.zero; records.anchorMax = Vector2.one;
+        records.pivot = new Vector2(0.5f, 0.5f);
+        records.anchoredPosition = records.sizeDelta = Vector2.zero;
+        var window = (RectTransform)Ltk.Box(records, 0f, 0f, 556f, 800f, Ltk.Paper).transform;
+        window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
+        window.anchoredPosition = Vector2.zero;
+        DrawChoices(window);
+        Ltk.Button(window, 178f, 730f, 200f, 52f, "확인", Ltk.Gold, Ltk.Ink, HideRecords, 26f);
+    }
 
     private void DrawLobby()
     {
         SaveChoices(); // 고를 때마다 다시 그리므로 여기서 저장한다
         shown = "lobby";
+        direct = false;
         Ltk.Clear(lobby);
-        var panel = Ltk.Box(lobby, 0f, 0f, 556f, 800f, Ltk.Paper).transform;
-        // 세 종족의 이름을 한 칸에 쌓으면 글자가 겹친다. 편을 탭으로 고르고 종족은 열로 나눈다.
-        for (int team = 0; team < 2; team++)
+        DrawChoices(Ltk.Box(lobby, 0f, 0f, 556f, 800f, Ltk.Paper).transform);
+    }
+
+    private void Redrawn()
+    {
+        if (direct) { SaveChoices(); DrawSeats(); }
+        else DrawLobby();
+    }
+
+    private void DrawChoices(Transform panel)
+    {
+        if (!LaneMap.Team && seat % 2 == 1) seat--;
+        // 세 종족의 이름을 한 칸에 쌓으면 글자가 겹친다. 자리를 탭으로 고르고 종족은 열로 나눈다.
+        int first = direct ? 1 : 0, step = LaneMap.Team ? 1 : 2, count = direct ? 3 : LaneMap.Team ? 4 : 2;
+        float width = 532f / count;
+        for (int i = 0; i < count; i++)
         {
-            int side = team;
-            string picked = Arena.Plan[team] < 0 ? "무작위" : $"{Arena.Plan[team] + 1}번";
-            Color color = team == 0 ? Ltk.Blue : Ltk.Red;
-            Ltk.Button(panel, 12f + team * 270f, 14f, 262f, 40f, $"{(team == 0 ? "내 편" : "적")} {picked} · {Difficulty.Name(Arena.Levels[team])}",
-                       lobbyTeam == team ? color : Ltk.Card, lobbyTeam == team ? Ltk.Cream : Ltk.Ink,
-                       () => { lobbyTeam = side; DrawLobby(); }, 22f);
+            int s = first + i * step;
+            string label = direct ? (s == 1 ? "아군 BOT" : $"적 BOT {s - 1}") : SeatName(s);
+            Ltk.Button(panel, 12f + i * width, 14f, width - 6f, 40f, $"{label} {Difficulty.Name(LevelOf(s))}",
+                       seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
+                       () => { seat = s; Redrawn(); }, 20f);
         }
         StrategyBook.Plan[][] books = { StrategyBook.Humanic, StrategyBook.Demonic, StrategyBook.Angelic };
         string[] columns = { "휴머닉", "데모닉", "엔젤릭" };
@@ -170,9 +244,9 @@ public class ArenaUI : MonoBehaviour
         for (int i = -1; i < StrategyBook.Humanic.Length; i++)
         {
             int plan = i;
-            bool on = Arena.Plan[lobbyTeam] == i;
+            bool on = PlanOf(seat) == i;
             var row = Ltk.Button(panel, 12f, 88f + (i + 1) * 49f, 532f, 48f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                 () => { Arena.Plan[lobbyTeam] = plan; DrawLobby(); }).transform;
+                                 () => { SetPlan(plan); Redrawn(); }).transform;
             if (i < 0) { Ltk.Text(row, 10f, 7f, 512f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
             for (int r = 0; r < 3; r++)
             {
@@ -182,23 +256,22 @@ public class ArenaUI : MonoBehaviour
             }
         }
 
-        Ltk.Text(panel, 12f, 635f, 122f, 34f, (lobbyTeam == 0 ? "내 편" : "적") + " 난이도", 20f, Ltk.Ink);
+        Ltk.Text(panel, 12f, 635f, 122f, 34f, "난이도", 20f, Ltk.Ink);
         for (int i = 0; i < 3; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(panel, 140f + i * 135f, 632f, 129f, 38f, Difficulty.Name(level), Arena.Levels[lobbyTeam] == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { Arena.Levels[lobbyTeam] = level; DrawLobby(); }, 20f);
+            Ltk.Button(panel, 140f + i * 135f, 632f, 129f, 38f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { SetLevel(level); Redrawn(); }, 20f);
         }
-        // 고른 편 탭의 종족을 정한다.
-        bool mine = lobbyTeam == 0;
-        Ltk.Text(panel, 12f, 678f, 76f, 34f, mine ? "내 종족" : "적 종족", 20f, Ltk.Ink);
+        Ltk.Text(panel, 12f, 678f, 76f, 34f, "종족", 20f, Ltk.Ink);
         string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)
         {
             int value = i - 1;
-            Ltk.Button(panel, 94f + i * 113f, 675f, 107f, 36f, races[i], (mine ? Arena.MyRace : Arena.EnemyRace) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { if (mine) Arena.MyRace = value; else Arena.EnemyRace = value; DrawLobby(); }, 19f);
+            Ltk.Button(panel, 94f + i * 113f, 675f, 107f, 36f, races[i], RaceOf(seat) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { SetRace(value); Redrawn(); }, 19f);
         }
+        if (direct) return;
         Ltk.Text(panel, 16f, 717f, 70f, 34f, "판 수", 20f, Ltk.Ink);
         int[] games = { 1, 5, 10, 30 };
         for (int i = 0; i < games.Length; i++)
