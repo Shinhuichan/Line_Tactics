@@ -3,7 +3,7 @@ import sys,os,importlib
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import units, kit
 from PIL import Image
-for m in('humanic','mounts','demonic','angelic'):
+for m in('humanic','mounts','demonic','angelic','skel'):
     try: units.UN.update(importlib.import_module(m).UNITS)
     except ModuleNotFoundError as e:
         if e.name!=m: raise

@@ -27,7 +27,7 @@ namespace LineTacticsArt
             { UnitType.Harpooner, new UnitSheet("Harpooner", 8.1333f, 1.1f, 0.35f, 1.0f) },
             { UnitType.Succubus, new UnitSheet("Succubus", 6.0f, 1.55f, 0.35f, 1.0f) },
             { UnitType.Necromancer, new UnitSheet("Necromancer", 4.8f, 1.15f, 0.35f, 1.0f) },
-            { UnitType.Skeleton, new UnitSheet("Skeleton", 4.2f, 0.8f, 0.2f, 0.85f) },
+            { UnitType.Skeleton, new UnitSheet("Skeleton", 4.2f, 1.0f, 0.2f, 0.85f) },
             { UnitType.Medusa, new UnitSheet("Medusa", 6.72f, 1.15f, 0.35f, 1.0f) },
             { UnitType.Trumpeter, new UnitSheet("Trumpeter", 5.0f, 1.1f, 0.35f, 1.0f) },
             { UnitType.Gargoyle, new UnitSheet("Gargoyle", 6.2f, 1.6f, 0.35f, 1.0f) },
@@ -52,7 +52,11 @@ namespace LineTacticsArt
             { "Sentinel", new UnitSheet("Sentinel", 6.24f, 1.3f, 0.5f, 1.0f) },
             { "Arbiter", new UnitSheet("Arbiter", 5.91f, 1.45f, 0.5f, 1.0f) },
             { "Luminar", new UnitSheet("Luminar", 6.4f, 1.5f, 0.5f, 1.0f) },
+            { "ArkWing", new UnitSheet("ArkWing", 3.0f, 1.0f, 0.5f, 0.9f) },
         };
+
+        /// <summary>업그레이드로 해골병의 절반이 궁수가 된다. 종류는 같아서 원거리 여부로 고른다.</summary>
+        public static readonly UnitSheet SkeletonArcher = new UnitSheet("SkeletonArcher", 4.2f, 1.0f, 0.2f, 0.85f);
 
         public static bool Find(UnitType type, out UnitSheet sheet) =>
             Units.TryGetValue(type, out sheet) || ByName.TryGetValue(type.ToString(), out sheet);

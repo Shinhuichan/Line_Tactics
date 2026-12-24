@@ -30,6 +30,9 @@ namespace LineTacticsArt
         Vector3 lastPosition;
         int direction;
         UnitType builtFor;
+        bool builtArcher;
+
+        bool BoneArcher => unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
 
         static readonly List<UnitSkin> Defenders = new List<UnitSkin>();
         BaseController post;
@@ -58,6 +61,8 @@ namespace LineTacticsArt
             unit = GetComponent<UnitController>();
             if (unit == null || !Table.Find(unit.unitType, out sheet)) return;
             builtFor = unit.unitType;
+            builtArcher = BoneArcher;
+            if (builtArcher) sheet = Table.SkeletonArcher;
 
             if (original == null) original = GetComponent<SpriteRenderer>();
             worker = GetComponent<WorkerAbility>();
@@ -280,7 +285,7 @@ namespace LineTacticsArt
 
         void LateUpdate()
         {
-            if (!ready || builtFor != unit.unitType) Build();
+            if (!ready || builtFor != unit.unitType || builtArcher != BoneArcher) Build();
             if (!ready) return;
 
             // 이긴 쪽은 제자리에서 뛰며 기뻐한다. 이때는 게임 시간이 멈춰 있다.

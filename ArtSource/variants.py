@@ -7,7 +7,7 @@ R='/home/user/line_tactics/Assets/LineTacticsArt/Resources/LTArt/Units'
 N={'idle2':12,'attack2':10,'death2':10}
 SPIN={'Swordman','SkyBlade','Warden','Assassin','Skeleton','Skirmisher','Phantom'}
 LEAP={'Shielder','Spearman','Giant','Gluttony','Corpse','BaseCorpse','Bulwark','Guardian','AngelServant_'}
-SHOT={'Archer','BaseArcher','Mage','Trumpeter','Medusa','Necromancer','Harpooner','Succubus','Gargoyle','Radiant','Seraph','Arbiter','Choir','Sentinel'}
+SHOT={'SkeletonArcher','Archer','BaseArcher','Mage','Trumpeter','Medusa','Necromancer','Harpooner','Succubus','Gargoyle','Radiant','Seraph','Arbiter','Choir','Sentinel'}
 SKIP={'Bomber'}
 def names():
     return [n for n,c in units.UN.items() if issubclass(c,units.Unit) and hasattr(c,'hands') and c.apply is not None and n not in SKIP and not any(b.__name__=='Rig' for b in c.__mro__)]

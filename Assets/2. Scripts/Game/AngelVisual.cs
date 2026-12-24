@@ -67,6 +67,12 @@ public class AngelVisual : MonoBehaviour
                        : new Color(0.45f, 0.8f, 1f, 0.55f * ratio);
 
             if (unit.unitType != UnitType.ArkWing) continue;
+            // 새 그래픽이 붙으면 임시 빛 조각은 그리지 않는다.
+            if (LineTacticsArt.Art.Enabled)
+            {
+                if (look.wings.Count > 0) look.wings[0].enabled = false;
+                continue;
+            }
             // 빛날개 유닛: 본뜬 틀의 그림은 감추고 작은 빛 조각으로 그린다.
             if (look.wings.Count == 0) look.wings.Add(Make(unit.transform, dot, 4));
             foreach (var r in unit.GetComponentsInChildren<SpriteRenderer>())
