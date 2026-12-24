@@ -91,8 +91,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     {
         if (any == null) return null;
         if (LaneMap.Team)
-            foreach (var b in BaseController.activeBases)
-                if (b != null && !b.isOutpost && b.CompareTag(any.tag) && LaneMap.LaneOf(b.transform.position.x) == lane) return b.transform;
+            foreach (var b in FindObjectsByType<BaseController>(FindObjectsSortMode.None))
+                if (!b.isOutpost && b.CompareTag(any.tag) && LaneMap.LaneOf(b.transform.position.x) == lane) return b.transform;
         return any.transform;
     }
 

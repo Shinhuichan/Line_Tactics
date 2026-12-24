@@ -86,9 +86,10 @@ public static class LaneMap
             Vector3 p = spot.transform.position;
             if (Mathf.Abs(p.y) > SCENE_BEND / 2f) spot.transform.position = new Vector3(p.x, (p.y < 0f ? -1f : 1f) * BEND, p.z);
         }
-        foreach (var b in BaseController.activeBases)
+        // 맵은 ConstructionManager.Awake에서 만든다. 왕성의 Awake가 아직이면 activeBases가 비어 있어 장면에서 직접 찾는다.
+        foreach (var b in Object.FindObjectsByType<BaseController>(FindObjectsSortMode.None))
         {
-            if (b == null || b.isOutpost) continue;
+            if (b.isOutpost) continue;
             Vector3 p = b.transform.position;
             if (Mathf.Abs(p.y) > SCENE_BEND) b.transform.position = new Vector3(p.x, (p.y < 0f ? -1f : 1f) * END, p.z);
         }
@@ -124,19 +125,21 @@ public static class LaneMap
         }
     }
 
-    // 가운데의 왕성과 그 자원을 왼쪽 갈래로 옮기고, 좌우를 뒤집은 한 벌을 오른쪽 갈래에 만든다.
+    // 왕성과 둘레의 자원 배치를 그대로 왼쪽 갈래로 옮기고, 똑같은 한 벌을 오른쪽 갈래에 만든다.
+    // (씬의 자원 묶음은 회전해 놓여 있어 왕성 양옆에 있다. 좌우를 뒤집지 않고 함께 옮긴다.)
     private static void SplitHomes(ResourceNode[] nodes)
     {
         foreach (var node in nodes)
         {
             Vector3 p = node.transform.position;
             if (Mathf.Abs(p.x) > 8f || Mathf.Abs(p.y) < END - 8f) continue;
-            var other = Object.Instantiate(node.gameObject, new Vector3(LANE_X - p.x, p.y, p.z), node.transform.rotation, node.transform.parent);
+            var other = Object.Instantiate(node.gameObject, new Vector3(p.x + LANE_X, p.y, p.z), node.transform.rotation, node.transform.parent);
             other.name = node.name + "_R";
             node.transform.position = new Vector3(p.x - LANE_X, p.y, p.z);
         }
-        foreach (var castle in BaseController.activeBases.FindAll(b => b != null && !b.isOutpost))
+        foreach (var castle in Object.FindObjectsByType<BaseController>(FindObjectsSortMode.None))
         {
+            if (castle.isOutpost) continue;
             Vector3 p = castle.transform.position;
             var other = Object.Instantiate(castle.gameObject, new Vector3(LANE_X, p.y, p.z), castle.transform.rotation);
             other.name = castle.name + "_R";
