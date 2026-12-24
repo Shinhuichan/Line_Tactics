@@ -824,6 +824,7 @@ public class GameHUD : MonoBehaviour
         {
             DrawHoldButtons();
             DrawBuildHere();
+            DrawWorkStatus();
         }
         DrawOffscreenThreat(width);
         DrawWorkTip();
@@ -962,6 +963,23 @@ public class GameHUD : MonoBehaviour
                 if (build.TryBuildAt(spot)) AddAlert("거점 건설 지시", spot.transform.position.y, spot.transform.position.x);
             }
             GUI.enabled = true;
+        }
+    }
+
+    // 공사 중인 내 길목 건물 위에 일꾼이 어디까지 왔는지 적는다. 일꾼이 지어야만 올라간다.
+    private void DrawWorkStatus()
+    {
+        if (Spectator.Active || helpOpen || Camera.main == null) return;
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!seg.Occupied || !seg.work.CompareTag("Player") || !seg.work.UnderConstruction) continue;
+            var work = seg.work;
+            Vector3 at = Camera.main.WorldToScreenPoint(seg.at + Camera.main.transform.up * 2.4f);
+            if (at.x < 0f || at.x > Screen.width) continue;
+            var rect = new Rect(at.x / scale - 90f, (Screen.height - at.y) / scale - 36f, 180f, 32f);
+            if (Covers(rect)) continue;
+            string text = work.BeingBuilt ? $"짓는 중 {work.BuildPercent}%" : work.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림";
+            GUI.Box(rect, text);
         }
     }
 
