@@ -64,6 +64,8 @@ public class RoadWorkVisual : MonoBehaviour
     {
         if (button == null) button = GameObject.Find("LtkRoadWork");
         if (button == null) return;
+        // 관전 중이거나 U 키로 숨긴 동안에는 UILayout이 꺼 둔 상태를 덮어쓰지 않는다.
+        if (Spectator.Active || GameHUD.Clean) return;
         // 버튼은 종족을 고르기 전에 만들어지므로 이름은 여기서 맞춘다.
         var label = button.GetComponentInChildren<TMPro.TMP_Text>();
         if (label != null && GameManager.I != null) label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)} ({Hotkeys.Name(Hotkeys.Act.Work)})\n" + (NoWorker() ? "일꾼 없음" : $"철 {RoadWorks.Price}" + (Mine() > 0 ? $" · {Mine()}채" : "") + Shortfall());
