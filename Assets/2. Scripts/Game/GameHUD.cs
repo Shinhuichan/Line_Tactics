@@ -156,7 +156,7 @@ public class GameHUD : MonoBehaviour
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
-        if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen && !Spectator.Active) Clean = !Clean;
+        if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen) Clean = !Clean; // 관전 중에도 된다
         if (Input.GetKeyDown(KeyCode.F1))
         {
             debugOpen = !debugOpen;
@@ -811,7 +811,7 @@ public class GameHUD : MonoBehaviour
 
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
-        if (Clean && !Spectator.Active)
+        if (Clean)
         {
             GUI.Box(new Rect(width - 250f, 8f, 240f, 34f), "U: 조작 창 다시 보기");
             return;
@@ -1195,6 +1195,8 @@ public class GameHUD : MonoBehaviour
             "Shift+클릭 5개 예약   Backspace 취소   Shift+Backspace 모두 취소\n" +
             "I 백과사전   F1 봇 상태   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
             "관전: F3 자동 카메라   F5·Home 전체   F6 싸움   F7 정보창   F8 시야\n" +
+            "관전: 유닛 누르기 따라보기   Z·X 거점, C·V 분대(거듭: 다음)   U 숨기기\n" +
+            "F4: 다친 유닛의 체력바만 보기\n" +
             "아군 거점 오른쪽 클릭: 병력과 일꾼의 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "길목 건물은 일꾼이 가서 짓고, 적은 건물보다 유닛을 먼저 칩니다.\n" +
@@ -1214,6 +1216,12 @@ public class GameHUD : MonoBehaviour
     {
         bool watched = Arena.Enabled;
         bool win = GameManager.I.PlayerWon;
+        // 결과 창을 잠깐 접고 마지막 전장을 볼 수 있다.
+        if (resultFolded)
+        {
+            if (HudBlock.Button(new Rect((width - 260f) * 0.5f, 126f, 260f, 46f), "결과 다시 보기")) resultFolded = false;
+            return;
+        }
         var box = new Rect((width - 760f) * 0.5f, 126f, 760f, 846f); // 단추 두 줄까지 창 안에 담는다
         GUI.Box(box, "");
         GUI.Box(box, ""); // 뒤의 전장이 비치지 않게 겹쳐 그린다
@@ -1293,7 +1301,7 @@ public class GameHUD : MonoBehaviour
 
     private static string Clock(float seconds) => seconds < 0f ? "-" : $"{(int)(seconds / 60f):00}:{(int)(seconds % 60f):00}";
 
-    private bool graphOpen;
+    private bool graphOpen, resultFolded;
     private float copiedAt = -9f;
 
     private void DrawResultTools(Rect box, string headline, MatchStats.Side a, MatchStats.Side b)
@@ -1350,6 +1358,7 @@ public class GameHUD : MonoBehaviour
     {
         // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
         string again = !Arena.HasNext ? "다시 시작 (R)" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초 (R)" : "다음 판 (R)";
+        if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
         if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), again)) GameManager.I.RestartGame();
         if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로 (L)")) BackToLobby();
     }

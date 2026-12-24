@@ -25,6 +25,7 @@ public class DirectorCamera
     private readonly List<Shot> found = new List<Shot>();
     private readonly List<UnitController> hot = new List<UnitController>();
     private float since = -100f;
+    public float MinShot = MIN_SHOT, QuietShot = QUIET_SHOT;
     private int lastSide = 1;
     private int towerOwner = Watchtower.NONE;
 
@@ -68,7 +69,7 @@ public class DirectorCamera
 
         var kept = found[same];
         bool quiet = kept.kind == Kind.March || kept.kind == Kind.Whole;
-        if (quiet && shown >= QUIET_SHOT)
+        if (quiet && shown >= QuietShot)
         {
             // 조용할 때는 두 편의 병력과 전체 지도를 번갈아 보여 준다.
             var other = kept;
@@ -81,7 +82,7 @@ public class DirectorCamera
             if (top >= 0f) return Cut(other, now);
         }
         bool urgent = best.score >= URGENT && kept.score < URGENT && shown >= 1.5f;
-        bool bigger = best.score > kept.score * 1.5f && shown >= (quiet ? 1.5f : MIN_SHOT);
+        bool bigger = best.score > kept.score * 1.5f && shown >= (quiet ? 1.5f : MinShot);
         if (urgent || bigger) return Cut(best, now);
         Current = kept;
         return Current;

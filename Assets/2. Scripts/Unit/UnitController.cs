@@ -1609,6 +1609,9 @@ public partial class UnitController : MonoBehaviour
     [System.NonSerialized] public Vector3? leash;
     private const float LEASH = 1.2f;
 
+    private CanvasGroup barFade;
+    private bool barFaded;
+
     void LateUpdate()
     {
         if (!isDead) { KeepOnRoad(); Barrier(); }
@@ -1625,6 +1628,15 @@ public partial class UnitController : MonoBehaviour
             hpSlider.maxValue = maxHP;
             hpSlider.value = currentHP;
             UpdateHealthColor();
+            // F4: 다친 유닛만 막대를 보인다. 켜고 끄는 다른 규칙은 건드리지 않고 투명하게만 한다.
+            bool unhurt = GameSettings.HurtBarsOnly && currentHP >= maxHP - 0.5f;
+            if (unhurt != barFaded)
+            {
+                if (barFade == null) barFade = hpSlider.gameObject.GetComponent<CanvasGroup>();
+                if (barFade == null) barFade = hpSlider.gameObject.AddComponent<CanvasGroup>();
+                barFade.alpha = unhurt ? 0f : 1f;
+                barFaded = unhurt;
+            }
         }
         // 체력바 회전 고정
         if (hpSlider != null)
@@ -2582,18 +2594,22 @@ public partial class UnitController : MonoBehaviour
     // ==================================================================================
     // 🖱️ [수정] 유닛 호버 기능 구현 (실시간 데이터 표시로 변경)
     // ==================================================================================
+    public static UnitController Hovered; // 마우스가 가리키는 유닛
+
     private void OnMouseEnter()
     {
         // 죽은 유닛이나 UI가 없는 상태면 무시
         if (isDead || UnitInfoPanel.I == null || _linkedData == null) return;
         if (FogView.Active && CompareTag("Enemy") && !FogOfWar.Sees(0, transform.position)) return;
 
+        Hovered = this;
         // 🌟 [변경] 기존 ShowUnitInfo 대신 실시간 정보를 보여주는 ShowDynamicUnitInfo 호출
         UnitInfoPanel.I.ShowDynamicUnitInfo(this);
     }
 
     private void OnMouseExit()
     {
+        if (Hovered == this) Hovered = null;
         // 정보창이 없다면 무시
         if (UnitInfoPanel.I == null) return;
 

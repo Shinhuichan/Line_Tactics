@@ -207,7 +207,9 @@ public class Feedback : MonoBehaviour
     private void PlayAt(AudioClip clip, float volume, Vector3 at)
     {
         var view = Camera.main.WorldToViewportPoint(at);
-        Play(clip, volume * Mathf.Lerp(1f, 0.6f, VerticalScrollCamera.ZoomedOut), Mathf.Clamp((view.x - 0.5f) * 1.2f, -0.6f, 0.6f));
+        // 관전 카메라는 따로 확대하므로 실제 화면 크기를 본다.
+        float far = Spectator.Active ? Mathf.InverseLerp(12f, 28f, Camera.main.orthographicSize) : VerticalScrollCamera.ZoomedOut;
+        Play(clip, volume * Mathf.Lerp(1f, 0.6f, far), Mathf.Clamp((view.x - 0.5f) * 1.2f, -0.6f, 0.6f));
     }
 
     private void Play(AudioClip clip, float volume, float side = 0f)

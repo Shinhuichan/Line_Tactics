@@ -3,6 +3,7 @@ using System.Linq;
 using System.Text;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 
 // 봇 대 봇 관전: 지도 전체를 자유롭게 보고, 두 편의 자원, 병력, 분대, 연구, 생산을 모두 본다.
@@ -14,7 +15,7 @@ public class Spectator : MonoBehaviour
     public static bool Locked => Arena.Enabled && GameManager.I != null && GameManager.I.isGameStarted;
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
-    private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto } // MyMain, EnemyMain: 한 편의 본대 따라보기
+    private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto, Unit } // MyMain, EnemyMain: 한 편의 본대 따라보기
 
     // 자동 카메라: 켜고 끄는 것은 F3이나 화면 단추. 손으로 화면을 움직이면 잠시 손에 넘어온다.
     private const string AUTO_KEY = "lt.autocam";
@@ -32,6 +33,12 @@ public class Spectator : MonoBehaviour
     private bool borrowed;  // 자동 카메라를 잠깐 손에 넘겨받은 상태
     private float touched;  // 마지막으로 손댄 시각
     private const float RETURN = 8f; // 손을 놓고 이만큼 지나면 다시 자동으로
+    private readonly int[] squadPick = { -1, -1 }, homePick = { -1, -1 }; // C·V, Z·X를 거듭 누른 차례
+    private UnitController tracked; // 눌러서 따라보는 유닛
+    private int pace;               // 자동 카메라의 장면 전환 빠르기
+    private TextMeshProUGUI paceLabel;
+    private static readonly string[] PACES = { "전환: 보통", "전환: 느긋", "전환: 빠름" };
+    private static readonly float[] PACE_TIME = { 0.75f, 1.15f, 0.45f }, PACE_SHOT = { 5f, 8f, 3.5f }, PACE_QUIET = { 9f, 13f, 6f };
 
     private Camera view;
     private VerticalScrollCamera scroller;
@@ -61,7 +68,25 @@ public class Spectator : MonoBehaviour
     private readonly int[] lost = new int[2];
 
     // PlayerPrefs는 필드 초기값에서 읽으면 Unity가 예외를 내고, 뒤의 필드가 모두 빈 채로 남는다.
-    private void Awake() => panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1;
+    private void Awake()
+    {
+        panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1;
+        SetPace(PlayerPrefs.GetInt("lt.watch.pace", 0));
+    }
+
+    private void SetPace(int value)
+    {
+        pace = Mathf.Clamp(value, 0, PACES.Length - 1);
+        director.MinShot = PACE_SHOT[pace];
+        director.QuietShot = PACE_QUIET[pace];
+        if (paceLabel != null) paceLabel.text = PACES[pace];
+    }
+
+    private void NextPace()
+    {
+        SetPace((pace + 1) % PACES.Length);
+        PlayerPrefs.SetInt("lt.watch.pace", pace);
+    }
 
     private void OnEnable() { UnitController.OnDied += Count; Signals.Raised += OnSignal; }
     private void OnDisable() { UnitController.OnDied -= Count; Signals.Raised -= OnSignal; }
@@ -96,7 +121,7 @@ public class Spectator : MonoBehaviour
         if (watching != Active) Switch(watching);
         if (!Active || view == null) return;
 
-        if (canvas != null) canvas.enabled = panels && !GameSettings.MenuOpen && !GameSettings.WindowOpen && !game.IsGameOver;
+        if (canvas != null) canvas.enabled = panels && !GameHUD.Clean && !GameSettings.MenuOpen && !GameSettings.WindowOpen && !game.IsGameOver;
         if (GameSettings.MenuOpen) return;
 
         Steer();
@@ -161,20 +186,32 @@ public class Spectator : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
         if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 
-        // Z, X: 내 본진, 적 본진으로 바로 가기
+        // Z, X: 내 본진, 적 본진으로. 거듭 누르면 그 편의 거점을 차례로 본다.
         for (int team = 0; team < 2; team++)
         {
             if (!Input.GetKeyDown(team == 0 ? KeyCode.Z : KeyCode.X)) continue;
-            var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(team == 0 ? "Player" : "Enemy"));
-            if (home == null) continue;
+            var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag(team == 0 ? "Player" : "Enemy"));
+            if (places.Count == 0) continue;
+            places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost)); // 본진이 맨 앞
+            homePick[team] = homePick[team] < 0 ? 0 : (homePick[team] + 1) % places.Count;
+            homePick[1 - team] = -1;
             mode = View.Free;
-            focus = home.transform.position;
+            focus = places[homePick[team] % places.Count].transform.position;
             size = 16f;
         }
 
-        // C, V: 내 편, 적 편의 가장 큰 분대를 따라본다
-        if (Input.GetKeyDown(KeyCode.C)) { mode = View.MyMain; size = Mathf.Min(size, 16f); }
-        if (Input.GetKeyDown(KeyCode.V)) { mode = View.EnemyMain; size = Mathf.Min(size, 16f); }
+        // C, V: 내 편, 적 편의 가장 큰 분대를 따라본다. 거듭 누르면 다음 분대.
+        for (int team = 0; team < 2; team++)
+        {
+            if (!Input.GetKeyDown(team == 0 ? KeyCode.C : KeyCode.V)) continue;
+            var follow = team == 0 ? View.MyMain : View.EnemyMain;
+            squadPick[team] = mode == follow ? NextSquad(team, squadPick[team]) : -1; // -1: 가장 큰 분대
+            mode = follow;
+            size = Mathf.Min(size, 16f);
+        }
+
+        // 유닛을 누르면 그 유닛을 따라본다.
+        if (Input.GetMouseButtonDown(0) && !OverScreen()) Pick();
 
         float wheel = Input.mouseScrollDelta.y;
         if (Mathf.Abs(wheel) > 0.01f)
@@ -183,13 +220,20 @@ public class Spectator : MonoBehaviour
             Borrow();
             // 따라보는 중의 휠은 크기만 바꾸고 계속 따라간다.
             if (mode == View.Whole || mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; mode = View.Free; direct = true; }
-            size = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
+            float after = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
+            if (mode == View.Free && direct) // 직접 할 때처럼 커서가 가리키는 곳이 제자리에 남는다
+            {
+                Vector3 pointed = view.ScreenToWorldPoint(Input.mousePosition);
+                pointed.z = focus.z;
+                focus += (pointed - new Vector3(focus.x, focus.y, pointed.z)) * (1f - after / size);
+            }
+            size = after;
         }
 
         Vector3 move = new Vector3(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"), 0f) * size * 1.4f * Time.unscaledDeltaTime;
         move = view.transform.rotation * move;
-        if (Input.GetMouseButtonDown(1)) lastMouse = Input.mousePosition;
-        if (Input.GetMouseButton(1))
+        if (Input.GetMouseButtonDown(1) || Input.GetMouseButtonDown(2)) lastMouse = Input.mousePosition;
+        if (Input.GetMouseButton(1) || Input.GetMouseButton(2))
         {
             move -= view.transform.rotation * (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
             lastMouse = Input.mousePosition;
@@ -203,7 +247,7 @@ public class Spectator : MonoBehaviour
             direct = true;
             focus += move;
         }
-        if (Input.GetMouseButton(1)) touched = Time.unscaledTime;
+        if (Input.GetMouseButton(1) || Input.GetMouseButton(2)) touched = Time.unscaledTime;
         // 손을 놓고 잠시 지나면 자동 카메라가 다시 맡는다.
         if (borrowed && Time.unscaledTime - touched >= RETURN)
         {
@@ -231,7 +275,12 @@ public class Spectator : MonoBehaviour
         }
         else if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
         else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
-        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, out var force)) goal = focus = force;
+        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, squadPick[mode == View.MyMain ? 0 : 1], out var force)) goal = focus = force;
+        else if (mode == View.Unit)
+        {
+            if (tracked != null && !tracked.isDead && tracked.isActiveAndEnabled) goal = focus = tracked.transform.position;
+            else if (!HandOver()) mode = View.Free; // 곁에 이을 유닛이 없으면 그 자리에 머문다
+        }
         focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
         focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
 
@@ -245,8 +294,9 @@ public class Spectator : MonoBehaviour
             return;
         }
         bool calm = mode == View.Auto || mode == View.Follow || mode == View.MyMain || mode == View.EnemyMain;
+        if (mode == View.Unit) calm = false; // 한 유닛은 흔들림 없이 가운데에 둔다
         // 자동 카메라는 느긋하게, 직접 고른 자리는 빠르게 간다.
-        glide.Step(goal, goalSize, Time.unscaledDeltaTime, mode == View.Auto ? 0.75f : calm ? 0.5f : 0.3f, calm);
+        glide.Step(goal, goalSize, Time.unscaledDeltaTime, mode == View.Auto ? PACE_TIME[pace] : calm ? 0.5f : 0.3f, calm);
         view.orthographicSize = glide.Size;
         view.transform.position = new Vector3(glide.At.x, glide.At.y, at.z);
     }
@@ -271,6 +321,18 @@ public class Spectator : MonoBehaviour
         ShowAuto();
     }
 
+    // 따라보는 유닛의 정보창. 다른 것을 가리키고 있으면 그것을 그대로 둔다.
+    private bool showingTracked;
+    private void ShowTracked()
+    {
+        var info = UnitInfoPanel.I;
+        if (info == null) return;
+        bool want = mode == View.Unit && tracked != null && !tracked.isDead && UnitController.Hovered == null;
+        if (want) info.ShowDynamicUnitInfo(tracked);
+        else if (showingTracked && UnitController.Hovered == null) info.HideInfo();
+        showingTracked = want;
+    }
+
     private void ShowAuto()
     {
         if (autoLabel == null) return;
@@ -279,12 +341,74 @@ public class Spectator : MonoBehaviour
             : "자동 카메라 켜기 (F3)";
     }
 
-    private static bool MainForce(int team, out Vector3 where)
+    // 정보창이나 작은 지도 위를 누른 것은 전장을 누른 것이 아니다.
+    private static bool OverScreen() =>
+        EventSystem.current != null && EventSystem.current.IsPointerOverGameObject() ||
+        HudBlock.Over(Input.mousePosition) || MiniMap.Blocks(Input.mousePosition);
+
+    private void Pick()
     {
-        where = Vector3.zero;
+        Vector2 at = view.ScreenToWorldPoint(Input.mousePosition);
+        UnitController near = null;
+        float best = 1.6f * 1.6f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.IsStaticUnit) continue;
+            float d = ((Vector2)u.transform.position - at).sqrMagnitude;
+            if (d < best) { best = d; near = u; }
+        }
+        if (near == null) return;
+        tracked = near;
+        borrowed = direct = false;
+        mode = View.Unit;
+        size = Mathf.Min(size, 12f);
+        ShowAuto();
+    }
+
+    // 따라보던 유닛이 쓰러지거나 건물에 들어가면, 곁에 있던 같은 편 유닛을 이어서 본다.
+    private bool HandOver()
+    {
+        if (tracked == null) return false;
+        Vector3 from = tracked.transform.position;
+        string side = tracked.tag;
+        UnitController near = null;
+        float best = 8f * 8f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u == tracked || u.isDead || u.IsStaticUnit || !u.CompareTag(side)) continue;
+            float d = (u.transform.position - from).sqrMagnitude;
+            if (d < best) { best = d; near = u; }
+        }
+        tracked = near;
+        return near != null;
+    }
+
+    public static UnitController Following => instance != null && instance.mode == View.Unit ? instance.tracked : null;
+
+    private static int NextSquad(int team, int from)
+    {
+        // 지금 가장 큰 분대를 보고 있었다면 그 다음 분대로 넘어간다.
+        if (from < 0) from = Largest(team);
+        for (int step = 1; step <= BotSquads.COUNT; step++)
+        {
+            int next = (Mathf.Max(0, from) + step) % BotSquads.COUNT;
+            if (BotSquads.Get(team, next).size > 0) return next;
+        }
+        return -1;
+    }
+
+    private static int Largest(int team)
+    {
         int best = -1, most = 0;
         for (int i = 0; i < BotSquads.COUNT; i++)
             if (BotSquads.Get(team, i).size > most) { most = BotSquads.Get(team, i).size; best = i; }
+        return best;
+    }
+
+    private static bool MainForce(int team, int pick, out Vector3 where)
+    {
+        where = Vector3.zero;
+        int best = pick >= 0 && BotSquads.Get(team, pick).size > 0 ? pick : Largest(team);
         if (best < 0) return false;
         string tag = team == 1 ? "Enemy" : "Player";
         int n = 0;
@@ -334,7 +458,12 @@ public class Spectator : MonoBehaviour
         place.anchorMin = place.anchorMax = place.pivot = new Vector2(0.5f, 0f);
         place.anchoredPosition = new Vector2(0f, 46f);
         autoLabel = auto.GetComponentInChildren<TextMeshProUGUI>();
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "관전(보기 전용)   Z·X 본진   C·V 본대   F5 전체   F6 싸움   F7 정보창   F8 시야   휠·WASD",
+        var speed = Ltk.Button(canvas.transform, 0f, 0f, 150f, 44f, PACES[pace], Ltk.Paper, Ltk.Ink, NextPace, 18f);
+        var side = (RectTransform)speed.transform;
+        side.anchorMin = side.anchorMax = side.pivot = new Vector2(0.5f, 0f);
+        side.anchoredPosition = new Vector2(235f, 46f);
+        paceLabel = speed.GetComponentInChildren<TextMeshProUGUI>();
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 1180f, 30f, "관전   Z·X 거점   C·V 분대   유닛 누르기: 따라보기   F5 전체   F6 싸움   F7 정보창   F8 시야   U 숨기기",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
@@ -346,6 +475,7 @@ public class Spectator : MonoBehaviour
         if (canvas == null) Build();
         for (int team = 0; team < 2; team++) body[team].text = Describe(team);
         ShowAuto();
+        ShowTracked();
     }
 
     private string Name(UnitType type)
