@@ -119,7 +119,7 @@ public static class MiniMap
             if (spot != null) Mark(spot.transform.position, 7f, new Color(0.6f, 0.62f, 0.55f, 0.7f));
 
         var blue = new Color(0.35f, 0.65f, 1f);
-        var red = new Color(1f, 0.38f, 0.33f);
+        var red = TeamColors.Enemy(new Color(1f, 0.38f, 0.33f));
         // 연결 길: 열리기 전에는 흐리게
         var top = Place(-LaneMap.LANE_X, 0f);
         var bottom = Place(LaneMap.LANE_X, 0f);
@@ -159,8 +159,13 @@ public static class MiniMap
             if (unit == null || unit.isDead) continue;
             bool mine = unit.CompareTag("Player");
             if (!mine && FogView.Active && !FogOfWar.Sees("Player", unit.transform.position)) continue;
-            Color color = mine ? new Color(0.65f, 0.85f, 1f) : new Color(1f, 0.6f, 0.5f);
+            Color color = mine ? new Color(0.65f, 0.85f, 1f) : TeamColors.Enemy(new Color(1f, 0.6f, 0.5f));
             if (unit.roadWork != null) Mark(unit.transform.position, 6f, mine ? blue : red);
+            else if (!mine && TeamColors.ColorBlind) // 적은 속이 빈 점
+            {
+                var p = Place(unit.transform.position.x, unit.transform.position.y);
+                Frame(new Rect(p.x - 3f, p.y - 3f, 6f, 6f), 1.5f, color);
+            }
             else Mark(unit.transform.position, UnitKinds.IsWorker(unit.unitType) ? 3f : 4.5f, color);
         }
 

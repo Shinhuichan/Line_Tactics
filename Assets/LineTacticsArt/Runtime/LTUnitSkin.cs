@@ -380,7 +380,9 @@ namespace LineTacticsArt
             r.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.5f), View.Rotation);
             r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
             ring.sortingOrder = 1;
-            ring.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+            bool friend = CompareTag("Player");
+            ring.color = friend ? new Color(0.15f, 0.55f, 1f, 0.9f) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
+            ring.sprite = !friend && TeamColors.ColorBlind ? DashedRing() : Ring(); // 색약 표시: 적은 점선 고리
             if (onBuilding) ring.enabled = false; // 건물의 고리가 이미 팀을 알려 준다.
             if (onBuilding && bars != null)
                 {
@@ -549,6 +551,26 @@ namespace LineTacticsArt
             renderer.sprite = body.sprite;
             renderer.sortingOrder = body.sortingOrder - 1;
             corpse.AddComponent<Corpse>().Init(sheet, direction, DeathAnim(), unit.isFlyingUnit);
+        }
+
+        private static Sprite dashed;
+
+        internal static Sprite DashedRing()
+        {
+            if (dashed != null) return dashed;
+            var full = Ring();
+            int w = (int)full.rect.width, h = (int)full.rect.height;
+            var texture = new Texture2D(w, h, TextureFormat.RGBA32, false);
+            for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    float turn = Mathf.Atan2(y - (h - 1) * 0.5f, x - (w - 1) * 0.5f) / (Mathf.PI * 2f) + 0.5f;
+                    Color c = full.texture.GetPixel(x, y);
+                    if ((int)(turn * 16f) % 2 == 1) c.a = 0f;
+                    texture.SetPixel(x, y, c);
+                }
+            texture.Apply();
+            return dashed = Sprite.Create(texture, new Rect(0f, 0f, w, h), new Vector2(0.5f, 0.5f), full.pixelsPerUnit);
         }
 
         internal static Sprite Ring()

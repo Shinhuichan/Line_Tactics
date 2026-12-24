@@ -77,7 +77,7 @@ public class LaneHoldControl : MonoBehaviour
     // 왼쪽: 버티기, 오른쪽: 생산 집결지
     private void Click(bool rally)
     {
-        if (MiniMap.Blocks(Input.mousePosition)) return;
+        if (MiniMap.Blocks(Input.mousePosition) || HudBlock.Over(Input.mousePosition)) return;
         if (Camera.main == null) return;
         if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 

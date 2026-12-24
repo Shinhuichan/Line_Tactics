@@ -140,7 +140,7 @@ namespace LineTacticsArt
                 foreach (var b in BaseController.activeBases)
                 {
                     if (b == null || (FogView.Active && !FogOfWar.Knows(0, b)) || ((Vector2)b.transform.position - zone.center).sqrMagnitude > 4f) continue;
-                    color = b.CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.95f) : new Color(1f, 0.22f, 0.18f, 0.95f);
+                    color = b.CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.95f) : TeamColors.Enemy(new Color(1f, 0.22f, 0.18f, 0.95f));
                 }
                 zone.ring.color = color;
             }
