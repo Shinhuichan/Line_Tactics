@@ -334,6 +334,7 @@ public class WorkerAbility : UnitAbility
         {
             float repairAmount = 100f * Time.deltaTime;
             targetConstructionSite.Repair(repairAmount);
+            targetConstructionSite.workerRepairAt = Time.time;
         }
     }
 

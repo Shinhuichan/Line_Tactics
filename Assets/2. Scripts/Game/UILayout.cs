@@ -544,6 +544,7 @@ public class UILayout : MonoBehaviour
             bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
             if (!b.isConstructed) tag.text += $" (건설 {Mathf.Clamp(Mathf.FloorToInt(b.currentProgress * 100f), 0, 99)}%)";
+            if (details && Time.time - b.workerRepairAt < 0.5f) tag.text += " · 수리 중";
             int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
             if (guards > 0) tag.text += $" · 성채 {guards}";
             bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);

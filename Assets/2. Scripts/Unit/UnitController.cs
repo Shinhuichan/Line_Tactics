@@ -1381,13 +1381,8 @@ public partial class UnitController : MonoBehaviour
         {
             MoveToPosition(target.transform.position); // 🌟 변경
         }
-        else
-        {
-            // 보이는 적이 없으면 위치를 아는 적 본진으로 간다.
-            var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(enemyTag));
-            if (home != null) MoveToPosition(home.transform.position);
-            else StopMoving();
-        }
+        // 아군 곁에 닿으면 멈춘다. 다친 아군이 없다고 혼자 적 본진으로 걸어가지 않는다.
+        else StopMoving();
     }
 
     // 🚑 [신규] 감지 범위 내에서 "가장 체력 비율이 낮은" 아군 찾기
@@ -2131,7 +2126,7 @@ public partial class UnitController : MonoBehaviour
             if (UnitKinds.IsWorker(allyUnit.unitType) && allyUnit.isManualMove) continue;
 
             // 🚫 [신규] 내가 나팔병(Trumpeter)이라면, 불필요한 대상을 따라가지 않음
-            if (this.unitType == UnitType.Trumpeter)
+            if (this.unitType == UnitType.Trumpeter || this.unitType == UnitType.Healer || this.unitType == UnitType.Choir)
             {
                 if (allyUnit.unitType == UnitType.Trumpeter) continue;
                 if (UnitKinds.IsWorker(allyUnit.unitType)) continue;

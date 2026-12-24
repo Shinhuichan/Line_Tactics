@@ -137,6 +137,23 @@ public class StrategyDirector : MonoBehaviour
         }
     }
 
+    private bool HomeInDanger()
+    {
+        BaseController home = null, foe = null;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost) { if (b.CompareTag(MyTag)) home = b; else foe = b; }
+        if (home == null || (foe != null && foe.currentHP < foe.maxHP * 0.35f)) return false;
+        float enemy = 0f, own = 0f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            float power = Power(u);
+            if (power <= 0f || Vector3.Distance(u.transform.position, home.transform.position) > 12f) continue;
+            if (u.CompareTag(MyTag)) own += power; else if (FogOfWar.Sees(team, u.transform.position)) enemy += power;
+        }
+        // 일꾼 몇 마리를 건드리는 정도로는 돌아오지 않는다.
+        return enemy > 60f && enemy > own * 1.3f;
+    }
+
     private float played; // 판이 시작되고 지난 시간
 
     // 싸움터의 전력을 보고, 불리하면 물러나 다시 모이고 크게 앞서면 밀고 나간다. (쉬움은 하지 않는다)
@@ -156,6 +173,15 @@ public class StrategyDirector : MonoBehaviour
             mine += power;
             army++;
             if (brain.State == TacticalState.Attack && u.HasEnemyInDetectRange()) { front += u.transform.position; fighting++; }
+        }
+
+        // 어려움: 나가 있는 사이에 본진이 털리고 있으면 끝내기 직전이 아닌 한 돌아와 지킨다.
+        if (hard && brain.State == TacticalState.Attack && HomeInDanger())
+        {
+            losing = 0;
+            regroupUntil[team] = Time.time + 8f;
+            brain.Retreat();
+            return;
         }
 
         if (brain.State == TacticalState.Attack)

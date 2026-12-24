@@ -72,6 +72,7 @@ public class BaseController : MonoBehaviour
     private const float DEMONIC_REGEN_AMOUNT = 5.0f;
 
     private float repairShown;
+    [System.NonSerialized] public float workerRepairAt = -10f; // 일꾼이 마지막으로 고친 때 (이름표 표시)
 
     public bool IsBeingRepaired
     {
