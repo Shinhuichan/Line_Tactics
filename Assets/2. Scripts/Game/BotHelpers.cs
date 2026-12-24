@@ -30,6 +30,37 @@ public static class BotHelpers
         return worst;
     }
 
+    // 비행 적만 칠 수 있는 유닛은 비행 적을 본 뒤에만 뽑는다. 그 전에는 같은 값어치를 하는 지상 병력으로 바꾼다.
+    public static BuildStep Useful(BuildStep step, string team)
+    {
+        if (step.stepType != BuildStepType.Unit || step.unitType != UnitType.SkyBlade) return step;
+        int side = FogOfWar.Team(team), flying = 0, have = 0;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead) continue;
+            if (u.CompareTag(team)) { if (u.unitType == UnitType.SkyBlade) have++; }
+            else if (u.isFlyingUnit && !UnitKinds.IsDrone(u.unitType) && FogOfWar.Remembers(side, u)) flying++;
+        }
+        if (have < flying) return step;
+        step.unitType = UnitType.Warden;
+        return step;
+    }
+
+    // 다음에 살 것이 기름만 모자랄 때, 그 값의 철을 남기고도 살 수 있는 철 전용 병력
+    public static bool SpareUnit(string team, int keepIron, int needOil, out UnitType type)
+    {
+        type = default;
+        if (GameManager.I == null || SpawnManager.I == null) return false;
+        bool enemy = team == "Enemy";
+        int iron = enemy ? EnemyResourceManager.I.currentIron : ResourceManager.I.currentIron;
+        int oil = enemy ? EnemyResourceManager.I.currentOil : ResourceManager.I.currentOil;
+        if (oil >= needOil) return false;
+        var race = enemy ? GameManager.I.enemyRace : GameManager.I.playerRace;
+        type = race == UnitRace.Demonic ? UnitType.Skirmisher : race == UnitRace.Angelic ? UnitType.Warden : UnitType.Swordsman;
+        var data = SpawnManager.I.GetUnitDataByType(type);
+        return data != null && iron >= keepIron + data.ironCost && !SpawnManager.I.IsPopulationFull(team, type) && SpawnManager.I.Orders(team).Count < 3;
+    }
+
     private static bool IsRich(BaseController b) => b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
 
     // 성채 방어 유닛 가격은 1.5배씩 올라 창고 한도를 넘을 수 있다. 그러면 대기열에서 버려야 생산이 멈추지 않는다.

@@ -4,7 +4,7 @@
 // 정해진 시각이 지나면 거점 값을 먼저 모아 짓는다. 본진이 공격받거나 병력이 거의 없을 때는 병력이 먼저다.
 public static class ExpansionCare
 {
-    private static readonly float[] DUE = { 50f, 240f, 450f }; // 첫째, 둘째(중앙), 셋째 거점을 짓기 시작할 시각(초)
+    private static readonly float[] DUE = { 50f, 420f, 700f }; // 첫째, 둘째(중앙), 셋째 거점 값을 먼저 모으기 시작할 시각(초). 이르면 병력이 비어 진다(모의 252판)
     private const int ESCORT = 2;       // 이만큼 병력이 있어야 값을 모은다
     private const float DANGER = 14f;
 
