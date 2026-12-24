@@ -20,6 +20,27 @@ public class WorkerSlotUI : MonoBehaviour
     public Color disabledColor = Color.gray;
 
     private BaseController targetBase;
+    public BaseController Target => targetBase;
+
+    // 새 줄은 글꼴과 단추 그림이 입혀지기까지(0.25초마다 한 번) 감춰 두었다가 보인다.
+    private const float STYLE_WAIT = 0.3f;
+    private CanvasGroup cover;
+    private float showAt;
+
+    public void HideUntilStyled()
+    {
+        cover = GetComponent<CanvasGroup>();
+        if (cover == null) cover = gameObject.AddComponent<CanvasGroup>();
+        cover.alpha = 0f;
+        showAt = Time.unscaledTime + STYLE_WAIT;
+    }
+
+    private void Update()
+    {
+        if (cover == null || Time.unscaledTime < showAt) return;
+        cover.alpha = 1f;
+        cover = null;
+    }
 
     public void Setup(BaseController baseCtrl)
     {

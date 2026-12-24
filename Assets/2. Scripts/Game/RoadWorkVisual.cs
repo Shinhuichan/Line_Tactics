@@ -44,21 +44,7 @@ public class RoadWorkVisual : MonoBehaviour
 
     private GameObject button;
 
-    private static int Mine()
-    {
-        int count = 0;
-        foreach (var seg in RoadWorks.Segments)
-            if (seg.Occupied && seg.work.CompareTag("Player")) count++;
-        return count;
-    }
-
     private static bool NoWorker() => GameManager.I != null && GameManager.I.isGameStarted && RoadWorks.Worker("Player", Vector3.zero) == null;
-
-    private static string Shortfall()
-    {
-        int have = ResourceManager.I != null ? ResourceManager.I.currentIron : 0;
-        return have < RoadWorks.Price ? $" ({RoadWorks.Price - have} 부족)" : "";
-    }
 
     private void DimButton()
     {
@@ -67,8 +53,13 @@ public class RoadWorkVisual : MonoBehaviour
         // 관전 중이거나 U 키로 숨긴 동안에는 UILayout이 꺼 둔 상태를 덮어쓰지 않는다.
         if (Spectator.Active || GameHUD.Clean) return;
         // 버튼은 종족을 고르기 전에 만들어지므로 이름은 여기서 맞춘다.
+        // 이름과 가격만 두 줄로 적는다. 길면 줄을 바꾸지 않고 글자를 줄인다.
         var label = button.GetComponentInChildren<TMPro.TMP_Text>();
-        if (label != null && GameManager.I != null) label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)} ({Hotkeys.Name(Hotkeys.Act.Work)})\n" + (NoWorker() ? "일꾼 없음" : $"철 {RoadWorks.Price}" + (Mine() > 0 ? $" · {Mine()}채" : "") + Shortfall());
+        if (label != null && GameManager.I != null)
+        {
+            label.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
+            label.text = $"{RoadWorks.NameOf(GameManager.I.playerRace)}\n철 {RoadWorks.Price}";
+        }
         var group = button.GetComponent<CanvasGroup>();
         if (group == null) group = button.AddComponent<CanvasGroup>();
         group.alpha = RoadWorks.Affordable("Player") && !NoWorker() ? 1f : 0.5f;

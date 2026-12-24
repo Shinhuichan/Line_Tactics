@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 using TMPro;
 
@@ -46,7 +46,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         List<BaseController> currentBases = GetConstructedPlayerBases();
 
         // 4. 기지 개수와 슬롯 개수가 다르면 -> 건물이 새로 지어졌거나 파괴됨 -> 리스트 재작성
-        if (currentBases.Count != activeSlots.Count)
+        if (currentBases.Count != activeSlots.Count || activeSlots.Exists(s => s == null || !currentBases.Contains(s.Target)))
         {
             RebuildSlotList(currentBases); // 최적화를 위해 리스트를 넘겨줌
         }
@@ -75,24 +75,44 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         return list;
     }
 
-    // 슬롯 목록을 새로고침 (오버로딩: 최적화를 위해 이미 찾은 리스트가 있으면 사용)
+    // 슬롯 목록을 맞춘다. 전부 지우고 다시 만들면 꾸미기 전 모습이 잠깐 보여 창이 깜빡이므로,
+    // 남아 있는 거점의 줄은 그대로 두고 사라진 것만 지우고 새 것만 만든다.
     public void RebuildSlotList(List<BaseController> preFoundBases = null)
     {
-        // 기존 슬롯 삭제
-        foreach (Transform child in slotContainer) Destroy(child.gameObject);
-        activeSlots.Clear();
-
-        // 기지 목록 확보
         List<BaseController> targets = preFoundBases ?? GetConstructedPlayerBases();
 
-        // 슬롯 생성
+        for (int i = activeSlots.Count - 1; i >= 0; i--)
+        {
+            var slot = activeSlots[i];
+            if (slot != null && targets.Contains(slot.Target)) continue;
+            if (slot != null) Discard(slot.gameObject);
+            activeSlots.RemoveAt(i);
+        }
+        // 편집기에서 넣어 둔 보기용 줄
+        foreach (Transform child in slotContainer)
+        {
+            var slot = child.GetComponent<WorkerSlotUI>();
+            if (slot == null || !activeSlots.Contains(slot)) Discard(child.gameObject);
+        }
+
         foreach (var b in targets)
         {
+            if (activeSlots.Exists(s => s != null && s.Target == b)) continue;
             GameObject obj = Instantiate(slotPrefab, slotContainer);
             WorkerSlotUI ui = obj.GetComponent<WorkerSlotUI>();
             ui.Setup(b);
+            ui.Refresh();
+            ui.HideUntilStyled();
             activeSlots.Add(ui);
         }
+        RefreshAllSlots();
+    }
+
+    // Destroy는 프레임 끝에야 지우므로, 먼저 꺼서 줄 수를 셀 때 빠지게 한다.
+    private static void Discard(GameObject row)
+    {
+        row.SetActive(false);
+        Destroy(row);
     }
 
     // 기존 슬롯들의 UI 텍스트/버튼 상태만 갱신
