@@ -3,6 +3,88 @@ using UnityEngine;
 
 namespace LineTacticsArt
 {
+    /// <summary>건물 하나의 닳은 상태를 기억한다. 맞으면 흔들리고, 반쯤 부서지면 연기, 수리하면 반짝인다.</summary>
+    public struct Wear
+    {
+        float lastHP, hurtAt, smokeAt, mendAt;
+        bool known;
+
+        public bool Hurting => known && LTMotion.Now - hurtAt < 0.1f;
+
+        /// <summary>좌우로 흔들릴 폭을 돌려준다.</summary>
+        public float Update(Vector3 ground, float world, float hp, float max, bool built)
+        {
+            float now = LTMotion.Now;
+            if (!known) { known = true; lastHP = hp; hurtAt = -10f; }
+            if (hp < lastHP - 1f && now - hurtAt > 0.25f)
+            {
+                hurtAt = now;
+                Vector3 hit = ground + View.Right * (Random.Range(-1.2f, 1.2f) * world) + View.Up * (Random.Range(0.6f, 1.8f) * world);
+                LTMotion.Chips(hit, 0.5f, 4, new Color(0.8f, 0.75f, 0.65f));
+            }
+            else if (built && hp > lastHP + 0.01f && now >= mendAt)
+            {
+                mendAt = now + 0.35f;
+                LTMotion.Sparkle(ground + View.Up * world, 1.1f * world, 4, new Color(0.55f, 1f, 0.5f));
+            }
+            if (hp < lastHP - 1f || hp > lastHP) lastHP = hp;
+
+            float health = max > 0f ? hp / max : 1f;
+            if (built && health < 0.5f && hp > 0f && now >= smokeAt)
+            {
+                smokeAt = now + (health < 0.25f ? 0.09f : 0.3f);
+                Vector3 from = ground + View.Right * ((Random.value < 0.5f ? -0.9f : 0.8f) * world) + View.Up * (1.5f * world);
+                LTMotion.Smoke(from, 0.55f * world, false);
+                if (health < 0.25f) LTMotion.Smoke(from, 0.5f * world, true);
+            }
+
+            float shake = (now - hurtAt) / 0.15f;
+            return shake >= 0f && shake < 1f ? Mathf.Sin(shake * 20f) * 0.05f * world * (1f - shake) : 0f;
+        }
+    }
+
+    /// <summary>부서진 건물이 흔들리며 주저앉는다. 그림만 남겼다가 사라진다.</summary>
+    public sealed class Ruin : MonoBehaviour
+    {
+        SpriteRenderer body;
+        Vector3 start, size;
+        float age, world, next;
+
+        public static void Leave(SpriteRenderer from, float world)
+        {
+            if (!LTMotion.Enabled || from == null || from.sprite == null || View.Fogged(from.transform.position)) return;
+            var go = new GameObject("LTRuin");
+            go.transform.SetPositionAndRotation(from.transform.position, from.transform.rotation);
+            go.transform.localScale = from.transform.lossyScale;
+            var renderer = go.AddComponent<SpriteRenderer>();
+            renderer.sprite = from.sprite;
+            renderer.sortingOrder = from.sortingOrder;
+            var ruin = go.AddComponent<Ruin>();
+            ruin.body = renderer; ruin.world = world;
+            ruin.start = go.transform.position; ruin.size = go.transform.localScale;
+            for (int i = 0; i < 3; i++)
+                LTMotion.Chips(ruin.start + View.Up * (world * (0.6f + 0.5f * i)), 0.8f, 8, new Color(0.7f, 0.65f, 0.55f));
+        }
+
+        void Update()
+        {
+            age += LTMotion.Delta;
+            float k = Mathf.Clamp01(age / 1.6f);
+            transform.position = start + View.Right * (Mathf.Sin(age * 60f) * 0.08f * world * (1f - k));
+            transform.localScale = new Vector3(size.x * (1f + 0.15f * k), size.y * (1f - 0.75f * k * k), size.z);
+            float shade = 1f - 0.5f * k;
+            body.color = new Color(shade, shade, shade, age < 1.6f ? 1f : 1f - (age - 1.6f) / 0.8f);
+            if (age < 1.5f && age >= next)
+            {
+                next = age + 0.12f;
+                Vector3 at = start + View.Right * (Random.Range(-2f, 2f) * world);
+                LTMotion.Dust(at, 1.1f * world, 3);
+                LTMotion.Smoke(at + View.Up * world, 0.7f * world, Random.value < 0.35f);
+            }
+            if (age > 2.4f) Destroy(gameObject);
+        }
+    }
+
     /// <summary>
     /// 그림에 덧입히는 실행 중 동작. 먼지, 조각, 연기 같은 작은 입자를 만든다.
     /// 게임 상태는 바꾸지 않는다. 끄려면 LTMotion.Enabled 를 false 로 둔다.
@@ -16,10 +98,12 @@ namespace LineTacticsArt
         {
             public SpriteRenderer renderer; public Vector3 at, velocity; public Color color;
             public float age, life, from, to, fall;
+            // 날아가는 것: start 에서 end 까지 가고, 도착하면 조각이 튄다. 길쭉한 것은 wide x 배율을 준다.
+            public Vector3 start, end; public bool travel; public float arc, angle, wide = 1f, fade = 1f;
         }
 
         static LTMotion instance;
-        static Sprite dot;
+        static Sprite dot, arrow;
         static bool quitting;
         readonly List<Puff> live = new List<Puff>();
         readonly Stack<Puff> pool = new Stack<Puff>();
@@ -35,25 +119,124 @@ namespace LineTacticsArt
         static void OnQuit() { quitting = true; }
 
         /// <summary>at 에서 velocity 로 떠가며 크기가 from 에서 to 로 변하고 사라지는 점.</summary>
-        static void Emit(Vector3 at, Vector3 velocity, float from, float to, float life, Color color, float fall = 0f)
+        static Puff Emit(Vector3 at, Vector3 velocity, float from, float to, float life, Color color, float fall = 0f, Sprite sprite = null)
         {
-            if (!Enabled || quitting || View.Fogged(at)) return;
+            if (!Enabled || quitting || View.Fogged(at)) return null;
             if (instance == null) instance = new GameObject("[LineTacticsMotion]").AddComponent<LTMotion>();
             var m = instance;
-            if (m.live.Count >= Limit) return;
+            if (m.live.Count >= Limit) return null;
             Puff p = m.pool.Count > 0 ? m.pool.Pop() : null;
             if (p == null || p.renderer == null)
             {
                 var go = new GameObject("puff");
                 go.transform.SetParent(m.transform, false);
                 p = new Puff { renderer = go.AddComponent<SpriteRenderer>() };
-                p.renderer.sprite = Dot();
-                p.renderer.sortingOrder = 1;
             }
+            p.renderer.sprite = sprite != null ? sprite : Dot();
+            p.renderer.sortingOrder = 1;
+            p.travel = false; p.arc = 0f; p.angle = 0f; p.wide = 1f; p.fade = 1f;
             p.at = at; p.velocity = velocity; p.from = from; p.to = to; p.life = life; p.age = 0f; p.color = color; p.fall = fall;
             p.renderer.enabled = true;
             m.live.Add(p);
             Apply(p);
+            return p;
+        }
+
+        /// <summary>게임이 끝나면 시간이 멈추므로 그때는 실제 시간으로 움직인다.</summary>
+        internal static bool Over => GameManager.I != null && GameManager.I.IsGameOver;
+        internal static float Now => Over ? Time.unscaledTime : Time.time;
+        internal static float Delta => Over ? Time.unscaledDeltaTime : Time.deltaTime;
+
+        /// <summary>퍼져 나가며 튀는 별빛. 완공, 수리, 마무리 일격에 쓴다.</summary>
+        public static void Sparkle(Vector3 at, float size, int count, Color color)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                Vector3 offset = View.Right * (Random.Range(-1f, 1f) * size) + View.Up * (Random.Range(-0.3f, 1f) * size);
+                Emit(at + offset + Vector3.back * 0.5f, View.Up * (size * Random.Range(0.6f, 1.4f)),
+                     size * 0.22f, size * 0.04f, Random.Range(0.4f, 0.8f), color);
+            }
+        }
+
+        static void Fly(Vector3 from, Vector3 to, Sprite sprite, float length, float thick, Color color, float speed, float arc = 0f)
+        {
+            float distance = Vector2.Distance(from, to);
+            Puff p = Emit(from + Vector3.back * 0.5f, Vector3.zero, thick, thick, Mathf.Clamp(distance / speed, 0.08f, 0.45f), color, 0f, sprite);
+            if (p == null) return;
+            Vector3 d = to - from;
+            p.travel = true; p.start = p.at; p.end = to + Vector3.back * 0.5f; p.arc = arc * distance; p.wide = length / thick;
+            if (sprite != null) p.from = p.to = thick * 3f;
+            if (sprite != null) p.wide = length / (thick * 3f); p.fade = 0f;
+            p.angle = Mathf.Atan2(Vector3.Dot(d, View.Up), Vector3.Dot(d, View.Right)) * Mathf.Rad2Deg;
+            Apply(p);
+        }
+
+        static void Beam(Vector3 from, Vector3 to, float thick, Color color, float life)
+        {
+            Vector3 d = to - from;
+            Puff p = Emit((from + to) * 0.5f + Vector3.back * 0.5f, Vector3.zero, thick, thick * 0.2f, life, color);
+            if (p == null) return;
+            p.wide = new Vector2(Vector3.Dot(d, View.Right), Vector3.Dot(d, View.Up)).magnitude / thick;
+            p.angle = Mathf.Atan2(Vector3.Dot(d, View.Up), Vector3.Dot(d, View.Right)) * Mathf.Rad2Deg;
+            Apply(p);
+        }
+
+        /// <summary>바라보는 쪽에서 가장 가까운 적. 게임 코드가 대상을 공개하지 않아 방향으로 고른다.</summary>
+        static bool FindTarget(UnitController unit, out Vector3 at)
+        {
+            Vector3 from = unit.transform.position, forward = unit.transform.up;
+            forward.z = 0f;
+            bool anyWay = UnitKinds.IsWork(unit.unitType); // 길목 건물은 돌지 않는다.
+            float best = unit.attackRange + 2.5f, reach = best;
+            at = from;
+            bool found = false;
+            var units = UnitController.activeUnits;
+            for (int i = 0; i < units.Count; i++)
+            {
+                UnitController other = units[i];
+                if (other == null || other.isDead || other.CompareTag(unit.gameObject.tag)) continue;
+                Vector3 d = other.transform.position - from; d.z = 0f;
+                float length = d.magnitude;
+                if (length >= best || (!anyWay && Vector3.Dot(d.normalized, forward.normalized) < 0.9f)) continue;
+                best = length; at = other.transform.position; found = true;
+            }
+            foreach (var b in BaseController.activeBases)
+            {
+                if (b == null || b.CompareTag(unit.gameObject.tag)) continue;
+                Vector3 d = b.transform.position - from; d.z = 0f;
+                float length = d.magnitude - 1f;
+                if (length >= Mathf.Min(best, reach) || (!anyWay && Vector3.Dot(d.normalized, forward.normalized) < 0.85f)) continue;
+                best = length; at = b.transform.position; found = true;
+            }
+            return found;
+        }
+
+        /// <summary>공격 순간: 원거리는 유닛에 맞는 것을 날려 보내고, 근접은 맞은 자리에 불꽃을 튀긴다.</summary>
+        public static void Strike(UnitController unit, Vector3 muzzle)
+        {
+            if (!Enabled || unit == null || !FindTarget(unit, out Vector3 target)) return;
+            Vector3 hit = target + View.Up * 0.35f;
+            string type = unit.unitType.ToString();
+            Color wood = new Color(0.45f, 0.3f, 0.16f), light = new Color(1f, 0.95f, 0.65f);
+            switch (type)
+            {
+                case "Archer": case "BaseArcher": Fly(muzzle, hit, Arrow(), 0.85f, 0.75f, wood, 26f, 0.08f); break;
+                case "Ballista": case "Turret": Fly(muzzle, hit, Arrow(), 1.6f, 1.15f, wood, 30f); break;
+                case "Harpooner": Fly(muzzle, hit, Arrow(), 1.4f, 1.0f, new Color(0.28f, 0.2f, 0.3f), 24f, 0.05f); break;
+                case "Mage": Fly(muzzle, hit, null, 0.75f, 0.5f, new Color(1f, 0.55f, 0.15f), 14f, 0.18f); break;
+                case "Medusa": Fly(muzzle, hit, null, 0.55f, 0.36f, new Color(0.45f, 0.9f, 0.35f), 18f); break;
+                case "Necromancer": Fly(muzzle, hit, null, 0.55f, 0.4f, new Color(0.62f, 0.3f, 0.95f), 15f, 0.1f); break;
+                case "Succubus": Fly(muzzle, hit, null, 0.5f, 0.34f, new Color(1f, 0.4f, 0.65f), 16f, 0.06f); break;
+                case "Gargoyle": Fly(muzzle, hit, null, 0.42f, 0.42f, new Color(0.55f, 0.52f, 0.5f), 18f, 0.2f); break;
+                case "Trumpeter": Fly(muzzle, hit, null, 0.3f, 0.6f, new Color(0.85f, 0.7f, 1f, 0.7f), 16f); break;
+                case "Radiant": case "Seraph": case "Sentinel": Fly(muzzle, hit, null, 0.9f, 0.24f, light, 30f); break;
+                case "Luminar": Beam(muzzle, hit, 0.4f, light, 0.3f); Sparkle(hit, 0.6f, 6, light); break;
+                case "Arbiter": Beam(hit + View.Up * 4.5f, hit, 0.7f, new Color(1f, 0.95f, 0.7f, 0.85f), 0.35f); Sparkle(hit, 0.9f, 8, light); break;
+                default:
+                    if (unit.isRangedUnit) Fly(muzzle, hit, null, 0.4f, 0.24f, light, 22f);
+                    else Chips(hit, 0.3f, 2, Color.white);
+                    break;
+            }
         }
 
         /// <summary>발밑에서 좌우로 퍼지는 먼지.</summary>
@@ -90,17 +273,24 @@ namespace LineTacticsArt
         {
             float k = p.age / p.life;
             float scale = Mathf.Lerp(p.from, p.to, k);
+            float angle = p.angle;
+            if (p.travel)
+            {
+                p.at = Vector3.Lerp(p.start, p.end, k) + View.Up * (p.arc * 4f * k * (1f - k));
+                // 포물선을 따라 앞머리를 기울인다.
+                angle += Mathf.Atan(p.arc * 4f * (1f - 2f * k) / Mathf.Max(0.5f, Vector2.Distance(p.start, p.end))) * Mathf.Rad2Deg * Mathf.Cos(p.angle * Mathf.Deg2Rad);
+            }
             Transform t = p.renderer.transform;
-            t.SetPositionAndRotation(p.at, View.Rotation);
-            t.localScale = new Vector3(scale, scale, 1f);
+            t.SetPositionAndRotation(p.at, View.Rotation * Quaternion.Euler(0f, 0f, angle));
+            t.localScale = new Vector3(scale * p.wide, scale, 1f);
             Color c = p.color;
-            c.a *= 1f - k * k;
+            c.a *= 1f - k * k * p.fade;
             p.renderer.color = c;
         }
 
         void Update()
         {
-            float dt = Time.deltaTime;
+            float dt = Delta;
             for (int i = live.Count - 1; i >= 0; i--)
             {
                 Puff p = live[i];
@@ -108,14 +298,37 @@ namespace LineTacticsArt
                 if (p.age >= p.life)
                 {
                     p.renderer.enabled = false;
-                    pool.Push(p);
                     live.RemoveAt(i);
+                    bool arrived = p.travel;
+                    Vector3 end = p.end;
+                    Color color = p.color;
+                    pool.Push(p);
+                    if (arrived) Chips(end, 0.28f, 3, Color.Lerp(color, Color.white, 0.5f));
                     continue;
                 }
                 p.velocity -= View.Up * (p.fall * dt);
                 p.at += p.velocity * dt;
                 Apply(p);
             }
+        }
+
+        static Sprite Arrow()
+        {
+            if (arrow != null) return arrow;
+            const int w = 48, h = 16;
+            var tex = new Texture2D(w, h, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    float off = Mathf.Abs(y + 0.5f - h * 0.5f);
+                    bool shaft = off < 2.2f && x < 38;
+                    bool head = x >= 34 && off < (w - x) * 0.55f;
+                    bool feather = x < 10 && off < 6f - x * 0.3f;
+                    tex.SetPixel(x, y, head ? new Color(0.6f, 0.62f, 0.7f, 1f) : shaft || feather ? Color.white : Color.clear);
+                }
+            tex.Apply();
+            arrow = Sprite.Create(tex, new Rect(0, 0, w, h), new Vector2(0.5f, 0.5f), w); // 길이 1, 높이 1/3
+            return arrow;
         }
 
         static Sprite Dot()

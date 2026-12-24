@@ -17,7 +17,12 @@ public class RoadWorkVisual : MonoBehaviour
         public SpriteRenderer aura, ring;
         public Canvas bar;
         public bool seen;
+        public Wear wear;               // 피격 흔들림, 연기, 수리 반짝임
+        public float attacked;          // 마지막으로 그린 공격 시각
     }
+
+    private static readonly System.Reflection.FieldInfo LastAttack =
+        typeof(UnitController).GetField("lastAttackTime", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
 
     private static Sprite ring;
     private readonly Dictionary<UnitController, Look> looks = new Dictionary<UnitController, Look>();
@@ -83,6 +88,16 @@ public class RoadWorkVisual : MonoBehaviour
             if (!pair.Value.seen) gone.Add(pair.Key);
         foreach (var unit in gone)
         {
+            // 부서진 길목 건물은 조각과 먼지를 남긴다.
+            var last = looks[unit];
+            if (unit != null && unit.isDead && last.body.Length > 0 && last.body[0].enabled)
+            {
+                Vector3 at = last.body[last.body.Length / 2].transform.position;
+                foreach (var part in last.body)
+                    if (part.enabled) { LineTacticsArt.LTMotion.Chips(part.transform.position + View.Up, 0.6f, 3, new Color(0.62f, 0.45f, 0.28f)); }
+                LineTacticsArt.LTMotion.Dust(at, 1.6f, 8);
+                if (last.body.Length == 1) LineTacticsArt.Ruin.Leave(last.body[0], 0.6f);
+            }
             if (looks[unit].root != null) Destroy(looks[unit].root);
             looks.Remove(unit);
         }
@@ -178,6 +193,22 @@ public class RoadWorkVisual : MonoBehaviour
             look.ring.transform.localScale = new Vector3((turret ? 3.8f : 4.6f) * size, (turret ? 2.3f : 2.8f) * size, 1f);
         }
 
+        if (LTMotion.Enabled && seen)
+        {
+            Vector3 shake = right(upright) * look.wear.Update(at, 0.9f, unit.currentHP, unit.maxHP, !unit.UnderConstruction);
+            foreach (var part in look.body)
+            {
+                part.transform.position += shake;
+                if (look.wear.Hurting) part.color *= new Color(1f, 0.78f, 0.74f);
+            }
+            float time = unit.unitType == UnitType.Turret && LastAttack != null ? (float)LastAttack.GetValue(unit) : 0f;
+            if (time > look.attacked)
+            {
+                look.attacked = time;
+                LTMotion.Strike(unit, at + up * 2.2f);
+            }
+        }
+
         // 포탑의 사거리와 신전의 회복 범위를 옅은 원으로 보여 준다.
         float radius = unit.unitType == UnitType.Turret ? unit.attackRange : unit.unitType == UnitType.Shrine ? RoadWorks.SHRINE_RADIUS : 0f;
         look.aura.enabled = seen && radius > 0f && !unit.UnderConstruction;
@@ -194,6 +225,8 @@ public class RoadWorkVisual : MonoBehaviour
             look.bar.sortingOrder = 2;
         }
     }
+
+    private static Vector3 right(Quaternion upright) => upright * Vector3.right;
 
     private static SpriteRenderer Make(Transform parent, Sprite sprite, int order)
     {

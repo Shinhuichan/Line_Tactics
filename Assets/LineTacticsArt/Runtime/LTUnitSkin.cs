@@ -39,7 +39,8 @@ namespace LineTacticsArt
 
         // 실행 중 동작: 등장, 피격, 돌진/반동, 걸음 먼지
         float pace = 1f, rate = 1f, born, hurtAt, attackAt, fidgetAt, stepAt, lastHP;
-        bool swung = true;
+        bool swung = true, striking, building_;
+        float hammerAt;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics()
@@ -113,6 +114,7 @@ namespace LineTacticsArt
             pace = Random.Range(0.85f, 1.15f); // 무리가 똑같이 움직이지 않게
             rate = 1f;
             swung = true;
+            striking = building_ = false;
             lastHP = unit != null ? unit.currentHP : 0f;
             fidgetAt = Time.time + Random.Range(2f, 7f);
         }
@@ -178,6 +180,7 @@ namespace LineTacticsArt
                     rate = Mathf.Max(1f, Length(swing) / seconds);
                     attackAt = now;
                     swung = false;
+                    striking = true;
                 }
             }
 
@@ -207,7 +210,19 @@ namespace LineTacticsArt
             if (now < holdUntil) return;
 
             Anim next = moving ? Anim.Walk : Anim.Idle;
-            if (!moving && IsBusyWorking()) next = Anim.Attack;
+            building_ = false;
+            if (!moving && IsBusyWorking())
+            {
+                // 짓거나 고칠 때는 곡괭이 대신 망치질을 하고 불꽃을 튀긴다.
+                string state = worker != null ? worker.currentState.ToString() : "";
+                building_ = state.Contains("Build") || state.Contains("Construct") || state.Contains("Repair");
+                next = building_ ? Anim.Special : Anim.Attack;
+                if (building_ && now >= hammerAt)
+                {
+                    hammerAt = now + Length(Anim.Special) * 0.5f;
+                    LTMotion.Chips(position + transform.up * 0.6f, 0.3f, 4, new Color(1f, 0.85f, 0.35f));
+                }
+            }
 
             // 가만히 서 있으면 가끔 두리번거린다.
             if (next == Anim.Idle)
@@ -268,7 +283,12 @@ namespace LineTacticsArt
             if (!ready || builtFor != unit.unitType) Build();
             if (!ready) return;
 
-            if (!unit.isPetrified)
+            // 이긴 쪽은 제자리에서 뛰며 기뻐한다. 이때는 게임 시간이 멈춰 있다.
+            bool cheering = LTMotion.Over && !unit.isDead && !unit.isPetrified
+                && CompareTag("Player") == GameManager.I.PlayerWon;
+            if (cheering) current = Library.Has(sheet, Anim.Idle2) ? Anim.Idle2 : Anim.Idle;
+
+            if (!unit.isPetrified && !LTMotion.Over)
             {
                 Choose();
                 // 화면에서 바라보는 방향: 0 = 아래(S), 반시계 방향으로 45도씩
@@ -280,10 +300,11 @@ namespace LineTacticsArt
 
             int n = Library.Frames[(int)current];
             int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current] * rate);
-            if (current == Anim.Idle || current == Anim.Walk) frame %= n;
+            if (current == Anim.Idle || current == Anim.Walk || (building_ && current == Anim.Special)) frame %= n;
             else if (current == Anim.Attack && (worker != null || unit.unitType == UnitType.FlagBearer || unit.unitType == UnitType.Healer)) frame %= n;
             else if (shielder != null && current == Anim.Special) frame = Mathf.Min(frame, 7);
             else frame = Mathf.Min(frame, n - 1);
+            if (cheering) frame = Mathf.FloorToInt((Time.unscaledTime + pace * 7f) * 10f) % n;
             if (unit.isPetrified) frame = 0;
 
             Sprite sprite = Library.Unit(sheet, current, direction, frame);
@@ -293,6 +314,8 @@ namespace LineTacticsArt
             body.sprite = sprite;
 
             Place();
+            if (cheering && LTMotion.Enabled)
+                body.transform.position += View.Up * (Mathf.Abs(Mathf.Sin((Time.unscaledTime + pace * 7f) * 7f)) * 0.22f);
 
             Color tint = Color.white;
             if (unit.isPetrified) tint = new Color(0.55f, 0.55f, 0.6f);
@@ -367,6 +390,11 @@ namespace LineTacticsArt
 
             // 공격: 근접은 앞으로 덤볐다가 돌아오고, 원거리는 뒤로 밀린다.
             float swing = (now - attackAt) * rate / 0.55f;
+            if (onBuilding && striking && swing >= 0.45f)
+            {
+                striking = false;
+                LTMotion.Strike(unit, at + View.Up * (0.7f * world));
+            }
             if (swing >= 0f && swing < 1f && !onBuilding)
             {
                 Vector3 forward = transform.up; forward.z = 0f;
@@ -374,6 +402,11 @@ namespace LineTacticsArt
                     ? -0.13f * Mathf.Sin(Mathf.PI * Mathf.Clamp01((swing - 0.5f) / 0.4f))
                     : swing < 0.4f ? -0.08f * Mathf.Sin(Mathf.PI * swing / 0.4f) : 0.24f * Mathf.Sin(Mathf.PI * (swing - 0.4f) / 0.6f);
                 at += forward.normalized * (push * world);
+                if (striking && swing > 0.45f)
+                {
+                    striking = false;
+                    LTMotion.Strike(unit, at + View.Up * (0.75f * world) + forward.normalized * (0.35f * world));
+                }
                 if (!swung && swing > 0.55f)
                 {
                     swung = true;
