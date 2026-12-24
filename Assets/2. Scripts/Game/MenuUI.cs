@@ -35,7 +35,6 @@ public class MenuUI : MonoBehaviour
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
-    public static void ToggleCodex() { if (instance != null) instance.Toggle(Page.Codex); }
     // 에디터에서는 Application.Quit이 아무 일도 하지 않으므로 플레이 모드를 끈다.
     private static void Quit()
     {
@@ -47,6 +46,7 @@ public class MenuUI : MonoBehaviour
     }
 
     public static void ToggleSettings() { if (instance != null) instance.Toggle(Page.Settings); }
+    public static void ToggleCodex() { if (instance != null) instance.Toggle(Page.Codex); }
     public static void CloseMenu() { if (instance != null) instance.Close(); }
 
     private void Awake()

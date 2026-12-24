@@ -535,11 +535,12 @@ public class UILayout : MonoBehaviour
                 tag.textWrappingMode = TextWrappingModes.NoWrap;
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
+            bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
             bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
-            if (rich && !(b.isConstructed && b.CompareTag("Player"))) tag.text += "\n<size=75%>자원 2배</size>";
-            // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 적지 않는다.
-            if (b.isConstructed && b.CompareTag("Player"))
+            if (rich && !details) tag.text += "\n<size=75%>자원 2배</size>";
+            // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 관전할 때만 적는다.
+            if (details)
                 tag.text += $"\n<size=75%>철 {b.GetSurroundingResourceAmount(ResourceType.Iron)} · 기름 {b.GetSurroundingResourceAmount(ResourceType.Oil)} · 일꾼 {b.assignedWorkers.Count}{Building(b)}{(rich ? " · 자원 2배" : "")}</size>";
             tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
         }

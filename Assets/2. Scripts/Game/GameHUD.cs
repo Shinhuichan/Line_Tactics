@@ -25,7 +25,7 @@ public class GameHUD : MonoBehaviour
     public static bool Clean; // U 키: 조작 창을 모두 숨기고 지도만 본다
     private int decayStage;
     private float idleCooldown, fullCooldown, oilCooldown;
-    private bool baseWarned, leaveArmed;
+    private bool baseWarned, leaveArmed, surrenderArmed;
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -69,7 +69,7 @@ public class GameHUD : MonoBehaviour
         workNames.Clear();
         places.Clear();
         decayStage = 0;
-        baseWarned = leaveArmed = false;
+        baseWarned = leaveArmed = surrenderArmed = false;
         found.Clear();
         watched.Clear();
         announced = false;
@@ -595,7 +595,7 @@ public class GameHUD : MonoBehaviour
         DrawOffscreenThreat(width);
         DrawWorkTip();
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
-        else leaveArmed = false;
+        else leaveArmed = surrenderArmed = false;
         if (helpOpen) DrawHelp(width);
     }
 
@@ -755,12 +755,23 @@ public class GameHUD : MonoBehaviour
 
     private void DrawPause(float width)
     {
-        float left = (width - 420f) * 0.5f;
-        GUI.Box(new Rect(left, 440f, 420f, 44f), "일시정지 (Space로 계속)");
-        if (GUI.Button(new Rect(left, 490f, 206f, 46f), "계속하기")) TimeManager.I.TogglePause();
-        if (GUI.Button(new Rect(left + 214f, 490f, 206f, 46f), leaveArmed ? "한 번 더: 나가기" : "로비로"))
+        const float W = 560f, B = 182f;
+        float left = (width - W) * 0.5f;
+        GUI.Box(new Rect(left - 12f, 428f, W + 24f, 182f), "");
+        GUI.Box(new Rect(left, 440f, W, 44f), "일시정지 (Space로 계속)");
+        if (GUI.Button(new Rect(left, 492f, B, 50f), "계속하기")) { surrenderArmed = leaveArmed = false; TimeManager.I.TogglePause(); }
+        if (GUI.Button(new Rect(left + 189f, 492f, B, 50f), "환경설정")) MenuUI.ToggleSettings();
+        if (GUI.Button(new Rect(left + 378f, 492f, B, 50f), "백과사전")) MenuUI.ToggleCodex();
+        // 봇 대 봇 관전에는 항복할 편이 없다.
+        if (!Arena.Enabled && GUI.Button(new Rect(left, 548f, 277f, 50f), surrenderArmed ? "한 번 더: 항복" : "항복"))
         {
-            if (!leaveArmed) leaveArmed = true;
+            if (!surrenderArmed) { surrenderArmed = true; leaveArmed = false; }
+            else { surrenderArmed = false; GameManager.I.OnGameEnd(false); }
+        }
+        float x = Arena.Enabled ? left + 141f : left + 283f;
+        if (GUI.Button(new Rect(x, 548f, 277f, 50f), leaveArmed ? "한 번 더: 로비로 나가기" : "로비로"))
+        {
+            if (!leaveArmed) { leaveArmed = true; surrenderArmed = false; }
             else { leaveArmed = false; TimeManager.I.TogglePause(); BackToLobby(); }
         }
     }
