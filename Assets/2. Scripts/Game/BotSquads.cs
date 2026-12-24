@@ -19,6 +19,8 @@ public static class BotSquads
         public bool hunting; // 일꾼 사냥: 일꾼이 많은 거점을 치고 일꾼부터 쫓는다
     }
 
+    private const float KEEP_LANE = 2f;
+    private static readonly int[] keptLane = { -1, -1 }; // 마지막으로 주력을 둔 갈래
     private static readonly Squad[,] squads = Make();
 
     private static Squad[,] Make()
@@ -37,6 +39,7 @@ public static class BotSquads
         foreach (var s in squads) { s.task = Task.None; s.target = null; s.size = 0; }
         nextScout[0] = nextScout[1] = 0f;
         Guards[0] = Guards[1] = 0;
+        keptLane[0] = keptLane[1] = -1;
     }
 
     public static void Release(int team)
@@ -81,9 +84,13 @@ public static class BotSquads
         {
             // 본 병력이 몰린 쪽, 그리고 적이 확장한 것을 확인한 쪽을 더 경계한다.
             float left = Pressure(team, Front(team, 0)) + Expansions(team, 0) * 3, right = Pressure(team, Front(team, 1)) + Expansions(team, 1) * 3;
+            // 지키던 갈래에 무게를 더 둔다. 적 한둘의 차이로 병력이 두 갈래를 오가지 않는다.
+            if (keptLane[team] == 0) left += KEEP_LANE; else if (keptLane[team] == 1) right += KEEP_LANE;
             if (left > right) holdLane = 0; else if (right > left) holdLane = 1;
             else if (forward0 != forward1) holdLane = forward0 ? 0 : 1;
         }
+
+        if (state != TacticalState.Attack) keptLane[team] = holdLane;
 
         BaseController threatened = BotHelpers.FindThreatenedBase(tag);
         for (int i = 0; i < COUNT; i++)
@@ -105,13 +112,13 @@ public static class BotSquads
             if (hunting && squad.task == Task.Attack && army >= 16) squad.target = Workers(team) ?? squad.target;
         }
 
-        int order = 0;
+        if (guardBoth && !flankReady) PickGuards(tag, army / 3, squads[team, FLANK].target);
         foreach (var u in Army(tag))
         {
             int role = Role(u);
             if (role == FLANK && !flankReady) role = VAN;
             // 별동대가 없으면 셋 중 하나를 떼어 다른 갈래의 거점을 지키게 한다.
-            if (guardBoth && !flankReady && ++order % 3 == 0) role = FLANK;
+            if (guardBoth && !flankReady && guards.Contains(u)) role = FLANK;
             u.botSquad = role;
             var target = squads[team, role].target;
             int lane = hunting && squads[team, role].task == Task.Attack && target != null ? LaneMap.LaneOf(target.transform.position.x) : -1;
@@ -120,6 +127,20 @@ public static class BotSquads
         }
         Tower(team, tag, army, retreating || threatened != null, state == TacticalState.Attack);
         if (!retreating && threatened == null && army >= 5) Scout(team, tag);
+    }
+
+    // 다른 갈래를 지킬 병사를 고른다. 이미 지키던 병사를 먼저 두고, 모자라면 그 거점에서 가까운 병사로 채운다.
+    private static readonly HashSet<UnitController> guards = new HashSet<UnitController>();
+    private static readonly List<UnitController> spare = new List<UnitController>();
+    private static void PickGuards(string tag, int want, BaseController post)
+    {
+        guards.Clear();
+        spare.Clear();
+        spare.AddRange(Army(tag));
+        Vector3 at = post != null ? post.transform.position : Vector3.zero;
+        spare.Sort((a, b) => (a.botSquad == FLANK) != (b.botSquad == FLANK) ? (a.botSquad == FLANK ? -1 : 1)
+            : (a.transform.position - at).sqrMagnitude.CompareTo((b.transform.position - at).sqrMagnitude));
+        for (int i = 0; i < want && i < spare.Count; i++) guards.Add(spare[i]);
     }
 
     // ───── 감시탑 분견대 ─────
