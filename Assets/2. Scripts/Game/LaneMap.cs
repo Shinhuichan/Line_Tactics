@@ -69,6 +69,7 @@ public static class LaneMap
             // 가운데 거점은 대규모 자원지다. 씬의 매장량이 이미 다른 거점의 두 배라서 크게 보이게만 한다.
             if (Mathf.Abs(at.y) < 3f) { Enrich(groups[0]); Enrich(other); }
         }
+        if (Team) Multiply(TEAM_RESOURCES);
     }
 
     // 본진, 거점 자리, 그 자원을 늘어난 길이만큼 바깥으로 옮긴다.
@@ -144,6 +145,17 @@ public static class LaneMap
             var other = Object.Instantiate(castle.gameObject, new Vector3(LANE_X, p.y, p.z), castle.transform.rotation);
             other.name = castle.name + "_R";
             castle.transform.position = new Vector3(-LANE_X, p.y, p.z);
+        }
+    }
+
+    private const int TEAM_RESOURCES = 2; // 팀전의 모든 자원 매장량 배수
+
+    private static void Multiply(int times)
+    {
+        foreach (var node in Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
+        {
+            node.maxAmount *= times;
+            node.currentAmount = node.maxAmount;
         }
     }
 
