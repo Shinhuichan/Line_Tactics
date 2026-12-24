@@ -412,6 +412,19 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         }
     }
 
+    private void SwapDefense(string teamTag, ref int iron, ref int oil)
+    {
+        CheckAndRefreshCosts();
+        if (teamTag == "Enemy")
+        {
+            (enemyDefIronCost, iron) = (iron, enemyDefIronCost);
+            (enemyDefOilCost, oil) = (oil, enemyDefOilCost);
+            return;
+        }
+        (playerDefIronCost, iron) = (iron, playerDefIronCost);
+        (playerDefOilCost, oil) = (oil, playerDefOilCost);
+    }
+
     void FindSpawnPoints()
     {
         GameObject pBase = GameObject.FindGameObjectWithTag("Player");

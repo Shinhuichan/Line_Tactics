@@ -55,7 +55,7 @@ public class EnemyBot : MonoBehaviour, IStrategyBot
     private static EnemyBot _instance;
 
     // 🌟 [수정] EnemyCommandManager를 통해 상태 반환
-    public static TacticalState enemyState => (_instance && _instance.tactics && !Versus.Active) ? _instance.tactics.currentState : TacticalState.Defend;
+    public static TacticalState enemyState => (_instance && _instance.tactics && !Versus.Puppet && !Versus.Human("Enemy")) ? _instance.tactics.currentState : TacticalState.Defend;
     
     // ⚔️ [수정] 전선 위치 뿐만 아니라, "현재 집결해야 할 기지 객체" 자체를 반환
     // 이것이 Player의 TacticalCommandManager.currentRallyPoint와 같은 역할을 합니다.

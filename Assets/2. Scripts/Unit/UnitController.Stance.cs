@@ -15,7 +15,8 @@ public partial class UnitController
     private bool splashNear;
     private Vector3 elbow; // 서로 벌어지는 방향
 
-    private Stance MyStance => CompareTag("Player") ? PlayerBot.AutoPlaying ? Stance.Auto : PlayerStance : Versus.Hosting ? RivalStance : Stance.Auto;
+    private Stance MyStance => mate ? MySeat?.stance ?? Stance.Auto :
+        CompareTag("Player") ? PlayerBot.AutoPlaying ? Stance.Auto : PlayerStance : Versus.RivalHuman ? RivalStance : Stance.Auto;
     private bool Spreading => MyStance == Stance.Spread || MyStance == Stance.Auto && splashNear;
 
     private int FocusKey()

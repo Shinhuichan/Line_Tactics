@@ -50,7 +50,7 @@ public static class LaneHold
     {
         if (team == "Player" && Versus.Relay(NetCommand.Kind.HoldSet, on ? 1 : 0)) return;
         foreach (var b in BaseController.activeBases)
-            if (b != null && b.isConstructed && b.CompareTag(team)) Set(b, on);
+            if (b != null && b.isConstructed && b.CompareTag(team) && !TeamMate.Owns(b)) Set(b, on); // 팀원의 거점은 팀원이 정한다
     }
 
     public static bool Stationed(UnitController u, BaseController b) =>

@@ -1613,7 +1613,7 @@ public class GameHUD : MonoBehaviour
             bool together = room != null && room.Alive && room.Me != NetRoom.Role.Watcher;
             if (together)
             {
-                GUI.enabled = !room.MyAgain && (room.HasGuest || room.Me == NetRoom.Role.Guest);
+                GUI.enabled = !room.MyAgain && (room.HasGuest || room.TeamGame || room.Me == NetRoom.Role.Guest);
                 if (HudBlock.Button(new Rect(box.x + 30f, box.yMax - 108f, 226f, 46f), room.MyAgain ? "상대를 기다리는 중" : "다시 하기")) room.Again();
                 GUI.enabled = true;
                 if (HudBlock.Button(new Rect(box.x + 267f, box.yMax - 108f, 226f, 46f), "대기실로")) room.ToLobby();

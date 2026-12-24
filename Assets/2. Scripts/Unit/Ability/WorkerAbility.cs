@@ -98,7 +98,7 @@ public class WorkerAbility : UnitAbility
         }
 
         // 생산 집결지를 거점으로 정해 두었으면 새 일꾼은 그곳에서 일한다.
-        var rally = ProductionRally.Of(owner.tag).Target;
+        var rally = owner.MyRally.Target;
         if (rally != null && rally.isConstructed && rally.CompareTag(owner.tag) &&
             (rally.HasIronNear || rally.HasOilNear))
             bestBase = rally;

@@ -882,7 +882,7 @@ public partial class UnitController : MonoBehaviour
     bool CheckAndProcessSiege()
     {
         // 건물형 유닛(BaseArcher 등)은 이동 불가하므로 농성 로직 제외
-        if (IsStaticUnit || mate) return false;
+        if (IsStaticUnit || BotMate) return false;
 
         bool isSiege = false;
 

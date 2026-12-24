@@ -53,6 +53,13 @@ public static class ProductionRally
 
     private static Point mine = new Point { team = "Player" }, rival = new Point { team = "Enemy" };
     public static Point Of(string team) => team == "Enemy" ? rival : mine;
+    public static Point New(string team) => new Point { team = team };
+    // 사람 팀원의 명령을 처리하는 동안 집결지를 바꿔 끼운다(Seats).
+    public static void Swap(string team, ref Point other)
+    {
+        if (team == "Enemy") (rival, other) = (other, rival);
+        else (mine, other) = (other, mine);
+    }
 
     public static BaseController Target => mine.Target;
     public static bool AtTower => mine.AtTower;

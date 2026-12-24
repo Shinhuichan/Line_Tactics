@@ -79,6 +79,7 @@ public class TeamMate : MonoBehaviour
         if (!ready) Setup();
         regenTimer += Time.deltaTime;
         if (regenTimer >= regenEvery) { regenTimer = 0f; MatchStats.Gather(team, regen, 0); Deposit(regen, 0); }
+        if (Seats.Mate(team) != null) { Drive(); return; }
         if (making != null && (left -= Time.deltaTime) <= 0f) Spawn();
         think -= Time.deltaTime;
         if (think > 0f) return;
@@ -86,6 +87,23 @@ public class TeamMate : MonoBehaviour
         Rebuild();
         Economy();
         Command();
+    }
+
+    // 사람이 맡은 동안: 대표와 같은 방식으로 예약을 만들고 분대를 챙긴다. 짓고 싸우는 것은 그 사람이 정한다.
+    private void Drive()
+    {
+        if (making != null) { iron += making.ironCost; oil += making.oilCost; making = null; } // BOT이 만들던 것은 값을 돌려받는다
+        Seats.Run(Seats.MateOf(team), () =>
+        {
+            SpawnManager.I.ProduceSeat(team);
+            ArmySquads.Tick(team);
+            ArmySquads.ClearEmpty(team);
+        });
+        // 대표가 BOT이면 그 본진의 재건은 그대로 챙긴다.
+        if ((think -= Time.deltaTime) > 0f || ConstructionManager.I == null) return;
+        think = 1f;
+        if (team == "Enemy" && !Versus.Human(team)) ConstructionManager.I.RebuildBotCastle(team);
+        if (team == "Player") ConstructionManager.I.UpdateBuildButtonUI();
     }
 
     // 무너진 왕성을 다시 짓는다. 적 편은 기존 BOT의 본진도 여기서 챙긴다. 플레이어의 건설 버튼 글자도 맞춘다.

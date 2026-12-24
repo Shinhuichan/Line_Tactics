@@ -12,16 +12,15 @@ public static class NetSnapshot
     public const float EVERY = 0.1f; // 상대에게 보내는 간격. 관전자는 그 두 배
     private const int NOTHING = 255;
 
-    // 마지막으로 보낸 뒤 쓰러진 유닛. 0 = 상대에게, 1 = 관전자에게 보낼 것
-    private static readonly List<int>[] fallen = { new List<int>(), new List<int>() };
+    // 마지막으로 보낸 뒤 쓰러진 유닛. 0 = 관전자에게, 1~3 = 그 자리의 사람에게 보낼 것
+    private static readonly List<int>[] fallen = { new List<int>(), new List<int>(), new List<int>(), new List<int>() };
 
     public static bool Recording; // 다시 보기를 담는 중(Game/Replay.cs)
 
     public static void Reset()
     {
         Recording = false;
-        fallen[0].Clear();
-        fallen[1].Clear();
+        foreach (var list in fallen) list.Clear();
         UnitController.OnDied -= Note;
         UnitController.OnDied += Note;
     }
@@ -72,14 +71,15 @@ public static class NetSnapshot
     private static int Code(BinaryReader r) { int v = r.ReadByte(); return v == NOTHING ? -1 : v; }
 
     // ───────── 묶기 (호스트) ─────────
-    public static string Write(bool guest) => Pack(w => Write(w, guest));
+    public static string Write(bool guest) => Pack(w => Write(w, guest ? "Enemy" : "Player", guest, guest ? 1 : 0));
+    // 그 자리의 사람이 보는 모습. 팀원 자리는 Seats.Run 안에서 부른다.
+    public static string WriteSeat(int seat) => Pack(w => Write(w, Seats.Team(seat), true, seat));
 
-    private static void Write(BinaryWriter w, bool guest)
+    // mine: 받는 사람 눈의 "Player". limited: 안개와 편성 가림(관전자는 모두 본다)
+    private static void Write(BinaryWriter w, string mine, bool limited, int to)
     {
-        // 받는 사람 눈의 "Player"
-        string mine = guest ? "Enemy" : "Player";
-        float flip = guest ? -1f : 1f;
-        int me = guest ? 1 : 0;
+        float flip = mine == "Enemy" ? -1f : 1f;
+        int me = mine == "Enemy" ? 1 : 0;
 
         w.Write(SpawnManager.I.MatchSeconds);
         int by = Versus.PausedBy;
@@ -89,9 +89,9 @@ public static class NetSnapshot
         w.Write((byte)Versus.PausesLeft[me]);
         w.Write((byte)Versus.PausesLeft[1 - me]);
 
-        w.Write((byte)(guest ? 1 : 2));
+        w.Write((byte)(limited ? 1 : 2));
         WriteTeam(w, mine, flip);
-        if (!guest) WriteTeam(w, "Enemy", flip);
+        if (!limited) WriteTeam(w, "Enemy", flip);
 
         // 감시탑
         int Seen(int side) => side == Watchtower.NONE ? -1 : side == me ? 0 : 1;
@@ -100,12 +100,12 @@ public static class NetSnapshot
         w.Write((byte)Mathf.Clamp(Mathf.RoundToInt(Watchtower.Progress(0) * 200f), 0, 200));
 
         // 거점
-        var bases = BaseController.activeBases.FindAll(b => b != null && !b.IsDestroyed && (!guest || b.CompareTag(mine) || FogOfWar.Knows(1, b)));
+        var bases = BaseController.activeBases.FindAll(b => b != null && !b.IsDestroyed && (!limited || b.CompareTag(mine) || FogOfWar.Knows(me, b)));
         w.Write((byte)bases.Count);
         foreach (var b in bases)
         {
-            bool own = !guest || b.CompareTag(mine);
-            bool seen = own || FogOfWar.Sees(1, b.transform.position);
+            bool own = !limited || b.CompareTag(mine);
+            bool seen = own || FogOfWar.Sees(me, b.transform.position);
             w.Write((byte)NetPlace.Of(b.transform.position, mine));
             int flags = (b.CompareTag(mine) ? 1 : 0) | (b.isConstructed ? 2 : 0) | (seen ? 4 : 0) |
                         (own && LaneHold.IsHeld(b) ? 8 : 0) | (own && b.Sallying ? 16 : 0) | (own ? 32 : 0) | (own && WorkerShelter.Pushed(b) ? 64 : 0);
@@ -131,19 +131,19 @@ public static class NetSnapshot
         // 유닛: 밖에 있는 유닛, 그다음 거점 안에 들어간 유닛
         var units = new List<(UnitController unit, int inside)>();
         foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && (!guest || u.CompareTag(mine) || FogOfWar.Sees(1, u.transform.position))) units.Add((u, -1));
+            if (u != null && !u.isDead && (!limited || u.CompareTag(mine) || FogOfWar.Sees(me, u.transform.position))) units.Add((u, -1));
         foreach (var b in BaseController.activeBases)
-            if (b != null && (!guest || b.CompareTag(mine)))
+            if (b != null && (!limited || b.CompareTag(mine)))
                 foreach (var u in b.garrisonedUnits)
                     if (u != null && !u.isDead) units.Add((u, NetPlace.Of(b.transform.position, mine)));
         w.Write((ushort)units.Count);
-        foreach (var (u, inside) in units) WriteUnit(w, u, inside, mine, flip, guest);
+        foreach (var (u, inside) in units) WriteUnit(w, u, inside, mine, flip, limited);
 
         // 땅의 용암과 날아가는 검기: 피할 수 있게 상대에게도 보여야 한다
         var props = new List<(Transform at, int id, bool lava)>();
         foreach (var zone in UnityEngine.Object.FindObjectsByType<LavaZoneController>(FindObjectsSortMode.None)) props.Add((zone.transform, zone.id, true));
         foreach (var wave in UnityEngine.Object.FindObjectsByType<ShockwaveProjectile>(FindObjectsSortMode.None)) props.Add((wave.transform, wave.id, false));
-        if (guest) props.RemoveAll(p => !FogOfWar.Sees(1, p.at.position));
+        if (limited) props.RemoveAll(p => !FogOfWar.Sees(me, p.at.position));
         w.Write((byte)Mathf.Min(props.Count, 255));
         for (int i = 0; i < props.Count && i < 255; i++)
         {
@@ -156,7 +156,7 @@ public static class NetSnapshot
             Tenth(w, at.localScale.y);
         }
 
-        var list = fallen[guest ? 0 : 1];
+        var list = fallen[to];
         w.Write((ushort)list.Count);
         foreach (int id in list) w.Write((ushort)id);
         list.Clear();

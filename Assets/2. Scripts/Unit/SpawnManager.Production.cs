@@ -17,6 +17,20 @@ public partial class SpawnManager
 
     public float MatchSeconds { get; private set; }
 
+    // 사람 팀원의 명령을 처리하는 동안 대기열, 수비병 값, 생산 왕성을 바꿔 끼운다(Seats).
+    public void SwapSeat(string teamTag, List<Order> other, ref int defIron, ref int defOil)
+    {
+        var mine = teamTag == "Player" ? playerOrders : enemyOrders;
+        var held = new List<Order>(mine);
+        mine.Clear(); mine.AddRange(other);
+        other.Clear(); other.AddRange(held);
+        SwapDefense(teamTag, ref defIron, ref defOil);
+        FindSpawnPoints();
+    }
+
+    // 사람 팀원의 대기열을 한 칸 진행한다. 바꿔 끼운 상태에서 부른다.
+    public void ProduceSeat(string teamTag) => Produce(teamTag == "Player" ? playerOrders : enemyOrders, teamTag);
+
     public IReadOnlyList<Order> Orders(string teamTag) => teamTag == "Player" ? playerOrders : enemyOrders;
 
     public int QueuedCount(string teamTag, UnitType type)

@@ -129,7 +129,7 @@ public class SpearmanAbility : UnitAbility
     void ProcessKeepDistance()
     {
         bool isSiegeMode = false;
-        var command = TacticalCommandManager.Of(owner.tag);
+        var command = owner.CommandOf;
         if (command != null)
              isSiegeMode = (command.currentState == TacticalState.Siege);
         else if (owner.CompareTag("Enemy"))

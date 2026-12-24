@@ -5,9 +5,13 @@ public partial class UnitController
 {
     [System.NonSerialized] public bool mate;
 
+    // 사람이 맡은 팀원 자리의 것(방장 PC). BOT이 맡았거나 대표의 유닛이면 null
+    private Seats.State MySeat => mate ? Seats.Mate(tag) : null;
+    private bool BotMate => mate && Seats.Mate(tag) == null;
+
     private bool MateBehave()
     {
-        if (!mate || IsStaticUnit || UnitKinds.IsWorker(unitType)) return false;
+        if (!BotMate || IsStaticUnit || UnitKinds.IsWorker(unitType)) return false;
         var owner = TeamMate.Of(tag);
         if (owner == null) return false;
         if (isAttackMoving) CancelAttackMove();
