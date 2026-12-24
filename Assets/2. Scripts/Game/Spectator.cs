@@ -284,7 +284,7 @@ public class Spectator : MonoBehaviour
 
     // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
     private const int TECH_MAX = 35, TECH_ROW = 7;
-    private const float TECH_STEP = 44f, TECH_TOP = 636f;
+    private const float TECH_STEP = 44f, TECH_TOP = 642f;
     private readonly RectTransform[] techBox = new RectTransform[2];
     private readonly TextMeshProUGUI[] techHead = new TextMeshProUGUI[2];
     private readonly Image[] techSlot = new Image[TECH_MAX * 2];
