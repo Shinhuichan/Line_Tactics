@@ -48,7 +48,9 @@ public class TeamMate : MonoBehaviour
         (mateSeat ? TeamOut.Mate(tag) : TeamOut.Main(tag)) ? "탈락" : mateSeat ? Of(tag)?.PlanName ?? "" : main;
 
     private int Side => team == "Player" ? 0 : 1;
-    private Difficulty.Level Level => Versus.Hosting ? Difficulty.Level.Normal : Arena.MateLevels[Side];
+    private int Seat => Seats.MateOf(team);
+    // 온라인에서는 방장이 대기실에서 그 자리에 정한 것을 쓴다.
+    private Difficulty.Level Level => Versus.Hosting ? NetBots.Level[Seat] : Arena.MateLevels[Side];
     private StrategyBook.Phase Phase => plan.phases[StrategyBook.PhaseAt(SpawnManager.I.MatchSeconds)];
 
     public static void Create()
@@ -69,12 +71,15 @@ public class TeamMate : MonoBehaviour
     private void Setup()
     {
         ready = true;
-        // 온라인에서는 팀원도 편의 종족을 쓴다(사람이 맡거나 이어받고, 상대 화면에도 그 종족으로 보인다).
-        race = Versus.Hosting ? team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace
-             : Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
+        // 온라인: 사람이 맡은 자리는 편의 종족, BOT 자리는 방장이 고른 종족(고르지 않았으면 편의 종족).
+        bool person = Versus.Hosting && Seats.Human[Seat];
+        int chosenRace = !Versus.Hosting ? Arena.MateRace[Side] : person ? -1 : NetBots.Race[Seat];
+        race = chosenRace >= 0 ? (UnitRace)chosenRace : !Versus.Hosting ? (UnitRace)Random.Range(0, 3)
+             : team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        int chosenPlan = !Versus.Hosting ? Arena.MatePlan[Side] : person ? -1 : NetBots.Plan[Seat];
         var plans = StrategyBook.Of(race);
         var pool = StrategyBook.Pool(race, Level);
-        plan = plans[Arena.MatePlan[Side] >= 0 && !Versus.Hosting ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
+        plan = plans[chosenPlan >= 0 ? chosenPlan % plans.Length : pool[Random.Range(0, pool.Length)]];
         // 팀원의 왕성은 팀원 종족의 것이다.
         if (Castle != null && ConstructionManager.I != null) ConstructionManager.I.ApplyBaseData(Castle.GetComponent<BaseController>(), race, team);
         var mine = ResourceManager.I;

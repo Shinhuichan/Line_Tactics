@@ -118,6 +118,7 @@ public static class NetSnapshot
             w.Write((byte)Mathf.RoundToInt(Mathf.Clamp01(b.currentProgress) * 200f));
             w.Write((byte)b.currentTask);
             w.Write(Time.time - b.workerRepairAt < 1.5f);
+            w.Write((byte)b.buildingRace);
         }
 
         // 자원 자리
@@ -282,8 +283,10 @@ public static class NetSnapshot
             float hp = 0f, shield = 0f, progress = 0f;
             int task = 0;
             bool mended = false;
-            if (seen) { hp = r.ReadSingle(); shield = r.ReadSingle(); progress = r.ReadByte() / 200f; task = r.ReadByte(); mended = r.ReadBoolean(); }
+            int race = -1;
+            if (seen) { hp = r.ReadSingle(); shield = r.ReadSingle(); progress = r.ReadByte() / 200f; task = r.ReadByte(); mended = r.ReadBoolean(); race = r.ReadByte(); }
             if (b == null) continue;
+            if (race >= 0 && race <= 2 && (int)b.buildingRace != race) ConstructionManager.I.Reskin(b, (UnitRace)race);
             b.Mirror((flags & 2) != 0, seen, hp, shield, progress, (BaseTask)task, mended, (flags & 16) != 0);
             if ((flags & 32) == 0) continue;
             LaneHold.Set(b, (flags & 8) != 0);

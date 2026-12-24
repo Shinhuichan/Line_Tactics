@@ -290,7 +290,7 @@ public class LobbyUI : MonoBehaviour
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
         return room == null ? address + Versus.LastWords + Versus.Dialing :
-            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{Mathf.CeilToInt((float)room.CountLeft)}";
+            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{BotKey(room)}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
     private void TickRoom()
@@ -473,13 +473,23 @@ public class LobbyUI : MonoBehaviour
                           room.Revealed ? Modes.RaceName(seat % 2 == 0 ? room.HostRace : room.GuestRace) :
                           mine ? (room.MyRace < 0 ? "종족을 고르세요" : Modes.RaceName(room.MyRace)) : state >= '3' ? "종족 선택함" : "고르는 중";
             Ltk.Text(card, 14f, 40f, 290f, 36f, body, 28f, Ltk.Ink);
-            Ltk.Text(card, 14f, 76f, 290f, 26f, state == '1' ? "들어오기를 기다립니다" : person ? state == '4' ? "준비 완료" : "준비 전" : "BOT이 지휘합니다", 19f, Ltk.Ink);
+            Ltk.Text(card, 14f, 76f, state == '0' ? 422f : 290f, 26f, state == '1' ? "들어오기를 기다립니다" : person ? state == '4' ? "준비 완료" : "준비 전" : host ? NetBots.Summary(seat) : "BOT이 지휘합니다", 19f, Ltk.Ink);
             if (room.Revealed || seat == 0) continue;
+            if (host && state == '0')
+                Ltk.Button(card, 310f, 6f, 126f, 34f, "BOT 설정", Ltk.Gold, Ltk.Ink, () => ArenaUI.OpenNetSeat(seat), 19f);
             if (host && !person)
-                Ltk.Button(card, 310f, 28f, 126f, 52f, state == '1' ? "BOT으로" : "사람 받기", Ltk.Card, Ltk.Ink, () => { Versus.Room?.SetSeatOpen(seat, Versus.Room.Layout[seat] == '0'); edits++; }, 20f);
+                Ltk.Button(card, 310f, state == '0' ? 44f : 28f, 126f, state == '0' ? 30f : 52f, state == '1' ? "BOT으로" : "사람 받기", Ltk.Card, Ltk.Ink, () => { Versus.Room?.SetSeatOpen(seat, Versus.Room.Layout[seat] == '0'); edits++; }, 20f);
             else if (!host && !watcher && state == '1' && !room.MyReady)
                 Ltk.Button(card, 310f, 28f, 126f, 52f, "여기로", Ltk.Gold, Ltk.Ink, () => { Versus.Room?.Move(seat); edits++; }, 22f);
         }
+    }
+
+    // 방장 화면: BOT 설정이 바뀌면 다시 그린다.
+    private static string BotKey(NetRoom room)
+    {
+        if (room.Me != NetRoom.Role.Host || !room.TeamGame) return "";
+        NetBots.Load();
+        return NetBots.Summary(1) + NetBots.Summary(2) + NetBots.Summary(3);
     }
 
     private static void StartMode()

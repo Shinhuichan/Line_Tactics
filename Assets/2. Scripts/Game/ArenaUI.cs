@@ -48,7 +48,8 @@ public class ArenaUI : MonoBehaviour
         if (game == null || canvas == null || Ltk.Font == null) return;
         timer -= Time.unscaledDeltaTime;
         bool inLobby = !game.isGameStarted;
-        if (records != null && (Input.GetKeyDown(KeyCode.Escape) || !inLobby)) HideRecords();
+        if (net >= 0 && (Versus.Room == null || Versus.Room.Revealed)) HideRecords(); // 시작하면 닫는다
+        if (records != null && (Input.GetKeyDown(KeyCode.Escape) && net < 0 || !inLobby)) HideRecords();
         if (stats.Open && (Input.GetKeyDown(KeyCode.Escape) || !inLobby)) stats.Hide();
         bool watching = !inLobby && Arena.Enabled && (Arena.Running || Arena.Played > 0);
         bool setting = inLobby && LobbyUI.Current == LobbyUI.Screens.Watch && !(Arena.HasNext && Arena.Played > 0);
@@ -152,6 +153,7 @@ public class ArenaUI : MonoBehaviour
         if (records == null) return;
         Destroy(records.gameObject);
         records = null;
+        net = -1;
         GameSettings.MenuOpen = false;
     }
 
@@ -161,27 +163,49 @@ public class ArenaUI : MonoBehaviour
     // 자리: 0 = 내 편 본진, 1 = 내 편 팀원, 2 = 적 본진, 3 = 적 팀원. 팀원 자리는 2대2에만 있다.
     private int seat;
     private bool direct; // 직접 플레이 화면의 2대2 설정 창(내 자리는 사람이라 빼고 보여 준다)
+    private int net = -1; // 온라인 대기실에서 설정 중인 BOT 자리(1~3). 아니면 -1
 
     private static string SeatName(int s) => LaneMap.Team ? (s < 2 ? "내 편 " : "적 ") + (s % 2 + 1) : s < 2 ? "내 편" : "적";
-    private int PlanOf(int s) => s % 2 == 0 ? Arena.Plan[s / 2] : Arena.MatePlan[s / 2];
-    private Difficulty.Level LevelOf(int s) => s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
-    private int RaceOf(int s) => s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
+    private int PlanOf(int s) => net >= 0 ? NetBots.Plan[net] : s % 2 == 0 ? Arena.Plan[s / 2] : Arena.MatePlan[s / 2];
+    private Difficulty.Level LevelOf(int s) => net >= 0 ? NetBots.Level[net] : s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
+    private int RaceOf(int s) => net >= 0 ? NetBots.Race[net] : s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
 
-    private void SetPlan(int value) { if (seat % 2 == 0) Arena.Plan[seat / 2] = value; else Arena.MatePlan[seat / 2] = value; }
+    private void SetPlan(int value) { if (net >= 0) NetBots.Plan[net] = value; else if (seat % 2 == 0) Arena.Plan[seat / 2] = value; else Arena.MatePlan[seat / 2] = value; }
 
     private void SetLevel(Difficulty.Level value)
     {
-        if (seat % 2 == 1) Arena.MateLevels[seat / 2] = value;
+        if (net >= 0) NetBots.Level[net] = value;
+        else if (seat % 2 == 1) Arena.MateLevels[seat / 2] = value;
         else if (direct) { Difficulty.Current = value; PlayerPrefs.SetInt("lt.difficulty", (int)value); }
         else Arena.Levels[seat / 2] = value;
     }
 
     private void SetRace(int value)
     {
-        if (seat % 2 == 1) Arena.MateRace[seat / 2] = value;
+        if (net >= 0) NetBots.Race[net] = value;
+        else if (seat % 2 == 1) Arena.MateRace[seat / 2] = value;
         else if (seat == 0) Arena.MyRace = value;
         else if (direct) { Arena.DirectEnemy = value; PlayerPrefs.SetInt("lt.enemy", value); }
         else Arena.EnemyRace = value;
+    }
+
+    // 온라인 대기실: 방장이 BOT 자리 하나의 종족·난이도·전략을 고른다.
+    public static void OpenNetSeat(int botSeat)
+    {
+        if (instance == null || instance.canvas == null) return;
+        instance.HideRecords();
+        NetBots.Load();
+        instance.net = botSeat;
+        instance.direct = true;
+        instance.DrawSeats();
+    }
+
+    // Esc로 닫는다. 닫은 것이 있으면 참(대기실이 함께 닫히지 않게).
+    public static bool CloseNetSeat()
+    {
+        if (instance == null || instance.net < 0) return false;
+        instance.HideRecords();
+        return true;
     }
 
     public static void OpenSeats()
@@ -220,16 +244,23 @@ public class ArenaUI : MonoBehaviour
 
     private void Redrawn()
     {
-        if (direct) { SaveChoices(); DrawSeats(); }
+        if (net >= 0) { NetBots.Save(); DrawSeats(); }
+        else if (direct) { SaveChoices(); DrawSeats(); }
         else DrawLobby();
     }
 
     private void DrawChoices(Transform panel)
     {
-        if (!LaneMap.Team && seat % 2 == 1) seat--;
+        if (net < 0 && !LaneMap.Team && seat % 2 == 1) seat--;
         // 세 종족의 이름을 한 칸에 쌓으면 글자가 겹친다. 자리를 탭으로 고르고 종족은 열로 나눈다.
         int first = direct ? 1 : 0, step = LaneMap.Team ? 1 : 2, count = direct ? 3 : LaneMap.Team ? 4 : 2;
         float width = 532f / count;
+        if (net >= 0)
+        {
+            count = 0;
+            string who = net == 1 ? "상대 편 BOT 1" : net == 2 ? "방장 편 BOT (팀원)" : "상대 편 BOT 2";
+            Ltk.Text(panel, 12f, 16f, 532f, 36f, who, 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
         for (int i = 0; i < count; i++)
         {
             int s = first + i * step;
@@ -264,7 +295,7 @@ public class ArenaUI : MonoBehaviour
                        () => { SetLevel(level); Redrawn(); }, 20f);
         }
         Ltk.Text(panel, 12f, 678f, 76f, 34f, "종족", 20f, Ltk.Ink);
-        string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
+        string[] races = { net >= 0 && Seats.IsMate(net) ? "편 종족" : "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)
         {
             int value = i - 1;

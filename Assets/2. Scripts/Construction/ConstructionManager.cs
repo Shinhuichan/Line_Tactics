@@ -160,6 +160,14 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         }
     }
 
+    // 상대 PC와 관전 화면: 편과 다른 종족의 건물이면 그 종족의 것으로 바꾼다.
+    public void Reskin(BaseController b, UnitRace race)
+    {
+        if (!b.isOutpost) { ApplyBaseData(b, race, b.tag); return; }
+        var data = GetOutpostData(race);
+        if (data != null) b.Initialize(data, b.tag);
+    }
+
     public void ApplyBaseData(BaseController baseCtrl, UnitRace race, string teamTag)
     {
         UnitData targetData = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;

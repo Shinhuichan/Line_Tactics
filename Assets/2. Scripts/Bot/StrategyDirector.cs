@@ -84,7 +84,7 @@ public class StrategyDirector : MonoBehaviour
         race = myRace;
         var plans = StrategyBook.Of(race);
         var pool = StrategyBook.Pool(race, Level);
-        int forced = team == 1 && Challenge.EnemyPlan(race) >= 0 ? Challenge.EnemyPlan(race) : Arena.Plan[team];
+        int forced = team == 1 && Challenge.EnemyPlan(race) >= 0 ? Challenge.EnemyPlan(race) : team == 1 && Versus.Hosting ? NetBots.Plan[1] : Arena.Plan[team];
         plan = plans[forced >= 0 ? forced % plans.Length : pool[Random.Range(0, pool.Length)]];
         phase = 0;
         watchTimer = lastSwitch = 0f;
