@@ -65,6 +65,7 @@ public class GameHUD : MonoBehaviour
         graphOpen = false;
         lastAlertY = null;
         works.Clear();
+        repairWarnAt = 0f;
         Clean = false;
         stocked.Clear();
         workHp.Clear();
@@ -277,6 +278,7 @@ public class GameHUD : MonoBehaviour
         ReportScouting();
         ReportBases();
         ReportWorks();
+        ReportRepairers();
         ReportDepletion();
         ReportPopulation();
         ReportMatchup();
@@ -402,6 +404,23 @@ public class GameHUD : MonoBehaviour
             if (mine && !w.built && b.isConstructed) Signals.Raise(Signals.Kind.Done, Vector3.zero);
             w.built = b.isConstructed;
             w.castles = SpawnManager.CastleCount(b);
+        }
+    }
+
+    private float repairWarnAt;
+
+    // 수리 명령을 받고 나간 일꾼이 맞으면 알려 준다. 중지는 일꾼 창의 수리 단추.
+    private void ReportRepairers()
+    {
+        if (playTime < repairWarnAt) return;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag("Player") || !UnitKinds.IsWorker(u.unitType) || !u.RecentlyHit) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w == null || w.RepairHome == null) continue;
+            AddAlert("[!] 수리 중인 일꾼이 공격받고 있습니다", u.transform.position.y, u.transform.position.x);
+            repairWarnAt = playTime + 15f;
+            return;
         }
     }
 
@@ -936,6 +955,7 @@ public class GameHUD : MonoBehaviour
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             "T 성채 유닛 배치   R 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
+            "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
