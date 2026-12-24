@@ -190,6 +190,8 @@ public class StrategyDirector : MonoBehaviour
         // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
         if (Regrouping(team) && mine > theirs * 1.3f && army >= 6) regroupUntil[team] = 0f;
         if (!Regrouping(team) && army >= 12 && mine > theirs * (hard ? 1.8f : 2.2f)) brain.Advance();
+        // 상대 병력이 크게 비었으면 12명을 채우기 전에도 그 틈을 친다.
+        else if (played > 240f && !Regrouping(team) && army >= 8 && mine > theirs * (hard ? 2.5f : 3f)) brain.Advance();
         // 길게 끌린 판: 아는 적 병력이 거의 없으면 수가 적어도 밀고 나가 끝낸다(양쪽 다 자원이 말라 멈추는 것을 막는다).
         else if (played > 900f && !Regrouping(team) && army >= 4 && mine > theirs * 3f) brain.Advance();
     }

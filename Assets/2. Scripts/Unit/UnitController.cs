@@ -41,7 +41,7 @@ public enum UnitType
     Giant = 111,
     BaseCorpse = 112,
     // 엔젤릭 (그림 시트가 이름으로 연결된다)
-    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine,
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine, Arbiter, Luminar,
 
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
@@ -816,6 +816,7 @@ public partial class UnitController : MonoBehaviour
                     float distSqr = (target.transform.position - transform.position).sqrMagnitude;
                     // 노포병은 사거리 안의 비행 유닛부터 쏜다.
                     if (unitType == UnitType.Ballista && targetUnit != null && targetUnit.isFlyingUnit) distSqr *= 0.05f;
+                    if (targetUnit != null) distSqr = Priority(targetUnit, distSqr);
                     if (distSqr < closestDistSqr)
                     {
                         closestDistSqr = distSqr;
@@ -825,6 +826,17 @@ public partial class UnitController : MonoBehaviour
             }
         }
         return bestTarget != null ? bestTarget : building;
+    }
+
+    // 낮을수록 먼저 친다. 사거리 안에서는 거의 쓰러진 적부터 마무리해 상대 화력을 빨리 줄이고,
+    // 돌이 되어 피해를 받지 않는 적은 다른 상대가 없을 때만 친다.
+    private float Priority(UnitController target, float distSqr)
+    {
+        if (target.isPetrified) return 100000f + distSqr;
+        float reach = attackRange + 0.6f;
+        if (distSqr > reach * reach) return distSqr;
+        float left = (target.currentHP + target.currentShield) / Mathf.Max(1f, target.maxHP + target.maxShield);
+        return left * reach * reach * 0.999f;
     }
 
     // 본진, 거점, 길목 건물은 건물이다.
@@ -2262,7 +2274,7 @@ public partial class UnitController : MonoBehaviour
                 else
                 {
                     BaseController enemyBase = target.GetComponent<BaseController>();
-                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage);
+                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage * SiegeBonus);
                 }
             }
             AfterStrike(target);
