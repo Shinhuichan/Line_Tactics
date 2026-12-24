@@ -169,6 +169,16 @@ public partial class SpawnManager
         Produce(enemyOrders, "Enemy");
     }
 
+    private int enemySpawned;
+
+    // 팀전 미리보기: 내 편은 고른 갈래의 왕성에서, 적은 두 왕성에서 번갈아 나온다.
+    private Transform SpawnCastle(string teamTag)
+    {
+        var command = TacticalCommandManager.I;
+        int lane = teamTag == "Player" && command != null ? command.currentLane : enemySpawned++ % 2;
+        return LaneMap.CastleOf(teamTag, lane);
+    }
+
     // 대기열의 맨 앞 하나만 만든다.
     private void Produce(List<Order> orders, string teamTag)
     {
@@ -178,6 +188,7 @@ public partial class SpawnManager
 
         if (playerSpawnPoint == null || enemySpawnPoint == null) FindSpawnPoints();
         Transform point = teamTag == "Player" ? playerSpawnPoint : enemySpawnPoint;
+        if (LaneMap.Team) point = SpawnCastle(teamTag);
         if (point == null || PoolManager.I == null) return;
 
         var order = orders[0];

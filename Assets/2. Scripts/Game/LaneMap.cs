@@ -15,6 +15,20 @@ public static class LaneMap
 
     // 2대2 팀전 맵: 편마다 왕성이 둘이고 한 갈래씩 맡는다. 길은 곧게 뻗고, 두 왕성 사이를 뒷길이 잇는다.
     public static bool Team;
+
+    // 팀전에서 생산된 병력이 나올 왕성. 1대1은 null.
+    public static Transform CastleOf(string tag, int lane)
+    {
+        if (!Team) return null;
+        Transform any = null;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.isOutpost || !b.CompareTag(tag)) continue;
+            if (LaneOf(b.transform.position.x) == lane) return b.transform;
+            any = b.transform;
+        }
+        return any;
+    }
     public static float HomeX(int lane) => !Team ? 0f : lane == LEFT ? -LANE_X : LANE_X;
 
     public static int LaneOf(float x) => x < -CENTER ? LEFT : x > CENTER ? RIGHT : -1;

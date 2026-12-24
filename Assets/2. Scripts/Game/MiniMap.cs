@@ -115,6 +115,13 @@ public static class MiniMap
         for (int side = -1; side <= 1; side += 2)
         {
             float x = side * LaneMap.LANE_X;
+            if (LaneMap.Team)
+            {
+                Line(Place(x, -LaneMap.END), Place(x, LaneMap.END), road);
+                Line(Place(0f, side * LaneMap.END), Place(-LaneMap.LANE_X, side * LaneMap.END), road);
+                Line(Place(0f, side * LaneMap.END), Place(LaneMap.LANE_X, side * LaneMap.END), road);
+                continue;
+            }
             Line(Place(0f, -LaneMap.END), Place(x, -LaneMap.BEND), road);
             Line(Place(x, -LaneMap.BEND), Place(x, LaneMap.BEND), road);
             Line(Place(x, LaneMap.BEND), Place(0f, LaneMap.END), road);

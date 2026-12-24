@@ -19,6 +19,7 @@ public class LobbyUI : MonoBehaviour
     private static void Hook()
     {
         Current = Screens.Home;
+        LaneMap.Team = false;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -32,6 +33,7 @@ public class LobbyUI : MonoBehaviour
     public static void Go(Screens screen)
     {
         Current = screen;
+        if (LaneMap.Team) ToggleMap(); // 2대2 맵은 직접 플레이 화면에서만 켠다.
         Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
         Practice.Current = -1;
         Modes.Current = Modes.Kind.None;
@@ -40,6 +42,14 @@ public class LobbyUI : MonoBehaviour
         if (screen == Screens.Expedition) Modes.SettleAbandoned();
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Watch) Arena.Enabled = true;
+    }
+
+    // 맵은 장면이 열릴 때 만들어지므로 바꾸면 장면을 다시 연다.
+    private static void ToggleMap()
+    {
+        LaneMap.Team = !LaneMap.Team;
+        edits++;
+        if (GameManager.I != null) GameManager.I.RestartGame();
     }
 
     // Esc: 한 단계 앞 화면으로. 첫 화면이면 false.
@@ -121,6 +131,11 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(tip, 16f, 8f, 390f, 36f, Practice.Active ? "연습 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
             Ltk.Text(tip, 16f, 48f, 390f, 32f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.Active ? Challenge.All[Challenge.Current].rule : "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
             Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
+            if (!Practice.Active && !Challenge.Active)
+            {
+                Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2 (미리보기)" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
+                if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "맵 확인용입니다. 두 왕성을 혼자 지휘하고 자원은 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
+            }
             return;
         }
 

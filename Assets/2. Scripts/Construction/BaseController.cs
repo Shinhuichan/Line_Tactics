@@ -640,7 +640,9 @@ public class BaseController : MonoBehaviour
         if (isOutpost) MatchStats.OutpostLost(tag);
 
         // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
-        if (!isOutpost && GameManager.I != null)
+        // 팀전은 편의 왕성 둘이 모두 무너져야 진다.
+        bool standing = LaneMap.Team && activeBases.Exists(b => b != null && b != this && !b.isOutpost && !b.isDestroyed && b.CompareTag(tag));
+        if (!isOutpost && !standing && GameManager.I != null)
         {
             GameManager.I.OnGameEnd(CompareTag("Enemy"));
         }
