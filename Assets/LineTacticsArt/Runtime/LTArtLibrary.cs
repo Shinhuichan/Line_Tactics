@@ -3,15 +3,15 @@ using UnityEngine;
 
 namespace LineTacticsArt
 {
-    public enum Anim { Idle, Walk, Attack, Special, Death }
+    public enum Anim { Idle, Walk, Attack, Special, Death, Idle2, Attack2, Death2 }
 
     /// <summary>Resources/LTArt 의 스프라이트 시트를 불러와 잘라 쓰는 곳.</summary>
     public static class Library
     {
         public const int Directions = 8;           // S, SE, E, NE, N, NW, W, SW
         public const float Elevation = 38f;        // 굽기에 사용한 카메라 각도
-        public static readonly int[] Frames = { 8, 8, 10, 10, 10 };
-        public static readonly float[] Fps = { 8f, 12f, 16f, 12f, 12f };
+        public static readonly int[] Frames = { 8, 8, 10, 10, 10, 12, 10, 10 };
+        public static readonly float[] Fps = { 8f, 12f, 16f, 12f, 12f, 8f, 16f, 12f };
 
         static readonly Dictionary<string, Sprite[]> cache = new Dictionary<string, Sprite[]>();
 
@@ -47,6 +47,9 @@ namespace LineTacticsArt
             Sprite[] s = Sheet($"LTArt/Units/{sheet.name}_{anim.ToString().ToLowerInvariant()}", Directions, n, sheet.ortho, sheet.centerZ);
             return s == null ? null : s[direction * n + Mathf.Clamp(frame, 0, n - 1)];
         }
+
+        /// <summary>두 번째 동작처럼 일부 유닛에만 있는 시트가 있는지 본다.</summary>
+        public static bool Has(UnitSheet sheet, Anim anim) => Unit(sheet, anim, 0, 0) != null;
 
         public static Sprite Building(PropSheet sheet, int frame)
         {

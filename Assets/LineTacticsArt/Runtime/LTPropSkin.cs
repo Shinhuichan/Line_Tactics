@@ -10,6 +10,7 @@ namespace LineTacticsArt
         PropSheet sheet;
         float worldPerModel, offset, startScale;
         ResourceNode node;
+        float lastHP = -1f, hurtAt = -10f, smokeAt;
 
         /// <summary>성채 유닛을 세울 때 쓰는, 그림의 바닥 중심과 모형 1 유닛의 월드 크기.</summary>
         public Vector3 Ground { get; private set; }
@@ -80,7 +81,9 @@ namespace LineTacticsArt
             Transform t = body.transform;
             Vector3 ground = transform.position + View.Up * (offset * 0.4f * grown);
             ground.z += View.Depth(ground);
-            t.SetPositionAndRotation(ground, View.Rotation);
+            Vector3 drawn = ground;
+            if (building != null && LTMotion.Enabled) drawn += View.Right * Damage(ground, world);
+            t.SetPositionAndRotation(drawn, View.Rotation);
             Ground = ground;
             ModelScale = world;
             t.localScale = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
@@ -97,7 +100,33 @@ namespace LineTacticsArt
             }
 
             bool unfinished = building != null && !building.isConstructed;
-            body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress) : Color.white;
+            body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
+                       : Time.time - hurtAt < 0.1f ? new Color(1f, 0.78f, 0.74f) : Color.white;
+        }
+
+        /// <summary>맞으면 흔들리고, 체력이 절반 아래면 연기, 4분의 1 아래면 불이 난다. 흔들림 폭을 돌려준다.</summary>
+        float Damage(Vector3 ground, float world)
+        {
+            float hp = building.currentHP, now = Time.time;
+            if (lastHP >= 0f && hp < lastHP - 1f && now - hurtAt > 0.25f)
+            {
+                hurtAt = now;
+                Vector3 hit = ground + View.Right * (Random.Range(-1.2f, 1.2f) * world) + View.Up * (Random.Range(0.6f, 1.8f) * world);
+                LTMotion.Chips(hit, 0.5f, 4, new Color(0.8f, 0.75f, 0.65f));
+            }
+            lastHP = hp;
+
+            float health = building.maxHP > 0f ? hp / building.maxHP : 1f;
+            if (building.isConstructed && health < 0.5f && hp > 0f && now >= smokeAt)
+            {
+                smokeAt = now + (health < 0.25f ? 0.09f : 0.3f);
+                Vector3 from = ground + View.Right * ((Random.value < 0.5f ? -0.9f : 0.8f) * world) + View.Up * (1.5f * world);
+                LTMotion.Smoke(from, 0.55f * world, false);
+                if (health < 0.25f) LTMotion.Smoke(from, 0.5f * world, true);
+            }
+
+            float shake = (now - hurtAt) / 0.15f;
+            return shake >= 0f && shake < 1f ? Mathf.Sin(shake * 20f) * 0.05f * world * (1f - shake) : 0f;
         }
     }
 }

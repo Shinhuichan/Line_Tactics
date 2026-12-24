@@ -41,7 +41,7 @@ class Unit:
     def apply(s,anim,u,yaw):
         sc=s.sc; P=s.pose(anim,u); H=s.hands(anim,u,P); P.update(H)
         F=P['fall']; sc.S=P.get('scale',1.)
-        sc.G=Rz(yaw)@Rx(F); sc.T=Rz(yaw)@V(0,.55*(s.hip+s.torso+s.hr)*S(F),.19*S(F)+P['lift'])  # falls backwards
+        sc.G=Rz(yaw)@Rx(F); sc.T=Rz(yaw)@V(0,.55*(s.hip+s.torso+s.hr)*S(F),.19*abs(S(F))+P['lift'])  # falls backwards
         pel=V(0,0,s.hip)+P['off']; Rt=Rz(P['twist'])@Rx(-P['lean'])@Ry(P['roll'])
         ch=pel+Rt@V(0,0,s.torso); s.pel,s.ch,s.Rt=pel,ch,Rt
         for i,(o,x) in enumerate(zip(s.legs,(-1,1))):
@@ -55,7 +55,7 @@ class Unit:
         Rh=Rz(P['twist']*-.6)@Rt@Rx(P['head'][0]+.8*max(P['lean'],0)*(anim!='death'))@Rz(P['head'][2]); Hd=ch+Rt@V(0,.03,s.hr*.88); s.Rh,s.Hd=Rh,Hd
         sc.put(s.hd,Hd,Rh); s.eyeset(Hd,Rh,anim=='death' and u>.5); s.gear(anim,u,P)
         g,t,k=sc.G,sc.T,sc.S; sc.G=Rz(yaw); sc.T=V(0,0,0); m=1-min(P['lift'],1)*.4
-        sc.put(s.sh,V(0,0,.004),np.diag([1,1+.9*max(S(F),0),1.]),m); s.fx(anim,u,P); sc.G,sc.T,sc.S=g,t,k
+        sc.put(s.sh,V(0,0,.004),np.diag([1,1+.9*abs(S(F)),1.]),m); s.fx(anim,u,P); sc.G,sc.T,sc.S=g,t,k
     def dress(s,anim,u,P): pass
     def gear(s,anim,u,P): pass
     def fx(s,anim,u,P): pass
