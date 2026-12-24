@@ -84,7 +84,7 @@ public static class Achievements
     // 경기 도중에 채운 업적은 바로 알려 준다.
     public static void Progress()
     {
-        if (Arena.Enabled || Challenge.Active || Practice.Active || Modes.Active) return;
+        if (Arena.Enabled || Versus.Active || Challenge.Active || Practice.Active || Modes.Active) return;
         var me = MatchStats.Sides[0];
         int before = Fresh.Count;
         if (me.peakOutposts >= 4) Grant("outposts");

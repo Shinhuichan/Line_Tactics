@@ -18,7 +18,7 @@ public partial class UnitController
     {
         get
         {
-            if (!CompareTag("Player") || PlayerBot.AutoPlaying || !ArmySquads.IsArmy(this)) return false;
+            if (CompareTag("Player") && PlayerBot.AutoPlaying || !Soldier) return false;
             var slot = SquadOrder();
             if (slot != null)
             {
@@ -26,10 +26,10 @@ public partial class UnitController
                 bool stay = slot.order != ArmySquads.Order.Advance || slot.viaHome;
                 return CommandPriority.Obey(stay, Time.time - slot.issued, Vector2.Distance(transform.position, slot.point));
             }
-            var command = TacticalCommandManager.I;
+            var command = Commander;
             if (Rallying()) // 집결지를 새로 정하면 싸우던 것을 두고 먼저 향한다.
-                return CommandPriority.Obey(false, Time.time - ProductionRally.IssuedAt,
-                    Vector2.Distance(transform.position, ProductionRally.AtTower ? Watchtower.At(0) : ProductionRally.Target.transform.position));
+                return CommandPriority.Obey(false, Time.time - MyRally.IssuedAt,
+                    Vector2.Distance(transform.position, MyRally.AtTower ? Watchtower.At(0) : MyRally.Target.transform.position));
             if (command == null || command.currentState != TacticalState.Defend) return false;
             if (command.watching && CrossOpen)
                 return CommandPriority.Obey(true, 0f, Vector2.Distance(transform.position, Watchtower.At(0)));

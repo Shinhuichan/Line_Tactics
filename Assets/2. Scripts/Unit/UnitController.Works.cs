@@ -17,7 +17,7 @@ public partial class UnitController
 
     public int BuildPercent => Mathf.Clamp(Mathf.FloorToInt(100f * workAge / RoadWorks.BUILD_SECONDS), 0, 99);
     // 보낸 일꾼이 아직 일하는 중인지, 방금까지 자리에서 짓고 있었는지
-    public bool HasBuilder => roadWork != null && roadWork.builder != null && roadWork.builder.gameObject.activeInHierarchy && roadWork.builder.Builds(this);
+    public bool HasBuilder => Versus.Puppet ? mirroredBuilder : roadWork != null && roadWork.builder != null && roadWork.builder.gameObject.activeInHierarchy && roadWork.builder.Builds(this);
     public bool BeingBuilt => Time.time - builtAt < 0.3f;
     private float builtAt = -1f;
     public bool RecentlyHit => lastDamageTime > 0f && Time.time - lastDamageTime < 2f;

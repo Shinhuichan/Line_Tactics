@@ -37,7 +37,7 @@ public class GameManager : SingletonBehaviour<GameManager>
     private void Update()
     {
         // ⏱️ [신규] 게임이 시작되었고, 끝나지 않았을 때만 시간 흐름
-        if (isGameStarted && !isGameOver)
+        if (isGameStarted && !isGameOver && !Versus.Puppet)
         {
             // Time.deltaTime은 timeScale의 영향을 받으므로, 
             // 일시정지 시에는 자동으로 멈추고 배속 시에는 빨리 흐릅니다.
@@ -46,7 +46,7 @@ public class GameManager : SingletonBehaviour<GameManager>
             UpdateTimerUI();
         }
 
-        if (isGameOver && Input.GetKeyDown(KeyCode.R)) RestartGame();
+        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) RestartGame();
     }
 
     public void RestartGame()
@@ -95,6 +95,24 @@ public class GameManager : SingletonBehaviour<GameManager>
         StartGame();
     }
 
+    // 멀티 대전: 대기실에서 정해진 두 종족으로 시작한다.
+    public void StartVersus(UnitRace player, UnitRace enemy)
+    {
+        Angelic.Install();
+        RoadWorks.Install();
+        playerRace = player;
+        enemyRace = enemy;
+        var cards = FindFirstObjectByType<RaceSelectionUI>(); // 종족 카드는 대기실에서 이미 대신했다
+        if (cards != null && cards.panelRoot != null) cards.panelRoot.SetActive(false);
+        StartGame();
+    }
+
+    public void MirrorClock(float seconds)
+    {
+        playTimeTimer = seconds;
+        UpdateTimerUI();
+    }
+
     void StartGame()
     {
         isGameStarted = true;
@@ -125,6 +143,13 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (isGameOver) return;
         isGameOver = true;
         PlayerWon = isPlayerWin;
+        if (Versus.Active) // 멀티 전적은 따로 남긴다. 봇 전적과 업적에는 섞지 않는다.
+        {
+            Achievements.Fresh.Clear();
+            Versus.Finished(isPlayerWin);
+            Time.timeScale = 0f;
+            return;
+        }
         int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
         if (!Challenge.Active && !Practice.Active && !Modes.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
         // 봇 대 봇 관전과 규칙을 바꾼 도전 과제는 업적에 넣지 않는다.

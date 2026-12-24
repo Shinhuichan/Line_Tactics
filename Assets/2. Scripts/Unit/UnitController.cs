@@ -329,7 +329,7 @@ public partial class UnitController : MonoBehaviour
         if (sr != null) sr.color = defaultColor;
         Animator anim = GetComponentInChildren<Animator>();
         if (anim != null) anim.speed = 1f;
-        rb.bodyType = defaultBodyType;
+        rb.bodyType = Versus.Puppet ? RigidbodyType2D.Kinematic : defaultBodyType;
         rb.linearVelocity = Vector2.zero;
         col.enabled = true;
     }
@@ -384,6 +384,7 @@ public partial class UnitController : MonoBehaviour
         castleHome = null;
         leash = null;
         ResetWork();
+        NewLife();
 
         // 🌟 [신규] 데이터 캐싱
         this._linkedData = data;
@@ -593,7 +594,7 @@ public partial class UnitController : MonoBehaviour
 
     void Update()
     {
-        if (isDead) return;
+        if (isDead || Versus.Puppet) return;
         KeepOnRoad();
         Barrier();
 
@@ -660,16 +661,17 @@ public partial class UnitController : MonoBehaviour
         }
 
         // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
-        if (isAttackMoving && CompareTag("Player") && TacticalCommandManager.I != null
-            && (TacticalCommandManager.I.currentState != TacticalState.Attack || TacticalCommandManager.I.watching || Rallying() || SquadOrder() != null))
+        var command = Commander;
+        if (isAttackMoving && command != null
+            && (command.currentState != TacticalState.Attack || command.watching || Rallying() || SquadOrder() != null))
         {
             CancelAttackMove();
         }
 
         // B. 전투 로직
         bool isSiegeMode = false;
-        if (gameObject.CompareTag("Player") && TacticalCommandManager.I != null)
-             isSiegeMode = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+        if (command != null)
+             isSiegeMode = (command.currentState == TacticalState.Siege);
         else if (gameObject.CompareTag("Enemy"))
              isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
 
@@ -876,9 +878,10 @@ public partial class UnitController : MonoBehaviour
         bool isSiege = false;
 
         // 플레이어 확인
-        if (CompareTag("Player") && TacticalCommandManager.I != null)
+        var command = Commander;
+        if (command != null)
         {
-            isSiege = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+            isSiege = (command.currentState == TacticalState.Siege);
         }
         // 적군(AI) 확인
         else if (CompareTag("Enemy"))
@@ -1624,7 +1627,7 @@ public partial class UnitController : MonoBehaviour
 
     void LateUpdate()
     {
-        if (!isDead) { KeepOnRoad(); Barrier(); }
+        if (!isDead && !Versus.Puppet) { KeepOnRoad(); Barrier(); }
         // 연습용 표적은 놓인 자리 둘레에서만 싸운다.
         if (leash.HasValue && !isDead)
         {
@@ -1666,8 +1669,9 @@ public partial class UnitController : MonoBehaviour
         // 2. 전술 상태 확인
         bool isSiege = false;
         
-        if (gameObject.CompareTag("Player") && TacticalCommandManager.I != null)
-             isSiege = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+        var command = Commander;
+        if (command != null)
+             isSiege = (command.currentState == TacticalState.Siege);
         else if (gameObject.CompareTag("Enemy"))
              isSiege = (EnemyBot.enemyState == TacticalState.Siege);
 
@@ -1680,7 +1684,7 @@ public partial class UnitController : MonoBehaviour
         // --------------------------------------------------------
         // 🤖 적군(AI) 로직 - 🌟 [핵심 수정: Player의 RallyPoint 시스템과 동일화]
         // --------------------------------------------------------
-        if (gameObject.CompareTag("Enemy"))
+        if (command == null && gameObject.CompareTag("Enemy"))
         {
             if (EnemyBot.enemyState == TacticalState.Attack) 
             {
@@ -1728,8 +1732,8 @@ public partial class UnitController : MonoBehaviour
         /// --------------------------------------------------------
         // 👤 아군(Player) 전술 로직
         // --------------------------------------------------------
-        if (TacticalCommandManager.I == null) { MoveToEnemy(); return; }
-        Transform rallyPoint = TacticalCommandManager.I.currentRallyPoint;
+        if (command == null) { MoveToEnemy(); return; }
+        Transform rallyPoint = command.currentRallyPoint;
         if (rallyPoint == null) return;
 
         // 1. 농성(Siege) 우선 처리 (기존 유지)
@@ -1752,11 +1756,11 @@ public partial class UnitController : MonoBehaviour
         // 분대 명령이 있으면 전체 명령보다 먼저 따른다.
         if (DriveSquad()) return;
 
-        if (TacticalCommandManager.I.watching && ArmySquads.IsArmy(this) && CrossOpen) { MoveToTower(); return; }
+        if (command.watching && Soldier && CrossOpen) { MoveToTower(); return; }
 
         // 2. [추가] 공격(Attack) 상태일 때 전역 추적 로직 추가
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.
-        if (TacticalCommandManager.I.currentState == TacticalState.Attack)
+        if (command.currentState == TacticalState.Attack)
         {
             // 관전에서 아래쪽 봇도 위쪽 봇처럼 고른 갈래를 먼저 지난다.
             var via = PlayerBot.AutoPlaying ? StrategyDirector.Waypoint(this) : null;
@@ -2303,6 +2307,7 @@ public partial class UnitController : MonoBehaviour
         if (Time.time - lastAttackTime >= DoctrineCooldown())
         {
             lastAttackTime = Time.time;
+            strikes++;
             Signals.Source = unitType;
             Signals.Raise(isRangedUnit ? Signals.Kind.Shot : Signals.Kind.Swing, transform.position);
             bool abilityHandled = false;

@@ -86,7 +86,7 @@ public static class FogOfWar
         if (Time.time < last) Reset();
         float passed = last >= 0f ? Time.time - last : 0f;
         last = Time.time;
-        Watchtower.Tick(passed);
+        if (!Versus.Puppet) Watchtower.Tick(passed);
         Version++;
         for (int t = 0; t < 2; t++) System.Array.Clear(seen[t], 0, seen[t].Length);
 

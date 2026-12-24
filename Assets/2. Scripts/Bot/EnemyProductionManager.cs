@@ -45,7 +45,7 @@ public class EnemyProductionManager : MonoBehaviour
     // PlayerProductionManager와 동일한 로직 적용
     private void OnBaseBuiltHandler(BaseController builtBase)
     {
-        if (!builtBase.CompareTag(brain.myTeamTag)) return;
+        if (brain == null || !builtBase.CompareTag(brain.myTeamTag)) return; // 사람이 지휘하는 편은 봇을 켜지 않는다
 
         StartCoroutine(AssignWorkerToMineRoutine(builtBase));
     }

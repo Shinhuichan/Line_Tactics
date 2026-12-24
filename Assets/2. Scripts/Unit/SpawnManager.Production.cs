@@ -65,7 +65,7 @@ public partial class SpawnManager
 
     public bool IsPopulationFull(string teamTag, UnitType type)
     {
-        if ((teamTag == "Enemy" || Arena.Enabled) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
+        if ((teamTag == "Enemy" && !Versus.Human("Enemy") || Arena.Enabled) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
             return true;
         if (!IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Challenge.ArmyLimit) return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
@@ -76,18 +76,18 @@ public partial class SpawnManager
         bool isPlayer = teamTag == "Player";
         var orders = isPlayer ? playerOrders : enemyOrders;
 
-        if (orders.Count >= GameRules.QUEUE_LIMIT) return Refuse(isPlayer, $"예약은 {GameRules.QUEUE_LIMIT}칸까지입니다");
-        if (IsPopulationFull(teamTag, data.type)) return Refuse(isPlayer, "인구가 가득 찼습니다. 확장 기지를 지으세요");
+        if (orders.Count >= GameRules.QUEUE_LIMIT) return Refuse(teamTag, $"예약은 {GameRules.QUEUE_LIMIT}칸까지입니다");
+        if (IsPopulationFull(teamTag, data.type)) return Refuse(teamTag, "인구가 가득 찼습니다. 확장 기지를 지으세요");
 
         if (isPlayer)
         {
             if (ResourceManager.I == null) return false;
-            if (!ResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return Refuse(true, "자원이 부족합니다");
+            if (!ResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return Refuse(teamTag, "자원이 부족합니다");
             ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
         }
         else
         {
-            if (EnemyResourceManager.I == null || !EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return false;
+            if (EnemyResourceManager.I == null || !EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return Refuse(teamTag, "자원이 부족합니다");
             EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
         }
 
@@ -95,7 +95,7 @@ public partial class SpawnManager
         if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
         if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
-        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Queue, Vector3.zero);
+        if (Versus.Human(teamTag)) Versus.Cue(teamTag, Signals.Kind.Queue, Vector3.zero);
         return true;
     }
 
@@ -113,11 +113,36 @@ public partial class SpawnManager
         return true;
     }
 
-    private static bool Refuse(bool isPlayer, string message)
+    // 봇이 지휘하는 편에는 아무 소리도 나지 않는다.
+    private static bool Refuse(string teamTag, string message)
     {
-        if (isPlayer) Signals.Raise(Signals.Kind.Refuse, Vector3.zero);
-        if (isPlayer && UIManager.I != null) UIManager.I.ShowToast(message);
+        Versus.Cue(teamTag, Signals.Kind.Refuse, Vector3.zero);
+        Versus.Toast(teamTag, message);
         return false;
+    }
+
+    // ───────── 상대 PC와 관전 화면 ─────────
+    public void MirrorClock(float seconds) => MatchSeconds = seconds;
+
+    public void MirrorOrders(string teamTag, List<(UnitType type, float total, float remaining)> queue)
+    {
+        var orders = teamTag == "Player" ? playerOrders : enemyOrders;
+        orders.Clear();
+        foreach (var (type, total, remaining) in queue)
+        {
+            var data = GetUnitDataByType(type);
+            if (data != null) orders.Add(new Order { data = data, total = total, remaining = remaining, iron = data.ironCost, oil = data.oilCost });
+        }
+    }
+
+    public void MirrorDefense(string teamTag, int iron, int oil)
+    {
+        CheckAndRefreshCosts();
+        if (teamTag == "Enemy") { enemyDefIronCost = iron; enemyDefOilCost = oil; return; }
+        if (playerDefIronCost == iron && playerDefOilCost == oil) return;
+        playerDefIronCost = iron;
+        playerDefOilCost = oil;
+        RefreshUnitButtons();
     }
 
     // 예약을 취소하면 낸 자원을 돌려준다.
@@ -126,15 +151,16 @@ public partial class SpawnManager
         var orders = teamTag == "Player" ? playerOrders : enemyOrders;
         if (index < 0 || index >= orders.Count) return;
         var order = orders[index];
+        if (Versus.Relay(NetCommand.Kind.CancelProduce, index, (int)order.data.type)) return;
         orders.RemoveAt(index);
-        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Cancel, Vector3.zero);
+        if (Versus.Human(teamTag)) Versus.Cue(teamTag, Signals.Kind.Cancel, Vector3.zero);
         if (teamTag == "Player") ResourceManager.I.AddResource(order.iron, order.oil);
         else EnemyResourceManager.I.AddResource(order.iron, order.oil);
     }
 
     private void Update()
     {
-        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver || Versus.Puppet) return;
         MatchSeconds += Time.deltaTime;
         UnitController.TickRising();
         WorkerShelter.Tick();

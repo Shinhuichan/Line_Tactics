@@ -17,7 +17,7 @@ public partial class UnitController
         if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
         else
         {
-            bool fighter = ArmySquads.IsArmy(this) || (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType));
+            bool fighter = Soldier || (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType));
             holdBase = fighter ? LaneHold.ShelterFor(this, holdBase) : null;
             holding = holdBase != null;
             shelter = holdBase;
@@ -38,9 +38,18 @@ public partial class UnitController
         return true;
     }
 
+    // 이 유닛을 지휘하는 사람의 전체 명령. 봇이 지휘하는 적이면 null
+    private TacticalCommandManager Commander =>
+        CompareTag("Player") ? TacticalCommandManager.I : Versus.Hosting && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
+
+    // 사람이 지휘하는 병력인가 (일꾼, 성채 유닛, 소환물 제외)
+    private bool Soldier => ArmySquads.IsArmy(this) || Versus.Hosting && ArmySquads.IsArmy(this, "Enemy");
+
+    private ProductionRally.Point MyRally => ProductionRally.Of(CompareTag("Enemy") ? "Enemy" : "Player");
+
     private ArmySquads.Slot SquadOrder()
     {
-        var slot = squadSlot >= 0 && CompareTag("Player") ? ArmySquads.Get(squadSlot) : null;
+        var slot = squadSlot < 0 ? null : CompareTag("Player") ? ArmySquads.Get(squadSlot) : Versus.Hosting ? ArmySquads.Get(squadSlot, "Enemy") : null;
         if (slot == null || slot.order == ArmySquads.Order.None) return null;
         // 버티던 거점이 부서졌으면 명령을 거둔다.
         if (slot.order == ArmySquads.Order.Hold && slot.target == null) { slot.order = ArmySquads.Order.None; return null; }
@@ -52,19 +61,19 @@ public partial class UnitController
     {
         var slot = SquadOrder();
         if (slot != null) return slot.order == ArmySquads.Order.Retreat && Vector3.Distance(transform.position, slot.point) > 6f;
-        var command = TacticalCommandManager.I;
-        return command != null && command.retreating && ArmySquads.IsArmy(this) && !Rallying() && command.currentRallyPoint != null &&
+        var command = Commander;
+        return command != null && command.retreating && Soldier && !Rallying() && command.currentRallyPoint != null &&
                Vector3.Distance(transform.position, command.currentRallyPoint.position) > 6f;
     }
 
     // 집결지가 정해지면 대기 병력은 전체 명령 대신 거기서 기다린다.
-    private bool Rallying() => squadSlot < 0 && (ProductionRally.Target != null || ProductionRally.AtTower && CrossOpen) && ArmySquads.IsArmy(this);
+    private bool Rallying() => squadSlot < 0 && (MyRally.Target != null || MyRally.AtTower && CrossOpen) && Soldier;
 
     private bool DriveSquad()
     {
         if (Rallying())
         {
-            if (ProductionRally.AtTower) MoveToTower(); else Guard(ProductionRally.Target);
+            if (MyRally.AtTower) MoveToTower(); else Guard(MyRally.Target);
             return true;
         }
         var slot = SquadOrder();

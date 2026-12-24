@@ -131,7 +131,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
 
     void Update()
     {
-        if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver || Versus.Puppet) return;
         if (!isInitialized) InitializeBot();
         
         gameTime += Time.deltaTime;

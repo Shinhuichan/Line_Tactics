@@ -142,7 +142,7 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 110f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 330f, "연습 과정", $"적이 공격하지 않는 짧은 연습, {Practice.DoneCount}/{Practice.All.Length} 완료 (3)", Ltk.Card, () => Go(Screens.Courses));
-        Mode(panel, 440f, "플레이어 대 플레이어", "접속 시험 단계: 방 만들기, 참가, 관전 (4)", Ltk.Card, () => Go(Screens.Versus));
+        Mode(panel, 440f, "함께 하기", "같은 공유기의 친구와 1대1, 관전 4명까지 (4)", Ltk.Card, () => Go(Screens.Versus));
         Mode(panel, 550f, "오늘의 전장", "날마다 정해지는 조합에 도전합니다 (5)", Ltk.Card, () => Go(Screens.Daily));
         Mode(panel, 660f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다 (6)", Ltk.Card, () => Go(Screens.Expedition));
         Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
@@ -218,27 +218,27 @@ public class LobbyUI : MonoBehaviour
         Ltk.Button(panel, 600f, 736f, 300f, 60f, "새 원정 (종족 바꾸기)", Ltk.Shade, Ltk.Ink, () => { PlayerPrefs.SetInt("lt.exp.race", -1); PlayerPrefs.Save(); edits++; }, 22f);
     }
 
-    private static NetRoom room;
+    // ───────── 함께 하기: 방 만들기, 참가, 대기실 ─────────
+    // 방은 Versus가 들고 있어, 경기가 끝나 장면을 다시 불러와도 남는다.
     private static string address = "";
     private static bool hadGuest, wasRevealed;
-
     private static bool edited; // 손으로 지운 주소를 다시 채우지 않는다
 
-    private static void CloseRoom()
-    {
-        if (room == null) return;
-        room.Dispose();
-        room = null;
-    }
+    private static void CloseRoom() => Versus.Leave();
 
-    private static string RoomKey() => Current != Screens.Versus ? "" : room == null ? address :
-        $"{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalReady}{room.Revealed}{room.Alive}";
+    private static string RoomKey()
+    {
+        if (Current != Screens.Versus) return "";
+        var room = Versus.Room;
+        return room == null ? address + Versus.LastWords :
+            $"{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{Mathf.CeilToInt((float)room.CountLeft)}";
+    }
 
     private void TickRoom()
     {
-        if (room != null)
+        var room = Versus.Room;
+        if (room != null && room.Alive)
         {
-            room.Tick();
             // 누가 들어오거나 종족이 공개되면 소리로 알린다.
             if ((room.HasGuest && !hadGuest) || (room.Revealed && !wasRevealed)) Signals.Raise(Signals.Kind.Joined, Vector3.zero);
             hadGuest = room.HasGuest;
@@ -248,64 +248,118 @@ public class LobbyUI : MonoBehaviour
         hadGuest = wasRevealed = false;
         if (address.Length == 0 && !edited) address = PlayerPrefs.GetString("lt.net.ip", "");
         // IP 주소는 숫자와 점만 받는다. Ctrl+V로 붙여 넣을 수 있다.
-        if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.V))
-        {
-            string pasted = (GUIUtility.systemCopyBuffer ?? "").Trim();
-            if (pasted.Length <= 15 && pasted.All(c => char.IsDigit(c) || c == '.')) address = pasted;
-            return;
-        }
+        if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.V)) { Paste(); return; }
         if (Input.inputString.Length > 0) edited = true;
         foreach (char c in Input.inputString)
             if (c == '\b') { if (address.Length > 0) address = address.Substring(0, address.Length - 1); }
             else if ((char.IsDigit(c) || c == '.') && address.Length < 15) address += c;
     }
 
+    private static void Paste()
+    {
+        string pasted = (GUIUtility.systemCopyBuffer ?? "").Trim();
+        if (pasted.Length > 15 || pasted.Length == 0 || !pasted.All(c => char.IsDigit(c) || c == '.')) return;
+        address = pasted;
+        edited = true;
+    }
+
+    private static void Enter(NetRoom made)
+    {
+        Versus.Leave();
+        Versus.LastWords = "";
+        Application.runInBackground = true; // 창을 벗어나도 상대의 경기는 계속되어야 한다
+        Versus.Room = made;
+        edits++;
+    }
+
     private void DrawVersus()
     {
-        var panel = Column(460f, 130f, 1000f, 780f);
-        Ltk.Text(panel, 30f, 20f, 940f, 56f, "플레이어 대 플레이어", 40f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 30f, 84f, 940f, 34f, "접속 시험 단계입니다. 같은 공유기 안에서 만나 종족을 고르는 데까지 됩니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
-        Ltk.Button(panel, 350f, 690f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
-        if (room == null || !room.Alive)
+        var room = Versus.Room;
+        var panel = Column(460f, 100f, 1000f, 880f);
+        Ltk.Text(panel, 30f, 20f, 940f, 56f, "함께 하기", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (room == null || !room.Alive) { DrawDoor(panel, room); return; }
+        DrawWaiting(panel, room);
+    }
+
+    private void DrawDoor(Transform panel, NetRoom failed)
+    {
+        Ltk.Text(panel, 30f, 82f, 940f, 34f, "같은 공유기 안의 PC끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        // 접속이 안 된 까닭, 또는 방금 끝난 경기의 사정
+        string words = failed != null ? failed.Status : Versus.LastWords;
+        if (words.Length > 0) Ltk.Text(panel, 30f, 128f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 250f, 180f, 500f, 90f, "방 만들기", Ltk.Gold, Ltk.Ink, () => Enter(NetRoom.Open(Application.version, Versus.Port)), 34f);
+        Ltk.Text(panel, 30f, 318f, 940f, 34f, "남의 방에 들어가려면 방 만든 사람의 IP를 입력하세요", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        var field = Ltk.Box(panel, 200f, 364f, 440f, 70f, Ltk.Card).transform;
+        Ltk.Text(field, 10f, 16f, 420f, 42f, address.Length > 0 ? address : "IP 주소", 34f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 656f, 364f, 144f, 70f, "붙여넣기", Ltk.Card, Ltk.Ink, () => { Paste(); edits++; }, 24f);
+        for (int i = 0; i < 2; i++)
         {
-            if (room != null) Ltk.Text(panel, 30f, 128f, 940f, 34f, room.Status, 22f, Ltk.Red, TextAlignmentOptions.Center);
-            Ltk.Button(panel, 250f, 180f, 500f, 90f, "방 만들기", Ltk.Gold, Ltk.Ink, () => { CloseRoom(); Application.runInBackground = true; room = NetRoom.Open(Application.version); edits++; }, 34f);
-            Ltk.Text(panel, 30f, 320f, 940f, 34f, "남의 방에 들어가려면 방 만든 사람의 IP를 입력하세요 (숫자와 점, Ctrl+V 가능)", 22f, Ltk.Ink, TextAlignmentOptions.Center);
-            var field = Ltk.Box(panel, 250f, 366f, 500f, 70f, Ltk.Card).transform;
-            Ltk.Text(field, 10f, 16f, 480f, 42f, address.Length > 0 ? address : "IP 주소", 34f, Ltk.Ink, TextAlignmentOptions.Center);
-            for (int i = 0; i < 2; i++)
+            bool watch = i == 1;
+            Ltk.Button(panel, 240f + i * 270f, 460f, 250f, 80f, watch ? "관전으로 참가" : "대전 참가", Ltk.Card, Ltk.Ink, () =>
             {
-                bool watch = i == 1;
-                Ltk.Button(panel, 250f + i * 260f, 460f, 240f, 80f, watch ? "관전으로 참가" : "대전 참가", Ltk.Card, Ltk.Ink,
-                           () => { CloseRoom(); PlayerPrefs.SetString("lt.net.ip", address); PlayerPrefs.Save(); Application.runInBackground = true; room = NetRoom.Join(Application.version, address, watch); edits++; }, 30f);
-            }
-            return;
+                PlayerPrefs.SetString("lt.net.ip", address);
+                PlayerPrefs.Save();
+                Versus.Remember(address, Application.version);
+                Enter(NetRoom.Join(Application.version, address, watch, Versus.Port));
+            }, 30f);
         }
-        Ltk.Text(panel, 30f, 140f, 940f, 40f, room.Status, 28f, Ltk.Ink, TextAlignmentOptions.Center);
-        if (room.Me == NetRoom.Role.Host)
+        Ltk.Text(panel, 30f, 590f, 940f, 34f, $"멀티 전적 {VersusRecord.Line()}   (봇 전적, 업적과 따로 셉니다)", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 350f, 780f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    // 대기실: 두 선수의 자리, 관전자 자리, 종족 고르기와 준비
+    private void DrawWaiting(Transform panel, NetRoom room)
+    {
+        bool host = room.Me == NetRoom.Role.Host, watcher = room.Me == NetRoom.Role.Watcher;
+        Ltk.Text(panel, 30f, 82f, 940f, 36f, room.Status, 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (host)
         {
             string ip = NetRoom.LocalAddress();
-            Ltk.Text(panel, 30f, 190f, 700f, 36f, "내 IP: " + ip, 28f, Ltk.Ink, TextAlignmentOptions.Right);
-            Ltk.Button(panel, 750f, 182f, 180f, 52f, "IP 복사", Ltk.Card, Ltk.Ink, () => GUIUtility.systemCopyBuffer = ip, 24f);
+            Ltk.Text(panel, 30f, 134f, 620f, 36f, "내 IP: " + ip, 28f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Button(panel, 670f, 126f, 180f, 52f, "IP 복사", Ltk.Card, Ltk.Ink, () => GUIUtility.systemCopyBuffer = ip, 24f);
         }
-        Ltk.Text(panel, 30f, 240f, 940f, 34f, $"상대 {(room.HasGuest ? "있음" : "없음")} · 관전 {room.Watchers}/{NetRoom.MAX_WATCHERS}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
-        if (room.Revealed)
+
+        for (int seat = 0; seat < 2; seat++)
         {
-            Ltk.Text(panel, 30f, 340f, 940f, 50f, $"방장 {Modes.RaceName(room.HostRace)}   대   참가 {Modes.RaceName(room.GuestRace)}", 36f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(panel, 30f, 420f, 940f, 34f, "여기까지가 지금 단계입니다. 전투는 아직 시작되지 않습니다.", 24f, Ltk.Purple, TextAlignmentOptions.Center);
+            bool mine = !watcher && (seat == 0) == host;
+            bool taken = seat == 0 || room.HasGuest;
+            var card = Ltk.Box(panel, 40f + seat * 470f, 196f, 450f, 150f, mine ? Ltk.Gold : Ltk.Card).transform;
+            Ltk.Text(card, 10f, 10f, 430f, 36f, (seat == 0 ? "방장" : "참가") + (mine ? " (나)" : ""), 28f, Ltk.Ink, TextAlignmentOptions.Center);
+            string race, state;
+            if (room.Revealed) { race = Modes.RaceName(seat == 0 ? room.HostRace : room.GuestRace); state = "준비 완료"; }
+            else if (!taken) { race = "빈 자리"; state = "들어오기를 기다립니다"; }
+            else if (mine) { race = room.MyRace < 0 ? "종족을 고르세요" : Modes.RaceName(room.MyRace); state = room.MyReady ? "준비 완료" : "준비 전"; }
+            else if (watcher) { race = "?"; state = "시작할 때 공개됩니다"; }
+            else { race = room.RivalPicked ? "종족 선택함" : "고르는 중"; state = room.RivalReady ? "준비 완료" : "준비 전"; }
+            Ltk.Text(card, 10f, 52f, 430f, 44f, race, 34f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 106f, 430f, 30f, state, 22f, Ltk.Ink, TextAlignmentOptions.Center);
         }
-        else if (room.Me == NetRoom.Role.Watcher)
-            Ltk.Text(panel, 30f, 340f, 940f, 34f, "두 사람이 종족을 고르면 함께 공개됩니다", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+
+        Ltk.Text(panel, 30f, 362f, 940f, 34f, $"관전 {room.Watchers}/{NetRoom.MAX_WATCHERS}" + (watcher ? " (나 포함)" : ""), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        for (int i = 0; i < NetRoom.MAX_WATCHERS; i++)
+            Ltk.Box(panel, 310f + i * 98f, 402f, 86f, 26f, i < room.Watchers ? Ltk.Purple : Ltk.Shade);
+        string delay = room.DelayWatchers ? "관전 30초 지연: 켬" : "관전 30초 지연: 끔";
+        if (host) Ltk.Button(panel, 330f, 440f, 340f, 52f, delay, room.DelayWatchers ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { Versus.Room?.SetWatchDelay(!Versus.Room.DelayWatchers); edits++; }, 24f);
+        else Ltk.Text(panel, 30f, 448f, 940f, 34f, delay, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+
+        if (room.Revealed)
+            Ltk.Text(panel, 30f, 560f, 940f, 60f, room.CountLeft > 0 ? $"{Mathf.CeilToInt((float)room.CountLeft)}초 뒤 시작합니다" : "시작합니다", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+        else if (watcher)
+            Ltk.Text(panel, 30f, 560f, 940f, 34f, "두 사람이 준비하면 경기가 시작됩니다", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         else
         {
-            Ltk.Text(panel, 30f, 320f, 940f, 34f, "종족을 고르세요. 둘 다 고를 때까지 상대에게 보이지 않습니다.", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 30f, 516f, 940f, 34f, "종족은 둘 다 준비할 때까지 상대에게 보이지 않습니다", 22f, Ltk.Ink, TextAlignmentOptions.Center);
             for (int i = 0; i < 3; i++)
             {
                 int race = i;
-                Ltk.Button(panel, 80f + i * 290f, 370f, 260f, 90f, Modes.RaceName(i), room.MyRace == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { room?.PickRace(race); edits++; }, 30f);
+                Ltk.Button(panel, 80f + i * 290f, 560f, 260f, 80f, Modes.RaceName(i), room.MyRace == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Versus.Room?.PickRace(race); edits++; }, 30f);
             }
-            if (room.RivalReady) Ltk.Text(panel, 30f, 490f, 940f, 34f, "상대는 종족을 골랐습니다", 24f, Ltk.Green, TextAlignmentOptions.Center);
+            if (room.MyRace >= 0)
+                Ltk.Button(panel, 300f, 660f, 400f, 90f, room.MyReady ? "준비 취소" : "준비", room.MyReady ? Ltk.Shade : Ltk.Gold, Ltk.Ink, () => { Versus.Room?.SetReady(!Versus.Room.MyReady); edits++; }, 34f);
+            else
+                Ltk.Text(panel, 30f, 690f, 940f, 34f, "종족을 고르면 준비할 수 있습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         }
+        Ltk.Button(panel, 350f, 780f, 300f, 64f, host ? "방 닫기" : "나가기", Ltk.Card, Ltk.Ink, () => { Versus.Leave(); edits++; }, 26f);
     }
 
     private static void StartMode()

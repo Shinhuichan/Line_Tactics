@@ -41,6 +41,15 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         tacticalPoints.AddRange(lanes[lane]);
     }
 
+    // 그 편에서 본 갈래의 지점들: 자기 본진이 처음이고 상대 본진이 끝이다.
+    private readonly List<Transform>[] flipped = new List<Transform>[2];
+    public List<Transform> PointsFrom(string teamTag, int lane)
+    {
+        if (teamTag != "Enemy") return lanes[lane];
+        if (flipped[lane] == null) { flipped[lane] = new List<Transform>(lanes[lane]); flipped[lane].Reverse(); }
+        return flipped[lane];
+    }
+
     public int LaneOfPoint(Vector3 position, out int index)
     {
         for (int lane = 0; lane < 2; lane++)
@@ -138,14 +147,19 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     public void OnBuildOutpostClick() 
     { 
-        if (TryResumeAbandonedConstruction("Player")) return;
-        TryBuildOutpost("Player", Vector3.zero, false); 
+        if (Versus.Relay(NetCommand.Kind.Expand)) return;
+        Expand("Player");
     }
+
+    // 사람이 누른 확장: 멈춘 공사부터 잇고, 없으면 고른 갈래에서 본진에 가까운 빈 자리에 짓는다.
+    public bool Expand(string teamTag) =>
+        TryResumeAbandonedConstruction(teamTag) || TryBuildOutpost(teamTag, Vector3.zero, false);
 
     // 고른 빈 자리에 내 거점을 짓는다. 병력을 먼저 보낸 곳에 지을 때 쓴다.
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
         if (GameManager.I == null || spot == null || spot.isOccupied) return false;
+        if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Outpost, NetPlace.Of(spot.transform.position))) return true;
         bool mine = teamTag == "Player";
         UnitData data = GetOutpostData(mine ? GameManager.I.playerRace : GameManager.I.enemyRace);
         if (data == null) return false;
@@ -269,7 +283,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         BaseController main = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(teamTag));
         Vector3 origin = main != null ? main.transform.position : teamBase.transform.position;
         // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
-        int lane = !useSearchOrigin && TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : -1;
+        var command = TacticalCommandManager.Of(teamTag);
+        int lane = !useSearchOrigin && command != null ? command.currentLane : -1;
         ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);
         // 봇은 갈래마다 가까운 순서를 지키되, 한 갈래의 앞자리를 잡았으면 다른 갈래를 열기 전에 그 갈래의 중앙을 선점한다.
         if (useSearchOrigin) bestSpot = GetRichSpot(teamTag, origin) ?? bestSpot;
@@ -298,8 +313,23 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         if (!canAfford) return false;
 
         StartConstruction(bestSpot, teamTag, data); 
-        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Construct, bestSpot.transform.position);
+        if (!useSearchOrigin || teamTag == "Player") Versus.Cue(teamTag, Signals.Kind.Construct, bestSpot.transform.position);
         return true;
+    }
+
+    // 상대 PC와 관전 화면: 호스트에서 지은 거점을 같은 자리에 놓는다. 일꾼은 부르지 않는다.
+    public BaseController MirrorOutpost(ConstructionSpot spot, string teamTag)
+    {
+        if (GameManager.I == null) return null;
+        UnitData data = GetOutpostData(teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace);
+        if (data == null || outpostPrefab == null) return null;
+        var made = Instantiate(outpostPrefab, spot.transform.position, teamTag == "Player" ? Quaternion.identity : Quaternion.Euler(0, 0, 180)).GetComponent<BaseController>();
+        if (made == null) return null;
+        made.tag = teamTag;
+        made.Initialize(data, teamTag);
+        spot.OccupySpot(made);
+        made.linkedSpot = spot;
+        return made;
     }
 
     void StartConstruction(ConstructionSpot spot, string teamTag, UnitData data)

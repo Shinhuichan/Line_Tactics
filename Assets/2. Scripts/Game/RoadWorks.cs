@@ -79,6 +79,12 @@ public static class RoadWorks
     }
 
     public static UnitData DataOf(UnitRace race) => data[(int)race];
+    public static UnitData DataByType(UnitType type)
+    {
+        EnsureData();
+        return System.Array.Find(data, d => d.type == type);
+    }
+
     public static string NameOf(UnitRace race) => race == UnitRace.Humanic ? "목책" : race == UnitRace.Demonic ? "포탑" : "신전";
 
     private static UnitRace Race(string team) => team == "Enemy" ? GameManager.I.enemyRace : GameManager.I.playerRace;
@@ -137,6 +143,7 @@ public static class RoadWorks
         var unitData = DataOf(Race(team));
         if (unitData == null) return false;
         if (Worker(team, seg.at) == null) return false; // 지으러 보낼 일꾼이 있어야 한다
+        if (team == "Player" && Versus.Relay(NetCommand.Kind.RoadWork, Segments.IndexOf(seg))) return true;
         var go = PoolManager.I.Get(unitData.type);
         if (go == null) return false;
         if (team == "Enemy") EnemyResourceManager.I.SpendResource(Price, 0);
@@ -150,8 +157,17 @@ public static class RoadWorks
         seg.builder = null;
         Call(seg, team);
         MatchStats.Of(team).works++;
-        if (team == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Construct, seg.at);
+        if (Versus.Human(team)) Versus.Cue(team, Signals.Kind.Construct, seg.at);
         return true;
+    }
+
+    // 사람이 고른 길목에 짓는다. 못 짓는 까닭을 그 사람에게 알려 준다.
+    public static bool Order(string team, Segment seg)
+    {
+        if (seg == null || !CanBuild(team, seg)) return false;
+        if (!Affordable(team)) { Versus.Toast(team, $"자원이 부족합니다 (철 {Price})"); return false; }
+        if (Worker(team, seg.at) == null) { Versus.Toast(team, "지으러 보낼 일꾼이 없습니다"); return false; }
+        return Build(team, seg);
     }
 
     // 손이 빈 일꾼 가운데 가장 가까운 일꾼
@@ -206,9 +222,7 @@ public static class RoadWorks
         {
             if (Vector2.Distance(point, seg.at) > 4f) continue;
             if (seg.Occupied && seg.work.CompareTag("Player")) { Demolish(seg); Placing = false; return true; }
-            if (CanBuild("Player", seg) && Affordable("Player") && Worker("Player", seg.at) == null && UIManager.I != null)
-                UIManager.I.ShowToast("지으러 보낼 일꾼이 없습니다");
-            if (!Build("Player", seg)) continue;
+            if (!Order("Player", seg)) continue;
             Placing = keep && Affordable("Player");
             return true;
         }
@@ -222,10 +236,12 @@ public static class RoadWorks
     {
         if (seg == null || !seg.Occupied) return;
         var work = seg.work;
+        Demolished = seg;
+        if (work.CompareTag("Player") && Versus.Relay(NetCommand.Kind.Demolish, Segments.IndexOf(seg))) return;
         int refund = work.UnderConstruction ? Price : Price / 2;
         seg.work = null;
-        Demolished = seg;
         if (work.CompareTag("Player")) ResourceManager.I.AddResource(refund, 0);
+        else EnemyResourceManager.I.AddResource(refund, 0);
         work.FinishDeath();
     }
 

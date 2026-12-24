@@ -40,6 +40,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     // 🕒 [신규] 연구 타이머 업데이트
     void Update()
     {
+        if (Versus.Puppet) return;
         foreach (var factionPair in factionDatabase)
         {
             string teamTag = factionPair.Key;
@@ -77,15 +78,17 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
         if (!canAfford)
         {
-            if (teamTag == "Player") UIManager.I.ShowToast("자원이 부족합니다!");
+            Versus.Toast(teamTag, "자원이 부족합니다!");
             return;
         }
 
         if (!IsResearchable(data, teamTag))
         {
-            if (teamTag == "Player") UIManager.I.ShowToast("선행 연구가 필요합니다.");
+            Versus.Toast(teamTag, "선행 연구가 필요합니다.");
             return;
         }
+
+        if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Research, 0, 0, data.id)) return;
 
         // 2. 자원 소비 (선불)
         if (teamTag == "Player") ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
@@ -96,8 +99,8 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         if (seconds > 0)
         {
             factionDatabase[teamTag].researchTimers[data.id] = seconds;
-            if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({seconds}초)");
-            if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Research, Vector3.zero);
+            Versus.Toast(teamTag, $"{data.upgradeName} 연구 시작... ({seconds}초)");
+            if (Versus.Human(teamTag)) Versus.Cue(teamTag, Signals.Kind.Research, Vector3.zero);
         }
         else
         {
@@ -115,7 +118,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         ApplyUpgrade(data, teamTag);
     }
 
-    private void ApplyUpgrade(UpgradeData data, string teamTag)
+    private void ApplyUpgrade(UpgradeData data, string teamTag, bool announce = true)
     {
         FactionData faction = factionDatabase[teamTag];
         faction.unlockedUpgradeIds.Add(data.id);
@@ -130,11 +133,22 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
                 faction.activeAbilityKeys.Add(data.specialAbilityKey);
         }
 
-        if (teamTag == "Player") { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Upgrade, Vector3.zero); }
+        if (teamTag == "Player" && announce) { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Upgrade, Vector3.zero); }
         OnUpgradeCompleted?.Invoke(teamTag);
         OnResearched?.Invoke(data, teamTag);
         foreach (var unit in UnitController.activeUnits.ToArray())
             if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) unit.RecalculateStats();
+    }
+
+    // 상대 PC와 관전 화면: 끝난 연구와 하는 중인 연구를 호스트와 맞춘다. 번호는 allUpgrades의 차례다.
+    public void Mirror(string teamTag, List<int> done, List<(int index, float left)> busy, bool announce)
+    {
+        foreach (int i in done)
+            if (i < allUpgrades.Count && allUpgrades[i] != null && !IsUnlocked(allUpgrades[i], teamTag)) ApplyUpgrade(allUpgrades[i], teamTag, announce);
+        var timers = factionDatabase[teamTag].researchTimers;
+        timers.Clear();
+        foreach (var (index, left) in busy)
+            if (index < allUpgrades.Count && allUpgrades[index] != null) timers[allUpgrades[index].id] = left;
     }
 
     private void ApplyStatBoost(UpgradeData data, FactionData faction)

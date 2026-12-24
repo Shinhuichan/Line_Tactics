@@ -13,7 +13,10 @@ public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
     // 봇 대 봇 경기 중에는 어느 편에도 명령할 수 없다. 정보 창으로 보기만 한다.
-    public static bool Locked => Arena.Enabled && GameManager.I != null && GameManager.I.isGameStarted;
+    public static bool Locked => (Arena.Enabled || Versus.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
+
+    // 두 편을 부르는 말. 멀티 대전 관전에서는 어느 편도 '내 편'이 아니다.
+    public static string SideName(int team) => Versus.Watching ? team == 0 ? "방장" : "참가자" : team == 0 ? "내 편" : "적";
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
     private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto, Unit } // MyMain, EnemyMain: 한 편의 본대 따라보기
@@ -160,7 +163,7 @@ public class Spectator : MonoBehaviour
             : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
             : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? fallenWhose : "감시탑 점령")
             : shot.kind == DirectorCamera.Kind.Build ? "거점 건설"
-            : shot.kind == DirectorCamera.Kind.March ? (shot.side == 0 ? "내 편 병력" : "적 병력")
+            : shot.kind == DirectorCamera.Kind.March ? SideName(shot.side == 0 ? 0 : 1) + " 병력"
             : "전체 전황";
     }
 
@@ -198,8 +201,10 @@ public class Spectator : MonoBehaviour
         if (kind != Signals.Kind.BaseDown || !Active) return;
         director.Notice(at, Time.unscaledTime);
         fallen = at;
-        fallenWhose = Signals.Mine ? "내 편 거점 함락" : "적 거점 함락";
+        fallenWhose = SideName(Signals.Mine ? 0 : 1) + " 거점 함락";
     }
+    // 중간에 들어온 관전자는 호스트가 센 것을 본다.
+    private int Lost(int team) => Versus.Watching ? MatchStats.Sides[team].lostArmy + MatchStats.Sides[team].lostWorkers : lost[team];
     private void Count(UnitController u)
     {
         if (u != null && !u.IsStaticUnit && !u.isDecoy && !UnitKinds.IsDrone(u.unitType)) lost[u.CompareTag("Enemy") ? 1 : 0]++;
@@ -223,7 +228,7 @@ public class Spectator : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        bool watching = game != null && game.isGameStarted && Arena.Enabled && (Arena.Running || Arena.Played > 0);
+        bool watching = game != null && game.isGameStarted && (Arena.Enabled && (Arena.Running || Arena.Played > 0) || Versus.Watching && Versus.Received);
         if (watching != Active) Switch(watching);
         if (!Active || view == null) return;
 
@@ -268,7 +273,7 @@ public class Spectator : MonoBehaviour
         if (now == 0) return;
         if (leader != 0 && now != leader)
         {
-            flipped = now > 0 ? "전세 역전: 내 편 우세" : "전세 역전: 적 우세";
+            flipped = $"전세 역전: {SideName(now > 0 ? 0 : 1)} 우세";
             flippedUntil = Time.unscaledTime + 4f;
             Signals.Raise(Signals.Kind.Upgrade, Vector3.zero);
         }
@@ -344,10 +349,10 @@ public class Spectator : MonoBehaviour
         if (!bigOpen) { smallGraph.Refresh(); smallImage.texture = smallGraph.Picture; return; }
         bigGraph.Refresh();
         bigImage.texture = bigGraph.Picture;
-        bigTitle.text = $"<b>전투력 흐름</b>    <color=#{blue}>● 내 편 {mine.powerNow:0}</color>    <color=#{red}>● 적 {theirs.powerNow:0}</color>    우세 {share} : {100 - share}";
+        bigTitle.text = $"<b>전투력 흐름</b>    <color=#{blue}>● {SideName(0)} {mine.powerNow:0}</color>    <color=#{red}>● {SideName(1)} {theirs.powerNow:0}</color>    우세 {share} : {100 - share}";
         bigScale.text = $"세로 맨 위 {bigGraph.Top:0}   최고 <color=#{blue}>{mine.peakPower:0}</color> / <color=#{red}>{theirs.peakPower:0}</color>   점선: 거점을 잃은 때";
         int seconds = mine.power.Count * 5;
-        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 내 편, 아래로 뻗으면 적이 앞섬      G: 닫기";
+        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 {SideName(0)}, 아래로 뻗으면 {SideName(1)} 앞섬      G: 닫기";
     }
 
     // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
@@ -891,7 +896,7 @@ public class Spectator : MonoBehaviour
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
             rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
             var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 8f, 4f, 294f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            Ltk.Text(head.transform, 8f, 4f, 294f, 32f, SideName(team), 24f, Ltk.Cream, TextAlignmentOptions.Center);
             BuildPanel(rect, team);
             BuildTech(team);
         }
@@ -1059,7 +1064,7 @@ public class Spectator : MonoBehaviour
     {
         string tag = team == 0 ? "Player" : "Enemy";
         var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
-        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b> · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}";
+        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b>" + (Versus.Watching ? "" : $" · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
         int iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
         int oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
 
@@ -1092,12 +1097,13 @@ public class Spectator : MonoBehaviour
         stat[s + 4].text = $"{Lead(army.Count, rivalArmy)} ({army.Count(u => u.HitsAir)})";
         stat[s + 5].text = $"<b>{moving}</b>";
 
-        note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {lost[1 - team]}   손실 {lost[team]}\n" +
+        note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {Lost(1 - team)}   손실 {Lost(team)}\n" +
                           $"누적 {total.iron}/{total.oil}" + (hidden > 0 ? $"   숨음 {hidden}" : "") + (Watchtower.Owner[0] == team ? "   감시탑 보유" : "");
 
         for (int i = 0; i < SQUADS; i++) DrawSquad(team, i, army);
         var guards = army.Where(u => u.botTower).ToList();
-        towerLine[team].text = guards.Count == 0 ? "" : "<b>감시탑 분견대</b>  " + string.Join(", ", guards.GroupBy(u => u.unitType).Select(g => $"{Name(g.Key)} {g.Count()}"));
+        if (Versus.Watching) towerLine[team].text = NetMirror.Rest(team).Length > 0 ? "<b>그 밖</b>  " + NetMirror.Rest(team) : "";
+        else towerLine[team].text = guards.Count == 0 ? "" : "<b>감시탑 분견대</b>  " + string.Join(", ", guards.GroupBy(u => u.unitType).Select(g => $"{Name(g.Key)} {g.Count()}"));
 
         var orders = SpawnManager.I.Orders(tag);
         for (int i = 0; i < QUEUE; i++)
@@ -1116,6 +1122,8 @@ public class Spectator : MonoBehaviour
         }
     }
 
+    private static string SquadName(int team, int index) => Versus.Watching ? NetMirror.SquadName(team, index) : BotSquads.Names[index];
+
     // 분대 한 칸: 할 일과 구성원. 구성원은 종류별 초상과 수로 보여 준다.
     private void DrawSquad(int team, int index, List<UnitController> army)
     {
@@ -1128,11 +1136,11 @@ public class Spectator : MonoBehaviour
         float strength = 0f;
         foreach (var u in members)
             if (ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
-        squadHead[head].text = members.Count > 0 ? $"<b>{BotSquads.Names[index]}</b> {members.Count}({strength:0}): {task} {where}" : $"<b>{BotSquads.Names[index]}</b> 없음";
+        squadHead[head].text = members.Count > 0 ? $"<b>{SquadName(team, index)}</b> {members.Count}({strength:0}): {task} {where}" : $"<b>{SquadName(team, index)}</b> 없음";
         squadBack[head].color = ShownSquad(team) == index ? Ltk.Gold : Ltk.Card; // 따라보는 분대
 
         var groups = members.GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).ToList();
-        squadTip[head] = members.Count == 0 ? null : $"<b>{BotSquads.Names[index]}</b> {members.Count}기 · 남은 체력 {Mathf.RoundToInt(100f * members.Sum(u => u.currentHP) / Mathf.Max(1f, members.Sum(u => u.maxHP)))}%\n" +
+        squadTip[head] = members.Count == 0 ? null : $"<b>{SquadName(team, index)}</b> {members.Count}기 · 남은 체력 {Mathf.RoundToInt(100f * members.Sum(u => u.currentHP) / Mathf.Max(1f, members.Sum(u => u.maxHP)))}%\n" +
                          string.Join(", ", groups.Select(g => $"{Name(g.Key)} {g.Count()}")) + "\n누르면 이 분대를 따라봅니다";
         for (int m = 0; m < MEMBERS; m++)
         {
@@ -1151,7 +1159,7 @@ public class Spectator : MonoBehaviour
             int count = rest ? groups.Skip(m).Sum(g => g.Count()) : groups[m].Count();
             rosterCount[k].text = rest ? $"+{count}" : $"<b>{count}</b>";
             rosterTip[k] = rest ? "<b>그 밖의 구성원</b>\n" + string.Join(", ", groups.Skip(m).Select(g => $"{Name(g.Key)} {g.Count()}"))
-                                : $"<b>{Name(groups[m].Key)}</b> ({BotSquads.Names[index]})\n{count}기 · 누르면 따라봅니다";
+                                : $"<b>{Name(groups[m].Key)}</b> ({SquadName(team, index)})\n{count}기 · 누르면 따라봅니다";
         }
     }
 

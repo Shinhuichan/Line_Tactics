@@ -42,10 +42,11 @@ public static class WorkerShelter
         foreach (var u in b.garrisonedUnits)
             if (Fighter(u)) return true;
         if (LaneHold.IsHeld(b)) return true;
-        if (!b.CompareTag("Player")) return false;
+        string team = b.CompareTag("Enemy") ? "Enemy" : "Player";
+        if (!Versus.Human(team) && team == "Enemy") return false;
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {
-            var slot = ArmySquads.Get(i);
+            var slot = ArmySquads.Get(i, team);
             if (slot.order == ArmySquads.Order.Hold && slot.target == b) return true;
         }
         return false;
