@@ -210,7 +210,21 @@ public class MenuUI : MonoBehaviour
         Ltk.Text(card, 190f, 22f, 480f, 48f, d.unitName, 34f, Ltk.Ink);
 
         var tags = new List<(string, Color)> { (entry.kind, Ltk.Purple) };
-        if (entry.kind == "유닛" || entry.kind == "거점 방어")
+        bool idle = UnitKinds.CannotAttack(d.type) || entry.kind == "본진" || entry.kind == "확장 거점";
+        if (entry.kind == "길목 건물") tags.Add(idle ? ("공격 불가", Ltk.Red) : ("대공 가능", Ltk.Green));
+        else if (entry.kind == "본진" || entry.kind == "확장 거점") tags.Add(("공격 불가", Ltk.Red));
+        else if (idle)
+        {
+            if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
+            tags.Add(("공격 불가", Ltk.Red));
+        }
+        else if (d.type == UnitType.Ark) // 본체는 쏘지 않고 빛날개가 공격한다
+        {
+            tags.Add(("비행", Ltk.Blue));
+            tags.Add(("날개 공격", Ltk.Green));
+            tags.Add(("대공 가능", Ltk.Green));
+        }
+        else if (entry.kind == "유닛" || entry.kind == "거점 방어")
         {
             tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
@@ -237,6 +251,12 @@ public class MenuUI : MonoBehaviour
         if (d.shield > 0f) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
         Bar(card, ref y, "방어력", d.defense, Max(all, building, u => u.defense), Ltk.Blue, $"{d.defense:0}");
         if (building) return;
+        if (idle)
+        {
+            if (d.type == UnitType.Healer) Bar(card, ref y, "치유량", d.attackDamage, d.attackDamage, Ltk.Green, $"{d.attackDamage:0}");
+            Bar(card, ref y, "이동 속도", d.moveSpeed, Max(all, false, u => u.moveSpeed), Ltk.Gold, $"{d.moveSpeed:0.00}");
+            return;
+        }
         Bar(card, ref y, "공격력", d.attackDamage, Max(all, false, u => u.attackDamage), Ltk.Red, $"{d.attackDamage:0}");
         Bar(card, ref y, "공격 간격", d.attackCooldown, Max(all, false, u => u.attackCooldown), Ltk.Orange, $"{d.attackCooldown:0.0}초");
         Bar(card, ref y, "초당 피해", Dps(d), Max(all, false, Dps), Ltk.Red, $"{Dps(d):0.0}");

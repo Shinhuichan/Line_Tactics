@@ -8,4 +8,9 @@ public static class UnitKinds
     public static bool IsCastle(UnitType t) => t == UnitType.BaseArcher || t == UnitType.BaseCorpse || t == UnitType.Sentinel;
     public static UnitType Worker(UnitRace race) =>
         race == UnitRace.Demonic ? UnitType.Slave : race == UnitRace.Angelic ? UnitType.AngelServant : UnitType.Worker;
+    // 스스로 공격하지 않는 유닛과 건물(치유, 지원, 소환 전담). 방주는 빛날개가 대신 공격한다.
+    public static bool CannotAttack(UnitType type) =>
+        type == UnitType.Shielder || type == UnitType.FlagBearer || type == UnitType.Healer ||
+        type == UnitType.Trumpeter || type == UnitType.Necromancer || type == UnitType.Choir ||
+        type == UnitType.Palisade || type == UnitType.Shrine;
 }

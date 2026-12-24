@@ -60,7 +60,8 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         sb.AppendLine();
         if (data.shield > 0f) sb.AppendLine(FormatStat("보호막", data.shield));
 
-        sb.Append(FormatStat("ATK", data.attackDamage));
+        if (UnitKinds.CannotAttack(data.type)) sb.Append("<color=#c25a00>공격 불가</color>");
+        else sb.Append(FormatStat("ATK", data.attackDamage));
         sb.Append("   ");
         sb.Append(FormatStat("SPD", data.moveSpeed));
         sb.AppendLine();
@@ -211,7 +212,8 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         if (unit.maxShield > 0f) sb.AppendLine(FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}"));
 
         // 2. 공격력 & 이동속도 (버프/디버프 반영됨)
-        sb.Append(FormatStat("ATK", unit.attackDamage));
+        if (UnitKinds.CannotAttack(unit.unitType)) sb.Append("<color=#c25a00>공격 불가</color>");
+        else sb.Append(FormatStat("ATK", unit.attackDamage));
         sb.Append("   ");
         sb.Append(FormatStat("SPD", unit.moveSpeed));
         sb.AppendLine();
