@@ -1717,7 +1717,10 @@ public partial class UnitController : MonoBehaviour
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.
         if (TacticalCommandManager.I.currentState == TacticalState.Attack)
         {
-            MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
+            // 관전에서 아래쪽 봇도 위쪽 봇처럼 고른 갈래를 먼저 지난다.
+            var via = PlayerBot.AutoPlaying ? StrategyDirector.Waypoint(this) : null;
+            if (via.HasValue) MoveToPosition(via.Value);
+            else MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
             return;
         }
 

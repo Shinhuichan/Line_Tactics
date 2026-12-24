@@ -385,6 +385,12 @@ public class GameHUD : MonoBehaviour
             if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y, seen.at.x);
             else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
+        // 수리가 끝난 내 건물은 한 번 알려 준다.
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.CompareTag("Player")) continue;
+            if (b.currentHP >= b.maxHP && Time.time - b.workerRepairAt < 1f) { AddAlert($"{BaseNames.Of(b)} 수리 완료", b.transform.position.y, b.transform.position.x); b.workerRepairAt = -10f; }
+        }
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.isOutpost) continue;
@@ -983,7 +989,7 @@ public class GameHUD : MonoBehaviour
             GUI.Label(new Rect(leftX, y, 270f, 30f), left, numbers && l > r ? best : cell);
             GUI.Label(new Rect(rightX, y, 270f, 30f), right, numbers && r > l ? best : cell);
             GUI.Label(new Rect(labelX, y, 180f, 30f), name, cell);
-            y += 27.5f;
+            y += 26.2f;
         }
         string HomeHealth(string tag)
         {
@@ -1001,6 +1007,7 @@ public class GameHUD : MonoBehaviour
         Row("손실한 병력", $"{a.lostArmy}", $"{b.lostArmy}");
         Row("손실한 일꾼", $"{a.lostWorkers}", $"{b.lostWorkers}");
         Row("가한 피해", $"{Mathf.RoundToInt(a.damage)}", $"{Mathf.RoundToInt(b.damage)}");
+        Row("수리한 체력", $"{Mathf.RoundToInt(a.repaired)}", $"{Mathf.RoundToInt(b.repaired)}");
         Row("지은 길목 건물", $"{a.works}", $"{b.works}");
         Row("부순 길목 건물", $"{a.razed}", $"{b.razed}");
         Row("배치한 성채 유닛", $"{a.castles}", $"{b.castles}");

@@ -12,6 +12,7 @@ public class MatchStats : MonoBehaviour
         public float firstOutpost = -1f;
         public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
+        public float repaired; // 일꾼이 수리한 체력
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
         public readonly Dictionary<string, int> died = new Dictionary<string, int>();

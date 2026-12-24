@@ -303,7 +303,13 @@ public class WorkerAbility : UnitAbility
         {
             if (mendWork.isDead || !mendWork.gameObject.activeSelf || mendWork.roadWork == null || mendWork.currentHP >= mendWork.maxHP) { StopRepair(); return; }
             if (Vector3.Distance(transform.position, mendWork.transform.position) > 1.8f) MoveTowards(mendWork.transform.position);
-            else { owner.StopMoving(); mendWork.Heal(MEND_RATE * Time.deltaTime, false); }
+            else
+            {
+                owner.StopMoving();
+                float had = mendWork.currentHP;
+                mendWork.Heal(MEND_RATE * Time.deltaTime, false);
+                MatchStats.Of(owner.tag).repaired += Mathf.Max(0f, mendWork.currentHP - had);
+            }
             return;
         }
         if (targetConstructionSite == null || !targetConstructionSite.gameObject.activeInHierarchy || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
@@ -333,7 +339,9 @@ public class WorkerAbility : UnitAbility
         else
         {
             float repairAmount = 100f * Time.deltaTime;
+            float before = targetConstructionSite.currentHP;
             targetConstructionSite.Repair(repairAmount);
+            MatchStats.Of(owner.tag).repaired += Mathf.Max(0f, targetConstructionSite.currentHP - before);
             targetConstructionSite.workerRepairAt = Time.time;
         }
     }
