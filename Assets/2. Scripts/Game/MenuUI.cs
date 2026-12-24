@@ -385,7 +385,7 @@ public class MenuUI : MonoBehaviour
         Section(right, 160f, "단축키", Ltk.Purple);
         string[,] keys =
         {
-            { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞, 모든 거점 버티기 (3초 뒤 회복)" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞, 모든 거점 버티기 (안에서 회복)" },
             { $"{Hotkeys.Name(Hotkeys.Act.Advance)} / {Hotkeys.Name(Hotkeys.Act.Retreat)}", "전진, 후퇴" }, { Hotkeys.Name(Hotkeys.Act.Lane), "갈래 바꾸기" },
             { $"{Hotkeys.Name(Hotkeys.Act.HoldTop)} / {Hotkeys.Name(Hotkeys.Act.HoldBottom)}", "위쪽, 아래쪽 버티기" },
             { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { $"{Hotkeys.Name(Hotkeys.Act.Tower)} / {Hotkeys.Name(Hotkeys.Act.Stance)}", "감시탑으로, 교전 방식" }, { "Space / Tab", "일시정지, 배속" },

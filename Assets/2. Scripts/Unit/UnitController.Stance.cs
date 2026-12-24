@@ -74,14 +74,31 @@ public partial class UnitController
     }
     [System.NonSerialized] public float shelterTime; // 거점 안에서 지낸 시간
 
-    // 체력과 보호막을 가득 채우고 모든 상태 이상을 푼다. 달라진 것이 있으면 true.
-    public bool RecoverAll()
-    {
-        if (isDead) return false;
-        bool changed = currentHP < maxHP || currentShield < maxShield || isBurning || isPoisoned || isShocked ||
-                       isSlowed || isStunned || isSleeping || isPetrified || isUnhealable;
-        if (!changed) return false;
+    // 거점 안에서는 체력과 보호막이 초당 최대치의 이 비율만큼 돌아온다.
+    public const float SHELTER_REGEN = 0.05f;
 
+    public bool HasAilment => isBurning || isPoisoned || isShocked || isSlowed || isStunned || isSleeping || isPetrified || isUnhealable;
+    public bool Recovered => currentHP >= maxHP && currentShield >= maxShield;
+
+    // 체력과 보호막을 dt만큼 서서히 채운다. 이번에 가득 찼으면 true. 회복 불가 상태에서는 풀릴 때까지 차지 않는다.
+    public bool RegenInShelter(float dt)
+    {
+        if (isDead || isUnhealable || Recovered) return false;
+        currentHP = Mathf.Min(maxHP, currentHP + maxHP * SHELTER_REGEN * dt);
+        if (currentShield < maxShield)
+        {
+            currentShield = Mathf.Min(maxShield, currentShield + maxShield * SHELTER_REGEN * dt);
+            UpdateShieldVisual(currentShield > 0f);
+        }
+        if (hpSlider != null) hpSlider.value = currentHP;
+        UpdateHealthColor();
+        return Recovered;
+    }
+
+    // 모든 상태 이상을 푼다. 풀 것이 있었으면 true.
+    public bool CureAll()
+    {
+        if (isDead || !HasAilment) return false;
         isUnhealable = false; unhealableTimer = 0f;
         isBurning = false; burnTimer = 0f; burnTickTimer = 0f; currentBurnDps = 0f;
         isPoisoned = false; poisonTickTimer = 0f;
@@ -90,12 +107,6 @@ public partial class UnitController
         isStunned = false; stunTimer = 0f;
         isSleeping = false; // 안에서 깨는 것은 악몽을 옮기지 않는다
         if (isPetrified) Unpetrify(); // 숨는 순간 코루틴이 멈추므로 직접 되돌린다
-
-        currentHP = maxHP;
-        currentShield = Mathf.Max(currentShield, maxShield);
-        if (hpSlider != null) hpSlider.value = currentHP;
-        UpdateHealthColor();
-        UpdateShieldVisual(currentShield > 0f);
         return true;
     }
 

@@ -269,10 +269,10 @@ public class BaseController : MonoBehaviour
         }
     }
 
-    // 안에서 3초를 버틴 유닛은 체력, 보호막, 상태 이상이 모두 회복된다.
+    // 안의 유닛은 체력과 보호막이 초당 5%씩 돌아오고, 3초를 버티면 상태 이상이 모두 풀린다.
     public const float SHELTER_RECOVER = 3f;
     public static int RecoverTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
-    public int Recoveries { get; private set; } // 모의 시험에서 센다
+    public int Recoveries { get; private set; } // 모의 시험에서 센다: 상태가 풀리거나 가득 찬 횟수
 
     private void RecoverGarrison()
     {
@@ -280,27 +280,41 @@ public class BaseController : MonoBehaviour
         bool any = false;
         foreach (var unit in garrisonedUnits)
         {
-            if (unit == null || unit.isDead || unit.shelterTime >= SHELTER_RECOVER) continue;
+            if (unit == null || unit.isDead) continue;
+            if (unit.RegenInShelter(Time.deltaTime)) { any = true; Recoveries++; }
+            if (unit.shelterTime >= SHELTER_RECOVER) continue;
             unit.shelterTime += Time.deltaTime;
-            if (unit.shelterTime >= SHELTER_RECOVER && unit.RecoverAll()) { any = true; Recoveries++; }
+            if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
         }
-        // 효과는 병력마다가 아니라 건물마다 한 번
         if (!any) return;
+        // 효과는 병력마다가 아니라 건물마다 한 번
         LineTacticsArt.LTMotion.Recover(transform.position);
         // 상대의 회복 소리는 관전할 때만 낸다.
         if (CompareTag("Player") || Arena.Enabled) Signals.Raise(Signals.Kind.Recover, transform.position);
     }
 
-    // 회복할 것이 남은 병력 가운데 가장 먼저 회복되기까지 남은 시간. 없으면 0
-    public float RecoverLeft
+    // 상태 이상이 남은 병력 가운데 가장 먼저 풀리기까지 남은 시간. 없으면 0
+    public float CureLeft
     {
         get
         {
             float left = 0f;
             foreach (var u in garrisonedUnits)
-                if (u != null && u.shelterTime < SHELTER_RECOVER && (u.currentHP < u.maxHP || u.currentShield < u.maxShield) &&
+                if (u != null && u.shelterTime < SHELTER_RECOVER && u.HasAilment &&
                     (left <= 0f || SHELTER_RECOVER - u.shelterTime < left)) left = SHELTER_RECOVER - u.shelterTime;
             return left;
+        }
+    }
+
+    // 안의 병력이 모두 회복된 정도(0~1). 회복할 병력이 없으면 1
+    public float ShelterHealth
+    {
+        get
+        {
+            float now = 0f, full = 0f;
+            foreach (var u in garrisonedUnits)
+                if (u != null && !u.isDead) { now += u.currentHP + Mathf.Min(u.currentShield, u.maxShield); full += u.maxHP + u.maxShield; }
+            return full <= 0f ? 1f : Mathf.Clamp01(now / full);
         }
     }
 
