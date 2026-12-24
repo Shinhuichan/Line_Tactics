@@ -202,6 +202,14 @@ public static class BotSquads
         pool.Clear();
         foreach (var u in Army(tag))
             if (!u.scoutPoint.HasValue) pool.Add(u);
+        // 한 번 맡은 병사는 본진이 바쁘거나 공격을 나가도 그대로 둔다. 탑을 지킬 필요가 없어졌을 때만 거둔다.
+        if (use && !(Watchtower.Owner[0] == team && BothCenters(tag)))
+        {
+            int standing = 0;
+            foreach (var u in pool)
+                if (u.botTower) standing++;
+            want = Mathf.Max(want, standing);
+        }
         // 이미 가 있던 병사를 그대로 두고, 모자라면 가까운 병사부터 뽑는다.
         Vector3 at = Watchtower.At(0);
         pool.Sort((a, b) => a.botTower != b.botTower ? (a.botTower ? -1 : 1)
@@ -230,6 +238,7 @@ public static class BotSquads
         foreach (var u in Army(tag))
         {
             if (u.scoutPoint.HasValue) return;
+            if (u.botTower) continue; // 감시탑에 있기로 한 병사는 정찰을 나가지 않는다
             int rank = u.isFlyingUnit ? 2 : Role(u) == FLANK ? 1 : 0;
             if (rank > bestRank) { best = u; bestRank = rank; }
         }

@@ -23,9 +23,39 @@ public partial class UnitController
     public bool CrossOpen => RoadPath.CrossOpen(tag);
 
     // 감시탑에 서는 자리. 길을 따라 옆으로 늘어선다.
+    // 감시탑을 맡은 유닛은 탑 둘레에 들어온 적만 쫓는다. 그 밖의 적을 따라 다른 거점 쪽으로 가지 않는다.
+    public const float TOWER_ZONE = 6f;
+
+    private bool EngageAtTower()
+    {
+        var target = FindEnemyInDetectRange();
+        if (target == null || ((Vector2)(target.transform.position - Watchtower.At(0))).sqrMagnitude > TOWER_ZONE * TOWER_ZONE) return false;
+        RotateTowards(target.transform.position);
+        MoveToPosition(target.transform.position);
+        return true;
+    }
+
+    // 지금 감시탑에 있기로 한 유닛인가: 봇의 분견대, 감시탑 명령을 받은 분대, 감시탑 집결
+    private bool OnTowerDuty()
+    {
+        if (!CrossOpen) return false;
+        if (botTower) return true;
+        var slot = SquadOrder();
+        if (slot != null) return slot.order == ArmySquads.Order.Watch;
+        var command = Commander;
+        return Soldier && (Rallying() && MyRally.AtTower || command != null && command.watching && squadSlot < 0);
+    }
+
+    private bool StayAtTower()
+    {
+        if (!OnTowerDuty()) return false;
+        MoveToTower();
+        return true;
+    }
+
     private void MoveToTower()
     {
-        if (EngageNearby()) return;
+        if (EngageAtTower()) return;
         // 거점처럼 정해진 자리에 선다. 연결 길은 위아래로 뚫려 있어 방패와 근접이 양 끝을, 원거리와 지원이 가운데를 맡는다.
         int row = FormationRow();
         float reach = row == 0 ? 2.8f : row == 1 ? 2.2f : row == 2 ? 1.2f : 0.4f;
@@ -70,16 +100,17 @@ public partial class UnitController
         if (squad.task == BotSquads.Task.None || squad.target == null) return false;
         if (isAttackMoving) CancelAttackMove();
 
-        if (squad.hunting && squad.task == BotSquads.Task.Attack)
-        {
-            var prey = NearestWorker(10f);
-            if (prey != null) { MoveToPosition(prey.transform.position); return true; }
-        }
-
+        // 감시탑 분견대는 일꾼 사냥에도 따라가지 않는다.
         if (botTower && RoadPath.CrossOpen(tag))
         {
             if (!MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch)) MoveToTower();
             return true;
+        }
+
+        if (squad.hunting && squad.task == BotSquads.Task.Attack)
+        {
+            var prey = NearestWorker(10f);
+            if (prey != null) { MoveToPosition(prey.transform.position); return true; }
         }
 
         Vector3 goal = squad.target.transform.position;
