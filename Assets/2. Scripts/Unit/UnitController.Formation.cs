@@ -140,16 +140,18 @@ public partial class UnitController
             return row0 != 0 ? row0 : a.joinOrder.CompareTo(b.joinOrder);
         });
         march.offsets.Clear();
+        // 분산이면 넓게, 집중이면 촘촘하게 선다.
+        float wide = members[0].Spreading ? 1.6f : members[0].MyStance == Stance.Focus ? 0.85f : 1f;
         int row = 0;
         for (int start = 0; start < members.Count; row++)
         {
             int kind = members[start].FormationRow(), count = 1;
             while (count < COLUMNS && start + count < members.Count && members[start + count].FormationRow() == kind) count++;
             for (int i = 0; i < count; i++)
-                march.offsets[members[start + i]] = new Vector2((i - (count - 1) * 0.5f) * COLUMN_GAP, row * ROW_GAP);
+                march.offsets[members[start + i]] = new Vector2((i - (count - 1) * 0.5f) * COLUMN_GAP * wide, row * ROW_GAP * wide);
             start += count;
         }
-        float depth = (row - 1) * ROW_GAP * 0.5f;
+        float depth = (row - 1) * ROW_GAP * wide * 0.5f;
 
         // 적이 가까우면 진형을 풀고 싸운다. 후퇴할 때는 끝까지 함께 간다.
         march.engaged = false;

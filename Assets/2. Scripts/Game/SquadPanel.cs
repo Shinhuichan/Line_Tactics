@@ -11,7 +11,7 @@ public class SquadPanel : MonoBehaviour
 {
     public const float WIDTH = 746f, HEIGHT = 205f;
     private const float CARD = 182f, GAP = 6f;
-    private const int CHIPS = 8, RESERVE = 14;
+    private const int CHIPS = 8, RESERVE = 12;
     private static readonly Color Ink = new Color32(36, 34, 44, 255);
     private static readonly Color Alert = new Color32(190, 30, 20, 255);
 
@@ -37,7 +37,7 @@ public class SquadPanel : MonoBehaviour
     private readonly Chip[] reserve = new Chip[RESERVE];
     private readonly SortedDictionary<UnitType, int> counts = new SortedDictionary<UnitType, int>();
     private TMP_FontAsset font;
-    private TextMeshProUGUI reserveTitle;
+    private TextMeshProUGUI reserveTitle, stance;
     private UnitType? picked;   // 눌러서 고른 대기 병력
     private static SquadPanel current;
     // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
@@ -84,6 +84,11 @@ public class SquadPanel : MonoBehaviour
             reserve[i].root.GetComponent<Button>().onClick.AddListener(() => picked = picked == chip.type ? (UnitType?)null : chip.type);
         }
 
+        // 대기 줄 오른쪽: 교전 방식(자동 → 집중 → 분산)
+        var mode = Box("SquadCommand", strip, WIDTH - 98f, 3f, 94f, 46f, true);
+        mode.gameObject.AddComponent<Button>().onClick.AddListener(() => { NextStance(); Refresh(); });
+        stance = Text(mode, 2f, 0f, 90f, 46f, 19f);
+
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {
             int index = i;
@@ -123,6 +128,8 @@ public class SquadPanel : MonoBehaviour
         }
         Refresh();
     }
+
+    public static void NextStance() => UnitController.PlayerStance = (Stance)(((int)UnitController.PlayerStance + 1) % 3);
 
     public void CancelPick()
     {
@@ -196,6 +203,7 @@ public class SquadPanel : MonoBehaviour
     private void Refresh()
     {
         bool open = RoadPath.CrossOpen("Player");
+        stance.text = $"교전: {UnitController.StanceName(UnitController.PlayerStance)}";
         ArmySquads.CountByType(-1, counts);
         reserveTitle.text = counts.Count == 0 ? "대기\n없음" : "대기\n병력";
         Fill(reserve, true);

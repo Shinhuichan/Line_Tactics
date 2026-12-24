@@ -188,6 +188,11 @@ public class GameHUD : MonoBehaviour
             if (Hotkeys.Down(Hotkeys.Act.Work)) RoadWorks.BeginPlacing();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Hotkeys.Down(Hotkeys.Act.Tower)) OrderTower(shift);
+            if (Hotkeys.Down(Hotkeys.Act.Stance))
+            {
+                SquadPanel.NextStance();
+                AddAlert($"교전 방식: {UnitController.StanceName(UnitController.PlayerStance)}");
+            }
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);

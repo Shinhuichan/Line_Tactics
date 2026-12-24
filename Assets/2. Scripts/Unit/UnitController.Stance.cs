@@ -1,0 +1,75 @@
+using UnityEngine;
+
+// 교전 방식. 집중: 같은 분대가 한 대상을 함께 친다. 분산: 가까운 적을 나눠 치고 서로 떨어진다.
+// 자동: 함께 치되, 넓게 터지는 공격을 하는 적이 가까우면 흩어진다. 봇은 늘 자동이다.
+public enum Stance { Auto, Focus, Spread }
+
+public partial class UnitController
+{
+    public static Stance PlayerStance = Stance.Auto;
+    public static string StanceName(Stance s) => s == Stance.Focus ? "집중" : s == Stance.Spread ? "분산" : "자동";
+
+    private const float SPLASH_SIGHT = 9f, ELBOW = 1.1f, SPREAD_SPEED = 1.4f, LOOK_EVERY = 0.25f;
+    private static readonly UnitController[] focused = new UnitController[12]; // 분대별로 함께 치는 대상
+    private float nextLook;
+    private bool splashNear;
+    private Vector3 elbow; // 서로 벌어지는 방향
+
+    private Stance MyStance => CompareTag("Player") && !PlayerBot.AutoPlaying ? PlayerStance : Stance.Auto;
+    private bool Spreading => MyStance == Stance.Spread || MyStance == Stance.Auto && splashNear;
+
+    private int FocusKey()
+    {
+        int key = MarchKey();
+        return key >= 0 ? key : CompareTag("Player") ? 10 : 11;
+    }
+
+    private static bool Splashes(UnitType t) =>
+        t == UnitType.Mage || t == UnitType.Balloon || t == UnitType.Bomber || t == UnitType.Giant || t == UnitType.Luminar;
+
+    // 사거리 안에 우리 분대가 이미 치는 대상이 있으면 그 대상부터
+    private bool IsFocus(UnitController target) => MyStance != Stance.Spread && target == focused[FocusKey()];
+
+    private void Aim(GameObject target)
+    {
+        var unit = target.GetComponent<UnitController>();
+        if (unit == null || UnitKinds.IsWork(unit.unitType) || MyStance == Stance.Spread) return;
+        int key = FocusKey();
+        var now = focused[key];
+        float reach = attackRange + 0.6f;
+        // 지금 대상이 없어졌거나 내 손이 닿지 않는 곳으로 갔으면 새로 정한다.
+        if (now == null || now.isDead || !now.gameObject.activeInHierarchy || now.CompareTag(tag) ||
+            (now.transform.position - transform.position).sqrMagnitude > reach * reach * 4f) focused[key] = unit;
+    }
+
+    // 싸우는 동안 겹쳐 서지 않고 벌어진다.
+    private void KeepApart()
+    {
+        if (IsStaticUnit || UnitKinds.IsWorker(unitType) || UnitKinds.IsDrone(unitType) || isManualMove || isForcedMoving) return;
+        if (Time.time >= nextLook)
+        {
+            nextLook = Time.time + LOOK_EVERY;
+            splashNear = false;
+            bool foe = false;
+            Vector3 away = Vector3.zero;
+            foreach (var u in activeUnits)
+            {
+                if (u == null || u == this || u.isDead) continue;
+                Vector3 gap = transform.position - u.transform.position;
+                float d = gap.x * gap.x + gap.y * gap.y;
+                if (u.CompareTag(tag))
+                {
+                    if (d < ELBOW * ELBOW && u.isFlyingUnit == isFlyingUnit && !u.IsStaticUnit)
+                        away += d > 0.0001f ? new Vector3(gap.x, gap.y, 0f).normalized : new Vector3(Mathf.Cos(joinOrder * 2.4f), Mathf.Sin(joinOrder * 2.4f), 0f);
+                }
+                else if (d < SPLASH_SIGHT * SPLASH_SIGHT)
+                {
+                    foe = true;
+                    if (Splashes(u.unitType)) splashNear = true;
+                }
+            }
+            elbow = foe && Spreading && away.sqrMagnitude > 0.01f ? away.normalized : Vector3.zero;
+        }
+        if (elbow != Vector3.zero && !IsMarching) transform.position += elbow * SPREAD_SPEED * Time.deltaTime;
+    }
+}
