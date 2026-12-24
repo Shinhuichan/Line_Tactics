@@ -101,6 +101,7 @@ namespace LineTacticsArt
             // 날아가는 것: start 에서 end 까지 가고, 도착하면 조각이 튄다. 길쭉한 것은 wide x 배율을 준다.
             public Vector3 start, end; public bool travel; public float arc, angle, wide = 1f, fade = 1f;
             public bool soft; // 서서히 나타났다가 사라진다.
+            public float spin; // 초당 도는 각도. 휘두른 자국에 쓴다.
         }
 
         static LTMotion instance;
@@ -137,7 +138,7 @@ namespace LineTacticsArt
             }
             p.renderer.sprite = sprite != null ? sprite : Dot();
             p.renderer.sortingOrder = 1;
-            p.travel = false; p.arc = 0f; p.angle = 0f; p.wide = 1f; p.fade = 1f; p.soft = false;
+            p.travel = false; p.arc = 0f; p.angle = 0f; p.wide = 1f; p.fade = 1f; p.soft = false; p.spin = 0f;
             p.at = at; p.velocity = velocity; p.from = from; p.to = to; p.life = life; p.age = 0f; p.color = color; p.fall = fall;
             p.renderer.enabled = true;
             m.live.Add(p);
@@ -407,6 +408,7 @@ namespace LineTacticsArt
             if (!Enabled || unit == null || !FindTarget(unit, out Vector3 target)) return;
             Vector3 hit = target + View.Up * 0.35f;
             string type = unit.unitType.ToString();
+            if (!unit.isRangedUnit && !Busy && Melee(type, unit, muzzle, hit)) return;
             Color wood = new Color(0.45f, 0.3f, 0.16f), light = new Color(1f, 0.95f, 0.65f);
             switch (type)
             {
@@ -430,6 +432,76 @@ namespace LineTacticsArt
                     else Flash(hit, 0.6f, new Color(1f, 1f, 0.9f, 0.8f));
                     break;
             }
+        }
+
+        /// <summary>근접 공격은 무기마다 다른 자국을 남긴다. 따로 정한 것이 없으면 false.</summary>
+        static bool Melee(string type, UnitController unit, Vector3 muzzle, Vector3 hit)
+        {
+            Vector3 forward = unit.transform.up;
+            float angle = Mathf.Atan2(Vector3.Dot(forward, View.Up), Vector3.Dot(forward, View.Right)) * Mathf.Rad2Deg;
+            Color steel = new Color(1f, 1f, 1f, 0.95f);
+            Color blade = unit.unitRace == UnitRace.Angelic ? new Color(1f, 0.9f, 0.45f, 0.95f)
+                        : unit.unitRace == UnitRace.Demonic ? new Color(1f, 0.45f, 0.4f, 0.95f) : steel;
+            switch (type)
+            {
+                case "Swordsman": case "Skeleton": case "Warden": case "Guardian": case "SkyBlade":
+                    // 좌우로 번갈아 벤다.
+                    int side = (Time.frameCount & 1) == 0 ? 1 : -1;
+                    Slash(hit, angle + 40f * side, 1.3f, blade, -500f * side);
+                    Flash(hit, 0.45f, steel);
+                    return true;
+                case "Assassin": case "Phantom":
+                    Color shade = type == "Assassin" ? new Color(0.75f, 0.5f, 1f, 0.95f) : blade;
+                    Slash(hit, angle + 55f, 1.1f, shade, -350f);
+                    Slash(hit, angle - 55f, 1.1f, shade, 350f);
+                    return true;
+                case "Spearman":
+                    Beam(muzzle, hit + forward.normalized * 0.45f, 0.16f, steel, 0.14f);
+                    Flash(hit, 0.55f, steel);
+                    return true;
+                case "Shielder": case "Bulwark":
+                    Shockwave(hit, 0.3f, 1.6f, 0.2f, blade);
+                    Chips(hit, 0.22f, 3, new Color(1f, 0.85f, 0.45f));
+                    return true;
+                case "Corpse": case "BaseCorpse": case "Skirmisher":
+                    for (int i = -1; i <= 1; i++)
+                    {
+                        Vector3 at = hit + View.Right * (i * 0.26f) + View.Up * (i * 0.05f);
+                        Puff p = Emit(at + Vector3.back * 0.5f, View.Up * -1.2f, 0.12f, 0.06f, 0.2f, new Color(0.95f, 0.25f, 0.25f, 0.95f));
+                        if (p == null) continue;
+                        p.wide = 7f; p.angle = 62f;
+                        Apply(p);
+                    }
+                    return true;
+                default: return false;
+            }
+        }
+
+        static void Slash(Vector3 at, float angle, float size, Color color, float spin)
+        {
+            Puff p = Emit(at + Vector3.back * 0.5f, Vector3.zero, size * 0.85f, size * 1.15f, 0.17f, color, 0f, Crescent());
+            if (p == null) return;
+            p.angle = angle - spin * 0.085f; p.spin = spin; // 휘두르는 가운데에서 공격 방향을 본다.
+            Apply(p);
+        }
+
+        static Sprite crescent;
+
+        static Sprite Crescent()
+        {
+            if (crescent != null) return crescent;
+            const int size = 48;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = (x + 0.5f) / size * 2f - 1f, dy = (y + 0.5f) / size * 2f - 1f;
+                    bool inside = dx * dx + dy * dy <= 0.96f && (dx + 0.4f) * (dx + 0.4f) + dy * dy > 0.96f;
+                    tex.SetPixel(x, y, inside ? Color.white : Color.clear);
+                }
+            tex.Apply();
+            crescent = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size);
+            return crescent;
         }
 
         static int viewFrame = -1;
@@ -490,7 +562,7 @@ namespace LineTacticsArt
         {
             float k = p.age / p.life;
             float scale = Mathf.Lerp(p.from, p.to, k);
-            float angle = p.angle;
+            float angle = p.angle + p.spin * p.age;
             if (p.travel)
             {
                 p.at = Vector3.Lerp(p.start, p.end, k) + View.Up * (p.arc * 4f * k * (1f - k));
