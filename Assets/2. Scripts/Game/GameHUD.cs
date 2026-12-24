@@ -1044,7 +1044,9 @@ public class GameHUD : MonoBehaviour
         var fresh = Achievements.Fresh;
         // 새 업적이 있으면 그 줄에 업적을 보여 주고, 없을 때만 다음에 해 볼 것을 알려 준다.
         string note = !watched && fresh.Count > 0
-            ? "새 업적: " + string.Join(", ", fresh.GetRange(0, Mathf.Min(3, fresh.Count))) + (fresh.Count > 3 ? $" 외 {fresh.Count - 3}개" : "")
+            ? $"새 업적({Achievements.Count}/{Achievements.All.Length}): " + string.Join(", ", fresh.GetRange(0, Mathf.Min(3, fresh.Count))) + (fresh.Count > 3 ? $" 외 {fresh.Count - 3}개" : "")
+            : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 연습: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 연습 과정)"
+            : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
         if (graphOpen) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }

@@ -71,8 +71,8 @@ public static class FirstGuide
     public static float Draw(float width, float top)
     {
         var plain = new GUIStyle(GUI.skin.label) { wordWrap = true };
-        string course = Practice.Line;
-        if (course != null) // 연습 중에는 이 자리에 연습 과제를 보여 준다.
+        string course = Practice.Line ?? Challenge.Line;
+        if (course != null) // 연습과 도전 중에는 이 자리에 과제를 보여 준다.
         {
             float tall = Mathf.Max(40f, plain.CalcHeight(new GUIContent(course), 700f) + 10f);
             float from = (width - 720f) * 0.5f;

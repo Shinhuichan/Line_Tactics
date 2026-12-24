@@ -32,6 +32,10 @@ public class Challenge : MonoBehaviour
 
     // 이긴 난이도 중 가장 높은 것. 0 = 아직 못 깸, 1 쉬움, 2 보통, 3 어려움
     public static int Best(int index) => PlayerPrefs.GetInt("lt.challenge." + index, 0);
+    public static int Cleared
+    {
+        get { int n = 0; for (int i = 0; i < All.Length; i++) if (Best(i) > 0) n++; return n; }
+    }
     public static string BestLabel(int index) => Best(index) == 0 ? "미달성" : Difficulty.Name((Difficulty.Level)(Best(index) - 1)) + " 성공";
 
     public static void Finished(bool won)
@@ -51,8 +55,34 @@ public class Challenge : MonoBehaviour
 
     private static void OnLoaded(Scene scene, LoadSceneMode mode)
     {
+        shownPlayed = shownHeld = 0f;
+        shownHolder = 0;
         var go = new GameObject("[Challenge]", typeof(Challenge));
         SceneManager.MoveGameObjectToScene(go, scene);
+    }
+
+    private static float shownPlayed, shownHeld;
+    private static int shownHolder;
+
+    // 화면 위쪽에 늘 보이는 한 줄: 남은 시간이나 규칙
+    public static string Line
+    {
+        get
+        {
+            if (!Active) return null;
+            string head = "도전 · " + Name + "   ";
+            if (Current == SURVIVE) return head + "남은 시간 " + Clock(SURVIVE_SECONDS - shownPlayed);
+            if (Current == RUSH) return head + "남은 시간 " + Clock(RUSH_SECONDS - shownPlayed);
+            if (Current == CENTER && shownHolder != 0)
+                return head + (shownHolder > 0 ? "중앙 승리까지 " : "적의 중앙 승리까지 ") + Clock(CENTER_SECONDS - shownHeld);
+            return head + All[Current].rule;
+        }
+    }
+
+    private static string Clock(float seconds)
+    {
+        int left = Mathf.Max(0, Mathf.CeilToInt(seconds));
+        return $"{left / 60}:{left % 60:00}";
     }
 
     private bool begun;
@@ -68,6 +98,9 @@ public class Challenge : MonoBehaviour
         float passed = lastTime > 0f && now > lastTime ? now - lastTime : 0f;
         lastTime = now;
         played += passed;
+        shownPlayed = played;
+        shownHeld = held;
+        shownHolder = holder;
         if (!begun && played >= 1f) Begin();
         if (!begun) return;
 

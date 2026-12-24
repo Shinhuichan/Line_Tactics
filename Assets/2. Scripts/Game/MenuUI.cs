@@ -388,7 +388,8 @@ public class MenuUI : MonoBehaviour
             int index = i;
             Ltk.Button(right, 24f, 218f + i * 37f, 170f, 34f, waiting == i ? "키 입력..." : Hotkeys.Name((Hotkeys.Act)i),
                        waiting == i ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { waiting = index; keyNote = ""; Draw(); }, 19f);
-            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, Hotkeys.Names[i], 19f, Ltk.Ink);
+            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, Hotkeys.Names[i] + (Hotkeys.Changed((Hotkeys.Act)i) ? "  (바꿈)" : ""), 19f,
+                     Hotkeys.Changed((Hotkeys.Act)i) ? Ltk.Blue : Ltk.Ink);
         }
         string hint = keyNote.Length > 0 ? keyNote : waiting >= 0 ? "새 글자 키를 누르세요 (Esc 취소)" : "바꿀 키를 누르세요. 겹치면 서로 바뀝니다.";
         Ltk.Text(right, 24f, 556f, 630f, 30f, hint, 18f, Ltk.Purple);

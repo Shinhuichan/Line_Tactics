@@ -25,6 +25,7 @@ public static class Hotkeys
     }
 
     public static KeyCode Get(Act act) => Keys[(int)act];
+    public static bool Changed(Act act) => Get(act) != DEFAULTS[(int)act];
     public static string Name(Act act) => Get(act).ToString();
     public static bool Down(Act act) => Input.GetKeyDown(Get(act));
 

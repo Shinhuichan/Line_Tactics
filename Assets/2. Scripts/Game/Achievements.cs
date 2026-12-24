@@ -48,7 +48,6 @@ public static class Achievements
 
     public static void Evaluate(bool won, UnitRace race, int seconds)
     {
-        Fresh.Clear();
         var me = MatchStats.Sides[0];
         if (me.peakOutposts >= 4) Grant("outposts");
         if (me.peakPopulation >= GameRules.MAX_POPULATION) Grant("population");
@@ -69,6 +68,19 @@ public static class Achievements
             if (seconds >= 1200) Grant("long");
         }
         PlayerPrefs.Save();
+    }
+
+    // 경기 도중에 채운 업적은 바로 알려 준다.
+    public static void Progress()
+    {
+        if (Arena.Enabled || Challenge.Active || Practice.Active) return;
+        var me = MatchStats.Sides[0];
+        int before = Fresh.Count;
+        if (me.peakOutposts >= 4) Grant("outposts");
+        if (me.peakPopulation >= GameRules.MAX_POPULATION) Grant("population");
+        if (Fresh.Count == before) return;
+        PlayerPrefs.Save();
+        if (UIManager.I != null) UIManager.I.ShowToast("업적 달성: " + Fresh[Fresh.Count - 1]);
     }
 
     private static void Grant(string id)

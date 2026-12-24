@@ -31,6 +31,10 @@ public class Practice : MonoBehaviour
     public static string Name => Active ? All[Current].name : "";
 
     public static bool Completed => Active && Step >= All[Current].steps.Length;
+    public static int DoneCount
+    {
+        get { int n = 0; for (int i = 0; i < All.Length; i++) if (Done(i)) n++; return n; }
+    }
     public static bool Done(int index) => PlayerPrefs.GetInt("lt.practice." + index, 0) == 1;
 
     public static string Line => Active && Step < All[Current].steps.Length

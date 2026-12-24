@@ -77,7 +77,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
 
         // 공용 함수 호출
-        ShowGenericInfo(data.unitName, data.icon, sb.ToString(), costInfo);
+        int owned = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && !u.isDecoy && u.unitType == data.type && u.CompareTag("Player")) owned++;
+        ShowGenericInfo(owned > 0 ? $"{data.unitName} · 보유 {owned}" : data.unitName, data.icon, sb.ToString(), costInfo);
     }
 
     // ========================================================================

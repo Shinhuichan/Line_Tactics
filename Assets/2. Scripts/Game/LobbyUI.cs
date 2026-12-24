@@ -118,9 +118,9 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Home)
         {
             Ltk.Button(panel, 60f, 130f, 480f, 130f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f);
-            Ltk.Button(panel, 60f, 278f, 480f, 76f, "도전 과제", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
+            Ltk.Button(panel, 60f, 278f, 480f, 76f, $"도전 과제 ({Challenge.Cleared}/{Challenge.All.Length})", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
             Ltk.Button(panel, 60f, 364f, 480f, 76f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
-            Ltk.Button(panel, 60f, 450f, 480f, 76f, "기록실", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
+            Ltk.Button(panel, 60f, 450f, 480f, 76f, $"기록실 · 업적 {Achievements.Count}/{Achievements.All.Length}", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
             Ltk.Button(panel, 60f, 536f, 480f, 76f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
             Ltk.Button(panel, 60f, 622f, 480f, 76f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
             Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -128,7 +128,7 @@ public class LobbyUI : MonoBehaviour
         }
         Mode(panel, 110f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
-        Mode(panel, 330f, "연습 과정", "적이 공격하지 않는 짧은 연습 3개", Ltk.Card, () => Go(Screens.Courses));
+        Mode(panel, 330f, "연습 과정", $"적이 공격하지 않는 짧은 연습 ({Practice.DoneCount}/{Practice.All.Length} 완료)", Ltk.Card, () => Go(Screens.Courses));
         Mode(panel, 440f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
         Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
@@ -136,7 +136,7 @@ public class LobbyUI : MonoBehaviour
     private void DrawChallenges()
     {
         var panel = Column(460f, 150f, 1000f, 660f);
-        Ltk.Text(panel, 20f, 20f, 960f, 50f, "도전 과제", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 20f, 960f, 50f, $"도전 과제  {Challenge.Cleared}/{Challenge.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 76f, 960f, 30f, $"고른 뒤 종족 카드를 누르면 시작합니다. 난이도는 시작 화면 위쪽에서 고릅니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         for (int i = 0; i < Challenge.All.Length; i++)
         {
@@ -153,7 +153,7 @@ public class LobbyUI : MonoBehaviour
     private void DrawCourses()
     {
         var panel = Column(460f, 150f, 1000f, 480f);
-        Ltk.Text(panel, 20f, 20f, 960f, 50f, "연습 과정", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 20f, 960f, 50f, $"연습 과정  {Practice.DoneCount}/{Practice.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 76f, 960f, 30f, "고른 뒤 종족 카드를 누르면 시작합니다. 적은 공격하지 않습니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         for (int i = 0; i < Practice.All.Length; i++)
         {

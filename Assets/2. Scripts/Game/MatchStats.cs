@@ -82,6 +82,7 @@ public class MatchStats : MonoBehaviour
     {
         for (int i = 0; i < 2; i++) Sides[i] = new Side();
         built.Clear();
+        Achievements.Fresh.Clear();
     }
 
     private void OnEnable() { UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
@@ -140,6 +141,7 @@ public class MatchStats : MonoBehaviour
             if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType))
                 army[u.CompareTag("Enemy") ? 1 : 0]++;
         for (int i = 0; i < 2; i++) Sides[i].peakArmy = Mathf.Max(Sides[i].peakArmy, army[i]);
+        Achievements.Progress();
         elapsed += passed;
         if (elapsed >= Sides[0].history.Count * 10f)
             for (int i = 0; i < 2; i++) Sides[i].history.Add(army[i]);
