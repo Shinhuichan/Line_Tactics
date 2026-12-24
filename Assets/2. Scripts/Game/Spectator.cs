@@ -344,14 +344,22 @@ public class Spectator : MonoBehaviour
         if (canvas.enabled)
             for (int k = 0; k < techSlot.Length && over < 0; k++)
                 if (techShown[k] != null && RectTransformUtility.RectangleContainsScreenPoint(techSlot[k].rectTransform, Input.mousePosition, null)) over = k;
-        tip.SetActive(over >= 0);
-        if (over < 0) return;
-        var u = techShown[over];
-        tipText.text = $"<b>{u.upgradeName}</b>\n{(u.description ?? "").Replace("\\n", "\n")}";
+        string words = null;
+        int team = 0;
+        float top = TECH_TOP;
+        if (over >= 0)
+        {
+            var u = techShown[over];
+            words = $"<b>{u.upgradeName}</b>\n{(u.description ?? "").Replace("\\n", "\n")}";
+            team = over / TECH_MAX;
+        }
+        else if (canvas.enabled && PanelTip(out words, out team)) top = 130f;
+        tip.SetActive(words != null);
+        if (words == null) return;
+        tipText.text = words;
         var rect = (RectTransform)tip.transform;
-        int team = over / TECH_MAX;
         rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
-        rect.anchoredPosition = new Vector2(team == 0 ? 346f : -346f, -TECH_TOP);
+        rect.anchoredPosition = new Vector2(team == 0 ? 346f : -346f, -top);
     }
 
     private static Spectator instance;
@@ -690,10 +698,7 @@ public class Spectator : MonoBehaviour
             rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
             var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
             Ltk.Text(head.transform, 8f, 4f, 294f, 32f, team == 0 ? "내 편" : "적", 24f, Ltk.Cream, TextAlignmentOptions.Center);
-            body[team] = Ltk.Text(rect, 16f, 58f, 298f, 430f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
-            body[team].enableAutoSizing = true; // 글이 길면 줄여서 판 안에 담는다
-            body[team].fontSizeMin = 15f;
-            body[team].fontSizeMax = 20f;
+            BuildPanel(rect, team);
             BuildTech(team);
         }
         var auto = Ltk.Button(canvas.transform, 0f, 0f, 300f, 44f, "자동 카메라 켜기 (F3)", Ltk.Gold, Ltk.Ink, ToggleAuto, 20f);
@@ -738,7 +743,7 @@ public class Spectator : MonoBehaviour
     private void Draw()
     {
         if (canvas == null) Build();
-        for (int team = 0; team < 2; team++) { body[team].text = Describe(team); DrawTech(team); }
+        for (int team = 0; team < 2; team++) { Describe(team); DrawTech(team); }
         ShowAuto();
         ShowCaption();
         DrawGraph();
@@ -757,58 +762,193 @@ public class Spectator : MonoBehaviour
         return names.TryGetValue(type, out known) ? known : type.ToString();
     }
 
-    private string Describe(int team)
+    // 정보판: 자원·거점·일꾼·병력·분대는 그림 칸, 병력과 생산 대기열은 초상으로 보여 준다.
+    private const int STATS = 6, ROSTER = 12, ROSTER_ROW = 6, QUEUE = 6;
+    private static readonly string[] STAT_ICON = { "iron", "oil", "base", "worker", "army", "squad" };
+    private static readonly string[] STAT_NAME = { "철\n아래 작은 숫자는 초당 채굴량", "기름\n아래 작은 숫자는 초당 채굴량", "거점\n괄호는 그중 중앙 거점", "일꾼\n빗금 뒤는 권장 수", "병력\n괄호는 그중 대공", "움직이는 분대 수" };
+    private readonly TextMeshProUGUI[] stat = new TextMeshProUGUI[STATS * 2], raceLine = new TextMeshProUGUI[2], note = new TextMeshProUGUI[2];
+    private readonly Image[] statIcon = new Image[STATS * 2], roster = new Image[ROSTER * 2], queue = new Image[QUEUE * 2];
+    private readonly TextMeshProUGUI[] rosterCount = new TextMeshProUGUI[ROSTER * 2], queueTime = new TextMeshProUGUI[QUEUE * 2];
+    private readonly string[] rosterTip = new string[ROSTER * 2], queueTip = new string[QUEUE * 2];
+    private static readonly System.Collections.Generic.Dictionary<string, Sprite> symbols = new();
+
+    private static Sprite Symbol(string key)
+    {
+        if (symbols.TryGetValue(key, out var found) && found != null) return found;
+        var picture = Resources.Load<Texture2D>("LTArt/Symbols/" + key);
+        var made = picture == null ? Ltk.Flat : Sprite.Create(picture, new Rect(0f, 0f, picture.width, picture.height), new Vector2(0.5f, 0.5f), 100f);
+        symbols[key] = made;
+        return made;
+    }
+
+    private static Image Picture(Transform parent, float x, float y, float size)
+    {
+        var image = Ltk.Box(parent, x, y, size, size, Color.white, false);
+        image.preserveAspect = true;
+        image.raycastTarget = false;
+        return image;
+    }
+
+    private void BuildPanel(RectTransform rect, int team)
+    {
+        raceLine[team] = Line(rect, 14f, 54f, 302f, 28f, 20f);
+        for (int i = 0; i < STATS; i++)
+        {
+            int k = team * STATS + i;
+            float x = 10f + i % 3 * 104f, y = 86f + i / 3 * 52f;
+            var tile = Ltk.Box(rect, x, y, 100f, 48f, Ltk.Card);
+            tile.raycastTarget = false;
+            statIcon[k] = Picture(tile.transform, 3f, 8f, 32f);
+            statIcon[k].sprite = Symbol(STAT_ICON[i]);
+            stat[k] = Line(tile.transform, 37f, 2f, 61f, 44f, 20f);
+            stat[k].alignment = TextAlignmentOptions.Center;
+        }
+        note[team] = Line(rect, 14f, 192f, 302f, 46f, 18f);
+        body[team] = Line(rect, 14f, 240f, 302f, 98f, 18f); // 분대
+        for (int i = 0; i < ROSTER; i++)
+        {
+            int k = team * ROSTER + i;
+            roster[k] = Picture(rect, 11f + i % ROSTER_ROW * 52f, 340f + i / ROSTER_ROW * 54f, 48f);
+            rosterCount[k] = Ltk.Text(Badge(roster[k].transform, 16f, 29f, 32f, 21f), 0f, -1f, 32f, 23f, "", 19f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+        Ltk.Text(rect, 10f, 456f, 46f, 26f, "생산", 18f, Ltk.Ink);
+        for (int i = 0; i < QUEUE; i++)
+        {
+            int k = team * QUEUE + i;
+            queue[k] = Picture(rect, 60f + i * 43f, 450f, 40f);
+            queueTime[k] = Ltk.Text(Badge(queue[k].transform, 10f, 21f, 30f, 21f), 0f, -1f, 30f, 23f, "", 18f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+    }
+
+    // 정해진 칸을 넘지 않게, 길면 글자를 줄인다.
+    private static TextMeshProUGUI Line(Transform parent, float x, float y, float width, float height, float size)
+    {
+        var text = Ltk.Text(parent, x, y, width, height, "", size, Ltk.Ink, TextAlignmentOptions.TopLeft);
+        text.enableAutoSizing = true;
+        text.fontSizeMin = 15f;
+        text.fontSizeMax = size;
+        return text;
+    }
+
+    // 초상 위의 숫자는 바탕을 깔아야 읽힌다.
+    private static Transform Badge(Transform parent, float x, float y, float width, float height)
+    {
+        var box = Ltk.Box(parent, x, y, width, height, new Color(1f, 0.97f, 0.89f, 0.94f));
+        box.raycastTarget = false;
+        return box.transform;
+    }
+
+    private UnitData Data(UnitType type)
+    {
+        var spawn = SpawnManager.I;
+        foreach (var list in new[] { spawn.humanicUnits, spawn.demonicUnits, spawn.angelicUnits })
+            if (list != null)
+                foreach (var data in list)
+                    if (data != null && data.type == type) return data;
+        return null;
+    }
+
+    private void Describe(int team)
     {
         string tag = team == 0 ? "Player" : "Enemy";
-        var text = new StringBuilder();
         var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
-        text.AppendLine($"{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")} · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
+        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b> · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}";
         int iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
         int oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
 
         var units = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag(tag) && !u.IsStaticUnit).ToList();
-        var workers = units.Where(u => UnitKinds.IsWorker(u.unitType)).ToList();
+        var workers = units.Count(u => UnitKinds.IsWorker(u.unitType));
+        var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();
         int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
         int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count(u => u != null && !UnitKinds.IsWorker(u.unitType)));
         var total = MatchStats.Sides[team];
         var strategy = team == 0 ? FindFirstObjectByType<PlayerBot>()?.Strategy : FindFirstObjectByType<EnemyBot>()?.Strategy;
         int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;
-        text.AppendLine($"철 {iron}   기름 {oil}");
-        var rate = Income(team, total.iron, total.oil);
-        text.AppendLine($"<b>초당</b> 철 {rate.x:0.0}   기름 {rate.y:0.0}");
-        text.AppendLine($"누적 {total.iron} / {total.oil}");
         int rich = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position));
-        text.AppendLine($"거점 {bases}(중앙 {rich})   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
-        text.AppendLine($"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}");
-        if (hidden > 0) text.AppendLine($"숨은 병력 {hidden} (무적)");
-        if (Watchtower.Owner[0] == team) text.AppendLine("감시탑 보유");
-        text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
+        var rate = Income(team, total.iron, total.oil);
+        int moving = 0;
+        for (int i = 0; i < BotSquads.COUNT; i++) if (BotSquads.Get(team, i).size > 0) moving++;
 
-        text.AppendLine("\n<b>분대</b>");
+        int s = team * STATS;
+        stat[s].text = $"<b>{iron}</b>\n<size=80%>+{rate.x:0}/초</size>";
+        stat[s + 1].text = $"<b>{oil}</b>\n<size=80%>+{rate.y:0}/초</size>";
+        stat[s + 2].text = $"<b>{bases}</b>" + (rich > 0 ? $" ({rich})" : "");
+        stat[s + 3].text = $"<b>{workers}</b>" + (recommended > 0 ? $"/{recommended}" : "");
+        stat[s + 4].text = $"<b>{army.Count}</b> ({army.Count(u => u.HitsAir)})";
+        stat[s + 5].text = $"<b>{moving}</b>";
+
+        note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {lost[1 - team]}   손실 {lost[team]}\n" +
+                          $"누적 {total.iron}/{total.oil}" + (hidden > 0 ? $"   숨음 {hidden}" : "") + (Watchtower.Owner[0] == team ? "   감시탑 보유" : "");
+
+        var text = new StringBuilder();
         for (int i = 0; i < BotSquads.COUNT; i++)
         {
             var squad = BotSquads.Get(team, i);
+            if (squad.size <= 0) continue;
             string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
                           squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
             string where = squad.target != null ? BaseNames.Of(squad.target) : "";
             float strength = 0f;
             foreach (var u in units)
                 if (u.botSquad == i && !u.botTower && ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
-            text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}({strength:0}): {task} {where}" : $"{BotSquads.Names[i]}: 없음");
+            text.AppendLine($"<b>{BotSquads.Names[i]}</b> {squad.size}({strength:0}): {task} {where}");
+        }
+        if (BotSquads.Guards[team] > 0) text.AppendLine($"감시탑 분견대 {BotSquads.Guards[team]}");
+        body[team].text = text.ToString();
+
+        // 많은 종류부터. 칸이 모자라면 마지막 칸에 남은 수를 모은다.
+        var groups = army.GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).ToList();
+        for (int i = 0; i < ROSTER; i++)
+        {
+            int k = team * ROSTER + i;
+            bool rest = i == ROSTER - 1 && groups.Count > ROSTER;
+            bool show = i < groups.Count;
+            roster[k].gameObject.SetActive(show);
+            rosterTip[k] = null;
+            if (!show) continue;
+            var data = Data(groups[i].Key);
+            Sprite face = groups[i].First().LinkedData?.icon;
+            if (face == null) face = data != null ? data.icon : null;
+            roster[k].sprite = rest || face == null ? Ltk.Flat : face;
+            roster[k].color = rest || face == null ? (Color)Ltk.Shade : Color.white;
+            int count = rest ? groups.Skip(i).Sum(g => g.Count()) : groups[i].Count();
+            rosterCount[k].text = rest ? $"+{count}" : face == null ? $"<size=70%>{Name(groups[i].Key)}</size> {count}" : $"<b>{count}</b>";
+            rosterTip[k] = rest ? "<b>그 밖의 병력</b>\n" + string.Join(", ", groups.Skip(i).Select(g => $"{Name(g.Key)} {g.Count()}")) : $"<b>{Name(groups[i].Key)}</b>\n{count}기";
         }
 
-        if (BotSquads.Guards[team] > 0) text.AppendLine($"감시탑 분견대 {BotSquads.Guards[team]}");
-
-        var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();
-        text.AppendLine($"\n<b>병력 {army.Count}</b>   대공 {army.Count(u => u.HitsAir)}");
-        foreach (var g in units.Where(u => !UnitKinds.IsWorker(u.unitType)).GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).Take(7))
-            text.AppendLine($"{Name(g.Key)} {g.Count()}");
-
         var orders = SpawnManager.I.Orders(tag);
-        if (orders.Count > 0) text.AppendLine($"\n<b>생산</b>  {string.Join(", ", orders.Take(4).Select(o => Name(o.data.type)))} ({Mathf.CeilToInt(orders[0].remaining)}초)");
-
-        return text.ToString();
+        for (int i = 0; i < QUEUE; i++)
+        {
+            int k = team * QUEUE + i;
+            bool show = i < orders.Count;
+            queue[k].gameObject.SetActive(show);
+            queueTip[k] = null;
+            if (!show) continue;
+            var face = orders[i].data.icon;
+            queue[k].sprite = face != null ? face : Ltk.Flat;
+            queue[k].color = face == null ? (Color)Ltk.Shade : new Color(1f, 1f, 1f, i == 0 ? 1f : 0.55f);
+            queueTime[k].transform.parent.gameObject.SetActive(i == 0);
+            queueTime[k].text = i == 0 ? $"<b>{Mathf.CeilToInt(orders[i].remaining)}</b>" : "";
+            queueTip[k] = $"<b>{Name(orders[i].data.type)}</b>\n" + (i == 0 ? $"{Mathf.CeilToInt(orders[i].remaining)}초 뒤 나옵니다" : "대기 중");
+        }
     }
+
+    // 그림 칸에 마우스를 올리면 무엇인지 알려 준다.
+    private bool PanelTip(out string words, out int team)
+    {
+        words = null; team = 0;
+        if (!panels) return false;
+        for (int k = 0; k < STATS * 2; k++)
+            if (Over(statIcon[k]) || Over(stat[k])) { words = STAT_NAME[k % STATS]; team = k / STATS; return true; }
+        for (int k = 0; k < ROSTER * 2; k++)
+            if (rosterTip[k] != null && Over(roster[k])) { words = rosterTip[k]; team = k / ROSTER; return true; }
+        for (int k = 0; k < QUEUE * 2; k++)
+            if (queueTip[k] != null && Over(queue[k])) { words = queueTip[k]; team = k / QUEUE; return true; }
+        return false;
+    }
+
+    private static bool Over(Graphic shape) => shape != null && shape.gameObject.activeInHierarchy &&
+        RectTransformUtility.RectangleContainsScreenPoint(shape.rectTransform, Input.mousePosition, null);
 
     // 분대가 어디로 가는지 화살표(선)로 보여 준다.
     private void DrawArrows()
