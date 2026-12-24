@@ -413,6 +413,11 @@ public static partial class Versus
         TickRelay();
         KeepAwake(Room != null || Dialing);
         if (Room == null) return;
+        if (Room.Me == NetRoom.Role.Host)
+        {
+            NetBots.Load();
+            Room.BotRivalRace = NetBots.Race[1];
+        }
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.Tick();
         if (Hosting) TickHost(dt);

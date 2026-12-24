@@ -185,7 +185,8 @@ public class GameHUD : MonoBehaviour
             SpawnManager.I.CancelDefensePlacement();
         else if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (GameSettings.MenuOpen) MenuUI.CloseMenu();
+            if (ArenaUI.CloseNetSeat()) { }
+            else if (GameSettings.MenuOpen) MenuUI.CloseMenu();
             else if (!CloseWindows() && !(GameManager.I != null && !GameManager.I.isGameStarted && LobbyUI.Back())) MenuUI.ToggleSettings();
         }
         if (GameSettings.MenuOpen) return;

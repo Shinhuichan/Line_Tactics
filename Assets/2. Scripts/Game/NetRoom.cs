@@ -47,6 +47,7 @@ public sealed class NetRoom : IDisposable
     // 자리마다 한 글자: 0 BOT(닫힘), 1 비어 있음, 2 들어옴, 3 종족 고름, 4 준비
     public string Layout { get; private set; } = "0000";
     public bool Has(int seat) => Layout[seat] >= '2';
+    public int BotRivalRace = -1; // 방장: 상대 편 대표가 BOT일 때의 종족. -1 무작위
     // 2대2에서 편의 종족을 고르는 사람. 상대 편은 1번 자리, 그 자리가 BOT이면 3번
     public bool Captain(int seat) => seat == 0 || seat == 1 || seat == 3 && Layout[1] == '0';
     public bool HasGuest => Has(1);
@@ -241,7 +242,7 @@ public sealed class NetRoom : IDisposable
         var rival = At(1);
         if (rival != null && rival.race < 0) return;
         HostRace = MyRace;
-        GuestRace = rival != null ? rival.race : new Random().Next(3);
+        GuestRace = rival != null ? rival.race : BotRivalRace >= 0 ? BotRivalRace : new Random().Next(3);
         Refresh();
         Revealed = true;
         begun = false;
