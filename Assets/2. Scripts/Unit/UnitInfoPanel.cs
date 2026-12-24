@@ -195,6 +195,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
                     unit.maxShield > 0f ? FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}") : null,
                     unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange);
         if (!UnitKinds.CannotAttack(unit.unitType) && !UnitKinds.IsWorker(unit.unitType)) AppendAir(sb, staticData);
+        if (ArmyPower.Counts(unit)) sb.Append($"\n<color=#6b5d4f>전투력 {ArmyPower.Of(unit, 0f):0}</color>");
         // 생산하지 않고 소환되는 병사는 어디서 오는지 적는다.
         if (unit.unitType == UnitType.Skeleton)
         {
