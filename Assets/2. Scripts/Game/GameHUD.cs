@@ -175,17 +175,17 @@ public class GameHUD : MonoBehaviour
 
         if (!Spectator.Locked) // 관전 중에는 명령 단축키를 받지 않는다
         {
-            if (Input.GetKeyDown(KeyCode.F))
+            if (Hotkeys.Down(Hotkeys.Act.Hold))
             {
                 if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) HoldEverywhere();
                 else OrderHold();
             }
-            if (Input.GetKeyDown(KeyCode.C)) OrderAdvance();
-            if (Input.GetKeyDown(KeyCode.V)) OrderRetreat();
-            if (Input.GetKeyDown(KeyCode.G)) OrderLane();
+            if (Hotkeys.Down(Hotkeys.Act.Advance)) OrderAdvance();
+            if (Hotkeys.Down(Hotkeys.Act.Retreat)) OrderRetreat();
+            if (Hotkeys.Down(Hotkeys.Act.Lane)) OrderLane();
             if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
-            if (Input.GetKeyDown(KeyCode.T) && SpawnManager.I != null) { RoadWorks.CancelPlacing(); SpawnManager.I.BeginDefensePlacement(); }
-            if (Input.GetKeyDown(KeyCode.R)) RoadWorks.BeginPlacing();
+            if (Hotkeys.Down(Hotkeys.Act.Castle) && SpawnManager.I != null) { RoadWorks.CancelPlacing(); SpawnManager.I.BeginDefensePlacement(); }
+            if (Hotkeys.Down(Hotkeys.Act.Work)) RoadWorks.BeginPlacing();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
@@ -979,10 +979,10 @@ public class GameHUD : MonoBehaviour
     private void DrawHelp(float width)
     {
         string help =
-            "조작 방법\n\nF 버티기   C 전진   V 후퇴   G 갈래 바꾸기\n" +
+            $"조작 방법\n\n{Hotkeys.Name(Hotkeys.Act.Hold)} 버티기   {Hotkeys.Name(Hotkeys.Act.Advance)} 전진   {Hotkeys.Name(Hotkeys.Act.Retreat)} 후퇴   {Hotkeys.Name(Hotkeys.Act.Lane)} 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
-            "거점 위 버튼: 그 거점만 버티기   Q/E: 맨 앞   Shift+F: 모두\n" +
+            $"거점 위 버튼: 그 거점만 버티기   {Hotkeys.Name(Hotkeys.Act.HoldTop)}/{Hotkeys.Name(Hotkeys.Act.HoldBottom)}: 맨 앞   Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}: 모두\n" +
             "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +
             "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
             "Space 일시정지   Tab 배속 (Shift: 거꾸로)   1~4 배속(1, 2, 4, 8배)\n" +

@@ -323,10 +323,10 @@ public class UILayout : MonoBehaviour
             var group = row.GetComponent<HorizontalLayoutGroup>();
             if (group != null) group.padding = new RectOffset(0, 0, 0, 0);
 
-            Label("Btn_Retreat", "후퇴 (V)");
-            Label("Btn_Advance", "전진 (C)");
+            Label("Btn_Retreat", $"후퇴 ({Hotkeys.Name(Hotkeys.Act.Retreat)})");
+            Label("Btn_Advance", $"전진 ({Hotkeys.Name(Hotkeys.Act.Advance)})");
             // 전체 버티기 단추는 갈래 고르기로 쓴다. 버티기는 거점을 눌러서 한다.
-            Label("Btn_Siege", "갈래: 위쪽 (G)");
+            Label("Btn_Siege", $"갈래: 위쪽 ({Hotkeys.Name(Hotkeys.Act.Lane)})");
             var lane = ui.TryGetValue("Btn_Siege", out var siege) ? siege.GetComponent<Button>() : null;
             if (lane != null)
             {
@@ -356,7 +356,7 @@ public class UILayout : MonoBehaviour
                 area.anchorMax = Vector2.one;
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
-                label.text = "버티기 (F)";
+                label.text = $"버티기 ({Hotkeys.Name(Hotkeys.Act.Hold)})";
                 label.fontSize = 24f;
                 label.alignment = TextAlignmentOptions.Center;
                 label.color = new Color32(36, 34, 44, 255);
@@ -386,7 +386,7 @@ public class UILayout : MonoBehaviour
             var holder = new GameObject("LtkRoadWork", typeof(RectTransform)).GetComponent<RectTransform>();
             holder.SetParent(bar.parent, false);
             Place(holder, MARGIN, SIDE_Y + 152f, 180f, 70f);
-            Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)} (R)\n철 {RoadWorks.PRICE}", Ltk.Gold, Ltk.Ink,
+            Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)} ({Hotkeys.Name(Hotkeys.Act.Work)})\n철 {RoadWorks.PRICE}", Ltk.Gold, Ltk.Ink,
                        () => { if (!Spectator.Locked) RoadWorks.BeginPlacing(); }, 22f);
             Track(holder);
         }
@@ -699,8 +699,11 @@ public class UILayout : MonoBehaviour
     private void RefreshCommands()
     {
         if (TacticalCommandManager.I == null) return;
-        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), "버티기 (F)", "버티는 중 (F)");
-        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} (G)";
+        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"버티기 ({Hotkeys.Name(Hotkeys.Act.Hold)})", $"버티는 중 ({Hotkeys.Name(Hotkeys.Act.Hold)})");
+        // 설정에서 단축키를 바꾸면 단추의 글자도 바로 따라간다.
+        Label("Btn_Retreat", $"후퇴 ({Hotkeys.Name(Hotkeys.Act.Retreat)})");
+        Label("Btn_Advance", $"전진 ({Hotkeys.Name(Hotkeys.Act.Advance)})");
+        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} ({Hotkeys.Name(Hotkeys.Act.Lane)})";
         Command("Btn_Siege", false, lane, lane);
     }
 

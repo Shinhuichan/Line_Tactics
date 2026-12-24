@@ -14,10 +14,10 @@ public static class FirstGuide
         "대기 병력 아이콘을 분대 칸에 끌어 놓아 보세요",
         "거점을 하나 확장해 보세요",
         "자원이 두 배인 중앙 거점을 지어 보세요",
-        "Q 또는 E를 눌러 맨 앞 거점에서 버티기를 해 보세요",
-        "C를 눌러 분대를 전진시켜 보세요",
-        "R을 눌러 거점 옆 길목에 건물을 지어 보세요 (일꾼이 가서 짓습니다)",
-        "Y를 누른 채 숫자키로 생산해 보세요 (누르는 동안 카드에 번호가 보입니다)",
+        "{위} 또는 {아래} 키를 눌러 맨 앞 거점에서 버티기를 해 보세요",
+        "{전진} 키를 눌러 분대를 전진시켜 보세요",
+        "{길목} 키를 눌러 거점 옆 길목에 건물을 지어 보세요 (일꾼이 가서 짓습니다)",
+        "{생산} 키를 누른 채 숫자키로 생산해 보세요 (누르는 동안 카드에 번호가 보입니다)",
         "마우스 휠로 확대한 뒤, 왼쪽 위 작은 지도를 눌러 이동해 보세요",
     };
 
@@ -86,7 +86,7 @@ public static class FirstGuide
         float left = (width - 820f) * 0.5f;
         // 글꼴이나 화면에 따라 한 줄에 안 들어가면 줄을 바꿔 상자를 키운다. 글자는 자르지 않는다.
         var words = new GUIStyle(GUI.skin.label) { wordWrap = true };
-        string text = $"{step + 1}/{steps.Length}  {steps[step]}";
+        string text = $"{step + 1}/{steps.Length}  {Hotkeys.Fill(steps[step])}";
         float height = Mathf.Max(40f, words.CalcHeight(new GUIContent(text), 590f) + 10f);
         GUI.Box(new Rect(left, top, 610f, height), "");
         GUI.Label(new Rect(left + 12f, top + 5f, 590f, height - 8f), text, words);

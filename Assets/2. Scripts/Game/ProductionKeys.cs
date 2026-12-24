@@ -11,7 +11,7 @@ public static class ProductionKeys
     };
     private static readonly string[] names = { "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=" };
 
-    public static bool Held => Input.GetKey(KeyCode.Y);
+    public static bool Held => Input.GetKey(Hotkeys.Get(Hotkeys.Act.Produce));
 
     public static string Name(int unitIndex) => unitIndex >= 0 && unitIndex < names.Length ? names[unitIndex] : null;
 

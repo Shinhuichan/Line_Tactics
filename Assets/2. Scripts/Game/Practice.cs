@@ -18,9 +18,9 @@ public class Practice : MonoBehaviour
         new Course("살림", "일꾼, 병력 생산, 거점 확장",
             "일꾼을 2명 더 생산하세요", "병사를 10명 생산하세요", "거점을 하나 지으세요"),
         new Course("지휘", "분대 편성과 전진",
-            "병사를 6명 생산하세요", "대기 병력 아이콘을 분대 칸에 끌어 놓으세요", "C를 눌러 분대를 전진시키세요", "가운데에 나타난 적을 모두 쓰러뜨리세요"),
+            "병사를 6명 생산하세요", "대기 병력 아이콘을 분대 칸에 끌어 놓으세요", "{전진} 키를 눌러 분대를 전진시키세요", "가운데에 나타난 적을 모두 쓰러뜨리세요"),
         new Course("갈래와 시야", "길목 건물, 버티기, 두 갈래 막기",
-            "R을 눌러 거점 옆 길목에 건물을 지으세요", "Q 또는 E로 버티기를 해 보세요", "위쪽 갈래에 나타난 적을 쓰러뜨리세요", "아래쪽 갈래에 나타난 적을 쓰러뜨리세요"),
+            "{길목} 키를 눌러 거점 옆 길목에 건물을 지으세요", "{위} 또는 {아래} 키로 버티기를 해 보세요", "위쪽 갈래에 나타난 적을 쓰러뜨리세요", "아래쪽 갈래에 나타난 적을 쓰러뜨리세요"),
     };
 
     private const int BONUS_IRON = 1000, FOES = 6;
@@ -33,7 +33,7 @@ public class Practice : MonoBehaviour
     public static bool Done(int index) => PlayerPrefs.GetInt("lt.practice." + index, 0) == 1;
 
     public static string Line => Active && Step < All[Current].steps.Length
-        ? $"연습 {Step + 1}/{All[Current].steps.Length}  {All[Current].steps[Step]}" : null;
+        ? $"연습 {Step + 1}/{All[Current].steps.Length}  {Hotkeys.Fill(All[Current].steps[Step])}" : null;
 
     private readonly List<UnitController> foes = new List<UnitController>();
     private bool begun;

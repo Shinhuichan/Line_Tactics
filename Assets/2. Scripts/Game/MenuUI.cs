@@ -74,6 +74,7 @@ public class MenuUI : MonoBehaviour
 
     private void Update()
     {
+        CaptureKey();
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
@@ -98,6 +99,8 @@ public class MenuUI : MonoBehaviour
         if (page == Page.None) return;
         page = Page.None;
         armed = 0;
+        waiting = -1;
+        rebinding = false;
         Save();
         if (shade != null) Destroy(shade.gameObject);
         Time.timeScale = timeBefore;
@@ -348,18 +351,23 @@ public class MenuUI : MonoBehaviour
         Section(right, 160f, "단축키", Ltk.Purple);
         string[,] keys =
         {
-            { "F / Shift+F", "맨 앞 거점, 모든 거점 버티기" }, { "C / V", "전진, 후퇴" }, { "G", "갈래 바꾸기" },
-            { "Q / E", "위쪽, 아래쪽 버티기" }, { "R / T", "길목 건물, 성채 유닛" }, { "Space / Tab", "일시정지, 배속" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞 거점, 모든 거점 버티기" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Advance)} / {Hotkeys.Name(Hotkeys.Act.Retreat)}", "전진, 후퇴" }, { Hotkeys.Name(Hotkeys.Act.Lane), "갈래 바꾸기" },
+            { $"{Hotkeys.Name(Hotkeys.Act.HoldTop)} / {Hotkeys.Name(Hotkeys.Act.HoldBottom)}", "위쪽, 아래쪽 버티기" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { "Space / Tab", "일시정지, 배속" },
             { "WASD / 휠 / X", "이동, 확대·축소, 중앙" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
-            { "Y+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Produce)}+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };
-        for (int i = 0; i < keys.GetLength(0); i++)
+        Ltk.Button(right, 446f, 164f, 206f, 38f, rebinding ? "목록으로" : "단축키 바꾸기", Ltk.Paper, Ltk.Ink,
+                   () => { rebinding = !rebinding; waiting = -1; keyNote = ""; Draw(); }, 20f);
+        if (rebinding) DrawRebind(right);
+        else for (int i = 0; i < keys.GetLength(0); i++)
         {
             var cap = Ltk.Box(right, 24f, 218f + i * 37f, 170f, 34f, Ltk.Shade);
             Ltk.Text(cap.transform, 6f, 1f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
         }
-        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Apply(); Draw(); });
+        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Hotkeys.Defaults(); Apply(); Draw(); });
         Ltk.Button(right, 24f, 674f, 628f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,
                    () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
         if (GameManager.I != null && GameManager.I.isGameStarted)
@@ -367,6 +375,36 @@ public class MenuUI : MonoBehaviour
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });
         Ltk.Button(right, 448f, 600f, 204f, 58f, armed == 2 ? "한 번 더: 종료" : "게임 종료", Ltk.Red, Ltk.Cream,
                    () => { if (armed != 2) { armed = 2; Draw(); return; } Save(); Quit(); });
+    }
+
+    private bool rebinding;
+    private int waiting = -1; // 새 키를 기다리는 기능
+    private string keyNote = "";
+
+    private void DrawRebind(Transform right)
+    {
+        for (int i = 0; i < Hotkeys.Names.Length; i++)
+        {
+            int index = i;
+            Ltk.Button(right, 24f, 218f + i * 37f, 170f, 34f, waiting == i ? "키 입력..." : Hotkeys.Name((Hotkeys.Act)i),
+                       waiting == i ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { waiting = index; keyNote = ""; Draw(); }, 19f);
+            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, Hotkeys.Names[i], 19f, Ltk.Ink);
+        }
+        string hint = keyNote.Length > 0 ? keyNote : waiting >= 0 ? "새 글자 키를 누르세요 (Esc 취소)" : "바꿀 키를 누르세요. 겹치면 서로 바뀝니다.";
+        Ltk.Text(right, 24f, 556f, 630f, 30f, hint, 18f, Ltk.Purple);
+    }
+
+    private void CaptureKey()
+    {
+        if (waiting < 0 || page == Page.None || !Input.anyKeyDown) return;
+        for (var key = KeyCode.A; key <= KeyCode.Z; key++)
+        {
+            if (!Input.GetKeyDown(key)) continue;
+            if (Hotkeys.Set((Hotkeys.Act)waiting, key)) { waiting = -1; keyNote = ""; }
+            else keyNote = $"{key} 키는 다른 기능이 씁니다. 다른 키를 누르세요.";
+            Draw();
+            return;
+        }
     }
 
     private static void Section(Transform parent, float y, string title, Color color)
