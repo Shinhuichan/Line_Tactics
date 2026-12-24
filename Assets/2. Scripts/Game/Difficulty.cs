@@ -15,7 +15,7 @@ public static class Difficulty
     public static string Name(Level level) => level == Level.Easy ? "쉬움" : level == Level.Hard ? "어려움" : "보통";
     public static string Label => Arena.Enabled ? $"{Name(Of(0))} 대 {Name(Of(1))}" : Name(Current);
     public static float Interval(int team) => Of(team) == Level.Easy ? 2f : Of(team) == Level.Hard ? 0.5f : 1f;
-    public static float WaveTiming(int team) => Of(team) == Level.Easy ? 1.4f : Of(team) == Level.Hard ? 0.8f : 1f;
+    public static float WaveTiming(int team) => Of(team) == Level.Easy ? 1.4f : 1f;
     public static float ExpansionWeight(int team) => Of(team) == Level.Easy ? 0.5f : Of(team) == Level.Hard ? 1.5f : 1f;
     public static int MaxOutposts(int team) => Of(team) == Level.Easy ? 1 : 6;
     // 쉬움의 봇은 전투 병력이 차지하는 인구가 여기까지다. 일꾼은 세지 않고, 자원 수급도 그대로다.

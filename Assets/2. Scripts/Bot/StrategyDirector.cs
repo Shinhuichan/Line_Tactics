@@ -121,7 +121,6 @@ public class StrategyDirector : MonoBehaviour
             judgeTimer = 0f;
             JudgeBattle();
             if (Level != Difficulty.Level.Easy) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team], plan.finisher == "사냥");
-            if (Level == Difficulty.Level.Hard) PunishBoom();
         }
 
         played += Time.deltaTime;
@@ -130,28 +129,11 @@ public class StrategyDirector : MonoBehaviour
         attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
-        if (airTimer >= (Level == Difficulty.Level.Hard ? 10f : 20f) && Level != Difficulty.Level.Easy)
+        if (airTimer >= 20f && Level != Difficulty.Level.Easy)
         {
             airTimer = 0f;
             AnswerAir();
         }
-    }
-
-    private bool HomeInDanger()
-    {
-        BaseController home = null, foe = null;
-        foreach (var b in BaseController.activeBases)
-            if (b != null && !b.isOutpost) { if (b.CompareTag(MyTag)) home = b; else foe = b; }
-        if (home == null || (foe != null && foe.currentHP < foe.maxHP * 0.35f)) return false;
-        float enemy = 0f, own = 0f;
-        foreach (var u in UnitController.activeUnits)
-        {
-            float power = Power(u);
-            if (power <= 0f || Vector3.Distance(u.transform.position, home.transform.position) > 12f) continue;
-            if (u.CompareTag(MyTag)) own += power; else if (FogOfWar.Sees(team, u.transform.position)) enemy += power;
-        }
-        // 일꾼 몇 마리를 건드리는 정도로는 돌아오지 않는다.
-        return enemy > 60f && enemy > own * 1.3f;
     }
 
     private float played; // 판이 시작되고 지난 시간
@@ -160,7 +142,6 @@ public class StrategyDirector : MonoBehaviour
     private void JudgeBattle()
     {
         if (Level == Difficulty.Level.Easy) return;
-        bool hard = Level == Difficulty.Level.Hard;
 
         Vector3 front = Vector3.zero;
         int fighting = 0, army = 0;
@@ -173,15 +154,6 @@ public class StrategyDirector : MonoBehaviour
             mine += power;
             army++;
             if (brain.State == TacticalState.Attack && u.HasEnemyInDetectRange()) { front += u.transform.position; fighting++; }
-        }
-
-        // 어려움: 나가 있는 사이에 본진이 털리고 있으면 끝내기 직전이 아닌 한 돌아와 지킨다.
-        if (hard && brain.State == TacticalState.Attack && HomeInDanger())
-        {
-            losing = 0;
-            regroupUntil[team] = Time.time + 8f;
-            brain.Retreat();
-            return;
         }
 
         if (brain.State == TacticalState.Attack)
@@ -203,10 +175,10 @@ public class StrategyDirector : MonoBehaviour
                     Vector3.Distance(b.transform.position, front) < 16f) { losing = 0; return; }
             // 속결 전략은 밀어붙이는 것이 힘이라 물러나지 않는다.
             if (plan.finisher == "속결") return;
-            losing = there > here * (hard ? 1.6f : 1.9f) ? losing + 1 : 0;
+            losing = there > here * 1.9f ? losing + 1 : 0;
             if (losing < 2) return;
             losing = 0;
-            regroupUntil[team] = Time.time + (hard ? 15f : 20f);
+            regroupUntil[team] = Time.time + 20f;
             brain.Retreat();
             return;
         }
@@ -215,9 +187,9 @@ public class StrategyDirector : MonoBehaviour
         if (brain.State != TacticalState.Defend) return;
         // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
         if (Regrouping(team) && mine > theirs * 1.3f && army >= 6) regroupUntil[team] = 0f;
-        if (!Regrouping(team) && army >= 12 && mine > theirs * (hard ? 1.8f : 2.2f)) brain.Advance();
+        if (!Regrouping(team) && army >= 12 && mine > theirs * 2.2f) brain.Advance();
         // 상대 병력이 크게 비었으면 12명을 채우기 전에도 그 틈을 친다.
-        else if (played > 240f && !Regrouping(team) && army >= 8 && mine > theirs * (hard ? 2.5f : 3f)) brain.Advance();
+        else if (played > 240f && !Regrouping(team) && army >= 8 && mine > theirs * 3f) brain.Advance();
         // 길게 끌린 판: 아는 적 병력이 거의 없으면 수가 적어도 밀고 나가 끝낸다(양쪽 다 자원이 말라 멈추는 것을 막는다).
         else if (played > 900f && !Regrouping(team) && army >= 4 && mine > theirs * 3f) brain.Advance();
     }
@@ -278,14 +250,10 @@ public class StrategyDirector : MonoBehaviour
 
     private void ChooseLanes()
     {
-        // 병력이 적을 때 둘로 나누면 각개격파당하므로 넉넉할 때만 두 갈래로 간다.
-        int army = 0;
-        foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag(MyTag) && Power(u) > 0f) army++;
-        split[team] = Level == Difficulty.Level.Hard && army >= 20;
+        split[team] = false; // 두 갈래로 나누면 각개격파돼 모든 난이도가 한 갈래로 몬다.
         if (Level == Difficulty.Level.Normal) attackLane[team] = 1 - attackLane[team];
         // 말려 죽이기는 상대 병력이 적은 갈래로 돌아간다.
-        if (Level == Difficulty.Level.Hard || (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy))
+        if (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy)
         {
             int left = 0, right = 0;
             foreach (var u in UnitController.activeUnits)
@@ -338,24 +306,6 @@ public class StrategyDirector : MonoBehaviour
         return new Vector3(x, 0f, 0f);
     }
 
-    private bool punished;
-
-    private void PunishBoom()
-    {
-        float time = SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
-        if (punished || plan.finisher == "사냥" || plan.finisher == "성장" || time < 60f || time > 360f) return;
-        int theirs = 0, army = 0;
-        foreach (var u in UnitController.activeUnits)
-        {
-            if (u == null || u.isDead || u.CompareTag(MyTag) || !FogOfWar.Remembers(team, u)) continue;
-            if (UnitKinds.IsWorker(u.unitType)) theirs++; else if (!u.IsStaticUnit) army++;
-        }
-        if (theirs < 14 || army > theirs / 2) return;
-        punished = true;
-        Adopt(StrategyBook.Of(race)[8], time);
-        brain.SwitchStrategy(StrategyBook.Build(plan, phase, race, true), "일꾼 불리기 저격");
-    }
-
     private void CountOpponent(out int melee, out int ranged, out int flying)
     {
         melee = ranged = flying = 0;
@@ -400,7 +350,10 @@ public class StrategyDirector : MonoBehaviour
         if (plan.counter == want && (!air || AirCover(plan) >= 0.3f)) return plan;
 
         var fits = new List<StrategyBook.Plan>();
-        foreach (var candidate in StrategyBook.Of(race))
+        // 어려움은 강한 전략들 안에서만 갈아탄다.
+        var all = StrategyBook.Of(race);
+        var strong = System.Array.ConvertAll(StrategyBook.Pool(race, Difficulty.Level.Hard), i => all[i]);
+        foreach (var candidate in Level == Difficulty.Level.Hard ? strong : all)
             if (air ? AirCover(candidate) >= 0.3f && (candidate.counter == want || AirCover(candidate) >= 0.5f)
                     : candidate.counter == want)
                 fits.Add(candidate);
@@ -410,7 +363,7 @@ public class StrategyDirector : MonoBehaviour
     private void AnswerAir()
     {
         CountOpponent(out _, out _, out int flying);
-        if (flying < (Level == Difficulty.Level.Hard ? 1 : 2) || brain.Queued > 4) return;
+        if (flying < 2 || brain.Queued > 4) return;
         var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant
                  : flying >= 3 && Random.value < 0.35f ? UnitType.Ballista : UnitType.Archer; // 비행이 많으면 노포병도 섞는다
         brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
