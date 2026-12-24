@@ -1503,7 +1503,16 @@ public class GameHUD : MonoBehaviour
         Row("감시탑 보유(초)", $"{Mathf.RoundToInt(a.towerSeconds)}", $"{Mathf.RoundToInt(b.towerSeconds)}");
         Row("잃은 거점", $"{a.outpostsLost}", $"{b.outpostsLost}");
         Row("완료한 연구", $"{Research("Player")}", $"{Research("Enemy")}");
-        if (!Versus.Active) Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);
+        if (!Versus.Active)
+        {
+            string mine = watched ? StrategyDirector.PlayerPlanName : "직접 지휘", theirs = StrategyDirector.EnemyPlanName;
+            if (LaneMap.Team)
+            {
+                mine = $"{mine} · {TeamMate.PlanOf("Player", true, "")}";
+                theirs = $"{theirs} · {TeamMate.PlanOf("Enemy", true, "")}";
+            }
+            Row("전략", mine, theirs);
+        }
 
         DrawResultButtons(box);
     }

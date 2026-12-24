@@ -9,6 +9,8 @@ public class LobbyUI : MonoBehaviour
 {
     public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus }
     public static Screens Current = Screens.Home;
+    // 로비 그림은 로비(첫 화면, 방식 고르기)와 판 사이 로딩에서만 배경으로 깐다.
+    public static bool Backdrop => Current == Screens.Home || Current == Screens.Mode || Arena.HasNext && Arena.Played > 0;
 
     private Canvas canvas;
     private RectTransform root;

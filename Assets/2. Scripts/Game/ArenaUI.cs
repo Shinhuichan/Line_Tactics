@@ -292,25 +292,42 @@ public class ArenaUI : MonoBehaviour
     private void DrawScore()
     {
         int phase = StrategyBook.PhaseAt(SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f);
-        string key = $"{StrategyDirector.PlayerPlanName}|{StrategyDirector.EnemyPlanName}|{phase}|{Arena.MyWins}|{Arena.EnemyWins}|{Arena.Played}|{Arena.Games}";
+        bool team = LaneMap.Team && TeamMate.Of("Player") != null;
+        string mine = StrategyDirector.PlayerPlanName, theirs = StrategyDirector.EnemyPlanName, mineMate = "", theirsMate = "";
+        if (team)
+        {
+            mineMate = TeamMate.PlanOf("Player", true, "");
+            theirsMate = TeamMate.PlanOf("Enemy", true, "");
+            mine = TeamMate.PlanOf("Player", false, mine);
+            theirs = TeamMate.PlanOf("Enemy", false, theirs);
+        }
+        string key = $"{mine}|{theirs}|{mineMate}|{theirsMate}|{phase}|{Arena.MyWins}|{Arena.EnemyWins}|{Arena.Played}|{Arena.Games}";
         if (shown == key) return;
         shown = key;
         Ltk.Clear(score);
-        Side(0f, "내 편", StrategyDirector.PlayerPlanName, Ltk.Blue, phase);
-        Side(490f, "적", StrategyDirector.EnemyPlanName, Ltk.Red, phase);
-        var middle = Ltk.Box(score, 336f, 0f, 148f, 44f, Ltk.Paper).transform;
+        // 2대2는 편마다 두 자리의 전략을 한 줄에 나란히 적는다(양옆 정보판 사이에 들어가는 폭).
+        float card = team ? 528f : 330f, wide = card * 2f + 160f;
+        score.sizeDelta = new Vector2(wide, 44f);
+        Side(0f, card, "내 편", mine, mineMate, Ltk.Blue, phase);
+        Side(card + 160f, card, "적", theirs, theirsMate, Ltk.Red, phase);
+        var middle = Ltk.Box(score, card + 6f, 0f, 148f, 44f, Ltk.Paper).transform;
         Ltk.Text(middle, 4f, 6f, 70f, 32f, $"{Arena.MyWins} : {Arena.EnemyWins}", 26f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(middle, 76f, 8f, 68f, 28f, $"{Arena.Played}/{Arena.Games}판", 18f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
     // 전장을 가리지 않도록 한 줄로 보여준다.
-    private void Side(float x, string who, string plan, Color color, int phase)
+    private void Side(float x, float width, string who, string plan, string mate, Color color, int phase)
     {
         string[] names = { "초반", "중반", "후반" };
-        var card = Ltk.Box(score, x, 0f, 330f, 44f, color).transform;
+        var card = Ltk.Box(score, x, 0f, width, 44f, color).transform;
         Ltk.Text(card, 10f, 9f, 50f, 28f, who, 18f, Ltk.Cream);
-        Ltk.Text(card, 64f, 6f, 190f, 32f, plan, 24f, Ltk.Cream);
-        var step = Ltk.Box(card, 258f, 8f, 64f, 28f, Ltk.Gold);
+        if (mate.Length == 0) Ltk.Text(card, 64f, 6f, 190f, 32f, plan, 24f, Ltk.Cream);
+        else
+        {
+            Ltk.Text(card, 62f, 6f, 194f, 32f, "1 " + plan, 20f, Ltk.Cream);
+            Ltk.Text(card, 260f, 6f, 194f, 32f, "2 " + mate, 20f, Ltk.Cream);
+        }
+        var step = Ltk.Box(card, width - 72f, 8f, 64f, 28f, Ltk.Gold);
         Ltk.Text(step.transform, 2f, 2f, 60f, 24f, names[Mathf.Clamp(phase, 0, 2)], 16f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 }

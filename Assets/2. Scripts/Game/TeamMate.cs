@@ -43,6 +43,10 @@ public class TeamMate : MonoBehaviour
     public UnitData Making => making;
     public float Left => left;
 
+    // 2대2에서 그 편 두 자리의 전략 이름(1번은 본진, 2번은 팀원). 탈락한 자리는 '탈락'.
+    public static string PlanOf(string tag, bool mateSeat, string main) =>
+        (mateSeat ? TeamOut.Mate(tag) : TeamOut.Main(tag)) ? "탈락" : mateSeat ? Of(tag)?.PlanName ?? "" : main;
+
     private int Side => team == "Player" ? 0 : 1;
     private Difficulty.Level Level => Versus.Hosting ? Difficulty.Level.Normal : Arena.MateLevels[Side];
     private StrategyBook.Phase Phase => plan.phases[StrategyBook.PhaseAt(SpawnManager.I.MatchSeconds)];

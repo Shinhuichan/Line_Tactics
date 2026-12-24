@@ -54,7 +54,7 @@ namespace LineTacticsArt
         void Update()
         {
             if (lobby != null)
-                lobby.SetActive(race.panelRoot.activeInHierarchy && (GameManager.I == null || !GameManager.I.isGameStarted));
+                lobby.SetActive(LobbyUI.Backdrop && race.panelRoot.activeInHierarchy && (GameManager.I == null || !GameManager.I.isGameStarted));
 
             if (Time.unscaledTime < next) return;
             next = Time.unscaledTime + 0.5f;

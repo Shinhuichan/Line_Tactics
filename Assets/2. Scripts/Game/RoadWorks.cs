@@ -62,8 +62,9 @@ public static class RoadWorks
                     var seg = new Segment
                     {
                         lane = lane,
-                        a = new Vector3(i == 0 ? 0f : x, rows[i], 0f),
-                        b = new Vector3(i + 1 == rows.Length - 1 ? 0f : x, rows[i + 1], 0f),
+                        // 1대1은 두 갈래가 왕성 하나(x 0)로 모이고, 2대2는 갈래마다 왕성이 있어 끝까지 곧다.
+                        a = new Vector3(i == 0 && !LaneMap.Team ? 0f : x, rows[i], 0f),
+                        b = new Vector3(i + 1 == rows.Length - 1 && !LaneMap.Team ? 0f : x, rows[i + 1], 0f),
                     };
                     Vector3 d = seg.b - seg.a;
                     float length = d.magnitude;

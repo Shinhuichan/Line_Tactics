@@ -1333,7 +1333,8 @@ public class Spectator : MonoBehaviour
                 continue;
             }
             groupOf[head] = owner;
-            DrawGroup(team, i, army.Where(u => u.mate == (owner == 1)).ToList(), $"{owner + 1}번 병력",
+            DrawGroup(team, i, army.Where(u => u.mate == (owner == 1)).ToList(),
+                      $"{owner + 1}번 {TeamMate.PlanOf(tag, owner == 1, team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}",
                       owner == 1 ? (mate.Attacking ? "공격" : "집결") : "");
         }
         var guards = army.Where(u => u.botTower).ToList();
