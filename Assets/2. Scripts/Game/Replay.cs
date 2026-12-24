@@ -34,6 +34,7 @@ public static class Replay
     private static bool looked;                 // 파일을 한 번 읽어 보았는가
     private static bool pending;                // 장면을 새로 부른 뒤 틀기 시작한다
     private static float startAt;
+    private static int keepSpeed;
     private static float since, sinceStats, played;
     private static int index, statIndex;
 
@@ -75,6 +76,7 @@ public static class Replay
     public static void Play(float from = 0f)
     {
         if (!Available || GameManager.I == null) return;
+        keepSpeed = Playing ? Speed : 0;
         pending = true;
         startAt = Mathf.Clamp(from, 0f, Mathf.Max(0f, Length - 5f));
         LobbyUI.Go(LobbyUI.Screens.Home);
@@ -123,7 +125,7 @@ public static class Replay
         NetSnapshot.Reset();
         Playing = true;
         Paused = false;
-        Speed = 0;
+        Speed = keepSpeed; // 뒤로 감아 다시 시작해도 배속은 그대로
         At = startAt;
         index = statIndex = -1;
         Versus.AsViewer();
