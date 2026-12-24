@@ -37,6 +37,10 @@ namespace LineTacticsArt
         Canvas bars;
         float barHeight;
 
+        // 실행 중 동작: 등장, 피격, 돌진/반동, 걸음 먼지
+        float pace = 1f, rate = 1f, born, hurtAt, attackAt, fidgetAt, stepAt, lastHP;
+        bool swung = true;
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics()
         {
@@ -104,6 +108,13 @@ namespace LineTacticsArt
             lastPosition = transform.position;
             lastScale = transform.localScale.x;
             wasStealthed = wasFury = false;
+            born = Time.time;
+            hurtAt = attackAt = -10f;
+            pace = Random.Range(0.85f, 1.15f); // 무리가 똑같이 움직이지 않게
+            rate = 1f;
+            swung = true;
+            lastHP = unit != null ? unit.currentHP : 0f;
+            fidgetAt = Time.time + Random.Range(2f, 7f);
         }
 
         float ReadLastAttack() => lastAttackField != null && unit != null ? (float)lastAttackField.GetValue(unit) : 0f;
@@ -114,6 +125,7 @@ namespace LineTacticsArt
         {
             current = anim;
             started = Time.time;
+            rate = 1f;
             holdUntil = Time.time + seconds;
         }
 
@@ -147,7 +159,7 @@ namespace LineTacticsArt
             if (unit.isDead)
             {
                 Anim dying = unit.unitType == UnitType.Bomber ? AttackAnim()
-                           : unit.unitType == UnitType.Balloon ? Anim.Special : Anim.Death;
+                           : unit.unitType == UnitType.Balloon ? Anim.Special : DeathAnim();
                 if (current != dying) Play(dying, 99f);
                 return;
             }
@@ -157,7 +169,16 @@ namespace LineTacticsArt
             {
                 lastAttack = attackTime;
                 if (unit.unitType != UnitType.Bomber)
-                    Play(AttackAnim(), Mathf.Clamp(unit.attackCooldown, 0.25f, 0.9f));
+                {
+                    Anim swing = AttackAnim();
+                    if (swing == Anim.Attack && Random.value < 0.4f && Library.Has(sheet, Anim.Attack2)) swing = Anim.Attack2;
+                    float seconds = Mathf.Clamp(unit.attackCooldown, 0.25f, 0.9f);
+                    Play(swing, seconds);
+                    // 공격이 빠르면 동작도 빠르게 해서 끝까지 보이게 한다.
+                    rate = Mathf.Max(1f, Length(swing) / seconds);
+                    attackAt = now;
+                    swung = false;
+                }
             }
 
             // 한 번만 보여 주는 특수 동작
@@ -187,7 +208,39 @@ namespace LineTacticsArt
 
             Anim next = moving ? Anim.Walk : Anim.Idle;
             if (!moving && IsBusyWorking()) next = Anim.Attack;
-            if (next != current) { current = next; started = now; }
+
+            // 가만히 서 있으면 가끔 두리번거린다.
+            if (next == Anim.Idle)
+            {
+                if (current == Anim.Idle2 && now - started < Length(Anim.Idle2)) return;
+                if (now >= fidgetAt)
+                {
+                    fidgetAt = now + Random.Range(5f, 12f);
+                    if (!unit.isSleeping && Library.Has(sheet, Anim.Idle2)) { current = Anim.Idle2; started = now; rate = 1f; return; }
+                }
+            }
+            if (next != current)
+            {
+                current = next; started = now;
+                // 빠른 유닛은 발도 빠르게 움직여 미끄러져 보이지 않게 한다.
+                rate = next == Anim.Walk ? Mathf.Clamp(unit.moveSpeed / 2.5f, 0.75f, 1.6f) : 1f;
+                if (next == Anim.Idle) rate = pace;
+            }
+        }
+
+        Anim DeathAnim() => unit.GetInstanceID() % 2 == 0 && Library.Has(sheet, Anim.Death2) ? Anim.Death2 : Anim.Death;
+
+        /// <summary>체력이 눈에 띄게 줄면 움찔하고 조각이 튄다. 독처럼 조금씩 닳는 것은 넘긴다.</summary>
+        void Feel()
+        {
+            float hp = unit.currentHP;
+            if (lastHP - hp > unit.maxHP * 0.03f && Time.time - hurtAt > 0.3f && !unit.isDead)
+            {
+                hurtAt = Time.time;
+                if (body != null && body.enabled)
+                    LTMotion.Chips(body.transform.position + View.Up * 0.45f, 0.35f, 3, new Color(1f, 0.93f, 0.75f));
+            }
+            lastHP = hp;
         }
 
         bool IsBusyWorking()
@@ -221,11 +274,12 @@ namespace LineTacticsArt
                 // 화면에서 바라보는 방향: 0 = 아래(S), 반시계 방향으로 45도씩
                 Vector3 forward = transform.up;
                 float degrees = Mathf.Atan2(forward.y, forward.x) * Mathf.Rad2Deg;
+                Feel();
                 direction = Mathf.RoundToInt(Mathf.Repeat(degrees - View.Roll + 90f, 360f) / 45f) % Library.Directions;
             }
 
             int n = Library.Frames[(int)current];
-            int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current]);
+            int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current] * rate);
             if (current == Anim.Idle || current == Anim.Walk) frame %= n;
             else if (current == Anim.Attack && (worker != null || unit.unitType == UnitType.FlagBearer || unit.unitType == UnitType.Healer)) frame %= n;
             else if (shielder != null && current == Anim.Special) frame = Mathf.Min(frame, 7);
@@ -245,6 +299,7 @@ namespace LineTacticsArt
             else if (unit.isSleeping) tint = new Color(0.65f, 0.65f, 1f);
             else if (unit.isPoisoned) tint = new Color(0.75f, 1f, 0.7f);
             if (swordsman != null && swordsman.isFuryActive) tint = new Color(1f, 0.72f, 0.66f);
+            if (Time.time - hurtAt < 0.12f) tint *= new Color(1f, 0.55f, 0.5f);
             if (unit.isStealthed) tint.a = 0.4f;
             body.color = tint;
         }
@@ -275,9 +330,12 @@ namespace LineTacticsArt
                 local = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
             }
 
+            Vector3 ground = feet, stretch = local;
+            if (LTMotion.Enabled && !unit.isPetrified) Juice(world, onBuilding, ref ground, ref stretch);
+
             Transform b = body.transform;
-            b.SetPositionAndRotation(feet, View.Rotation);
-            b.localScale = local;
+            b.SetPositionAndRotation(ground, View.Rotation);
+            b.localScale = stretch;
             body.sortingOrder = 1;
 
             Transform r = ring.transform;
@@ -292,6 +350,56 @@ namespace LineTacticsArt
                 bar.z = bars.transform.position.z;
                 bars.transform.position = bar;
             }
+        }
+
+        /// <summary>그림만 살짝 움직이고 늘인다. 발밑 고리와 체력바, 실제 위치는 그대로다.</summary>
+        void Juice(float world, bool onBuilding, ref Vector3 at, ref Vector3 scale)
+        {
+            float now = Time.time, squashX = 1f, squashY = 1f;
+
+            // 등장: 작게 시작해 통 튀며 커진다.
+            float age = (now - born) / 0.28f;
+            if (age < 1f)
+            {
+                float k = 1f + 2.2f * Mathf.Pow(age - 1f, 3f) + 1.2f * Mathf.Pow(age - 1f, 2f);
+                squashX = squashY = Mathf.Max(0.2f, k);
+            }
+
+            // 공격: 근접은 앞으로 덤볐다가 돌아오고, 원거리는 뒤로 밀린다.
+            float swing = (now - attackAt) * rate / 0.55f;
+            if (swing >= 0f && swing < 1f && !onBuilding)
+            {
+                Vector3 forward = transform.up; forward.z = 0f;
+                float push = unit.isRangedUnit
+                    ? -0.13f * Mathf.Sin(Mathf.PI * Mathf.Clamp01((swing - 0.5f) / 0.4f))
+                    : swing < 0.4f ? -0.08f * Mathf.Sin(Mathf.PI * swing / 0.4f) : 0.24f * Mathf.Sin(Mathf.PI * (swing - 0.4f) / 0.6f);
+                at += forward.normalized * (push * world);
+                if (!swung && swing > 0.55f)
+                {
+                    swung = true;
+                    if (!unit.isRangedUnit && !unit.isFlyingUnit && unit.maxHP >= 300f) LTMotion.Dust(at, 0.45f * world, 3);
+                }
+            }
+
+            // 피격: 납작해지며 좌우로 떨린다.
+            float hurt = (now - hurtAt) / 0.18f;
+            if (hurt >= 0f && hurt < 1f)
+            {
+                squashX *= 1f + 0.12f * (1f - hurt);
+                squashY *= 1f - 0.12f * (1f - hurt);
+                at += View.Right * (Mathf.Sin(hurt * 25f) * 0.06f * world * (1f - hurt));
+            }
+
+            // 비행 유닛은 위아래로 떠다니고, 지상 유닛은 걸을 때 먼지를 낸다.
+            if (unit.isFlyingUnit) at += View.Up * (Mathf.Sin((now + pace * 20f) * 3f) * 0.07f * world);
+            else if (current == Anim.Walk && now >= stepAt)
+            {
+                stepAt = now + 0.34f / Mathf.Max(0.5f, rate);
+                LTMotion.Dust(at, 0.28f * world * (unit.maxHP >= 300f ? 1.5f : 1f), 1);
+            }
+
+            scale.x *= squashX;
+            scale.y *= squashY;
         }
 
         // ───────── 성채 유닛: 건물 위에 세우기 ─────────
@@ -380,7 +488,7 @@ namespace LineTacticsArt
             var renderer = corpse.AddComponent<SpriteRenderer>();
             renderer.sprite = body.sprite;
             renderer.sortingOrder = body.sortingOrder - 1;
-            corpse.AddComponent<Corpse>().Init(sheet, direction);
+            corpse.AddComponent<Corpse>().Init(sheet, direction, DeathAnim(), unit.isFlyingUnit);
         }
 
         internal static Sprite Ring()
@@ -410,18 +518,34 @@ namespace LineTacticsArt
         int direction;
         float born;
         SpriteRenderer body;
+        Anim anim;
+        Vector3 start, size;
+        bool landed, flying;
 
-        public void Init(UnitSheet s, int d)
+        public void Init(UnitSheet s, int d, Anim death, bool airborne)
         {
-            sheet = s; direction = d; born = Time.time;
+            sheet = s; direction = d; born = Time.time; anim = death; flying = airborne;
             body = GetComponent<SpriteRenderer>();
+            start = transform.position; size = transform.localScale;
         }
 
         void Update()
         {
             float age = Time.time - born;
-            Sprite sprite = Library.Unit(sheet, Anim.Death, direction, Mathf.FloorToInt(age * Library.Fps[(int)Anim.Death]));
+            Sprite sprite = Library.Unit(sheet, anim, direction, Mathf.FloorToInt(age * Library.Fps[(int)anim]));
             if (sprite != null) body.sprite = sprite;
+
+            // 비행 유닛은 떨어지고, 쓰러지는 순간 먼지가 일고, 마지막에는 땅으로 가라앉는다.
+            float scale = size.y;
+            Vector3 at = start;
+            if (flying) at -= View.Up * (scale * 0.9f * Mathf.Clamp01(age * age * 3f));
+            if (!landed && age > 0.55f)
+            {
+                landed = true;
+                LTMotion.Dust(at, 0.6f * scale, 6);
+            }
+            if (age > 2f) at -= View.Up * (scale * 0.25f * (age - 2f));
+            transform.position = at;
             if (age > 2f) body.color = new Color(1f, 1f, 1f, 1f - (age - 2f));
             if (age > 3f) Destroy(gameObject);
         }
