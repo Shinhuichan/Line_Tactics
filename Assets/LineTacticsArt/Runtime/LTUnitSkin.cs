@@ -88,6 +88,12 @@ namespace LineTacticsArt
             }
             ready = true;
             ResetState();
+            // 게임 중에 새로 나온 유닛은 발밑에 종족 빛이 퍼진다.
+            if (Time.timeSinceLevelLoad > 3f && !unit.IsStaticUnit)
+                LTMotion.Shockwave(transform.position - View.Up * 0.3f, 0.3f, 1.8f, 0.35f,
+                    unit.unitRace == UnitRace.Angelic ? new Color(1f, 0.9f, 0.45f, 0.9f)
+                    : unit.unitRace == UnitRace.Demonic ? new Color(0.7f, 0.35f, 0.95f, 0.9f)
+                    : new Color(0.85f, 0.95f, 1f, 0.9f));
         }
 
         /// <summary>머리 위 표시를 놓을 자리.</summary>
@@ -361,8 +367,12 @@ namespace LineTacticsArt
             Vector3 ground = feet, stretch = local;
             if (LTMotion.Enabled && !unit.isPetrified) Juice(world, onBuilding, ref ground, ref stretch);
 
+            // 걸을 때 몸이 좌우로 살짝 기운다. 무거운 유닛일수록 천천히.
+            float sway = LTMotion.Enabled && current == Anim.Walk && !unit.isFlyingUnit
+                ? Mathf.Sin((Time.time + pace * 10f) * (unit.maxHP >= 300f ? 7f : 11f)) * 2.5f : 0f;
+
             Transform b = body.transform;
-            b.SetPositionAndRotation(ground, View.Rotation);
+            b.SetPositionAndRotation(ground, View.Rotation * Quaternion.Euler(0f, 0f, sway));
             b.localScale = stretch;
             body.sortingOrder = 1;
 
@@ -370,7 +380,9 @@ namespace LineTacticsArt
             r.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.5f), View.Rotation);
             r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
             ring.sortingOrder = 1;
-            ring.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+            bool friend = CompareTag("Player");
+            ring.color = friend ? new Color(0.15f, 0.55f, 1f, 0.9f) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
+            ring.sprite = !friend && TeamColors.ColorBlind ? DashedRing() : Ring(); // 색약 표시: 적은 점선 고리
             if (onBuilding) ring.enabled = false; // 건물의 고리가 이미 팀을 알려 준다.
             if (onBuilding && bars != null)
                 {
@@ -518,7 +530,19 @@ namespace LineTacticsArt
             LeavePost();
             // 풀로 돌아가며 꺼질 때, 죽은 유닛이면 제자리에 사망 동작을 남긴다.
             if (!ready || quitting || unit == null || !unit.isDead || !gameObject.scene.isLoaded) return;
-            if (unit.unitType == UnitType.Bomber || body == null || View.Fogged(transform.position)) return;
+            if (body == null || View.Fogged(transform.position)) return;
+            if (unit.unitType == UnitType.Bomber || unit.unitType == UnitType.Balloon)
+            {
+                // 자폭병과 열기구는 크게 터진다.
+                Vector3 at = transform.position;
+                LTMotion.Flash(at, 3f, new Color(1f, 0.85f, 0.4f));
+                LTMotion.Shockwave(at, 0.8f, 5f, 0.45f, new Color(1f, 0.6f, 0.2f));
+                LTMotion.Chips(at, 0.6f, 14, new Color(1f, 0.55f, 0.15f));
+                LTMotion.Scorch(at, 2.6f);
+                for (int i = 0; i < 4; i++) LTMotion.Smoke(at + View.Right * ((i - 1.5f) * 0.5f), 0.9f, i % 2 == 0);
+            }
+            if (unit.unitType == UnitType.Bomber) return;
+            LTMotion.Soul(transform.position, unit.unitRace, 1f);
 
             var corpse = new GameObject("LTCorpse");
             corpse.transform.SetPositionAndRotation(body.transform.position, body.transform.rotation);
@@ -527,6 +551,26 @@ namespace LineTacticsArt
             renderer.sprite = body.sprite;
             renderer.sortingOrder = body.sortingOrder - 1;
             corpse.AddComponent<Corpse>().Init(sheet, direction, DeathAnim(), unit.isFlyingUnit);
+        }
+
+        private static Sprite dashed;
+
+        internal static Sprite DashedRing()
+        {
+            if (dashed != null) return dashed;
+            var full = Ring();
+            int w = (int)full.rect.width, h = (int)full.rect.height;
+            var texture = new Texture2D(w, h, TextureFormat.RGBA32, false);
+            for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    float turn = Mathf.Atan2(y - (h - 1) * 0.5f, x - (w - 1) * 0.5f) / (Mathf.PI * 2f) + 0.5f;
+                    Color c = full.texture.GetPixel(x, y);
+                    if ((int)(turn * 16f) % 2 == 1) c.a = 0f;
+                    texture.SetPixel(x, y, c);
+                }
+            texture.Apply();
+            return dashed = Sprite.Create(texture, new Rect(0f, 0f, w, h), new Vector2(0.5f, 0.5f), full.pixelsPerUnit);
         }
 
         internal static Sprite Ring()

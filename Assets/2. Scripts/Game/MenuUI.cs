@@ -148,7 +148,7 @@ public class MenuUI : MonoBehaviour
             var units = spawn.UnitsOf(race);
             if (units != null)
                 foreach (var u in units)
-                    if (u != null && list.Find(e => e.data == u) == null) list.Add(new Entry { data = u, kind = "유닛" });
+                    if (u != null && list.Find(e => e.data == u) == null) list.Add(new Entry { data = u, kind = u.type == UnitType.Skeleton ? "소환물" : "유닛" });
         }
         if (build != null)
         {
@@ -160,6 +160,8 @@ public class MenuUI : MonoBehaviour
                 if (u != null && u.race == race && list.Find(e => e.data == u) == null) Add(list, u, "거점 방어");
         RoadWorks.EnsureData();
         Add(list, RoadWorks.DataOf(race), "길목 건물");
+        if (race == UnitRace.Angelic) Add(list, Angelic.Wing, "소환물");
+        if (race == UnitRace.Demonic) Add(list, BoneArcher(spawn), "소환물");
         return list;
     }
 
@@ -196,6 +198,29 @@ public class MenuUI : MonoBehaviour
         Detail(current, entries);
     }
 
+    private static UnitData boneArcher;
+
+    // 해골 궁수는 해골병이 활을 든 것이라 따로 자료가 없다. 백과사전용으로 바뀌는 값만 덮어 만든다.
+    private static UnitData BoneArcher(SpawnManager spawn)
+    {
+        if (boneArcher != null) return boneArcher;
+        var skeleton = spawn != null ? spawn.GetUnitDataByType(UnitType.Skeleton) : null;
+        if (skeleton == null) return null;
+        boneArcher = Instantiate(skeleton);
+        boneArcher.unitName = "해골 궁수";
+        boneArcher.isRangedUnit = true;
+        boneArcher.attackDamage = 10f;
+        boneArcher.attackRange = 2.5f;
+        boneArcher.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_SkeletonArcher") ?? skeleton.icon;
+        boneArcher.description = "해골 궁수 연구를 마치면 해골병의 절반이 활을 들고 일어납니다. 공중 유닛도 쏩니다.";
+        return boneArcher;
+    }
+
+    // 소환물은 어디서 나오는지 적는다.
+    private static string Source(UnitType type) =>
+        type == UnitType.Skeleton ? "\n나오는 곳: 주술병, 뼈의 성벽, 교리: 불사. 해골 궁수 연구를 하면 절반이 활을 듭니다." :
+        type == UnitType.ArkWing ? "\n나오는 곳: 방주. 잃으면 8초마다 다시 만듭니다." : "";
+
     private static void Icon(Transform parent, float x, float y, float size, Sprite sprite)
     {
         var image = Ltk.Box(parent, x, y, size, size, sprite != null ? Color.white : (Color)Ltk.Shade, false);
@@ -227,7 +252,7 @@ public class MenuUI : MonoBehaviour
             tags.Add(("날개 공격", Ltk.Green));
             tags.Add(("대공 가능", Ltk.Green));
         }
-        else if (entry.kind == "유닛" || entry.kind == "거점 방어")
+        else if (entry.kind == "유닛" || entry.kind == "거점 방어" || entry.kind == "소환물")
         {
             tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
@@ -240,12 +265,12 @@ public class MenuUI : MonoBehaviour
         }
 
         bool building = entry.kind == "본진" || entry.kind == "확장 거점" || entry.kind == "길목 건물";
-        string cost = entry.kind == "본진" ? "처음부터 있음" : $"철 {d.ironCost}   기름 {d.oilCost}";
+        string cost = entry.kind == "본진" ? "처음부터 있음" : entry.kind == "소환물" ? "비용과 인구 없음" : $"철 {d.ironCost}   기름 {d.oilCost}";
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
 
         var about = Ltk.Text(card, 22f, 188f, 648f, 110f,
-                             string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+                             (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + Source(d.type), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         about.textWrappingMode = TextWrappingModes.Normal;
 
         // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
@@ -338,7 +363,13 @@ public class MenuUI : MonoBehaviour
         Toggle(left, 468f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
         Toggle(left, 534f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
         Section(left, 608f, "화면", Ltk.Green);
-        Toggle(left, 668f, "전체 화면", Screen.fullScreen, v => Screen.fullScreen = v);
+        Ltk.Text(left, 32f, 678f, 150f, 36f, "전체 화면", 22f, Ltk.Ink);
+        Ltk.Button(left, 184f, 668f, 110f, 56f, Screen.fullScreen ? "켬" : "끔", Screen.fullScreen ? Ltk.Green : Ltk.Shade, Screen.fullScreen ? Ltk.Cream : Ltk.Ink,
+                   () => { Screen.fullScreen = !Screen.fullScreen; Draw(); }, 22f);
+        Ltk.Text(left, 338f, 678f, 160f, 36f, "색약 표시", 22f, Ltk.Ink);
+        bool blind = TeamColors.ColorBlind;
+        Ltk.Button(left, 500f, 668f, 150f, 56f, blind ? "켬" : "끔", blind ? Ltk.Green : Ltk.Shade, blind ? Ltk.Cream : Ltk.Ink,
+                   () => { TeamColors.ColorBlind = !blind; Draw(); }, 22f);
 
         var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(right, 18f, "적 난이도", Ltk.Red);
@@ -368,9 +399,11 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(cap.transform, 6f, 0f, 158f, 31f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(right, 212f, 215f + i * 34f, 440f, 30f, keys[i, 1], 19f, Ltk.Ink);
         }
-        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Hotkeys.Defaults(); Apply(); Draw(); });
-        Ltk.Button(right, 24f, 674f, 628f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,
+        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Todo.Enabled = true; TeamColors.ColorBlind = false; Hotkeys.Defaults(); Apply(); Draw(); });
+        Ltk.Button(right, 24f, 674f, 306f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,
                    () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
+        Ltk.Button(right, 346f, 674f, 306f, 56f, $"할 일 표시: {(Todo.Enabled ? "켬" : "끔")}", Ltk.Paper, Ltk.Ink,
+                   () => { Todo.Enabled = !Todo.Enabled; Draw(); }, 22f);
         if (GameManager.I != null && GameManager.I.isGameStarted)
             Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });

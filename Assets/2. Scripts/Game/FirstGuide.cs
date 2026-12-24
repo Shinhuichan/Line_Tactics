@@ -78,6 +78,7 @@ public static class FirstGuide
         {
             float tall = Mathf.Max(40f, plain.CalcHeight(new GUIContent(course), 700f) + 10f);
             float from = (width - 720f) * 0.5f;
+            HudBlock.Add(new Rect(from, top, 720f, tall));
             GUI.Box(new Rect(from, top, 720f, tall), "");
             GUI.Label(new Rect(from + 12f, top + 5f, 700f, tall - 8f), course, plain);
             return tall + 6f;
@@ -90,10 +91,11 @@ public static class FirstGuide
         var words = new GUIStyle(GUI.skin.label) { wordWrap = true };
         string text = $"{step + 1}/{steps.Length}  {Hotkeys.Fill(steps[step])}";
         float height = Mathf.Max(40f, words.CalcHeight(new GUIContent(text), 590f) + 10f);
+        HudBlock.Add(new Rect(left, top, 610f, height));
         GUI.Box(new Rect(left, top, 610f, height), "");
         GUI.Label(new Rect(left + 12f, top + 5f, 590f, height - 8f), text, words);
-        if (GUI.Button(new Rect(left + 616f, top, 110f, 40f), "건너뛰기")) done[step] = true;
-        if (GUI.Button(new Rect(left + 732f, top, 88f, 40f), "끄기")) Off();
+        if (HudBlock.Button(new Rect(left + 616f, top, 110f, 40f), "건너뛰기")) done[step] = true;
+        if (HudBlock.Button(new Rect(left + 732f, top, 88f, 40f), "끄기")) Off();
         return height + 6f;
     }
 }

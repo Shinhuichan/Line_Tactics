@@ -18,6 +18,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     [System.NonSerialized] public bool retreating; // 마지막 명령이 후퇴면 도착할 때까지 싸움을 피한다
 
     [System.NonSerialized] public bool watching; // 분대에 없는 병력이 감시탑을 지키는 중
+    [System.NonSerialized] public float issuedAt = -100f; // 마지막 전체 명령 시각
 
     // 감시탑으로 보내거나, 다시 누르면 원래 집결지로 돌린다.
     public void ToggleTower()
@@ -31,6 +32,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             return;
         }
         watching = !watching;
+        issuedAt = Time.time;
         retreating = false;
         currentState = TacticalState.Defend;
         if (watching) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
@@ -77,6 +79,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             currentRallyIndex++;
             watching = false;
             retreating = false;
+            issuedAt = Time.time;
             currentState = TacticalState.Defend; // 이동 시 기본 상태는 Defend
             UpdateRallyPoint();
             Announce();
@@ -97,6 +100,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             currentRallyIndex--;
             watching = false;
             retreating = true;
+            issuedAt = Time.time;
             currentState = TacticalState.Defend;
             UpdateRallyPoint();
             Announce();
@@ -109,6 +113,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (ConstructionManager.I == null) return;
         currentLane = 1 - currentLane;
+        issuedAt = Time.time; // 갈래를 바꾸는 것도 명령이다
         ConstructionManager.I.SelectLane(currentLane);
         UpdateRallyPoint();
         ShowMessage($"{LaneMap.Name(currentLane)} 갈래");

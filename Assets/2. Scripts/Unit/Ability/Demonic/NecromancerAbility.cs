@@ -119,6 +119,7 @@ public class NecromancerAbility : UnitAbility
 
     void HandleNecromancerMovement(GameObject enemy)
     {
+        if (owner.Obeying) enemy = null; // 이동 명령이 거리 조절보다 먼저다
         if (enemy != null)
         {
             owner.isManualMove = true; 

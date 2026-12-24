@@ -26,7 +26,7 @@ public partial class UnitController
     private int marchedFrame = -10;
 
     // 진형을 지키며 걷는 중인가. 이때는 돌진 같은 개인 행동을 하지 않는다.
-    public bool IsMarching => Time.frameCount - marchedFrame <= 1;
+    public bool IsMarching => Time.frameCount - marchedFrame <= 1 || Obeying;
 
     // 플레이어 분대에서 본대에 아직 합류하지 못한 인원(걷는 중이 아니면 0)
     public static int Joining(int squad) => Time.frameCount - marches[squad].lastFrame <= 10 ? marches[squad].joining : 0;
@@ -76,7 +76,7 @@ public partial class UnitController
         if (key < 0) return false;
         var march = marches[key];
         if (march.frame != Time.frameCount) Plan(march, key, goal, order);
-        if (march.engaged || !march.offsets.TryGetValue(this, out var offset)) return false;
+        if (march.engaged && !Obeying || !march.offsets.TryGetValue(this, out var offset)) return false;
         if (Vector2.Distance(march.anchor, march.goal) <= ARRIVE_DISTANCE && Vector2.Distance(transform.position, march.anchor) <= STRAGGLER)
             return false;
         marchedFrame = Time.frameCount;

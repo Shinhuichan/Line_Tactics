@@ -41,6 +41,7 @@ public class CavalryAbility : UnitAbility
 
     public override void OnUpdate()
     {
+        if (owner.Obeying) isRetreating = false; // 치고 빠지기보다 명령이 먼저다
         if (isRetreating)
         {
             ProcessRetreat();

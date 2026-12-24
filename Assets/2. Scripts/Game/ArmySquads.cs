@@ -27,6 +27,7 @@ public static class ArmySquads
         public int lane, step;
         public int choice = -1;       // 이 분대만의 갈래(-1이면 G 키로 고른 갈래를 따른다)
         public bool viaHome;          // 갈래를 바꾸려고 본진 갈림목으로 돌아가는 중
+        public float issued = -100f;  // 명령을 내린 시각
     }
 
     private static Slot[] slots = NewSlots();
@@ -91,6 +92,7 @@ public static class ArmySquads
         var slot = Get(index);
         if (slot == null) return;
         slot.viaHome = false;
+        slot.issued = Time.time;
         if (slot.order == Order.Hold && order != Order.Hold) Release(index);
         if (order == Order.None) { slot.order = order; slot.target = null; return; }
         if (!Center(index, out var center)) return;

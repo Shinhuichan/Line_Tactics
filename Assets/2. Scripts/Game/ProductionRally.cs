@@ -7,12 +7,15 @@ public static class ProductionRally
 
     public static bool AtTower { get; private set; } // 감시탑을 집결지로 삼음(병력만)
 
-    public static void Reset() { target = null; AtTower = false; }
+    public static float IssuedAt { get; private set; } = -100f; // 집결지를 마지막으로 정한 시각
+
+    public static void Reset() { target = null; AtTower = false; IssuedAt = -100f; }
 
     public static bool ToggleTower()
     {
         AtTower = !AtTower && RoadPath.CrossOpen("Player");
         if (AtTower) target = null;
+        IssuedAt = UnityEngine.Time.time;
         return AtTower;
     }
 
@@ -22,6 +25,7 @@ public static class ProductionRally
         if (b == null || !b.isConstructed || !b.CompareTag("Player")) return false;
         target = target == b ? null : b;
         AtTower = false;
+        IssuedAt = UnityEngine.Time.time;
         return target != null;
     }
 }

@@ -67,7 +67,7 @@ public class MageAbility : UnitAbility
         }
 
         // 2. 쿨타임 및 발동 조건
-        if (lavaTimer <= 0)
+        if (lavaTimer <= 0 && !owner.Obeying)
         {
             // 여기까지 왔으면 업그레이드는 통과한 것임
             GameObject target = FindTargetForLava();

@@ -75,7 +75,7 @@ public partial class UnitController
         if (slot.order == ArmySquads.Order.Watch && !CrossOpen) { slot.order = ArmySquads.Order.None; return false; }
         if (MarchInFormation(slot.point, slot.order)) return true;
         if (slot.order == ArmySquads.Order.Watch) { MoveToTower(); return true; }
-        if (slot.order == ArmySquads.Order.Advance && EngageNearby()) return true;
+        if (slot.order == ArmySquads.Order.Advance && !Obeying && EngageNearby()) return true;
         MoveToPost(slot.point);
         return true;
     }
@@ -103,6 +103,6 @@ public partial class UnitController
     // 거점에서 대기하며 가까이 온 적만 상대한다.
     private void Guard(BaseController post)
     {
-        if (!EngageNearby()) MoveToRallyPoint(post.transform);
+        if (Obeying || !EngageNearby()) MoveToRallyPoint(post.transform);
     }
 }

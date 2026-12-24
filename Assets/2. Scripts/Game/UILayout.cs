@@ -396,6 +396,72 @@ public class UILayout : MonoBehaviour
         towerLabel.raycastTarget = false;
     }
 
+    private TextMeshProUGUI upgradeLabel;
+    private string upgradeText;
+
+    // 연구 중이면 업그레이드 단추에 가장 먼저 끝나는 연구의 남은 시간을 적는다.
+    private void RefreshResearch()
+    {
+        if (upgradeLabel == null)
+        {
+            if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null) return;
+            var button = bar.parent.Find("Btn_Upgrade");
+            upgradeLabel = button != null ? button.GetComponentInChildren<TextMeshProUGUI>(true) : null;
+            if (upgradeLabel == null) return;
+            upgradeText = upgradeLabel.text;
+        }
+        var upgrades = UpgradeManager.I;
+        float left = float.MaxValue;
+        if (upgrades != null)
+            foreach (var u in upgrades.allUpgrades)
+                if (u != null && upgrades.IsResearching(u, "Player")) left = Mathf.Min(left, upgrades.ResearchRemaining(u, "Player"));
+        upgradeLabel.text = left < float.MaxValue ? $"{upgradeText}\n<size=75%>연구 {Mathf.CeilToInt(left)}초</size>" : upgradeText;
+    }
+
+    private readonly Image[] dots = new Image[4];
+    private static Sprite dot;
+
+    // 할 일 표시 점: 생산 줄, 거점 단추, 업그레이드 단추, 분대 창의 대기 줄
+    private void RefreshTodo()
+    {
+        bool[] on = { Todo.Production, Todo.Population, Todo.Research, Todo.Squads };
+        for (int i = 0; i < dots.Length; i++)
+        {
+            if (dots[i] == null && !on[i]) continue;
+            if (dots[i] == null) dots[i] = MakeDot(i);
+            if (dots[i] != null) dots[i].enabled = on[i];
+        }
+    }
+
+    private Image MakeDot(int index)
+    {
+        if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null) return null;
+        var host = bar.parent.Find(index == 0 ? "QueueBar" : index == 1 ? "Btn_Outpost" : index == 2 ? "Btn_Upgrade" : "SquadPanel/Reserve");
+        if (host == null) return null;
+        if (dot == null)
+        {
+            var texture = new Texture2D(32, 32, TextureFormat.RGBA32, false);
+            for (int x = 0; x < 32; x++)
+                for (int y = 0; y < 32; y++)
+                {
+                    float d = Vector2.Distance(new Vector2(x, y), new Vector2(15.5f, 15.5f));
+                    texture.SetPixel(x, y, d <= 12f ? new Color(1f, 0.82f, 0.1f) : d <= 15.5f ? new Color(0.15f, 0.12f, 0.1f) : Color.clear);
+                }
+            texture.Apply();
+            dot = Sprite.Create(texture, new Rect(0f, 0f, 32f, 32f), new Vector2(0.5f, 0.5f));
+        }
+        var made = new GameObject("TodoDot", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
+        made.transform.SetParent(host, false);
+        var rect = (RectTransform)made.transform;
+        rect.anchorMin = rect.anchorMax = new Vector2(index == 0 ? 0f : 1f, 1f);
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.anchoredPosition = new Vector2(index == 0 ? 6f : -4f, -4f);
+        rect.sizeDelta = new Vector2(18f, 18f);
+        made.sprite = dot;
+        made.raycastTarget = false;
+        return made;
+    }
+
     private void RefreshTower()
     {
         if (towerButton == null) return;
@@ -534,9 +600,9 @@ public class UILayout : MonoBehaviour
 
         var box = new GameObject("PopulationBox", typeof(RectTransform), typeof(Image));
         box.transform.SetParent(root, false);
-        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 180f, 40f);
+        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 230f, 40f);
         population = ChildText(box.transform, "PopulationText");
-        Place((RectTransform)population.transform, 0f, 0f, 180f, 40f);
+        Place((RectTransform)population.transform, 0f, 0f, 230f, 40f);
         population.alignment = TextAlignmentOptions.Center;
         population.fontSize = FONT_NORMAL;
     }
@@ -601,7 +667,7 @@ public class UILayout : MonoBehaviour
             // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 관전할 때만 적는다.
             if (details)
                 tag.text += $"\n<size=75%>{Stock("철", b.GetSurroundingResourceAmount(ResourceType.Iron))} · {Stock("기름", b.GetSurroundingResourceAmount(ResourceType.Oil))} · 일꾼 {b.assignedWorkers.Count}{Building(b)}{(rich ? " · 자원 2배" : "")}</size>";
-            tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
+            tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : TeamColors.ColorBlind ? new Color32(255, 170, 50, 255) : new Color32(255, 130, 120, 255);
             // 맞고 있는 아군 건물은 이름이 노랗게 깜빡인다.
             seenHp.TryGetValue(b, out var last);
             if (b.currentHP < last.hp - 0.5f) last.until = Time.unscaledTime + 2f;
@@ -630,7 +696,14 @@ public class UILayout : MonoBehaviour
         if (population != null)
         {
             int used = SpawnManager.I.UsedPopulation("Player"), cap = SpawnManager.I.PopulationCap("Player");
-            population.text = $"인구 {used} / {cap}";
+            int workers = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag("Player") && UnitKinds.IsWorker(u.unitType)) workers++;
+            foreach (var b in BaseController.activeBases)
+                if (b != null && b.CompareTag("Player"))
+                    foreach (var u in b.garrisonedUnits)
+                        if (u != null && UnitKinds.IsWorker(u.unitType)) workers++;
+            population.text = $"인구 {used}/{cap} · 일꾼 {workers}";
             population.color = used >= cap ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
         }
     }
@@ -754,6 +827,8 @@ public class UILayout : MonoBehaviour
         string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} ({Hotkeys.Name(Hotkeys.Act.Lane)})";
         Command("Btn_Siege", false, lane, lane);
         RefreshTower();
+        RefreshTodo();
+        RefreshResearch();
         // 관전 중에는 왼쪽 정보판을 가리지 않게 유닛 정보창을 그 오른쪽에 둔다.
         if (ui.TryGetValue("UnitInfoPanel", out var info) && info != null)
             info.anchoredPosition = new Vector2(Spectator.Active ? 350f : 200f, info.anchoredPosition.y);

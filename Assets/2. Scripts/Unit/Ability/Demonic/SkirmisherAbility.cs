@@ -22,6 +22,8 @@ public class SkirmisherAbility : UnitAbility
     public override void OnUpdate()
     {
         // 1. 체력 상태 체크 및 모드 전환
+        // 이동 명령이 도망보다 먼저다.
+        if (owner.Obeying) { if (isFleeing) StopFleeing(); return; }
         CheckHealthState();
 
         // 2. 도망 로직 실행

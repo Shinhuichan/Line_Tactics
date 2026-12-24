@@ -26,6 +26,8 @@ namespace LineTacticsArt
 
             void LateUpdate()
             {
+                if (LTMotion.Enabled) LTMotion.Ambient();
+
                 var units = UnitController.activeUnits;
                 for (int i = 0; i < units.Count; i++)
                 {

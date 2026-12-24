@@ -11,6 +11,8 @@ namespace LineTacticsArt
         float worldPerModel, offset, startScale;
         ResourceNode node;
         Wear wear;
+        int lastAmount = -1;
+        float dugAt = -10f;
         float dustAt, finishedAt = -10f;
         bool wasUnfinished, quitting;
 
@@ -87,6 +89,7 @@ namespace LineTacticsArt
             bool unfinished = building != null && !building.isConstructed;
             if (building != null && LTMotion.Enabled)
                 drawn += View.Right * wear.Update(ground, world, building.currentHP, building.maxHP, !unfinished);
+            if (node != null && LTMotion.Enabled) drawn += View.Right * Dig(ground, world);
             t.SetPositionAndRotation(drawn, View.Rotation);
             Ground = ground;
             ModelScale = world;
@@ -101,11 +104,27 @@ namespace LineTacticsArt
                 r.SetPositionAndRotation(ground + Vector3.forward * 0.5f, View.Rotation);
                 r.localScale = new Vector3(ringScale / Mathf.Max(0.001f, parent.x), ringScale * 0.6f / Mathf.Max(0.001f, parent.y), 1f);
                 team.sortingOrder = 1;
-                team.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
+                team.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
             }
 
             body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
                        : wear.Hurting ? new Color(1f, 0.78f, 0.74f) : Color.white;
+        }
+
+        /// <summary>캘 때마다 자원 더미가 살짝 흔들리고 조각이 튄다. 흔들릴 폭을 돌려준다.</summary>
+        float Dig(Vector3 ground, float world)
+        {
+            int amount = node.currentAmount;
+            float now = Time.time;
+            if (lastAmount >= 0 && amount < lastAmount && now - dugAt > 0.3f)
+            {
+                dugAt = now;
+                Color color = node.resourceType == ResourceType.Iron ? new Color(0.7f, 0.82f, 0.95f) : new Color(0.16f, 0.13f, 0.2f);
+                LTMotion.Chips(ground + View.Up * world, 0.35f, 4, color);
+            }
+            lastAmount = amount;
+            float shake = (now - dugAt) / 0.18f;
+            return shake >= 0f && shake < 1f ? Mathf.Sin(shake * 18f) * 0.04f * world * (1f - shake) : 0f;
         }
 
         /// <summary>짓는 동안 땅에서 올라오며 먼지가 일고, 다 지으면 통 튄다.</summary>
