@@ -15,8 +15,11 @@ namespace LineTacticsArt
 
         static readonly Dictionary<string, Sprite[]> cache = new Dictionary<string, Sprite[]>();
 
+        // 유닛마다 매 프레임 찾으므로 글자를 이어 붙이지 않는 키를 따로 둔다.
+        static readonly Dictionary<(string, Anim), Sprite[]> units = new Dictionary<(string, Anim), Sprite[]>();
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() { cache.Clear(); }
+        static void Reset() { cache.Clear(); units.Clear(); }
 
         /// <summary>rows x columns 시트를 잘라 [row * columns + column] 배열로 돌려준다. 없으면 null.</summary>
         internal static Sprite[] Sheet(string path, int rows, int columns, float ortho, float centerZ)
@@ -44,7 +47,8 @@ namespace LineTacticsArt
         public static Sprite Unit(UnitSheet sheet, Anim anim, int direction, int frame)
         {
             int n = Frames[(int)anim];
-            Sprite[] s = Sheet($"LTArt/Units/{sheet.name}_{anim.ToString().ToLowerInvariant()}", Directions, n, sheet.ortho, sheet.centerZ);
+            if (!units.TryGetValue((sheet.name, anim), out Sprite[] s))
+                units[(sheet.name, anim)] = s = Sheet($"LTArt/Units/{sheet.name}_{anim.ToString().ToLowerInvariant()}", Directions, n, sheet.ortho, sheet.centerZ);
             return s == null ? null : s[direction * n + Mathf.Clamp(frame, 0, n - 1)];
         }
 
