@@ -47,6 +47,17 @@ public static class MiniMap
         Area.x + 4f + Mathf.InverseLerp(-HALF_Y, HALF_Y, worldY) * (Area.width - 8f),
         Area.y + 4f + Mathf.InverseLerp(-HALF_X, HALF_X, worldX) * (Area.height - 8f));
 
+    // 지금 화면에 보이는 범위를 흰 테두리로 그린다.
+    private static void DrawViewFrame()
+    {
+        var view = Camera.main;
+        if (view == null || !view.orthographic) return;
+        Vector3 a = view.ViewportToWorldPoint(new Vector3(0f, 0f, 0f)), b = view.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
+        Vector2 p = Place(a.x, a.y), q = Place(b.x, b.y);
+        var rect = Rect.MinMaxRect(Mathf.Min(p.x, q.x), Mathf.Min(p.y, q.y), Mathf.Max(p.x, q.x), Mathf.Max(p.y, q.y));
+        Frame(rect, 1.5f, new Color(1f, 1f, 1f, 0.65f));
+    }
+
     private static void Box(Rect rect, Color color)
     {
         GUI.color = color;
@@ -145,10 +156,11 @@ public static class MiniMap
             if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
             float size = b.isOutpost ? 10f : 14f;
             Color color = mine ? blue : red;
-            if (!b.isConstructed) color.a = 0.5f;
             var p = Place(b.transform.position.x, b.transform.position.y);
             var rect = new Rect(p.x - size * 0.5f, p.y - size * 0.5f, size, size);
-            Box(rect, color);
+            // 짓는 중인 건물은 속이 빈 네모
+            if (b.isConstructed) Box(rect, color);
+            else Frame(rect, 2f, color);
             if (LaneHold.IsHeld(b) && mine) Frame(new Rect(rect.x - 3f, rect.y - 3f, size + 6f, size + 6f), 2f, Color.white);
             if (ProductionRally.Target == b) Box(new Rect(p.x - 2f, p.y - 2f, 4f, 4f), Color.white);
             if (threatened == b && blink) Frame(new Rect(rect.x - 3f, rect.y - 3f, size + 6f, size + 6f), 3f, Color.yellow);
@@ -168,6 +180,8 @@ public static class MiniMap
             }
             else Mark(unit.transform.position, UnitKinds.IsWorker(unit.unitType) ? 3f : 4.5f, color);
         }
+
+        DrawViewFrame();
 
         // 분대 번호: 분대가 모여 있는 가운데에 적는다.
         var number = new GUIStyle(GUI.skin.label) { fontSize = 20, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };

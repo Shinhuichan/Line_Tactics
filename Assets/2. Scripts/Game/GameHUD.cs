@@ -702,9 +702,11 @@ public class GameHUD : MonoBehaviour
         y += 34f;
         if (rows == 0) { GUI.Label(new Rect(left + 16f, y, 500f, 30f), "아직 본 적 병력이 없습니다"); y += ROW; }
         var line = new GUIStyle(GUI.skin.button) { alignment = TextAnchor.MiddleLeft };
+        var seen = new List<Scouting.Entry>(Scouting.Seen);
+        seen.Sort((p, q) => q.last.CompareTo(p.last)); // 방금 본 것부터
         for (int i = 0; i < rows; i++, y += ROW)
         {
-            var e = Scouting.Seen[i];
+            var e = seen[i];
             if (HudBlock.Button(new Rect(left + 12f, y, W - 24f, ROW - 3f), "", line)) LookAt(e.at.y, e.at.x);
             GUI.Label(new Rect(left + 22f, y + 2f, 220f, 30f), e.flying ? $"{e.name} (비행)" : e.name);
             GUI.Label(new Rect(left + 260f, y + 2f, 200f, 30f), $"{e.most}");
@@ -1192,6 +1194,7 @@ public class GameHUD : MonoBehaviour
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   Backspace 취소   Shift+Backspace 모두 취소\n" +
             "I 백과사전   F1 봇 상태   F2 이 도움말   M 소리 끄기   F9 봇 대 봇\n" +
+            "관전: F3 자동 카메라   F5·Home 전체   F6 싸움   F7 정보창   F8 시야\n" +
             "아군 거점 오른쪽 클릭: 병력과 일꾼의 집결지 정하기/해제\n\n" +
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "길목 건물은 일꾼이 가서 짓고, 적은 건물보다 유닛을 먼저 칩니다.\n" +

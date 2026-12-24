@@ -37,7 +37,7 @@ public class Spectator : MonoBehaviour
     private readonly TextMeshProUGUI[] body = new TextMeshProUGUI[2];
     private TextMeshProUGUI hint;
     private readonly LineRenderer[] arrows = new LineRenderer[2 * BotSquads.COUNT];
-    private bool panels = true;
+    private bool panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1; // F7로 숨긴 것은 다음 판에도
 
     // 최근 10초(게임 시간) 동안 번 양으로 초당 채굴량을 낸다.
     private const float WINDOW = 10f;
@@ -140,7 +140,8 @@ public class Spectator : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F3)) ToggleAuto();
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
-        if (Input.GetKeyDown(KeyCode.F7)) panels = !panels;
+        if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
+        if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 
         // Z, X: 내 본진, 적 본진으로 바로 가기
         for (int team = 0; team < 2; team++)
@@ -343,7 +344,8 @@ public class Spectator : MonoBehaviour
             text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}: {task} {where}" : $"{BotSquads.Names[i]}: 없음");
         }
 
-        text.AppendLine("\n<b>병력</b>");
+        var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();
+        text.AppendLine($"\n<b>병력 {army.Count}</b>   대공 {army.Count(u => u.HitsAir)}");
         foreach (var g in units.Where(u => !UnitKinds.IsWorker(u.unitType)).GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).Take(7))
             text.AppendLine($"{Name(g.Key)} {g.Count()}");
 
