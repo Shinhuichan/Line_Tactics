@@ -612,6 +612,7 @@ public partial class UnitController : MonoBehaviour
             StopMoving();
             return;
         }
+        KeepApart();
 
         if (roadWork != null) { TickWork(); return; }
 
@@ -704,6 +705,7 @@ public partial class UnitController : MonoBehaviour
         {
             // 적이 있으면 공격 (Attack Move 중이라도 멈춰서 공격함)
             RotateTowards(validTarget.transform.position);
+            Aim(validTarget);
             AttemptAttack(validTarget);
             StopMoving(); 
         }
@@ -837,7 +839,8 @@ public partial class UnitController : MonoBehaviour
     {
         if (target.isPetrified) return 100000f + distSqr;
         float reach = attackRange + 0.6f;
-        if (distSqr > reach * reach) return distSqr;
+        if (distSqr > reach * reach || MyStance == Stance.Spread) return distSqr; // 분산: 가까운 적을 나눠 친다
+        if (IsFocus(target)) return -1f;
         float left = (target.currentHP + target.currentShield) / Mathf.Max(1f, target.maxHP + target.maxShield);
         return left * reach * reach * 0.999f;
     }
@@ -2278,6 +2281,7 @@ public partial class UnitController : MonoBehaviour
         if (Time.time - lastAttackTime >= DoctrineCooldown())
         {
             lastAttackTime = Time.time;
+            if (isRangedUnit) Signals.Raise(Signals.Kind.Shot, transform.position);
             bool abilityHandled = false;
             if (myAbility != null) abilityHandled = myAbility.OnAttack(target);
 

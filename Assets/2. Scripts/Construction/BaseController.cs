@@ -433,6 +433,7 @@ public class BaseController : MonoBehaviour
 
     void OnConstructionComplete()
     {
+        if (CompareTag("Player")) Signals.Raise(Signals.Kind.Build, transform.position);
         if (constructionSlider != null) constructionSlider.gameObject.SetActive(false);
         if (currentTask == BaseTask.Idle) currentTask = BaseTask.Iron;
 

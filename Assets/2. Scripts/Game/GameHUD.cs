@@ -188,6 +188,11 @@ public class GameHUD : MonoBehaviour
             if (Hotkeys.Down(Hotkeys.Act.Work)) RoadWorks.BeginPlacing();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Hotkeys.Down(Hotkeys.Act.Tower)) OrderTower(shift);
+            if (Hotkeys.Down(Hotkeys.Act.Stance))
+            {
+                SquadPanel.NextStance();
+                AddAlert($"교전 방식: {UnitController.StanceName(UnitController.PlayerStance)}");
+            }
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
@@ -1050,7 +1055,8 @@ public class GameHUD : MonoBehaviour
             "길목 건물은 일꾼이 가서 짓고, 적은 건물보다 유닛을 먼저 칩니다.\n" +
             "N 알림 자리(거듭: 이전)   , 길목 건물   . 쉬는 일꾼   Ctrl+9 분대 갈래 모두\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.\n" +
-            $"감시탑: Shift+{Hotkeys.Name(Hotkeys.Act.Tower)} 모든 분대, Alt+{Hotkeys.Name(Hotkeys.Act.Tower)} 보기, 탑 누르기로도 보냄";
+            $"감시탑: Shift+{Hotkeys.Name(Hotkeys.Act.Tower)} 모든 분대, Alt+{Hotkeys.Name(Hotkeys.Act.Tower)} 보기, 탑 누르기로도 보냄\n" +
+            $"교전 방식 {Hotkeys.Name(Hotkeys.Act.Stance)}: 자동, 집중, 분산   병력이 가 있는 빈 자리에는 거점 짓기 단추가 뜸";
         var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
         float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
         float top = Mathf.Max(8f, (Screen.height / scale - tall - 60f) * 0.5f);
