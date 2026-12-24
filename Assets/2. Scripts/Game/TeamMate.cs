@@ -30,7 +30,7 @@ public class TeamMate : MonoBehaviour
     public string PlanName => plan != null ? plan.name : "";
 
     private int Side => team == "Player" ? 0 : 1;
-    private Difficulty.Level Level => Arena.MateLevels[Side];
+    private Difficulty.Level Level => Versus.Hosting ? Difficulty.Level.Normal : Arena.MateLevels[Side];
     private StrategyBook.Phase Phase => plan.phases[StrategyBook.PhaseAt(SpawnManager.I.MatchSeconds)];
 
     public static void Create()
@@ -50,10 +50,12 @@ public class TeamMate : MonoBehaviour
     private void Setup()
     {
         ready = true;
-        race = Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
+        // 온라인에서는 팀원도 편의 종족을 쓴다(사람이 맡거나 이어받고, 상대 화면에도 그 종족으로 보인다).
+        race = Versus.Hosting ? team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace
+             : Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
         var plans = StrategyBook.Of(race);
         var pool = StrategyBook.Pool(race, Level);
-        plan = plans[Arena.MatePlan[Side] >= 0 ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
+        plan = plans[Arena.MatePlan[Side] >= 0 && !Versus.Hosting ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
         // 팀원의 왕성은 팀원 종족의 것이다.
         if (Castle != null && ConstructionManager.I != null) ConstructionManager.I.ApplyBaseData(Castle.GetComponent<BaseController>(), race, team);
         var mine = ResourceManager.I;

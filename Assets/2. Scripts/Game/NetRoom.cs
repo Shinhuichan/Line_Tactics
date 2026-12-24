@@ -74,7 +74,7 @@ public sealed class NetRoom : IDisposable
 
     // 둘 다 준비한 뒤 시작까지 남은 초. 세는 중이 아니면 0
     public double CountLeft => Revealed && !Playing ? Math.Max(0, revealedAt + COUNTDOWN - Now()) : 0;
-    public bool CountedDown => Me == Role.Host && Revealed && !Playing && !begun && HasGuest && Now() >= revealedAt + COUNTDOWN;
+    public bool CountedDown => Me == Role.Host && Revealed && !Playing && !begun && (HasGuest || TeamGame) && Now() >= revealedAt + COUNTDOWN;
 
     // 호스트가 받은 상대의 명령, 상대와 관전자가 받은 경기 줄
     public readonly Queue<(int seat, string line)> Commands = new Queue<(int, string)>();
