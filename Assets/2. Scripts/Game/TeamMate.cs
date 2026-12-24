@@ -1,11 +1,11 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
-// 2대2의 팀원 BOT. 편마다 아래쪽 왕성을 맡아 자원, 생산 대기열, 인구를 따로 쓴다.
-// 위쪽 왕성은 내 편은 플레이어, 적은 기존 BOT이 맡는다. 업그레이드는 편이 함께 쓴다.
+// 2대2의 팀원 BOT. 편마다 본진이 아닌 갈래의 왕성을 맡아 자원, 생산 대기열, 인구를 따로 쓴다.
+// 본진 갈래의 왕성은 내 편은 플레이어, 적은 기존 BOT이 맡는다. 위·아래는 판마다 무작위다. 업그레이드는 편이 함께 쓴다.
 public class TeamMate : MonoBehaviour
 {
-    public const int LANE = LaneMap.RIGHT;
+    private int Lane => LaneMap.MateLane(team);
     private const int WORKERS = 14, WORKERS_PER_OUTPOST = 6, FIRST_WAVE = 8, WAVE_STEP = 3;
 
     private static readonly Dictionary<string, TeamMate> mates = new Dictionary<string, TeamMate>();
@@ -19,7 +19,9 @@ public class TeamMate : MonoBehaviour
     private Vector3 goal;
 
     public static TeamMate Of(string tag) => LaneMap.Team && mates.TryGetValue(tag, out var mate) && mate != null ? mate : null;
-    public static bool Owns(Component b) => LaneMap.Team && b != null && LaneMap.LaneOf(b.transform.position.x) == LANE;
+    // 팀원의 갈래에 있는가. 편을 주지 않으면 태그로 본다(태그 없는 거점 자리는 내 편 기준).
+    public static bool Owns(Component b, string side = null) => LaneMap.Team && b != null &&
+        LaneMap.LaneOf(b.transform.position.x) == LaneMap.MateLane(side ?? (b.CompareTag("Enemy") ? "Enemy" : "Player"));
     public Vector3 Goal => goal;
     public bool Attacking => attacking;
 
@@ -35,7 +37,7 @@ public class TeamMate : MonoBehaviour
     }
 
     private float Forward => team == "Player" ? 1f : -1f;
-    private Transform Castle => LaneMap.CastleOf(team, LANE);
+    private Transform Castle => LaneMap.CastleOf(team, Lane);
     private UnitRace Race => team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
 
     private void Setup()
@@ -51,9 +53,9 @@ public class TeamMate : MonoBehaviour
         regen = player ? mine.ironRegenAmount : foe.ironRegenAmount;
         regenEvery = player ? mine.ironRegenInterval : foe.regenInterval;
         goal = Castle != null ? Castle.position : Vector3.zero;
-        // 시작할 때 이미 아래쪽 왕성 곁에 있는 유닛은 팀원의 것이다.
+        // 시작할 때 이미 팀원 왕성 곁에 있는 유닛은 팀원의 것이다.
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag(team) && LaneMap.LaneOf(u.transform.position.x) == LANE) { u.mate = true; u.botLane = LANE; }
+            if (u != null && u.CompareTag(team) && LaneMap.LaneOf(u.transform.position.x) == Lane) { u.mate = true; u.botLane = Lane; }
     }
 
     public void Deposit(int gainedIron, int gainedOil)
@@ -85,9 +87,9 @@ public class TeamMate : MonoBehaviour
         if (build == null) return;
         if (team == "Enemy") build.RebuildEnemyCastle();
         else build.UpdateBuildButtonUI();
-        if (Castle != null || build.CastleSite(team, LANE) != null) return;
+        if (Castle != null || build.CastleSite(team, Lane) != null) return;
         var cost = build.GetOutpostData(Race);
-        if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, LANE)) return;
+        if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, Lane)) return;
         iron -= cost.ironCost;
         oil -= cost.oilCost;
     }
@@ -106,7 +108,7 @@ public class TeamMate : MonoBehaviour
         if (unit == null) return;
         unit.Initialize(data, team);
         unit.mate = true;
-        unit.botLane = LANE;
+        unit.botLane = Lane;
     }
 
     private void Economy()
@@ -172,14 +174,14 @@ public class TeamMate : MonoBehaviour
     private void Expand()
     {
         var data = ConstructionManager.I.GetOutpostData(Race);
-        var home = LaneMap.HomeOf(team, LANE);
+        var home = LaneMap.HomeOf(team, Lane);
         if (data == null || Castle == null || iron < data.ironCost + 150 || oil < data.oilCost) return;
         ConstructionSpot best = null;
         foreach (var spot in ConstructionManager.I.constructionSpots)
         {
             if (spot == null || spot.isOccupied) continue;
             Vector3 p = spot.transform.position;
-            if (LaneMap.LaneOf(p.x) != LANE || p.y * Forward > 1f || Threat(p, 12f)) continue;
+            if (LaneMap.LaneOf(p.x) != Lane || p.y * Forward > 1f || Threat(p, 12f)) continue;
             if (best == null || Vector3.Distance(p, home) < Vector3.Distance(best.transform.position, home)) best = spot;
         }
         if (best == null || !ConstructionManager.I.BuildFor(best, team, data)) return;

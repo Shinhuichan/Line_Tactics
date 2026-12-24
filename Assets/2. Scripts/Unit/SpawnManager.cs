@@ -419,11 +419,11 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         GameObject eBase = GameObject.FindGameObjectWithTag("Enemy");
         if (eBase != null) enemySpawnPoint = eBase.transform;
-        // 팀전에서 플레이어와 기존 BOT은 위쪽 왕성에서 생산한다.
+        // 팀전에서 플레이어와 기존 BOT은 본진 갈래의 왕성에서 생산한다.
         if (LaneMap.Team)
         {
-            playerSpawnPoint = LaneMap.CastleOf("Player", LaneMap.LEFT);
-            enemySpawnPoint = LaneMap.CastleOf("Enemy", LaneMap.LEFT);
+            playerSpawnPoint = LaneMap.CastleOf("Player", LaneMap.PlayerMain);
+            enemySpawnPoint = LaneMap.CastleOf("Enemy", LaneMap.EnemyMain);
         }
     }
 

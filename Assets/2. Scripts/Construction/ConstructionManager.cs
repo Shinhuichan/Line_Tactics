@@ -84,7 +84,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
                 if (LaneMap.LaneOf(spot.transform.position.x) != 1 - lane) lanes[lane].Add(spot.transform);
             if (theirs != null) lanes[lane].Add(theirs);
         }
-        SelectLane(LaneMap.LEFT);
+        SelectLane(LaneMap.PlayerMain); // 1대1은 위쪽, 팀전은 내 본진이 있는 갈래
     }
 
     // 그 편의 그 갈래 왕성. 1대1은 왕성이 하나뿐이다.
@@ -116,7 +116,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         UnitRace race = GameManager.I.playerRace;
         UnitData data = GetOutpostData(race);
 
-        if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.LEFT) == null)
+        if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.PlayerMain) == null)
             buildButtonInfoText.text = $"본진 재건\n<size=70%>철 {data.ironCost}</size>";
         else if (data != null)
         {
@@ -170,7 +170,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     {
         if (TryResumeAbandonedConstruction(teamTag)) return true;
         // 팀전에서 본진이 무너졌으면 본진부터 다시 짓는다.
-        if (LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.LEFT) == null) return RebuildCastle(teamTag);
+        if (LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.MainLane(teamTag)) == null) return RebuildCastle(teamTag);
         return TryBuildOutpost(teamTag, Vector3.zero, false);
     }
 
@@ -187,20 +187,20 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         if (teamTag == "Player")
         {
             if (!ResourceManager.I.CheckCost(cost.ironCost, cost.oilCost)) return false;
-            if (!BuildCastle(teamTag, LaneMap.LEFT)) return false;
+            if (!BuildCastle(teamTag, LaneMap.MainLane(teamTag))) return false;
             ResourceManager.I.SpendResource(cost.ironCost, cost.oilCost);
         }
         else
         {
             if (!EnemyResourceManager.I.CheckCost(cost.ironCost, cost.oilCost)) return false;
-            if (!BuildCastle(teamTag, LaneMap.LEFT)) return false;
+            if (!BuildCastle(teamTag, LaneMap.MainLane(teamTag))) return false;
             EnemyResourceManager.I.SpendResource(cost.ironCost, cost.oilCost);
         }
         return true;
     }
 
     public bool RebuildEnemyCastle() =>
-        LaneMap.MainCastleDown("Enemy") && CastleSite("Enemy", LaneMap.LEFT) == null && RebuildCastle("Enemy");
+        LaneMap.MainCastleDown("Enemy") && CastleSite("Enemy", LaneMap.EnemyMain) == null && RebuildCastle("Enemy");
 
     // 값은 부른 쪽이 치른다.
     public bool BuildCastle(string teamTag, int lane)
@@ -226,7 +226,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
         if (GameManager.I == null || spot == null || spot.isOccupied) return false;
-        if (TeamMate.Owns(spot)) return false; // 아래쪽 갈래는 팀원이 짓는다.
+        if (TeamMate.Owns(spot, teamTag)) return false; // 팀원의 갈래는 팀원이 짓는다.
         if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Outpost, NetPlace.Of(spot.transform.position))) return true;
         bool mine = teamTag == "Player";
         UnitData data = GetOutpostData(mine ? GameManager.I.playerRace : GameManager.I.enemyRace);
@@ -368,9 +368,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 봇은 완전히 안전하다고 판단한 자리에만 짓는다. 고른 자리가 위험하면 안전한 자리 가운데 가까운 곳을 다시 고른다.
         if (useSearchOrigin && bestSpot != null && !SafeSpot(teamTag, bestSpot.transform.position)) bestSpot = SafestNearest(teamTag, origin);
 
-        // 팀전에서 아래쪽 갈래는 팀원의 땅이다.
-        if (LaneMap.Team && (bestSpot == null || LaneMap.LaneOf(bestSpot.transform.position.x) != LaneMap.LEFT))
-            bestSpot = GetNearestFreeSpot(origin, LaneMap.LEFT);
+        // 팀전에서 반대쪽 갈래는 팀원의 땅이다.
+        if (LaneMap.Team && (bestSpot == null || LaneMap.LaneOf(bestSpot.transform.position.x) != LaneMap.MainLane(teamTag)))
+            bestSpot = GetNearestFreeSpot(origin, LaneMap.MainLane(teamTag));
         if (bestSpot == null) return false;
 
         bool canAfford = false;
