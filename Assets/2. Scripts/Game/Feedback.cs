@@ -106,7 +106,7 @@ public class Feedback : MonoBehaviour
     private void OnBorn(UnitController unit)
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f) return;
+        if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f || Versus.Puppet && !Versus.Received) return;
         if (unit != null && unit.CompareTag("Player") && !unit.IsStaticUnit && !UnitKinds.IsDrone(unit.unitType))
             Play(Heavy(unit.unitType) ? bornHeavy : game.playerRace == UnitRace.Demonic ? bornDeep : game.playerRace == UnitRace.Angelic ? bornBright : born, 0.3f);
     }
@@ -379,7 +379,7 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         Din();
-        if (Input.GetKeyDown(KeyCode.M))
+        if (Input.GetKeyDown(KeyCode.M) && !LobbyUI.Typing)
         {
             GameSettings.Muted = !GameSettings.Muted;
             if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.Muted ? "소리 끔 (M: 다시 켜기)" : "소리 켬");

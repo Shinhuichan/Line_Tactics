@@ -62,13 +62,14 @@ public class UILayout : MonoBehaviour
         public void OnPointerClick(PointerEventData e)
         {
             if (SpawnManager.I == null || unit == null) return;
-            if (e.button == PointerEventData.InputButton.Left)
+            bool cancel = e.button == PointerEventData.InputButton.Right || TouchInput.LongPressed; // 길게 누르면 예약 취소
+            if (!cancel && e.button == PointerEventData.InputButton.Left)
             {
                 bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
                 if (!shift) return; // 한 번 누른 것은 버튼이 처리한다
                 for (int i = 0; i < 4; i++) SpawnManager.I.SpawnUnit(unit.unitIndex);
             }
-            else if (e.button == PointerEventData.InputButton.Right)
+            else if (cancel)
             {
                 var data = SpawnManager.I.GetUnitData(unit.unitIndex);
                 var orders = SpawnManager.I.Orders("Player");

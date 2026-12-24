@@ -26,7 +26,7 @@ public class MatchLog : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted) return;
+        if (game == null || !game.isGameStarted || Versus.Active) return; // 멀티 대전은 봇 기록과 도감에 남기지 않는다
         var bot = FindFirstObjectByType<PlayerBot>();
 
         if (Input.GetKeyDown(KeyCode.F9) && bot != null && !Spectator.Locked)

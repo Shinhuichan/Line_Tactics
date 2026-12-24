@@ -5,6 +5,7 @@ public class WorkerCommandManager : MonoBehaviour
     // 버튼 1: 철 캐기 명령
     public void CommandAllMineIron()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 0)) return;
         CommandAllWorkersToMine(ResourceType.Iron);
         ShowCommandMessage("모든 일꾼: 철 채집 시작!");
     }
@@ -12,6 +13,7 @@ public class WorkerCommandManager : MonoBehaviour
     // 버튼 2: 기름 캐기 명령
     public void CommandAllMineOil()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 1)) return;
         CommandAllWorkersToMine(ResourceType.Oil);
         ShowCommandMessage("모든 일꾼: 기름 채집 시작!");
     }
@@ -19,6 +21,7 @@ public class WorkerCommandManager : MonoBehaviour
     // 내부 로직: 공격 명령
     public void CommandAllAttack()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 2)) return;
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach (var worker in workers)
         {

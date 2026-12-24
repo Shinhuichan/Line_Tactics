@@ -29,6 +29,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
 
     void Update()
     {
+        if (Versus.Puppet) return;
         // 철제 자동 회복 로직
         if (currentIron < maxIron)
         {
@@ -41,7 +42,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                 int amountToAdd = ironRegenAmount;
                 
                 // 방향별 버티기는 양쪽을 다 걸었을 때만 (한쪽만 걸고 다른 쪽에서 싸우며 벌 수 없게)
-                if (LaneHold.Both || (TacticalCommandManager.I != null && 
+                if (LaneHold.Both("Player") || (TacticalCommandManager.I != null && 
                     TacticalCommandManager.I.currentState == TacticalState.Siege))
                 {
                     amountToAdd *= 5;
@@ -99,6 +100,14 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
         {
             // 화면 중앙 상단쯤에 텍스트 띄우기 등의 연출 가능
         }
+    }
+
+    // 상대 PC와 관전 화면: 호스트가 보낸 값
+    public void Mirror(int iron, int oil)
+    {
+        currentIron = iron;
+        currentOil = oil;
+        UpdateUI();
     }
 
     void UpdateUI()

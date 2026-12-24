@@ -72,7 +72,7 @@ public class WorkerAbility : UnitAbility
         // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)
         if (owner.CompareTag("Enemy"))
         {
-            isBotMode = true;
+            isBotMode = !Versus.Human("Enemy");
         }
 
         FindAndJoinNearestBase();
@@ -98,8 +98,8 @@ public class WorkerAbility : UnitAbility
         }
 
         // 생산 집결지를 거점으로 정해 두었으면 새 일꾼은 그곳에서 일한다.
-        var rally = ProductionRally.Target;
-        if (owner.CompareTag("Player") && rally != null && rally.isConstructed && rally.CompareTag(owner.tag) &&
+        var rally = ProductionRally.Of(owner.tag).Target;
+        if (rally != null && rally.isConstructed && rally.CompareTag(owner.tag) &&
             (rally.HasIronNear || rally.HasOilNear))
             bestBase = rally;
 
@@ -793,6 +793,54 @@ public class WorkerAbility : UnitAbility
         targetConstructionSite = null;
         currentState = WorkerState.Building;
         owner.isManualMove = true;
+    }
+
+    // ───────── 멀티 대전: 호스트가 보내고, 상대·관전 화면이 그대로 놓는다 ─────────
+    public void WriteNet(System.IO.BinaryWriter w, string mine)
+    {
+        byte Place(BaseController b) => b == null ? (byte)255 : (byte)NetPlace.Of(b.transform.position, mine);
+        w.Write((byte)currentState);
+        w.Write((byte)((int)targetResourceType | (int)heldResourceType << 1 | (evacuatedFrom != null ? 4 : 0) | (goingBack ? 8 : 0)));
+        w.Write((byte)Mathf.Clamp(currentLoad, 0, 255));
+        w.Write((byte)Mathf.Clamp(currentMaxCapacity, 0, 255));
+        w.Write(Place(assignedBase));
+        w.Write(Place(targetConstructionSite));
+        w.Write(Place(RepairHome));
+        var wall = currentState == WorkerState.Repairing ? mendWork : roadTarget;
+        w.Write(wall != null && wall.roadWork != null ? (byte)NetPlace.Road(RoadWorks.Segments.IndexOf(wall.roadWork), mine) : (byte)255);
+    }
+
+    // worker가 없어도(받은 유닛을 못 만들었어도) 읽을 만큼은 읽는다.
+    public static void ReadNet(System.IO.BinaryReader r, WorkerAbility worker)
+    {
+        int state = r.ReadByte(), flags = r.ReadByte(), load = r.ReadByte(), capacity = r.ReadByte();
+        int home = r.ReadByte(), site = r.ReadByte(), repair = r.ReadByte(), road = r.ReadByte();
+        if (worker != null) worker.Mirror(state, flags, load, capacity, home, site, repair, road);
+    }
+
+    private void Mirror(int state, int flags, int load, int capacity, int home, int site, int repair, int road)
+    {
+        currentState = (WorkerState)state;
+        targetResourceType = (ResourceType)(flags & 1);
+        heldResourceType = (ResourceType)(flags >> 1 & 1);
+        goingBack = (flags & 8) != 0;
+        currentLoad = load;
+        currentMaxCapacity = capacity;
+        var place = NetPlace.Base(home);
+        if (place != null && !place.CompareTag(tag)) place = null;
+        evacuatedFrom = (flags & 4) != 0 ? place : null;
+        if (place != assignedBase)
+        {
+            if (assignedBase != null) assignedBase.assignedWorkers.Remove(this);
+            assignedBase = place;
+            if (place != null && !place.assignedWorkers.Contains(this)) place.assignedWorkers.Add(this);
+        }
+        targetConstructionSite = NetPlace.Base(site);
+        repairHome = NetPlace.Base(repair);
+        var wall = road < RoadWorks.Segments.Count ? RoadWorks.Segments[road].work : null;
+        mendWork = currentState == WorkerState.Repairing ? wall : null;
+        roadTarget = currentState == WorkerState.Repairing ? null : wall;
+        if (roadTarget != null) RoadWorks.Segments[road].builder = this;
     }
 
     private void EndRoadJob()

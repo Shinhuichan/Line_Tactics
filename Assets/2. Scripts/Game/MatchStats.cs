@@ -115,7 +115,7 @@ public class MatchStats : MonoBehaviour
         leader = now;
     }
 
-    private static void Finish()
+    public static void Finish()
     {
         if (closed) return;
         closed = true;
@@ -199,7 +199,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Spawned(UnitController u)
     {
-        if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
+        if (Versus.Puppet || u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.made, u);
         if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
@@ -209,6 +209,7 @@ public class MatchStats : MonoBehaviour
 
     private static void Died(UnitController u)
     {
+        if (Versus.Puppet) return; // 기록은 호스트가 세어 끝날 때 보낸다
         // 상대가 부순 길목 건물만 센다(직접 헌 것은 맞은 적이 없다).
         if (u != null && UnitKinds.IsWork(u.unitType) && u.currentHP <= 0f) Sides[u.CompareTag("Enemy") ? 0 : 1].razed++;
         if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
@@ -225,6 +226,19 @@ public class MatchStats : MonoBehaviour
         table[name] = count + 1;
     }
 
+    // 관전 화면: 기록은 호스트가 몇 초마다 보내 주고, 그 사이의 지금 전투력만 여기서 잰다.
+    private void Watched()
+    {
+        timer -= Time.unscaledDeltaTime;
+        if (timer > 0f || !Versus.Watching || GameManager.I == null || GameManager.I.IsGameOver) return;
+        timer = 0.5f;
+        for (int i = 0; i < 2; i++)
+        {
+            Sides[i].powerNow = ArmyPower.Team(i == 0 ? "Player" : "Enemy");
+            Sides[i].peakPower = Mathf.Max(Sides[i].peakPower, Sides[i].powerNow);
+        }
+    }
+
     private float lastSample, elapsed;
     private UpgradeManager watching;
 
@@ -237,6 +251,7 @@ public class MatchStats : MonoBehaviour
 
     private void Update()
     {
+        if (Versus.Puppet) { Watched(); return; }
         timer -= Time.unscaledDeltaTime;
         if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted) return;
         if (GameManager.I.IsGameOver) { Finish(); return; }

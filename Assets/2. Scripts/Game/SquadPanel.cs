@@ -61,8 +61,8 @@ public class SquadPanel : MonoBehaviour
         public void OnDrop(PointerEventData e) => panel.Put(index);
         public void OnPointerClick(PointerEventData e)
         {
-            if (e.button == PointerEventData.InputButton.Right) panel.Disband(index);
-            else if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) panel.PutAll(index);
+            if (e.button == PointerEventData.InputButton.Right || TouchInput.LongPressed) panel.Disband(index); // 길게 누르기도 해산
+            else if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift) || TouchInput.Active && e.clickCount >= 2) panel.PutAll(index); // 두 번 누르면 전부
             else if (panel.picked.HasValue) panel.Put(index);
             else panel.Watch(index);
         }
@@ -130,7 +130,12 @@ public class SquadPanel : MonoBehaviour
         Refresh();
     }
 
-    public static void NextStance() => UnitController.PlayerStance = (Stance)(((int)UnitController.PlayerStance + 1) % 3);
+    public static void NextStance()
+    {
+        var next = (Stance)(((int)UnitController.PlayerStance + 1) % 3);
+        Versus.Relay(NetCommand.Kind.Stance, (int)next); // 상대 PC에서는 호스트에 알리고, 단추 글자는 바로 바꾼다
+        UnitController.PlayerStance = next;
+    }
 
     public void CancelPick()
     {
@@ -149,8 +154,7 @@ public class SquadPanel : MonoBehaviour
     // Shift+클릭: 대기 병력을 모두 이 분대에 넣는다.
     private void PutAll(int index)
     {
-        foreach (var u in ArmySquads.All())
-            if (ArmySquads.IsArmy(u) && u.squadSlot < 0) u.squadSlot = index;
+        ArmySquads.AssignAll(index);
         EndDrag();
         Refresh();
     }
@@ -158,10 +162,7 @@ public class SquadPanel : MonoBehaviour
     // 오른쪽 클릭: 분대를 풀어 모두 대기 병력으로 돌린다.
     private void Disband(int index)
     {
-        foreach (var u in UnitController.activeUnits)
-            if (ArmySquads.IsArmy(u) && u.squadSlot == index) u.squadSlot = -1;
-        ArmySquads.SetOrder(index, ArmySquads.Order.None);
-        ArmySquads.Get(index).choice = -1;
+        ArmySquads.Disband(index);
         Refresh();
     }
 
@@ -229,7 +230,7 @@ public class SquadPanel : MonoBehaviour
             Fill(card.chips, false);
 
             // 전멸하면 명령도 지운다. 그러지 않으면 새로 넣은 유닛이 옛 명령을 따라 나간다.
-            if (total == 0 && ArmySquads.Get(i).order != ArmySquads.Order.None) ArmySquads.SetOrder(i, ArmySquads.Order.None);
+            if (total == 0 && !Versus.Puppet && ArmySquads.Get(i).order != ArmySquads.Order.None) ArmySquads.SetOrder(i, ArmySquads.Order.None);
             if (total == 0 && card.size > 1) { if (UIManager.I != null) UIManager.I.ShowToast($"분대 {i + 1}이 전멸했습니다"); }
             card.size = total;
 

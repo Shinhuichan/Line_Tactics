@@ -52,6 +52,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         UnitController.ResetRising();
         LaneHold.Reset();
         ProductionRally.Reset();
+        UnitController.RivalStance = Stance.Auto;
         WorkerShelter.Reset();
         Difficulty.Reset();
         StrategyDirector.ResetAll();
@@ -140,8 +141,22 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
             PlacingDefense = false;
             return false;
         }
-        TrySpawnBaseDefense("Player", home);
         PlacingDefense = keep;
+        if (Versus.Relay(NetCommand.Kind.Defense, NetPlace.Of(home.transform.position))) return true;
+        TrySpawnBaseDefense("Player", home);
+        return true;
+    }
+
+    // 자리를 정해 성채 유닛을 산다(어느 편이든).
+    public bool BuyDefense(string teamTag, BaseController home)
+    {
+        if (home == null || !home.isConstructed || !home.CompareTag(teamTag) || GetBaseDefenseData(teamTag) == null) return false;
+        CheckAndRefreshCosts();
+        bool mine = teamTag == "Player";
+        int iron = mine ? playerDefIronCost : enemyDefIronCost, oil = mine ? playerDefOilCost : enemyDefOilCost;
+        if (!(mine ? ResourceManager.I.CheckCost(iron, oil) : EnemyResourceManager.I.CheckCost(iron, oil)))
+            return Refuse(teamTag, $"자원이 부족합니다 (철 {iron}, 기름 {oil})");
+        TrySpawnBaseDefense(teamTag, home);
         return true;
     }
 
@@ -350,6 +365,8 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
             BeginDefensePlacement();
             return; // 여기서 종료
         }
+
+        if (Versus.Relay(NetCommand.Kind.Produce, (int)data.type)) return;
 
         // --- 이하 일반 유닛 소환 로직 (고정 가격) ---
         SpawnProcess(unitTypeIndex, playerSpawnPoint, "Player", ResourceManager.I);

@@ -77,7 +77,7 @@ public class MenuUI : MonoBehaviour
         CaptureKey();
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
-        if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
+        if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);
         if (page == Page.Codex && tab < 3)
         {
             int step = Input.GetKeyDown(KeyCode.RightArrow) ? 1 : Input.GetKeyDown(KeyCode.LeftArrow) ? -1 : 0;
@@ -92,7 +92,7 @@ public class MenuUI : MonoBehaviour
         if (page == Page.None)
         {
             timeBefore = Time.timeScale;
-            Time.timeScale = 0f;
+            if (!Versus.Active) Time.timeScale = 0f; // 멀티 대전은 창을 열어도 멈추지 않는다
             GameSettings.MenuOpen = true;
         }
         page = next;
@@ -108,7 +108,7 @@ public class MenuUI : MonoBehaviour
         rebinding = false;
         Save();
         if (shade != null) Destroy(shade.gameObject);
-        Time.timeScale = timeBefore;
+        if (!Versus.Active) Time.timeScale = timeBefore;
         GameSettings.MenuOpen = false;
     }
 
@@ -512,7 +512,7 @@ public class MenuUI : MonoBehaviour
                    () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
         Ltk.Button(right, 346f, 674f, 306f, 56f, $"할 일 표시: {(Todo.Enabled ? "켬" : "끔")}", Ltk.Paper, Ltk.Ink,
                    () => { Todo.Enabled = !Todo.Enabled; Draw(); }, 22f);
-        if (GameManager.I != null && GameManager.I.isGameStarted)
+        if (GameManager.I != null && GameManager.I.isGameStarted && !Versus.Active) // 멀티 대전은 혼자 다시 시작할 수 없다
             Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });
         Ltk.Button(right, 448f, 600f, 204f, 58f, armed == 2 ? "한 번 더: 종료" : "게임 종료", Ltk.Red, Ltk.Cream,

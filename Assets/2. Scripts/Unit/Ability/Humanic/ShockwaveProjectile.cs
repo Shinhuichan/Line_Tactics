@@ -3,6 +3,8 @@ using System.Collections.Generic;
 
 public class ShockwaveProjectile : MonoBehaviour
 {
+    private static int made;
+    [System.NonSerialized] public int id = ++made; // 멀티 대전에서 상대 화면에 그릴 때 쓰는 번호
     private float damage;
     private float speed;
     private float maxDistance;

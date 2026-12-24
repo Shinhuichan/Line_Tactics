@@ -23,6 +23,14 @@ public static class Watchtower
         for (int i = 0; i < COUNT; i++) { Owner[i] = claimant[i] = NONE; progress[i] = 0f; }
     }
 
+    // 상대 PC와 관전 화면: 호스트가 센 것을 그대로 보여 준다.
+    public static void Mirror(int owner, int claiming, float share)
+    {
+        Owner[0] = owner < 0 ? NONE : owner;
+        claimant[0] = claiming < 0 ? NONE : claiming;
+        progress[0] = share * CAPTURE;
+    }
+
     public static void Tick(float passed)
     {
         for (int i = 0; i < COUNT; i++)

@@ -23,7 +23,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
     // 직접 플레이 중에 다른 창으로 넘어가면 멈춘다. 돌아와서 Space로 계속한다.
     void OnApplicationFocus(bool focused)
     {
-        if (focused || Arena.Enabled || Time.timeScale == 0f) return;
+        if (focused || Arena.Enabled || Versus.Active || Time.timeScale == 0f) return;
         if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         TogglePause();
     }
@@ -34,6 +34,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver || GameSettings.MenuOpen) return;
         // 단축키 입력 (Space: 일시정지 토글, Tab: 배속 변경)
         if (Input.GetKeyDown(KeyCode.Space)) TogglePause();
+        if (Versus.Active) return; // 멀티 대전은 늘 1배속이다
         if (Input.GetKeyDown(KeyCode.Tab)) CycleSpeed();
         
         if (ProductionKeys.Held) return; // Y를 누른 동안 숫자키는 생산에 쓴다
@@ -47,6 +48,12 @@ public class TimeManager : SingletonBehaviour<TimeManager>
 
     public void TogglePause()
     {
+        if (Versus.Active)
+        {
+            // 관전자는 멈출 수 없다. 상대 PC는 호스트에 부탁한다.
+            if (!Versus.Relay(NetCommand.Kind.Pause)) Versus.TogglePause("Player");
+            return;
+        }
         if (Time.timeScale > 0)
         {
             previousTimeScale = Time.timeScale;
@@ -63,6 +70,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
 
     public void CycleSpeed()
     {
+        if (Versus.Active) return;
         if (Time.timeScale == 0) Time.timeScale = previousTimeScale; // 일시정지 해제
 
         bool down = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
@@ -74,7 +82,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
 
     public void SetSpeed(int index)
     {
-        if (index < 0 || index >= speeds.Length) return;
+        if (index < 0 || index >= speeds.Length || Versus.Active) return;
         speedIndex = index;
         Time.timeScale = speeds[index];
         previousTimeScale = Time.timeScale;

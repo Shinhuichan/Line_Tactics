@@ -15,7 +15,8 @@ public partial class UnitController
         bool cross = CrossOpen;
         target = RoadPath.Clamp(target, cross); // 갈 수 없는 곳은 가장 가까운 길 끝까지만
         int lane = botLane;
-        if (lane < 0 && CompareTag("Player") && TacticalCommandManager.I != null) lane = TacticalCommandManager.I.currentLane;
+        var command = lane < 0 ? Commander : null;
+        if (command != null) lane = command.currentLane;
         return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1, cross);
     }
 

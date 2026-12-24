@@ -123,10 +123,10 @@ public class ArcherAbility : UnitAbility
 
         // ... (기존 농성 체크 및 카이팅 로직) ...
         bool isSiegeMode = false;
-        if (owner.CompareTag("Player"))
+        var command = TacticalCommandManager.Of(owner.tag);
+        if (command != null)
         {
-            if (TacticalCommandManager.I != null)
-                isSiegeMode = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+            isSiegeMode = (command.currentState == TacticalState.Siege);
         }
         else if (owner.CompareTag("Enemy"))
         {

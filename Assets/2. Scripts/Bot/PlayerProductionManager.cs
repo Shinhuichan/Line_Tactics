@@ -41,7 +41,7 @@ public class PlayerProductionManager : MonoBehaviour
     // 🛑 [문제 해결] 건설 완료 이벤트 핸들러
     private void OnBaseBuiltHandler(BaseController builtBase)
     {
-        if (!builtBase.CompareTag(brain.myTeamTag)) return;
+        if (brain == null || !builtBase.CompareTag(brain.myTeamTag)) return; // 사람이 지휘하는 편은 봇을 켜지 않는다
 
         // 코루틴으로 한 박자 늦게 명령을 내려서, WorkerAbility의 Idle 전환을 덮어씀
         StartCoroutine(AssignWorkerToMineRoutine(builtBase));

@@ -156,7 +156,7 @@ public static class RepairCare
         }
 
         // 사람 편은 자동으로 수리하지 않는다.
-        if (team != "Enemy" && !PlayerBot.AutoPlaying) return;
+        if (Versus.Human(team)) return;
         if (Difficulty.Of(index) == Difficulty.Level.Easy) return;
 
         // 본진이 먼저, 그다음 많이 상한 거점, 마지막으로 목책
