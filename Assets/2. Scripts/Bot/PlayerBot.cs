@@ -28,6 +28,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
     [Header("🛠️ Developer & Tester Options")]
     [Tooltip("켜면 플레이어 쪽도 봇이 생산과 지휘를 합니다. 시험용입니다.")]
     public bool autoPlay = false;
+    public static bool AutoPlaying => _instance != null && _instance.autoPlay;
     public bool useDebugOverrides = false;
     public UnitRace debugRaceOverride = UnitRace.Humanic; 
     public BotStrategyData forceSpecificStrategy;

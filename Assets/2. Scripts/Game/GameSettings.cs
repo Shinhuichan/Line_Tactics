@@ -9,6 +9,7 @@ public static class GameSettings
     public static bool EdgeScroll = true;
     public static bool ScreenShake = true;
     public static bool ConfineCursor = true;
+    public static bool AutoRepair = true; // 휴머닉: 안전할 때 일꾼이 알아서 고친다
 
     public static bool MenuOpen;   // 백과사전이나 설정 창이 열려 있으면 게임 조작을 멈춘다.
 
@@ -17,6 +18,6 @@ public static class GameSettings
     public static void Defaults()
     {
         Volume = 0.8f; CameraSpeed = 1f; Music = 0.6f;
-        Sound = EdgeScroll = ScreenShake = ConfineCursor = true;
+        Sound = EdgeScroll = ScreenShake = ConfineCursor = AutoRepair = true;
     }
 }
