@@ -8,8 +8,10 @@ public static class MiniMap
     private const string KEY = "lt.minimap";
     // 가로축은 월드 y(길 방향), 세로축은 월드 x(갈래 방향)
     private const float HALF_Y = 46f, HALF_X = 21f;
-    // HUD 좌표. 왼쪽 위 자원 창(10~110) 바로 아래. 관전 때는 왼쪽 정보판(130~630) 아래.
-    public static Rect Area => new Rect(24f, Spectator.Active ? 640f : 120f, 320f, 100f);
+    // HUD 좌표. 직접 플레이: 왼쪽 위 자원 창(10~110) 바로 아래.
+    // 관전: 아래 조작 창이 없으므로 왼쪽 맨 아래. 왼쪽 정보판(130~630)과 유닛 정보창(바닥에서 290~450) 모두와 떨어진다.
+    public static Rect Area => new Rect(24f, Spectator.Active ? Screen.height / Scale - 124f : 120f, 320f, 100f);
+    private static float Scale => Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
 
     private static ConstructionSpot[] spots;
     private static float spotsAt = -10f;
@@ -38,8 +40,7 @@ public static class MiniMap
     public static bool Blocks(Vector3 mouse)
     {
         if (!shown || Time.frameCount - shownFrame > 2) return false;
-        float scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
-        return Area.Contains(new Vector2(mouse.x / scale, (Screen.height - mouse.y) / scale));
+        return Area.Contains(new Vector2(mouse.x / Scale, (Screen.height - mouse.y) / Scale));
     }
 
     private static Vector2 Place(float worldX, float worldY) => new Vector2(
