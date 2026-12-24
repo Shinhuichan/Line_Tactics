@@ -8,7 +8,7 @@ public class WorkerCare
     public const int MAIN_WORKERS = 12, OUTPOST_WORKERS = 8, RICH_OUTPOST_WORKERS = 12, MAX_WORKERS = 40;
     private const float SAVE_AFTER = 15f;
     public const int CORE_WORKERS = 10;
-    public const int CORE_PER_OUTPOST = 6; // 거점이 완공될 때마다 병력과 따지지 않고 뽑는 일꾼이 이만큼 는다
+    public const int CORE_PER_OUTPOST = 3; // 거점이 완공될 때마다 병력과 따지지 않고 뽑는 일꾼이 이만큼 는다. 6이면 병력이 비어 자주 졌다(모의 144판 0.44, 3은 0.63)
     public static int GrowTeams = 3;       // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
     private const int CORE_ARMY = 6;
 
