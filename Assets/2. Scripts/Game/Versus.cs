@@ -232,6 +232,7 @@ public static class Versus
     {
         if (pending && Fresh) StartPending();
         if (Room == null) return;
+        Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.Tick();
         if (Hosting) TickHost(dt);
         else if (Room.Me == NetRoom.Role.Host)
