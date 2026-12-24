@@ -92,7 +92,7 @@ namespace LineTacticsArt
     public sealed class LTMotion : MonoBehaviour
     {
         public static bool Enabled = true;
-        const int Limit = 400; // 대규모 전투에서도 늘어나지 않게 하는 상한
+        const int Limit = 600; // 대규모 전투에서도 늘어나지 않게 하는 상한
 
         sealed class Puff
         {
@@ -100,6 +100,7 @@ namespace LineTacticsArt
             public float age, life, from, to, fall;
             // 날아가는 것: start 에서 end 까지 가고, 도착하면 조각이 튄다. 길쭉한 것은 wide x 배율을 준다.
             public Vector3 start, end; public bool travel; public float arc, angle, wide = 1f, fade = 1f;
+            public bool soft; // 서서히 나타났다가 사라진다.
         }
 
         static LTMotion instance;
@@ -134,7 +135,7 @@ namespace LineTacticsArt
             }
             p.renderer.sprite = sprite != null ? sprite : Dot();
             p.renderer.sortingOrder = 1;
-            p.travel = false; p.arc = 0f; p.angle = 0f; p.wide = 1f; p.fade = 1f;
+            p.travel = false; p.arc = 0f; p.angle = 0f; p.wide = 1f; p.fade = 1f; p.soft = false;
             p.at = at; p.velocity = velocity; p.from = from; p.to = to; p.life = life; p.age = 0f; p.color = color; p.fall = fall;
             p.renderer.enabled = true;
             m.live.Add(p);
@@ -179,6 +180,87 @@ namespace LineTacticsArt
             p.wide = new Vector2(Vector3.Dot(d, View.Right), Vector3.Dot(d, View.Up)).magnitude / thick;
             p.angle = Mathf.Atan2(Vector3.Dot(d, View.Up), Vector3.Dot(d, View.Right)) * Mathf.Rad2Deg;
             Apply(p);
+        }
+
+        /// <summary>바닥에 퍼지는 둥근 테. 강타, 폭발, 등장에 쓴다. from, to 는 가로 지름.</summary>
+        public static void Shockwave(Vector3 at, float from, float to, float life, Color color)
+        {
+            // 링 그림의 지름은 1.1 이다.
+            Puff p = Emit(at + Vector3.forward * 0.4f, Vector3.zero, from * 0.55f, to * 0.55f, life, color, 0f, UnitSkin.Ring());
+            if (p == null) return;
+            p.wide = 1f / 0.6f; // 바닥에 누운 타원
+            Apply(p);
+        }
+
+        /// <summary>번쩍. 무언가 맞은 자리.</summary>
+        public static void Flash(Vector3 at, float size, Color color)
+        {
+            Emit(at + Vector3.back * 0.55f, Vector3.zero, size * 0.4f, size, 0.12f, color);
+        }
+
+        /// <summary>폭발이나 불이 남기는 그을음.</summary>
+        public static void Scorch(Vector3 at, float size)
+        {
+            Puff p = Emit(at + Vector3.forward * 0.6f, Vector3.zero, size * 0.6f, size * 0.62f, 6f, new Color(0.12f, 0.08f, 0.06f, 0.35f));
+            if (p == null) return;
+            p.wide = 1.6f;
+            Apply(p);
+        }
+
+        /// <summary>쓰러진 자리에서 종족마다 다른 빛이 떠오른다.</summary>
+        public static void Soul(Vector3 at, UnitRace race, float size)
+        {
+            Color color = race == UnitRace.Angelic ? new Color(1f, 0.9f, 0.5f, 0.9f)
+                        : race == UnitRace.Demonic ? new Color(0.65f, 0.35f, 0.95f, 0.8f)
+                        : new Color(0.92f, 0.95f, 1f, 0.7f);
+            for (int i = 0; i < 5; i++)
+                Emit(at + View.Right * (Random.Range(-0.4f, 0.4f) * size) + View.Up * (i * 0.12f * size) + Vector3.back * 0.5f,
+                     View.Up * (size * Random.Range(0.7f, 1.3f)) + View.Right * (size * Random.Range(-0.25f, 0.25f)),
+                     size * (i == 0 ? 0.36f : 0.18f), size * 0.04f, Random.Range(0.6f, 1.1f), color);
+        }
+
+        static float cloudAt, leafAt;
+        static int towerOwner = Watchtower.NONE;
+
+        /// <summary>감시탑의 주인이 바뀌면 그 색의 빛이 퍼진다. 안개 속에서는 보이지 않는다.</summary>
+        static void Tower()
+        {
+            int owner = Watchtower.Owner[0];
+            if (owner == towerOwner) return;
+            towerOwner = owner;
+            if (owner == Watchtower.NONE) return;
+            Vector3 at = Watchtower.At(0);
+            Color color = owner == 0 ? new Color(0.35f, 0.65f, 1f) : new Color(1f, 0.4f, 0.3f);
+            Shockwave(at, 1f, 8f, 0.7f, color);
+            Shockwave(at, 0.5f, 5f, 0.45f, Color.white);
+            Sparkle(at + View.Up * 2f, 1.6f, 20, color);
+        }
+
+        /// <summary>풀밭 위로 구름 그늘이 지나가고 가끔 잎이 날린다. 화면이 살아 있게 하는 정도로만 옅게.</summary>
+        public static void Ambient()
+        {
+            var camera = Camera.main;
+            if (!Enabled || camera == null || !camera.orthographic || GameManager.I == null || !GameManager.I.isGameStarted) return;
+            Tower();
+            float now = Time.time, h = camera.orthographicSize, w = h * camera.aspect;
+            Vector3 center = camera.transform.position;
+            center.z = 0f;
+            if (now >= cloudAt || cloudAt - now > 30f)
+            {
+                cloudAt = now + Random.Range(5f, 9f);
+                Vector3 at = center + View.Right * Random.Range(-w, w * 0.5f) + View.Up * Random.Range(-h, h) + Vector3.forward * 0.7f;
+                float size = Random.Range(7f, 13f);
+                Puff p = Emit(at, View.Right * 0.7f - View.Up * 0.15f, size, size, 22f, new Color(0.05f, 0.1f, 0.15f, 0.09f));
+                if (p != null) { p.soft = true; p.wide = 1.8f; Apply(p); }
+            }
+            if (now >= leafAt || leafAt - now > 10f)
+            {
+                leafAt = now + Random.Range(0.5f, 1.3f);
+                Vector3 at = center + View.Right * Random.Range(-w, w) + View.Up * Random.Range(-h * 0.6f, h) + Vector3.back;
+                Color c = Random.value < 0.6f ? new Color(0.45f, 0.62f, 0.25f, 0.85f) : new Color(0.9f, 0.72f, 0.3f, 0.85f);
+                Puff p = Emit(at, View.Right * Random.Range(0.5f, 1.3f) - View.Up * Random.Range(0.3f, 0.8f), 0.16f, 0.14f, 3.5f, c);
+                if (p != null) { p.soft = true; p.wide = 1.7f; p.angle = Random.Range(-40f, 40f); Apply(p); }
+            }
         }
 
         /// <summary>바라보는 쪽에서 가장 가까운 적. 게임 코드가 대상을 공개하지 않아 방향으로 고른다.</summary>
@@ -231,11 +313,13 @@ namespace LineTacticsArt
                 case "Gargoyle": Fly(muzzle, hit, null, 0.42f, 0.42f, new Color(0.55f, 0.52f, 0.5f), 18f, 0.2f); break;
                 case "Trumpeter": Fly(muzzle, hit, null, 0.3f, 0.6f, new Color(0.85f, 0.7f, 1f, 0.7f), 16f); break;
                 case "Radiant": case "Seraph": case "Sentinel": Fly(muzzle, hit, null, 0.9f, 0.24f, light, 30f); break;
-                case "Luminar": Beam(muzzle, hit, 0.4f, light, 0.3f); Sparkle(hit, 0.6f, 6, light); break;
-                case "Arbiter": Beam(hit + View.Up * 4.5f, hit, 0.7f, new Color(1f, 0.95f, 0.7f, 0.85f), 0.35f); Sparkle(hit, 0.9f, 8, light); break;
+                case "Luminar": Beam(muzzle, hit, 0.4f, light, 0.3f); Sparkle(hit, 0.6f, 6, light); Flash(hit, 1.6f, light); Shockwave(target, 0.6f, 3f, 0.35f, light); Scorch(target, 1.2f); break;
+                case "Arbiter": Beam(hit + View.Up * 4.5f, hit, 0.7f, new Color(1f, 0.95f, 0.7f, 0.85f), 0.35f); Sparkle(hit, 0.9f, 8, light); Flash(hit, 2.2f, light); Shockwave(target, 1f, 4.2f, 0.45f, light); break;
+                case "Giant": case "Cavalry": case "Gluttony":
+                    Flash(hit, 1.1f, Color.white); Shockwave(target, 0.5f, 2.6f, 0.3f, new Color(1f, 0.95f, 0.8f, 0.8f)); Dust(target, 0.6f, 4); break;
                 default:
                     if (unit.isRangedUnit) Fly(muzzle, hit, null, 0.4f, 0.24f, light, 22f);
-                    else Chips(hit, 0.3f, 2, Color.white);
+                    else { Chips(hit, 0.3f, 2, Color.white); Flash(hit, 0.55f, new Color(1f, 1f, 0.9f, 0.8f)); }
                     break;
             }
         }
@@ -285,7 +369,7 @@ namespace LineTacticsArt
             t.SetPositionAndRotation(p.at, View.Rotation * Quaternion.Euler(0f, 0f, angle));
             t.localScale = new Vector3(scale * p.wide, scale, 1f);
             Color c = p.color;
-            c.a *= 1f - k * k * p.fade;
+            c.a *= p.soft ? Mathf.Sin(Mathf.PI * Mathf.Clamp01(k)) : 1f - k * k * p.fade;
             p.renderer.color = c;
         }
 
@@ -304,7 +388,13 @@ namespace LineTacticsArt
                     Vector3 end = p.end;
                     Color color = p.color;
                     pool.Push(p);
-                    if (arrived) Chips(end, 0.28f, 3, Color.Lerp(color, Color.white, 0.5f));
+                    if (arrived)
+                    {
+                        Chips(end, 0.28f, 3, Color.Lerp(color, Color.white, 0.5f));
+                        Flash(end, 0.7f, Color.Lerp(color, Color.white, 0.6f));
+                        // 불덩이는 터지며 자국을 남긴다.
+                        if (color.r > 0.95f && color.g < 0.6f && color.b < 0.3f) { Shockwave(end, 0.5f, 2.4f, 0.3f, color); Scorch(end - View.Up * 0.3f, 1.1f); }
+                    }
                     continue;
                 }
                 p.velocity -= View.Up * (p.fall * dt);
