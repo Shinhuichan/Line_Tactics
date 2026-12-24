@@ -142,12 +142,12 @@ public static class BotSquads
     // 탑은 시야만 주므로 병력을 많이 떼지 않는다. 맞대결에서 셋을 보내면 승률이 내려갔다.
     public static int TowerParty(int army, bool mine, int intruders, bool busy, bool attacking, bool sealedOff = false)
     {
-        if (busy || army < 8) return 0;
+        if (busy || army < 5) return 0; // 길이 열린 시간의 절반은 병력이 8명이 안 된다(모의 48판)
         // 중앙 거점을 둘 다 가지면 적은 연결 길에 올 수 없다. 탑은 차지만 해 두고 지키지 않는다.
         if (mine && sealedOff) return 0;
         // 공격을 나갈 때는 가진 탑에는 눈만 남기고, 비어 있는 탑은 몇 명만 떼어 빠르게 차지한다.
-        if (attacking) return mine ? (army >= 16 ? 1 : 0) : (army >= 14 && intruders == 0 ? 2 : 0);
-        int want = mine ? (army >= 16 ? 2 : 1) : 2;
+        if (attacking) return mine ? (army >= 16 ? 1 : 0) : (intruders > 0 ? 0 : army >= 14 ? 2 : army >= 8 ? 1 : 0);
+        int want = mine ? (army >= 16 ? 2 : 1) : (army >= 8 ? 2 : 1);
         if (intruders > 0)
         {
             int limit = army * 2 / 5; // 병력의 다섯에 둘까지만
