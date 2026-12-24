@@ -48,7 +48,6 @@ public class Spectator : MonoBehaviour
     private float size = FULL_SIZE, homeSize, timer;
     private Vector3 focus, lastMouse, homePosition;
     private Canvas canvas;
-    private readonly TextMeshProUGUI[] body = new TextMeshProUGUI[2];
     private TextMeshProUGUI hint;
     private readonly LineRenderer[] arrows = new LineRenderer[2 * BotSquads.COUNT];
     private bool panels = true; // F7로 숨긴 것은 다음 판에도(Awake에서 읽는다)
@@ -639,11 +638,18 @@ public class Spectator : MonoBehaviour
         for (int k = 0; k < ROSTER * 2; k++)
         {
             if (rosterTip[k] == null || !Over(roster[k])) continue;
-            int team = k / ROSTER;
+            int team = k / ROSTER, squad = k % ROSTER / MEMBERS;
             var type = rosterType[k];
             typePick.TryGetValue(type, out int pick);
-            Remember(() => Visit(team, u => u.unitType == type, ref pick));
+            Remember(() => Visit(team, u => u.unitType == type && u.botSquad == squad && !u.botTower, ref pick));
             typePick[type] = pick;
+            return true;
+        }
+        for (int k = 0; k < SQUADS * 2; k++)
+        {
+            if (!Over(squadHead[k])) continue;
+            int team = k / SQUADS, squad = k % SQUADS;
+            Remember(() => ShowSquad(team, squad));
             return true;
         }
         return false;
@@ -801,7 +807,7 @@ public class Spectator : MonoBehaviour
         canvas = Ltk.Canvas(transform, "LtkSpectator", 390);
         for (int team = 0; team < 2; team++)
         {
-            var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 500f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
+            var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 508f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
             box.raycastTarget = false;
             var rect = (RectTransform)box.transform;
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
@@ -873,7 +879,10 @@ public class Spectator : MonoBehaviour
     }
 
     // 정보판: 자원·거점·일꾼·병력·분대는 그림 칸, 병력과 생산 대기열은 초상으로 보여 준다.
-    private const int STATS = 6, ROSTER = 12, ROSTER_ROW = 6, QUEUE = 6;
+    private const int STATS = 6, SQUADS = BotSquads.COUNT, MEMBERS = 7, ROSTER = SQUADS * MEMBERS, QUEUE = 6;
+    private readonly TextMeshProUGUI[] squadHead = new TextMeshProUGUI[SQUADS * 2], towerLine = new TextMeshProUGUI[2];
+    private readonly Image[] squadBack = new Image[SQUADS * 2];
+    private readonly string[] squadTip = new string[SQUADS * 2];
     private static readonly string[] STAT_ICON = { "iron", "oil", "base", "worker", "army", "squad" };
     private static readonly string[] STAT_NAME = { "<b>철</b>\n아래 작은 숫자는 초당 채굴량", "<b>기름</b>\n아래 작은 숫자는 초당 채굴량", "<b>거점</b> (괄호는 중앙)\n누르면 거점을 차례로 봅니다", "<b>일꾼</b> (빗금 뒤는 권장)\n누르면 일꾼을 따라봅니다", "<b>병력</b> (괄호는 대공)\n누르면 주력 분대를 따라봅니다", "<b>분대</b>\n누르면 분대를 차례로 따라봅니다" };
     private readonly TextMeshProUGUI[] stat = new TextMeshProUGUI[STATS * 2], raceLine = new TextMeshProUGUI[2], note = new TextMeshProUGUI[2];
@@ -914,18 +923,26 @@ public class Spectator : MonoBehaviour
             stat[k].alignment = TextAlignmentOptions.Center;
         }
         note[team] = Line(rect, 14f, 192f, 302f, 46f, 18f);
-        body[team] = Line(rect, 14f, 240f, 302f, 98f, 18f); // 분대
-        for (int i = 0; i < ROSTER; i++)
+        for (int n = 0; n < SQUADS; n++)
         {
-            int k = team * ROSTER + i;
-            roster[k] = Picture(rect, 11f + i % ROSTER_ROW * 52f, 340f + i / ROSTER_ROW * 54f, 48f);
-            rosterCount[k] = Ltk.Text(Badge(roster[k].transform, 16f, 29f, 32f, 21f), 0f, -1f, 32f, 23f, "", 19f, Ltk.Ink, TextAlignmentOptions.Center);
+            int k = team * SQUADS + n;
+            float y = 240f + n * 66f;
+            squadBack[k] = Ltk.Box(rect, 8f, y, 314f, 64f, Ltk.Card);
+            squadBack[k].raycastTarget = false;
+            squadHead[k] = Line(squadBack[k].transform, 8f, 1f, 300f, 22f, 18f);
+            for (int m = 0; m < MEMBERS; m++)
+            {
+                int slot = team * ROSTER + n * MEMBERS + m;
+                roster[slot] = Picture(squadBack[k].transform, 5f + m * 44f, 23f, 40f);
+                rosterCount[slot] = Ltk.Text(Badge(roster[slot].transform, 12f, 22f, 28f, 19f), 0f, -2f, 28f, 23f, "", 17f, Ltk.Ink, TextAlignmentOptions.Center);
+            }
         }
-        Ltk.Text(rect, 10f, 456f, 46f, 26f, "생산", 18f, Ltk.Ink);
+        towerLine[team] = Line(rect, 14f, 440f, 302f, 24f, 18f);
+        Ltk.Text(rect, 10f, 472f, 46f, 26f, "생산", 18f, Ltk.Ink);
         for (int i = 0; i < QUEUE; i++)
         {
             int k = team * QUEUE + i;
-            queue[k] = Picture(rect, 60f + i * 43f, 450f, 40f);
+            queue[k] = Picture(rect, 60f + i * 43f, 466f, 38f);
             queueTime[k] = Ltk.Text(Badge(queue[k].transform, 10f, 21f, 30f, 21f), 0f, -1f, 30f, 23f, "", 18f, Ltk.Ink, TextAlignmentOptions.Center);
         }
     }
@@ -998,42 +1015,9 @@ public class Spectator : MonoBehaviour
         note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {lost[1 - team]}   손실 {lost[team]}\n" +
                           $"누적 {total.iron}/{total.oil}" + (hidden > 0 ? $"   숨음 {hidden}" : "") + (Watchtower.Owner[0] == team ? "   감시탑 보유" : "");
 
-        var text = new StringBuilder();
-        for (int i = 0; i < BotSquads.COUNT; i++)
-        {
-            var squad = BotSquads.Get(team, i);
-            if (squad.size <= 0) continue;
-            string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
-                          squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
-            string where = squad.target != null ? BaseNames.Of(squad.target) : "";
-            float strength = 0f;
-            foreach (var u in units)
-                if (u.botSquad == i && !u.botTower && ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
-            text.AppendLine($"<b>{BotSquads.Names[i]}</b> {squad.size}({strength:0}): {task} {where}");
-        }
-        if (BotSquads.Guards[team] > 0) text.AppendLine($"감시탑 분견대 {BotSquads.Guards[team]}");
-        body[team].text = text.ToString();
-
-        // 많은 종류부터. 칸이 모자라면 마지막 칸에 남은 수를 모은다.
-        var groups = army.GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).ToList();
-        for (int i = 0; i < ROSTER; i++)
-        {
-            int k = team * ROSTER + i;
-            bool rest = i == ROSTER - 1 && groups.Count > ROSTER;
-            bool show = i < groups.Count;
-            roster[k].gameObject.SetActive(show);
-            rosterTip[k] = null;
-            if (!show) continue;
-            var data = Data(groups[i].Key);
-            Sprite face = groups[i].First().LinkedData?.icon;
-            if (face == null) face = data != null ? data.icon : null;
-            rosterType[k] = groups[i].Key;
-            roster[k].sprite = rest || face == null ? Ltk.Flat : face;
-            roster[k].color = rest || face == null ? (Color)Ltk.Shade : Color.white;
-            int count = rest ? groups.Skip(i).Sum(g => g.Count()) : groups[i].Count();
-            rosterCount[k].text = rest ? $"+{count}" : face == null ? $"<size=70%>{Name(groups[i].Key)}</size> {count}" : $"<b>{count}</b>";
-            rosterTip[k] = rest ? "<b>그 밖의 병력</b>\n" + string.Join(", ", groups.Skip(i).Select(g => $"{Name(g.Key)} {g.Count()}")) : $"<b>{Name(groups[i].Key)}</b>\n{count}기\n누르면 따라봅니다";
-        }
+        for (int i = 0; i < SQUADS; i++) DrawSquad(team, i, army);
+        var guards = army.Where(u => u.botTower).ToList();
+        towerLine[team].text = guards.Count == 0 ? "" : "<b>감시탑 분견대</b>  " + string.Join(", ", guards.GroupBy(u => u.unitType).Select(g => $"{Name(g.Key)} {g.Count()}"));
 
         var orders = SpawnManager.I.Orders(tag);
         for (int i = 0; i < QUEUE; i++)
@@ -1052,6 +1036,70 @@ public class Spectator : MonoBehaviour
         }
     }
 
+    // 분대 한 칸: 할 일과 구성원. 구성원은 종류별 초상과 수로 보여 준다.
+    private void DrawSquad(int team, int index, List<UnitController> army)
+    {
+        int head = team * SQUADS + index;
+        var squad = BotSquads.Get(team, index);
+        var members = army.Where(u => u.botSquad == index && !u.botTower).ToList();
+        string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
+                      squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
+        string where = squad.target != null ? BaseNames.Of(squad.target) : "";
+        float strength = 0f;
+        foreach (var u in members)
+            if (ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
+        squadHead[head].text = members.Count > 0 ? $"<b>{BotSquads.Names[index]}</b> {members.Count}({strength:0}): {task} {where}" : $"<b>{BotSquads.Names[index]}</b> 없음";
+        squadBack[head].color = ShownSquad(team) == index ? Ltk.Gold : Ltk.Card; // 따라보는 분대
+
+        var groups = members.GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).ToList();
+        squadTip[head] = members.Count == 0 ? null : $"<b>{BotSquads.Names[index]}</b> {members.Count}기 · 남은 체력 {Mathf.RoundToInt(100f * members.Sum(u => u.currentHP) / Mathf.Max(1f, members.Sum(u => u.maxHP)))}%\n" +
+                         string.Join(", ", groups.Select(g => $"{Name(g.Key)} {g.Count()}")) + "\n누르면 이 분대를 따라봅니다";
+        for (int m = 0; m < MEMBERS; m++)
+        {
+            int k = team * ROSTER + index * MEMBERS + m;
+            bool rest = m == MEMBERS - 1 && groups.Count > MEMBERS;
+            bool show = m < groups.Count;
+            roster[k].gameObject.SetActive(show);
+            rosterTip[k] = null;
+            if (!show) continue;
+            var data = Data(groups[m].Key);
+            Sprite face = groups[m].First().LinkedData?.icon;
+            if (face == null) face = data != null ? data.icon : null;
+            rosterType[k] = groups[m].Key;
+            roster[k].sprite = rest || face == null ? Ltk.Flat : face;
+            roster[k].color = rest || face == null ? (Color)Ltk.Shade : Color.white;
+            int count = rest ? groups.Skip(m).Sum(g => g.Count()) : groups[m].Count();
+            rosterCount[k].text = rest ? $"+{count}" : $"<b>{count}</b>";
+            rosterTip[k] = rest ? "<b>그 밖의 구성원</b>\n" + string.Join(", ", groups.Skip(m).Select(g => $"{Name(g.Key)} {g.Count()}"))
+                                : $"<b>{Name(groups[m].Key)}</b> ({BotSquads.Names[index]})\n{count}기 · 누르면 따라봅니다";
+        }
+    }
+
+    // 지금 따라보는 분대의 번호. 분대를 보고 있지 않으면 -1
+    private int ShownSquad(int team)
+    {
+        if (mode != (team == 0 ? View.MyMain : View.EnemyMain)) return -1;
+        int pick = squadPick[team];
+        return pick >= 0 && BotSquads.Get(team, pick).size > 0 ? pick : Largest(team);
+    }
+
+    // 따라보는 분대의 구성원인가. 전장에 고리를 그릴 때 쓴다.
+    public static bool InShownSquad(UnitController u)
+    {
+        if (instance == null || !Active || u.botSquad < 0 || u.botTower) return false;
+        return instance.ShownSquad(u.CompareTag("Enemy") ? 1 : 0) == u.botSquad;
+    }
+
+    private void ShowSquad(int team, int index)
+    {
+        if (BotSquads.Get(team, index).size <= 0) return;
+        borrowed = direct = false;
+        squadPick[team] = index;
+        mode = team == 0 ? View.MyMain : View.EnemyMain;
+        size = Mathf.Min(size, 16f);
+        timer = 0f; // 고른 칸의 색을 바로 바꾼다
+    }
+
     // 그림 칸에 마우스를 올리면 무엇인지 알려 준다.
     private bool PanelTip(out string words, out int team)
     {
@@ -1063,6 +1111,8 @@ public class Spectator : MonoBehaviour
             if (rosterTip[k] != null && Over(roster[k])) { words = rosterTip[k]; team = k / ROSTER; return true; }
         for (int k = 0; k < QUEUE * 2; k++)
             if (queueTip[k] != null && Over(queue[k])) { words = queueTip[k]; team = k / QUEUE; return true; }
+        for (int k = 0; k < SQUADS * 2; k++)
+            if (squadTip[k] != null && Over(squadHead[k])) { words = squadTip[k]; team = k / SQUADS; return true; }
         return false;
     }
 
