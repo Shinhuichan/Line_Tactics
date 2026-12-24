@@ -78,6 +78,11 @@ public class MenuUI : MonoBehaviour
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);
+        if (page == Page.Codex && tab < 3)
+        {
+            int step = Input.GetKeyDown(KeyCode.RightArrow) ? 1 : Input.GetKeyDown(KeyCode.LeftArrow) ? -1 : 0;
+            if (step != 0) Turn(step);
+        }
     }
 
     private void Toggle(Page next)
@@ -172,7 +177,7 @@ public class MenuUI : MonoBehaviour
 
     private void DrawCodex()
     {
-        if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); }
+        if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); detailed = PlayerPrefs.GetInt("lt.codex.detail", 0) == 1; }
         string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
         for (int i = 0; i < tabs.Length; i++)
         {
@@ -198,6 +203,16 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Detail(current, entries);
+    }
+
+    // 방향키로 항목 넘기기
+    private void Turn(int step)
+    {
+        var entries = Entries((UnitRace)tab);
+        if (entries.Count == 0) return;
+        int at = Mathf.Max(0, entries.FindIndex(e => e.data == chosen));
+        chosen = entries[(at + step + entries.Count) % entries.Count].data;
+        Draw();
     }
 
     private int dexRace = -1, dexPlan;
@@ -314,7 +329,7 @@ public class MenuUI : MonoBehaviour
         Ltk.Text(card, 190f, 22f, 300f, 48f, d.unitName, 34f, Ltk.Ink);
         string guide = entry.kind == "본진" || entry.kind == "확장 거점" ? UnitGuide.Base(entry.kind == "확장 거점", d.race) : UnitGuide.Of(d.type);
         if (guide != null)
-            Ltk.Button(card, 500f, 22f, 170f, 46f, detailed ? "능력치 보기" : "자세한 설명", Ltk.Gold, Ltk.Ink, () => { detailed = !detailed; Draw(); }, 20f);
+            Ltk.Button(card, 500f, 22f, 170f, 46f, detailed ? "능력치 보기" : "자세한 설명", Ltk.Gold, Ltk.Ink, () => { detailed = !detailed; PlayerPrefs.SetInt("lt.codex.detail", detailed ? 1 : 0); Draw(); }, 20f);
 
         var tags = new List<(string, Color)> { (entry.kind, Ltk.Purple) };
         bool idle = UnitKinds.CannotAttack(d.type) || entry.kind == "본진" || entry.kind == "확장 거점";

@@ -32,6 +32,7 @@ public class StrategyDirector : MonoBehaviour
     {
         BotSquads.Reset();
         CastleCare.Reset();
+        SurrenderCare.Reset();
         for (int team = 0; team < 2; team++)
         {
             attacking[team] = split[team] = false;

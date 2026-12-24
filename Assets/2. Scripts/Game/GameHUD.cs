@@ -28,6 +28,7 @@ public class GameHUD : MonoBehaviour
     private int decayStage;
     private float idleCooldown, fullCooldown, oilCooldown;
     private bool baseWarned, leaveArmed, surrenderArmed;
+    private float giveUpUntil = -1f;
     private int myArmy, enemyArmy;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
@@ -77,6 +78,7 @@ public class GameHUD : MonoBehaviour
         places.Clear();
         decayStage = 0;
         baseWarned = leaveArmed = surrenderArmed = false;
+        giveUpUntil = -1f;
         found.Clear();
         watched.Clear();
         announced = false;
@@ -108,8 +110,16 @@ public class GameHUD : MonoBehaviour
         researchSource = UpgradeManager.I;
         researchSource.OnResearched += (data, team) =>
         {
-            if (team == "Player" && !Spectator.Active) AddAlert($"연구 완료: {data.upgradeName}");
+            if (team == "Player" && !Spectator.Active) AddAlert($"연구 완료: {data.upgradeName}" + Effect(data.description));
         };
+    }
+
+    // 알림 한 줄에 들어갈 만큼만 효과를 덧붙인다.
+    private static string Effect(string description)
+    {
+        if (string.IsNullOrEmpty(description)) return "";
+        string line = description.Replace("\\n", "\n").Split('\n')[0].Trim();
+        return line.Length == 0 || line.Length > 34 ? "" : " · " + line;
     }
 
     // 7 판이 시작되면 상대를 알려 준다. 8 M 키를 누르면 소리 상태를 알려 준다.
@@ -159,6 +169,7 @@ public class GameHUD : MonoBehaviour
     {
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
         if (GameManager.I != null && GameManager.I.IsGameOver && !resultFolded && Input.GetKeyDown(KeyCode.V)) resultView = (resultView + 1) % 3;
+        if (GameManager.I != null && GameManager.I.IsGameOver && !resultFolded && Input.GetKeyDown(KeyCode.C)) copyAsked = true;
         if (GameManager.I != null && GameManager.I.IsGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen) Clean = !Clean; // 관전 중에도 된다
@@ -628,14 +639,25 @@ public class GameHUD : MonoBehaviour
         oilCooldown -= 0.5f;
         if (oilCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.maxOil > 0 && ResourceManager.I.currentOil >= ResourceManager.I.maxOil)
         {
-            AddAlert("기름 창고가 가득 찼습니다");
+            AddAlert("기름 창고가 가득 찼습니다" + StoreHint());
             oilCooldown = 60f;
         }
         if (fullCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.currentIron >= ResourceManager.I.maxIron)
         {
-            AddAlert("철재 창고가 가득 찼습니다");
+            AddAlert("철재 창고가 가득 찼습니다" + StoreHint());
             fullCooldown = 45f;
         }
+    }
+
+    private static string StoreHint()
+    {
+        var upgrades = UpgradeManager.I;
+        if (upgrades != null)
+            foreach (var u in upgrades.allUpgrades)
+                if (u != null && u.specialAbilityKey != null && u.specialAbilityKey.StartsWith("STORE_") &&
+                    upgrades.IsResearchable(u, "Player") && !upgrades.IsResearching(u, "Player"))
+                    return " (창고 증축 연구로 늘릴 수 있음)";
+        return "";
     }
 
     private void ProduceByKey(int index, bool five)
@@ -867,11 +889,15 @@ public class GameHUD : MonoBehaviour
         if (over == null) return;
 
         inside.Clear();
+        float health = 0f;
+        int ailing = 0;
         void Count(UnitController u)
         {
             string name = u.LinkedData != null ? u.LinkedData.unitName : u.unitType.ToString();
             inside.TryGetValue(name, out int n);
             inside[name] = n + 1;
+            health += u.maxHP > 0f ? u.currentHP / u.maxHP : 0f;
+            if (u.HasAilment) ailing++;
         }
         foreach (var u in over.garrisonedUnits)
             if (u != null && !u.isDead) Count(u);
@@ -882,6 +908,7 @@ public class GameHUD : MonoBehaviour
 
         var text = new System.Text.StringBuilder(sheltered > 0 ? $"안에서 버티는 중 {sheltered}명" : "버티는 병력 없음");
         foreach (var pair in inside) text.Append('\n').Append(pair.Key).Append(' ').Append(pair.Value);
+        if (sheltered > 0) text.Append($"\n평균 체력 {Mathf.RoundToInt(100f * health / sheltered)}%").Append(ailing > 0 ? $" · 상태 이상 {ailing}명" : "");
         if (guards > 0) text.Append($"\n수비병 {guards}명");
 
         var style = new GUIStyle(GUI.skin.box) { fontSize = 18, alignment = TextAnchor.UpperLeft, wordWrap = false, padding = new RectOffset(12, 12, 8, 8) };
@@ -1154,12 +1181,25 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
     }
 
+    private static bool AutoPause
+    {
+        get => PlayerPrefs.GetInt("lt.autopause", 1) == 1;
+        set => PlayerPrefs.SetInt("lt.autopause", value ? 1 : 0);
+    }
+
+    // 혼자 하는 판에서 다른 창으로 넘어가면 멈춘다.
+    private void OnApplicationFocus(bool focused)
+    {
+        if (focused || Versus.Active || !Playing || Arena.Enabled || GameSettings.MenuOpen || Time.timeScale == 0f || TimeManager.I == null || !AutoPause) return;
+        TimeManager.I.TogglePause();
+    }
+
     private void DrawPause(float width)
     {
         const float W = 560f, B = 182f;
         float left = (width - W) * 0.5f;
-        HudBlock.Add(new Rect(left - 12f, 428f, W + 24f, 182f));
-        GUI.Box(new Rect(left - 12f, 428f, W + 24f, 182f), "");
+        HudBlock.Add(new Rect(left - 12f, 428f, W + 24f, 238f));
+        GUI.Box(new Rect(left - 12f, 428f, W + 24f, 238f), "");
         GUI.Box(new Rect(left, 440f, W, 44f), "일시정지 (Space로 계속)");
         if (HudBlock.Button(new Rect(left, 492f, B, 50f), "계속하기")) { surrenderArmed = leaveArmed = false; TimeManager.I.TogglePause(); }
         if (HudBlock.Button(new Rect(left + 189f, 492f, B, 50f), "환경설정")) MenuUI.ToggleSettings();
@@ -1168,7 +1208,7 @@ public class GameHUD : MonoBehaviour
         if (!Arena.Enabled && HudBlock.Button(new Rect(left, 548f, 277f, 50f), surrenderArmed ? "한 번 더: 항복" : "항복"))
         {
             if (!surrenderArmed) { surrenderArmed = true; leaveArmed = false; }
-            else { surrenderArmed = false; GameManager.I.OnGameEnd(false); }
+            else { surrenderArmed = false; SurrenderCare.Give("Player"); }
         }
         float x = Arena.Enabled ? left + 141f : left + 283f;
         if (HudBlock.Button(new Rect(x, 548f, 277f, 50f), leaveArmed ? "한 번 더: 로비로 나가기" : "로비로"))
@@ -1176,9 +1216,11 @@ public class GameHUD : MonoBehaviour
             if (!leaveArmed) { leaveArmed = true; surrenderArmed = false; }
             else { leaveArmed = false; TimeManager.I.TogglePause(); BackToLobby(); }
         }
+        if (HudBlock.Button(new Rect(left, 604f, 277f, 50f), $"BOT 항복: {(SurrenderCare.Enabled ? "켬" : "끔")}")) SurrenderCare.Enabled = !SurrenderCare.Enabled;
+        if (HudBlock.Button(new Rect(left + 283f, 604f, 277f, 50f), $"창 벗어나면 정지: {(AutoPause ? "켬" : "끔")}")) AutoPause = !AutoPause;
         HudBlock.Add(new Rect(left - 12f, 388f, W + 24f, 36f));
-        GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개");
-        DrawHistory(left, 620f, W);
+        GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개 · 분당 채집 {MatchStats.Sides[0].outputNow:0}");
+        DrawHistory(left, 676f, W);
     }
 
     // 지난 알림. 누르면 그곳을 본다.
@@ -1200,6 +1242,16 @@ public class GameHUD : MonoBehaviour
         if (Versus.Active) { DrawVersusBar(width); return; }
         string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
         if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * 62f - 34f, 10f, 92f, 38f), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+        // 눈에 잘 띄는 항복 단추. 잘못 누르지 않게 두 번 눌러야 한다.
+        if (!Spectator.Active && !Arena.Enabled && Playing)
+        {
+            bool armed = Time.unscaledTime < giveUpUntil;
+            if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * 62f - 122f, 10f, 80f, 38f), armed ? "확인?" : "항복"))
+            {
+                if (armed) SurrenderCare.Give("Player");
+                giveUpUntil = armed ? -1f : Time.unscaledTime + 4f;
+            }
+        }
         for (int i = 0; i < labels.Length; i++)
         {
             bool current = i >= 1 && i <= 4 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
@@ -1331,6 +1383,8 @@ public class GameHUD : MonoBehaviour
         var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
+        if (SurrenderCare.Who != null && !Versus.Active)
+            headline = watched ? (win ? "내 편 승리 (적이 항복)" : "적 편 승리 (내 편이 항복)") : win ? "승리: 적이 항복했습니다" : "패배: 항복했습니다";
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
         if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
@@ -1411,11 +1465,12 @@ public class GameHUD : MonoBehaviour
     private int resultView; // 0 표, 1 병력 추이, 2 복기 연표
     private Vector2 timelineScroll;
     private float copiedAt = -9f;
+    private bool copyAsked, timelineBrief;
 
     private void DrawResultTools(Rect box, string headline, MatchStats.Side a, MatchStats.Side b)
     {
         if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), resultView == 0 ? "병력 추이 (V)" : resultView == 1 ? "복기 연표 (V)" : "표 (V)")) resultView = (resultView + 1) % 3;
-        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사"))
+        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사 (C)") || copyAsked)
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {(Versus.Active ? "멀티 대전" : Difficulty.Label)}\n" +
                 $"{Spectator.SideName(0)} {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
@@ -1423,27 +1478,36 @@ public class GameHUD : MonoBehaviour
                 (Versus.Active ? "" : $"적 전략 {StrategyDirector.EnemyPlanName} · ") + $"감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초" +
                 Story();
             copiedAt = Time.unscaledTime;
+            copyAsked = false;
         }
     }
 
-    private PowerGraph resultGraph;
+    private PowerGraph resultGraph, resultOutput;
 
     // 시간에 따른 양쪽 전투력. 파랑이 내 편, 빨강(색약 표시는 주황)이 적이다.
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
-        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 344f);
+        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, 270f);
         GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"전투력 흐름 (파랑: {Spectator.SideName(0)}, {(TeamColors.ColorBlind ? "주황" : "빨강")}: {Spectator.SideName(1)}, 점선: 거점을 잃은 때)");
         if (resultGraph == null) resultGraph = new PowerGraph(Mathf.RoundToInt(area.width), Mathf.RoundToInt(area.height - 34f));
         resultGraph.Refresh();
         GUI.DrawTexture(new Rect(area.x, area.y, area.width, area.height - 34f), resultGraph.Picture);
         GUI.Label(new Rect(area.x, area.yMax - 30f, area.width, 28f),
                   $"세로 맨 위 {resultGraph.Top:0}   최고 전투력 {a.peakPower:0} : {b.peakPower:0}   최다 병력 {a.peakArmy} : {b.peakArmy}");
+        var under = new Rect(area.x, area.yMax + 44f, area.width, 180f);
+        GUI.Label(new Rect(under.x, under.y - 34f, under.width, 30f), "생산력 흐름 (분당 캐낸 철재와 기름)");
+        if (resultOutput == null) resultOutput = new PowerGraph(Mathf.RoundToInt(under.width), Mathf.RoundToInt(under.height), true);
+        resultOutput.Refresh();
+        GUI.DrawTexture(under, resultOutput.Picture);
+        GUI.Label(new Rect(under.x, under.yMax + 2f, under.width, 28f), $"세로 맨 위 {resultOutput.Top:0}   최고 생산력 {a.peakOutput:0} : {b.peakOutput:0}");
     }
 
     // 흐름이 갈린 일을 시간순으로. 왼쪽이 내 편, 오른쪽이 적이다.
     private void DrawTimeline(Rect box)
     {
         var list = MatchStats.Timeline;
+        if (HudBlock.Button(new Rect(box.xMax - 150f, box.y + 120f, 130f, 34f), timelineBrief ? "모두 보기" : "연구 빼기")) { timelineBrief = !timelineBrief; timelineScroll = Vector2.zero; }
+        if (timelineBrief) list = list.FindAll(m => !m.text.StartsWith("연구:"));
         var area = new Rect(box.x + 20f, box.y + 158f, box.width - 40f, 538f);
         var time = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         var text = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 18, clipping = TextClipping.Clip };
@@ -1455,7 +1519,8 @@ public class GameHUD : MonoBehaviour
         GUI.Label(new Rect(box.x, box.y + 124f, box.width, 30f),
                   $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 {Spectator.SideName(0)}, 오른쪽 {Spectator.SideName(1)}", time);
         // 교전은 끝난 뒤에 적히므로 시작 시각으로 다시 줄 세운다.
-        if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }
+        if (timelineBrief) list.Sort((p, q) => p.at.CompareTo(q.at)); // 거른 목록은 복사본이라 매번 세운다
+        else if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }
         const float ROW = 32f;
         timelineScroll = GUI.BeginScrollView(area, timelineScroll, new Rect(0f, 0f, area.width - 24f, list.Count * ROW));
         float side = (area.width - 24f - 100f) * 0.5f;
@@ -1525,7 +1590,35 @@ public class GameHUD : MonoBehaviour
         if (Versus.Active) return career = $"멀티 전적 {VersusRecord.Line()}";
         string race = RaceName(GameManager.I.playerRace);
         var total = StatsDatabase.Total(StatsDatabase.Load(), race, Arena.Enabled ? StatsDatabase.BOT : StatsDatabase.PLAYED);
-        return career = $"{race} 통산 {total.wins}승 {total.losses}패";
+        return career = $"{race} 통산 {total.wins}승 {total.losses}패" + (Arena.Enabled ? "" : Streak(race));
+    }
+
+    // 방금 끝난 판까지 이어진 연승, 그리고 가장 빠른 승리였는지
+    private static string Streak(string race)
+    {
+        if (Challenge.Active || Practice.Active || Modes.Active) return "";
+        var matches = StatsDatabase.Load().matches;
+        int run = 0;
+        for (int i = matches.Count - 1; i >= 0; i--)
+        {
+            var m = matches[i];
+            if (m.mine == null || m.mine.control != StatsDatabase.PLAYED) continue;
+            if (!m.mine.won) break;
+            run++;
+        }
+        string text = run >= 2 ? $"   |   {run}연승" : "";
+        if (matches.Count == 0) return text;
+        var last = matches[matches.Count - 1];
+        if (last.mine == null || !last.mine.won || last.mine.control != StatsDatabase.PLAYED || SurrenderCare.Who != null) return text;
+        bool earlier = false;
+        for (int i = 0; i < matches.Count - 1; i++)
+        {
+            var m = matches[i];
+            if (m.mine == null || !m.mine.won || m.mine.race != race || m.mine.control != StatsDatabase.PLAYED) continue;
+            if (m.seconds <= last.seconds) return text;
+            earlier = true;
+        }
+        return earlier ? text + "   |   최단 승리 갱신" : text;
     }
 
     private static GUIStyle Tinted(GUIStyle style, Color color)

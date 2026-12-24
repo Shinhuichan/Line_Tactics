@@ -107,6 +107,7 @@ public class PlayerProductionManager : MonoBehaviour
         if (workerTimer < 0.5f) return;
         workerTimer = 0f;
         if (brain.autoPlay) CastleCare.Run(brain.myTeamTag);
+        if (brain.autoPlay) SurrenderCare.Run(brain.myTeamTag, care.Count);
         if (brain.autoPlay && Difficulty.Researches(0)) RaceUpgrades.BotStorage(brain.myTeamTag);
         savingForBase = brain.autoPlay && ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
         bool mayHire = !savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag);

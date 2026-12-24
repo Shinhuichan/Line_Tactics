@@ -11,7 +11,7 @@ public static class RoadWorks
     public static int Price => Challenge.WorkPrice(PRICE); // 지금 판의 값
     // 목책 그림이 덮어야 하는 반폭. 지상 유닛이 걷는 길은 가운데 선에서 3 안쪽이다.
     public const float WALL_HALF = 3.5f;
-    public const float BUILD_SECONDS = 8f, SHRINE_RADIUS = 6f, TURRET_RANGE = 4f, SHRINE_RATE = 16f;
+    public const float BUILD_SECONDS = 8f, SHRINE_RADIUS = 9f, TURRET_RANGE = 4f, SHRINE_RATE = 16f;
     private const float HOME_RADIUS = 8f, SPOT_RADIUS = 7f;
 
     public class Segment
