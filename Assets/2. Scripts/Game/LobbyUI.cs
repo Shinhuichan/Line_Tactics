@@ -55,7 +55,7 @@ public class LobbyUI : MonoBehaviour
         var game = GameManager.I;
         if (game == null || Ltk.Font == null) return;
         if (canvas == null) canvas = Ltk.Canvas(transform, "LtkLobby", 390);
-        // 연속 대전의 다음 판은 로비를 거치지 않는다. 판 사이에는 종족 카드를 가리고 안내만 띄운다.
+        // 연속 대전의 다음 판은 로비를 거치지 않는다. 판 사이에는 종족 선택 UI를 빼고 안내만 띄운다.
         bool between = Arena.HasNext && Arena.Played > 0;
         canvas.gameObject.SetActive(!game.isGameStarted);
         if (game.isGameStarted) return;
@@ -86,10 +86,8 @@ public class LobbyUI : MonoBehaviour
     private void DrawBetween()
     {
         Clear();
-        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.17f, 0.2f, 0.19f, 1f), false).rectTransform;
-        back.anchorMin = Vector2.zero; back.anchorMax = Vector2.one;
-        back.pivot = new Vector2(0.5f, 0.5f);
-        back.anchoredPosition = back.sizeDelta = Vector2.zero;
+        var cards = FindFirstObjectByType<RaceSelectionUI>();
+        if (cards != null) cards.HideChoices();
         var panel = Column(660f, 380f, 600f, 240f);
         Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 110f, 560f, 40f, $"{Arena.Played + 1} / {Arena.Games}판", 30f, Ltk.Purple, TextAlignmentOptions.Center);

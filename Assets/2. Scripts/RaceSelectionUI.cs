@@ -9,6 +9,29 @@ public class RaceSelectionUI : MonoBehaviour
     public TextMeshProUGUI raceTitleText;
     public TextMeshProUGUI raceDescText;
 
+    // 씬에 영어로 적힌 종족 카드와 설명 자리의 글을 한글로 바꾼다. 씬 파일은 고치지 않는다.
+    private void Start()
+    {
+        if (panelRoot != null)
+            foreach (var label in panelRoot.GetComponentsInChildren<TextMeshProUGUI>(true))
+            {
+                string name = label.transform.parent != null ? label.transform.parent.name : "";
+                if (name == "Btn_Humanic") label.text = "휴머닉";
+                else if (name == "Btn_Demonic") label.text = "데모닉";
+                else if (name == "Btn_Angelic") label.text = "엔젤릭";
+                else if (name == "Btn_Randomize") label.text = "무작위";
+            }
+        if (raceTitleText != null) raceTitleText.text = "";
+        if (raceDescText != null) raceDescText.text = "종족에 마우스를 올리면 설명이 나옵니다.";
+    }
+
+    // 연속 대전의 판 사이: 화면 그림은 두고 고르는 것들만 감춘다.
+    public void HideChoices()
+    {
+        if (panelRoot == null) return;
+        foreach (Transform child in panelRoot.transform) child.gameObject.SetActive(false);
+    }
+
     public void UpdateDescription(string race)
     {
         switch (race)
