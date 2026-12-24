@@ -75,6 +75,7 @@ public class Spectator : MonoBehaviour
     private void Awake()
     {
         panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1;
+        for (int t = 0; t < 2; t++) seatView[t] = Mathf.Clamp(PlayerPrefs.GetInt(SEAT_KEY[t], ALL), ALL, SECOND);
         SetPace(PlayerPrefs.GetInt("lt.watch.pace", 0));
     }
 
@@ -208,7 +209,59 @@ public class Spectator : MonoBehaviour
     private int Lost(int team) => Versus.Watching ? MatchStats.Sides[team].lostArmy + MatchStats.Sides[team].lostWorkers : lost[team];
     private void Count(UnitController u)
     {
-        if (u != null && !u.IsStaticUnit && !u.isDecoy && !UnitKinds.IsDrone(u.unitType)) lost[u.CompareTag("Enemy") ? 1 : 0]++;
+        if (u == null || u.IsStaticUnit || u.isDecoy || UnitKinds.IsDrone(u.unitType)) return;
+        int team = u.CompareTag("Enemy") ? 1 : 0;
+        lost[team]++;
+        if (u.mate) lostMate[team]++;
+    }
+
+    // 2대2 관전: 편마다 합계, 1번(본진), 2번(팀원) 가운데 골라 본다.
+    private const int ALL = 0, FIRST = 1, SECOND = 2;
+    private static readonly string[] SEAT_KEY = { "lt.watch.seat0", "lt.watch.seat1" };
+    private readonly int[] seatView = new int[2], lostMate = new int[2];
+    private readonly Button[] seatTabs = new Button[6];
+    private readonly int[] groupOf = new int[BotSquads.COUNT * 2]; // 분대 칸에 무엇이 있는가: -1 분대, 0 1번 병력, 1 2번 병력
+
+    private static bool TeamView => LaneMap.Team && !Versus.Watching;
+    private int Seat(int team) => TeamView ? seatView[team] : ALL;
+    private static bool Fits(int seat, UnitController u) => seat == ALL || u.mate == (seat == SECOND);
+    private static bool Fits(int seat, BaseController b) => seat == ALL || TeamMate.Owns(b) == (seat == SECOND);
+    private static string RaceWord(UnitRace race) => race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉";
+
+    private void ChooseSeat(int team, int seat)
+    {
+        seatView[team] = seat;
+        PlayerPrefs.SetInt(SEAT_KEY[team], seat);
+        earned[team].Clear();
+        homePick[team] = -1;
+        PaintTabs(team);
+        timer = 0f;
+    }
+
+    private void PaintTabs(int team)
+    {
+        for (int i = 0; i < 3; i++)
+        {
+            var tab = seatTabs[team * 3 + i];
+            if (tab == null) continue;
+            bool on = seatView[team] == i;
+            tab.image.color = on ? (team == 0 ? Ltk.Blue : Ltk.Red) : Ltk.Card;
+            tab.GetComponentInChildren<TextMeshProUGUI>().color = on ? Ltk.Cream : Ltk.Ink;
+        }
+    }
+
+    // 지금 고른 자리의 자원
+    private static Vector2Int Funds(int team, int seat)
+    {
+        var mate = TeamView ? TeamMate.Of(team == 0 ? "Player" : "Enemy") : null;
+        int iron = 0, oil = 0;
+        if (seat != SECOND)
+        {
+            iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
+            oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
+        }
+        if (seat != FIRST && mate != null) { iron += mate.iron; oil += mate.oil; }
+        return new Vector2Int(iron, oil);
     }
     private readonly Dictionary<UnitType, string> names = new Dictionary<UnitType, string>();
 
@@ -671,7 +724,7 @@ public class Spectator : MonoBehaviour
 
     private void NextBase(int team)
     {
-        var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag(team == 0 ? "Player" : "Enemy"));
+        var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag(team == 0 ? "Player" : "Enemy") && Fits(Seat(team), b));
         if (places.Count == 0) return;
         places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost)); // 본진이 맨 앞
         homePick[team] = homePick[team] < 0 ? 0 : (homePick[team] + 1) % places.Count;
@@ -748,12 +801,15 @@ public class Spectator : MonoBehaviour
     private bool PanelClick()
     {
         if (canvas == null || !canvas.enabled) return false;
+        foreach (var tab in seatTabs)
+            if (tab != null && Over(tab.image)) return true; // 자리 고르기 단추 뒤의 유닛은 고르지 않는다
         for (int k = 0; k < STATS * 2; k++)
         {
             if (!Over(statIcon[k]) && !Over(stat[k])) continue;
             int team = k / STATS, what = k % STATS;
             if (what == 2) Remember(() => NextBase(team));
-            else if (what == 3) Remember(() => Visit(team, u => UnitKinds.IsWorker(u.unitType), ref workerPick[team]));
+            else if (what == 3) Remember(() => Visit(team, u => Fits(Seat(team), u) && UnitKinds.IsWorker(u.unitType), ref workerPick[team]));
+            else if (what >= 4 && Seat(team) == SECOND) Remember(() => Visit(team, u => u.mate && !UnitKinds.IsWorker(u.unitType), ref workerPick[team]));
             else if (what >= 4) Remember(() => NextMain(team));
             return true;
         }
@@ -763,7 +819,8 @@ public class Spectator : MonoBehaviour
             int team = k / ROSTER, squad = k % ROSTER / MEMBERS;
             var type = rosterType[k];
             typePick.TryGetValue(type, out int pick);
-            Remember(() => Visit(team, u => u.unitType == type && u.botSquad == squad && !u.botTower, ref pick));
+            int owner = groupOf[team * SQUADS + squad];
+            Remember(() => Visit(team, u => u.unitType == type && (owner < 0 ? !u.mate && u.botSquad == squad && !u.botTower : u.mate == (owner == 1)), ref pick));
             typePick[type] = pick;
             return true;
         }
@@ -771,7 +828,9 @@ public class Spectator : MonoBehaviour
         {
             if (!Over(squadHead[k])) continue;
             int team = k / SQUADS, squad = k % SQUADS;
-            Remember(() => ShowSquad(team, squad));
+            int owner = groupOf[k];
+            if (owner < 0) Remember(() => ShowSquad(team, squad));
+            else Remember(() => Visit(team, u => u.mate == (owner == 1) && !UnitKinds.IsWorker(u.unitType), ref workerPick[team]));
             return true;
         }
         return false;
@@ -966,8 +1025,22 @@ public class Spectator : MonoBehaviour
             var rect = (RectTransform)box.transform;
             rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
             rect.anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -130f);
-            var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
-            Ltk.Text(head.transform, 8f, 4f, 294f, 32f, SideName(team), 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            if (TeamView)
+            {
+                string tag = team == 0 ? "Player" : "Enemy";
+                string[] labels = { SideName(team) + " 합계", "1번 " + LaneMap.Name(LaneMap.MainLane(tag)), "2번 " + LaneMap.Name(LaneMap.MateLane(tag)) };
+                for (int i = 0; i < 3; i++)
+                {
+                    int column = team, choice = i;
+                    seatTabs[team * 3 + i] = Ltk.Button(rect, 10f + i * 104f, 10f, 102f, 40f, labels[i], Ltk.Card, Ltk.Ink, () => ChooseSeat(column, choice), 19f);
+                }
+                PaintTabs(team);
+            }
+            else
+            {
+                var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
+                Ltk.Text(head.transform, 8f, 4f, 294f, 32f, SideName(team), 24f, Ltk.Cream, TextAlignmentOptions.Center);
+            }
             BuildPanel(rect, team);
             BuildTech(team);
         }
@@ -1134,85 +1207,128 @@ public class Spectator : MonoBehaviour
     private void Describe(int team)
     {
         string tag = team == 0 ? "Player" : "Enemy";
+        int seat = Seat(team);
+        var mate = TeamView ? TeamMate.Of(tag) : null;
         var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
-        raceLine[team].text = $"<b>{(race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉")}</b>" + (Replay.Playing ? Replay.ArenaTape || team == 1 ? $" · {Replay.Plan(team)}" : "" : Versus.Watching ? "" : $" · {(team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName)}");
-        int iron = team == 0 ? ResourceManager.I.currentIron : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0;
-        int oil = team == 0 ? ResourceManager.I.currentOil : EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0;
+        string plan = Replay.Playing ? Replay.ArenaTape || team == 1 ? Replay.Plan(team) : "" : Versus.Watching ? "" : team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName;
+        if (mate != null && seat == SECOND) { race = mate.Race; plan = mate.PlanName; }
+        raceLine[team].text = mate != null && seat == ALL ? $"<b>{RaceWord(race)} + {RaceWord(mate.Race)}</b>"
+            : $"<b>{RaceWord(race)}</b>" + (string.IsNullOrEmpty(plan) ? "" : $" · {plan}");
+        var funds = Funds(team, seat);
 
-        var units = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag(tag) && !u.IsStaticUnit).ToList();
+        var units = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag(tag) && !u.IsStaticUnit && Fits(seat, u)).ToList();
         var workers = units.Count(u => UnitKinds.IsWorker(u.unitType));
         var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();
-        int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag));
-        int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count(u => u != null && !UnitKinds.IsWorker(u.unitType)));
+        int bases = BaseController.activeBases.Count(b => b != null && b.CompareTag(tag) && Fits(seat, b));
+        int hidden = BaseController.activeBases.Where(b => b != null && b.CompareTag(tag)).Sum(b => b.garrisonedUnits.Count(u => u != null && !UnitKinds.IsWorker(u.unitType) && Fits(seat, u)));
         var total = MatchStats.Sides[team];
+        int gotIron = total.iron, gotOil = total.oil;
+        if (mate != null && seat == FIRST) { gotIron -= mate.MinedIron; gotOil -= mate.MinedOil; }
+        else if (mate != null && seat == SECOND) { gotIron = mate.MinedIron; gotOil = mate.MinedOil; }
         var strategy = team == 0 ? FindFirstObjectByType<PlayerBot>()?.Strategy : FindFirstObjectByType<EnemyBot>()?.Strategy;
         int recommended = strategy != null ? WorkerCare.Recommended(tag, strategy.idealWorkerCount) : 0;
-        int rich = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position));
-        var rate = Income(team, total.iron, total.oil);
+        if (mate != null && seat == SECOND) recommended = mate.WantedWorkers;
+        else if (mate != null && seat == ALL && recommended > 0) recommended += mate.WantedWorkers;
+        int rich = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(tag) && Fits(seat, b) && ConstructionManager.IsCenter(b.transform.position));
+        var rate = Income(team, gotIron, gotOil);
         int moving = 0;
-        for (int i = 0; i < BotSquads.COUNT; i++) if (BotSquads.Get(team, i).size > 0) moving++;
+        if (seat != SECOND)
+            for (int i = 0; i < BotSquads.COUNT; i++) if (BotSquads.Get(team, i).size > 0) moving++;
+        if (seat != FIRST && mate != null && army.Any(u => u.mate)) moving++;
 
-        // 상대보다 앞선 수치는 주황색으로
+        // 상대의 같은 자리보다 앞선 수치는 주황색으로
         var rival = team == 0 ? "Enemy" : "Player";
-        int rivalIron = team == 0 ? EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0 : ResourceManager.I.currentIron;
-        int rivalOil = team == 0 ? EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0 : ResourceManager.I.currentOil;
-        int rivalBases = BaseController.activeBases.Count(b => b != null && b.CompareTag(rival));
-        int rivalWorkers = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && UnitKinds.IsWorker(u.unitType));
-        int rivalArmy = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && !UnitKinds.IsWorker(u.unitType));
+        var rivalFunds = Funds(1 - team, seat);
+        int rivalBases = BaseController.activeBases.Count(b => b != null && b.CompareTag(rival) && Fits(seat, b));
+        int rivalWorkers = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && Fits(seat, u) && UnitKinds.IsWorker(u.unitType));
+        int rivalArmy = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && Fits(seat, u) && !UnitKinds.IsWorker(u.unitType));
         string Lead(int mine, int theirs) => mine > theirs ? $"<color=#C45A00><b>{mine}</b></color>" : $"<b>{mine}</b>";
         int s = team * STATS;
-        stat[s].text = $"{Lead(iron, rivalIron)}\n<size=80%>+{rate.x:0}/초</size>";
-        stat[s + 1].text = $"{Lead(oil, rivalOil)}\n<size=80%>+{rate.y:0}/초</size>";
+        stat[s].text = $"{Lead(funds.x, rivalFunds.x)}\n<size=80%>+{rate.x:0}/초</size>";
+        stat[s + 1].text = $"{Lead(funds.y, rivalFunds.y)}\n<size=80%>+{rate.y:0}/초</size>";
         stat[s + 2].text = Lead(bases, rivalBases) + (rich > 0 ? $" ({rich})" : "");
         stat[s + 3].text = Lead(workers, rivalWorkers) + (recommended > 0 ? $"/{recommended}" : "");
         stat[s + 4].text = $"{Lead(army.Count, rivalArmy)} ({army.Count(u => u.HitsAir)})";
         stat[s + 5].text = $"<b>{moving}</b>";
 
-        note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {Lost(1 - team)}   손실 {Lost(team)}\n" +
-                          $"누적 {total.iron}/{total.oil}" + (hidden > 0 ? $"   숨음 {hidden}" : "") + (Watchtower.Owner[0] == team ? "   감시탑 보유" : "");
+        int used = SpawnManager.I.UsedPopulation(tag), cap = SpawnManager.I.PopulationCap(tag);
+        if (mate != null && seat == SECOND) { used = mate.Used; cap = mate.Cap; }
+        else if (mate != null && seat == ALL) { used += mate.Used; cap += mate.Cap; }
+        int gone = seat == FIRST ? lost[team] - lostMate[team] : seat == SECOND ? lostMate[team] : Lost(team);
+        note[team].text = $"인구 {used}/{cap}   " + (seat == ALL ? $"처치 {Lost(1 - team)}   " : "") + $"손실 {gone}\n" +
+                          $"누적 {gotIron}/{gotOil}" + (hidden > 0 ? $"   숨음 {hidden}" : "") + (Watchtower.Owner[0] == team ? "   감시탑 보유" : "");
 
-        for (int i = 0; i < SQUADS; i++) DrawSquad(team, i, army);
+        for (int i = 0; i < SQUADS; i++)
+        {
+            int head = team * SQUADS + i;
+            groupOf[head] = -1;
+            squadBack[head].gameObject.SetActive(true);
+            if (mate == null || seat == FIRST)
+            {
+                var squad = BotSquads.Get(team, i);
+                string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
+                              squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
+                string where = squad.target != null ? BaseNames.Of(squad.target) : "";
+                DrawGroup(team, i, army.Where(u => u.botSquad == i && !u.botTower && !u.mate).ToList(), SquadName(team, i), $"{task} {where}");
+                if (ShownSquad(team) == i) squadBack[head].color = Ltk.Gold; // 따라보는 분대
+                continue;
+            }
+            // 합계는 자리별 병력을 한 칸씩, 2번은 그 병력 한 칸만 보여 준다.
+            int owner = seat == SECOND ? (i == 0 ? 1 : -1) : i < 2 ? i : -1;
+            if (owner < 0)
+            {
+                squadBack[head].gameObject.SetActive(false);
+                squadTip[head] = null;
+                for (int m = 0; m < MEMBERS; m++) rosterTip[team * ROSTER + i * MEMBERS + m] = null;
+                continue;
+            }
+            groupOf[head] = owner;
+            DrawGroup(team, i, army.Where(u => u.mate == (owner == 1)).ToList(), $"{owner + 1}번 병력",
+                      owner == 1 ? (mate.Attacking ? "공격" : "집결") : "");
+        }
         var guards = army.Where(u => u.botTower).ToList();
         if (Versus.Watching && !(Replay.Playing && Replay.ArenaTape)) towerLine[team].text = NetMirror.Rest(team).Length > 0 ? "<b>그 밖</b>  " + NetMirror.Rest(team) : "";
         else towerLine[team].text = guards.Count == 0 ? "" : "<b>감시탑 분견대</b>  " + string.Join(", ", guards.GroupBy(u => u.unitType).Select(g => $"{Name(g.Key)} {g.Count()}"));
 
+        // 생산: 1번은 대기열, 2번은 만들고 있는 하나. 합계는 끝 칸에 2번 것을 붙인다.
         var orders = SpawnManager.I.Orders(tag);
+        var making = mate != null && seat != FIRST ? mate.Making : null;
+        int mine = seat == SECOND ? 0 : Mathf.Min(orders.Count, making != null ? QUEUE - 1 : QUEUE);
         for (int i = 0; i < QUEUE; i++)
         {
             int k = team * QUEUE + i;
-            bool show = i < orders.Count;
+            bool theirs = making != null && i == mine;
+            bool show = i < mine || theirs;
             queue[k].gameObject.SetActive(show);
             queueTip[k] = null;
             if (!show) continue;
-            var face = orders[i].data.icon;
+            var data = theirs ? making : orders[i].data;
+            float remaining = theirs ? mate.Left : orders[i].remaining;
+            bool running = theirs || i == 0;
+            var face = data.icon;
             queue[k].sprite = face != null ? face : Ltk.Flat;
-            queue[k].color = face == null ? (Color)Ltk.Shade : new Color(1f, 1f, 1f, i == 0 ? 1f : 0.55f);
-            queueTime[k].transform.parent.gameObject.SetActive(i == 0);
-            queueTime[k].text = i == 0 ? $"<b>{Mathf.CeilToInt(orders[i].remaining)}</b>" : "";
-            queueTip[k] = $"<b>{Name(orders[i].data.type)}</b>\n" + (i == 0 ? $"{Mathf.CeilToInt(orders[i].remaining)}초 뒤 나옵니다" : "대기 중");
+            queue[k].color = face == null ? (Color)Ltk.Shade : new Color(1f, 1f, 1f, running ? 1f : 0.55f);
+            queueTime[k].transform.parent.gameObject.SetActive(running);
+            queueTime[k].text = running ? $"<b>{Mathf.CeilToInt(remaining)}</b>" : "";
+            queueTip[k] = $"<b>{Name(data.type)}</b>{(mate != null && seat == ALL ? theirs ? " (2번)" : " (1번)" : "")}\n" + (running ? $"{Mathf.CeilToInt(remaining)}초 뒤 나옵니다" : "대기 중");
         }
     }
 
     private static string SquadName(int team, int index) => Versus.Watching && !(Replay.Playing && Replay.ArenaTape) ? NetMirror.SquadName(team, index) : BotSquads.Names[index];
 
     // 분대 한 칸: 할 일과 구성원. 구성원은 종류별 초상과 수로 보여 준다.
-    private void DrawSquad(int team, int index, List<UnitController> army)
+    private void DrawGroup(int team, int index, List<UnitController> members, string title, string doing)
     {
         int head = team * SQUADS + index;
-        var squad = BotSquads.Get(team, index);
-        var members = army.Where(u => u.botSquad == index && !u.botTower).ToList();
-        string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
-                      squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
-        string where = squad.target != null ? BaseNames.Of(squad.target) : "";
         float strength = 0f;
         foreach (var u in members)
             if (ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
-        squadHead[head].text = members.Count > 0 ? $"<b>{SquadName(team, index)}</b> {members.Count}({strength:0}): {task} {where}" : $"<b>{SquadName(team, index)}</b> 없음";
-        squadBack[head].color = ShownSquad(team) == index ? Ltk.Gold : Ltk.Card; // 따라보는 분대
+        squadHead[head].text = members.Count > 0 ? $"<b>{title}</b> {members.Count}({strength:0})" + (doing.Length > 0 ? $": {doing}" : "") : $"<b>{title}</b> 없음";
+        squadBack[head].color = Ltk.Card;
 
         var groups = members.GroupBy(u => u.unitType).OrderByDescending(g => g.Count()).ToList();
-        squadTip[head] = members.Count == 0 ? null : $"<b>{SquadName(team, index)}</b> {members.Count}기 · 남은 체력 {Mathf.RoundToInt(100f * members.Sum(u => u.currentHP) / Mathf.Max(1f, members.Sum(u => u.maxHP)))}%\n" +
-                         string.Join(", ", groups.Select(g => $"{Name(g.Key)} {g.Count()}")) + "\n누르면 이 분대를 따라봅니다";
+        squadTip[head] = members.Count == 0 ? null : $"<b>{title}</b> {members.Count}기 · 남은 체력 {Mathf.RoundToInt(100f * members.Sum(u => u.currentHP) / Mathf.Max(1f, members.Sum(u => u.maxHP)))}%\n" +
+                         string.Join(", ", groups.Select(g => $"{Name(g.Key)} {g.Count()}")) + "\n누르면 따라봅니다";
         for (int m = 0; m < MEMBERS; m++)
         {
             int k = team * ROSTER + index * MEMBERS + m;
@@ -1230,7 +1346,7 @@ public class Spectator : MonoBehaviour
             int count = rest ? groups.Skip(m).Sum(g => g.Count()) : groups[m].Count();
             rosterCount[k].text = rest ? $"+{count}" : $"<b>{count}</b>";
             rosterTip[k] = rest ? "<b>그 밖의 구성원</b>\n" + string.Join(", ", groups.Skip(m).Select(g => $"{Name(g.Key)} {g.Count()}"))
-                                : $"<b>{Name(groups[m].Key)}</b> ({SquadName(team, index)})\n{count}기 · 누르면 따라봅니다";
+                                : $"<b>{Name(groups[m].Key)}</b> ({title})\n{count}기 · 누르면 따라봅니다";
         }
     }
 

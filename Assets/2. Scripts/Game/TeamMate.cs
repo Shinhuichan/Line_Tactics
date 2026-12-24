@@ -28,6 +28,14 @@ public class TeamMate : MonoBehaviour
     public bool Attacking => attacking;
     public UnitRace Race => race;
     public string PlanName => plan != null ? plan.name : "";
+    // 관전 정보판이 읽는 값
+    public int Used { get; private set; }
+    public int Cap { get; private set; }
+    public int MinedIron { get; private set; }
+    public int MinedOil { get; private set; }
+    public int WantedWorkers { get; private set; }
+    public UnitData Making => making;
+    public float Left => left;
 
     private int Side => team == "Player" ? 0 : 1;
     private Difficulty.Level Level => Arena.MateLevels[Side];
@@ -73,6 +81,8 @@ public class TeamMate : MonoBehaviour
 
     public void Deposit(int gainedIron, int gainedOil)
     {
+        MinedIron += gainedIron;
+        MinedOil += gainedOil;
         iron = Mathf.Min(maxIron, iron + gainedIron);
         oil = Mathf.Min(maxOil, oil + gainedOil);
     }
@@ -157,6 +167,9 @@ public class TeamMate : MonoBehaviour
         if (making != null) used += GameRules.Population(making.type);
         int cap = Mathf.Min(GameRules.BASE_POPULATION + outposts * GameRules.OUTPOST_POPULATION, GameRules.MAX_POPULATION);
 
+        Used = used;
+        Cap = cap;
+        WantedWorkers = plan.workers + outposts * WORKERS_PER_OUTPOST;
         int limit = Level == Difficulty.Level.Easy ? 1 : 6;
         if (!building && outposts < limit && workers >= 10 && ConstructionManager.I != null) Expand();
         if (Level != Difficulty.Level.Easy) Research();
