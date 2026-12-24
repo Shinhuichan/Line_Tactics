@@ -5,12 +5,45 @@ using UnityEngine;
 // 유닛별 값은 비용이나 능력치를 눈대중으로 더한 것이 아니라, 무작위 부대끼리 수백 번 싸운 결과에 맞춘 것이다.
 public static class ArmyPower
 {
-    private const float AIR = 0.3f;
+    private const float AIR = 0.73f; // 공중을 못 때리는 병력이 공중 부대를 만났을 때 줄어드는 몫
     private static float Base(UnitType type)
     {
         switch (type)
         {
-            // __CASES__
+            case UnitType.Arbiter: return 195f;
+            case UnitType.Archer: return 90f;
+            case UnitType.Ark: return 548f;
+            case UnitType.Assassin: return 67f;
+            case UnitType.Ballista: return 145f;
+            case UnitType.Balloon: return 139f;
+            case UnitType.Bomber: return 42f;
+            case UnitType.Bulwark: return 233f;
+            case UnitType.Cavalry: return 136f;
+            case UnitType.Choir: return 56f;
+            case UnitType.Corpse: return 97f;
+            case UnitType.FlagBearer: return 48f;
+            case UnitType.Gargoyle: return 70f;
+            case UnitType.Giant: return 448f;
+            case UnitType.Gluttony: return 102f;
+            case UnitType.Guardian: return 203f;
+            case UnitType.Harpooner: return 52f;
+            case UnitType.Healer: return 73f;
+            case UnitType.Luminar: return 290f;
+            case UnitType.Mage: return 106f;
+            case UnitType.Medusa: return 220f;
+            case UnitType.Necromancer: return 94f;
+            case UnitType.Phantom: return 195f;
+            case UnitType.Radiant: return 258f;
+            case UnitType.Seraph: return 433f;
+            case UnitType.Shielder: return 60f;
+            case UnitType.Skirmisher: return 33f;
+            case UnitType.SkyBlade: return 175f;
+            case UnitType.Spearman: return 91f;
+            case UnitType.Succubus: return 86f;
+            case UnitType.Swordsman: return 100f;
+            case UnitType.Trumpeter: return 36f;
+            case UnitType.Warden: return 175f;
+            case UnitType.Skeleton: return 25f;
             default: return 100f;
         }
     }
