@@ -18,14 +18,38 @@ public class Challenge : MonoBehaviour
         new Entry("버티기", "15분 동안 왕성을 지키면 승리"),
         new Entry("속전", "10분 안에 적 왕성을 부숴야 승리"),
         new Entry("길목 장인", "병력 생산 시간 2배, 길목 건물 절반 값"),
+        new Entry("검은 하늘", "적이 비행 병력을 앞세운 전략을 씁니다"),
+        new Entry("세 종족", "휴머닉, 데모닉, 엔젤릭을 이어서 이기기"),
     };
-    private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4, ROADS = 5;
+    private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4, ROADS = 5, SKY = 6, THREE = 7;
     private const int ELITE_CAP = 45, ELITE_ATTACK = 18;
     private const float SURVIVE_SECONDS = 900f, RUSH_SECONDS = 600f, CENTER_SECONDS = 180f;
 
     public static int Current = -1; // -1 = 보통 경기
     public static bool Active => Current >= 0 && !Arena.Enabled;
     public static string Name => Active ? All[Current].name : "";
+
+    public static int Stage; // 세 종족 도전에서 지금 상대할 차례
+
+    public static void Select(int index) { Current = index; Stage = 0; }
+
+    // 이 도전이 정한 적 종족. 정하지 않으면 -1
+    public static int EnemyRace => Active && Current == THREE ? Stage : -1;
+
+    // 이 도전이 정한 적 전략. 정하지 않으면 -1
+    public static int EnemyPlan(UnitRace race)
+    {
+        if (!Active || Current != SKY) return -1;
+        string wanted = race == UnitRace.Humanic ? "그림자와 하늘" : race == UnitRace.Demonic ? "고르곤의 시선" : "천검의 제공권";
+        var plans = StrategyBook.Of(race);
+        for (int i = 0; i < plans.Length; i++)
+            if (plans[i].name == wanted) return i;
+        return -1;
+    }
+
+    // 세 종족 도전이 아직 남았는가 (방금 이긴 뒤)
+    public static bool MoreStages { get; private set; }
+    public static string StageName => Stage == 0 ? "휴머닉" : Stage == 1 ? "데모닉" : "엔젤릭";
 
     public static float BuildScale => Active && Current == ROADS ? 2f : 1f;
     public static int WorkPrice(int price) => Active && Current == ROADS ? price / 2 : price;
@@ -43,7 +67,15 @@ public class Challenge : MonoBehaviour
 
     public static void Finished(bool won)
     {
-        if (!Active || !won) return;
+        MoreStages = false;
+        if (!Active) return;
+        if (Current == THREE)
+        {
+            if (!won) { Stage = 0; return; }
+            if (Stage < 2) { Stage++; MoreStages = true; return; }
+            Stage = 0;
+        }
+        if (!won) return;
         PlayerPrefs.SetInt("lt.challenge." + Current, Mathf.Max(Best(Current), (int)Difficulty.Current + 1));
         PlayerPrefs.Save();
     }
@@ -52,6 +84,7 @@ public class Challenge : MonoBehaviour
     private static void Hook()
     {
         Current = -1;
+        Stage = 0;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -78,6 +111,7 @@ public class Challenge : MonoBehaviour
             if (Current == RUSH) return head + "남은 시간 " + Clock(RUSH_SECONDS - shownPlayed);
             if (Current == CENTER && shownHolder != 0)
                 return head + (shownHolder > 0 ? "중앙 승리까지 " : "적의 중앙 승리까지 ") + Clock(CENTER_SECONDS - shownHeld);
+            if (Current == THREE) return head + $"{Stage + 1}/3 상대: {StageName}";
             return head + All[Current].rule;
         }
     }

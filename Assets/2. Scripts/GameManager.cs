@@ -89,7 +89,7 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (Arena.Enabled && Arena.MyRace >= 0) playerRace = (UnitRace)Arena.MyRace; // 관전 설정의 내 편 종족
 
         // 2. 적 종족: 로비에서 고른 종족, 고르지 않았으면 셋 중 무작위(같은 종족끼리의 미러전 포함)
-        int chosen = Arena.Enabled ? Arena.EnemyRace : Arena.DirectEnemy;
+        int chosen = Arena.Enabled ? Arena.EnemyRace : Challenge.EnemyRace >= 0 ? Challenge.EnemyRace : Arena.DirectEnemy;
         enemyRace = chosen >= 0 ? (UnitRace)chosen : (UnitRace)Random.Range(0, 3);
 
         StartGame();
