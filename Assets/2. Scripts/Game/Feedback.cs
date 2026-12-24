@@ -11,6 +11,11 @@ public class Feedback : MonoBehaviour
     private AudioClip command, alert, refuse, crash, hit, done;
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
     private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan, recovered, joined;
+    private AudioClip fire, hiss, moan, holy, rip, ring, growl, fade, horn;
+    // 싸움에서 자주 겹치는 소리: 간격을 두고, 높낮이를 흩뜨린다.
+    private readonly HashSet<AudioClip> combat = new HashSet<AudioClip>();
+    private readonly Dictionary<UnitType, UnitRace> races = new Dictionary<UnitType, UnitRace>();
+    private bool opened;
     private AudioClip crumble, whoosh, guessed, queued, cancelled, construct, study, pause, resume, siege, brace, razed;
     // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
     private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
@@ -79,8 +84,24 @@ public class Feedback : MonoBehaviour
         whoosh = Tone("whoosh", 0.4f, 300f, 900f, 0.95f);   // 관전 카메라가 멀리 날아감
         guessed = Notes("guessed", 0.11f, 659f, 784f, 1046f); // 승자 예상 적중
         razed = Notes("razed", 0.12f, 784f, 988f, 1175f);   // 적 거점을 부숨
-        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud })
+        fire = Tone("fire", 0.28f, 260f, 90f, 0.92f);          // 마법병의 불길
+        hiss = Tone("hiss", 0.2f, 2600f, 1700f, 0.97f);        // 메두사, 몽마병
+        moan = Tone("moan", 0.34f, 170f, 120f, 0.18f);         // 강령술사
+        holy = Echo(Notes("holy", 0.05f, 1175f, 1568f), 0.07f, 0.35f); // 엔젤릭의 빛
+        rip = Tone("rip", 0.1f, 900f, 120f, 0.82f);            // 데모닉의 손톱과 이빨
+        ring = Tone("ring", 0.13f, 1760f, 1745f, 0.04f);       // 엔젤릭의 맑은 칼날
+        growl = Tone("growl", 0.24f, 150f, 65f, 0.4f);         // 데모닉이 쓰러짐
+        fade = Notes("fade", 0.08f, 988f, 740f, 587f);         // 엔젤릭이 스러짐
+        horn = Echo(Notes("horn", 0.2f, 262f, 392f, 523f), 0.16f, 0.4f); // 전투 시작
+        // 크게 울리는 소리에는 메아리를 붙여 묵직하게 한다.
+        crash = Echo(crash, 0.13f, 0.45f);
+        boom = Echo(boom, 0.11f, 0.4f);
+        fanfare = Echo(fanfare, 0.12f, 0.3f);
+        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade })
+        {
             variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f) };
+            combat.Add(family);
+        }
         bornDeep = Tone("born_demonic", 0.2f, 230f, 360f, 0.22f);       // 데모닉은 낮고 거칠게
         bornBright = Notes("born_angelic", 0.07f, 880f, 1175f);        // 엔젤릭은 맑게
         bornHeavy = Notes("born_heavy", 0.11f, 196f, 262f);            // 덩치 큰 병력
@@ -116,7 +137,35 @@ public class Feedback : MonoBehaviour
         if (unit == null || !OnScreen(unit.transform.position)) return;
         if (UnitKinds.IsWork(unit.unitType)) PlayAt(crumble, 0.55f, unit.transform.position);
         else if (unit.unitType == UnitType.Bomber) PlayAt(boom, 0.6f, unit.transform.position);
-        else if (unit.CompareTag("Player")) PlayAt(Heavy(unit.unitType) ? groan : thud, 0.3f, unit.transform.position);
+        else
+        {
+            // 쓰러지는 소리는 종족마다 다르다. 적의 것은 작게 낸다.
+            bool mine = unit.CompareTag("Player");
+            var race = RaceOf(unit.unitType);
+            var clip = Heavy(unit.unitType) ? groan : race == UnitRace.Demonic ? growl : race == UnitRace.Angelic ? fade : thud;
+            PlayAt(clip, mine ? 0.3f : 0.17f, unit.transform.position);
+        }
+    }
+
+    private UnitRace RaceOf(UnitType type)
+    {
+        if (races.Count == 0 && SpawnManager.I != null)
+        {
+            var lists = new[] { SpawnManager.I.humanicUnits, SpawnManager.I.demonicUnits, SpawnManager.I.angelicUnits };
+            for (int i = 0; i < lists.Length; i++)
+                if (lists[i] != null)
+                    foreach (var data in lists[i])
+                        if (data != null) races[data.type] = i == 1 ? UnitRace.Demonic : i == 2 ? UnitRace.Angelic : UnitRace.Humanic;
+        }
+        return races.TryGetValue(type, out var race) ? race : UnitRace.Humanic;
+    }
+
+    // 때리는 소리: 덩치가 크면 둔탁하게, 아니면 종족의 무기 소리
+    private AudioClip SwingOf(UnitType type)
+    {
+        if (Heavy(type)) return bash;
+        var race = RaceOf(type);
+        return race == UnitRace.Demonic ? rip : race == UnitRace.Angelic ? ring : clang;
     }
 
     private static bool Heavy(UnitType type) =>
@@ -129,8 +178,10 @@ public class Feedback : MonoBehaviour
         {
             case UnitType.Turret: return cannon;
             case UnitType.Ballista: case UnitType.Harpooner: return twang;
-            case UnitType.Mage: case UnitType.Radiant: case UnitType.Seraph: case UnitType.Medusa:
-            case UnitType.Necromancer: case UnitType.Succubus: case UnitType.Luminar: case UnitType.Arbiter: return zap;
+            case UnitType.Mage: return fire;
+            case UnitType.Medusa: case UnitType.Succubus: return hiss;
+            case UnitType.Necromancer: return moan;
+            case UnitType.Radiant: case UnitType.Seraph: case UnitType.Luminar: case UnitType.Arbiter: return holy;
             default: return shot;
         }
     }
@@ -174,6 +225,25 @@ public class Feedback : MonoBehaviour
             data[i] = Mathf.Clamp(data[i], -1f, 1f);
         }
         var clip = AudioClip.Create(name, data.Length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    // 조금 늦게, 작게 한 번 더 울리는 메아리를 겹친 것
+    private static AudioClip Echo(AudioClip source, float delay, float gain)
+    {
+        var from = new float[source.samples];
+        source.GetData(from, 0);
+        int late = (int)(delay * source.frequency);
+        var data = new float[from.Length + late * 2];
+        for (int i = 0; i < data.Length; i++)
+        {
+            float v = i < from.Length ? from[i] : 0f;
+            if (i >= late && i - late < from.Length) v += from[i - late] * gain;
+            if (i >= late * 2 && i - late * 2 < from.Length) v += from[i - late * 2] * gain * gain;
+            data[i] = Mathf.Clamp(v, -1f, 1f);
+        }
+        var clip = AudioClip.Create(source.name, data.Length, 1, source.frequency, false);
         clip.SetData(data, 0);
         return clip;
     }
@@ -286,7 +356,7 @@ public class Feedback : MonoBehaviour
         if (muted || !GameSettings.Sound || clip == null || !Application.isFocused) return;
         ready.TryGetValue(clip, out float at);
         if (Time.unscaledTime < at) return;
-        ready[clip] = Time.unscaledTime + (clip == alert || clip == siege ? 2f : clip == queued || clip == cancelled ? 0.06f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon ? 0.15f : clip == chime ? 0.5f : clip == groan ? 0.4f : clip == click ? 0.05f : 0.2f);
+        ready[clip] = Time.unscaledTime + (clip == alert || clip == siege ? 2f : clip == queued || clip == cancelled ? 0.06f : clip == crash || clip == boom ? 0.6f : clip == groan ? 0.4f : combat.Contains(clip) ? 0.15f : clip == chime ? 0.5f : clip == click ? 0.05f : 0.2f);
         if (!voices.TryGetValue(clip, out var voice))
         {
             voices[clip] = voice = gameObject.AddComponent<AudioSource>();
@@ -295,7 +365,7 @@ public class Feedback : MonoBehaviour
         voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f);
         voice.panStereo = side;
         // 싸움 소리는 높낮이를 조금씩 바꿔 같은 소리가 되풀이되지 않게 한다.
-        voice.pitch = clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon || clip == born
+        voice.pitch = combat.Contains(clip) || clip == born
             ? Random.Range(0.9f, 1.12f) : 1f;
         voice.Stop();
         voice.clip = variants.TryGetValue(clip, out var set) ? set[Random.Range(0, set.Length)] : clip;
@@ -318,7 +388,7 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
             case Signals.Kind.Shot: Stir(position); if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
-            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
+            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(SwingOf(Signals.Source), Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
             case Signals.Kind.Heal: if (OnScreen(position)) PlayAt(chime, 0.12f, position); break;
             case Signals.Kind.Queue: Play(queued, 0.3f); break;
             case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
@@ -379,6 +449,9 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         Din();
+        // 판이 시작되면 뿔피리
+        var match = GameManager.I;
+        if (!opened && match != null && match.isGameStarted && !match.IsGameOver) { opened = true; Play(horn, 0.45f); }
         if (Input.GetKeyDown(KeyCode.M) && !LobbyUI.Typing)
         {
             GameSettings.Muted = !GameSettings.Muted;
