@@ -5,6 +5,8 @@ public class MedusaAbility : UnitAbility
     [Header("메두사 능력: 석화 (Petrification)")]
     [Tooltip("석화 후 유닛이 파괴되기까지 걸리는 시간")]
     public float stoneDuration = 1.5f; 
+    public string venomUpgradeKey = "VIPER_VENOM";
+    public float venomSeconds = 5f; // 회복을 막는 시간
 
     [Header("이펙트")]
     public GameObject eyeBeamEffect; // (선택) 눈에서 나가는 광선 이펙트
@@ -45,6 +47,13 @@ public class MedusaAbility : UnitAbility
         }
 
         // (선택) 발사 이펙트 생성
+        // [독사의 맹독] 연구: 시선에 걸린 적을 중독시키고 회복을 막는다(돌인 동안은 피해를 안 받고, 풀린 뒤에 닳는다).
+        if (enemyUnit != null && UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(venomUpgradeKey, owner.tag))
+        {
+            enemyUnit.ApplyPoison();
+            enemyUnit.ApplyUnhealable(venomSeconds);
+        }
+
         if (eyeBeamEffect != null)
         {
             Instantiate(eyeBeamEffect, transform.position, Quaternion.identity);
