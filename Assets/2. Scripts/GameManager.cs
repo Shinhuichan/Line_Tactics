@@ -89,7 +89,7 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (Arena.Enabled && Arena.MyRace >= 0) playerRace = (UnitRace)Arena.MyRace; // 관전 설정의 내 편 종족
 
         // 2. 적 종족: 로비에서 고른 종족, 고르지 않았으면 셋 중 무작위(같은 종족끼리의 미러전 포함)
-        int chosen = Arena.Enabled ? Arena.EnemyRace : Challenge.EnemyRace >= 0 ? Challenge.EnemyRace : Arena.DirectEnemy;
+        int chosen = Arena.Enabled ? Arena.EnemyRace : Modes.Active ? Modes.EnemyRace : Challenge.EnemyRace >= 0 ? Challenge.EnemyRace : Arena.DirectEnemy;
         enemyRace = chosen >= 0 ? (UnitRace)chosen : (UnitRace)Random.Range(0, 3);
 
         StartGame();
@@ -126,12 +126,13 @@ public class GameManager : SingletonBehaviour<GameManager>
         isGameOver = true;
         PlayerWon = isPlayerWin;
         int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
-        if (!Challenge.Active && !Practice.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
+        if (!Challenge.Active && !Practice.Active && !Modes.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
         // 봇 대 봇 관전과 규칙을 바꾼 도전 과제는 업적에 넣지 않는다.
         if (Arena.Enabled) Achievements.Fresh.Clear();
-        else if (Challenge.Active || Practice.Active) { } // 판 수치가 달라 일반 업적은 세지 않는다.
+        else if (Challenge.Active || Practice.Active || Modes.Active) { } // 판 수치가 달라 일반 업적은 세지 않는다.
         else Achievements.Evaluate(isPlayerWin, playerRace, seconds);
         Challenge.Finished(isPlayerWin);
+        Modes.Finished(isPlayerWin, seconds);
         if (Challenge.Active && isPlayerWin) Achievements.Courses();
         Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
