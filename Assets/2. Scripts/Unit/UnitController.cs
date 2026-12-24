@@ -682,7 +682,7 @@ public partial class UnitController : MonoBehaviour
         // 공격 가능 여부 체크
         bool canAttack = true;
         if (isSiegeMode && !isRangedUnit && !IsStaticUnit && !(FindNearestBase() is { Sallying: true })) canAttack = false;
-        if (IsRetreating()) canAttack = false;
+        if (IsRetreating() || Obeying) canAttack = false;
 
         GameObject validTarget = null;
         
@@ -1744,7 +1744,7 @@ public partial class UnitController : MonoBehaviour
         }
 
         // 3. 감지 범위 안의 적과는 알아서 싸운다. 후퇴 중에는 지나친다.
-        if (!IsRetreating() && HasEnemyInDetectRange())
+        if (!IsRetreating() && !Obeying && HasEnemyInDetectRange())
         {
             GameObject target = FindEnemyInDetectRange();
             if (target != null) 

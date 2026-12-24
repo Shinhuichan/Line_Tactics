@@ -75,7 +75,7 @@ public partial class UnitController
         if (slot.order == ArmySquads.Order.Watch && !CrossOpen) { slot.order = ArmySquads.Order.None; return false; }
         if (MarchInFormation(slot.point, slot.order)) return true;
         if (slot.order == ArmySquads.Order.Watch) { MoveToTower(); return true; }
-        if (slot.order == ArmySquads.Order.Advance && EngageNearby()) return true;
+        if (slot.order == ArmySquads.Order.Advance && !Obeying && EngageNearby()) return true;
         MoveToPost(slot.point);
         return true;
     }
