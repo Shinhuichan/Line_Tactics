@@ -63,6 +63,7 @@ public class GameHUD : MonoBehaviour
         history.Clear();
         greeted = false;
         graphOpen = false;
+        resultFolded = false;
         lastAlertY = null;
         works.Clear();
         repairWarnAt = 0f;

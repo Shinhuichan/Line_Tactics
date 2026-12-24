@@ -35,6 +35,7 @@ public class Spectator : MonoBehaviour
     private const float RETURN = 8f; // 손을 놓고 이만큼 지나면 다시 자동으로
     private readonly int[] squadPick = { -1, -1 }, homePick = { -1, -1 }; // C·V, Z·X를 거듭 누른 차례
     private UnitController tracked; // 눌러서 따라보는 유닛
+    private string trackedSide;
     private int pace;               // 자동 카메라의 장면 전환 빠르기
     private TextMeshProUGUI paceLabel;
     private static readonly string[] PACES = { "전환: 보통", "전환: 느긋", "전환: 빠름" };
@@ -359,6 +360,7 @@ public class Spectator : MonoBehaviour
         }
         if (near == null) return;
         tracked = near;
+        trackedSide = near.tag;
         borrowed = direct = false;
         mode = View.Unit;
         size = Mathf.Min(size, 12f);
@@ -368,14 +370,15 @@ public class Spectator : MonoBehaviour
     // 따라보던 유닛이 쓰러지거나 건물에 들어가면, 곁에 있던 같은 편 유닛을 이어서 본다.
     private bool HandOver()
     {
-        if (tracked == null) return false;
-        Vector3 from = tracked.transform.position;
-        string side = tracked.tag;
+        // 쓰러진 유닛은 바로 사라질 수 있어, 마지막으로 비춘 자리와 기억해 둔 편으로 찾는다.
+        Vector3 from = focus;
+        string side = trackedSide;
+        if (string.IsNullOrEmpty(side)) return false;
         UnitController near = null;
         float best = 8f * 8f;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u == tracked || u.isDead || u.IsStaticUnit || !u.CompareTag(side)) continue;
+            if (u == null || u == tracked || u.isDead || !u.isActiveAndEnabled || u.IsStaticUnit || !u.CompareTag(side)) continue;
             float d = (u.transform.position - from).sqrMagnitude;
             if (d < best) { best = d; near = u; }
         }
