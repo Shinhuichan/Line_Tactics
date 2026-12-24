@@ -12,6 +12,12 @@ public static class GameSettings
 
     public static bool HurtBarsOnly; // F4: 다친 유닛만 체력 막대를 보인다
 
+    public static void SetHurtBars(bool value)
+    {
+        HurtBarsOnly = value;
+        UnityEngine.PlayerPrefs.SetInt("lt.bars", value ? 1 : 0);
+    }
+
     public static bool MenuOpen;   // 백과사전이나 설정 창이 열려 있으면 게임 조작을 멈춘다.
 
     public static bool WindowOpen; // 업그레이드 창이 열려 있으면 위에 덮는 표시를 감춘다

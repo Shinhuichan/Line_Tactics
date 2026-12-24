@@ -351,26 +351,28 @@ public class MenuUI : MonoBehaviour
     {
         var left = Ltk.Box(body, 0f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(left, 18f, "소리", Ltk.Orange);
-        Toggle(left, 76f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
-        Stepper(left, 142f, "효과음 크기", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
+        Toggle(left, 72f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
+        Stepper(left, 132f, "효과음 크기", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
                 d => { GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f);
                        Signals.Raise(Signals.Kind.Preview, new Vector3(0f, -200f, 0f)); }); // 바꾼 크기를 바로 들려준다
-        Stepper(left, 208f, "배경음악", GameSettings.Music > 0f ? $"{Mathf.RoundToInt(GameSettings.Music * 100f)}%" : "끔", GameSettings.Music,
+        Stepper(left, 192f, "배경음악", GameSettings.Music > 0f ? $"{Mathf.RoundToInt(GameSettings.Music * 100f)}%" : "끔", GameSettings.Music,
                 d => GameSettings.Music = Mathf.Clamp01(Mathf.Round((GameSettings.Music + d * 0.1f) * 10f) / 10f));
-        Section(left, 280f, "카메라", Ltk.Blue);
-        Stepper(left, 336f, "이동 속도", $"{GameSettings.CameraSpeed:0.00}배", (GameSettings.CameraSpeed - 0.5f) / 1.5f,
+        Section(left, 256f, "카메라", Ltk.Blue);
+        Stepper(left, 310f, "이동 속도", $"{GameSettings.CameraSpeed:0.00}배", (GameSettings.CameraSpeed - 0.5f) / 1.5f,
                 d => GameSettings.CameraSpeed = Mathf.Clamp(GameSettings.CameraSpeed + d * 0.25f, 0.5f, 2f));
-        Toggle(left, 402f, "화면 가장자리 이동", GameSettings.EdgeScroll, v => GameSettings.EdgeScroll = v);
-        Toggle(left, 468f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
-        Toggle(left, 534f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
-        Section(left, 608f, "화면", Ltk.Green);
-        Ltk.Text(left, 32f, 678f, 150f, 36f, "전체 화면", 22f, Ltk.Ink);
-        Ltk.Button(left, 184f, 668f, 110f, 56f, Screen.fullScreen ? "켬" : "끔", Screen.fullScreen ? Ltk.Green : Ltk.Shade, Screen.fullScreen ? Ltk.Cream : Ltk.Ink,
+        Toggle(left, 370f, "화면 가장자리 이동", GameSettings.EdgeScroll, v => GameSettings.EdgeScroll = v);
+        Toggle(left, 430f, "마우스를 창에 가두기", GameSettings.ConfineCursor, v => GameSettings.ConfineCursor = v);
+        Toggle(left, 490f, "거점 파괴 때 흔들림", GameSettings.ScreenShake, v => GameSettings.ScreenShake = v);
+        Section(left, 554f, "화면", Ltk.Green);
+        Ltk.Text(left, 32f, 618f, 150f, 36f, "전체 화면", 22f, Ltk.Ink);
+        Ltk.Button(left, 184f, 608f, 110f, 56f, Screen.fullScreen ? "켬" : "끔", Screen.fullScreen ? Ltk.Green : Ltk.Shade, Screen.fullScreen ? Ltk.Cream : Ltk.Ink,
                    () => { Screen.fullScreen = !Screen.fullScreen; Draw(); }, 22f);
-        Ltk.Text(left, 338f, 678f, 160f, 36f, "색약 표시", 22f, Ltk.Ink);
+        Ltk.Text(left, 338f, 618f, 160f, 36f, "색약 표시", 22f, Ltk.Ink);
         bool blind = TeamColors.ColorBlind;
-        Ltk.Button(left, 500f, 668f, 150f, 56f, blind ? "켬" : "끔", blind ? Ltk.Green : Ltk.Shade, blind ? Ltk.Cream : Ltk.Ink,
+        Ltk.Button(left, 500f, 608f, 150f, 56f, blind ? "켬" : "끔", blind ? Ltk.Green : Ltk.Shade, blind ? Ltk.Cream : Ltk.Ink,
                    () => { TeamColors.ColorBlind = !blind; Draw(); }, 22f);
+
+        Toggle(left, 674f, "다친 유닛만 체력 막대 (F4)", GameSettings.HurtBarsOnly, v => GameSettings.SetHurtBars(v));
 
         var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(right, 18f, "적 난이도", Ltk.Red);
@@ -400,7 +402,7 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(cap.transform, 6f, 0f, 158f, 31f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(right, 212f, 215f + i * 34f, 440f, 30f, keys[i, 1], 19f, Ltk.Ink);
         }
-        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Todo.Enabled = true; TeamColors.ColorBlind = false; Hotkeys.Defaults(); Apply(); Draw(); });
+        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Todo.Enabled = true; TeamColors.ColorBlind = false; GameSettings.SetHurtBars(false); Hotkeys.Defaults(); Apply(); Draw(); });
         Ltk.Button(right, 24f, 674f, 306f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,
                    () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
         Ltk.Button(right, 346f, 674f, 306f, 56f, $"할 일 표시: {(Todo.Enabled ? "켬" : "끔")}", Ltk.Paper, Ltk.Ink,

@@ -28,8 +28,7 @@ public class BattleAids : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.F4) && !GameSettings.MenuOpen)
         {
-            GameSettings.HurtBarsOnly = !GameSettings.HurtBarsOnly;
-            PlayerPrefs.SetInt("lt.bars", GameSettings.HurtBarsOnly ? 1 : 0);
+            GameSettings.SetHurtBars(!GameSettings.HurtBarsOnly);
             if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.HurtBarsOnly ? "체력 막대: 다친 유닛만 (F4)" : "체력 막대: 모두 (F4)");
         }
     }
