@@ -32,6 +32,8 @@ public static class LaneMap
     }
 
     // 팀전에서 플레이어와 기존 BOT의 본진이 무너진 상태인가. 1대1은 왕성이 무너지면 끝난다.
+    // 본진이 없으면 연구가 멈춘다. 본진 자리가 탈락한 편은 남은 팀원이 연구를 잇는다.
+    public static bool ResearchBlocked(string tag) => MainCastleDown(tag) && !TeamOut.Main(tag);
     public static bool MainCastleDown(string tag) => Team && CastleOf(tag, MainLane(tag)) == null;
 
     public static Vector3 HomeOf(string tag, int lane) => new Vector3(HomeX(lane), tag == "Player" ? -END : END, 0f);

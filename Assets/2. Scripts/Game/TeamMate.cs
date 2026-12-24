@@ -22,12 +22,26 @@ public class TeamMate : MonoBehaviour
 
     public static TeamMate Of(string tag) => LaneMap.Team && mates.TryGetValue(tag, out var mate) && mate != null ? mate : null;
     // 팀원의 갈래에 있는가. 편을 주지 않으면 태그로 본다(태그 없는 거점 자리는 내 편 기준).
-    public static bool Owns(Component b, string side = null) => LaneMap.Team && b != null &&
-        LaneMap.LaneOf(b.transform.position.x) == LaneMap.MateLane(side ?? (b.CompareTag("Enemy") ? "Enemy" : "Player"));
+    // 한 자리가 탈락하면 편의 모든 갈래가 남은 쪽의 것이 된다.
+    public static bool Owns(Component b, string side = null)
+    {
+        if (!LaneMap.Team || b == null) return false;
+        side = side ?? (b.CompareTag("Enemy") ? "Enemy" : "Player");
+        if (TeamOut.Mate(side)) return false;
+        return TeamOut.Main(side) || LaneMap.LaneOf(b.transform.position.x) == LaneMap.MateLane(side);
+    }
     public Vector3 Goal => goal;
     public bool Attacking => attacking;
     public UnitRace Race => race;
     public string PlanName => plan != null ? plan.name : "";
+    // 관전 정보판이 읽는 값
+    public int Used { get; private set; }
+    public int Cap { get; private set; }
+    public int MinedIron { get; private set; }
+    public int MinedOil { get; private set; }
+    public int WantedWorkers { get; private set; }
+    public UnitData Making => making;
+    public float Left => left;
 
     private int Side => team == "Player" ? 0 : 1;
     private Difficulty.Level Level => Versus.Hosting ? Difficulty.Level.Normal : Arena.MateLevels[Side];
@@ -36,6 +50,7 @@ public class TeamMate : MonoBehaviour
     public static void Create()
     {
         mates.Clear();
+        TeamOut.Begin();
         foreach (var tag in new[] { "Player", "Enemy" })
         {
             var mate = new GameObject("[TeamMate " + tag + "]").AddComponent<TeamMate>();
@@ -75,6 +90,8 @@ public class TeamMate : MonoBehaviour
 
     public void Deposit(int gainedIron, int gainedOil)
     {
+        MinedIron += gainedIron;
+        MinedOil += gainedOil;
         iron = Mathf.Min(maxIron, iron + gainedIron);
         oil = Mathf.Min(maxOil, oil + gainedOil);
     }
@@ -94,6 +111,13 @@ public class TeamMate : MonoBehaviour
         if (!ready) Setup();
         regenTimer += Time.deltaTime;
         if (regenTimer >= regenEvery) { regenTimer = 0f; MatchStats.Gather(team, regen, 0); Deposit(regen, 0); }
+        if (TeamOut.Mate(team))
+        {
+            making = null;
+            Seats.Mate(team)?.orders.Clear();
+            if ((think -= Time.deltaTime) <= 0f) { think = 1f; Commander(); }
+            return;
+        }
         if (Seats.Mate(team) != null) { Drive(); return; }
         if (making != null && (left -= Time.deltaTime) <= 0f) Spawn();
         think -= Time.deltaTime;
@@ -115,10 +139,9 @@ public class TeamMate : MonoBehaviour
             ArmySquads.ClearEmpty(team);
         });
         // 대표가 BOT이면 그 본진의 재건은 그대로 챙긴다.
-        if ((think -= Time.deltaTime) > 0f || ConstructionManager.I == null) return;
+        if ((think -= Time.deltaTime) > 0f) return;
         think = 1f;
-        if (team == "Enemy" && !Versus.Human(team)) ConstructionManager.I.RebuildBotCastle(team);
-        if (team == "Player") ConstructionManager.I.UpdateBuildButtonUI();
+        Commander();
     }
 
     // 무너진 왕성을 다시 짓는다. 적 편은 기존 BOT의 본진도 여기서 챙긴다. 플레이어의 건설 버튼 글자도 맞춘다.
@@ -126,14 +149,21 @@ public class TeamMate : MonoBehaviour
     {
         var build = ConstructionManager.I;
         if (build == null) return;
-        // BOT이 맡은 본진도 여기서 챙긴다. 사람이 맡은 편은 직접 다시 짓는다.
-        if (team == "Enemy" && !Versus.Human(team) || PlayerBot.AutoPlaying) build.RebuildBotCastle(team);
-        if (team == "Player") build.UpdateBuildButtonUI();
+        Commander();
         if (Castle != null || build.CastleSite(team, Lane) != null) return;
         var cost = build.GetOutpostData(Race);
         if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, Lane, race)) return;
         iron -= cost.ironCost;
         oil -= cost.oilCost;
+    }
+
+    // 본진 쪽에서 챙길 것: BOT이 맡은 본진의 재건과 플레이어의 건설 단추 글자.
+    private void Commander()
+    {
+        var build = ConstructionManager.I;
+        if (build == null) return;
+        if (team == "Enemy" && !Versus.Human(team) || PlayerBot.AutoPlaying) build.RebuildBotCastle(team); // 사람이 맡은 편은 직접 다시 짓는다
+        if (team == "Player") build.UpdateBuildButtonUI();
     }
 
     private void Spawn()
@@ -186,6 +216,9 @@ public class TeamMate : MonoBehaviour
         if (making != null) used += GameRules.Population(making.type);
         int cap = Mathf.Min(GameRules.BASE_POPULATION + outposts * GameRules.OUTPOST_POPULATION, GameRules.MAX_POPULATION);
 
+        Used = used;
+        Cap = cap;
+        WantedWorkers = plan.workers + outposts * WORKERS_PER_OUTPOST;
         int limit = Level == Difficulty.Level.Easy ? 1 : 6;
         if (!building && outposts < limit && workers >= 10 && ConstructionManager.I != null) Expand();
         if (Level != Difficulty.Level.Easy) Research();
@@ -229,7 +262,7 @@ public class TeamMate : MonoBehaviour
     // 본진과 종족이 다르면 편 공용 연구에 내 종족 것이 없으므로 내 돈으로 연구한다.
     private void Research()
     {
-        if (UpgradeManager.I == null || race == (team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace)) return;
+        if (UpgradeManager.I == null || !TeamOut.Main(team) && race == (team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace)) return;
         foreach (var name in Phase.upgrades.Split(','))
         {
             var upgrade = StrategyBook.Upgrade(name);
@@ -250,9 +283,9 @@ public class TeamMate : MonoBehaviour
         ConstructionSpot best = null;
         foreach (var spot in ConstructionManager.I.constructionSpots)
         {
-            if (spot == null || spot.isOccupied) continue;
+            if (spot == null || spot.isOccupied || !spot.Allows(team)) continue;
             Vector3 p = spot.transform.position;
-            if (LaneMap.LaneOf(p.x) != Lane || p.y * Forward > 1f || Threat(p, 12f)) continue;
+            if (!TeamOut.Main(team) && LaneMap.LaneOf(p.x) != Lane || p.y * Forward > 1f || Threat(p, 12f)) continue;
             if (best == null || Vector3.Distance(p, home) < Vector3.Distance(best.transform.position, home)) best = spot;
         }
         if (best == null || !ConstructionManager.I.BuildFor(best, team, data)) return;
@@ -281,7 +314,7 @@ public class TeamMate : MonoBehaviour
         if (!attacking && army >= wave && time) attacking = true;
         else if (attacking && army <= 2) { attacking = false; grown = Mathf.Min(grown + 2, 8); }
 
-        BaseController help = null, front = null, target = null;
+        BaseController help = null, front = null, target = null, outpost = null;
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || b.IsDestroyed) continue;
@@ -292,8 +325,10 @@ public class TeamMate : MonoBehaviour
                 if (b.isConstructed && Owns(b) && (front == null || p.y * Forward > front.transform.position.y * Forward)) front = b;
             }
             // 공격 목표는 상대 왕성. 내 갈래의 것이 먼저다.
-            else if (!b.isOutpost && (target == null || Owns(b))) target = b;
+            else if (!b.isOutpost) { if (target == null || Owns(b)) target = b; }
+            else if (outpost == null || Vector3.Distance(b.transform.position, goal) < Vector3.Distance(outpost.transform.position, goal)) outpost = b;
         }
+        if (target == null) target = outpost; // 왕성이 없으면 남은 거점을 친다
         if (help != null) goal = help.transform.position;
         else if (attacking && target != null) goal = target.transform.position;
         else if (front != null) goal = front.transform.position + Vector3.up * (Forward * 4f);

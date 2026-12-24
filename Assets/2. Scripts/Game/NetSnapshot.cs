@@ -88,6 +88,7 @@ public static class NetSnapshot
         w.Write((byte)Mathf.Clamp(Mathf.CeilToInt(Versus.WaitTime), 0, 250));
         w.Write((byte)Versus.PausesLeft[me]);
         w.Write((byte)Versus.PausesLeft[1 - me]);
+        w.Write((byte)TeamOut.Bits(mine)); // 거점보다 먼저: 열린 왕성 터에 거점이 놓일 수 있다
 
         w.Write((byte)(limited ? 1 : 2));
         WriteTeam(w, mine, flip);
@@ -108,7 +109,8 @@ public static class NetSnapshot
             bool seen = own || FogOfWar.Sees(me, b.transform.position);
             w.Write((byte)NetPlace.Of(b.transform.position, mine));
             int flags = (b.CompareTag(mine) ? 1 : 0) | (b.isConstructed ? 2 : 0) | (seen ? 4 : 0) |
-                        (own && LaneHold.IsHeld(b) ? 8 : 0) | (own && b.Sallying ? 16 : 0) | (own ? 32 : 0) | (own && WorkerShelter.Pushed(b) ? 64 : 0);
+                        (own && LaneHold.IsHeld(b) ? 8 : 0) | (own && b.Sallying ? 16 : 0) | (own ? 32 : 0) | (own && WorkerShelter.Pushed(b) ? 64 : 0) |
+                        (b.isOutpost ? 0 : 128);
             w.Write((byte)flags);
             if (!seen) continue;
             w.Write(b.currentHP);
@@ -260,6 +262,7 @@ public static class NetSnapshot
         int by = Code(r);
         float pause = r.ReadByte(), wait = r.ReadByte();
         Versus.Mirror(by, pause, wait, r.ReadByte(), r.ReadByte());
+        TeamOut.Mirror(r.ReadByte());
 
         int teams = r.ReadByte();
         var squads = new Action[2]; // 분대와 집결지는 거점을 먼저 놓은 뒤에 가리킨다
@@ -274,7 +277,7 @@ public static class NetSnapshot
             int place = r.ReadByte(), flags = r.ReadByte();
             standing.Add(place);
             string team = (flags & 1) != 0 ? "Player" : "Enemy";
-            var b = NetMirror.Base(place, team);
+            var b = NetMirror.Base(place, team, (flags & 128) != 0);
             bool seen = (flags & 4) != 0;
             float hp = 0f, shield = 0f, progress = 0f;
             int task = 0;

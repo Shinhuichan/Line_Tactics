@@ -42,6 +42,11 @@ public static class Seats
     public static State Mate(string team) =>
         LaneMap.Team && Versus.Hosting && Human[MateOf(team)] ? mates[Captain(team)] : null;
 
+    // 왕성과 거점을 모두 잃어 탈락한 자리인가(바꿔 끼우지 않은 때에 부른다)
+    public static bool Out(int seat) => IsMate(seat) ? TeamOut.Mate(Team(seat)) : TeamOut.Main(Team(seat));
+    // 같은 편의 다른 자리
+    public static int Partner(int seat) => (seat + 2) % COUNT;
+
     // 방장: 팀원 자리를 사람에게 맡긴다. 끊겼다 돌아오면 쓰던 것을 이어 쓴다.
     public static void Take(int seat)
     {
@@ -101,6 +106,7 @@ public static class Seats
         var state = mates[Captain(team)];
         var mate = TeamMate.Of(team);
         swapped = !swapped;
+        TeamOut.Swap(team);
 
         // 유닛: 팀원의 것이 잠시 "내 것"이 된다.
         var seen = new HashSet<UnitController>();

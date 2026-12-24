@@ -372,6 +372,7 @@ public static partial class Versus
     public static void Surrender()
     {
         if (Relay(NetCommand.Kind.Surrender)) return;
+        if (TeamOut.Main("Player") && Seats.Human[2]) { Toast("Player", "탈락한 자리는 지켜보기만 합니다"); return; }
         Ending = Cause.HostGaveUp;
         GameManager.I.OnGameEnd(false);
     }
@@ -446,7 +447,7 @@ public static partial class Versus
             }
             if (Over) return;
             SyncMates();
-            if (Seats.Human[1] && !Room.HasGuest)
+            if (Seats.Human[1] && !Room.HasGuest && !TeamOut.Main("Enemy"))
             {
                 if (Room.GuestLeft) { Ending = Cause.GuestLeft; GameManager.I.OnGameEnd(true); return; }
                 if (!Waiting) WaitTime = WAIT_LIMIT;
@@ -483,6 +484,12 @@ public static partial class Versus
             return;
         }
         if (seat == 1 && !Seats.Human[1]) return;
+        // 탈락한 자리는 구경만 한다. 동료가 BOT이면 대표는 항복할 수 있다.
+        if (Seats.Out(seat) && command.kind != NetCommand.Kind.Pause && !(command.kind == NetCommand.Kind.Surrender && !Seats.Human[Seats.Partner(seat)]))
+        {
+            ToastSeat(seat, "탈락한 자리는 지켜보기만 합니다");
+            return;
+        }
         if (command.kind == NetCommand.Kind.Surrender) Ending = Cause.GuestGaveUp;
         Seats.Run(seat, () => command.Apply(Seats.Team(seat)));
     }

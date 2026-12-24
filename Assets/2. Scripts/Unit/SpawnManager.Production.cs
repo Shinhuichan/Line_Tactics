@@ -32,6 +32,7 @@ public partial class SpawnManager
     public void ProduceSeat(string teamTag) => Produce(teamTag == "Player" ? playerOrders : enemyOrders, teamTag);
 
     public IReadOnlyList<Order> Orders(string teamTag) => teamTag == "Player" ? playerOrders : enemyOrders;
+    public void DropOrders(string teamTag) => (teamTag == "Player" ? playerOrders : enemyOrders).Clear(); // 탈락
 
     public int QueuedCount(string teamTag, UnitType type)
     {
