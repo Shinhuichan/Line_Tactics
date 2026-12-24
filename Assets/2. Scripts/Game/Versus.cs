@@ -122,6 +122,7 @@ public static partial class Versus
     private static int matchId;
     private static bool pending;          // 장면을 새로 불러온 뒤 시작할 경기
     private static int pendingPlayer, pendingEnemy;
+    private static bool pendingTeam, reloading; // reloading: 장면을 부르는 중이라 지금 장면에서는 시작하지 않는다
     private static Side pendingSide;
     private static float sendIn, redialIn;
     private static int tick;
@@ -133,7 +134,7 @@ public static partial class Versus
     {
         Me = Side.None;
         Room = null;
-        pending = false;
+        pending = reloading = false;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -141,6 +142,7 @@ public static partial class Versus
     private static void OnLoaded(Scene scene, LoadSceneMode mode)
     {
         Me = Side.None; // 장면이 바뀌면 경기는 끝난 것이다. 새 경기는 Tick이 시작한다.
+        reloading = false;
         SceneManager.MoveGameObjectToScene(new GameObject("[Versus]", typeof(VersusRunner)), scene);
     }
 
@@ -233,6 +235,7 @@ public static partial class Versus
     {
         LastWords = words;
         Leave();
+        LaneMap.Team = false;
         Reload();
     }
 
@@ -244,13 +247,20 @@ public static partial class Versus
 
     private static bool Fresh => GameManager.I != null && !GameManager.I.isGameStarted;
 
-    private static void Launch(Side side, int player, int enemy)
+    private static bool Ready => pending && !reloading && Fresh;
+
+    private static void Launch(Side side, int player, int enemy, bool team)
     {
         pendingSide = side;
         pendingPlayer = player;
         pendingEnemy = enemy;
+        pendingTeam = team;
         pending = true;
-        if (!Fresh) Reload();
+        // 맵은 장면이 열릴 때 만들어진다. 1대1과 2대2가 바뀌면 장면을 다시 연다.
+        if (Fresh && LaneMap.Team == pendingTeam) return;
+        LaneMap.Team = pendingTeam;
+        reloading = GameManager.I != null;
+        Reload();
     }
 
     private static void StartPending()
@@ -284,15 +294,17 @@ public static partial class Versus
     private static void OpenMatch()
     {
         matchId++;
-        Room.Begin($"START {matchId} {Room.HostRace} {Room.GuestRace}");
-        Launch(Side.Host, Room.HostRace, Room.GuestRace);
+        Room.Begin(StartLine);
+        Launch(Side.Host, Room.HostRace, Room.GuestRace, Room.TeamGame);
     }
+
+    private static string StartLine => $"START {matchId} {Room.HostRace} {Room.GuestRace} {(Room.TeamGame ? 1 : 0)}";
 
     // GameManager가 판을 끝낸 직후 부른다.
     public static void Finished(bool playerWon)
     {
         if (Me == Side.Watcher || !Active) return;
-        VersusRecord.Add(playerWon, GameManager.I.enemyRace);
+        if (!LaneMap.Team) VersusRecord.Add(playerWon, GameManager.I.enemyRace); // 전적은 1대1만
         if (!Hosting) return;
         PausedBy = -1;
         WaitTime = PauseTime = 0f;
@@ -346,7 +358,7 @@ public static partial class Versus
     public static void Tick(float dt)
     {
         dt = Mathf.Min(dt, 0.25f); // 휴대폰이 다른 앱에 있다 돌아온 첫 프레임에 대기 시간이 한꺼번에 흐르지 않게
-        if (pending && Fresh) StartPending();
+        if (Ready) StartPending();
         TickRelay();
         KeepAwake(Room != null || Dialing);
         if (Room == null) return;
@@ -368,6 +380,7 @@ public static partial class Versus
     private static void GoRoom()
     {
         pending = false;
+        LaneMap.Team = false;
         if (!Fresh || Active) Reload();
     }
 
@@ -390,7 +403,7 @@ public static partial class Versus
                 WaitTime -= dt;
                 if (WaitTime <= 0f) { WaitTime = 0f; Ending = Cause.GuestLost; GameManager.I.OnGameEnd(true); return; }
             }
-            else if (Waiting) { WaitTime = 0f; Room.ToGuest($"START {matchId} {Room.HostRace} {Room.GuestRace}"); }
+            else if (Waiting) { WaitTime = 0f; Room.ToGuest(StartLine); }
             else if (PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
 
             Time.timeScale = PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
@@ -424,12 +437,12 @@ public static partial class Versus
             switch (part[0])
             {
                 case "START":
-                    if (part.Length != 4 || !int.TryParse(part[1], out int id) || !int.TryParse(part[2], out int host) || !int.TryParse(part[3], out int guest)) break;
+                    if (part.Length != 5 || !int.TryParse(part[1], out int id) || !int.TryParse(part[2], out int host) || !int.TryParse(part[3], out int guest)) break;
                     if (host < 0 || host > 2 || guest < 0 || guest > 2) break;
                     if (Active && !Over && id == matchId) break; // 끊겼다가 돌아온 같은 경기
                     matchId = id;
-                    if (Room.Me == NetRoom.Role.Guest) Launch(Side.Guest, guest, host); else Launch(Side.Watcher, host, guest);
-                    if (pending && Fresh) StartPending();
+                    if (Room.Me == NetRoom.Role.Guest) Launch(Side.Guest, guest, host, part[4] == "1"); else Launch(Side.Watcher, host, guest, part[4] == "1");
+                    if (Ready) StartPending();
                     if (pending) return; // 남은 줄은 장면을 불러온 뒤에 읽는다
                     break;
                 case "CUE":

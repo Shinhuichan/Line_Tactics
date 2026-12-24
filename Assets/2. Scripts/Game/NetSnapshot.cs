@@ -168,7 +168,7 @@ public static class NetSnapshot
         w.Write((ushort)u.netId);
         w.Write((ushort)u.unitType);
         var worker = UnitKinds.IsWorker(u.unitType) ? u.GetComponent<WorkerAbility>() : null;
-        int flags = (own ? 1 : 0) | (inside >= 0 ? 2 : 0) | (worker != null ? 4 : 0) | (u.roadWork != null ? 8 : 0) | (u.castleHome != null ? 16 : 0);
+        int flags = (own ? 1 : 0) | (inside >= 0 ? 2 : 0) | (worker != null ? 4 : 0) | (u.roadWork != null ? 8 : 0) | (u.castleHome != null ? 16 : 0) | (u.mate ? 32 : 0);
         w.Write((byte)flags);
         w.Write((ushort)u.Marks);
         Place(w, u.transform.position.x);
@@ -330,6 +330,7 @@ public static class NetSnapshot
         var u = NetMirror.Unit(id, type, (flags & 1) != 0 ? "Player" : "Enemy", at, angle, inside);
         if (u != null)
         {
+            u.mate = (flags & 32) != 0; // 아군 BOT의 병력은 내 인구·분대·일꾼에 세지 않는다
             u.Mirror(marks, hp, top, shield, topShield, size, slot, strikes);
             u.castleHome = castle >= 0 ? NetPlace.Base(castle) : null;
             if (road >= 0 && road < RoadWorks.Segments.Count) u.MirrorWork(RoadWorks.Segments[road], age);

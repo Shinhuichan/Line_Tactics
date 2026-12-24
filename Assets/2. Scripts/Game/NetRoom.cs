@@ -53,6 +53,8 @@ public sealed class NetRoom : IDisposable
     public bool Playing { get; private set; }     // 호스트: 경기 중. 상대 자리는 떠난 사람에게만 돌려준다
     public bool GuestLeft { get; private set; }   // 끊긴 것이 아니라 스스로 나갔다
     public bool DelayWatchers { get; private set; } = true;
+    public bool TeamGame { get; private set; } // 2대2: 두 사람이 각각 아군 BOT과 한 편
+    private const string PROTOCOL = "+n2";      // 주고받는 글의 형식이 바뀌면 올린다
     public string Token { get; private set; } = ""; // 끊긴 상대가 제자리로 돌아올 때 보이는 표
 
     // 둘 다 준비한 뒤 시작까지 남은 초. 세는 중이 아니면 0
@@ -77,7 +79,7 @@ public sealed class NetRoom : IDisposable
     private string running; // 관전 흐름에서 지금 진행 중인 경기의 시작 줄
     private string lastOver; // 호스트: 방금 끝난 판의 결과. 끊겼던 상대가 늦게 돌아오면 알려 준다
 
-    private NetRoom(string version) { this.version = version.Replace(' ', '_'); }
+    private NetRoom(string version) { this.version = version.Replace(' ', '_') + PROTOCOL; }
 
     public static NetRoom Open(string version, int port = PORT)
     {
@@ -170,6 +172,14 @@ public sealed class NetRoom : IDisposable
     {
         if (Me != Role.Host) return;
         DelayWatchers = on;
+        Broadcast(RoomLine());
+    }
+
+    // 방장: 1대1과 2대2를 바꾼다. 누군가 준비한 뒤에는 바꾸지 않는다.
+    public void SetTeam(bool on)
+    {
+        if (!Alive || Me != Role.Host || Playing || Revealed || MyReady || RivalReady) return;
+        TeamGame = on;
         Broadcast(RoomLine());
     }
 
@@ -383,6 +393,7 @@ public sealed class NetRoom : IDisposable
                 HasGuest = First() == 1;
                 Watchers = int.TryParse(part[2], out int n) ? n : 0;
                 DelayWatchers = part[3] == "1";
+                TeamGame = part.Length > 4 && part[4] == "1";
                 break;
             case "PICKED": RivalPicked = true; break;
             case "READY": RivalReady = First() == 1; break;
@@ -456,7 +467,7 @@ public sealed class NetRoom : IDisposable
         return true;
     }
 
-    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)}";
+    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)} {(TeamGame ? 1 : 0)}";
 
     private void Count()
     {

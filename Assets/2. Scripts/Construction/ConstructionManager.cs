@@ -414,6 +414,21 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return made;
     }
 
+    // 상대 PC와 관전 화면: 다시 짓는 왕성(팀전)을 같은 자리에 놓는다.
+    public BaseController MirrorCastle(string teamTag, int lane)
+    {
+        if (GameManager.I == null || outpostPrefab == null) return null;
+        var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        UnitData data = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;
+        if (data == null) return null;
+        var made = Instantiate(outpostPrefab, LaneMap.HomeOf(teamTag, lane), teamTag == "Player" ? Quaternion.identity : Quaternion.Euler(0, 0, 180));
+        var castle = made.GetComponent<BaseController>();
+        made.tag = teamTag;
+        castle.isOutpost = false;
+        castle.Initialize(data, teamTag);
+        return castle;
+    }
+
     void StartConstruction(ConstructionSpot spot, string teamTag, UnitData data)
     {
         Quaternion rot = (teamTag == "Player") ? Quaternion.identity : Quaternion.Euler(0, 0, 180);

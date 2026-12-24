@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // 거점 자리와 길목을 두 PC가 똑같이 부르는 번호. 늘 명령한 사람 쪽에서 센다.
-// 줄 0 = 자기 본진, 1~3 = 갈래의 거점 자리, 4 = 상대 본진. 번호 = 줄 * 2 + 갈래.
+// 줄 0 = 자기 본진, 1~3 = 갈래의 거점 자리, 4 = 상대 본진. 번호 = 줄 * 2 + 갈래. 팀전은 본진도 갈래마다 하나다.
 public static class NetPlace
 {
     public const int NONE = -1, COUNT = 10;
@@ -17,7 +17,7 @@ public static class NetPlace
         for (int i = 1; i < ROWS.Length; i++)
             if (Mathf.Abs(y - ROWS[i]) < Mathf.Abs(y - ROWS[row])) row = i;
         bool home = row == 0 || row == ROWS.Length - 1;
-        return row * 2 + (!home && at.x > 0f ? 1 : 0);
+        return row * 2 + ((!home || LaneMap.Team) && at.x > 0f ? 1 : 0);
     }
 
     public static bool Valid(int code) => code >= 0 && code < COUNT;
@@ -26,7 +26,7 @@ public static class NetPlace
     {
         int row = code / 2;
         bool home = row == 0 || row == ROWS.Length - 1;
-        return new Vector3(home ? 0f : code % 2 == 0 ? -LaneMap.LANE_X : LaneMap.LANE_X, ROWS[row] * Forward(team), 0f);
+        return new Vector3(home ? LaneMap.HomeX(code % 2) : code % 2 == 0 ? -LaneMap.LANE_X : LaneMap.LANE_X, ROWS[row] * Forward(team), 0f);
     }
 
     // 그 자리에 있는 거점(어느 편이든). 없으면 null

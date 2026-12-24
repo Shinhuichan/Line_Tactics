@@ -285,7 +285,7 @@ public class LobbyUI : MonoBehaviour
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
         return room == null ? address + Versus.LastWords + Versus.Dialing :
-            $"{Versus.RoomCode}{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{Mathf.CeilToInt((float)room.CountLeft)}";
+            $"{Versus.RoomCode}{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
     private void TickRoom()
@@ -347,7 +347,7 @@ public class LobbyUI : MonoBehaviour
     private void DrawDoor(Transform panel, NetRoom failed)
     {
         MobileNet.AskPermission();
-        Ltk.Text(panel, 30f, 82f, 940f, 34f, "PC와 휴대폰끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 82f, 940f, 34f, "PC와 휴대폰끼리 1대1이나 2대2(각자 아군 BOT)로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         // 접속이 안 된 까닭, 또는 방금 끝난 경기의 사정
         string words = failed != null ? failed.Status : Versus.LastWords;
         if (words.Length > 0) Ltk.Text(panel, 30f, 128f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);
@@ -421,8 +421,13 @@ public class LobbyUI : MonoBehaviour
         for (int i = 0; i < NetRoom.MAX_WATCHERS; i++)
             Ltk.Box(panel, 310f + i * 98f, 402f, 86f, 26f, i < room.Watchers ? Ltk.Purple : Ltk.Shade);
         string delay = room.DelayWatchers ? "관전 30초 지연: 켬" : "관전 30초 지연: 끔";
-        if (host) Ltk.Button(panel, 330f, 440f, 340f, 52f, delay, room.DelayWatchers ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { Versus.Room?.SetWatchDelay(!Versus.Room.DelayWatchers); edits++; }, 24f);
-        else Ltk.Text(panel, 30f, 448f, 940f, 34f, delay, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        string mode = room.TeamGame ? "2대2 (각자 아군 BOT)" : "1대1";
+        if (host)
+        {
+            Ltk.Button(panel, 150f, 440f, 340f, 52f, delay, room.DelayWatchers ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { Versus.Room?.SetWatchDelay(!Versus.Room.DelayWatchers); edits++; }, 24f);
+            Ltk.Button(panel, 510f, 440f, 340f, 52f, "방식: " + mode, room.TeamGame ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Versus.Room?.SetTeam(!Versus.Room.TeamGame); edits++; }, 24f);
+        }
+        else Ltk.Text(panel, 30f, 448f, 940f, 34f, $"방식: {mode}   |   {delay}", 22f, Ltk.Ink, TextAlignmentOptions.Center);
 
         if (room.Revealed)
             Ltk.Text(panel, 30f, 560f, 940f, 60f, room.CountLeft > 0 ? $"{Mathf.CeilToInt((float)room.CountLeft)}초 뒤 시작합니다" : "시작합니다", 44f, Ltk.Ink, TextAlignmentOptions.Center);

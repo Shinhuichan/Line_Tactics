@@ -7,7 +7,7 @@ public static class WorkerOrders
     public const int REPAIR_PRICE = 5;
 
     // 팀전의 아군 거점과 그 일꾼은 팀원의 것이다.
-    private static bool Allys(BaseController home) => home.CompareTag("Player") && TeamMate.Owns(home);
+    private static bool Allys(BaseController home) => TeamMate.Owns(home); // 사람이 맡은 상대 편도 같다
 
     // 이 거점에 일꾼 한 명을 더 배치한다. 소속 없는 일꾼이 먼저, 그다음 가까운 일꾼.
     public static bool Add(BaseController home)

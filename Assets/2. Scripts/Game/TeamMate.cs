@@ -65,7 +65,15 @@ public class TeamMate : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || game.IsGameOver || Versus.Puppet || ResourceManager.I == null || EnemyResourceManager.I == null) return;
+        // 상대 PC: 계산은 방장이 한다. 건설 버튼의 글자(본진 재건)만 맞춘다.
+        if (Versus.Puppet)
+        {
+            if (team != "Player" || Versus.Watching || ConstructionManager.I == null || (think -= Time.unscaledDeltaTime) > 0f) return;
+            think = 1f;
+            ConstructionManager.I.UpdateBuildButtonUI();
+            return;
+        }
+        if (game == null || !game.isGameStarted || game.IsGameOver || ResourceManager.I == null || EnemyResourceManager.I == null) return;
         if (!ready) Setup();
         regenTimer += Time.deltaTime;
         if (regenTimer >= regenEvery) { regenTimer = 0f; MatchStats.Gather(team, regen, 0); Deposit(regen, 0); }
@@ -83,7 +91,8 @@ public class TeamMate : MonoBehaviour
     {
         var build = ConstructionManager.I;
         if (build == null) return;
-        if (team == "Enemy") build.RebuildEnemyCastle();
+        if (team == "Enemy" && !Versus.Human(team)) build.RebuildEnemyCastle();
+        else if (team == "Enemy") { } // 사람이 맡은 편은 직접 다시 짓는다
         else build.UpdateBuildButtonUI();
         if (Castle != null || build.CastleSite(team, LANE) != null) return;
         var cost = build.GetOutpostData(Race);
