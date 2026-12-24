@@ -13,6 +13,7 @@ public class MatchStats : MonoBehaviour
         public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
         public float repaired; // 일꾼이 수리한 체력
+        public int peakOutposts, peakPopulation;
         public float idleSeconds, fullSeconds; // 돈이 있는데 생산이 쉰 시간, 인구가 막힌 시간(내 편만)
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
@@ -122,6 +123,9 @@ public class MatchStats : MonoBehaviour
         {
             if (SpawnManager.I.Orders("Player").Count == 0 && ResourceManager.I.CheckCost(150, 0)) Sides[0].idleSeconds += passed;
             if (SpawnManager.I.IsPopulationFull("Player", UnitType.Worker)) Sides[0].fullSeconds += passed;
+            Sides[0].peakPopulation = Mathf.Max(Sides[0].peakPopulation, SpawnManager.I.UsedPopulation("Player"));
+            Sides[0].peakOutposts = Mathf.Max(Sides[0].peakOutposts,
+                BaseController.activeBases.FindAll(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag("Player")).Count);
         }
         foreach (var tag in new[] { "Player", "Enemy" })
             if (BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)))

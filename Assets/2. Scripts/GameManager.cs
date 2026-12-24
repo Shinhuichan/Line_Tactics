@@ -127,6 +127,8 @@ public class GameManager : SingletonBehaviour<GameManager>
         PlayerWon = isPlayerWin;
         int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
         StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds);
+        if (Arena.Enabled) Achievements.Fresh.Clear(); // 봇 대 봇 관전은 업적에 넣지 않는다.
+        else Achievements.Evaluate(isPlayerWin, playerRace, seconds);
         Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
         Debug.Log(isPlayerWin ? "승리!" : "패배...");

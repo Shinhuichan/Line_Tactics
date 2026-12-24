@@ -1,0 +1,80 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// 업적. 표시만 하고 게임 수치는 바꾸지 않는다. 직접 지휘한 판만 센다.
+public static class Achievements
+{
+    public struct Entry
+    {
+        public readonly string id, name, how;
+        public Entry(string id, string name, string how) { this.id = id; this.name = name; this.how = how; }
+    }
+
+    public static readonly Entry[] All =
+    {
+        new Entry("win_humanic", "왕국의 깃발", "휴머닉으로 첫 승리"),
+        new Entry("win_demonic", "어둠의 군세", "데모닉으로 첫 승리"),
+        new Entry("win_angelic", "빛의 심판", "엔젤릭으로 첫 승리"),
+        new Entry("outposts", "넓은 영토", "거점 4개를 동시에 보유"),
+        new Entry("population", "대군", "인구 120 도달"),
+        new Entry("doctrine", "두 갈래 가르침", "한 종족의 교리 두 가지를 모두 연구해 보기 (두 판에 걸쳐)"),
+        new Entry("workers", "빈틈없는 살림", "일꾼을 한 명도 잃지 않고 승리"),
+        new Entry("nocastle", "맨몸의 성", "성채 유닛 없이 승리"),
+        new Entry("hard", "강적을 넘어", "어려움 난이도에서 승리"),
+        new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
+    };
+
+    private static readonly string[][] DOCTRINES =
+    {
+        new[] { "DOCTRINE_PHALANX", "DOCTRINE_MARCH" },
+        new[] { "DOCTRINE_RAMPAGE", "DOCTRINE_UNDYING" },
+        new[] { "DOCTRINE_BOND", "DOCTRINE_SOLITUDE" },
+    };
+
+    // 방금 끝난 판에서 새로 딴 업적 이름. 결과 화면이 보여 준다.
+    public static readonly List<string> Fresh = new List<string>();
+
+    public static bool Has(string id) => PlayerPrefs.GetInt("lt.ach." + id, 0) == 1;
+
+    public static int Count
+    {
+        get
+        {
+            int done = 0;
+            foreach (var e in All) if (Has(e.id)) done++;
+            return done;
+        }
+    }
+
+    public static void Evaluate(bool won, UnitRace race, int seconds)
+    {
+        Fresh.Clear();
+        var me = MatchStats.Sides[0];
+        if (me.peakOutposts >= 4) Grant("outposts");
+        if (me.peakPopulation >= GameRules.MAX_POPULATION) Grant("population");
+
+        if (UpgradeManager.I != null)
+            foreach (var u in UpgradeManager.I.allUpgrades)
+                if (u != null && u.specialAbilityKey != null && u.specialAbilityKey.StartsWith("DOCTRINE_") && UpgradeManager.I.IsUnlocked(u, "Player"))
+                    PlayerPrefs.SetInt("lt.used." + u.specialAbilityKey, 1);
+        foreach (var pair in DOCTRINES)
+            if (PlayerPrefs.GetInt("lt.used." + pair[0], 0) == 1 && PlayerPrefs.GetInt("lt.used." + pair[1], 0) == 1) Grant("doctrine");
+
+        if (won)
+        {
+            Grant(race == UnitRace.Humanic ? "win_humanic" : race == UnitRace.Demonic ? "win_demonic" : "win_angelic");
+            if (me.lostWorkers == 0) Grant("workers");
+            if (me.castles == 0) Grant("nocastle");
+            if (Difficulty.Current == Difficulty.Level.Hard) Grant("hard");
+            if (seconds >= 1200) Grant("long");
+        }
+        PlayerPrefs.Save();
+    }
+
+    private static void Grant(string id)
+    {
+        if (Has(id)) return;
+        PlayerPrefs.SetInt("lt.ach." + id, 1);
+        foreach (var e in All) if (e.id == id) Fresh.Add(e.name);
+    }
+}

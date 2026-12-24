@@ -1039,7 +1039,12 @@ public class GameHUD : MonoBehaviour
         float y = box.y + 122f;
         DrawResultTools(box, headline, a, b);
         string tip = watched ? null : MatchStats.NextTip(playTime, Research("Player"));
-        if (tip != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), "다음에 해 볼 것: " + tip, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
+        var fresh = Achievements.Fresh;
+        // 새 업적이 있으면 그 줄에 업적을 보여 주고, 없을 때만 다음에 해 볼 것을 알려 준다.
+        string note = !watched && fresh.Count > 0
+            ? "새 업적: " + string.Join(", ", fresh.GetRange(0, Mathf.Min(3, fresh.Count))) + (fresh.Count > 3 ? $" 외 {fresh.Count - 3}개" : "")
+            : tip != null ? "다음에 해 볼 것: " + tip : null;
+        if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
         if (graphOpen) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }
         // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
         void Row(string name, string left, string right)

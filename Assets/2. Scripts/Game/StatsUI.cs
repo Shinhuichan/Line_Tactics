@@ -5,7 +5,7 @@ using UnityEngine;
 // 로비의 기록실 창: 종족별 요약, 유닛별 기록, 최근 경기.
 public class StatsUI : MonoBehaviour
 {
-    private static readonly string[] TABS = { "종족 요약", "유닛 기록", "최근 경기" };
+    private static readonly string[] TABS = { "종족 요약", "유닛 기록", "최근 경기", "업적" };
     private static readonly string[] WHO = { "전체", "직접 조작", "봇" };
     private RectTransform root;
     private int tab, who;
@@ -28,12 +28,12 @@ public class StatsUI : MonoBehaviour
         window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
         window.anchoredPosition = Vector2.zero;
         Ltk.Text(window, 30f, 18f, 220f, 50f, "기록실", 36f, Ltk.Ink);
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < TABS.Length; i++)
         {
             int value = i;
-            Ltk.Button(window, 260f + i * 180f, 20f, 170f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; Show(canvas); }, 22f);
+            Ltk.Button(window, 260f + i * 140f, 20f, 132f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; Show(canvas); }, 22f);
         }
-        if (tab != 2)
+        if (tab < 2)
             for (int i = 0; i < 3; i++)
             {
                 int value = i;
@@ -42,7 +42,8 @@ public class StatsUI : MonoBehaviour
         Ltk.Button(window, 1250f, 20f, 120f, 50f, "닫기", Ltk.Card, Ltk.Ink, Hide);
 
         var data = StatsDatabase.Load();
-        if (tab == 2) Matches(window, data);
+        if (tab == 3) Medals(window);
+        else if (tab == 2) Matches(window, data);
         else
         {
             string control = who == 0 ? null : who == 1 ? StatsDatabase.PLAYED : StatsDatabase.BOT;
@@ -150,6 +151,20 @@ public class StatsUI : MonoBehaviour
         {
             Row(card, y, u.name, $"{u.defeated:N0}");
             y += 34f;
+        }
+    }
+
+    private static void Medals(Transform window)
+    {
+        Ltk.Text(window, 30f, 90f, 600f, 34f, $"업적 {Achievements.Count} / {Achievements.All.Length}", 24f, Ltk.Purple);
+        for (int i = 0; i < Achievements.All.Length; i++)
+        {
+            var e = Achievements.All[i];
+            bool done = Achievements.Has(e.id);
+            var line = Ltk.Box(window, 20f, 134f + i * 62f, 1360f, 56f, done ? Ltk.Gold : Ltk.Shade).transform;
+            Ltk.Text(line, 20f, 10f, 300f, 36f, e.name, 24f, Ltk.Ink);
+            Ltk.Text(line, 340f, 10f, 820f, 36f, e.how, 24f, Ltk.Ink);
+            Ltk.Text(line, 1180f, 10f, 160f, 36f, done ? "달성" : "미달성", 24f, Ltk.Ink, TextAlignmentOptions.Right);
         }
     }
 
