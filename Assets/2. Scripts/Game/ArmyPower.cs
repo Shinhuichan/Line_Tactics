@@ -76,7 +76,7 @@ public static class ArmyPower
 
     private static readonly List<UnitController> members = new List<UnitController>();
 
-    // 한 편의 전투력 합. seenOnly: 안개 속에서는 본 적 병력만 센다.
+    // 한 편의 전투력 합. seenOnly: 안개 속에서는 본 적 병력만 센다(내 편 값을 잴 때의 상대 공중 비중도 마찬가지).
     public static float Team(string tag, bool seenOnly = false)
     {
         float enemyAir = AirShare(tag == "Player" ? "Enemy" : "Player", seenOnly);
@@ -103,6 +103,7 @@ public static class ArmyPower
     private static void Gather(string tag, bool seenOnly)
     {
         members.Clear();
+        seenOnly &= tag == "Enemy"; // 내 병력은 언제나 다 센다
         foreach (var u in UnitController.activeUnits)
             if (Counts(u) && u.CompareTag(tag) && !(seenOnly && !FogOfWar.Remembers(0, u))) members.Add(u);
         if (seenOnly) return;

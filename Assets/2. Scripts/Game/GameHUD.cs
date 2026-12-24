@@ -260,7 +260,7 @@ public class GameHUD : MonoBehaviour
     private void RefreshSituation()
     {
         // 우열 막대는 전투력 그래프와 같은 계산을 쓴다. 안개 속이면 상대는 본 병력만 센다.
-        myPower = ArmyPower.Team("Player");
+        myPower = ArmyPower.Team("Player", FogView.Active);
         enemyPower = ArmyPower.Team("Enemy", FogView.Active);
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
