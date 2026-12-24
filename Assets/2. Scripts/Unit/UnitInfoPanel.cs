@@ -51,29 +51,11 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         string timeStr = seconds > 0 ? $"   {seconds}초 · 인구 {GameRules.Population(data.type)}" : "   즉시 · 인구 0";
         string costInfo = $"{ironStr}{oilStr}{timeStr}";
 
-        // 스탯 텍스트 생성
+        // 스탯 텍스트 생성: 항목마다 한 줄
         StringBuilder sb = new StringBuilder();
-        sb.Append(FormatStat("HP", data.hp));
-        
-        sb.Append("   "); 
-        sb.Append(FormatStat("DEF", data.defense));
-        sb.AppendLine();
-        if (data.shield > 0f) sb.AppendLine(FormatStat("보호막", data.shield));
-
-        if (UnitKinds.CannotAttack(data.type)) sb.Append("<color=#c25a00>공격 불가</color>");
-        else sb.Append(FormatStat("ATK", data.attackDamage));
-        sb.Append("   ");
-        sb.Append(FormatStat("SPD", data.moveSpeed));
-        sb.AppendLine();
-
-        sb.Append(FormatStat("RNG", data.attackRange));
-        sb.Append("   ");
-        sb.Append(FormatStat("CD", data.attackCooldown, "s"));
-        if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type))
-        {
-            string air = UnitKinds.AirText(data);
-            sb.Append($"   <color={(air == "대공 불가" ? "#b02a1e" : "#1d6b32")}>{air}</color>");
-        }
+        AppendStats(sb, data.type, FormatStat("체력", data.hp), data.shield > 0f ? FormatStat("보호막", data.shield) : null,
+                    data.attackDamage, data.defense, data.moveSpeed, data.attackRange, data.attackCooldown, data.detectRange);
+        if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type)) AppendAir(sb, data);
         if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
 
         // 공용 함수 호출
@@ -180,6 +162,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 하단 텍스트 (비용 등)
         if (costText != null) costText.text = bottomText;
+        Grow();
     }
 
     // 헬퍼: 스탯 문자열 포맷팅
@@ -201,36 +184,23 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         UnitData staticData = unit.LinkedData;
         if (UnitKinds.IsWork(unit.unitType)) { ShowWorkInfo(unit, staticData); return; }
-        FitText(false);
-
         // 비용 정보는 변하지 않으므로 원본 데이터에서 가져옴
         string ironStr = $"<color={colorIron}>철재: {staticData.ironCost}</color>";
         string oilStr = staticData.oilCost > 0 ? $"   <color={colorOil}>기름: {staticData.oilCost}</color>" : "";
         string costInfo = $"{ironStr}{oilStr}";
 
-        // 실시간 스탯 텍스트 생성 (StringBuilder 사용)
+        // 실시간 스탯: 버프와 연구가 반영된 값을 항목마다 한 줄씩
         StringBuilder sb = new StringBuilder();
-
-        // 1. 체력 (현재 / 최대) - 보기 좋게 정수로 반올림
-        sb.Append(FormatStat("HP", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"));
-        
-        sb.Append("   "); 
-        sb.Append(FormatStat("DEF", unit.defense)); // 방어력 (버프 반영됨)
-        sb.AppendLine();
-        if (unit.maxShield > 0f) sb.AppendLine(FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}"));
-
-        // 2. 공격력 & 이동속도 (버프/디버프 반영됨)
-        if (UnitKinds.CannotAttack(unit.unitType)) sb.Append("<color=#c25a00>공격 불가</color>");
-        else sb.Append(FormatStat("ATK", unit.attackDamage));
-        sb.Append("   ");
-        sb.Append(FormatStat("SPD", unit.moveSpeed));
-        sb.AppendLine();
-
-        // 3. 사거리 & 공격속도 (업그레이드 반영됨)
-        sb.Append(FormatStat("RNG", unit.attackRange));
-        sb.Append("   ");
-        // 공격 쿨타임 (낮을수록 빠름)
-        sb.Append(FormatStat("CD", unit.attackCooldown, "s"));
+        AppendStats(sb, unit.unitType, FormatStat("체력", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"),
+                    unit.maxShield > 0f ? FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}") : null,
+                    unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange);
+        if (!UnitKinds.CannotAttack(unit.unitType) && !UnitKinds.IsWorker(unit.unitType)) AppendAir(sb, staticData);
+        // 생산하지 않고 소환되는 병사는 어디서 오는지 적는다.
+        if (unit.unitType == UnitType.Skeleton)
+        {
+            sb.Append("\n<color=#6b5d4f>주술병이나 뼈의 성벽이 일으키는 언데드 병사</color>");
+            costInfo = "<color=#6b5d4f>소환 유닛 · 비용과 인구 없음</color>";
+        }
 
         // 공용 함수 호출하여 패널 갱신
         ShowGenericInfo(staticData.unitName, staticData.icon, sb.ToString(), costInfo);
@@ -239,18 +209,15 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     // 길목 건물: 공격 0, 사거리 0.5 같은 뜻 없는 수치는 빼고 하는 일을 적는다.
     private void ShowWorkInfo(UnitController unit, UnitData data)
     {
-        FitText(true);
         var sb = new StringBuilder();
-        sb.Append(FormatStat("체력", Mathf.CeilToInt(unit.currentHP), $" / {Mathf.CeilToInt(unit.maxHP)}"));
-        sb.Append("   ");
-        sb.AppendLine(FormatStat("방어", unit.defense));
+        sb.AppendLine(FormatStat("체력", Mathf.CeilToInt(unit.currentHP), $" / {Mathf.CeilToInt(unit.maxHP)}"));
+        sb.AppendLine(FormatStat("방어력", unit.defense));
         if (unit.UnderConstruction) sb.AppendLine($"<color=#c25a00>건설 {unit.BuildPercent}% · {(unit.BeingBuilt ? "짓는 중" : unit.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림")}</color>");
         if (unit.unitType == UnitType.Palisade)
             sb.Append("적 지상 유닛이 지나가지 못함\n<color=#6b5d4f>공중 유닛은 넘어감</color>");
         else if (unit.unitType == UnitType.Turret)
         {
-            sb.Append(FormatStat("공격", unit.attackDamage));
-            sb.Append("   ");
+            sb.AppendLine(FormatStat("공격력", unit.attackDamage));
             sb.Append(FormatStat("사거리", unit.attackRange));
             sb.Append("\n지상과 공중을 모두 쏨");
         }
@@ -261,17 +228,51 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         ShowGenericInfo(data.unitName, data.icon, sb.ToString(), bottom);
     }
 
-    // 건물 설명은 글이 길어서 칸에 맞게 줄인다. 유닛을 볼 때는 원래대로 돌린다.
-    private float plainSize;
-
-    private void FitText(bool fit)
+    // 유닛과 건물의 수치를 한 줄에 하나씩 쓴다.
+    private void AppendStats(StringBuilder sb, UnitType type, string hp, string shield, float attack, float defense, float speed, float range, float cooldown, float sight)
     {
-        if (statsText == null) return;
-        if (plainSize <= 0f) plainSize = statsText.fontSize;
-        statsText.enableAutoSizing = fit;
-        statsText.fontSizeMin = 10f;
-        statsText.fontSizeMax = plainSize;
-        if (!fit) statsText.fontSize = plainSize;
+        sb.AppendLine(hp);
+        if (shield != null) sb.AppendLine(shield);
+        if (UnitKinds.CannotAttack(type)) sb.AppendLine("<color=#c25a00>공격 불가</color>");
+        else sb.AppendLine(FormatStat("공격력", attack));
+        sb.AppendLine(FormatStat("방어력", defense));
+        sb.AppendLine(FormatStat("이동 속도", speed));
+        if (!UnitKinds.CannotAttack(type))
+        {
+            sb.AppendLine(FormatStat("사거리", range));
+            sb.AppendLine(FormatStat("공격 간격", cooldown, "초"));
+        }
+        sb.Append(FormatStat("감지 범위", sight));
+    }
+
+    private void AppendAir(StringBuilder sb, UnitData data)
+    {
+        string air = UnitKinds.AirText(data);
+        sb.Append($"\n<color={(air == "대공 불가" ? "#b02a1e" : "#1d6b32")}>{air}</color>");
+    }
+
+    // 창의 높이를 글 줄 수에 맞춘다. 아래가 고정이라 위로 늘어난다.
+    private const float ROW_NAME = 30f, GAP = 5f, MIN_HEIGHT = 160f;
+
+    private void Grow()
+    {
+        if (statsText == null || costText == null) return;
+        var stat = statsText.transform.parent as RectTransform;
+        var cost = costText.transform.parent as RectTransform;
+        var data = stat != null ? stat.parent as RectTransform : null;
+        var info = data != null ? data.parent as RectTransform : null;
+        if (info == null || cost == null) return;
+
+        statsText.enableAutoSizing = costText.enableAutoSizing = false;
+        statsText.fontSize = costText.fontSize = 18f;
+        float width = data.sizeDelta.x - 2f * GAP - 10f;
+        float statHeight = Mathf.Max(80f, Mathf.Ceil(statsText.GetPreferredValues(statsText.text, width, 0f).y) + 12f);
+        float costHeight = string.IsNullOrEmpty(costText.text) ? 25f : Mathf.Max(25f, Mathf.Ceil(costText.GetPreferredValues(costText.text, width, 0f).y) + 12f);
+        stat.sizeDelta = new Vector2(stat.sizeDelta.x, statHeight);
+        cost.sizeDelta = new Vector2(cost.sizeDelta.x, costHeight);
+        float height = ROW_NAME + statHeight + costHeight + 4f * GAP;
+        data.sizeDelta = new Vector2(data.sizeDelta.x, height);
+        info.sizeDelta = new Vector2(info.sizeDelta.x, Mathf.Max(MIN_HEIGHT, height + 10f));
     }
 
     IEnumerator FadeIn()
