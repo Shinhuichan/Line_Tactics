@@ -237,16 +237,18 @@ public static class RoadWorks
         float now = SpawnManager.I.MatchSeconds;
         if (now < nextBot[index] && nextBot[index] - now < 30f) return;
         nextBot[index] = now + 12f;
-        if (now < 150f) return;
+        // 신전은 지킬 병력이 있어야 값을 한다. 이르게 많이 지으면 병력이 비어 졌다(모의 180짝).
+        bool shrine = Race(team) == UnitRace.Angelic;
+        if (now < (shrine ? 300f : 150f)) return;
 
-        int limit = Difficulty.Of(index) == Difficulty.Level.Easy ? 1 : 3;
+        int limit = Difficulty.Of(index) == Difficulty.Level.Easy ? 1 : shrine ? 2 : 3;
         int owned = 0, outposts = 0;
         foreach (var s in Segments) if (s.Occupied && s.work.CompareTag(team)) owned++;
         foreach (var b in BaseController.activeBases) if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(team)) outposts++;
         if (owned >= limit || outposts == 0) return;
         int iron = team == "Enemy" ? (EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0)
                                    : (ResourceManager.I != null ? ResourceManager.I.currentIron : 0);
-        if (iron < Price + 200) return;
+        if (iron < Price + (shrine ? 250 : 200)) return;
 
         float forward = team == "Enemy" ? -1f : 1f;
         Segment best = null;
