@@ -381,6 +381,7 @@ public partial class UnitController : MonoBehaviour
     {
         ResetPooledState();
         castleHome = null;
+        leash = null;
         ResetWork();
 
         // 🌟 [신규] 데이터 캐싱
@@ -1600,9 +1601,18 @@ public partial class UnitController : MonoBehaviour
         return FindEnemyInDetectRange() != null;
     }
 
+    [System.NonSerialized] public Vector3? leash;
+    private const float LEASH = 1.2f;
+
     void LateUpdate()
     {
         if (!isDead) { KeepOnRoad(); Barrier(); }
+        // 연습용 표적은 놓인 자리 둘레에서만 싸운다.
+        if (leash.HasValue && !isDead)
+        {
+            Vector3 away = transform.position - leash.Value;
+            if (away.sqrMagnitude > LEASH * LEASH) transform.position = leash.Value + away.normalized * LEASH;
+        }
         // 체력이 바뀌는 길이 여러 곳(재사용, 회복, 강화)이라, 막대의 길이와 색은 여기서 한 번에 맞춘다.
         // 다시 꺼내 쓴 유닛이 가득 찬 체력인데도 빨간 막대로 남는 일이 있었다.
         if (!isDead && hpSlider != null)

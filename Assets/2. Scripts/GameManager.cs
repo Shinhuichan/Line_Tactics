@@ -126,9 +126,9 @@ public class GameManager : SingletonBehaviour<GameManager>
         isGameOver = true;
         PlayerWon = isPlayerWin;
         int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
-        if (!Challenge.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
+        if (!Challenge.Active && !Practice.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
         // 봇 대 봇 관전과 규칙을 바꾼 도전 과제는 업적에 넣지 않는다.
-        if (Arena.Enabled || Challenge.Active) Achievements.Fresh.Clear();
+        if (Arena.Enabled || Challenge.Active || Practice.Active) Achievements.Fresh.Clear();
         else Achievements.Evaluate(isPlayerWin, playerRace, seconds);
         Challenge.Finished(isPlayerWin);
         Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.

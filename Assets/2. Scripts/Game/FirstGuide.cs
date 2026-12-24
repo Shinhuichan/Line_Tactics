@@ -70,7 +70,17 @@ public static class FirstGuide
     // 그린 높이를 돌려준다. 알림은 그만큼 아래에서 시작한다.
     public static float Draw(float width, float top)
     {
-        if (!On) return 0f;
+        var plain = new GUIStyle(GUI.skin.label) { wordWrap = true };
+        string course = Practice.Line;
+        if (course != null) // 연습 중에는 이 자리에 연습 과제를 보여 준다.
+        {
+            float tall = Mathf.Max(40f, plain.CalcHeight(new GUIContent(course), 700f) + 10f);
+            float from = (width - 720f) * 0.5f;
+            GUI.Box(new Rect(from, top, 720f, tall), "");
+            GUI.Label(new Rect(from + 12f, top + 5f, 700f, tall - 8f), course, plain);
+            return tall + 6f;
+        }
+        if (Practice.Active || !On) return 0f;
         int step = Current();
         if (step < 0) { Off(); return 0f; }
         float left = (width - 820f) * 0.5f;

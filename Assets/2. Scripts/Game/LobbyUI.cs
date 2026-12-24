@@ -6,7 +6,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses }
     public static Screens Current = Screens.Home;
 
     private Canvas canvas;
@@ -31,7 +31,8 @@ public class LobbyUI : MonoBehaviour
     public static void Go(Screens screen)
     {
         Current = screen;
-        Challenge.Current = -1; // 도전 과제는 목록에서 고른 직후에만 걸린다.
+        Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
+        Practice.Current = -1;
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Watch) Arena.Enabled = true;
     }
@@ -63,7 +64,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -72,7 +73,7 @@ public class LobbyUI : MonoBehaviour
     private static string Summary() =>
         $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
-    private static string SoloSummary() => $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
+    private static string SoloSummary() => Practice.Active ? "적은 공격하지 않습니다" : $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
 
     private void Draw()
     {
@@ -86,8 +87,8 @@ public class LobbyUI : MonoBehaviour
         {
             Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
             var tip = Ltk.Box(root, 30f, 100f, 420f, 128f, Ltk.Paper).transform;
-            Ltk.Text(tip, 16f, 8f, 390f, 36f, Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 48f, 390f, 32f, Challenge.Active ? Challenge.All[Challenge.Current].rule : "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 8f, 390f, 36f, Practice.Active ? "연습 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 48f, 390f, 32f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.Active ? Challenge.All[Challenge.Current].rule : "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
             Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
             return;
         }
@@ -110,6 +111,7 @@ public class LobbyUI : MonoBehaviour
         }
 
         if (Current == Screens.Challenges) { DrawChallenges(); return; }
+        if (Current == Screens.Courses) { DrawCourses(); return; }
 
         var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 660f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -124,9 +126,10 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
-        Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
-        Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
-        Mode(panel, 400f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
+        Mode(panel, 110f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
+        Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
+        Mode(panel, 330f, "연습 과정", "적이 공격하지 않는 짧은 연습 3개", Ltk.Card, () => Go(Screens.Courses));
+        Mode(panel, 440f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
         Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
@@ -147,6 +150,23 @@ public class LobbyUI : MonoBehaviour
         Ltk.Button(panel, 350f, 575f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
+    private void DrawCourses()
+    {
+        var panel = Column(460f, 150f, 1000f, 480f);
+        Ltk.Text(panel, 20f, 20f, 960f, 50f, "연습 과정", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 76f, 960f, 30f, "고른 뒤 종족 카드를 누르면 시작합니다. 적은 공격하지 않습니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        for (int i = 0; i < Practice.All.Length; i++)
+        {
+            int index = i;
+            var row = Ltk.Button(panel, 30f, 120f + i * 88f, 940f, 80f, "", Practice.Done(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                 () => { Go(Screens.Solo); Practice.Current = index; }).transform;
+            Ltk.Text(row, 20f, 22f, 200f, 36f, Practice.All[i].name, 28f, Ltk.Ink);
+            Ltk.Text(row, 240f, 24f, 480f, 32f, Practice.All[i].about, 22f, Ltk.Ink);
+            Ltk.Text(row, 730f, 24f, 190f, 32f, Practice.Done(i) ? "완료" : "아직", 22f, Ltk.Ink, TextAlignmentOptions.Right);
+        }
+        Ltk.Button(panel, 350f, 395f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
     private static string LastMatch()
     {
         var matches = StatsDatabase.Load().matches;
@@ -157,9 +177,9 @@ public class LobbyUI : MonoBehaviour
 
     private static void Mode(Transform panel, float y, string name, string about, Color color, UnityEngine.Events.UnityAction click)
     {
-        var button = Ltk.Button(panel, 40f, y, 520f, 120f, "", color, Ltk.Ink, click).transform;
-        Ltk.Text(button, 10f, 14f, 500f, 50f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(button, 10f, 72f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        var button = Ltk.Button(panel, 40f, y, 520f, 100f, "", color, Ltk.Ink, click).transform;
+        Ltk.Text(button, 10f, 8f, 500f, 50f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(button, 10f, 60f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
