@@ -1,6 +1,6 @@
 using System;
 
-// 인터넷 방(중계 서버)을 여는 문. Unity Relay를 쓰는 부분(Relay/UnityRelay.cs)이 시작할 때 채운다.
+// 인터넷 방(중계 서버)을 여는 문. Unity Relay를 쓰는 부분(Game/UnityRelay.cs)이 시작할 때 채운다.
 public static class RelayGate
 {
     // 중계 서버에 다녀오는 일 하나. 다녀오면 Done이 되고, 실패하면 Link 없이 까닭(Words)만 있다.
