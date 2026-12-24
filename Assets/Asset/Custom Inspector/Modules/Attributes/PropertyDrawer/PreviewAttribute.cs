@@ -1,6 +1,8 @@
 using System;
 using System.Diagnostics;
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 using UnityEngine;
 
 namespace CustomInspector
