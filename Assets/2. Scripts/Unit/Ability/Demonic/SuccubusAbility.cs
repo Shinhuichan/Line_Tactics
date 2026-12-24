@@ -12,7 +12,7 @@ public class SuccubusAbility : UnitAbility
     public string harvestUpgradeKey = "HARVEST"; // 🌟 업그레이드 키
     public float harvestRange = 4.0f;            // 사용 범위
     public int harvestConditionCount = 3;        // 발동 조건 (수면 상태 3명 이상)
-    public float harvestCooldown = 1.0f;         // 내부 쿨타임 (난사 방지)
+    private const float HARVEST_COOLDOWN = 12f;  // 재운 적을 깨우지 않는 대신 드물게 쓴다. 프리팹에 저장된 옛 값(1초)은 쓰지 않는다.
 
     private float harvestTimer = 0f;
 
@@ -61,7 +61,7 @@ public class SuccubusAbility : UnitAbility
         if (sleepingEnemies.Count >= harvestConditionCount)
         {
             CastHarvest(sleepingEnemies);
-            harvestTimer = harvestCooldown; // 쿨타임 적용
+            harvestTimer = HARVEST_COOLDOWN; // 쿨타임 적용
         }
     }
 
@@ -97,8 +97,8 @@ public class SuccubusAbility : UnitAbility
 
             float hpBefore = enemy.currentHP;
 
-            // 피해 입힘 (방어력 적용됨) -> 데미지를 입으면 UnitController에 의해 잠에서 깸
-            enemy.TakeDamage(damageAmount, false);
+            // 피해 입힘 (방어력 적용됨). 깨우면 재운 보람이 없어 연구할수록 손해였다.
+            enemy.TakeDamageAsleep(damageAmount);
 
             // 실제 입힌 피해량 계산 (방어력 등으로 깎인 수치 반영)
             // 적이 죽었을 경우(hpBefore -> 0 이하)도 포함
