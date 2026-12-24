@@ -18,9 +18,9 @@ public class Practice : MonoBehaviour
         new Course("살림", "일꾼, 병력 생산, 거점 확장",
             "일꾼을 2명 더 생산하세요", "병사를 10명 생산하세요", "거점을 하나 지으세요"),
         new Course("지휘", "분대 편성과 전진",
-            "병사를 6명 생산하세요", "대기 병력 아이콘을 분대 칸에 끌어 놓으세요", "{전진} 키를 눌러 분대를 전진시키세요", "가운데에 나타난 적을 모두 쓰러뜨리세요"),
+            "병사를 6명 생산하세요", "대기 병력 아이콘을 분대 칸에 끌어 놓으세요", "{전진} 키를 눌러 분대를 전진시키세요", "위쪽 갈래에 나타난 적을 모두 쓰러뜨리세요"),
         new Course("갈래와 시야", "길목 건물, 버티기, 두 갈래 막기",
-            "{길목} 키를 눌러 거점 옆 길목에 건물을 지으세요", "{위} 또는 {아래} 키로 버티기를 해 보세요", "위쪽 갈래에 나타난 적을 쓰러뜨리세요", "아래쪽 갈래에 나타난 적을 쓰러뜨리세요"),
+            "일꾼을 1명 생산하세요 (건물은 일꾼이 짓습니다)", "{길목} 키를 눌러 거점 옆 길목에 건물을 지으세요", "{위} 또는 {아래} 키로 버티기를 해 보세요", "위쪽 갈래에 나타난 적을 쓰러뜨리세요", "아래쪽 갈래에 나타난 적을 쓰러뜨리세요"),
     };
 
     private const int BONUS_IRON = 1000, FOES = 6;
@@ -30,6 +30,7 @@ public class Practice : MonoBehaviour
     public static int Step { get; private set; }
     public static string Name => Active ? All[Current].name : "";
 
+    public static bool Completed => Active && Step >= All[Current].steps.Length;
     public static bool Done(int index) => PlayerPrefs.GetInt("lt.practice." + index, 0) == 1;
 
     public static string Line => Active && Step < All[Current].steps.Length
@@ -86,9 +87,9 @@ public class Practice : MonoBehaviour
     {
         spawnedFor = Step;
         foes.Clear();
-        if (Current == 1 && Step == 3) { Spawn(LaneMap.LEFT, 3); Spawn(LaneMap.RIGHT, 3); }
-        else if (Current == 2 && Step == 2) Spawn(LaneMap.LEFT, FOES);
-        else if (Current == 2 && Step == 3) Spawn(LaneMap.RIGHT, FOES);
+        if (Current == 1 && Step == 3) Spawn(LaneMap.LEFT, FOES);
+        else if (Current == 2 && Step == 3) Spawn(LaneMap.LEFT, FOES);
+        else if (Current == 2 && Step == 4) Spawn(LaneMap.RIGHT, FOES);
     }
 
     // 갈래 가운데에 가만히 서 있는 적 검사를 놓는다.
@@ -124,8 +125,9 @@ public class Practice : MonoBehaviour
             if (Step == 1) return UnitController.activeUnits.Exists(u => u != null && u.CompareTag("Player") && u.squadSlot >= 0);
             return Step == 2 ? FirstGuide.Advanced : cleared;
         }
-        if (Step == 0) return me.works > 0;
-        if (Step == 1) return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
+        if (Step == 0) return me.workers >= 1;
+        if (Step == 1) return me.works > 0;
+        if (Step == 2) return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
         return cleared;
     }
 }

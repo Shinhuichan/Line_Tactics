@@ -1024,7 +1024,7 @@ public class GameHUD : MonoBehaviour
         string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
-        if (Practice.Active && win) headline = $"연습 완료: {Practice.Name}";
+        if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
         if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
         GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);

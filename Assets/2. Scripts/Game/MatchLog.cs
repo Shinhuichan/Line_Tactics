@@ -36,7 +36,7 @@ public class MatchLog : MonoBehaviour
         }
         if (bot != null && bot.autoPlay) auto = true;
 
-        if (written || !game.IsGameOver) return;
+        if (written || !game.IsGameOver || Challenge.Active || Practice.Active) return;
         written = true;
         try
         {
