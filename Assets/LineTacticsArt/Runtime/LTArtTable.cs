@@ -50,6 +50,8 @@ namespace LineTacticsArt
             { "Choir", new UnitSheet("Choir", 4.6f, 1.25f, 0.5f, 1.0f) },
             { "Guardian", new UnitSheet("Guardian", 5.0f, 1.4f, 0.5f, 1.0f) },
             { "Sentinel", new UnitSheet("Sentinel", 6.24f, 1.3f, 0.5f, 1.0f) },
+            { "Arbiter", new UnitSheet("Arbiter", 5.91f, 1.45f, 0.5f, 1.0f) },
+            { "Luminar", new UnitSheet("Luminar", 6.4f, 1.5f, 0.5f, 1.0f) },
         };
 
         public static bool Find(UnitType type, out UnitSheet sheet) =>

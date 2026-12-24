@@ -318,7 +318,94 @@ class Ark(Rig):
             g.put(sc,p,yaw,vis=i<n and anim!='death',scale=1.15)
             vline(sc,s.zap[i],p+V(0,.2,0),p+V(0,.95,-.3),anim in('attack','special') and i<n and .42<u<.8 and (int(u*20)+i)%2==0)
         s.boom.set(sc,V(0,0,.55),(u-.6)*2.2,rad=1.3,up=1.3,vis=anim=='death'); s.wreck.set(sc,V(0,0,.4),(u-.65)*2.0,rad=1.6,up=.7,vis=anim=='death')
-UNITS={c.__name__:c for c in(AngelServant,Warden,Radiant,Bulwark,Phantom,SkyBlade,Ark,Seraph,Choir,Guardian,Sentinel)}
+class Arbiter(Angel):
+    """심판관: calls down a pillar of light on the target (area damage)"""
+    halo_r=.34; halo_z=.62; ortho=5.91; cz=1.45; size=416
+    def kit_(s):
+        s.on('head',obj(*lathe([(.34,.0),(.31,.16),(.17,.42),(.02,.52)],4),'ivory',smooth=False),(0,0,.27)); s.on('head',torus(.34,.04,'gold',20),(0,0,.3))
+        s.on('chest',cone(.52,.17,1.0,'ivory',n=12),(0,0,-.92)); s.on('chest',cone(.53,.50,.09,'gold',n=12),(0,0,-.92)); s.on('chest',box(.16,.05,.82,'gold',(0,0,-.45)),(0,.31,-.05))
+        for x in(-1,1): s.on('chest',prism([(0,.05),(x*.5,.24),(x*.42,-.1),(0,-.16)],.12,'gold'),(x*.14,-.03,.04))
+        s.on('chest',ball(.09,'aqua',flat=True),(0,.3,-.02))
+        s.staff=G(); s.staff.add(capsule(1.75,.045,.045,'gold'),(0,0,-.75)); s.staff.add(box(.86,.06,.06,'gold',(0,0,0)),(0,0,.98))
+        for q in(-1,1):
+            for e in(-.14,.14): s.staff.add(capsule(float(np.hypot(e,.4)),.012,.012,'gold',line=.012),(q*.4+e,0,.58),frame(V(-e,0,.4)/np.hypot(e,.4)))
+            s.staff.add(obj(*lathe([(.02,-.08),(.13,-.04),(.18,.03)],12,False),'gold'),(q*.4,0,.58)); s.staff.add(ball(.065,'aqua',flat=True),(q*.4,0,.98))
+        s.orb=ball(.17,'glow',flat=True); s.orbc=ball(.08,'white',flat=True,line=0)
+        s.pillar=obj(*lathe([(.34,0),(.3,1.2),(.42,2.35)],16,False),'glow',flat=True,alpha=.7,line=0); s.inner=obj(*lathe([(.16,0),(.13,1.2),(.2,2.35)],12,False),'white',flat=True,line=0)
+        s.r1=ring('glow',.9,.16); s.r2=ring('aqua',.9,.08); s.spk=Burst(12,.08,'glow',True)
+    def pose(s,anim,u):
+        P=super().pose(anim,u); w=2*pi*u
+        P['lift']=.3+.06*S(w); P['off']=V(0,0,0); P['fL']=V(-.12,-.05,.08); P['fR']=V(.12,-.14,.12); P['twist']=0; P['roll']=0
+        if anim=='walk': P['lean']=.2
+        if anim=='death': P['lift']=.3*(1-K(u,(0,0),(.5,1)))
+        return P
+    def arms_(s,anim,u,P,L,R):
+        s.st=V(.52,.16,.72); s.d=V(0,0,1)
+        if anim=='death': return L,R
+        k=K(u,(0,0),(.35,1),(.75,1),(1,0)) if anim in('attack','special') else 0
+        s.st=V(.52-.14*k,.16+.22*k,.72+.5*k); s.d=V(0,.45*K(u,(0,0),(.35,-.4),(.5,1),(.75,1),(1,0)) if k else 0,1)
+        if k: s.stance(P,.5*k)
+        return V(-.34-.1*k,.2+.3*k,.72+.45*k),s.st
+    def arms_fx(s,anim,u,P):
+        sc=s.sc; w=2*pi*u; g=s.hp[1]; d=s.d/np.linalg.norm(s.d)
+        if anim=='death':
+            k=K(u,(0,0),(.55,1)); d=V(k,0,1-.95*k); d/=np.linalg.norm(d); g=g*(1-k)+V(.45,.2,.1)*k
+        s.staff.put(sc,g,frame(d,V(0,1,0))); c=g+d*1.18
+        big=1+.6*(K(u,(0,0),(.35,1),(.75,1),(1,0)) if anim in('attack','special') else 0)+.06*S(w*2)
+        sc.put(s.orb,c,scale=big,vis=not(anim=='death' and u>.6)); sc.put(s.orbc,c+V(0,-.16*big,.03),scale=big,vis=not(anim=='death' and u>.6))
+    def fx2(s,anim,u,P):
+        sc=s.sc; a,b=(.42,.88) if anim=='attack' else (.3,.92); on=anim in('attack','special') and a<u<b
+        k=K(u,(a,.25),(a+.1,1.15),(b-.14,1),(b,.1)) if on else 1; wide=1.5 if anim=='special' else 1.
+        at=V(0,1.45,0); sc.put(s.pillar,at,scale=k*wide*.9,vis=on); sc.put(s.inner,at,scale=k*wide*.9,vis=on)
+        warn=anim in('attack','special') and .15<u<b
+        sc.put(s.r1,at+V(0,0,.05),scale=(.45+.35*K(u,(a,0),(b,1)))*wide,vis=warn); sc.put(s.r2,at+V(0,0,.07),scale=.45*wide*(1.6-u),vis=warn)
+        s.spk.set(sc,at+V(0,0,.12),(u-a-.08)*2.6,rad=.8*wide,up=1.1,vis=on)
+class Luminar(Rig):
+    """광휘포: four-legged white and gold battery behind a great crystal lens; slow siege"""
+    ortho=6.4; cz=1.5; size=416; lw=4.2; shadow=.85; squash=1.25
+    def build(s):
+        s.hull=obj(*lathe([(.04,-.3),(.55,-.24),(.72,.02),(.52,.24),(.02,.3)],8),'ivory',smooth=False); s.trim=torus(.73,.085,'gold',8); s.gem=ball(.15,'aqua',flat=True)
+        s.legs=[(capsule(.66,.15,.11,'ivory'),capsule(.74,.11,.08,'gold'),ball(.15,'gold'),obj(*lathe([(.24,0),(.16,.12),(.05,.17)],8),'ivory',smooth=False)) for _ in range(4)]
+        s.yoke=[prism([(-.2,0),(.2,0),(.1,.9),(-.08,.9)],.13,'gold') for _ in 'LR']; s.pin=[ball(.13,'ivory') for _ in 'LR']
+        s.rim=torus(.72,.11,'gold',32); s.rim2=torus(.83,.04,'ivory',32); s.lens=ball(.66,'aqua',sy=.3); s.glint=ball(.17,'white',sx=.7,sy=.2,sz=1.5,flat=True,line=0)
+        s.prong=[obj(*lathe([(.11,0),(.01,.4)],6),'gold',smooth=False) for _ in range(4)]
+        s.tail=obj(*lathe([(.34,0),(.22,.3),(.02,.62)],6),'gold',smooth=False); s.halo=torus(.5,.045,'glow')
+        s.charge=ball(.3,'glow',flat=True); s.core=ball(.15,'white',flat=True,line=0); s.beam=Tube(2,.18,'glow',line=.02,flat=True); s.beam2=Tube(2,.08,'white',line=0,flat=True)
+        s.flash=torus(.5,.07,'white'); s.wreck=Burst(12,.14,'ivory'); s.boom=Burst(14,.15,'glow',True)
+    def draw(s,anim,u,w):
+        sc=s.sc; z=.82+.015*S(w); fire=anim in('attack','special'); recoil=0; k=0
+        if anim=='walk': z=.82+.035*abs(S(w))
+        if fire: recoil=K(u,(0,0),(.5,0),(.58,1),(.85,.4),(1,0)); z-=.1*recoil
+        if anim=='death': k=K(u,(0,0),(.6,1)); z=.82-.5*k
+        gone=anim=='death' and u>.75
+        s.upright()
+        for i,(x,y) in enumerate(((-1,1),(1,1),(1,-1),(-1,-1))):
+            th,sh,knee,foot=s.legs[i]; hip=V(x*.5,y*.42,z-.05); ft=V(x*1.02,y*.86,0)
+            if anim=='walk':
+                ph=w+(0 if i in(0,2) else pi); ft=V(x*1.02,y*.86+.2*C(ph),.2*max(0,-S(ph)))
+            if anim=='death': ft=V(x*(1.02+.35*k),y*(.86+.3*k),0)
+            kn=(hip+ft)/2+V(x*.2,y*.16,.36*(1-.6*k))
+            sc.seg(th,hip,kn,not gone); sc.seg(sh,kn,ft+V(0,0,.1),not gone); sc.put(knee,kn,vis=not gone); sc.put(foot,ft,vis=not gone)
+        s.tilt(.35*k,-.1*recoil-.2*k,z,-.18*recoil)
+        put=lambda o,p=(0,0,0),R=I3,**kw:sc.put(o,V(*p),R,vis=not gone,**kw)
+        put(s.hull); put(s.trim,(0,0,.03)); put(s.gem,(0,-.66,.12)); put(s.tail,(0,-.55,.18),Rx(1.05))
+        for i,x in enumerate((-1,1)): put(s.yoke[i],(x*.82,.18,.05),Rz(pi/2)); put(s.pin[i],(x*.82,.18,.95))
+        c=V(0,.2,.98); tilt=Rx(.12)
+        put(s.rim,tuple(c),Rx(pi/2+.12)); put(s.rim2,tuple(c+V(0,-.07,0)),Rx(pi/2+.12)); put(s.lens,tuple(c),tilt)
+        put(s.glint,tuple(c+V(-.26,.2,.2)),Ry(.6))
+        for i,o in enumerate(s.prong): a=i*pi/2+pi/4; put(o,tuple(c+V(.76*C(a),.05,.76*S(a))),Ry(pi/2-a))
+        put(s.halo,(0,-.25,1.95),Rx(-.3))
+        charge=K(u,(0,0),(.45,1),(.55,.3),(.62,0),(1,0)) if fire else 0
+        tip=c+V(0,.42,0)
+        sc.put(s.charge,tip,scale=max(.05,charge*(1.5 if anim=='special' else 1.05)),vis=charge>.05); sc.put(s.core,tip+V(0,.25,.05),scale=max(.05,charge),vis=charge>.3)
+        on=fire and .52<u<.82; head=(u-.52)*9.0
+        if on:
+            a=tip+V(0,max(0,head-1.7),0); b=tip+V(0,min(head+.3,2.3 if anim=='attack' else 2.7),0); s.beam.set([a,b]); s.beam2.set([a+V(0,-.02,.02),b+V(0,-.02,.02)])
+        sc.put(s.beam,V(0,0,0),vis=on); sc.put(s.beam2,V(0,0,0),vis=on)
+        sc.put(s.flash,tip,Rx(pi/2),scale=.5+2.6*max(0,u-.52),vis=fire and .52<u<.68)
+        s.upright()
+        s.boom.set(sc,V(0,0,.55),(u-.6)*2.4,rad=1.1,up=1.1,vis=anim=='death'); s.wreck.set(sc,V(0,0,.3),(u-.66)*2.2,rad=1.4,up=.6,vis=anim=='death')
+UNITS={c.__name__:c for c in(Arbiter,Luminar,AngelServant,Warden,Radiant,Bulwark,Phantom,SkyBlade,Ark,Seraph,Choir,Guardian,Sentinel)}
 class Sanctum:
     """floating citadel on a cloud bank"""
     size=512; ortho=9.2; cz=1.9; frames=8
