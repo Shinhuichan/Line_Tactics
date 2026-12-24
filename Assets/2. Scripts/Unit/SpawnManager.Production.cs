@@ -47,7 +47,7 @@ public partial class SpawnManager
         int cap = GameRules.BASE_POPULATION;
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.CompareTag(teamTag)) cap += GameRules.OUTPOST_POPULATION;
-        return Challenge.PopulationCap(Mathf.Min(cap, GameRules.MAX_POPULATION));
+        return Mathf.Min(cap, GameRules.MAX_POPULATION);
     }
 
     // 살아 있거나 안에 들어가 있거나 예약 중인 전투 병력의 인구
@@ -67,6 +67,7 @@ public partial class SpawnManager
     {
         if ((teamTag == "Enemy" || Arena.Enabled) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
             return true;
+        if (!IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Challenge.ArmyLimit) return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
     }
 

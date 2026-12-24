@@ -13,20 +13,22 @@ public class Challenge : MonoBehaviour
     public static readonly Entry[] All =
     {
         new Entry("가난한 땅", "모든 광맥과 유전의 매장량이 절반"),
-        new Entry("소수 정예", "양쪽 인구 상한 45"),
+        new Entry("소수 정예", "양쪽 병력 인구 45까지 (일꾼 제외)"),
         new Entry("중앙 쟁탈", "중앙 거점을 3분 연속 지키면 승리"),
         new Entry("버티기", "15분 동안 왕성을 지키면 승리"),
         new Entry("속전", "10분 안에 적 왕성을 부숴야 승리"),
     };
     private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4;
-    private const int ELITE_CAP = 45;
+    private const int ELITE_CAP = 45, ELITE_ATTACK = 18;
     private const float SURVIVE_SECONDS = 900f, RUSH_SECONDS = 600f, CENTER_SECONDS = 180f;
 
     public static int Current = -1; // -1 = 보통 경기
     public static bool Active => Current >= 0 && !Arena.Enabled;
     public static string Name => Active ? All[Current].name : "";
 
-    public static int PopulationCap(int cap) => Active && Current == ELITE ? Mathf.Min(cap, ELITE_CAP) : cap;
+    public static int ArmyLimit => Active && Current == ELITE ? ELITE_CAP : int.MaxValue;
+    // 병력 상한이 있는 판에서는 봇도 더 적은 병력으로 출발한다.
+    public static int AttackArmy(int needed) => Active && Current == ELITE ? Mathf.Min(needed, ELITE_ATTACK) : needed;
 
     // 이긴 난이도 중 가장 높은 것. 0 = 아직 못 깸, 1 쉬움, 2 보통, 3 어려움
     public static int Best(int index) => PlayerPrefs.GetInt("lt.challenge." + index, 0);

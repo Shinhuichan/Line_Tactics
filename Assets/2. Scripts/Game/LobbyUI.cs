@@ -72,7 +72,7 @@ public class LobbyUI : MonoBehaviour
     private static string Summary() =>
         $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
-    private static string SoloSummary() => Challenge.Active ? $"난이도 {Difficulty.Name(Difficulty.Current)} · {Challenge.All[Challenge.Current].rule}" : $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
+    private static string SoloSummary() => $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
 
     private void Draw()
     {
@@ -87,8 +87,8 @@ public class LobbyUI : MonoBehaviour
             Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
             var tip = Ltk.Box(root, 30f, 100f, 420f, 128f, Ltk.Paper).transform;
             Ltk.Text(tip, 16f, 8f, 390f, 36f, Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 48f, 390f, 32f, "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), Challenge.Active ? 18f : 20f, Ltk.Purple);
+            Ltk.Text(tip, 16f, 48f, 390f, 32f, Challenge.Active ? Challenge.All[Challenge.Current].rule : "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
             return;
         }
 

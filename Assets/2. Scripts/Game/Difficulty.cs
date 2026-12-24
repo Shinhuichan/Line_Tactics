@@ -22,7 +22,7 @@ public static class Difficulty
     public const int EASY_ARMY_POPULATION = 12;
     public const int EASY_ATTACK_ARMY = 3;   // 상한 때문에 공격을 못 나가지 않게 출발 병력도 낮춘다.
     public static int ArmyPopulationLimit(int team) => Of(team) == Level.Easy ? EASY_ARMY_POPULATION : int.MaxValue;
-    public static int AttackArmy(int team, int needed) => Of(team) == Level.Easy ? Mathf.Min(needed, EASY_ATTACK_ARMY) : needed;
+    public static int AttackArmy(int team, int needed) => Of(team) == Level.Easy ? Mathf.Min(needed, EASY_ATTACK_ARMY) : Challenge.AttackArmy(needed);
 
     public static bool Defends(int team) => Of(team) != Level.Easy;
     public static bool Researches(int team) => Of(team) != Level.Easy;
