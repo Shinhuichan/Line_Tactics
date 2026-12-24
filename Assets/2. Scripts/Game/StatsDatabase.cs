@@ -58,13 +58,15 @@ public static class StatsDatabase
             var data = JsonUtility.FromJson<Data>(File.ReadAllText(FilePath));
             if (data != null) return data;
         }
-        catch (Exception e) when (e is IOException || e is ArgumentException || e is UnauthorizedAccessException)
+        catch (Exception e) // 읽기에 실패해도 경기 중인 유닛과 봇은 멈추지 않는다.
         {
             Debug.LogWarning($"기록 파일을 읽지 못했습니다: {e.Message}");
+            // 잠깐 열지 못한 파일은 그대로 둔다.
+            if (e is IOException || e is UnauthorizedAccessException) return new Data();
         }
-        // 깨진 파일은 덮어쓰지 않고 옆에 남긴다.
-        try { File.Copy(FilePath, FilePath + $".broken_{DateTime.Now:yyyyMMdd_HHmmss}", true); }
-        catch (IOException) { }
+        // 깨진 파일은 덮어쓰지 않고 이름을 바꿔 옆에 남긴다. 그래야 다음에 읽을 때 또 실패하지 않는다.
+        try { File.Move(FilePath, FilePath + $".broken_{DateTime.Now:yyyyMMdd_HHmmss}"); }
+        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { }
         return new Data();
     }
 
