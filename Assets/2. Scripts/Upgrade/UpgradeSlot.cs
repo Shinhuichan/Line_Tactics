@@ -113,7 +113,7 @@ public class UpgradeSlot : MonoBehaviour
             purchaseButton.interactable = false;
             if (completeCheck) completeCheck.SetActive(false);
             if (lockCover) lockCover.SetActive(true); // 어둡게 처리
-            if (costText) costText.text = "잠김";
+            if (costText) costText.text = UpgradeManager.I.LockReason(_data, myTag);
         }
     }
 

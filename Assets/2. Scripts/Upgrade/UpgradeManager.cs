@@ -206,6 +206,17 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         return false;
     }
 
+    // 잠긴 칸에 보여 줄 짧은 이유. 비용 자리에 들어가므로 길게 쓰지 않는다.
+    public string LockReason(UpgradeData data, string teamTag)
+    {
+        if (data.excludes != null)
+            foreach (var other in data.excludes)
+                if (IsUnlocked(other, teamTag) || IsResearching(other, teamTag)) return "다른 교리 선택";
+        if (data.needsOutpost &&
+            !BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(teamTag))) return "거점 필요";
+        return "앞 단계 필요";
+    }
+
     public bool IsResearchable(UpgradeData data, string teamTag)
     {
         if (IsUnlocked(data, teamTag)) return false; 
