@@ -71,13 +71,18 @@ public class BaseController : MonoBehaviour
     private const float DEMONIC_REGEN_INTERVAL = 5.0f;
     private const float DEMONIC_REGEN_AMOUNT = 5.0f;
 
+    private float repairShown;
+
     public bool IsBeingRepaired
     {
         get
         {
-            foreach (var w in assignedWorkers)
+            // 다른 거점에서 온 일꾼이 고칠 수도 있다.
+            foreach (var u in UnitController.activeUnits)
             {
-                if (w.currentState == WorkerState.Repairing) return true;
+                if (u == null || u.isDead || !u.CompareTag(tag) || !UnitKinds.IsWorker(u.unitType)) continue;
+                var w = u.GetComponent<WorkerAbility>();
+                if (w != null && w.RepairSite == this) return true;
             }
             return false;
         }
@@ -448,8 +453,13 @@ public class BaseController : MonoBehaviour
 
         UpdateUI();
 
-        if (FloatingTextManager.I != null)
-            FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(amount)}", Color.green, 25);
+        // 조금씩 고치는 동안 글자가 쏟아지지 않게 모아서 띄운다.
+        repairShown += amount;
+        if (FloatingTextManager.I != null && (amount >= 1f && amount <= DEMONIC_REGEN_AMOUNT ? repairShown >= 25f : repairShown >= 250f || currentHP >= maxHP))
+        {
+            FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(repairShown)}", Color.green, 25);
+            repairShown = 0f;
+        }
     }
 
     // 엔젤릭 건물 보호막: 맞지 않고 8초가 지나면 다시 찬다. 수리로는 차지 않는다.

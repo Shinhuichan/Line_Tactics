@@ -256,11 +256,42 @@ public class WorkerAbility : UnitAbility
         else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
     }
 
+    // 수리는 휴머닉만 한다. 데모닉 건물은 스스로 낫고, 엔젤릭은 보호막이 다시 찬다.
+    public bool CanRepair => owner != null && owner.unitType == UnitKinds.Worker(UnitRace.Humanic);
+    public BaseController RepairSite => currentState == WorkerState.Repairing && mendWork == null ? targetConstructionSite : null;
+    public UnitController MendWork => currentState == WorkerState.Repairing ? mendWork : null;
+    [System.NonSerialized] public bool autoRepair; // 자동 수리로 보낸 일이면 위험할 때 스스로 물린다.
+    private UnitController mendWork;
+
+    // 목책 수리
+    public void SetStateToMend(UnitController work)
+    {
+        if (work == null || !CanRepair) return;
+        EndRoadJob();
+        targetConstructionSite = null;
+        mendWork = work;
+        currentState = WorkerState.Repairing;
+        owner.isManualMove = true;
+    }
+
+    public void StopRepair()
+    {
+        if (currentState != WorkerState.Repairing) return;
+        targetConstructionSite = null;
+        mendWork = null;
+        autoRepair = false;
+        currentState = WorkerState.Idle;
+        owner.isManualMove = false;
+        if (assignedBase != null) AutoMineFromBaseTask(assignedBase);
+    }
+
     public void SetStateToRepair(BaseController baseTarget)
     {
-        if (baseTarget == null) return;
+        if (baseTarget == null || !CanRepair) return;
 
         EndRoadJob();
+        mendWork = null;
+        autoRepair = false;
         targetConstructionSite = baseTarget; 
         currentState = WorkerState.Repairing;
         owner.isManualMove = true; 
@@ -268,7 +299,14 @@ public class WorkerAbility : UnitAbility
 
     void ProcessRepairing()
     {
-        if (targetConstructionSite == null || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
+        if (mendWork != null)
+        {
+            if (mendWork.isDead || !mendWork.gameObject.activeSelf || mendWork.roadWork == null || mendWork.currentHP >= mendWork.maxHP) { StopRepair(); return; }
+            if (Vector3.Distance(transform.position, mendWork.transform.position) > 1.8f) MoveTowards(mendWork.transform.position);
+            else { owner.StopMoving(); mendWork.Heal(MEND_RATE * Time.deltaTime, false); }
+            return;
+        }
+        if (targetConstructionSite == null || !targetConstructionSite.gameObject.activeInHierarchy || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
         {
             targetConstructionSite = null;
             
@@ -739,6 +777,7 @@ public class WorkerAbility : UnitAbility
     private bool goingBack;
 
     public bool Builds(UnitController work) => roadTarget == work && !goingBack && currentState == WorkerState.Building;
+    private const float MEND_RATE = 60f;
     public bool Free => currentState != WorkerState.Building && currentState != WorkerState.Repairing &&
                         currentState != WorkerState.Attack && shelter == null;
 

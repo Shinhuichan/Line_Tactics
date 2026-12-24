@@ -135,6 +135,7 @@ public partial class SpawnManager
         MatchSeconds += Time.deltaTime;
         UnitController.TickRising();
         WorkerShelter.Tick();
+        RepairCare.Tick();
         Produce(playerOrders, "Player");
         Produce(enemyOrders, "Enemy");
     }

@@ -89,7 +89,9 @@ public class WorkerSlotUI : MonoBehaviour
         // 2. 자원(Iron 5)이 충분한가?
         // 3. 이미 수리 중인 노동자가 없는가?
         // 4. 농성 중(Siege)이 아닌가?
-        if (repairBtn != null)
+        // 수리는 휴머닉 전용: 다른 종족에게는 단추를 보이지 않는다.
+        if (repairBtn != null) repairBtn.gameObject.SetActive(targetBase.buildingRace == UnitRace.Humanic);
+        if (repairBtn != null && targetBase.buildingRace == UnitRace.Humanic)
         {
             bool hpCondition = (targetBase.currentHP <= targetBase.maxHP - 50f);
             

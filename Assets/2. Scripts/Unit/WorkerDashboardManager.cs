@@ -228,6 +228,8 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
             return;
         }
 
+        if (targetBase.buildingRace != UnitRace.Humanic) return;
+
         // 2. 이미 수리 중인지 체크 (이중 방지)
         if (targetBase.IsBeingRepaired) return;
 
