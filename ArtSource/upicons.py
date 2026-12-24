@@ -79,7 +79,7 @@ MAP=dict(SHIELD_CYCLE='clock',SANCTUARY='house',RETURN_LIGHT='fast',DOCTRINE_BON
  GRAND_CHORD='horn',AFTERGLOW='clock',IRON_VOW='shield',CHASING_BLADE='sword',SWORD_FLIGHT='fast',ARK_WINGS='wings',ARK_REPAIR='plus',SERAPH_FLAME='burst',COCOON_WARMTH='cocoon',LIGHT_FOUNDATION='house',LAST_BARRIER='halo',
  LOGISTICS='clock',FIELD_WORKS='house',COMRADES='link',CORPSE_FEAST='fang',BLOOD_PACT='drop',BONE_WALL='bone',DOCTRINE_PHALANX='shield',DOCTRINE_MARCH='fast',DOCTRINE_RAMPAGE='burst',DOCTRINE_UNDYING='skull',
  CLEAVE='sword',STANCE_SHOT='target',SHIELD_WALL='shield',PIERCE='fast',FIRST_AID='plus',SMOKE='cloud',PARATROOPER='wings',CHAIN_KILL='eye',WAR_DRUM='fast',BRACE='shield',SIEGE_BOLT='bolt',
- ANKLE_BITE='fang',ACID='drop',CORPSE_BURST='poison',BONE_SPIT='bone',HOOK='hook',NIGHTMARE='moon',SKELETON_ARCHER='target',STONE_AFTERMATH='rock',DIVE='burst',CHARGE_HORN='horn',ROCK_THROW='rock',WHIP='clock')
+ ANKLE_BITE='fang',ACID='drop',CORPSE_BURST='poison',BONE_SPIT='bone',HOOK='hook',NIGHTMARE='moon',SKELETON_ARCHER='target',STONE_AFTERMATH='rock',DIVE='burst',CHARGE_HORN='horn',ROCK_THROW='rock',WHIP='clock',WIDE_JUDGMENT='burst',DAZZLE='eye',CRYSTAL_SIGHT='target',RAMPART_CRACK='rock')
 TIER=dict(ATK='sword',DEF='shield',HP='heart',SHIELD='halo')
 RACE={'Humanic':U.RACE['Humanic'],'Demonic':U.RACE['Demonic'],'Angelic':U.RACE['Angelic']}
 ALIAS={'Swordsman':'Swordman'}
