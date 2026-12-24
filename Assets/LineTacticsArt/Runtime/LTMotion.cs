@@ -285,6 +285,16 @@ namespace LineTacticsArt
             }
         }
 
+        /// <summary>
+        /// 버티기로 들어간 병력이 상태를 모두 회복했을 때 건물에서 부른다. at 은 건물의 위치.
+        /// </summary>
+        public static void Recover(Vector3 at)
+        {
+            Color green = new Color(0.45f, 1f, 0.5f);
+            Shockwave(at - View.Up * 0.3f, 0.8f, 4f, 0.5f, green);
+            Sparkle(at + View.Up * 0.8f, 1.4f, 12, green);
+        }
+
         static float cloudAt, leafAt;
         static int towerOwner = Watchtower.NONE;
 
