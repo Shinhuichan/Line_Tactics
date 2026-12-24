@@ -1197,8 +1197,22 @@ public class GameHUD : MonoBehaviour
         float done = Replay.Length > 0f ? Mathf.Clamp01(Replay.At / Replay.Length) : 0f;
         GUI.color = new Color(1f, 0.85f, 0.3f, 0.55f);
         GUI.DrawTexture(new Rect(box.x + 4f, box.y + 4f, (box.width - 8f) * done, box.height - 8f), Texture2D.whiteTexture);
+        // 거점을 잃거나 크게 싸운 때: 파랑은 내 편, 빨강은 적의 일
+        foreach (var mark in Replay.Marks)
+        {
+            GUI.color = mark.team == 0 ? new Color(0.1f, 0.35f, 0.95f) : TeamColors.ColorBlind ? new Color(1f, 0.55f, 0f) : new Color(0.9f, 0.15f, 0.1f);
+            float x = box.x + 4f + (box.width - 8f) * Mathf.Clamp01(mark.at / Mathf.Max(1f, Replay.Length));
+            GUI.DrawTexture(new Rect(x - 1.5f, box.yMax - 11f, 3f, 7f), Texture2D.whiteTexture);
+        }
         GUI.color = Color.white;
-        GUI.Label(new Rect(box.x, box.y + 3f, box.width, 30f), $"다시 보기  {Clock(Replay.At)} / {Clock(Replay.Length)}",
+        // 막대를 누르면 그때로 간다.
+        var press = Event.current;
+        if (press.type == EventType.MouseDown && press.button == 0 && box.Contains(press.mousePosition))
+        {
+            Replay.Seek(Mathf.Clamp01((press.mousePosition.x - box.x - 4f) / (box.width - 8f)) * Replay.Length);
+            press.Use();
+        }
+        GUI.Label(new Rect(box.x, box.y + 1f, box.width, 30f), $"다시 보기  {Clock(Replay.At)} / {Clock(Replay.Length)}",
                   new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter });
     }
 
@@ -1534,13 +1548,14 @@ public class GameHUD : MonoBehaviour
         var area = new Rect(box.x + 20f, box.y + 158f, box.width - 40f, 538f);
         var time = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         var text = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 18, clipping = TextClipping.Clip };
+        bool tape = !Versus.Active && Replay.Available || Replay.Playing; // 그때부터 다시 볼 수 있다
         if (list.Count == 0) { GUI.Label(new Rect(area.x, area.y + 40f, area.width, 30f), "남길 만한 일이 없었습니다", time); return; }
         int fights = 0;
         float last = -100f;
         foreach (var m in list)
             if (m.text.Contains(" 교전, ") && Mathf.Abs(m.at - last) > 0.01f) { fights++; last = m.at; }
         GUI.Label(new Rect(box.x, box.y + 124f, box.width, 30f),
-                  $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 {Spectator.SideName(0)}, 오른쪽 {Spectator.SideName(1)}", time);
+                  $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 {Spectator.SideName(0)}, 오른쪽 {Spectator.SideName(1)}" + (tape ? "   시각을 누르면 다시 보기" : ""), time);
         // 교전은 끝난 뒤에 적히므로 시작 시각으로 다시 줄 세운다.
         if (timelineBrief) list.Sort((p, q) => p.at.CompareTo(q.at)); // 거른 목록은 복사본이라 매번 세운다
         else if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }
@@ -1551,7 +1566,8 @@ public class GameHUD : MonoBehaviour
         {
             var moment = list[i];
             float y = i * ROW;
-            GUI.Label(new Rect(side, y, 100f, ROW), Clock(moment.at), time);
+            if (!tape) GUI.Label(new Rect(side, y, 100f, ROW), Clock(moment.at), time);
+            else if (GUI.Button(new Rect(side + 6f, y + 2f, 88f, ROW - 4f), Clock(moment.at))) Replay.Seek(moment.at - 5f);
             var ink = moment.team == 0 ? new Color(0.05f, 0.3f, 0.75f) : TeamColors.ColorBlind ? new Color(0.72f, 0.36f, 0f) : new Color(0.75f, 0.1f, 0.08f);
             GUI.Label(new Rect(moment.team == 0 ? 0f : side + 100f, y, side, ROW), moment.text, Tinted(text, ink));
         }

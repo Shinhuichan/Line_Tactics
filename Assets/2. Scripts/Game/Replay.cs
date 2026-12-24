@@ -15,6 +15,10 @@ public static class Replay
 
     private class Frame { public float at; public string snap, squads; }
 
+    public struct Mark { public float at; public int team; }
+    private static readonly List<Mark> none = new List<Mark>();
+    public static List<Mark> Marks => saved != null ? saved.marks : none;
+
     private class Tape
     {
         public int player, enemy;
@@ -22,6 +26,7 @@ public static class Replay
         public string planPlayer = "", planEnemy = "";
         public readonly List<Frame> frames = new List<Frame>();
         public readonly List<Frame> stats = new List<Frame>();
+        public readonly List<Mark> marks = new List<Mark>(); // 진행 막대에 표시할 큰 일
         public float Length => frames.Count > 0 ? frames[frames.Count - 1].at : 0f;
     }
 
@@ -99,6 +104,13 @@ public static class Replay
         if (seconds < 0f || GameManager.I.IsGameOver) { Play(At + seconds); return; }
         At = Mathf.Min(At + seconds, Length);
         Show();
+    }
+
+    // 고른 시각으로. 앞이면 바로 건너뛰고 뒤면 처음부터 다시 그린다.
+    public static void Seek(float at)
+    {
+        if (!Playing) { Play(at); return; }
+        Jump(Mathf.Clamp(at, 0f, Length) - At);
     }
 
     private static void Begin()
@@ -187,6 +199,8 @@ public static class Replay
             recording.won = game.PlayerWon;
             Take(true);
             NetSnapshot.Recording = false;
+            foreach (var m in MatchStats.Timeline)
+                if (!m.text.StartsWith("연구:")) recording.marks.Add(new Mark { at = m.at, team = m.team });
             saved = recording;
             looked = true;
             Save();
@@ -273,6 +287,7 @@ public static class Replay
                 w.WriteLine($"LTREPLAY\t{FORMAT}\t{Application.version}\t{t.player}\t{t.enemy}\t{(t.arena ? 1 : 0)}\t{(t.won ? 1 : 0)}\t{t.planPlayer}\t{t.planEnemy}");
                 foreach (var f in t.frames) w.WriteLine($"F\t{(int)(f.at * 1000f)}\t{f.snap}\t{f.squads}");
                 foreach (var f in t.stats) w.WriteLine($"S\t{(int)(f.at * 1000f)}\t{f.snap}");
+                foreach (var m in t.marks) w.WriteLine($"M\t{(int)(m.at * 1000f)}\t{m.team}");
             }
         }
         catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("다시 보기를 저장하지 못했습니다: " + e.Message); }
@@ -296,6 +311,7 @@ public static class Replay
                 {
                     var part = line.Split('\t');
                     if (part.Length < 3 || !int.TryParse(part[1], out int at)) continue;
+                    if (part[0] == "M") { t.marks.Add(new Mark { at = at * 0.001f, team = part[2] == "1" ? 1 : 0 }); continue; }
                     var frame = new Frame { at = at * 0.001f, snap = part[2], squads = part.Length > 3 ? part[3] : "" };
                     (part[0] == "F" ? t.frames : t.stats).Add(frame);
                 }
