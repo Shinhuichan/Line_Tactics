@@ -251,6 +251,7 @@ public class Spectator : MonoBehaviour
         text.AppendLine($"거점 {bases}(중앙 {rich})   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
         text.AppendLine($"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}");
         if (hidden > 0) text.AppendLine($"숨은 병력 {hidden} (무적)");
+        if (Watchtower.Owner[0] == team) text.AppendLine("감시탑 보유");
         text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
 
         text.AppendLine("\n<b>분대</b>");
@@ -258,7 +259,7 @@ public class Spectator : MonoBehaviour
         {
             var squad = BotSquads.Get(team, i);
             string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
-                          squad.task == BotSquads.Task.Retreat ? "후퇴" : "대기";
+                          squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
             string where = squad.target != null ? BaseNames.Of(squad.target) : "";
             text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}: {task} {where}" : $"{BotSquads.Names[i]}: 없음");
         }
@@ -286,7 +287,7 @@ public class Spectator : MonoBehaviour
             int n = 0;
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.botSquad == index && u.CompareTag(team == 1 ? "Enemy" : "Player")) { sum += u.transform.position; n++; }
-            bool show = panels && n > 0 && squad.target != null && squad.task != BotSquads.Task.Hold;
+            bool show = panels && n > 0 && squad.target != null && squad.task != BotSquads.Task.Hold && squad.task != BotSquads.Task.Watch;
             if (arrows[i] == null)
             {
                 if (!show) continue;

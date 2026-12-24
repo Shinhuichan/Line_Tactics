@@ -9,6 +9,7 @@ public class MatchStats : MonoBehaviour
     {
         public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost, castles, works, razed;
         public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
+        public float towerSeconds;  // 감시탑을 가지고 있던 게임 시간
         public float firstOutpost = -1f;
         public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
@@ -136,6 +137,7 @@ public class MatchStats : MonoBehaviour
         foreach (var tag in new[] { "Player", "Enemy" })
             if (BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)))
                 Of(tag).centerSeconds += passed;
+        if (Watchtower.Owner[0] != Watchtower.NONE) Sides[Watchtower.Owner[0]].towerSeconds += passed;
         var army = new int[2];
         foreach (var u in UnitController.activeUnits)
             if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType))

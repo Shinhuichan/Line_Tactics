@@ -361,8 +361,56 @@ public class UILayout : MonoBehaviour
                 label.alignment = TextAlignmentOptions.Center;
                 label.color = new Color32(36, 34, 44, 255);
                 label.raycastTarget = false;
+                BuildTower((RectTransform)go.transform, label);
             }
         }
+    }
+
+    private Button towerButton;
+    private TextMeshProUGUI towerLabel;
+
+    // 버티기 단추의 오른쪽 절반은 감시탑 단추다. 중앙 거점을 지으면 눌린다.
+    private void BuildTower(RectTransform hold, TextMeshProUGUI holdLabel)
+    {
+        ((RectTransform)holdLabel.transform).anchorMax = new Vector2(0.5f, 1f);
+        var go = new GameObject("Btn_Tower", typeof(RectTransform), typeof(Image), typeof(Button));
+        go.transform.SetParent(hold, false);
+        var rect = (RectTransform)go.transform;
+        rect.anchorMin = new Vector2(0.5f, 0f);
+        rect.anchorMax = Vector2.one;
+        rect.offsetMin = new Vector2(2f, 0f);
+        rect.offsetMax = Vector2.zero;
+        towerButton = go.GetComponent<Button>();
+        towerButton.onClick.AddListener(() => { if (TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleTower(); });
+        towerLabel = new GameObject("Text", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+        towerLabel.transform.SetParent(go.transform, false);
+        var area = (RectTransform)towerLabel.transform;
+        area.anchorMin = Vector2.zero;
+        area.anchorMax = Vector2.one;
+        area.offsetMin = area.offsetMax = Vector2.zero;
+        if (font != null) towerLabel.font = font;
+        towerLabel.enableAutoSizing = true;
+        towerLabel.fontSizeMin = 14f;
+        towerLabel.fontSizeMax = 24f;
+        towerLabel.alignment = TextAlignmentOptions.Center;
+        towerLabel.raycastTarget = false;
+    }
+
+    private void RefreshTower()
+    {
+        if (towerButton == null) return;
+        bool open = RoadPath.CrossOpen("Player"), watching = TacticalCommandManager.I.watching;
+        towerButton.interactable = open;
+        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 {AtTower()}명 ({Hotkeys.Name(Hotkeys.Act.Tower)})" : $"감시탑으로 ({Hotkeys.Name(Hotkeys.Act.Tower)})";
+        towerLabel.color = !open ? new Color32(120, 115, 110, 255) : watching ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
+    }
+
+    private static int AtTower()
+    {
+        int count = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (ArmySquads.IsArmy(u) && ((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < 25f) count++;
+        return count;
     }
 
     private void Label(string button, string text)
@@ -705,6 +753,7 @@ public class UILayout : MonoBehaviour
         Label("Btn_Advance", $"전진 ({Hotkeys.Name(Hotkeys.Act.Advance)})");
         string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} ({Hotkeys.Name(Hotkeys.Act.Lane)})";
         Command("Btn_Siege", false, lane, lane);
+        RefreshTower();
     }
 
     private void Command(string button, bool active, string normal, string running)

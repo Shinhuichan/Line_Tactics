@@ -11,17 +11,31 @@ public partial class UnitController
     private Vector3 Route(Vector3 target)
     {
         if (isFlyingUnit) return target;
-        target = RoadPath.Clamp(target); // 갈 수 없는 곳은 가장 가까운 길 끝까지만
+        bool cross = CrossOpen;
+        target = RoadPath.Clamp(target, cross); // 갈 수 없는 곳은 가장 가까운 길 끝까지만
         int lane = botLane;
         if (lane < 0 && CompareTag("Player") && TacticalCommandManager.I != null) lane = TacticalCommandManager.I.currentLane;
-        return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1);
+        return RoadPath.Next(transform.position, target, lane == LaneMap.RIGHT ? 1 : -1, cross);
+    }
+
+    public bool CrossOpen => RoadPath.CrossOpen(tag);
+
+    // 감시탑에 서는 자리. 길을 따라 옆으로 늘어선다.
+    private void MoveToTower()
+    {
+        if (EngageNearby()) return;
+        Vector3 spot = Watchtower.At(0) + new Vector3(Mathf.Clamp(randomOffsetX, -2.5f, 2.5f), isRangedUnit ? (CompareTag("Player") ? -1.2f : 1.2f) : 0f, 0f);
+        if ((spot - transform.position).sqrMagnitude <= 0.25f) StopMoving();
+        else MoveToPosition(spot);
     }
 
     // 밀려나거나 지름길을 타도 지상 유닛은 길 밖에 서지 않는다.
     private void KeepOnRoad()
     {
         if (isFlyingUnit || IsStaticUnit) return;
-        Vector3 at = transform.position, on = RoadPath.Clamp(at);
+        Vector3 at = transform.position;
+        // 길이 닫혀도 이미 연결 길 위에 있는 유닛은 순간이동시키지 않고 걸어 나오게 한다.
+        Vector3 on = RoadPath.Clamp(at, RoadPath.InCross(at) || CrossOpen);
         if (on.x != at.x || on.y != at.y) transform.position = on;
     }
 
@@ -54,6 +68,12 @@ public partial class UnitController
         {
             var prey = NearestWorker(10f);
             if (prey != null) { MoveToPosition(prey.transform.position); return true; }
+        }
+
+        if (squad.task == BotSquads.Task.Watch)
+        {
+            if (!MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch)) MoveToTower();
+            return true;
         }
 
         Vector3 goal = squad.target.transform.position;

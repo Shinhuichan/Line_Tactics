@@ -1,23 +1,18 @@
 using UnityEngine;
 
-// 감시탑: 갈래마다 하나씩 있는 중립 지점. 병력이 머물거나 지나가면 차지하고 둘레 12칸을 본다.
-// 짓는 비용과 공격은 없다. 두 탑은 본진에서 보면 서로 대칭이라 양쪽이 하나씩 가깝다.
+// 감시탑: 위아래 중앙 거점을 잇는 연결 길 한가운데에 처음부터 서 있는 중립 지점.
+// 병력이 머물거나 지나가면 차지하고 둘레 12칸을 본다. 짓는 비용과 공격은 없다.
 public static class Watchtower
 {
     public const float SIGHT = 12f, RADIUS = 3f, CAPTURE = 5f; // CAPTURE = 병사 한 명이 머무는 초
     private const int MAX_HELPERS = 5;
-    public const int COUNT = 2, NONE = -1;
+    public const int COUNT = 1, NONE = -1;
 
-    public static readonly int[] Owner = { NONE, NONE };
-    private static readonly int[] claimant = { NONE, NONE };
+    public static readonly int[] Owner = { NONE };
+    private static readonly int[] claimant = { NONE };
     private static readonly float[] progress = new float[COUNT];
 
-    public static Vector3 At(int index)
-    {
-        int side = index == 0 ? -1 : 1;
-        float y = index == 0 ? -9f : 9f;
-        return new Vector3(RoadPath.X(side, y) - side * 1.5f, y, 0f);
-    }
+    public static Vector3 At(int index) => Vector3.zero;
 
     // 0~1. 차지하는 중이 아니면 0
     public static float Progress(int index) => progress[index] / CAPTURE;

@@ -63,6 +63,7 @@ public partial class UnitController
         if (slot != null) return slot.order != ArmySquads.Order.Hold && MarchInFormation(slot.point, slot.order);
         if (botSquad < 0 || !BotSquads.Enabled || scoutPoint.HasValue) return false;
         var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
+        if (squad.task == BotSquads.Task.Watch) return MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch);
         if (squad.target == null || (squad.task != BotSquads.Task.Attack && squad.task != BotSquads.Task.Retreat)) return false;
         return MarchInFormation(squad.target.transform.position,
             squad.task == BotSquads.Task.Retreat ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);
@@ -82,7 +83,7 @@ public partial class UnitController
 
         Vector3 side = new Vector3(march.forward.y, -march.forward.x, 0f);
         Vector3 place = march.anchor + side * offset.x - march.forward * offset.y;
-        if (!isFlyingUnit) place = RoadPath.Clamp(place);
+        if (!isFlyingUnit) place = RoadPath.Clamp(place, CrossOpen);
         Vector3 gap = place - transform.position;
         gap.z = 0f;
         // 멀리 떨어진 유닛은 길을 따라 제 속도로 합류한다.
@@ -127,7 +128,7 @@ public partial class UnitController
         // 진형 전체도 길을 따라간다.
         int side0 = key >= 4 && members[0].botLane == LaneMap.RIGHT ? 1 : -1;
         if (key < 4) side0 = ArmySquads.Get(key).lane == LaneMap.RIGHT ? 1 : -1; // 분대마다 고른 갈래
-        Vector3 next = members.Exists(u => !u.isFlyingUnit) ? RoadPath.Next(march.anchor, goal, side0) : goal;
+        Vector3 next = members.Exists(u => !u.isFlyingUnit) ? RoadPath.Next(march.anchor, goal, side0, members[0].CrossOpen) : goal;
         Vector3 to = next - march.anchor;
         to.z = 0f;
         march.forward = to.sqrMagnitude > 0.01f ? to.normalized : Vector3.up;

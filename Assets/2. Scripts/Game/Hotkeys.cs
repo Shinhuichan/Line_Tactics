@@ -3,10 +3,10 @@ using UnityEngine;
 // 바꿀 수 있는 전투 단축키. 고른 키는 PlayerPrefs에 남는다.
 public static class Hotkeys
 {
-    public enum Act { Advance, Retreat, Lane, Hold, HoldTop, HoldBottom, Work, Castle, Produce }
+    public enum Act { Advance, Retreat, Lane, Hold, HoldTop, HoldBottom, Work, Castle, Produce, Tower }
 
-    public static readonly string[] Names = { "전진", "후퇴", "갈래 바꾸기", "맨 앞 버티기", "위쪽 버티기", "아래쪽 버티기", "길목 건물", "성채 유닛", "생산(누른 채 숫자)" };
-    private static readonly KeyCode[] DEFAULTS = { KeyCode.C, KeyCode.V, KeyCode.G, KeyCode.F, KeyCode.Q, KeyCode.E, KeyCode.R, KeyCode.T, KeyCode.Y };
+    public static readonly string[] Names = { "전진", "후퇴", "갈래 바꾸기", "맨 앞 버티기", "위쪽 버티기", "아래쪽 버티기", "길목 건물", "성채 유닛", "생산(누른 채 숫자)", "감시탑으로" };
+    private static readonly KeyCode[] DEFAULTS = { KeyCode.C, KeyCode.V, KeyCode.G, KeyCode.F, KeyCode.Q, KeyCode.E, KeyCode.R, KeyCode.T, KeyCode.Y, KeyCode.J };
     // 이동(WASD), 시야, 메뉴처럼 정해진 일을 하는 키는 고를 수 없다.
     private const string RESERVED = "WASDXBHIMZKNLU";
 
@@ -56,5 +56,5 @@ public static class Hotkeys
     // 안내 문장 속 {전진} 같은 표시를 지금 키 이름으로 바꾼다.
     public static string Fill(string text) => text
         .Replace("{전진}", Name(Act.Advance)).Replace("{길목}", Name(Act.Work)).Replace("{위}", Name(Act.HoldTop))
-        .Replace("{아래}", Name(Act.HoldBottom)).Replace("{생산}", Name(Act.Produce));
+        .Replace("{아래}", Name(Act.HoldBottom)).Replace("{생산}", Name(Act.Produce)).Replace("{감시탑}", Name(Act.Tower));
 }

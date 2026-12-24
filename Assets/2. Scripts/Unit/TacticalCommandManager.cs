@@ -17,6 +17,32 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     public int currentLane = 0; // 0 = 왼쪽, 1 = 오른쪽
     [System.NonSerialized] public bool retreating; // 마지막 명령이 후퇴면 도착할 때까지 싸움을 피한다
 
+    [System.NonSerialized] public bool watching; // 분대에 없는 병력이 감시탑을 지키는 중
+
+    // 감시탑으로 보내거나, 다시 누르면 원래 집결지로 돌린다.
+    public void ToggleTower()
+    {
+        if (!watching && !RoadPath.CrossOpen("Player"))
+        {
+            ShowMessage("중앙 거점을 지어야 감시탑으로 갈 수 있습니다");
+            // 지을 자리(지금 고른 갈래의 중앙)를 비춰 준다.
+            var view = FindFirstObjectByType<VerticalScrollCamera>();
+            if (view != null) view.JumpTo(currentLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X, 0f);
+            return;
+        }
+        watching = !watching;
+        retreating = false;
+        currentState = TacticalState.Defend;
+        if (watching) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
+        ShowMessage(watching ? "감시탑으로!" : "감시탑에서 복귀");
+        UpdateUI();
+    }
+
+    void Update()
+    {
+        if (watching && !RoadPath.CrossOpen("Player")) { watching = false; UpdateUI(); }
+    }
+
     [Header("UI 연결")]
     public TextMeshProUGUI statusText; 
 
@@ -39,6 +65,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex < ConstructionManager.I.tacticalPoints.Count - 1)
         {
             currentRallyIndex++;
+            watching = false;
             retreating = false;
             currentState = TacticalState.Defend; // 이동 시 기본 상태는 Defend
             UpdateRallyPoint();
@@ -57,6 +84,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (currentRallyIndex > 0)
         {
             currentRallyIndex--;
+            watching = false;
             retreating = true;
             currentState = TacticalState.Defend;
             UpdateRallyPoint();
@@ -94,6 +122,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // 🏰 [UI 버튼] 농성 토글
     public void ToggleSiegeMode()
     {
+        watching = false;
         if (currentState == TacticalState.Defend || currentState == TacticalState.Attack)
         {
             currentState = TacticalState.Siege;
@@ -114,6 +143,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (ConstructionManager.I == null) return;
         if (index < 0 || index >= ConstructionManager.I.tacticalPoints.Count) return;
 
+        watching = false;
         // 이미 거기가 목표라면 무시 (중복 명령 방지)
         if (currentRallyIndex == index) return;
 
@@ -132,6 +162,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // 🤖 [신규] 봇 전용 강제 명령 함수
     public void SetState(TacticalState newState)
     {
+        if (newState != TacticalState.Defend) watching = false;
         if (currentState == newState) return;
 
         currentState = newState;
@@ -165,7 +196,8 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (statusText != null)
         {
             string locName = "Unknown";
-            if (currentRallyPoint != null)
+            if (watching) locName = "감시탑";
+            else if (currentRallyPoint != null)
             {
                 string raw = currentRallyPoint.name;
                 locName = raw == "MyBase" ? "아군 본진" : raw == "EnemyBase" ? "적 본진"

@@ -15,11 +15,12 @@ public static class RoadPath
     private static readonly Vector2[] Path = { new Vector2(0f, -END), new Vector2(1f, -BEND), new Vector2(1f, BEND), new Vector2(0f, END) };
 
     // 길 밖의 지점은 가장 가까운 길 위(또는 거점 원 안)로 당긴다.
-    public static Vector3 Clamp(Vector3 p)
+    public static Vector3 Clamp(Vector3 p, bool cross = false)
     {
         if (!Enabled) return p;
         Vector2 at = p, best = at;
         float nearest = float.MaxValue;
+        if (cross && Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.LANE_X, LaneMap.LANE_X), 0f), EDGE, ref best, ref nearest)) return p;
         for (int side = -1; side <= 1; side += 2)
         {
             for (int i = 0; i + 1 < Path.Length; i++)
@@ -36,6 +37,22 @@ public static class RoadPath
         return new Vector3(best.x, best.y, p.z);
     }
 
+    // 가운데 연결 길: 위아래 중앙 거점 사이를 잇고 한가운데에 감시탑이 있다.
+    // 중앙 거점을 하나라도 다 지은 편만 들어설 수 있다.
+    public static bool CrossOpen(string tag)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)) return true;
+        return false;
+    }
+
+    // 중앙 거점 원 바깥의 연결 길 위인가(갈래와 겹치지 않는 부분)
+    public static bool InCross(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
+
+    // 연결 길을 따라 goalX 쪽으로 한 걸음. 가는 동안 길 가운데로 모인다.
+    private static Vector3 Across(Vector3 from, float goalX) =>
+        new Vector3(Mathf.MoveTowards(from.x, goalX, STEP), Mathf.MoveTowards(from.y, 0f, 2f), from.z);
+
     private static bool Within(Vector2 at, Vector2 center, float radius, ref Vector2 best, ref float nearest)
     {
         float dx = at.x - center.x, dy = at.y - center.y, distance = Mathf.Sqrt(dx * dx + dy * dy);
@@ -50,10 +67,29 @@ public static class RoadPath
     }
 
     // from에서 to로 갈 때 지금 향해야 할 지점. preferred는 어느 갈래도 아닐 때 고를 쪽(-1, 1).
-    public static Vector3 Next(Vector3 from, Vector3 to, int preferred)
+    public static Vector3 Next(Vector3 from, Vector3 to, int preferred, bool cross = false)
     {
         if (!Enabled || (to - from).sqrMagnitude <= NEAR * NEAR) return to;
         int fromSide = SideOf(from.x), toSide = SideOf(to.x);
+        if (cross && InCross(to)) // 감시탑 쪽으로: 중앙 거점 줄까지 간 뒤 연결 길로 꺾는다.
+        {
+            if (InCross(from)) return to;
+            int lane = fromSide != 0 ? fromSide : preferred;
+            return Mathf.Abs(from.y) <= HALF_WIDTH ? Across(from, to.x) : Next(from, new Vector3(lane * LaneMap.LANE_X, 0f, to.z), lane);
+        }
+        if (InCross(from)) // 연결 길에서 나갈 때. 길이 닫혔으면 가까운 쪽으로 빠진다.
+        {
+            int exit = cross ? (toSide != 0 ? toSide : preferred) : from.x > 0f ? 1 : from.x < 0f ? -1 : preferred;
+            return Across(from, exit * LaneMap.LANE_X);
+        }
+        // 갈래를 바꿀 때 연결 길이 본진으로 돌아가는 것보다 짧으면 그리로 간다.
+        if (cross && fromSide != 0 && toSide != 0 && fromSide != toSide)
+        {
+            float home = from.y + to.y >= 0f ? END : -END;
+            if (Mathf.Abs(from.y) + Mathf.Abs(to.y) + 2f * LaneMap.LANE_X < Mathf.Abs(home - from.y) + Mathf.Abs(home - to.y) + 8f)
+                return Mathf.Abs(from.y) <= HALF_WIDTH ? Across(from, toSide * LaneMap.LANE_X)
+                    : Next(from, new Vector3(fromSide * LaneMap.LANE_X, 0f, to.z), fromSide);
+        }
         // 갈래를 바꾸려면 본진 쪽 갈림목까지 돌아간다.
         if (fromSide != 0 && toSide != 0 && fromSide != toSide)
         {

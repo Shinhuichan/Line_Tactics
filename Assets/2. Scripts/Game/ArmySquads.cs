@@ -7,7 +7,7 @@ using UnityEngine;
 public static class ArmySquads
 {
     public const int COUNT = 4;
-    public enum Order { None, Advance, Retreat, Hold }
+    public enum Order { None, Advance, Retreat, Hold, Watch }
 
     // 거점 자리: 0 = 내 본진, 1~3 = 갈래의 거점, 4 = 적 본진
     public const int LAST_STEP = 4;
@@ -95,6 +95,16 @@ public static class ArmySquads
         if (order == Order.None) { slot.order = order; slot.target = null; return; }
         if (!Center(index, out var center)) return;
 
+        if (order == Order.Watch)
+        {
+            if (!RoadPath.CrossOpen("Player")) return;
+            slot.order = order;
+            slot.point = Watchtower.At(0);
+            slot.target = null;
+            Announce(index, center, slot.point);
+            return;
+        }
+
         if (order == Order.Hold)
         {
             float best = float.MaxValue;
@@ -115,7 +125,7 @@ public static class ArmySquads
         int side = LaneMap.LaneOf(center.x);
         if (side < 0) side = slot.choice >= 0 ? slot.choice : lane >= 0 ? lane : moving ? slot.lane : TacticalCommandManager.I != null ? TacticalCommandManager.I.currentLane : 0;
         // 다른 갈래로 전진하라면 길을 따라 본진 갈림목까지 돌아간 뒤 그쪽으로 나간다.
-        else if (order == Order.Advance && slot.choice >= 0 && side != slot.choice && center.y > -LaneMap.END + 8f)
+        else if (order == Order.Advance && slot.choice >= 0 && side != slot.choice && center.y > -LaneMap.END + 8f && !RoadPath.CrossOpen("Player"))
         {
             slot.order = Order.Retreat;
             slot.viaHome = true;

@@ -8,6 +8,7 @@ using UnityEngine.SceneManagement;
 public class LaneHoldControl : MonoBehaviour
 {
     private float timer;
+    private static SpriteRenderer link; // 감시탑으로 가는 연결 길
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Hook()
@@ -45,6 +46,12 @@ public class LaneHoldControl : MonoBehaviour
                 piece.transform.localScale = new Vector3(0.55f, 1f, 1f);
                 piece.size = new Vector2(source.size.x, d.magnitude + 4f);
             }
+        // 위아래 중앙 거점을 잇는 연결 길. 갈래 길보다 아래에 깐다.
+        link = Instantiate(road.gameObject, ground.transform).GetComponent<SpriteRenderer>();
+        link.transform.position = new Vector3(0f, 0f, z - 0.0002f);
+        link.transform.rotation = Quaternion.Euler(0f, 0f, 90f);
+        link.transform.localScale = new Vector3(0.55f, 1f, 1f);
+        link.size = new Vector2(source.size.x, 2f * x);
         source.enabled = false;
     }
 
@@ -63,6 +70,8 @@ public class LaneHoldControl : MonoBehaviour
         if (timer < 0.25f) return;
         timer = 0f;
         Tag();
+        // 연결 길은 열리기 전에는 흐리게 보인다.
+        if (link != null) link.color = Spectator.Active || RoadPath.CrossOpen("Player") ? Color.white : new Color(0.72f, 0.72f, 0.72f, 0.7f);
     }
 
     // 왼쪽: 버티기, 오른쪽: 생산 집결지
@@ -88,6 +97,12 @@ public class LaneHoldControl : MonoBehaviour
                 if (b == null || !b.CompareTag("Player") || Vector2.Distance(point, b.transform.position) > (b.isOutpost ? 2.5f : 4f)) continue;
                 if (spawn.PlaceDefense(b, Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))) return;
             }
+            return;
+        }
+        // 감시탑을 누르면 대기 병력을 보낸다(다시 누르면 복귀).
+        if (!rally && Vector2.Distance(point, Watchtower.At(0)) <= 2f && TacticalCommandManager.I != null)
+        {
+            TacticalCommandManager.I.ToggleTower();
             return;
         }
         foreach (var b in BaseController.activeBases)

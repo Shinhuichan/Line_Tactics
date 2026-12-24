@@ -187,6 +187,7 @@ public class GameHUD : MonoBehaviour
             if (Hotkeys.Down(Hotkeys.Act.Castle) && SpawnManager.I != null) { RoadWorks.CancelPlacing(); SpawnManager.I.BeginDefensePlacement(); }
             if (Hotkeys.Down(Hotkeys.Act.Work)) RoadWorks.BeginPlacing();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+            if (Hotkeys.Down(Hotkeys.Act.Tower)) OrderTower(shift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
@@ -569,6 +570,17 @@ public class GameHUD : MonoBehaviour
     {
         MiniMap.Mode = (MiniMap.Mode + 1) % 3;
         AddAlert($"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)");
+    }
+
+    // 감시탑 단축키. 그냥 누르면 대기 병력, Shift는 모든 분대, Alt는 화면만 옮긴다.
+    private void OrderTower(bool squads)
+    {
+        if (Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt)) { LookAt(0f); return; }
+        if (!squads) { if (TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleTower(); return; }
+        if (!RoadPath.CrossOpen("Player")) { AddAlert("중앙 거점을 지어야 감시탑으로 갈 수 있습니다"); return; }
+        TakeCommand();
+        for (int i = 0; i < ArmySquads.COUNT; i++) ArmySquads.SetOrder(i, ArmySquads.Order.Watch);
+        AddAlert("모든 분대 감시탑으로");
     }
 
     private void LookAt(float y, float x = 0f)
@@ -989,7 +1001,7 @@ public class GameHUD : MonoBehaviour
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             $"{Hotkeys.Name(Hotkeys.Act.Castle)} 성채 유닛 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
-            "감시탑: 병력이 머물거나 지나가면 차지, 둘레 12칸이 보임\n" +
+            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 12칸이 보임\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
@@ -1003,7 +1015,8 @@ public class GameHUD : MonoBehaviour
             "생산, 연구, 확장, 일꾼은 직접 눌러서 합니다.\n" +
             "길목 건물은 일꾼이 가서 짓고, 적은 건물보다 유닛을 먼저 칩니다.\n" +
             "N 알림 자리(거듭: 이전)   , 길목 건물   . 쉬는 일꾼   Ctrl+9 분대 갈래 모두\n" +
-            "근접 유닛은 공중 유닛을 공격할 수 없습니다.";
+            "근접 유닛은 공중 유닛을 공격할 수 없습니다.\n" +
+            $"감시탑: Shift+{Hotkeys.Name(Hotkeys.Act.Tower)} 모든 분대, Alt+{Hotkeys.Name(Hotkeys.Act.Tower)} 보기, 탑 누르기로도 보냄";
         var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
         float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
         float top = Mathf.Max(8f, (Screen.height / scale - tall - 60f) * 0.5f);
@@ -1084,6 +1097,7 @@ public class GameHUD : MonoBehaviour
         Row("지은 거점", $"{a.outpostsBuilt}", $"{b.outpostsBuilt}");
         Row("첫 거점 시각", Clock(a.firstOutpost), Clock(b.firstOutpost));
         Row("중앙 점유(초)", $"{Mathf.RoundToInt(a.centerSeconds)}", $"{Mathf.RoundToInt(b.centerSeconds)}");
+        Row("감시탑 보유(초)", $"{Mathf.RoundToInt(a.towerSeconds)}", $"{Mathf.RoundToInt(b.towerSeconds)}");
         Row("잃은 거점", $"{a.outpostsLost}", $"{b.outpostsLost}");
         Row("완료한 연구", $"{Research("Player")}", $"{Research("Enemy")}");
         Row("전략", watched ? StrategyDirector.PlayerPlanName : "직접 지휘", StrategyDirector.EnemyPlanName);

@@ -99,6 +99,11 @@ public static class MiniMap
 
         var blue = new Color(0.35f, 0.65f, 1f);
         var red = new Color(1f, 0.38f, 0.33f);
+        // 연결 길: 열리기 전에는 흐리게
+        var top = Place(-LaneMap.LANE_X, 0f);
+        var bottom = Place(LaneMap.LANE_X, 0f);
+        bool linked = Spectator.Active || RoadPath.CrossOpen("Player");
+        Box(new Rect(top.x - 1.5f, top.y, 3f, bottom.y - top.y), new Color(0.85f, 0.72f, 0.5f, linked ? 0.9f : 0.35f));
         // 감시탑: 속이 빈 네모. 보이지 않는 곳의 주인은 표시하지 않는다.
         for (int i = 0; i < Watchtower.COUNT; i++)
         {
