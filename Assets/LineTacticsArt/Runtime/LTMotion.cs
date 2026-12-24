@@ -123,6 +123,8 @@ namespace LineTacticsArt
         static Puff Emit(Vector3 at, Vector3 velocity, float from, float to, float life, Color color, float fall = 0f, Sprite sprite = null)
         {
             if (!Enabled || quitting || (!Over && View.Fogged(at))) return null; // 끝난 뒤의 색종이는 화면 전체에
+            // 화면 밖의 것은 만들지 않는다. 큰 싸움에서 보이는 효과가 밀려나지 않게.
+            if (!OnScreen(at)) return null;
             if (instance == null) instance = new GameObject("[LineTacticsMotion]").AddComponent<LTMotion>();
             var m = instance;
             if (m.live.Count >= Limit) return null;
@@ -320,7 +322,7 @@ namespace LineTacticsArt
             }
             if (now >= leafAt || leafAt - now > 10f)
             {
-                leafAt = now + Random.Range(0.5f, 1.3f);
+                leafAt = now + Random.Range(1.2f, 2.8f);
                 Vector3 at = center + View.Right * Random.Range(-w, w) + View.Up * Random.Range(-h * 0.6f, h) + Vector3.back;
                 Color c = Random.value < 0.6f ? new Color(0.45f, 0.62f, 0.25f, 0.85f) : new Color(0.9f, 0.72f, 0.3f, 0.85f);
                 Puff p = Emit(at, View.Right * Random.Range(0.5f, 1.3f) - View.Up * Random.Range(0.3f, 0.8f), 0.16f, 0.14f, 3.5f, c);
@@ -384,10 +386,34 @@ namespace LineTacticsArt
                     Flash(hit, 1.1f, Color.white); Shockwave(target, 0.5f, 2.6f, 0.3f, new Color(1f, 0.95f, 0.8f, 0.8f)); Dust(target, 0.6f, 4); break;
                 default:
                     if (unit.isRangedUnit) Fly(muzzle, hit, null, 0.4f, 0.24f, light, 22f);
-                    else { Chips(hit, 0.3f, 2, Color.white); Flash(hit, 0.55f, new Color(1f, 1f, 0.9f, 0.8f)); }
+                    else Flash(hit, 0.6f, new Color(1f, 1f, 0.9f, 0.8f));
                     break;
             }
         }
+
+        static int viewFrame = -1;
+        static Vector3 viewCenter, viewRight, viewUp;
+        static float halfWidth, halfHeight;
+
+        static bool OnScreen(Vector3 at)
+        {
+            if (viewFrame != Time.frameCount)
+            {
+                viewFrame = Time.frameCount;
+                var camera = Camera.main;
+                bool flat = camera != null && camera.orthographic;
+                halfHeight = flat ? camera.orthographicSize : 10000f;
+                halfWidth = flat ? halfHeight * camera.aspect : 10000f;
+                viewCenter = flat ? camera.transform.position : Vector3.zero;
+                viewRight = View.Right;
+                viewUp = View.Up;
+            }
+            Vector3 d = at - viewCenter;
+            return Mathf.Abs(Vector3.Dot(d, viewRight)) < halfWidth + 5f && Mathf.Abs(Vector3.Dot(d, viewUp)) < halfHeight + 5f;
+        }
+
+        /// <summary>효과가 많이 쌓였거나 멀리서 볼 때. 이럴 때는 꾸밈 효과를 건너뛴다.</summary>
+        public static bool Busy => (instance != null && instance.live.Count > 250) || halfHeight > 24f && halfHeight < 10000f;
 
         /// <summary>발밑에서 좌우로 퍼지는 먼지.</summary>
         public static void Dust(Vector3 feet, float size, int count)

@@ -47,6 +47,8 @@ namespace LineTacticsArt
         Vector3 wasAt;
         SpriteRenderer cargo;
         int load;
+        float speed, walkFrame;
+        bool walking;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics()
@@ -135,6 +137,9 @@ namespace LineTacticsArt
             shieldMark = unit != null ? unit.currentShield : 0f;
             wasAt = transform.position;
             load = 0;
+            speed = 0f;
+            walking = false;
+            walkFrame = Random.Range(0f, 8f); // 무리의 발이 맞지 않게
             if (cargo != null) cargo.enabled = false;
         }
 
@@ -172,9 +177,18 @@ namespace LineTacticsArt
         {
             float now = Time.time;
             Vector3 position = transform.position;
-            if ((position - lastPosition).sqrMagnitude > 0.0001f * Time.deltaTime) movingUntil = now + 0.15f;
+            // 밀려서 조금씩 흔들리는 것은 걷는 것으로 보지 않는다. 빠르기를 고르게 해서 판단한다.
+            float dt = Time.deltaTime;
+            if (dt > 0f)
+            {
+                float step = ((Vector2)(position - lastPosition)).magnitude;
+                if (step < 1.4f) speed = Mathf.Lerp(speed, step / dt, 1f - Mathf.Exp(-12f * dt));
+                if (speed > (walking ? 0.25f : 0.5f)) movingUntil = now + 0.12f;
+                // 실제 빠르기에 발을 맞춰 미끄러져 보이지 않게 한다.
+                walkFrame += dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 1.6f);
+            }
             lastPosition = position;
-            bool moving = now < movingUntil;
+            bool moving = walking = now < movingUntil;
 
             // 죽었지만 능력이 연출 중이라 아직 남아 있는 경우 (자폭병, 열기구)
             if (unit.isDead)
@@ -256,9 +270,7 @@ namespace LineTacticsArt
             if (next != current)
             {
                 current = next; started = now;
-                // 빠른 유닛은 발도 빠르게 움직여 미끄러져 보이지 않게 한다.
-                rate = next == Anim.Walk ? Mathf.Clamp(unit.moveSpeed / 2.5f, 0.75f, 1.6f) : 1f;
-                if (next == Anim.Idle) rate = pace;
+                rate = next == Anim.Idle ? pace : 1f;
             }
         }
 
@@ -314,12 +326,16 @@ namespace LineTacticsArt
                 Vector3 forward = transform.up;
                 float degrees = Mathf.Atan2(forward.y, forward.x) * Mathf.Rad2Deg;
                 Feel();
-                direction = Mathf.RoundToInt(Mathf.Repeat(degrees - View.Roll + 90f, 360f) / 45f) % Library.Directions;
+                // 두 방향의 경계에서 그림이 깜빡이지 않게, 충분히 돌았을 때만 바꾼다.
+                float heading = Mathf.Repeat(degrees - View.Roll + 90f, 360f);
+                if (Mathf.Abs(Mathf.DeltaAngle(heading, direction * 45f)) > 29f)
+                    direction = Mathf.RoundToInt(heading / 45f) % Library.Directions;
             }
 
             int n = Library.Frames[(int)current];
             int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current] * rate);
-            if (current == Anim.Idle || current == Anim.Walk || (building_ && current == Anim.Special)) frame %= n;
+            if (current == Anim.Walk) frame = (int)walkFrame % n;
+            else if (current == Anim.Idle || (building_ && current == Anim.Special)) frame %= n;
             else if (current == Anim.Attack && (worker != null || unit.unitType == UnitType.FlagBearer || unit.unitType == UnitType.Healer)) frame %= n;
             else if (shielder != null && current == Anim.Special) frame = Mathf.Min(frame, 7);
             else frame = Mathf.Min(frame, n - 1);
@@ -526,9 +542,9 @@ namespace LineTacticsArt
 
             // 비행 유닛은 위아래로 떠다니고, 지상 유닛은 걸을 때 먼지를 낸다.
             if (unit.isFlyingUnit) at += View.Up * (Mathf.Sin((now + pace * 20f) * 3f) * 0.07f * world);
-            else if (current == Anim.Walk && now >= stepAt)
+            else if (current == Anim.Walk && now >= stepAt && !LTMotion.Busy)
             {
-                stepAt = now + 0.34f / Mathf.Max(0.5f, rate);
+                stepAt = now + 0.45f / Mathf.Clamp(speed / 2.5f, 0.6f, 1.6f);
                 LTMotion.Dust(at, 0.28f * world * (unit.maxHP >= 300f ? 1.5f : 1f), 1);
             }
 
