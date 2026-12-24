@@ -90,11 +90,46 @@ public class Spectator : MonoBehaviour
         PlayerPrefs.SetInt("lt.watch.pace", pace);
     }
 
+    private Vector3? fallen;   // 마지막으로 부서진 거점: 경기가 끝나면 그곳을 비춘다
+    private bool finale;
+    private Vector3 fling;     // 끌다가 놓으면 잠시 더 미끄러진다
+    private TextMeshProUGUI caption;
+    private GameObject captionBox;
+
+    // 자동 카메라가 지금 무엇을 보여 주는지
+    private void ShowCaption()
+    {
+        if (captionBox == null) return;
+        bool on = mode == View.Auto;
+        captionBox.SetActive(on);
+        if (!on) return;
+        caption.text = shot.kind == DirectorCamera.Kind.Battle ? "교전 중"
+            : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
+            : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? "거점 함락" : "감시탑 점령")
+            : shot.kind == DirectorCamera.Kind.Build ? "거점 건설"
+            : shot.kind == DirectorCamera.Kind.March ? (shot.side == 0 ? "내 편 병력" : "적 병력")
+            : "전체 전황";
+    }
+
+    // 경기가 끝나는 순간 한 번, 마지막에 무너진 곳으로 천천히 다가간다.
+    private void Finale()
+    {
+        if (!GameManager.I.IsGameOver) { finale = false; return; }
+        if (finale || fallen == null) return;
+        finale = true;
+        borrowed = direct = false;
+        mode = View.Free;
+        focus = fallen.Value;
+        size = 13f;
+    }
+
     private void OnEnable() { UnitController.OnDied += Count; Signals.Raised += OnSignal; }
     private void OnDisable() { UnitController.OnDied -= Count; Signals.Raised -= OnSignal; }
     private void OnSignal(Signals.Kind kind, Vector3 at, Vector3? from)
     {
-        if (kind == Signals.Kind.BaseDown && Active) director.Notice(at, Time.unscaledTime);
+        if (kind != Signals.Kind.BaseDown || !Active) return;
+        director.Notice(at, Time.unscaledTime);
+        fallen = at;
     }
     private void Count(UnitController u)
     {
@@ -322,6 +357,18 @@ public class Spectator : MonoBehaviour
             focus += move;
         }
         if (Input.GetMouseButton(1) || Input.GetMouseButton(2)) touched = Time.unscaledTime;
+        bool dragging = Input.GetMouseButton(1) || Input.GetMouseButton(2);
+        float step = Time.unscaledDeltaTime;
+        if (dragging) fling = step > 0f ? Vector3.Lerp(fling, move / step, 0.5f) : Vector3.zero;
+        else if (mode == View.Free && direct && fling.sqrMagnitude > 4f)
+        {
+            focus += fling * step;
+            fling *= Mathf.Exp(-7f * step);
+            Borrow();
+        }
+        else fling = Vector3.zero;
+        Finale();
+
         // 손을 놓고 잠시 지나면 자동 카메라가 다시 맡는다.
         if (borrowed && Time.unscaledTime - touched >= RETURN)
         {
@@ -346,6 +393,9 @@ public class Spectator : MonoBehaviour
             }
             goal = focus = shot.at;
             goalSize = shot.size;
+            // 싸움이 이어지는 동안은 아주 천천히 다가간다.
+            if (shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.Siege)
+                goalSize *= Mathf.Lerp(1.04f, 0.93f, (Time.unscaledTime - director.Since) / 12f);
         }
         else if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
         else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
@@ -546,6 +596,15 @@ public class Spectator : MonoBehaviour
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
         at.anchoredPosition = new Vector2(0f, 10f);
 
+        var label = Ltk.Box(canvas.transform, 0f, 0f, 220f, 34f, new Color(0.12f, 0.11f, 0.16f, 0.78f));
+        label.raycastTarget = false;
+        var above = (RectTransform)label.transform;
+        above.anchorMin = above.anchorMax = above.pivot = new Vector2(0.5f, 0f);
+        above.anchoredPosition = new Vector2(0f, 96f);
+        captionBox = label.gameObject;
+        caption = Ltk.Text(label.transform, 0f, 3f, 220f, 28f, "", 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        captionBox.SetActive(false);
+
         // 설명 상자는 맨 나중에 만들어 다른 것 위에 그린다.
         var note = Ltk.Box(canvas.transform, 0f, 0f, 380f, 130f, new Color(0.98f, 0.96f, 0.9f, 0.98f));
         note.raycastTarget = false;
@@ -563,6 +622,7 @@ public class Spectator : MonoBehaviour
         if (canvas == null) Build();
         for (int team = 0; team < 2; team++) { body[team].text = Describe(team); DrawTech(team); }
         ShowAuto();
+        ShowCaption();
         ShowTracked();
     }
 

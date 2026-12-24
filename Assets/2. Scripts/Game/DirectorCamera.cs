@@ -30,6 +30,7 @@ public class DirectorCamera
     private int towerOwner = Watchtower.NONE;
 
     public Shot Current { get; private set; }
+    public float Since => since; // 지금 장면을 고른 시각
     private bool started;
 
     public void Reset()
