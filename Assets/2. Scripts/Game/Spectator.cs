@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 // 봇 대 봇 관전: 지도 전체를 자유롭게 보고, 두 편의 자원, 병력, 분대, 연구, 생산을 모두 본다.
-// F5 전체 보기, F6 싸움 따라가기, F7 정보창 숨기기. 휠로 확대, WASD나 오른쪽 끌기로 이동.
+// F3 자동 카메라, F5 전체 보기, F6 싸움 따라가기, F7 정보창 숨기기. 휠로 확대, WASD나 오른쪽 끌기로 이동.
 public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
@@ -14,7 +14,19 @@ public class Spectator : MonoBehaviour
     public static bool Locked => Arena.Enabled && GameManager.I != null && GameManager.I.isGameStarted;
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
-    private enum View { Free, Whole, Follow, MyMain, EnemyMain } // 뒤의 둘: 한 편의 본대 따라보기
+    private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto } // MyMain, EnemyMain: 한 편의 본대 따라보기
+
+    // 자동 카메라: 켜고 끄는 것은 F3이나 화면 단추. 손으로 화면을 움직이면 잠시 손에 넘어온다.
+    private const string AUTO_KEY = "lt.autocam";
+    private static bool AutoWanted
+    {
+        get => PlayerPrefs.GetInt(AUTO_KEY, 0) == 1;
+        set => PlayerPrefs.SetInt(AUTO_KEY, value ? 1 : 0);
+    }
+    private readonly DirectorCamera director = new DirectorCamera();
+    private DirectorCamera.Shot shot;
+    private float think;
+    private TextMeshProUGUI autoLabel;
 
     private Camera view;
     private VerticalScrollCamera scroller;
@@ -43,8 +55,12 @@ public class Spectator : MonoBehaviour
     }
     private readonly int[] lost = new int[2];
 
-    private void OnEnable() => UnitController.OnDied += Count;
-    private void OnDisable() => UnitController.OnDied -= Count;
+    private void OnEnable() { UnitController.OnDied += Count; Signals.Raised += OnSignal; }
+    private void OnDisable() { UnitController.OnDied -= Count; Signals.Raised -= OnSignal; }
+    private void OnSignal(Signals.Kind kind, Vector3 at, Vector3? from)
+    {
+        if (kind == Signals.Kind.BaseDown && Active) director.Notice(at, Time.unscaledTime);
+    }
     private void Count(UnitController u)
     {
         if (u != null && !u.IsStaticUnit && !u.isDecoy && !UnitKinds.IsDrone(u.unitType)) lost[u.CompareTag("Enemy") ? 1 : 0]++;
@@ -104,7 +120,9 @@ public class Spectator : MonoBehaviour
             homePosition = view.transform.position;
             focus = Vector3.zero;
             size = FULL_SIZE;
-            mode = View.Whole;
+            mode = AutoWanted ? View.Auto : View.Whole;
+            director.Reset();
+            think = 0f;
         }
         else
         {
@@ -119,6 +137,7 @@ public class Spectator : MonoBehaviour
 
     private void Steer()
     {
+        if (Input.GetKeyDown(KeyCode.F3)) ToggleAuto();
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
         if (Input.GetKeyDown(KeyCode.F7)) panels = !panels;
@@ -141,7 +160,9 @@ public class Spectator : MonoBehaviour
         float wheel = Input.mouseScrollDelta.y;
         if (Mathf.Abs(wheel) > 0.01f)
         {
-            if (mode == View.Whole) mode = View.Free;
+            // 자동으로 보던 자리와 크기에서 이어서 손으로 움직인다.
+            if (mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; }
+            if (mode == View.Whole || mode == View.Auto) mode = View.Free;
             size = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
         }
 
@@ -153,20 +174,55 @@ public class Spectator : MonoBehaviour
             move -= view.transform.rotation * (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
             lastMouse = Input.mousePosition;
         }
-        if (move.sqrMagnitude > 0.0001f) { mode = View.Free; focus += move; }
+        if (move.sqrMagnitude > 0.0001f)
+        {
+            if (mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; }
+            mode = View.Free;
+            focus += move;
+        }
 
         float goalSize = size;
         Vector3 goal = focus;
-        if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
+        float pace = 8f;
+        if (mode == View.Auto)
+        {
+            think -= Time.unscaledDeltaTime;
+            if (think <= 0f)
+            {
+                think = 0.4f;
+                // 정보창이 양옆을 가리는 만큼 가로를 좁게 본다.
+                shot = director.Choose(Time.unscaledTime, view.aspect * (panels ? 0.62f : 0.92f));
+            }
+            goal = focus = shot.at;
+            goalSize = shot.size;
+            pace = 3f; // 어지럽지 않게 천천히 옮긴다
+        }
+        else if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
         else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
         else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, out var force)) goal = focus = force;
         focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
         focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
 
-        float ease = 1f - Mathf.Exp(-8f * Time.unscaledDeltaTime);
+        float ease = 1f - Mathf.Exp(-pace * Time.unscaledDeltaTime);
         view.orthographicSize = Mathf.Lerp(view.orthographicSize, goalSize, ease);
         var at = view.transform.position;
         view.transform.position = Vector3.Lerp(at, new Vector3(goal.x, goal.y, at.z), ease);
+    }
+
+    private void ToggleAuto()
+    {
+        bool on = mode != View.Auto;
+        if (!on) { focus = view.transform.position; size = view.orthographicSize; }
+        mode = on ? View.Auto : View.Free;
+        AutoWanted = on;
+        director.Reset();
+        think = 0f;
+        ShowAuto();
+    }
+
+    private void ShowAuto()
+    {
+        if (autoLabel != null) autoLabel.text = mode == View.Auto ? "자동 카메라 켜짐 (F3)" : "자동 카메라 켜기 (F3)";
     }
 
     private static bool MainForce(int team, out Vector3 where)
@@ -219,6 +275,11 @@ public class Spectator : MonoBehaviour
             body[team].fontSizeMin = 15f;
             body[team].fontSizeMax = 20f;
         }
+        var auto = Ltk.Button(canvas.transform, 0f, 0f, 300f, 44f, "자동 카메라 켜기 (F3)", Ltk.Gold, Ltk.Ink, ToggleAuto, 20f);
+        var place = (RectTransform)auto.transform;
+        place.anchorMin = place.anchorMax = place.pivot = new Vector2(0.5f, 0f);
+        place.anchoredPosition = new Vector2(0f, 46f);
+        autoLabel = auto.GetComponentInChildren<TextMeshProUGUI>();
         hint = Ltk.Text(canvas.transform, 0f, 0f, 900f, 30f, "관전(보기 전용)   Z·X 본진   C·V 본대   F5 전체   F6 싸움   F7 정보창   F8 시야   휠·WASD",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
@@ -230,6 +291,7 @@ public class Spectator : MonoBehaviour
     {
         if (canvas == null) Build();
         for (int team = 0; team < 2; team++) body[team].text = Describe(team);
+        ShowAuto();
     }
 
     private string Name(UnitType type)
