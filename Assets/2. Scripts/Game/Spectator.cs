@@ -27,6 +27,11 @@ public class Spectator : MonoBehaviour
     private DirectorCamera.Shot shot;
     private float think;
     private TextMeshProUGUI autoLabel;
+    private readonly CameraGlide glide = new CameraGlide();
+    private bool direct;    // 손으로 움직이는 중에는 바로 따라간다
+    private bool borrowed;  // 자동 카메라를 잠깐 손에 넘겨받은 상태
+    private float touched;  // 마지막으로 손댄 시각
+    private const float RETURN = 8f; // 손을 놓고 이만큼 지나면 다시 자동으로
 
     private Camera view;
     private VerticalScrollCamera scroller;
@@ -103,6 +108,8 @@ public class Spectator : MonoBehaviour
     public static void Look(float x, float y)
     {
         if (instance == null || !Active) return;
+        instance.Borrow();
+        instance.direct = false;
         instance.mode = View.Free;
         instance.focus = new Vector3(x, y, 0f);
         instance.size = Mathf.Min(instance.size, 16f);
@@ -123,6 +130,8 @@ public class Spectator : MonoBehaviour
             mode = AutoWanted ? View.Auto : View.Whole;
             director.Reset();
             think = 0f;
+            direct = borrowed = false;
+            glide.Sync(view.transform.position, view.orthographicSize); // 지금 화면에서 부드럽게 시작
         }
         else
         {
@@ -138,6 +147,12 @@ public class Spectator : MonoBehaviour
     private void Steer()
     {
         if (Input.GetKeyDown(KeyCode.F3)) ToggleAuto();
+        // 직접 고른 시점은 자동으로 돌아가지 않는다.
+        if (Input.GetKeyDown(KeyCode.F5) || Input.GetKeyDown(KeyCode.F6) || Input.GetKeyDown(KeyCode.Home) || Input.GetKeyDown(KeyCode.Z) ||
+            Input.GetKeyDown(KeyCode.X) || Input.GetKeyDown(KeyCode.C) || Input.GetKeyDown(KeyCode.V))
+        {
+            borrowed = direct = false;
+        }
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
         if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
@@ -162,8 +177,9 @@ public class Spectator : MonoBehaviour
         if (Mathf.Abs(wheel) > 0.01f)
         {
             // 자동으로 보던 자리와 크기에서 이어서 손으로 움직인다.
-            if (mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; }
-            if (mode == View.Whole || mode == View.Auto) mode = View.Free;
+            Borrow();
+            // 따라보는 중의 휠은 크기만 바꾸고 계속 따라간다.
+            if (mode == View.Whole || mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; mode = View.Free; direct = true; }
             size = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
         }
 
@@ -177,14 +193,27 @@ public class Spectator : MonoBehaviour
         }
         if (move.sqrMagnitude > 0.0001f)
         {
-            if (mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; }
+            Borrow();
+            // 따라보거나 날아가던 중이면 지금 보이는 화면에서 이어 받는다.
+            if (mode != View.Free || !direct) { focus = view.transform.position; size = view.orthographicSize; }
             mode = View.Free;
+            direct = true;
             focus += move;
         }
+        if (Input.GetMouseButton(1)) touched = Time.unscaledTime;
+        // 손을 놓고 잠시 지나면 자동 카메라가 다시 맡는다.
+        if (borrowed && Time.unscaledTime - touched >= RETURN)
+        {
+            borrowed = direct = false;
+            mode = View.Auto;
+            director.Reset();
+            think = 0f;
+            ShowAuto();
+        }
+        else if (borrowed) ShowAuto();
 
         float goalSize = size;
         Vector3 goal = focus;
-        float pace = 8f;
         if (mode == View.Auto)
         {
             think -= Time.unscaledDeltaTime;
@@ -196,7 +225,6 @@ public class Spectator : MonoBehaviour
             }
             goal = focus = shot.at;
             goalSize = shot.size;
-            pace = 3f; // 어지럽지 않게 천천히 옮긴다
         }
         else if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
         else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
@@ -204,10 +232,27 @@ public class Spectator : MonoBehaviour
         focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
         focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
 
-        float ease = 1f - Mathf.Exp(-pace * Time.unscaledDeltaTime);
-        view.orthographicSize = Mathf.Lerp(view.orthographicSize, goalSize, ease);
         var at = view.transform.position;
-        view.transform.position = Vector3.Lerp(at, new Vector3(goal.x, goal.y, at.z), ease);
+        if (direct && mode == View.Free)
+        {
+            float ease = 1f - Mathf.Exp(-12f * Time.unscaledDeltaTime);
+            view.orthographicSize = Mathf.Lerp(view.orthographicSize, goalSize, ease);
+            view.transform.position = Vector3.Lerp(at, new Vector3(goal.x, goal.y, at.z), ease);
+            glide.Sync(view.transform.position, view.orthographicSize);
+            return;
+        }
+        bool calm = mode == View.Auto || mode == View.Follow || mode == View.MyMain || mode == View.EnemyMain;
+        // 자동 카메라는 느긋하게, 직접 고른 자리는 빠르게 간다.
+        glide.Step(goal, goalSize, Time.unscaledDeltaTime, mode == View.Auto ? 0.75f : calm ? 0.5f : 0.3f, calm);
+        view.orthographicSize = glide.Size;
+        view.transform.position = new Vector3(glide.At.x, glide.At.y, at.z);
+    }
+
+    // 자동 카메라를 쓰던 중에 손을 대면 잠깐 손에 넘긴다.
+    private void Borrow()
+    {
+        if (mode == View.Auto) borrowed = true;
+        touched = Time.unscaledTime;
     }
 
     private void ToggleAuto()
@@ -215,6 +260,8 @@ public class Spectator : MonoBehaviour
         bool on = mode != View.Auto;
         if (!on) { focus = view.transform.position; size = view.orthographicSize; }
         mode = on ? View.Auto : View.Free;
+        direct = !on; // 끄면 지금 화면에 그대로 선다
+        borrowed = false;
         AutoWanted = on;
         director.Reset();
         think = 0f;
@@ -223,7 +270,10 @@ public class Spectator : MonoBehaviour
 
     private void ShowAuto()
     {
-        if (autoLabel != null) autoLabel.text = mode == View.Auto ? "자동 카메라 켜짐 (F3)" : "자동 카메라 켜기 (F3)";
+        if (autoLabel == null) return;
+        autoLabel.text = mode == View.Auto ? "자동 카메라 켜짐 (F3)"
+            : borrowed ? $"{Mathf.CeilToInt(Mathf.Max(0f, RETURN - (Time.unscaledTime - touched)))}초 뒤 자동 (F3: 지금)"
+            : "자동 카메라 켜기 (F3)";
     }
 
     private static bool MainForce(int team, out Vector3 where)

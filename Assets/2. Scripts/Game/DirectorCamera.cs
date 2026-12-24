@@ -5,8 +5,8 @@ using UnityEngine;
 // 시각은 모두 실제 시간(초)이라 배속해도 화면이 어지럽게 바뀌지 않는다.
 public class DirectorCamera
 {
-    public const float MIN_SHOT = 4f;   // 한 장면을 적어도 이만큼 보여 준다
-    public const float QUIET_SHOT = 7f; // 싸움이 없을 때 장면을 바꾸는 간격
+    public const float MIN_SHOT = 5f;   // 한 장면을 적어도 이만큼 보여 준다
+    public const float QUIET_SHOT = 9f; // 싸움이 없을 때 장면을 바꾸는 간격
     public const float MIN = 10f, MAX = 26f, WHOLE = 38f; // 화면 높이의 절반
     private const float NEAR = 9f, URGENT = 100f;
 
