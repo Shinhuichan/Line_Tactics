@@ -260,25 +260,17 @@ public class WorkerAbility : UnitAbility
     public bool CanRepair => owner != null && owner.unitType == UnitKinds.Worker(UnitRace.Humanic);
     public BaseController RepairSite => currentState == WorkerState.Repairing && mendWork == null ? targetConstructionSite : null;
     public UnitController MendWork => currentState == WorkerState.Repairing ? mendWork : null;
+    public BaseController RepairHome => currentState == WorkerState.Repairing ? repairHome : null;
+    private BaseController repairHome; // 수리 명령을 받은 거점: 거점부터, 그다음 인접한 길목 건물
     [System.NonSerialized] public bool autoRepair; // 자동 수리로 보낸 일이면 위험할 때 스스로 물린다.
     private UnitController mendWork;
-
-    // 목책 수리
-    public void SetStateToMend(UnitController work)
-    {
-        if (work == null || !CanRepair) return;
-        EndRoadJob();
-        targetConstructionSite = null;
-        mendWork = work;
-        currentState = WorkerState.Repairing;
-        owner.isManualMove = true;
-    }
 
     public void StopRepair()
     {
         if (currentState != WorkerState.Repairing) return;
         targetConstructionSite = null;
         mendWork = null;
+        repairHome = null;
         autoRepair = false;
         currentState = WorkerState.Idle;
         owner.isManualMove = false;
@@ -292,16 +284,31 @@ public class WorkerAbility : UnitAbility
         EndRoadJob();
         mendWork = null;
         autoRepair = false;
-        targetConstructionSite = baseTarget; 
+        repairHome = baseTarget;
+        targetConstructionSite = baseTarget.currentHP < baseTarget.maxHP ? baseTarget : null; 
         currentState = WorkerState.Repairing;
         owner.isManualMove = true; 
     }
 
+    // 수리 명령은 거점을 먼저 고치고, 이어서 그 거점에 붙은 길목 건물을 적에게 가까운 것부터 고친다.
     void ProcessRepairing()
     {
+        bool baseDone = targetConstructionSite == null || !targetConstructionSite.gameObject.activeInHierarchy ||
+                        targetConstructionSite.currentHP >= targetConstructionSite.maxHP;
+        bool wallDone = mendWork == null || mendWork.isDead || !mendWork.gameObject.activeSelf || mendWork.roadWork == null ||
+                        mendWork.currentHP >= mendWork.maxHP;
+        // 길목 건물을 고치는 중에 거점이 다시 상하면 거점으로 돌아간다.
+        bool homeFirst = mendWork != null && repairHome != null && repairHome.gameObject.activeInHierarchy &&
+                         repairHome.maxHP - repairHome.currentHP >= 50f && !repairHome.IsBeingRepaired;
+        if ((baseDone && wallDone) || homeFirst)
+        {
+            if (!RepairCare.Next(repairHome, this, out var site, out var wall)) { StopRepair(); return; }
+            targetConstructionSite = site;
+            mendWork = wall;
+        }
+
         if (mendWork != null)
         {
-            if (mendWork.isDead || !mendWork.gameObject.activeSelf || mendWork.roadWork == null || mendWork.currentHP >= mendWork.maxHP) { StopRepair(); return; }
             if (Vector3.Distance(transform.position, mendWork.transform.position) > 1.8f) MoveTowards(mendWork.transform.position);
             else
             {
@@ -312,24 +319,8 @@ public class WorkerAbility : UnitAbility
             }
             return;
         }
-        if (targetConstructionSite == null || !targetConstructionSite.gameObject.activeInHierarchy || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
-        {
-            targetConstructionSite = null;
-            
-            if (assignedBase != null)
-            {
-                BaseTask task = assignedBase.currentTask;
-                if (task == BaseTask.Iron) SetStateToMine(ResourceType.Iron);
-                else if (task == BaseTask.Oil) SetStateToMine(ResourceType.Oil);
-                else SetStateToIdle();
-            }
-            else
-            {
-                SetStateToIdle();
-            }
-            return;
-        }
 
+        if (targetConstructionSite == null) return;
         float dist = Vector3.Distance(transform.position, targetConstructionSite.transform.position);
         
         if (dist > interactionRange)

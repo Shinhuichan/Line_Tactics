@@ -1,10 +1,63 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 휴머닉 자동 수리. 봇은 항상, 사람은 환경설정에서 켠 경우에 쓴다.
-// 안전한 건물부터 고치고, 일꾼이 위험해지면 물린다. 본진이 위태롭고 지키는 병력이 앞설 때만 싸움 중에도 고친다.
+// 휴머닉 수리의 순서(거점, 그다음 인접한 길목 건물)와 봇의 자동 수리.
+// 사람은 자동으로 수리하지 않는다. 수리 단추로 명령한 일꾼만 고친다.
+// 봇은 안전한 건물부터 고치고, 일꾼이 위험해지면 물린다. 본진이 위태롭고 지키는 병력이 앞설 때만 싸움 중에도 고친다.
 public static class RepairCare
 {
+    private static bool Adjacent(RoadWorks.Segment seg, BaseController home) =>
+        (seg.a - home.transform.position).sqrMagnitude < 9f || (seg.b - home.transform.position).sqrMagnitude < 9f;
+
+    private static bool Mended(UnitController wall, WorkerAbility self)
+    {
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !UnitKinds.IsWorker(u.unitType)) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w != null && w != self && w.MendWork == wall) return true;
+        }
+        return false;
+    }
+
+    // 거점에 붙은 내 길목 건물 가운데 상한 것. 적 진영에 가까운 것이 먼저다.
+    private static UnitController Wall(BaseController home, string team, WorkerAbility self, float below)
+    {
+        float toward = team == "Enemy" ? -1f : 1f;
+        RoadWorks.Segment best = null;
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!seg.Occupied || !seg.work.CompareTag(team) || seg.work.UnderConstruction || !Adjacent(seg, home)) continue;
+            if (seg.work.currentHP >= seg.work.maxHP * below || Mended(seg.work, self)) continue;
+            if (best == null || seg.at.y * toward > best.at.y * toward) best = seg;
+        }
+        return best != null ? best.work : null;
+    }
+
+    // 다음에 고칠 것: 거점이 먼저, 그다음 인접한 길목 건물
+    public static bool Next(BaseController home, WorkerAbility self, out BaseController site, out UnitController wall)
+    {
+        site = null;
+        wall = null;
+        if (home == null || !home.gameObject.activeInHierarchy) return false;
+        if (home.currentHP < home.maxHP) { site = home; return true; }
+        wall = Wall(home, home.tag, self, 1f);
+        return wall != null;
+    }
+
+    // 이 거점에 수리 명령을 내릴 일이 있는가 (이미 맡은 일꾼이 있으면 없다)
+    public static bool Needs(BaseController home, string team)
+    {
+        if (home == null || !home.isConstructed || home.buildingRace != UnitRace.Humanic) return false;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w != null && w.RepairHome == home) return false;
+        }
+        return home.currentHP < home.maxHP || Wall(home, team, null, 1f) != null;
+    }
+
     private const float DANGER = 9f, GUARD = 12f, EVERY = 2f;
     private const int COST = 5, RESERVE = 30, MAX_JOBS = 3;
     private static readonly float[] next = new float[2];
@@ -65,9 +118,9 @@ public static class RepairCare
             else jobs++;
         }
 
-        bool bot = team == "Enemy" || PlayerBot.AutoPlaying;
-        if (!bot && !GameSettings.AutoRepair) return;
-        if (Difficulty.Of(index) == Difficulty.Level.Easy && bot) return;
+        // 사람 편은 자동으로 수리하지 않는다.
+        if (team != "Enemy" && !PlayerBot.AutoPlaying) return;
+        if (Difficulty.Of(index) == Difficulty.Level.Easy) return;
 
         // 본진이 먼저, 그다음 많이 상한 거점, 마지막으로 목책
         BaseController best = null;
@@ -82,15 +135,15 @@ public static class RepairCare
             if (need > worst) { worst = need; best = b; }
         }
         if (jobs >= MAX_JOBS || !Pays(team)) return;
-        if (best != null) { Send(team, best.transform.position, best, null); return; }
+        if (best != null) { Send(team, best.transform.position, best); return; }
 
-        foreach (var seg in RoadWorks.Segments)
+        // 거점이 멀쩡하면 인접한 목책을 고치러 간다.
+        foreach (var b in BaseController.activeBases)
         {
-            if (!seg.Occupied || !seg.work.CompareTag(team) || seg.work.unitType != UnitType.Palisade) continue;
-            var wall = seg.work;
-            if (wall.UnderConstruction || wall.currentHP > wall.maxHP * 0.7f || !Safe(seg.at, team, false)) continue;
-            if (workers.Exists(w => w.MendWork == wall)) continue;
-            Send(team, seg.at, null, wall);
+            if (b == null || !b.isConstructed || !b.CompareTag(team) || b.buildingRace != UnitRace.Humanic || !Needs(b, team)) continue;
+            var wall = Wall(b, team, null, 0.7f);
+            if (wall == null || !Safe(wall.transform.position, team, false)) continue;
+            Send(team, wall.transform.position, b);
             return;
         }
     }
@@ -99,7 +152,7 @@ public static class RepairCare
         team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(COST + RESERVE, 0)
                         : ResourceManager.I != null && ResourceManager.I.CheckCost(COST + RESERVE, 0);
 
-    private static void Send(string team, Vector3 at, BaseController site, UnitController wall)
+    private static void Send(string team, Vector3 at, BaseController home)
     {
         WorkerAbility best = null;
         float nearest = 30f * 30f;
@@ -113,8 +166,7 @@ public static class RepairCare
         if (best == null) return;
         if (team == "Enemy") EnemyResourceManager.I.SpendResource(COST, 0);
         else ResourceManager.I.SpendResource(COST, 0);
-        if (site != null) best.SetStateToRepair(site);
-        else best.SetStateToMend(wall);
+        best.SetStateToRepair(home);
         best.autoRepair = true;
     }
 }

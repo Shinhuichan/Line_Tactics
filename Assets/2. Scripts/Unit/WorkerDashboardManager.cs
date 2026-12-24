@@ -231,7 +231,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         if (targetBase.buildingRace != UnitRace.Humanic) return;
 
         // 2. 이미 수리 중인지 체크 (이중 방지)
-        if (targetBase.IsBeingRepaired) return;
+        if (!RepairCare.Needs(targetBase, "Player")) return;
 
         // 3. 자원 체크
         if (ResourceManager.I == null || !ResourceManager.I.CheckCost(5, 0))
