@@ -491,7 +491,7 @@ public class GameHUD : MonoBehaviour
     {
         if (SpawnManager.I == null) return;
         float time = SpawnManager.I.MatchSeconds;
-        if (decayStage == 0 && time >= GameRules.SIEGE_DECAY_START - 60f) { decayStage = 1; AddAlert("1분 뒤부터 양쪽 성채가 약해집니다"); }
+        if (decayStage == 0 && time >= GameRules.SIEGE_DECAY_START - 60f) { decayStage = 1; AddAlert("1분 뒤부터 양쪽 본진이 약해집니다"); }
         if (decayStage == 1 && time >= GameRules.SIEGE_DECAY_START) { decayStage = 2; AddAlert("⚠ 장기전: 성채가 받는 피해가 점점 커집니다"); }
     }
 

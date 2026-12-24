@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb9601219efd27249a42fd2a7167d4d4, type: 3}
   m_Name: Base(Demonic)
   m_EditorClassIdentifier: Assembly-CSharp::UnitData
-  unitName: "\uC131\uCC44"
+  unitName: "\uC655\uC131"
   type: 0
   race: 1
   description: 
