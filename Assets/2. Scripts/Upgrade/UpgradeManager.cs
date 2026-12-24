@@ -224,6 +224,16 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     }
 
     // 잠긴 칸에 보여 줄 짧은 이유. 비용 자리에 들어가므로 길게 쓰지 않는다.
+    // 값을 부른 쪽(2대2 팀원 BOT)이 치르는 연구. 시작했으면 참.
+    public bool StartPaid(UpgradeData data, string teamTag)
+    {
+        if (!factionDatabase.ContainsKey(teamTag) || IsResearching(data, teamTag) || !IsResearchable(data, teamTag)) return false;
+        float seconds = GameRules.ResearchSeconds(data);
+        if (seconds > 0) factionDatabase[teamTag].researchTimers[data.id] = seconds;
+        else CompleteResearch(data.id, teamTag);
+        return true;
+    }
+
     public string LockReason(UpgradeData data, string teamTag)
     {
         if (LaneMap.MainCastleDown(teamTag)) return "본진 필요";

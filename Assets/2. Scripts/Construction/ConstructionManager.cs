@@ -144,7 +144,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         }
     }
 
-    private void ApplyBaseData(BaseController baseCtrl, UnitRace race, string teamTag)
+    public void ApplyBaseData(BaseController baseCtrl, UnitRace race, string teamTag)
     {
         UnitData targetData = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;
         
@@ -204,10 +204,10 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.MainLane(teamTag)) == null && RebuildCastle(teamTag);
 
     // 값은 부른 쪽이 치른다.
-    public bool BuildCastle(string teamTag, int lane)
+    public bool BuildCastle(string teamTag, int lane, UnitRace? chosen = null)
     {
         if (GameManager.I == null || outpostPrefab == null || CastleSite(teamTag, lane) != null) return false;
-        var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
+        var race = chosen ?? (teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace);
         UnitData data = race == UnitRace.Angelic ? angelicMainBaseData : race == UnitRace.Demonic ? demonicMainBaseData : humanicMainBaseData;
         var outpost = GetOutpostData(race);
         if (data == null || outpost == null) return false;

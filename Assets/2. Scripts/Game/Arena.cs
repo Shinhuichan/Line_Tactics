@@ -7,6 +7,10 @@ public static class Arena
     public static int DirectEnemy = -1; // 직접 플레이의 상대 종족. -1 무작위
     public static readonly int[] Plan = { -1, -1 };   // 0 = 내 편, 1 = 적. -1이면 무작위
     public static readonly Difficulty.Level[] Levels = { Difficulty.Level.Normal, Difficulty.Level.Normal };
+    // 2대2의 팀원 BOT 설정. 0 = 내 편, 1 = 적. 종족과 전략은 -1이면 무작위.
+    public static readonly int[] MateRace = { -1, -1 };
+    public static readonly int[] MatePlan = { -1, -1 };
+    public static readonly Difficulty.Level[] MateLevels = { Difficulty.Level.Normal, Difficulty.Level.Normal };
     public static int Games = 1;
     public static float Speed = 4f;
 

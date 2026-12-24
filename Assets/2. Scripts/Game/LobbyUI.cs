@@ -115,8 +115,9 @@ public class LobbyUI : MonoBehaviour
 
     private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
 
-    private static string Summary() =>
-        $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
+    private static string Summary() => LaneMap.Team
+        ? $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
+        : $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
     private static string SoloSummary() => Practice.Active ? "적은 공격하지 않습니다" : Challenge.EnemyRace >= 0 ? $"난이도 {Difficulty.Name(Difficulty.Of(1))} · {Challenge.Stage + 1}/3 상대 {Challenge.StageName}" : $"난이도 {Difficulty.Name(Difficulty.Of(1))} · 상대 {RaceName(Arena.DirectEnemy)}";
 
@@ -134,6 +135,7 @@ public class LobbyUI : MonoBehaviour
             if (!Practice.Active && !Challenge.Active)
             {
                 Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
+                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, "BOT 설정 (아군 1 · 적 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
                 if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "위·아래 왕성 중 내 자리는 판마다 무작위이고 아군 BOT과 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
             }
             return;
@@ -542,6 +544,9 @@ public class LobbyUI : MonoBehaviour
         (Arena.MyRace, Arena.EnemyRace) = (Arena.EnemyRace, Arena.MyRace);
         (Arena.Plan[0], Arena.Plan[1]) = (Arena.Plan[1], Arena.Plan[0]);
         (Arena.Levels[0], Arena.Levels[1]) = (Arena.Levels[1], Arena.Levels[0]);
+        (Arena.MateRace[0], Arena.MateRace[1]) = (Arena.MateRace[1], Arena.MateRace[0]);
+        (Arena.MatePlan[0], Arena.MatePlan[1]) = (Arena.MatePlan[1], Arena.MatePlan[0]);
+        (Arena.MateLevels[0], Arena.MateLevels[1]) = (Arena.MateLevels[1], Arena.MateLevels[0]);
         ArenaUI.Redraw();
         edits++;
     }
@@ -550,6 +555,7 @@ public class LobbyUI : MonoBehaviour
     {
         Arena.MyRace = Arena.EnemyRace = -1;
         Arena.Plan[0] = Arena.Plan[1] = -1;
+        Arena.MateRace[0] = Arena.MateRace[1] = Arena.MatePlan[0] = Arena.MatePlan[1] = -1;
         ArenaUI.Redraw();
         edits++;
     }
