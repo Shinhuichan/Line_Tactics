@@ -79,6 +79,11 @@ public partial class UnitController
         if (march.engaged && !Obeying || !march.offsets.TryGetValue(this, out var offset)) return false;
         if (Vector2.Distance(march.anchor, march.goal) <= ARRIVE_DISTANCE && Vector2.Distance(transform.position, march.anchor) <= STRAGGLER)
             return false;
+        // 본대에서 떨어진 유닛이 적을 보면 각자 싸운다. 합류하러 걷기와 적에게 가기를 매 순간 번갈아 해
+        // 제자리에서 떠는 일이 있었다.
+        if (order != ArmySquads.Order.Retreat && !Obeying && Vector2.Distance(transform.position, march.anchor) > STRAGGLER - 2f &&
+            FindEnemyInDetectRange() != null)
+            return false;
         marchedFrame = Time.frameCount;
 
         Vector3 side = new Vector3(march.forward.y, -march.forward.x, 0f);
