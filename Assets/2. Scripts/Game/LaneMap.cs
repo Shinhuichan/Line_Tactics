@@ -16,6 +16,12 @@ public static class LaneMap
     // 2대2 팀전 맵: 편마다 왕성이 둘이고 한 갈래씩 맡는다. 길은 곧게 뻗고, 두 왕성 사이를 뒷길이 잇는다.
     public static bool Team;
 
+    // 팀전에서 편마다 본진(플레이어·기존 BOT)이 맡는 갈래. 판마다 무작위이고 팀원은 반대쪽이다.
+    // 멀티 대전은 호스트가 정한 값을 병력이 나오기 전에 넣어 맞춘다.
+    public static int PlayerMain = LEFT, EnemyMain = LEFT;
+    public static int MainLane(string tag) => tag == "Enemy" ? EnemyMain : PlayerMain;
+    public static int MateLane(string tag) => MainLane(tag) == LEFT ? RIGHT : LEFT;
+
     // 팀전에서 생산된 병력이 나올 왕성. 1대1은 null.
     public static Transform CastleOf(string tag, int lane)
     {
@@ -25,8 +31,8 @@ public static class LaneMap
         return castle != null ? castle.transform : null;
     }
 
-    // 팀전에서 플레이어와 기존 BOT의 본진(위쪽 왕성)이 무너진 상태인가. 1대1은 왕성이 무너지면 끝난다.
-    public static bool MainCastleDown(string tag) => Team && CastleOf(tag, LEFT) == null;
+    // 팀전에서 플레이어와 기존 BOT의 본진이 무너진 상태인가. 1대1은 왕성이 무너지면 끝난다.
+    public static bool MainCastleDown(string tag) => Team && CastleOf(tag, MainLane(tag)) == null;
 
     public static Vector3 HomeOf(string tag, int lane) => new Vector3(HomeX(lane), tag == "Player" ? -END : END, 0f);
     public static float HomeX(int lane) => !Team ? 0f : lane == LEFT ? -LANE_X : LANE_X;
@@ -37,6 +43,8 @@ public static class LaneMap
     public static void Apply(List<ConstructionSpot> spots)
     {
         if (spots == null) return;
+        PlayerMain = Team ? Random.Range(0, 2) : LEFT;
+        EnemyMain = Team ? Random.Range(0, 2) : LEFT;
         var centers = spots.FindAll(s => s != null && Mathf.Abs(s.transform.position.x) <= CENTER);
         if (centers.Count == 0) return;
         var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);

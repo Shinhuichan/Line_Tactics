@@ -19,7 +19,7 @@ public static class WorkerBalance
         var oil = new Dictionary<BaseController, bool>();
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || !b.isConstructed || !b.CompareTag(team)) continue;
+            if (b == null || !b.isConstructed || TeamMate.Owns(b) || !b.CompareTag(team)) continue;
             iron[b] = b.HasIronNear;
             oil[b] = b.HasOilNear;
         }

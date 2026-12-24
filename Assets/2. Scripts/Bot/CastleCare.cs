@@ -33,7 +33,7 @@ public static class CastleCare
         if (main == null) return;
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || !b.isConstructed || !b.CompareTag(team)) continue;
+            if (b == null || !b.isConstructed || TeamMate.Owns(b) || !b.CompareTag(team)) continue;
             int have = SpawnManager.CastleCount(b);
             total += have;
             int attackers = 0;

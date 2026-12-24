@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public class EnemyTacticsManager : MonoBehaviour
@@ -141,7 +141,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
+            if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag) || unit.mate) continue;
             
             if (UnitKinds.IsWorker(unit.unitType)) continue;
             if (UnitKinds.IsFixed(unit.unitType)) continue;
@@ -169,7 +169,7 @@ public class EnemyTacticsManager : MonoBehaviour
         {
             int army = 0;
             foreach (var u in UnitController.activeUnits)
-                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
+                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.mate && !u.IsStaticUnit &&
                     !UnitKinds.IsWorker(u.unitType)) army++;
             if (army < Difficulty.AttackArmy(1, wave.requiredArmy)) return false;
         }
@@ -211,7 +211,7 @@ public class EnemyTacticsManager : MonoBehaviour
         if (EnemyCommandManager.I != null) EnemyCommandManager.I.SetState(TacticalState.Defend);
         // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && unit.CompareTag(brain.myTeamTag)) unit.CancelAttackMove();
+            if (unit != null && unit.CompareTag(brain.myTeamTag) && !unit.mate) unit.CancelAttackMove();
     }
 
     void LaunchAllOutAttack()
@@ -224,7 +224,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
                 if (!UnitKinds.IsWorker(unit.unitType) && 
                     !UnitKinds.IsFixed(unit.unitType))
@@ -261,7 +261,7 @@ public class EnemyTacticsManager : MonoBehaviour
                  // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
                  foreach (var unit in UnitController.activeUnits)
                  {
-                     if (unit != null && unit.CompareTag(brain.myTeamTag)) unit.CancelAttackMove();
+                     if (unit != null && unit.CompareTag(brain.myTeamTag) && !unit.mate) unit.CancelAttackMove();
                  }
             }
             return;
@@ -314,7 +314,7 @@ public class EnemyTacticsManager : MonoBehaviour
         float total = 0f;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
                 if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
@@ -337,7 +337,7 @@ public class EnemyTacticsManager : MonoBehaviour
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead && unit.unitType == type)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead && unit.unitType == type)
             {
                 count++;
             }

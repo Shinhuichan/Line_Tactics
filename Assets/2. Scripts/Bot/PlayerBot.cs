@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public class PlayerBot : MonoBehaviour, IStrategyBot
@@ -167,7 +167,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag)) continue;
+            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag) || unit.mate) continue;
             
             if (!UnitKinds.IsWorker(unit.unitType)) continue;
 
@@ -443,7 +443,7 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit != null && !unit.isDead && unit.CompareTag(myTeamTag) && unit.unitType == type)
+            if (unit != null && !unit.isDead && unit.CompareTag(myTeamTag) && !unit.mate && unit.unitType == type)
                 count++;
         }
         if (SpawnManager.I != null) count += SpawnManager.I.QueuedCount(myTeamTag, type); // 예약한 것도 센다

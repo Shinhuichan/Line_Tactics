@@ -809,7 +809,12 @@ public class UILayout : MonoBehaviour
         if (started && !lookedAtHome && scroller != null)
         {
             lookedAtHome = true;
-            scroller.JumpTo(scroller.minY);
+            if (LaneMap.Team && !Spectator.Active)
+            {
+                scroller.JumpTo(LaneMap.HomeX(LaneMap.PlayerMain), scroller.minY);
+                if (UIManager.I != null) UIManager.I.ShowToast($"내 왕성은 {LaneMap.Name(LaneMap.PlayerMain)}입니다");
+            }
+            else scroller.JumpTo(scroller.minY);
         }
 
         if (started)
