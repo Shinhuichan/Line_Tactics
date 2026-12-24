@@ -67,7 +67,7 @@ public class MenuUI : MonoBehaviour
         corner.anchoredPosition = new Vector2(-10f, -56f);
         corner.sizeDelta = new Vector2(306f, 40f);
         Ltk.Button(corner, 0f, 0f, 160f, 40f, "백과사전 (I)", Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), 18f);
-        Ltk.Button(corner, 166f, 0f, 140f, 40f, "설정 (Esc)", Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), 18f);
+        Ltk.Button(corner, 166f, 0f, 140f, 40f, "설정" + Hotkeys.Key("Esc"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), 18f);
     }
 
     private void OnDestroy() => GameSettings.MenuOpen = false;
@@ -477,7 +477,7 @@ public class MenuUI : MonoBehaviour
         Ltk.Button(left, 500f, 608f, 150f, 56f, blind ? "켬" : "끔", blind ? Ltk.Green : Ltk.Shade, blind ? Ltk.Cream : Ltk.Ink,
                    () => { TeamColors.ColorBlind = !blind; Draw(); }, 22f);
 
-        Toggle(left, 674f, "다친 유닛만 체력 막대 (F4)", GameSettings.HurtBarsOnly, v => GameSettings.SetHurtBars(v));
+        Toggle(left, 674f, "다친 유닛만 체력 막대" + Hotkeys.Key("F4"), GameSettings.HurtBarsOnly, v => GameSettings.SetHurtBars(v));
 
         var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(right, 18f, "적 난이도", Ltk.Red);
@@ -487,7 +487,7 @@ public class MenuUI : MonoBehaviour
             Ltk.Button(right, 24f + i * 212f, 80f, 204f, 54f, Difficulty.Name(level),
                        Difficulty.Current == level ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { Difficulty.Current = level; Draw(); }, 22f);
         }
-        Section(right, 160f, "단축키", Ltk.Purple);
+        Section(right, 160f, TouchInput.Active ? "터치 조작" : "단축키", Ltk.Purple);
         string[,] keys =
         {
             { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞, 모든 거점 버티기 (안에서 회복)" },
@@ -497,7 +497,17 @@ public class MenuUI : MonoBehaviour
             { "WASD / 휠 / X", "이동, 확대·축소, 중앙" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
             { $"{Hotkeys.Name(Hotkeys.Act.Produce)}+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };
-        Ltk.Button(right, 446f, 164f, 206f, 38f, rebinding ? "목록으로" : "단축키 바꾸기", Ltk.Paper, Ltk.Ink,
+        if (TouchInput.Active)
+        {
+            rebinding = false;
+            keys = new string[,]
+            {
+                { "끌기", "지도 옮기기" }, { "두 손가락", "확대, 축소" }, { "길게 누르기", "집결지, 생산 취소, 배치 취소" },
+                { "분대 길게", "분대 해산" }, { "분대 두 번", "대기 병력 모두 편성" }, { "거점 위 단추", "그 거점만 버티기" },
+                { "감시탑 누르기", "병력 보내기" }, { "작은 지도", "누른 곳 보기" }, { "뒤로 가기", "창 닫기, 설정" },
+            };
+        }
+        else Ltk.Button(right, 446f, 164f, 206f, 38f, rebinding ? "목록으로" : "단축키 바꾸기", Ltk.Paper, Ltk.Ink,
                    () => { rebinding = !rebinding; waiting = -1; keyNote = ""; Draw(); }, 20f);
         if (rebinding) DrawRebind(right);
         else for (int i = 0; i < keys.GetLength(0); i++)

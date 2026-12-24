@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -31,11 +31,13 @@ public class FogView : MonoBehaviour
 
     private static bool Running => FogOfWar.Enabled && GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
     public static bool Active => Running && !Spectator.Active;
+    // 관전 시야: 전체 → 내 편 → 적
+    public static void NextView() => Watching = Watching >= 1 ? -1 : Watching + 1;
     private static int Viewer => !Running ? -1 : Spectator.Active ? Watching : 0;
 
     private void LateUpdate()
     {
-        if (Spectator.Active && Input.GetKeyDown(KeyCode.F8)) Watching = Watching >= 1 ? -1 : Watching + 1;
+        if (Spectator.Active && Input.GetKeyDown(KeyCode.F8)) NextView();
         int me = Viewer;
         if (me != shown)
         {

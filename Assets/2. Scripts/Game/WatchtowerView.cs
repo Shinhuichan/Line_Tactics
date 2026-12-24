@@ -1,4 +1,4 @@
-using TMPro;
+﻿using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -28,7 +28,7 @@ public class WatchtowerView : MonoBehaviour
         bool open = RoadPath.CrossOpen("Player");
         if (open && !wasOpen)
         {
-            UIManager.I.ShowToast($"연결 길이 열렸습니다. {Hotkeys.Name(Hotkeys.Act.Tower)} 키로 감시탑에 보낼 수 있습니다");
+            UIManager.I.ShowToast(TouchInput.Active ? "연결 길이 열렸습니다. 감시탑 단추로 병력을 보낼 수 있습니다" : $"연결 길이 열렸습니다. {Hotkeys.Name(Hotkeys.Act.Tower)} 키로 감시탑에 보낼 수 있습니다");
             Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
         }
         wasOpen = open;

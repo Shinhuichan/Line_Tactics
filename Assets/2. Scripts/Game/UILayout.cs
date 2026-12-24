@@ -324,10 +324,10 @@ public class UILayout : MonoBehaviour
             var group = row.GetComponent<HorizontalLayoutGroup>();
             if (group != null) group.padding = new RectOffset(0, 0, 0, 0);
 
-            Label("Btn_Retreat", $"후퇴 ({Hotkeys.Name(Hotkeys.Act.Retreat)})");
-            Label("Btn_Advance", $"전진 ({Hotkeys.Name(Hotkeys.Act.Advance)})");
+            Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
+            Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
             // 전체 버티기 단추는 갈래 고르기로 쓴다. 버티기는 거점을 눌러서 한다.
-            Label("Btn_Siege", $"갈래: 위쪽 ({Hotkeys.Name(Hotkeys.Act.Lane)})");
+            Label("Btn_Siege", $"갈래: 위쪽{Hotkeys.Key(Hotkeys.Act.Lane)}");
             var lane = ui.TryGetValue("Btn_Siege", out var siege) ? siege.GetComponent<Button>() : null;
             if (lane != null)
             {
@@ -357,7 +357,7 @@ public class UILayout : MonoBehaviour
                 area.anchorMax = Vector2.one;
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
-                label.text = $"버티기 ({Hotkeys.Name(Hotkeys.Act.Hold)})";
+                label.text = $"버티기{Hotkeys.Key(Hotkeys.Act.Hold)}";
                 label.fontSize = 24f;
                 label.alignment = TextAlignmentOptions.Center;
                 label.color = new Color32(36, 34, 44, 255);
@@ -468,7 +468,7 @@ public class UILayout : MonoBehaviour
         if (towerButton == null) return;
         bool open = RoadPath.CrossOpen("Player"), watching = TacticalCommandManager.I.watching;
         towerButton.interactable = open;
-        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 {AtTower()}명 ({Hotkeys.Name(Hotkeys.Act.Tower)})" : $"감시탑으로 ({Hotkeys.Name(Hotkeys.Act.Tower)})";
+        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 {AtTower()}명{Hotkeys.Key(Hotkeys.Act.Tower)}" : $"감시탑으로{Hotkeys.Key(Hotkeys.Act.Tower)}";
         towerLabel.color = !open ? new Color32(120, 115, 110, 255) : watching ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
     }
 
@@ -794,7 +794,7 @@ public class UILayout : MonoBehaviour
             list.blocksRaycasts = list.interactable = workersOpen;
             if (foldLabel != null)
             {
-                foldLabel.text = workersOpen ? "▼ 접기 (Z)" : "▲ 펼치기 (Z)";
+                foldLabel.text = (workersOpen ? "▼ 접기" : "▲ 펼치기") + Hotkeys.Key("Z");
                 // 접어 둔 동안 쉬는 일꾼이 생기면 단추가 붉어진다.
                 var count = dashboard.Find("TitleUI/Txt_IdleWorker");
                 var idle = count != null ? count.GetComponent<TMP_Text>() : null;
@@ -829,11 +829,11 @@ public class UILayout : MonoBehaviour
     private void RefreshCommands()
     {
         if (TacticalCommandManager.I == null) return;
-        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"버티기 ({Hotkeys.Name(Hotkeys.Act.Hold)})", $"버티는 중 ({Hotkeys.Name(Hotkeys.Act.Hold)})");
+        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"버티기{Hotkeys.Key(Hotkeys.Act.Hold)}", $"버티는 중{Hotkeys.Key(Hotkeys.Act.Hold)}");
         // 설정에서 단축키를 바꾸면 단추의 글자도 바로 따라간다.
-        Label("Btn_Retreat", $"후퇴 ({Hotkeys.Name(Hotkeys.Act.Retreat)})");
-        Label("Btn_Advance", $"전진 ({Hotkeys.Name(Hotkeys.Act.Advance)})");
-        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} ({Hotkeys.Name(Hotkeys.Act.Lane)})";
+        Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
+        Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
+        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)}{Hotkeys.Key(Hotkeys.Act.Lane)}";
         Command("Btn_Siege", false, lane, lane);
         RefreshTower();
         RefreshTodo();

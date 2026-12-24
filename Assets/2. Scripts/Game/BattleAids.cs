@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.SceneManagement;
 
 // 보기 도움: 가리킨 유닛과 배치하려는 건물의 사거리 원, F4로 다친 유닛만 체력 막대.
@@ -29,7 +29,7 @@ public class BattleAids : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F4) && !GameSettings.MenuOpen)
         {
             GameSettings.SetHurtBars(!GameSettings.HurtBarsOnly);
-            if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.HurtBarsOnly ? "체력 막대: 다친 유닛만 (F4)" : "체력 막대: 모두 (F4)");
+            if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.HurtBarsOnly ? "체력 막대: 다친 유닛만" + Hotkeys.Key("F4") : "체력 막대: 모두" + Hotkeys.Key("F4"));
         }
     }
 

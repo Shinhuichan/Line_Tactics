@@ -286,7 +286,7 @@ public class Spectator : MonoBehaviour
         if (watching != Active) Switch(watching);
         if (!Active || view == null) return;
 
-        if (canvas != null) canvas.enabled = panels && !GameHUD.Clean && !GameSettings.MenuOpen && !GameSettings.WindowOpen && !game.IsGameOver;
+        if (canvas != null) canvas.enabled = (panels || TouchInput.Active) && !GameHUD.Clean && !GameSettings.MenuOpen && !GameSettings.WindowOpen && !game.IsGameOver;
         if (GameSettings.MenuOpen) return;
 
         Steer();
@@ -416,8 +416,8 @@ public class Spectator : MonoBehaviour
         WatchLead(mine.powerNow, theirs.powerNow);
         float sum = mine.powerNow + theirs.powerNow;
         int share = sum > 0f ? Mathf.RoundToInt(100f * mine.powerNow / sum) : 50;
-        smallTitle.text = $"<b>전투력</b>  <color=#{blue}>{mine.powerNow:0}</color> : <color=#{red}>{theirs.powerNow:0}</color>   (G 크게)";
-        smallBox.SetActive(!bigOpen);
+        smallTitle.text = $"<b>전투력</b>  <color=#{blue}>{mine.powerNow:0}</color> : <color=#{red}>{theirs.powerNow:0}</color> {(TouchInput.Active ? "  (눌러 크게)" : "   (G 크게)")}";
+        smallBox.SetActive(!bigOpen && panels);
         bigBox.SetActive(bigOpen);
         if (!bigOpen) { smallGraph.Refresh(); smallImage.texture = smallGraph.Picture; return; }
         bigGraph.Refresh();
@@ -431,7 +431,7 @@ public class Spectator : MonoBehaviour
         outputTitle.text = $"<b>생산력 흐름</b>    <color=#{blue}>● {SideName(0)} {mine.outputNow:0}</color>    <color=#{red}>● {SideName(1)} {theirs.outputNow:0}</color>    우세 {part} : {100 - part}";
         outputScale.text = $"분당 캐낸 자원   세로 맨 위 {outputGraph.Top:0}   최고 <color=#{blue}>{mine.peakOutput:0}</color> / <color=#{red}>{theirs.peakOutput:0}</color>";
         int seconds = mine.power.Count * 5;
-        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 {SideName(0)}, 아래로 뻗으면 {SideName(1)} 앞섬      G 또는 누르기: 닫기";
+        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 {SideName(0)}, 아래로 뻗으면 {SideName(1)} 앞섬      {(TouchInput.Active ? "" : "G 또는 ")}누르기: 닫기";
     }
 
     private void Clickable(Image shape, bool open)
@@ -575,7 +575,7 @@ public class Spectator : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
         if (Input.GetKeyDown(KeyCode.G)) { bigOpen = !bigOpen; DrawGraph(); }
-        if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
+        if (Input.GetKeyDown(KeyCode.F7)) { TogglePanels(); timer = 0f; }
         if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 
         // Z, X: 내 본진, 적 본진으로. 거듭 누르면 그 편의 거점을 차례로 본다.
@@ -875,9 +875,9 @@ public class Spectator : MonoBehaviour
     private void ShowAuto()
     {
         if (autoLabel == null) return;
-        autoLabel.text = mode == View.Auto ? "자동 카메라 켜짐 (F3)"
-            : borrowed ? $"{Mathf.CeilToInt(Mathf.Max(0f, RETURN - (Time.unscaledTime - touched)))}초 뒤 자동 (F3: 지금)"
-            : "자동 카메라 켜기 (F3)";
+        autoLabel.text = mode == View.Auto ? "자동 카메라 켜짐" + Hotkeys.Key("F3")
+            : borrowed ? $"{Mathf.CeilToInt(Mathf.Max(0f, RETURN - (Time.unscaledTime - touched)))}초 뒤 자동" + (TouchInput.Active ? "" : " (F3: 지금)")
+            : "자동 카메라 켜기" + Hotkeys.Key("F3");
     }
 
     // 정보창이나 작은 지도 위를 누른 것은 전장을 누른 것이 아니다.
@@ -1041,10 +1041,11 @@ public class Spectator : MonoBehaviour
                 var head = Ltk.Box(rect, 10f, 10f, 310f, 40f, team == 0 ? Ltk.Blue : Ltk.Red);
                 Ltk.Text(head.transform, 8f, 4f, 294f, 32f, SideName(team), 24f, Ltk.Cream, TextAlignmentOptions.Center);
             }
+            sideBox[team] = box.gameObject;
             BuildPanel(rect, team);
             BuildTech(team);
         }
-        var auto = Ltk.Button(canvas.transform, 0f, 0f, 300f, 44f, "자동 카메라 켜기 (F3)", Ltk.Gold, Ltk.Ink, ToggleAuto, 20f);
+        var auto = Ltk.Button(canvas.transform, 0f, 0f, 300f, 44f, "자동 카메라 켜기" + Hotkeys.Key("F3"), Ltk.Gold, Ltk.Ink, ToggleAuto, 20f);
         var place = (RectTransform)auto.transform;
         place.anchorMin = place.anchorMax = place.pivot = new Vector2(0.5f, 0f);
         place.anchoredPosition = new Vector2(0f, 46f);
@@ -1059,6 +1060,8 @@ public class Spectator : MonoBehaviour
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
         at.anchoredPosition = new Vector2(0f, 10f);
+
+        BuildTouchRow();
 
         var label = Ltk.Box(canvas.transform, 0f, 0f, 220f, 34f, new Color(0.12f, 0.11f, 0.16f, 0.78f));
         label.raycastTarget = false;
@@ -1084,10 +1087,55 @@ public class Spectator : MonoBehaviour
         tip.SetActive(false);
     }
 
+    // 터치 화면에는 F5~F8이 없으므로 같은 일을 하는 단추를 아래에 둔다.
+    private readonly GameObject[] sideBox = new GameObject[2];
+    private GameObject touchRow;
+
+    private void BuildTouchRow()
+    {
+        var row = Ltk.Area(canvas.transform, 0f, 0f, 492f, 42f);
+        row.anchorMin = row.anchorMax = row.pivot = new Vector2(0.5f, 0f);
+        row.anchoredPosition = new Vector2(0f, 2f);
+        touchRow = row.gameObject;
+        string[] labels = { "전체", "싸움", "정보창", "시야" };
+        for (int i = 0; i < labels.Length; i++)
+        {
+            int what = i;
+            Ltk.Button(row, i * 124f, 0f, 120f, 42f, labels[i], Ltk.Paper, Ltk.Ink, () => Tap(what), 20f);
+        }
+    }
+
+    private void Tap(int what)
+    {
+        if (what < 2)
+        {
+            var wanted = what == 0 ? View.Whole : View.Follow;
+            borrowed = direct = false;
+            Save();
+            mode = mode == wanted ? View.Free : wanted;
+        }
+        else if (what == 2) { TogglePanels(); Draw(); }
+        else FogView.NextView();
+    }
+
+    private void TogglePanels()
+    {
+        panels = !panels;
+        PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0);
+    }
+
     private void Draw()
     {
         if (canvas == null) Build();
-        for (int team = 0; team < 2; team++) { Describe(team); DrawTech(team); }
+        for (int team = 0; team < 2; team++)
+        {
+            Describe(team);
+            DrawTech(team);
+            sideBox[team].SetActive(panels);
+            techBox[team].gameObject.SetActive(panels);
+        }
+        hint.gameObject.SetActive(!TouchInput.Active);
+        touchRow.SetActive(TouchInput.Active);
         ShowAuto();
         ShowCaption();
         ShowForecast();

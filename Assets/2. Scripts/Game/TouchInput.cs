@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -39,8 +39,24 @@ public class TouchInput : MonoBehaviour
         instance = go.AddComponent<TouchInput>();
     }
 
+    // 휴대폰은 앱을 뒤로 보낸 채 그대로 끝내기도 하므로, 나갈 때 설정을 저장한다.
+    private void OnApplicationPause(bool away) { if (away) PlayerPrefs.Save(); }
+
+    // 경기 중에는 손을 대지 않아도(봇 대 봇 관전 등) 화면이 꺼지지 않는다. 대전 중에는 Versus가 맡는다.
+    private bool awake;
+    private void KeepAwake()
+    {
+        if (Versus.Active) { awake = false; return; }
+        var game = GameManager.I;
+        bool playing = Application.isMobilePlatform && game != null && game.isGameStarted && !game.IsGameOver && Time.timeScale > 0f;
+        if (playing == awake) return;
+        awake = playing;
+        Screen.sleepTimeout = playing ? SleepTimeout.NeverSleep : SleepTimeout.SystemSetting;
+    }
+
     private void Update()
     {
+        KeepAwake();
         int fingers = 0;
         Vector2 first = Vector2.zero, second = Vector2.zero;
         for (int i = 0; i < Input.touchCount; i++)

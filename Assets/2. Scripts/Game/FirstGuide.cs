@@ -48,7 +48,7 @@ public static class FirstGuide
             case 6: return LaneHold.IsHeld(0) || LaneHold.IsHeld(1);
             case 7: return Advanced;
             case 8: return MatchStats.Sides[0].works > 0;
-            case 9: return UsedHotkey;
+            case 9: return UsedHotkey || TouchInput.Active; // 터치에는 생산 단축키가 없다
             default: return UsedMap;
         }
     }

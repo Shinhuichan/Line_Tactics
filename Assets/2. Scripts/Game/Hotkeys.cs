@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 // 바꿀 수 있는 전투 단축키. 고른 키는 PlayerPrefs에 남는다.
 public static class Hotkeys
@@ -27,6 +27,9 @@ public static class Hotkeys
     public static KeyCode Get(Act act) => Keys[(int)act];
     public static bool Changed(Act act) => Get(act) != DEFAULTS[(int)act];
     public static string Name(Act act) => Get(act).ToString();
+    // 단추 글자 뒤에 붙는 키 안내. 터치 화면에는 키가 없으니 붙이지 않는다.
+    public static string Key(string key) => TouchInput.Active ? "" : $" ({key})";
+    public static string Key(Act act) => Key(Name(act));
     public static bool Down(Act act) => Input.GetKeyDown(Get(act));
 
     // 쓸 수 없는 키면 false. 다른 기능이 쓰던 키를 고르면 서로 맞바꾼다.
@@ -54,7 +57,10 @@ public static class Hotkeys
     }
 
     // 안내 문장 속 {전진} 같은 표시를 지금 키 이름으로 바꾼다.
-    public static string Fill(string text) => text
+    public static string Fill(string text) => (!TouchInput.Active ? text : text
+        .Replace("{전진} 키를 눌러", "전진 단추를 눌러").Replace("{길목} 키를 눌러", "길목 건물 단추를 눌러").Replace("{감시탑} 키를 눌러", "감시탑 단추를 눌러")
+        .Replace("{위} 또는 {아래} 키를 눌러", "거점 위의 단추를 눌러").Replace("{위} 또는 {아래} 키로", "거점 위의 단추를 눌러")
+        .Replace("마우스 휠로", "두 손가락으로"))
         .Replace("{전진}", Name(Act.Advance)).Replace("{길목}", Name(Act.Work)).Replace("{위}", Name(Act.HoldTop))
         .Replace("{아래}", Name(Act.HoldBottom)).Replace("{생산}", Name(Act.Produce)).Replace("{감시탑}", Name(Act.Tower));
 }

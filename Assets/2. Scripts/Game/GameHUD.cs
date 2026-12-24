@@ -132,7 +132,7 @@ public class GameHUD : MonoBehaviour
         {
             greeted = true;
             muted = GameSettings.Muted;
-            if (Replay.Playing) AddAlert("경기 다시 보기: Space 정지, 1~4 배속, [ ] 30초 이동");
+            if (Replay.Playing) AddAlert(TouchInput.Active ? "경기 다시 보기: 위의 단추로 정지, 배속, 30초 이동" : "경기 다시 보기: Space 정지, 1~4 배속, [ ] 30초 이동");
             else if (Versus.Active) AddAlert(Versus.Watching ? $"방장 {RaceName(GameManager.I.playerRace)} 대 참가자 {RaceName(GameManager.I.enemyRace)}" : $"상대: {RaceName(GameManager.I.enemyRace)} · 멀티 대전");
             else if (!Arena.Enabled) AddAlert($"상대: {RaceName(GameManager.I.enemyRace)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
         }
@@ -1237,7 +1237,7 @@ public class GameHUD : MonoBehaviour
         float left = (width - W) * 0.5f;
         HudBlock.Add(new Rect(left - 12f, 428f, W + 24f, 238f));
         GUI.Box(new Rect(left - 12f, 428f, W + 24f, 238f), "");
-        GUI.Box(new Rect(left, 440f, W, 44f), "일시정지 (Space로 계속)");
+        GUI.Box(new Rect(left, 440f, W, 44f), TouchInput.Active ? "일시정지" : "일시정지 (Space로 계속)");
         if (HudBlock.Button(new Rect(left, 492f, B, 50f), "계속하기")) { surrenderArmed = leaveArmed = false; TimeManager.I.TogglePause(); }
         if (HudBlock.Button(new Rect(left + 189f, 492f, B, 50f), "환경설정")) MenuUI.ToggleSettings();
         if (HudBlock.Button(new Rect(left + 378f, 492f, B, 50f), "백과사전")) MenuUI.ToggleCodex();
@@ -1254,7 +1254,7 @@ public class GameHUD : MonoBehaviour
             else { leaveArmed = false; TimeManager.I.TogglePause(); BackToLobby(); }
         }
         if (HudBlock.Button(new Rect(left, 604f, 277f, 50f), $"BOT 항복: {(SurrenderCare.Enabled ? "켬" : "끔")}")) SurrenderCare.Enabled = !SurrenderCare.Enabled;
-        if (HudBlock.Button(new Rect(left + 283f, 604f, 277f, 50f), $"창 벗어나면 정지: {(AutoPause ? "켬" : "끔")}")) AutoPause = !AutoPause;
+        if (HudBlock.Button(new Rect(left + 283f, 604f, 277f, 50f), $"{(TouchInput.Active ? "앱 나가면" : "창 벗어나면")} 정지: {(AutoPause ? "켬" : "끔")}")) AutoPause = !AutoPause;
         HudBlock.Add(new Rect(left - 12f, 388f, W + 24f, 36f));
         GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개 · 분당 채집 {MatchStats.Sides[0].outputNow:0}");
         DrawHistory(left, 676f, W);
@@ -1278,12 +1278,12 @@ public class GameHUD : MonoBehaviour
     {
         if (Versus.Active) { DrawVersusBar(width); return; }
         string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
-        if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * 62f - 34f, 10f, 92f, 38f), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+        if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 34f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
         // 눈에 잘 띄는 항복 단추. 잘못 누르지 않게 두 번 눌러야 한다.
         if (!Spectator.Active && !Arena.Enabled && Playing)
         {
             bool armed = Time.unscaledTime < giveUpUntil;
-            if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * 62f - 122f, 10f, 80f, 38f), armed ? "확인?" : "항복"))
+            if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 122f, 10f, 80f, Bar), armed ? "확인?" : "항복"))
             {
                 if (armed) SurrenderCare.Give("Player");
                 giveUpUntil = armed ? -1f : Time.unscaledTime + 4f;
@@ -1292,7 +1292,7 @@ public class GameHUD : MonoBehaviour
         for (int i = 0; i < labels.Length; i++)
         {
             bool current = i >= 1 && i <= 4 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
-            var rect = new Rect(width - 10f - (labels.Length - i) * 62f, 10f, 58f, Bar);
+            var rect = new Rect(width - 10f - (labels.Length - i) * Slot, 10f, Slot - 4f, Bar);
             if (!HudBlock.Button(rect, current ? $"[{labels[i]}]" : labels[i])) continue;
             if (i == 0) TimeManager.I.TogglePause();
             else if (i == 5) { if (TouchInput.Active) MenuUI.ToggleSettings(); else helpOpen = !helpOpen; } // 손가락에는 단축키 도움말 대신 메뉴
@@ -1301,7 +1301,8 @@ public class GameHUD : MonoBehaviour
     }
 
     // 전장(특히 적 본진)을 덜 가리도록 낮게 그린다.
-    private const float SurrenderLeft = 10f + 7 * 62f + 122f;
+    private static float Slot => TouchInput.Active ? 76f : 62f; // 손가락으로 누를 단추는 넓게
+    private static float SurrenderLeft => 10f + 7 * Slot + 122f;
 
     private void DrawSituation(float width)
     {
@@ -1517,8 +1518,8 @@ public class GameHUD : MonoBehaviour
 
     private void DrawResultTools(Rect box, string headline, MatchStats.Side a, MatchStats.Side b)
     {
-        if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), resultView == 0 ? "병력 추이 (V)" : resultView == 1 ? "복기 연표 (V)" : "표 (V)")) resultView = (resultView + 1) % 3;
-        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사 (C)") || copyAsked)
+        if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), (resultView == 0 ? "병력 추이" : resultView == 1 ? "복기 연표" : "표") + Hotkeys.Key("V"))) resultView = (resultView + 1) % 3;
+        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사" + Hotkeys.Key("C")) || copyAsked)
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {(Versus.Active ? "멀티 대전" : Difficulty.Label)}\n" +
                 $"{Spectator.SideName(0)} {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
@@ -1603,7 +1604,7 @@ public class GameHUD : MonoBehaviour
         {
             if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
             if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), "처음부터 다시 보기")) Replay.Play();
-            if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로 (L)")) Replay.Stop();
+            if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로" + Hotkeys.Key("L"))) Replay.Stop();
             return;
         }
         if (!Versus.Active && Replay.Available && HudBlock.Button(new Rect(box.x, box.y - 44f, 260f, 38f), "이 경기 다시 보기")) Replay.Play();
@@ -1619,14 +1620,14 @@ public class GameHUD : MonoBehaviour
                 GUI.enabled = true;
                 if (HudBlock.Button(new Rect(box.x + 267f, box.yMax - 108f, 226f, 46f), "대기실로")) room.ToLobby();
             }
-            if (HudBlock.Button(new Rect(together ? box.x + 504f : box.x + 250f, box.yMax - 108f, together ? 226f : 260f, 46f), "나가기 (L)")) BackToLobby();
+            if (HudBlock.Button(new Rect(together ? box.x + 504f : box.x + 250f, box.yMax - 108f, together ? 226f : 260f, 46f), "나가기" + Hotkeys.Key("L"))) BackToLobby();
             return;
         }
         // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
-        string again = !Arena.HasNext ? "다시 시작 (R)" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초 (R)" : "다음 판 (R)";
+        string again = (!Arena.HasNext ? "다시 시작" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초" : "다음 판") + Hotkeys.Key("R");
         if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
         if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), again)) GameManager.I.RestartGame();
-        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로 (L)")) BackToLobby();
+        if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로" + Hotkeys.Key("L"))) BackToLobby();
     }
 
     // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.
