@@ -573,6 +573,7 @@ public class GameHUD : MonoBehaviour
 
     private void LookAt(float y, float x = 0f)
     {
+        if (Spectator.Active) { Spectator.Look(x, y); return; } // 관전 카메라는 따로 움직인다
         var cam = FindFirstObjectByType<VerticalScrollCamera>();
         if (cam != null) cam.JumpTo(x, y);
     }

@@ -66,6 +66,17 @@ public class Spectator : MonoBehaviour
         DrawArrows();
     }
 
+    private static Spectator instance;
+
+    // 작은 지도나 알림을 눌렀을 때 그곳을 본다.
+    public static void Look(float x, float y)
+    {
+        if (instance == null || !Active) return;
+        instance.mode = View.Free;
+        instance.focus = new Vector3(x, y, 0f);
+        instance.size = Mathf.Min(instance.size, 16f);
+    }
+
     private void Switch(bool on)
     {
         if (on)
@@ -88,6 +99,7 @@ public class Spectator : MonoBehaviour
             foreach (var line in arrows) if (line != null) line.enabled = false;
         }
         Active = on;
+        instance = this;
     }
 
     private void Steer()

@@ -8,7 +8,8 @@ public static class MiniMap
     private const string KEY = "lt.minimap";
     // 가로축은 월드 y(길 방향), 세로축은 월드 x(갈래 방향)
     private const float HALF_Y = 46f, HALF_X = 21f;
-    public static readonly Rect Area = new Rect(24f, 24f, 320f, 100f); // HUD 좌표
+    // HUD 좌표. 왼쪽 위 자원 창(10~110) 바로 아래. 관전 때는 왼쪽 정보판(130~630) 아래.
+    public static Rect Area => new Rect(24f, Spectator.Active ? 640f : 120f, 320f, 100f);
 
     private static ConstructionSpot[] spots;
     private static float spotsAt = -10f;
