@@ -5,13 +5,23 @@ public static class ProductionRally
 
     public static BaseController Target => target != null ? target : null;
 
-    public static void Reset() => target = null;
+    public static bool AtTower { get; private set; } // 감시탑을 집결지로 삼음(병력만)
+
+    public static void Reset() { target = null; AtTower = false; }
+
+    public static bool ToggleTower()
+    {
+        AtTower = !AtTower && RoadPath.CrossOpen("Player");
+        if (AtTower) target = null;
+        return AtTower;
+    }
 
     // 같은 거점을 다시 고르면 해제한다. 켜졌으면 true.
     public static bool Toggle(BaseController b)
     {
         if (b == null || !b.isConstructed || !b.CompareTag("Player")) return false;
         target = target == b ? null : b;
+        AtTower = false;
         return target != null;
     }
 }

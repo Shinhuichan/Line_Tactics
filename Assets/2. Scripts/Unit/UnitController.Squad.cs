@@ -58,11 +58,15 @@ public partial class UnitController
     }
 
     // 집결지가 정해지면 대기 병력은 전체 명령 대신 거기서 기다린다.
-    private bool Rallying() => squadSlot < 0 && ProductionRally.Target != null && ArmySquads.IsArmy(this);
+    private bool Rallying() => squadSlot < 0 && (ProductionRally.Target != null || ProductionRally.AtTower && CrossOpen) && ArmySquads.IsArmy(this);
 
     private bool DriveSquad()
     {
-        if (Rallying()) { Guard(ProductionRally.Target); return true; }
+        if (Rallying())
+        {
+            if (ProductionRally.AtTower) MoveToTower(); else Guard(ProductionRally.Target);
+            return true;
+        }
         var slot = SquadOrder();
         if (slot == null) return false;
 

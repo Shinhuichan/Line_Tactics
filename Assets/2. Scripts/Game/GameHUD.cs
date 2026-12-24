@@ -705,6 +705,7 @@ public class GameHUD : MonoBehaviour
         DrawPlacement(width);
         DrawWorkPlacement(width);
         DrawHoldButtons();
+        DrawBuildHere();
         DrawOffscreenThreat(width);
         DrawWorkTip();
         DrawMiniMap();
@@ -815,6 +816,39 @@ public class GameHUD : MonoBehaviour
                 if (canvas != null && canvas.rootCanvas.renderMode != RenderMode.WorldSpace) return true;
             }
         }
+        return false;
+    }
+
+    // 내 병력이 먼저 가 있는 빈 거점 자리에는 '여기에 거점 짓기' 버튼이 뜬다.
+    private void DrawBuildHere()
+    {
+        var build = ConstructionManager.I;
+        if (Spectator.Locked || helpOpen || Camera.main == null || build == null || RoadWorks.Placing) return;
+        if (SpawnManager.I != null && SpawnManager.I.PlacingDefense) return;
+        var data = build.GetOutpostData(GameManager.I.playerRace);
+        if (data == null || ResourceManager.I == null) return;
+        foreach (var spot in build.constructionSpots)
+        {
+            if (spot == null || spot.isOccupied || !ArmyAt(spot.transform.position)) continue;
+            Vector3 at = Camera.main.WorldToScreenPoint(spot.transform.position);
+            if (at.x < 0f || at.x > Screen.width) continue;
+            var rect = new Rect(at.x / scale - 120f, (Screen.height - at.y) / scale - 22f, 240f, 44f);
+            if (Covers(rect)) continue;
+            bool afford = ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+            GUI.enabled = afford;
+            if (GUI.Button(rect, afford ? $"여기에 거점 짓기 · 철 {data.ironCost}" : $"거점 짓기: 철 {data.ironCost} 필요"))
+            {
+                TakeCommand();
+                if (build.TryBuildAt(spot)) AddAlert("거점 건설 지시", spot.transform.position.y, spot.transform.position.x);
+            }
+            GUI.enabled = true;
+        }
+    }
+
+    private static bool ArmyAt(Vector3 point)
+    {
+        foreach (var u in UnitController.activeUnits)
+            if (ArmySquads.IsArmy(u) && ((Vector2)(u.transform.position - point)).sqrMagnitude <= 49f) return true;
         return false;
     }
 
@@ -1001,7 +1035,7 @@ public class GameHUD : MonoBehaviour
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             $"{Hotkeys.Name(Hotkeys.Act.Castle)} 성채 유닛 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
-            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 12칸이 보임\n" +
+            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 18칸이 보임 (오른쪽 클릭: 생산 병력 집결)\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +

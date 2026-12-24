@@ -24,7 +24,11 @@ public partial class UnitController
     private void MoveToTower()
     {
         if (EngageNearby()) return;
-        Vector3 spot = Watchtower.At(0) + new Vector3(Mathf.Clamp(randomOffsetX, -2.5f, 2.5f), isRangedUnit ? (CompareTag("Player") ? -1.2f : 1.2f) : 0f, 0f);
+        // 거점처럼 정해진 자리에 선다. 연결 길은 위아래로 뚫려 있어 방패와 근접이 양 끝을, 원거리와 지원이 가운데를 맡는다.
+        int row = FormationRow();
+        float reach = row == 0 ? 2.8f : row == 1 ? 2.2f : row == 2 ? 1.2f : 0.4f;
+        float end = Mathf.Abs(randomOffsetX * 7.3f) % 1f < 0.5f ? -1f : 1f;
+        Vector3 spot = Watchtower.At(0) + new Vector3(end * reach, Mathf.Clamp(randomOffsetX, -1f, 1f), 0f);
         if ((spot - transform.position).sqrMagnitude <= 0.25f) StopMoving();
         else MoveToPosition(spot);
     }
