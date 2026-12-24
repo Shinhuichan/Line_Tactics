@@ -4,6 +4,7 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 // 봇 대 봇 관전: 지도 전체를 자유롭게 보고, 두 편의 자원, 병력, 분대, 연구, 생산을 모두 본다.
@@ -129,6 +130,78 @@ public class Spectator : MonoBehaviour
         timer -= Time.unscaledDeltaTime;
         if (timer <= 0f && Ltk.Font != null) { timer = 0.5f; Draw(); }
         DrawArrows();
+        ShowTip();
+    }
+
+    // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
+    private const int TECH_MAX = 35, TECH_ROW = 7;
+    private const float TECH_STEP = 44f, TECH_TOP = 636f;
+    private readonly RectTransform[] techBox = new RectTransform[2];
+    private readonly TextMeshProUGUI[] techHead = new TextMeshProUGUI[2];
+    private readonly Image[] techSlot = new Image[TECH_MAX * 2];
+    private readonly TextMeshProUGUI[] techTime = new TextMeshProUGUI[TECH_MAX * 2];
+    private readonly UpgradeData[] techShown = new UpgradeData[TECH_MAX * 2];
+    private GameObject tip;
+    private TextMeshProUGUI tipText;
+
+    private void BuildTech(int team)
+    {
+        var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 90f, new Color(0.96f, 0.93f, 0.85f, 0.92f));
+        techBox[team] = (RectTransform)box.transform;
+        techBox[team].anchorMin = techBox[team].anchorMax = techBox[team].pivot = new Vector2(team, 1f);
+        techBox[team].anchoredPosition = new Vector2(team == 0 ? 10f : -10f, -TECH_TOP);
+        techHead[team] = Ltk.Text(box.transform, 12f, 6f, 306f, 28f, "", 20f, Ltk.Ink);
+        for (int i = 0; i < TECH_MAX; i++)
+        {
+            int k = team * TECH_MAX + i;
+            var slot = Ltk.Box(box.transform, 12f + i % TECH_ROW * TECH_STEP, 38f + i / TECH_ROW * TECH_STEP, 40f, 40f, Color.white, false);
+            slot.preserveAspect = true;
+            slot.raycastTarget = false;
+            techSlot[k] = slot;
+            techTime[k] = Ltk.Text(slot.transform, 0f, 8f, 40f, 24f, "", 18f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+    }
+
+    private void DrawTech(int team)
+    {
+        string tag = team == 0 ? "Player" : "Enemy";
+        var manager = UpgradeManager.I;
+        if (manager == null || manager.allUpgrades == null) return;
+        var done = manager.allUpgrades.Where(u => u != null && manager.IsUnlocked(u, tag)).ToList();
+        var busy = manager.allUpgrades.Where(u => u != null && manager.IsResearching(u, tag)).ToList();
+        var all = done.Concat(busy).ToList();
+        for (int i = 0; i < TECH_MAX; i++)
+        {
+            int k = team * TECH_MAX + i;
+            var u = i < all.Count ? all[i] : null;
+            techShown[k] = u;
+            techSlot[k].gameObject.SetActive(u != null);
+            if (u == null) continue;
+            bool researching = i >= done.Count;
+            techSlot[k].sprite = u.icon != null ? u.icon : Ltk.Flat;
+            techSlot[k].color = researching ? new Color(1f, 1f, 1f, 0.4f) : u.icon != null ? Color.white : (Color)Ltk.Shade;
+            techTime[k].text = researching ? $"<b>{Mathf.CeilToInt(manager.ResearchRemaining(u, tag))}</b>" : "";
+        }
+        techHead[team].text = $"<b>개발한 기술 {done.Count}</b>" + (busy.Count > 0 ? $"   연구 중 {busy.Count}" : "");
+        int rows = (Mathf.Min(all.Count, TECH_MAX) + TECH_ROW - 1) / TECH_ROW;
+        techBox[team].sizeDelta = new Vector2(330f, 40f + rows * TECH_STEP + (rows > 0 ? 4f : 0f));
+    }
+
+    private void ShowTip()
+    {
+        if (canvas == null || tip == null) return;
+        int over = -1;
+        if (canvas.enabled)
+            for (int k = 0; k < techSlot.Length && over < 0; k++)
+                if (techShown[k] != null && RectTransformUtility.RectangleContainsScreenPoint(techSlot[k].rectTransform, Input.mousePosition, null)) over = k;
+        tip.SetActive(over >= 0);
+        if (over < 0) return;
+        var u = techShown[over];
+        tipText.text = $"<b>{u.upgradeName}</b>\n{(u.description ?? "").Replace("\\n", "\n")}";
+        var rect = (RectTransform)tip.transform;
+        int team = over / TECH_MAX;
+        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(team, 1f);
+        rect.anchoredPosition = new Vector2(team == 0 ? 346f : -346f, -TECH_TOP);
     }
 
     private static Spectator instance;
@@ -455,6 +528,7 @@ public class Spectator : MonoBehaviour
             body[team].enableAutoSizing = true; // 글이 길면 줄여서 판 안에 담는다
             body[team].fontSizeMin = 15f;
             body[team].fontSizeMax = 20f;
+            BuildTech(team);
         }
         var auto = Ltk.Button(canvas.transform, 0f, 0f, 300f, 44f, "자동 카메라 켜기 (F3)", Ltk.Gold, Ltk.Ink, ToggleAuto, 20f);
         var place = (RectTransform)auto.transform;
@@ -471,12 +545,23 @@ public class Spectator : MonoBehaviour
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
         at.anchoredPosition = new Vector2(0f, 10f);
+
+        // 설명 상자는 맨 나중에 만들어 다른 것 위에 그린다.
+        var note = Ltk.Box(canvas.transform, 0f, 0f, 380f, 130f, new Color(0.98f, 0.96f, 0.9f, 0.98f));
+        note.raycastTarget = false;
+        tip = note.gameObject;
+        tipText = Ltk.Text(note.transform, 14f, 10f, 352f, 110f, "", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+        tipText.enableAutoSizing = true;
+        tipText.fontSizeMin = 15f;
+        tipText.fontSizeMax = 20f;
+        tipText.textWrappingMode = TextWrappingModes.Normal;
+        tip.SetActive(false);
     }
 
     private void Draw()
     {
         if (canvas == null) Build();
-        for (int team = 0; team < 2; team++) body[team].text = Describe(team);
+        for (int team = 0; team < 2; team++) { body[team].text = Describe(team); DrawTech(team); }
         ShowAuto();
         ShowTracked();
     }
@@ -538,8 +623,6 @@ public class Spectator : MonoBehaviour
         var orders = SpawnManager.I.Orders(tag);
         if (orders.Count > 0) text.AppendLine($"\n<b>생산</b>  {string.Join(", ", orders.Take(4).Select(o => Name(o.data.type)))} ({Mathf.CeilToInt(orders[0].remaining)}초)");
 
-        var done = UpgradeManager.I.allUpgrades.Where(u => u != null && UpgradeManager.I.IsUnlocked(u, tag)).ToList();
-        text.AppendLine($"\n<b>연구 {done.Count}</b>  {string.Join(", ", done.Skip(Mathf.Max(0, done.Count - 4)).Select(u => u.upgradeName))}");
         return text.ToString();
     }
 
