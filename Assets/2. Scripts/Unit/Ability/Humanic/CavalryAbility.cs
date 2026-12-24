@@ -22,7 +22,8 @@ public class CavalryAbility : UnitAbility
     // 🛡️ [신규] 무한 질주 방지용 안전장치
     private float chargeDurationTimer = 0f;
     private const float MAX_CHARGE_DURATION = 3.0f; // 3초 동안 못 박으면 멈춤
-    private const float CONTACT_RADIUS = 0.8f, STUCK_CHECK = 0.25f, MAX_RETREAT = 2.5f;
+    private const float CONTACT_RADIUS = 0.8f, STUCK_CHECK = 0.25f;
+    private const float MAX_RETREAT = 0.8f; // 다시 돌진할 거리만 벌린다. 길게 빠지면(2.5초) 싸우지 않는 시간이 늘어 연구하지 않은 것보다 약했다(모의 대결).
     private GameObject chargeTarget;
     private float stuckTimer, retreatTimer;
     private Vector3 stuckFrom;
