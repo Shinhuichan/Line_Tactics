@@ -95,6 +95,7 @@ public partial class SpawnManager
         if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
         if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
+        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Queue, Vector3.zero);
         return true;
     }
 
@@ -126,6 +127,7 @@ public partial class SpawnManager
         if (index < 0 || index >= orders.Count) return;
         var order = orders[index];
         orders.RemoveAt(index);
+        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Cancel, Vector3.zero);
         if (teamTag == "Player") ResourceManager.I.AddResource(order.iron, order.oil);
         else EnemyResourceManager.I.AddResource(order.iron, order.oil);
     }

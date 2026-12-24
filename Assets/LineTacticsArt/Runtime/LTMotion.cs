@@ -122,7 +122,7 @@ namespace LineTacticsArt
         /// <summary>at 에서 velocity 로 떠가며 크기가 from 에서 to 로 변하고 사라지는 점.</summary>
         static Puff Emit(Vector3 at, Vector3 velocity, float from, float to, float life, Color color, float fall = 0f, Sprite sprite = null)
         {
-            if (!Enabled || quitting || View.Fogged(at)) return null;
+            if (!Enabled || quitting || (!Over && View.Fogged(at))) return null; // 끝난 뒤의 색종이는 화면 전체에
             if (instance == null) instance = new GameObject("[LineTacticsMotion]").AddComponent<LTMotion>();
             var m = instance;
             if (m.live.Count >= Limit) return null;
@@ -219,6 +219,70 @@ namespace LineTacticsArt
                      size * (i == 0 ? 0.36f : 0.18f), size * 0.04f, Random.Range(0.6f, 1.1f), color);
         }
 
+        /// <summary>지나간 자리에 남는 흐린 몸. 순간 이동과 빠른 질주에 쓴다.</summary>
+        public static void Ghost(SpriteRenderer body, Vector3 at, Color color, float life)
+        {
+            if (body == null || body.sprite == null) return;
+            float scale = body.transform.lossyScale.x;
+            Emit(at + Vector3.forward * 0.02f, Vector3.zero, scale, scale, life, color, 0f, body.sprite);
+        }
+
+        /// <summary>상태에 따라 몸에서 올라오는 것. 독은 거품, 화상은 불티, 기절은 별.</summary>
+        public static void Ailment(Vector3 at, float size, Color color, bool circle)
+        {
+            Vector3 offset = circle
+                ? View.Right * (Mathf.Sin(Time.time * 9f) * size * 0.45f) + View.Up * (size * 1.5f + Mathf.Cos(Time.time * 9f) * size * 0.12f)
+                : View.Right * (Random.Range(-0.4f, 0.4f) * size) + View.Up * (size * Random.Range(0.2f, 0.9f));
+            Emit(at + offset + Vector3.back * 0.5f, circle ? Vector3.zero : View.Up * (size * Random.Range(0.8f, 1.5f)),
+                 size * 0.22f, size * 0.06f, circle ? 0.25f : 0.6f, color);
+        }
+
+        static Sprite chunk;
+
+        /// <summary>일꾼이 지고 가는 덩어리. 테두리를 두른 육각 돌.</summary>
+        public static Sprite Chunk()
+        {
+            if (chunk != null) return chunk;
+            const int size = 32;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = Mathf.Abs((x + 0.5f) / size * 2f - 1f), dy = Mathf.Abs((y + 0.5f) / size * 2f - 1f);
+                    float d = Mathf.Max(dx, dy * 0.87f + dx * 0.5f);
+                    bool shine = x < 14 && y > 18;
+                    tex.SetPixel(x, y, d > 0.98f ? Color.clear : d > 0.76f ? new Color(0.08f, 0.07f, 0.1f, 1f)
+                                       : shine ? Color.white : new Color(0.72f, 0.72f, 0.72f, 1f));
+                }
+            tex.Apply();
+            chunk = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size);
+            return chunk;
+        }
+
+        static float confettiAt;
+
+        /// <summary>이기면 색종이가, 지면 재가 내린다.</summary>
+        static void Ending(Camera camera)
+        {
+            float now = Time.unscaledTime;
+            if (now < confettiAt && confettiAt - now < 1f) return;
+            confettiAt = now + 0.04f;
+            float h = camera.orthographicSize, w = h * camera.aspect;
+            Vector3 center = camera.transform.position;
+            center.z = -1f;
+            bool won = GameManager.I.PlayerWon;
+            for (int i = 0; i < (won ? 3 : 1); i++)
+            {
+                Vector3 at = center + View.Right * Random.Range(-w, w) + View.Up * Random.Range(0.2f * h, h * 1.1f);
+                Color c = won ? Color.HSVToRGB(Random.value, 0.65f, 1f) : new Color(0.25f, 0.23f, 0.26f, 0.75f);
+                Puff p = Emit(at, View.Right * Random.Range(-1f, 1f) - View.Up * Random.Range(2f, won ? 5f : 3f), 0.22f, 0.2f, 2.6f, c);
+                if (p == null) continue;
+                p.wide = won ? 1.8f : 1f;
+                p.angle = Random.Range(0f, 180f);
+                Apply(p);
+            }
+        }
+
         static float cloudAt, leafAt;
         static int towerOwner = Watchtower.NONE;
 
@@ -241,6 +305,7 @@ namespace LineTacticsArt
         {
             var camera = Camera.main;
             if (!Enabled || camera == null || !camera.orthographic || GameManager.I == null || !GameManager.I.isGameStarted) return;
+            if (Over) { Ending(camera); return; }
             Tower();
             float now = Time.time, h = camera.orthographicSize, w = h * camera.aspect;
             Vector3 center = camera.transform.position;

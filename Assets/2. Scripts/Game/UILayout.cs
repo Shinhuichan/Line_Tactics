@@ -704,7 +704,9 @@ public class UILayout : MonoBehaviour
                     foreach (var u in b.garrisonedUnits)
                         if (u != null && UnitKinds.IsWorker(u.unitType)) workers++;
             population.text = $"인구 {used}/{cap} · 일꾼 {workers}";
-            population.color = used >= cap ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
+            population.color = used >= cap ? new Color32(190, 30, 20, 255)
+                             : used >= cap - 3 ? new Color32(196, 108, 0, 255) // 곧 가득 찬다
+                             : new Color32(36, 34, 44, 255);
         }
     }
 

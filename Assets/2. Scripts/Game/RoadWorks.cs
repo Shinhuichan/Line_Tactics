@@ -150,6 +150,7 @@ public static class RoadWorks
         seg.builder = null;
         Call(seg, team);
         MatchStats.Of(team).works++;
+        if (team == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Construct, seg.at);
         return true;
     }
 

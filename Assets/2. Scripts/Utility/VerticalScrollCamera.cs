@@ -58,6 +58,9 @@ public class VerticalScrollCamera : MonoBehaviour
 
     private static float _keptZoom = 1f; // 확대 배율은 다음 판에도 이어진다
 
+    // 가장 넓게 볼 때 1, 확대할수록 0에 가까워진다.
+    public static float ZoomedOut => Mathf.Clamp01((_keptZoom - 0.4f) / 0.6f);
+
     void Start()
     {
         // 시작 시 현재 카메라 위치를 목표 지점으로 설정 (튀는 현상 방지)

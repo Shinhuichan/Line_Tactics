@@ -43,7 +43,10 @@ namespace LineTacticsArt
         // 실행 중 동작: 등장, 피격, 돌진/반동, 걸음 먼지
         float pace = 1f, rate = 1f, born, hurtAt, attackAt, fidgetAt, stepAt, lastHP;
         bool swung = true, striking, building_;
-        float hammerAt;
+        float hammerAt, healMark, shieldMark, shieldAt, mendAt, ailAt, ghostAt;
+        Vector3 wasAt;
+        SpriteRenderer cargo;
+        int load;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetStatics()
@@ -128,6 +131,11 @@ namespace LineTacticsArt
             striking = building_ = false;
             lastHP = unit != null ? unit.currentHP : 0f;
             fidgetAt = Time.time + Random.Range(2f, 7f);
+            healMark = lastHP;
+            shieldMark = unit != null ? unit.currentShield : 0f;
+            wasAt = transform.position;
+            load = 0;
+            if (cargo != null) cargo.enabled = false;
         }
 
         float ReadLastAttack() => lastAttackField != null && unit != null ? (float)lastAttackField.GetValue(unit) : 0f;
@@ -336,6 +344,7 @@ namespace LineTacticsArt
             if (Time.time - hurtAt < 0.12f) tint *= new Color(1f, 0.55f, 0.5f);
             if (unit.isStealthed) tint.a = 0.4f;
             body.color = tint;
+            if (LTMotion.Enabled && !LTMotion.Over) Signs();
         }
 
         /// <summary>부모가 회전해도 그림은 똑바로 서 있게 하고, 크기를 맞춘다.</summary>
@@ -390,6 +399,81 @@ namespace LineTacticsArt
                 bar.z = bars.transform.position.z;
                 bars.transform.position = bar;
             }
+        }
+
+        /// <summary>몸에 드러나는 일들: 순간 이동, 질주, 회복, 보호막, 상태 이상, 짐.</summary>
+        void Signs()
+        {
+            float now = Time.time, size = body.transform.lossyScale.y * 1.2f;
+            Vector3 position = transform.position, feet = body.transform.position;
+            bool seen = !View.Fogged(position) && !unit.isStealthed; // 숨은 적은 효과로도 드러내지 않는다.
+
+            // 순간 이동: 떠난 자리에 흐린 몸과 빛이 남는다.
+            Vector3 jump = position - wasAt;
+            wasAt = position;
+            if (seen && now - born > 0.6f && jump.sqrMagnitude > 1.4f * 1.4f && (unit.unitRace == UnitRace.Angelic || unit.unitType == UnitType.Assassin))
+            {
+                Color color = unit.unitRace == UnitRace.Angelic ? new Color(1f, 0.9f, 0.5f) : new Color(0.7f, 0.45f, 1f);
+                for (int i = 0; i < 3; i++) LTMotion.Ghost(body, feet - jump * (1f - i / 3f), new Color(color.r, color.g, color.b, 0.3f + 0.15f * i), 0.35f);
+                LTMotion.Sparkle(feet + View.Up * size * 0.6f, size * 0.5f, 6, color);
+            }
+
+            bool rushing = (cavalry != null && cavalry.isRetreating) || (swordsman != null && swordsman.isFuryActive);
+            if (seen && rushing && current == Anim.Walk && now >= ghostAt)
+            {
+                ghostAt = now + 0.09f;
+                LTMotion.Ghost(body, feet, swordsman != null && swordsman.isFuryActive ? new Color(1f, 0.3f, 0.2f, 0.4f) : new Color(0.6f, 0.8f, 1f, 0.4f), 0.25f);
+            }
+
+            // 회복: 한 번에 조금씩 차는 것은 모았다가 보여 준다.
+            float hp = unit.currentHP;
+            if (hp < healMark) healMark = hp;
+            else if (hp - healMark >= 5f && now >= mendAt)
+            {
+                mendAt = now + 0.6f;
+                healMark = hp;
+                if (seen) LTMotion.Sparkle(feet + View.Up * size * 0.7f, size * 0.45f, 4, new Color(0.45f, 1f, 0.45f));
+            }
+
+            float shield = unit.currentShield;
+            if (seen && shield < shieldMark - 1f && now >= shieldAt)
+            {
+                shieldAt = now + 0.35f;
+                LTMotion.Shockwave(feet + View.Up * size * 0.6f, size * 0.9f, size * 1.7f, 0.25f, new Color(0.45f, 0.85f, 1f, 0.95f));
+                // 보호막이 다 깨지면 조각이 흩어진다.
+                if (shield <= 0f) LTMotion.Chips(feet + View.Up * size * 0.7f, 0.4f, 8, new Color(0.55f, 0.9f, 1f));
+            }
+            shieldMark = shield;
+
+            if (seen && now >= ailAt)
+            {
+                ailAt = now + 0.12f;
+                if (unit.IsBurning) LTMotion.Ailment(feet, size, new Color(1f, Random.Range(0.4f, 0.75f), 0.1f), false);
+                if (unit.IsPoisoned) LTMotion.Ailment(feet, size, new Color(0.5f, 0.95f, 0.3f, 0.85f), false);
+                if (unit.isStunned) LTMotion.Ailment(feet, size, new Color(1f, 0.9f, 0.25f), true);
+                if (unit.isMechanical && hp < unit.maxHP * 0.35f && Random.value < 0.5f) LTMotion.Smoke(feet + View.Up * size * 0.8f, size * 0.35f, false);
+            }
+
+            Cargo(seen, feet, size);
+        }
+
+        /// <summary>일꾼이 캔 것을 머리 위에 지고 가고, 내려놓으면 반짝인다.</summary>
+        void Cargo(bool seen, Vector3 feet, float size)
+        {
+            if (worker == null) return;
+            Color color = worker.targetResourceType == ResourceType.Iron ? new Color(0.75f, 0.88f, 1f) : new Color(0.3f, 0.24f, 0.4f);
+            int now = worker.currentLoad;
+            if (load > 0 && now == 0 && seen && CompareTag("Player")) LTMotion.Sparkle(feet + View.Up * size, size * 0.4f, 5, Color.Lerp(color, new Color(1f, 0.9f, 0.4f), 0.6f));
+            load = now;
+            if (cargo == null) { if (now <= 0) return; cargo = NewRenderer("LTCargo"); cargo.sprite = LTMotion.Chunk(); }
+            cargo.enabled = seen && now > 0 && body.enabled;
+            if (!cargo.enabled) return;
+            cargo.color = color;
+            Vector3 parent = transform.lossyScale;
+            float world = size * 0.3f;
+            cargo.transform.SetPositionAndRotation(feet + View.Up * (size * 1.45f) + Vector3.back * 0.05f, View.Rotation);
+            cargo.transform.localScale = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
+            cargo.sortingOrder = 1;
         }
 
         /// <summary>그림만 살짝 움직이고 늘인다. 발밑 고리와 체력바, 실제 위치는 그대로다.</summary>

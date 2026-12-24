@@ -23,10 +23,31 @@ namespace LineTacticsArt
         sealed class Attacher : MonoBehaviour
         {
             float nextProps;
+            UpgradeManager upgrades;
+
+            // 연구가 끝나면 그 편 병력에게서 빛이 올라온다.
+            static void Researched(UpgradeData data, string team)
+            {
+                if (!LTMotion.Enabled) return;
+                int shown = 0;
+                var units = UnitController.activeUnits;
+                for (int i = 0; i < units.Count && shown < 60; i++)
+                {
+                    UnitController u = units[i];
+                    if (u == null || u.isDead || !u.CompareTag(team) || View.Fogged(u.transform.position)) continue;
+                    LTMotion.Sparkle(u.transform.position, 0.6f, 4, new Color(1f, 0.85f, 0.35f));
+                    shown++;
+                }
+            }
 
             void LateUpdate()
             {
                 if (LTMotion.Enabled) LTMotion.Ambient();
+                if (upgrades != UpgradeManager.I)
+                {
+                    upgrades = UpgradeManager.I;
+                    if (upgrades != null) upgrades.OnResearched += Researched;
+                }
 
                 var units = UnitController.activeUnits;
                 for (int i = 0; i < units.Count; i++)

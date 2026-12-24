@@ -51,10 +51,12 @@ public class TimeManager : SingletonBehaviour<TimeManager>
         {
             previousTimeScale = Time.timeScale;
             Time.timeScale = 0;
+            Signals.Raise(Signals.Kind.Pause, Vector3.zero);
         }
         else
         {
             Time.timeScale = previousTimeScale;
+            Signals.Raise(Signals.Kind.Resume, Vector3.zero);
         }
         UpdateUI();
     }

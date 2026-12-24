@@ -33,7 +33,7 @@ public static class LaneHold
         if (b == null || !b.isConstructed) return false;
         held.RemoveWhere(x => x == null);
         if (!held.Remove(b)) held.Add(b);
-        Signals.Raise(Signals.Kind.Command, b.transform.position);
+        Signals.Raise(held.Contains(b) ? Signals.Kind.Hold : Signals.Kind.Command, b.transform.position);
         return true;
     }
 
