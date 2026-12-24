@@ -73,7 +73,7 @@ public class SpearmanAbility : UnitAbility
         }
 
         // 2. 스킬 사용 조건: 쿨타임 끝남 && 적이 공격 사거리 내에 있음
-        if (cooldownTimer <= 0 && !isCasting)
+        if (cooldownTimer <= 0 && !isCasting && !owner.Obeying)
         {
             GameObject target = FindNearestEnemy();
             if (target != null)
@@ -134,7 +134,7 @@ public class SpearmanAbility : UnitAbility
         else if (owner.CompareTag("Enemy"))
              isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
 
-        if (isSiegeMode || owner.isManualMove) return;
+        if (isSiegeMode || owner.isManualMove || owner.Obeying) return;
 
         GameObject nearestEnemy = FindNearestEnemy();
         if (nearestEnemy != null)

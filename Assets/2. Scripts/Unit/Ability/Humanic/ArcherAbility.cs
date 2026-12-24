@@ -35,7 +35,7 @@ public class ArcherAbility : UnitAbility
         if (UpgradeManager.I == null || !UpgradeManager.I.IsAbilityActive(fireUpgradeKey, owner.tag)) return;
 
         // 2. 사용 가능 조건: 쿨타임 끝남 AND 시전 중 아님
-        if (fireCooldownTimer <= 0 && !isCastingFire)
+        if (fireCooldownTimer <= 0 && !isCastingFire && !owner.Obeying) // 이동 명령 중에는 멈춰 서서 쓰지 않는다
         {
             // 3. 사거리 내 적 확인 (기존 사거리보다 긴 fireRange 사용)
             // 장궁병은 UnitController에 타겟팅 로직이 있지만, 스킬은 별도로 사거리를 잼
