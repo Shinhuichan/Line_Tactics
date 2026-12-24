@@ -320,6 +320,8 @@ public static class BotSquads
             if (LaneMap.LaneOf(b.transform.position.x) != lane) continue;
             if (best == null || b.transform.position.y * toward < best.transform.position.y * toward) best = b;
         }
-        return best != null ? best : home;
+        if (best != null || home != null || !LaneMap.Team) return best != null ? best : home;
+        // 2대2에서 상대 왕성이 없고 그 갈래에도 거점이 없으면 어디든 남은 것을 친다.
+        return BaseController.activeBases.Find(b => b != null && b.CompareTag(team == 1 ? "Player" : "Enemy"));
     }
 }

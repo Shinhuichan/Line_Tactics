@@ -2457,6 +2457,15 @@ public partial class UnitController : MonoBehaviour
     [System.NonSerialized] public BaseController castleHome;
     public void Collapse() { if (!isDead) Die(); }
 
+    // 탈락한 편의 유닛은 죽는 효과 없이 전장에서 빠진다.
+    public void Retire()
+    {
+        if (isDead) return;
+        isDead = true;
+        if (PoolManager.I != null) PoolManager.I.Return(unitType, gameObject);
+        else Destroy(gameObject);
+    }
+
     private void Die()
     {
         isDead = true;

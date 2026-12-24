@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 using System;
 using System.Linq; // Keys.ToList() 사용을 위해 추가
@@ -46,7 +46,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
             string teamTag = factionPair.Key;
             FactionData faction = factionPair.Value;
 
-            if (faction.researchTimers.Count > 0 && !LaneMap.MainCastleDown(teamTag))
+            if (faction.researchTimers.Count > 0 && !LaneMap.ResearchBlocked(teamTag))
             {
                 // 딕셔너리 변경 중 오류 방지를 위해 키 리스트 복사
                 List<string> keys = faction.researchTimers.Keys.ToList();
@@ -67,7 +67,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     public void PurchaseUpgrade(UpgradeData data, string teamTag)
     {
         if (!factionDatabase.ContainsKey(teamTag)) return;
-        if (LaneMap.MainCastleDown(teamTag)) { Versus.Toast(teamTag, "본진이 없어 연구할 수 없습니다"); return; }
+        if (LaneMap.ResearchBlocked(teamTag)) { Versus.Toast(teamTag, "본진이 없어 연구할 수 없습니다"); return; }
 
         // 1. 유효성 검사 (이미 완료, 연구 중, 선행 부족, 자원 부족)
         if (IsUnlocked(data, teamTag)) return;
@@ -236,7 +236,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
     public string LockReason(UpgradeData data, string teamTag)
     {
-        if (LaneMap.MainCastleDown(teamTag)) return "본진 필요";
+        if (LaneMap.ResearchBlocked(teamTag)) return "본진 필요";
         if (data.excludes != null)
             foreach (var other in data.excludes)
                 if (IsUnlocked(other, teamTag) || IsResearching(other, teamTag)) return "다른 교리 선택";
@@ -251,7 +251,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     public bool IsResearchable(UpgradeData data, string teamTag)
     {
         if (IsUnlocked(data, teamTag)) return false; 
-        if (LaneMap.MainCastleDown(teamTag)) return false;
+        if (LaneMap.ResearchBlocked(teamTag)) return false;
         if (data.excludes != null)
             foreach (var other in data.excludes)
                 if (IsUnlocked(other, teamTag) || IsResearching(other, teamTag)) return false;

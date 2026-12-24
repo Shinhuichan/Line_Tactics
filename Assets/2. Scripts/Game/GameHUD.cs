@@ -1039,7 +1039,7 @@ public class GameHUD : MonoBehaviour
         if (data == null || ResourceManager.I == null) return;
         foreach (var spot in build.constructionSpots)
         {
-            if (spot == null || spot.isOccupied || TeamMate.Owns(spot) || !ArmyAt(spot.transform.position)) continue;
+            if (spot == null || spot.isOccupied || !spot.Allows("Player") || TeamMate.Owns(spot) || string.IsNullOrEmpty(spot.owner) && !ArmyAt(spot.transform.position)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(spot.transform.position);
             if (at.x < 0f || at.x > Screen.width) continue;
             var rect = new Rect(at.x / scale - 120f, (Screen.height - at.y) / scale - 22f, 240f, 44f);

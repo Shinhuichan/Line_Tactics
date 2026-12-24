@@ -97,6 +97,22 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return any.transform;
     }
 
+    // 탈락한 동료의 왕성 자리를 거점 부지로 연다.
+    public void OpenHome(string teamTag, int lane)
+    {
+        var at = LaneMap.HomeOf(teamTag, lane);
+        var spot = new GameObject("HomeSpot " + teamTag).AddComponent<ConstructionSpot>();
+        spot.transform.position = at;
+        spot.owner = teamTag;
+        constructionSpots.Add(spot);
+        for (int i = 0; i < 2; i++)
+        {
+            for (int k = 0; k < lanes[i].Count; k++)
+                if (lanes[i][k] == null && i == lane) lanes[i][k] = spot.transform;
+            flipped[i] = null;
+        }
+    }
+
     public UnitData GetOutpostData(UnitRace race)
     {
         return race == UnitRace.Angelic ? angelicOutpostData : race == UnitRace.Demonic ? demonicOutpostData : humanicOutpostData;
@@ -168,6 +184,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     // 사람이 누른 확장: 멈춘 공사부터 잇고, 없으면 고른 갈래에서 본진에 가까운 빈 자리에 짓는다.
     public bool Expand(string teamTag)
     {
+        if (TeamOut.Main(teamTag)) return false;
         if (TryResumeAbandonedConstruction(teamTag)) return true;
         // 팀전에서 본진이 무너졌으면 본진부터 다시 짓는다.
         if (LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.MainLane(teamTag)) == null) return RebuildCastle(teamTag);
@@ -181,6 +198,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     // 플레이어나 기존 BOT의 본진을 제자리에 다시 짓는다. 값은 거점 하나와 같고 일꾼이 와서 지어야 한다.
     private bool RebuildCastle(string teamTag)
     {
+        if (TeamOut.Main(teamTag)) return false;
         var race = teamTag == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
         var cost = GetOutpostData(race);
         if (cost == null) return false;
@@ -226,7 +244,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     // 고른 빈 자리에 내 거점을 짓는다. 병력을 먼저 보낸 곳에 지을 때 쓴다.
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
-        if (GameManager.I == null || spot == null || spot.isOccupied) return false;
+        if (GameManager.I == null || spot == null || spot.isOccupied || !spot.Allows(teamTag) || TeamOut.Main(teamTag)) return false;
         if (TeamMate.Owns(spot, teamTag)) return false; // 팀원의 갈래는 팀원이 짓는다.
         if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Outpost, NetPlace.Of(spot.transform.position))) return true;
         bool mine = teamTag == "Player";
@@ -249,7 +267,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     // 값은 부른 쪽(팀원 BOT)이 치른다.
     public bool BuildFor(ConstructionSpot spot, string teamTag, UnitData data)
     {
-        if (spot == null || spot.isOccupied || data == null) return false;
+        if (spot == null || spot.isOccupied || !spot.Allows(teamTag) || data == null) return false;
         StartConstruction(spot, teamTag, data);
         return true;
     }
@@ -341,7 +359,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
     private bool TryBuildOutpost(string teamTag, Vector3 searchOrigin, bool useSearchOrigin)
     {
-        if (GameManager.I == null) return false;
+        if (GameManager.I == null || TeamOut.Main(teamTag)) return false;
 
         GameObject teamBase = GameObject.FindGameObjectWithTag(teamTag);
         if (teamBase == null) return false;
@@ -362,7 +380,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 직접 누른 건설은 고른 갈래에 먼저, 봇은 거리가 같으면 좌우 중 아무 곳.
         var command = TacticalCommandManager.Of(teamTag);
         int lane = !useSearchOrigin && command != null ? command.currentLane : -1;
-        ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane) ?? GetNearestFreeSpot(origin, -1);
+        ConstructionSpot bestSpot = GetNearestFreeSpot(origin, lane, teamTag) ?? GetNearestFreeSpot(origin, -1, teamTag);
         // 봇은 갈래마다 가까운 순서를 지키되, 한 갈래의 앞자리를 잡았으면 다른 갈래를 열기 전에 그 갈래의 중앙을 선점한다.
         if (useSearchOrigin) bestSpot = GetRichSpot(teamTag, origin) ?? bestSpot;
 
@@ -370,8 +388,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         if (useSearchOrigin && bestSpot != null && !SafeSpot(teamTag, bestSpot.transform.position)) bestSpot = SafestNearest(teamTag, origin);
 
         // 팀전에서 반대쪽 갈래는 팀원의 땅이다.
-        if (LaneMap.Team && (bestSpot == null || LaneMap.LaneOf(bestSpot.transform.position.x) != LaneMap.MainLane(teamTag)))
-            bestSpot = GetNearestFreeSpot(origin, LaneMap.MainLane(teamTag));
+        if (LaneMap.Team && !TeamOut.Mate(teamTag) && (bestSpot == null || LaneMap.LaneOf(bestSpot.transform.position.x) != LaneMap.MainLane(teamTag)))
+            bestSpot = GetNearestFreeSpot(origin, LaneMap.MainLane(teamTag), teamTag);
         if (bestSpot == null) return false;
 
         bool canAfford = false;
@@ -430,6 +448,11 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         
         spot.OccupySpot(newBase);
         newBase.linkedSpot = spot;
+        if (!string.IsNullOrEmpty(spot.owner)) // 왕성 자리의 자원까지 닿게
+        {
+            var castle = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b != newBase);
+            if (castle != null) newBase.resourceScanRange = castle.resourceScanRange;
+        }
 
         DispatchWorker(newBase, teamTag);
     }
@@ -445,7 +468,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         foreach (var spot in constructionSpots)
         {
             Vector3 at = spot.transform.position;
-            if (spot.isOccupied || !IsCenter(at) || !HasStepTo(teamTag, origin, at) || Threatened(teamTag, at)) continue;
+            if (spot.isOccupied || !spot.Allows(teamTag) || !IsCenter(at) || !HasStepTo(teamTag, origin, at) || Threatened(teamTag, at)) continue;
             float dst = Vector3.Distance(origin, at) + Random.Range(0f, 0.4f);
             if (dst < minDst) { minDst = dst; best = spot; }
         }
@@ -490,7 +513,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         float near = Mathf.Infinity;
         foreach (var spot in constructionSpots)
         {
-            if (spot.isOccupied) continue;
+            if (spot.isOccupied || !spot.Allows(teamTag)) continue;
             float d = Vector3.Distance(origin, spot.transform.position);
             if (d < near && SafeSpot(teamTag, spot.transform.position)) { near = d; best = spot; }
         }
@@ -507,7 +530,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         foreach (var spot in constructionSpots)
         {
             Vector3 at = spot.transform.position;
-            if (LaneMap.LaneOf(at.x) != lane || Vector3.Distance(origin, at) >= far - 0.5f) continue;
+            if (!string.IsNullOrEmpty(spot.owner) || LaneMap.LaneOf(at.x) != lane || Vector3.Distance(origin, at) >= far - 0.5f) continue;
             if (!spot.isOccupied || spot.currentBuilding == null || !spot.currentBuilding.CompareTag(teamTag)) return false;
         }
         return true;
@@ -531,7 +554,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return false;
     }
 
-    ConstructionSpot GetNearestFreeSpot(Vector3 fromPos, int lane)
+    ConstructionSpot GetNearestFreeSpot(Vector3 fromPos, int lane, string teamTag)
     {
         int ties = 0;
         ConstructionSpot best = null;
@@ -539,7 +562,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
 
         foreach (var spot in constructionSpots)
         {
-            if (spot.isOccupied) continue;
+            if (spot.isOccupied || !spot.Allows(teamTag)) continue;
             if (lane >= 0 && LaneMap.LaneOf(spot.transform.position.x) != lane) continue;
 
             float dst = Vector3.Distance(fromPos, spot.transform.position);
