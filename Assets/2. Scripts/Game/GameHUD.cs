@@ -1014,7 +1014,7 @@ public class GameHUD : MonoBehaviour
     {
         bool watched = Arena.Enabled;
         bool win = GameManager.I.PlayerWon;
-        var box = new Rect((width - 760f) * 0.5f, 150f, 760f, 812f); // 단추 두 줄까지 창 안에 담는다
+        var box = new Rect((width - 760f) * 0.5f, 126f, 760f, 846f); // 단추 두 줄까지 창 안에 담는다
         GUI.Box(box, "");
         GUI.Box(box, ""); // 뒤의 전장이 비치지 않게 겹쳐 그린다
 
@@ -1038,6 +1038,8 @@ public class GameHUD : MonoBehaviour
         var b = MatchStats.Sides[1];
         float y = box.y + 122f;
         DrawResultTools(box, headline, a, b);
+        string tip = watched ? null : MatchStats.NextTip(playTime, Research("Player"));
+        if (tip != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), "다음에 해 볼 것: " + tip, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
         if (graphOpen) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }
         // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
         void Row(string name, string left, string right)
@@ -1098,7 +1100,7 @@ public class GameHUD : MonoBehaviour
     // 시간에 따른 양쪽 병력 수. 파랑이 내 편, 빨강이 적이다.
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
-        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 310f);
+        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 344f);
         GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), "병력 추이 (파랑: 내 편, 빨강: 적)");
         GUI.Box(area, "");
         int count = Mathf.Min(a.history.Count, b.history.Count);

@@ -69,6 +69,11 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         sb.Append(FormatStat("RNG", data.attackRange));
         sb.Append("   ");
         sb.Append(FormatStat("CD", data.attackCooldown, "s"));
+        if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type))
+        {
+            string air = UnitKinds.AirText(data);
+            sb.Append($"   <color={(air == "대공 불가" ? "#b02a1e" : "#1d6b32")}>{air}</color>");
+        }
         if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
 
         // 공용 함수 호출

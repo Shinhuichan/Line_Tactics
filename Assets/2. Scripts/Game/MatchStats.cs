@@ -13,6 +13,7 @@ public class MatchStats : MonoBehaviour
         public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
         public float repaired; // 일꾼이 수리한 체력
+        public float idleSeconds, fullSeconds; // 돈이 있는데 생산이 쉰 시간, 인구가 막힌 시간(내 편만)
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
         public readonly Dictionary<string, int> died = new Dictionary<string, int>();
@@ -42,6 +43,18 @@ public class MatchStats : MonoBehaviour
     }
 
     public static void Damage(string victimTag, float amount) => Sides[victimTag == "Enemy" ? 0 : 1].damage += Mathf.Max(0f, amount);
+
+    // 결과 화면의 "다음에 해 볼 것" 한 줄. 위에서부터 처음 해당하는 것만 알려 준다.
+    public static string NextTip(float playTime, int research)
+    {
+        var me = Sides[0];
+        if (playTime < 60f) return null;
+        if (me.idleSeconds >= playTime * 0.4f) return "자원이 있는데 생산이 자주 쉬었습니다. 여러 번 눌러 예약해 두세요.";
+        if (me.fullSeconds >= playTime * 0.2f) return "인구가 자주 막혔습니다. 거점을 늘려 보세요.";
+        if (playTime >= 300f && (me.firstOutpost < 0f || me.firstOutpost > 300f)) return "거점 확장이 늦었습니다. 5분 전에 첫 거점을 지어 보세요.";
+        if (playTime >= 300f && research == 0) return "연구를 하지 않았습니다. 업그레이드를 하나 이상 해 보세요.";
+        return null;
+    }
 
     public static void OutpostLost(string tag) => Of(tag).outpostsLost++;
 
@@ -105,6 +118,11 @@ public class MatchStats : MonoBehaviour
         timer = 0.5f;
         float passed = lastSample > 0f && Time.time > lastSample ? Time.time - lastSample : 0f;
         lastSample = Time.time;
+        if (SpawnManager.I != null && ResourceManager.I != null)
+        {
+            if (SpawnManager.I.Orders("Player").Count == 0 && ResourceManager.I.CheckCost(150, 0)) Sides[0].idleSeconds += passed;
+            if (SpawnManager.I.IsPopulationFull("Player", UnitType.Worker)) Sides[0].fullSeconds += passed;
+        }
         foreach (var tag in new[] { "Player", "Enemy" })
             if (BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)))
                 Of(tag).centerSeconds += passed;
