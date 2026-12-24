@@ -190,7 +190,6 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
-            if (Input.GetKeyDown(KeyCode.K)) ChangeMiniMap();
             int card = ProductionKeys.Pressed();
             if (card >= 0) ProduceByKey(card, shift);
             if (!ProductionKeys.Held)
@@ -225,6 +224,7 @@ public class GameHUD : MonoBehaviour
                     }
             }
         }
+        if (Input.GetKeyDown(KeyCode.K)) ChangeMiniMap(); // 관전 중에도 바꿀 수 있다
         if (Input.GetKeyDown(KeyCode.N) && places.Count > 0)
         {
             var spot = places[places.Count - 1 - back % places.Count];
@@ -562,6 +562,7 @@ public class GameHUD : MonoBehaviour
     {
         if (SpawnManager.I == null || SpawnManager.I.GetUnitData(index) == null) return;
         for (int i = 0; i < (five ? 5 : 1); i++) SpawnManager.I.SpawnUnit(index);
+        FirstGuide.UsedHotkey = true;
     }
 
     private void ChangeMiniMap()
@@ -708,7 +709,7 @@ public class GameHUD : MonoBehaviour
         pings.Clear();
         foreach (var a in alerts)
             if (a.hasPlace && Time.unscaledTime - a.time <= 6f) pings.Add(new Vector2(a.x, a.y));
-        MiniMap.Draw(pings, (y, x) => LookAt(y, x));
+        MiniMap.Draw(pings, (y, x) => { LookAt(y, x); FirstGuide.UsedMap = true; });
     }
 
     // 성채 유닛 배치 중: 고를 수 있는 본진·거점 위에 표시를 띄운다.
