@@ -8,9 +8,9 @@ public class DirectorCamera
     public const float MIN_SHOT = 5f;   // 한 장면을 적어도 이만큼 보여 준다
     public const float QUIET_SHOT = 9f; // 싸움이 없을 때 장면을 바꾸는 간격
     public const float MIN = 10f, MAX = 26f, WHOLE = 38f; // 화면 높이의 절반
-    private const float NEAR = 9f, URGENT = 100f;
+    private const float NEAR = 9f, URGENT = 100f, CLASH = 24f;
 
-    public enum Kind { Whole, Battle, Siege, Event, Tower, Build, March }
+    public enum Kind { Whole, Battle, Siege, Event, Tower, Build, March, Clash }
 
     public struct Shot
     {
@@ -27,6 +27,9 @@ public class DirectorCamera
     private float since = -100f;
     public float MinShot = MIN_SHOT, QuietShot = QUIET_SHOT;
     private int lastSide = 1;
+    private Vector2 leftAt;               // 방금 떠난 싸움터
+    private float leftTime = -100f;
+    private const float BACK_WAIT = 6f;   // 이 시간 안에는 떠난 곳으로 되돌아가기를 꺼린다(두 싸움 사이를 오락가락하지 않게)
     private int towerOwner = Watchtower.NONE;
 
     public Shot Current { get; private set; }
@@ -37,7 +40,7 @@ public class DirectorCamera
     {
         moments.Clear();
         started = false;
-        since = -100f;
+        since = leftTime = -100f;
         towerOwner = Watchtower.NONE;
     }
 
@@ -48,6 +51,15 @@ public class DirectorCamera
     public Shot Choose(float now, float aspect)
     {
         Collect(now, Mathf.Max(0.5f, aspect));
+
+        if (now - leftTime < BACK_WAIT)
+            for (int i = 0; i < found.Count; i++)
+            {
+                var old = found[i];
+                if (old.kind != Kind.Battle || old.score >= URGENT || (old.at - leftAt).sqrMagnitude > NEAR * NEAR) continue;
+                old.score *= 0.7f;
+                found[i] = old;
+            }
 
         Shot best = found[0];
         foreach (var shot in found)
@@ -69,7 +81,7 @@ public class DirectorCamera
         if (same < 0) return shown >= 2f || best.score >= URGENT ? Cut(best, now) : Current;
 
         var kept = found[same];
-        bool quiet = kept.kind == Kind.March || kept.kind == Kind.Whole;
+        bool quiet = kept.kind == Kind.March || kept.kind == Kind.Whole || kept.kind == Kind.Clash;
         if (quiet && shown >= QuietShot)
         {
             // 조용할 때는 두 편의 병력과 전체 지도를 번갈아 보여 준다.
@@ -91,6 +103,7 @@ public class DirectorCamera
 
     private Shot Cut(Shot shot, float now)
     {
+        if (started && Current.kind == Kind.Battle && (shot.at - Current.at).sqrMagnitude > NEAR * NEAR) { leftAt = Current.at; leftTime = now; }
         started = true;
         since = now;
         if (shot.kind == Kind.March) lastSide = shot.side;
@@ -171,13 +184,25 @@ public class DirectorCamera
                 moments.Add(new Moment { at = Watchtower.At(0), score = 25f, until = now + 3f });
         }
 
-        March(0, aspect);
-        March(1, aspect);
+        bool mineOut = March(0, aspect, out var oneSide);
+        bool theirsOut = March(1, aspect, out var otherSide);
+        // 두 편의 병력이 마주 다가오면 부딪히기 전부터 둘을 한 화면에 담아 둔다.
+        if (mineOut && theirsOut)
+        {
+            float apart = (oneSide - otherSide).magnitude;
+            if (apart > NEAR && apart <= CLASH)
+            {
+                var pair = new Box(oneSide);
+                pair.Add(otherSide);
+                found.Add(new Shot { kind = Kind.Clash, at = pair.Center, size = pair.Size(aspect), score = 3.4f });
+            }
+        }
     }
 
     // 한 편에서 본진 밖으로 가장 많이 몰려 있는 병력
-    private void March(int side, float aspect)
+    private bool March(int side, float aspect, out Vector2 center)
     {
+        center = Vector2.zero;
         string tag = side == 0 ? "Player" : "Enemy";
         Vector2 where = Vector2.zero;
         float most = 0f;
@@ -190,13 +215,15 @@ public class DirectorCamera
                     ((Vector2)(b.transform.position - a.transform.position)).sqrMagnitude <= 36f) sum += Weight(b);
             if (sum > most) { most = sum; where = a.transform.position; }
         }
-        if (most < 6f) return;
+        if (most < 6f) return false;
         var box = new Box(where);
         foreach (var u in UnitController.activeUnits)
             if (Counts(u) && u.CompareTag(tag) && !UnitKinds.IsWorker(u.unitType) &&
                 ((Vector2)u.transform.position - where).sqrMagnitude <= NEAR * NEAR) box.Add(u.transform.position);
         // 방금 보여 준 편보다 다른 편을 조금 더 높게 친다.
         found.Add(new Shot { kind = Kind.March, side = side, at = box.Center, size = box.Size(aspect), score = side == lastSide ? 2f : 2.5f });
+        center = box.Center;
+        return true;
     }
 
     // 화면을 90도 돌려 보므로 화면 가로는 월드 y, 세로는 월드 x다.

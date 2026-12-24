@@ -163,6 +163,7 @@ public class Spectator : MonoBehaviour
             : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
             : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? fallenWhose : "감시탑 점령")
             : shot.kind == DirectorCamera.Kind.Build ? "거점 건설"
+            : shot.kind == DirectorCamera.Kind.Clash ? "두 병력이 다가섭니다"
             : shot.kind == DirectorCamera.Kind.March ? SideName(shot.side == 0 ? 0 : 1) + " 병력"
             : "전체 전황";
     }
@@ -491,7 +492,7 @@ public class Spectator : MonoBehaviour
             homePosition = view.transform.position;
             focus = Vector3.zero;
             size = FULL_SIZE;
-            mode = AutoWanted ? View.Auto : View.Whole;
+            mode = AutoWanted || Replay.Playing ? View.Auto : View.Whole; // 다시 보기는 자동 카메라로 시작한다
             director.Reset();
             think = 0f;
             direct = borrowed = false;
@@ -548,6 +549,7 @@ public class Spectator : MonoBehaviour
             Borrow();
             // 따라보는 중의 휠은 크기만 바꾸고 계속 따라간다.
             if (mode == View.Whole || mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; mode = View.Free; direct = true; }
+            fit = false;
             float after = Mathf.Clamp(size * (pinched ? 1f / TouchInput.Pinch : 1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
             if (mode == View.Free && direct) // 직접 할 때처럼 커서가 가리키는 곳이 제자리에 남는다
             {
@@ -615,7 +617,7 @@ public class Spectator : MonoBehaviour
             goal = focus = shot.at;
             goalSize = shot.size;
             // 움직이는 병력은 가는 쪽을 조금 앞서 비춘다.
-            bool moving = shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.March;
+            bool moving = shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.March || shot.kind == DirectorCamera.Kind.Clash;
             goal += (Vector3)Ahead(shot.at, moving, Time.unscaledDeltaTime);
             // 싸움이 이어지는 동안은 아주 천천히 다가간다.
             if (shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.Siege)
@@ -628,10 +630,11 @@ public class Spectator : MonoBehaviour
             goal = battle + (Vector3)Ahead(battle, true, Time.unscaledDeltaTime);
             goalSize = Mathf.Min(size, 16f);
         }
-        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, squadPick[mode == View.MyMain ? 0 : 1], out var force))
+        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, squadPick[mode == View.MyMain ? 0 : 1], out var force, out float spread))
         {
             focus = force; // 따라가는 병력이 걷는 쪽을 조금 더 보여 준다
             goal = force + (Vector3)Ahead(force, true, Time.unscaledDeltaTime);
+            if (fit) goalSize = size = Mathf.Clamp(spread + 7f, 11f, 22f); // 휠로 크기를 정하기 전까지는 분대에 맞춘다
         }
         else if (mode == View.Unit)
         {
@@ -684,6 +687,7 @@ public class Spectator : MonoBehaviour
         var follow = team == 0 ? View.MyMain : View.EnemyMain;
         squadPick[team] = mode == follow ? NextSquad(team, squadPick[team]) : -1; // -1: 가장 큰 분대
         borrowed = direct = false;
+        fit = true;
         mode = follow;
         size = Mathf.Min(size, 16f);
     }
@@ -889,35 +893,67 @@ public class Spectator : MonoBehaviour
         return best;
     }
 
-    private static bool MainForce(int team, int pick, out Vector3 where)
+    private bool fit;                                 // 분대 크기에 맞춰 확대·축소한다
+    private static readonly List<Vector3> crowd = new List<Vector3>();
+
+    private static bool MainForce(int team, int pick, out Vector3 where, out float spread)
     {
         where = Vector3.zero;
+        spread = 0f;
         int best = pick >= 0 && BotSquads.Get(team, pick).size > 0 ? pick : Largest(team);
         if (best < 0) return false;
         string tag = team == 1 ? "Enemy" : "Player";
-        int n = 0;
+        crowd.Clear();
         foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead && u.botSquad == best && u.CompareTag(tag)) { where += u.transform.position; n++; }
-        if (n == 0) return false;
-        where /= n;
+            if (u != null && !u.isDead && u.botSquad == best && u.CompareTag(tag)) crowd.Add(u.transform.position);
+        return Densest(crowd, out where, out spread);
+    }
+
+    // 가장 많이 모인 곳의 가운데와 퍼진 정도. 뒤처진 몇 기 때문에 화면이 빈 곳을 비추지 않는다.
+    private static bool Densest(List<Vector3> points, out Vector3 where, out float spread)
+    {
+        where = Vector3.zero;
+        spread = 0f;
+        int most = 0, seed = -1;
+        for (int i = 0; i < points.Count; i++)
+        {
+            int near = 0;
+            foreach (var other in points)
+                if ((other - points[i]).sqrMagnitude <= 100f) near++;
+            if (near > most) { most = near; seed = i; }
+        }
+        if (seed < 0) return false;
+        foreach (var other in points)
+            if ((other - points[seed]).sqrMagnitude <= 100f) where += other;
+        where /= most;
+        foreach (var other in points)
+            if ((other - points[seed]).sqrMagnitude <= 100f) spread = Mathf.Max(spread, (other - where).magnitude);
         return true;
     }
 
-    // 서로 가장 많이 얽혀 있는 곳
-    private static bool Battle(out Vector3 where)
+    private Vector3 fight;      // F6으로 보고 있는 싸움터
+    private float fightTime = -100f;
+
+    // 서로 가장 많이 얽혀 있는 곳. 보던 싸움이 이어지면 훨씬 큰 싸움이 생기기 전까지 그대로 본다.
+    private bool Battle(out Vector3 where)
     {
         where = Vector3.zero;
-        int best = 0;
-        var enemies = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag("Enemy")).ToList();
-        var mine = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.CompareTag("Player")).ToList();
-        foreach (var a in mine)
+        int best = 0, held = 0;
+        Vector3 top = Vector3.zero, stay = Vector3.zero;
+        foreach (var a in UnitController.activeUnits)
         {
+            if (a == null || a.isDead || !a.CompareTag("Player")) continue;
             int near = 0;
-            foreach (var b in enemies)
-                if ((a.transform.position - b.transform.position).sqrMagnitude < 100f) near++;
-            if (near > best) { best = near; where = a.transform.position; }
+            foreach (var b in UnitController.activeUnits)
+                if (b != null && !b.isDead && b.CompareTag("Enemy") && (a.transform.position - b.transform.position).sqrMagnitude < 100f) near++;
+            if (near > best) { best = near; top = a.transform.position; }
+            if (near > held && Time.unscaledTime - fightTime < 1f && (a.transform.position - fight).sqrMagnitude < 64f) { held = near; stay = a.transform.position; }
         }
-        return best > 0;
+        if (best == 0) return false;
+        where = held > 0 && best < held * 1.5f + 1f ? stay : top;
+        fight = where;
+        fightTime = Time.unscaledTime;
+        return true;
     }
 
     private void Build()
@@ -1218,6 +1254,7 @@ public class Spectator : MonoBehaviour
         if (BotSquads.Get(team, index).size <= 0) return;
         borrowed = direct = false;
         squadPick[team] = index;
+        fit = true;
         mode = team == 0 ? View.MyMain : View.EnemyMain;
         size = Mathf.Min(size, 16f);
         timer = 0f; // 고른 칸의 색을 바로 바꾼다
