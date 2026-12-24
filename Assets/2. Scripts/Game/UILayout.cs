@@ -519,7 +519,7 @@ public class UILayout : MonoBehaviour
         return away > 0 ? $" (공사 {away})" : "";
     }
 
-    // 거점 위에 "움막 1"처럼 이름표를 붙여 일꾼 창의 줄과 맞춰 볼 수 있게 한다.
+    // 거점 위에 "초소 1"처럼 이름표를 붙여 일꾼 창의 줄과 맞춰 볼 수 있게 한다.
     private void TagBases()
     {
         foreach (var b in BaseController.activeBases)

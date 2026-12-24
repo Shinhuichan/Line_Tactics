@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 건물 이름은 정해 둔 본래 이름만 쓴다(성채, 왕성, 움막, 대성소, 성소 초소, 목책, 포탑, 신전).
+// 건물 이름은 정해 둔 본래 이름만 쓴다(성채, 왕성, 초소, 움막, 대성소, 성소 초소, 목책, 포탑, 신전).
 // 맵과 알림처럼 밖에서 보일 때는 같은 건물을 구별할 번호를 붙이고, 정보창에는 이름만 적는다.
 public static class BaseNames
 {
@@ -13,7 +13,7 @@ public static class BaseNames
         if (b == null) return "";
         if (!string.IsNullOrEmpty(b.baseName) && b.baseName != "Base") return b.baseName;
         bool angel = b.buildingRace == UnitRace.Angelic;
-        return b.isOutpost ? (angel ? "성소 초소" : "움막") : angel ? "대성소" : b.buildingRace == UnitRace.Demonic ? "왕성" : "성채";
+        return b.isOutpost ? (angel ? "성소 초소" : b.buildingRace == UnitRace.Demonic ? "움막" : "초소") : angel ? "대성소" : b.buildingRace == UnitRace.Demonic ? "왕성" : "성채";
     }
 
     public static string Of(BaseController b)
