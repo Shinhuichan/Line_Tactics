@@ -2281,7 +2281,8 @@ public partial class UnitController : MonoBehaviour
         if (Time.time - lastAttackTime >= DoctrineCooldown())
         {
             lastAttackTime = Time.time;
-            if (isRangedUnit) Signals.Raise(Signals.Kind.Shot, transform.position);
+            Signals.Source = unitType;
+            Signals.Raise(isRangedUnit ? Signals.Kind.Shot : Signals.Kind.Swing, transform.position);
             bool abilityHandled = false;
             if (myAbility != null) abilityHandled = myAbility.OnAttack(target);
 

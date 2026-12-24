@@ -187,7 +187,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     private void Announce()
     {
-        if (currentRallyPoint != null) Signals.Raise(Signals.Kind.Command, currentRallyPoint.position);
+        if (currentRallyPoint != null) Signals.Raise(retreating ? Signals.Kind.Retreat : Signals.Kind.Command, currentRallyPoint.position);
     }
 
     void UpdateRallyPoint()

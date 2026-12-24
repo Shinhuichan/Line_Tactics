@@ -101,6 +101,7 @@ public class HealerAbility : UnitAbility
 
             // 최종 치유 적용
             bestTarget.Heal(healAmount);
+            Signals.Raise(Signals.Kind.Heal, bestTarget.transform.position);
             
             // 힐 이펙트/사운드 (선택)
             

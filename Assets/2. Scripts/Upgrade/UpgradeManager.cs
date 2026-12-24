@@ -129,7 +129,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
                 faction.activeAbilityKeys.Add(data.specialAbilityKey);
         }
 
-        if (teamTag == "Player") { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Done, Vector3.zero); }
+        if (teamTag == "Player") { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Upgrade, Vector3.zero); }
         OnUpgradeCompleted?.Invoke(teamTag);
         OnResearched?.Invoke(data, teamTag);
         foreach (var unit in UnitController.activeUnits.ToArray())

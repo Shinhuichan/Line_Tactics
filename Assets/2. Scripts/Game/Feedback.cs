@@ -10,6 +10,7 @@ public class Feedback : MonoBehaviour
     private AudioSource audioSource;
     private AudioClip command, alert, refuse, crash, hit, done;
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
+    private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan;
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
@@ -48,6 +49,15 @@ public class Feedback : MonoBehaviour
         hammer = Tone("hammer", 0.1f, 820f, 260f, 0.5f);   // 거점 완공
         fanfare = Notes("fanfare", 0.13f, 523f, 659f, 784f, 1046f); // 감시탑 점령
         click = Tone("click", 0.035f, 1100f, 900f, 0f);    // 단추
+        clang = Tone("clang", 0.08f, 2100f, 1500f, 0.2f);   // 칼이 부딪힘
+        bash = Tone("bash", 0.13f, 240f, 80f, 0.55f);       // 덩치 큰 근접 공격
+        zap = Tone("zap", 0.14f, 900f, 1900f, 0.12f);       // 마법
+        twang = Tone("twang", 0.16f, 520f, 160f, 0.2f);     // 노포, 작살
+        cannon = Tone("cannon", 0.2f, 190f, 55f, 0.6f);     // 포탑
+        chime = Notes("chime", 0.07f, 1319f, 1760f);        // 치유
+        upgrade = Notes("upgrade", 0.1f, 659f, 880f, 1319f); // 연구 완료
+        retreat = Notes("retreat", 0.09f, 784f, 523f);      // 후퇴 명령
+        groan = Tone("groan", 0.3f, 300f, 110f, 0.3f);      // 덩치 큰 아군이 쓰러짐
         UnitController.OnSpawned += OnBorn;
         UnitController.OnDied += OnFallen;
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
@@ -73,7 +83,23 @@ public class Feedback : MonoBehaviour
     {
         if (unit == null || !OnScreen(unit.transform.position)) return;
         if (unit.unitType == UnitType.Bomber) Play(boom, 0.6f);
-        else if (unit.CompareTag("Player")) Play(thud, 0.3f);
+        else if (unit.CompareTag("Player")) Play(Heavy(unit.unitType) ? groan : thud, 0.3f);
+    }
+
+    private static bool Heavy(UnitType type) =>
+        type == UnitType.Giant || type == UnitType.Gluttony || type == UnitType.Shielder || type == UnitType.Guardian ||
+        type == UnitType.Cavalry || type == UnitType.Bulwark || type == UnitType.Sentinel;
+
+    private AudioClip ShotOf(UnitType type)
+    {
+        switch (type)
+        {
+            case UnitType.Turret: return cannon;
+            case UnitType.Ballista: case UnitType.Harpooner: return twang;
+            case UnitType.Mage: case UnitType.Radiant: case UnitType.Seraph: case UnitType.Medusa:
+            case UnitType.Necromancer: case UnitType.Succubus: case UnitType.Luminar: case UnitType.Arbiter: return zap;
+            default: return shot;
+        }
     }
 
     // 음을 차례로 잇는 짧은 가락
@@ -149,7 +175,7 @@ public class Feedback : MonoBehaviour
         if (muted || !GameSettings.Sound || clip == null) return;
         ready.TryGetValue(clip, out float at);
         if (Time.unscaledTime < at) return;
-        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud ? 0.15f : clip == click ? 0.05f : 0.2f);
+        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon ? 0.15f : clip == chime ? 0.5f : clip == groan ? 0.4f : clip == click ? 0.05f : 0.2f);
         if (!voices.TryGetValue(clip, out var voice))
         {
             voices[clip] = voice = gameObject.AddComponent<AudioSource>();
@@ -157,6 +183,9 @@ public class Feedback : MonoBehaviour
             voice.clip = clip;
         }
         voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f);
+        // 싸움 소리는 높낮이를 조금씩 바꿔 같은 소리가 되풀이되지 않게 한다.
+        voice.pitch = clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon || clip == born
+            ? Random.Range(0.9f, 1.12f) : 1f;
         voice.Stop();
         voice.Play();
     }
@@ -174,7 +203,15 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
-            case Signals.Kind.Shot: if (OnScreen(position)) Play(shot, 0.12f); break;
+            case Signals.Kind.Shot: if (OnScreen(position)) Play(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f); break;
+            case Signals.Kind.Swing: if (OnScreen(position)) Play(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f); break;
+            case Signals.Kind.Heal: if (OnScreen(position)) Play(chime, 0.12f); break;
+            case Signals.Kind.Upgrade: Play(upgrade, 0.45f); break;
+            case Signals.Kind.Retreat:
+                Play(retreat, 0.5f);
+                marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.55f, 0.8f, 1f)), life = 1.6f, bounce = true, at = position });
+                if (from.HasValue) Arrows(from.Value, position);
+                break;
             case Signals.Kind.Capture: Play(fanfare, 0.5f); break;
             case Signals.Kind.Build: Play(hammer, 0.5f); break;
             case Signals.Kind.Hit:

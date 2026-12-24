@@ -212,5 +212,6 @@ public static class ArmySquads
     }
 
     // 명령이 받아들여졌다는 소리와 깃발, 분대에서 목적지까지의 화살표
-    private static void Announce(int index, Vector3 from, Vector3 to) => Signals.Raise(Signals.Kind.Command, to, from);
+    private static void Announce(int index, Vector3 from, Vector3 to) =>
+        Signals.Raise(slots[index].order == Order.Retreat ? Signals.Kind.Retreat : Signals.Kind.Command, to, from);
 }
