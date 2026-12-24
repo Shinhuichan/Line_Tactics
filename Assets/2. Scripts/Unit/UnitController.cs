@@ -1109,6 +1109,15 @@ public partial class UnitController : MonoBehaviour
         }
     }
 
+    // 잠을 깨우지 않는 피해 (몽마병의 수확). 악몽 전염도 일어나지 않는다.
+    public void TakeDamageAsleep(float damage)
+    {
+        bool asleep = isSleeping;
+        isSleeping = false;
+        TakeDamage(damage);
+        if (asleep && !isDead) isSleeping = true;
+    }
+
     public void CureSleep()
     {
         if (!isSleeping) return;
