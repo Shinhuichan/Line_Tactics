@@ -139,7 +139,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         
         foreach (var w in allWorkers)
         {
-            if (!w.CompareTag("Player")) continue;
+            if (!w.CompareTag("Player") || w.IsMate) continue;
             
             // 소속이 없으면(assignedBase == null) 백수로 간주
             if (w.assignedBase == null)

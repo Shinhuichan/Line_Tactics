@@ -41,7 +41,7 @@ public class WorkerCare
     private static int Quota(BaseController b, int main) =>
         !b.isOutpost ? main : Mathf.Abs(b.transform.position.y) < 6f ? RICH_OUTPOST_WORKERS : OUTPOST_WORKERS;
 
-    private bool Mine(BaseController b) => b != null && b.isConstructed && b.CompareTag(team);
+    private bool Mine(BaseController b) => b != null && b.isConstructed && !TeamMate.Owns(b) && b.CompareTag(team);
 
     private bool Threatened(Vector3 point, float range)
     {
@@ -56,7 +56,7 @@ public class WorkerCare
         workers.Clear();
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || u.mate || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
             var w = u.GetComponent<WorkerAbility>();
             if (w != null) workers.Add(w);
         }

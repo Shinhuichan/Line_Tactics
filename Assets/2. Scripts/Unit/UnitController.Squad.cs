@@ -12,6 +12,7 @@ public partial class UnitController
     // 버티기: 분대 명령이면 정해 둔 거점으로, 갈래 버티기면 가장 가까운 아군 거점으로 가서 들어간다.
     private bool CheckLaneHold()
     {
+        if (mate) return false;
         var order = SquadOrder();
         BaseController shelter = null;
         if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
@@ -40,7 +41,7 @@ public partial class UnitController
 
     // 이 유닛을 지휘하는 사람의 전체 명령. 봇이 지휘하는 적이면 null
     private TacticalCommandManager Commander =>
-        CompareTag("Player") ? TacticalCommandManager.I : Versus.Hosting && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
+        mate ? null : CompareTag("Player") ? TacticalCommandManager.I : Versus.Hosting && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
 
     // 사람이 지휘하는 병력인가 (일꾼, 성채 유닛, 소환물 제외)
     private bool Soldier => ArmySquads.IsArmy(this) || Versus.Hosting && ArmySquads.IsArmy(this, "Enemy");

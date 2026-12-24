@@ -423,7 +423,7 @@ public class EnemyBot : MonoBehaviour, IStrategyBot
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit != null && !unit.isDead && unit.CompareTag(myTeamTag) && unit.unitType == type)
+            if (unit != null && !unit.isDead && !unit.mate && unit.CompareTag(myTeamTag) && unit.unitType == type)
                 count++;
         }
         if (SpawnManager.I != null) count += SpawnManager.I.QueuedCount(myTeamTag, type); // 예약한 것도 센다

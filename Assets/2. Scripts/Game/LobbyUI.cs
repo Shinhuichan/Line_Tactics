@@ -133,8 +133,8 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
             if (!Practice.Active && !Challenge.Active)
             {
-                Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2 (미리보기)" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
-                if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "맵 확인용입니다. 두 왕성을 혼자 지휘하고 자원은 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
+                Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
+                if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "위쪽 왕성은 내가, 아래쪽은 아군 BOT이 맡고 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
             }
             return;
         }

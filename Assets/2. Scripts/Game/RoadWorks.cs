@@ -177,7 +177,7 @@ public static class RoadWorks
         float nearest = float.MaxValue;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.gameObject.activeInHierarchy || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || !u.gameObject.activeInHierarchy || !u.CompareTag(team) || u.mate || !UnitKinds.IsWorker(u.unitType)) continue;
             var worker = u.GetComponent<WorkerAbility>();
             if (worker == null || !worker.Free) continue;
             float d = (u.transform.position - at).sqrMagnitude;

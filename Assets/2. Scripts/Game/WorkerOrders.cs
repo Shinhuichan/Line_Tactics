@@ -14,7 +14,7 @@ public static class WorkerOrders
         float bestScore = Mathf.Infinity;
         foreach (var w in Object.FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!w.CompareTag(home.tag) || w.assignedBase == home) continue;
+            if (!w.CompareTag(home.tag) || w.IsMate != TeamMate.Owns(home) || w.assignedBase == home) continue;
             if (w.currentState == WorkerState.Repairing) continue; // 수리 중인 인원은 제외
             float score = Vector3.Distance(w.transform.position, home.transform.position);
             if (w.assignedBase != null) score += 10000f;
@@ -83,7 +83,7 @@ public static class WorkerOrders
         if (what < 0 || what > 2) return false;
         foreach (var w in Object.FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!w.CompareTag(team) || w.currentState == WorkerState.Building) continue;
+            if (!w.CompareTag(team) || w.IsMate || w.currentState == WorkerState.Building) continue;
             if (what == 2) w.SetStateToAttack();
             else w.SetStateToMine(what == 0 ? ResourceType.Iron : ResourceType.Oil);
         }

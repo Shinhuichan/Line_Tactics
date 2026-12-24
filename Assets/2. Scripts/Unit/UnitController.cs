@@ -387,6 +387,7 @@ public partial class UnitController : MonoBehaviour
         ResetPooledState();
         castleHome = null;
         leash = null;
+        mate = false;
         ResetWork();
         NewLife();
 
@@ -655,6 +656,8 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [핵심] 행동 결정 메인 함수 (수정됨)
     void ProcessMainBehavior()
     {
+        if (MateBehave()) return;
+
         // A. 특수 유닛 이동 (전투 안 함)
         if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter || unitType == UnitType.Choir)
         {
@@ -879,7 +882,7 @@ public partial class UnitController : MonoBehaviour
     bool CheckAndProcessSiege()
     {
         // 건물형 유닛(BaseArcher 등)은 이동 불가하므로 농성 로직 제외
-        if (IsStaticUnit) return false;
+        if (IsStaticUnit || mate) return false;
 
         bool isSiege = false;
 

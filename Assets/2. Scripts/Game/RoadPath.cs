@@ -49,6 +49,7 @@ public static class RoadPath
     // 중앙 거점을 하나라도 다 지은 편만 들어설 수 있다.
     public static bool CrossOpen(string tag)
     {
+        if (LaneMap.Team) return true; // 팀전은 서로 돕기 쉽도록 처음부터 열려 있다.
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)) return true;
         return false;

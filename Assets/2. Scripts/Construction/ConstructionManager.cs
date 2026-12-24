@@ -62,6 +62,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     void InitializeTacticalMap()
     {
         LaneMap.Apply(constructionSpots);
+        if (LaneMap.Team) TeamMate.Create();
         tacticalPoints.Clear();
         GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
         if (playerBase != null) tacticalPoints.Add(playerBase.transform);
@@ -170,6 +171,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
         if (GameManager.I == null || spot == null || spot.isOccupied) return false;
+        if (TeamMate.Owns(spot)) return false; // 아래쪽 갈래는 팀원이 짓는다.
         if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Outpost, NetPlace.Of(spot.transform.position))) return true;
         bool mine = teamTag == "Player";
         UnitData data = GetOutpostData(mine ? GameManager.I.playerRace : GameManager.I.enemyRace);
@@ -188,6 +190,14 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return true;
     }
 
+    // 값은 부른 쪽(팀원 BOT)이 치른다.
+    public bool BuildFor(ConstructionSpot spot, string teamTag, UnitData data)
+    {
+        if (spot == null || spot.isOccupied || data == null) return false;
+        StartConstruction(spot, teamTag, data);
+        return true;
+    }
+
     public void ResumeAbandoned(string teamTag) => TryResumeAbandonedConstruction(teamTag);
 
     bool TryResumeAbandonedConstruction(string teamTag)
@@ -195,7 +205,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         foreach (var spot in constructionSpots)
         {
             if (spot.isOccupied && spot.currentBuilding != null && 
-                !spot.currentBuilding.isConstructed && spot.currentBuilding.CompareTag(teamTag))
+                !spot.currentBuilding.isConstructed && spot.currentBuilding.CompareTag(teamTag) && !TeamMate.Owns(spot.currentBuilding))
             {
                 BaseController targetBase = spot.currentBuilding;
                 if (IsAnyoneBuildingThis(targetBase)) continue;
@@ -303,6 +313,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 봇은 완전히 안전하다고 판단한 자리에만 짓는다. 고른 자리가 위험하면 안전한 자리 가운데 가까운 곳을 다시 고른다.
         if (useSearchOrigin && bestSpot != null && !SafeSpot(teamTag, bestSpot.transform.position)) bestSpot = SafestNearest(teamTag, origin);
 
+        // 팀전에서 아래쪽 갈래는 팀원의 땅이다.
+        if (LaneMap.Team && (bestSpot == null || LaneMap.LaneOf(bestSpot.transform.position.x) != LaneMap.LEFT))
+            bestSpot = GetNearestFreeSpot(origin, LaneMap.LEFT);
         if (bestSpot == null) return false;
 
         bool canAfford = false;
@@ -495,6 +508,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         foreach (var w in workers)
         {
             if (!w.CompareTag(teamTag)) continue;
+            if (LaneMap.Team && w.GetComponent<UnitController>().mate != TeamMate.Owns(targetBuilding)) continue;
             if (w.currentState == WorkerState.Building) continue;
 
             float dst = Vector3.Distance(w.transform.position, targetPos);

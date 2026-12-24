@@ -62,7 +62,7 @@ public static class BotSquads
     private static IEnumerable<UnitController> Army(string tag)
     {
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag(tag) && Fights(u)) yield return u;
+            if (u != null && u.CompareTag(tag) && !u.mate && Fights(u)) yield return u;
     }
 
     public static void Think(int team, TacticalState state, bool retreating, int attackLane, bool hunting)

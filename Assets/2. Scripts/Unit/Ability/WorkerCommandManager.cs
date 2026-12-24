@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class WorkerCommandManager : MonoBehaviour
 {
@@ -25,7 +25,7 @@ public class WorkerCommandManager : MonoBehaviour
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach (var worker in workers)
         {
-            if (worker.CompareTag("Player"))
+            if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 열외
                 if (worker.currentState == WorkerState.Building) continue;
@@ -42,7 +42,7 @@ public class WorkerCommandManager : MonoBehaviour
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach (var worker in workers)
         {
-            if (worker.CompareTag("Player"))
+            if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 건드리지 않음
                 if (worker.currentState == WorkerState.Building) continue;

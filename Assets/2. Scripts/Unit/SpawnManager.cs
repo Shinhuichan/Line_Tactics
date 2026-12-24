@@ -417,6 +417,12 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
         GameObject eBase = GameObject.FindGameObjectWithTag("Enemy");
         if (eBase != null) enemySpawnPoint = eBase.transform;
+        // 팀전에서 플레이어와 기존 BOT은 위쪽 왕성에서 생산한다.
+        if (LaneMap.Team)
+        {
+            playerSpawnPoint = LaneMap.CastleOf("Player", LaneMap.LEFT);
+            enemySpawnPoint = LaneMap.CastleOf("Enemy", LaneMap.LEFT);
+        }
     }
 
     // 🏰 [수정] 특정 위치 성채 소환 (봇 전용 - baseDefenseUnits 사용)

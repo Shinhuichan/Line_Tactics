@@ -586,9 +586,18 @@ public class WorkerAbility : UnitAbility
         }
     }
 
+    public bool IsMate => owner != null && owner.mate;
+
     void DepositResource()
     {
-        if (owner.CompareTag("Player"))
+        var partner = owner.mate ? TeamMate.Of(owner.tag) : null;
+        if (partner != null) // 팀원의 일꾼은 팀원의 자원이 된다.
+        {
+            int gainedIron = heldResourceType == ResourceType.Iron ? currentLoad : 0, gainedOil = currentLoad - gainedIron;
+            MatchStats.Gather(owner.tag, gainedIron, gainedOil);
+            partner.Deposit(gainedIron, gainedOil);
+        }
+        else if (owner.CompareTag("Player"))
         {
             if (ResourceManager.I != null) 
             {

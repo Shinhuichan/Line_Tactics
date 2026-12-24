@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 // 생산 예약(대기열)과 인구. 플레이어와 봇이 같은 규칙을 쓴다.
@@ -32,12 +32,12 @@ public partial class SpawnManager
     {
         int used = 0;
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && !unit.isDead && !unit.isDecoy && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
+            if (unit != null && !unit.isDead && !unit.isDecoy && !unit.mate && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
         // 거점 안에 들어간 병력도 인구를 차지한다.
         foreach (var b in BaseController.activeBases)
             if (b != null && b.CompareTag(teamTag))
                 foreach (var unit in b.garrisonedUnits)
-                    if (unit != null && !unit.isDead) used += GameRules.Population(unit.unitType);
+                    if (unit != null && !unit.isDead && !unit.mate) used += GameRules.Population(unit.unitType);
         foreach (var order in Orders(teamTag)) used += GameRules.Population(order.data.type);
         return used;
     }
@@ -46,7 +46,7 @@ public partial class SpawnManager
     {
         int cap = GameRules.BASE_POPULATION;
         foreach (var b in BaseController.activeBases)
-            if (b != null && b.isOutpost && b.CompareTag(teamTag)) cap += GameRules.OUTPOST_POPULATION;
+            if (b != null && b.isOutpost && !TeamMate.Owns(b) && b.CompareTag(teamTag)) cap += GameRules.OUTPOST_POPULATION;
         return Mathf.Min(cap, GameRules.MAX_POPULATION);
     }
 
@@ -55,7 +55,7 @@ public partial class SpawnManager
     {
         int used = UsedPopulation(teamTag);
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && !unit.isDead && unit.CompareTag(teamTag) && IsWorker(unit.unitType)) used -= GameRules.Population(unit.unitType);
+            if (unit != null && !unit.isDead && !unit.mate && unit.CompareTag(teamTag) && IsWorker(unit.unitType)) used -= GameRules.Population(unit.unitType);
         foreach (var order in Orders(teamTag))
             if (IsWorker(order.data.type)) used -= GameRules.Population(order.data.type);
         return used;
@@ -169,16 +169,6 @@ public partial class SpawnManager
         Produce(enemyOrders, "Enemy");
     }
 
-    private int enemySpawned;
-
-    // 팀전 미리보기: 내 편은 고른 갈래의 왕성에서, 적은 두 왕성에서 번갈아 나온다.
-    private Transform SpawnCastle(string teamTag)
-    {
-        var command = TacticalCommandManager.I;
-        int lane = teamTag == "Player" && command != null ? command.currentLane : enemySpawned++ % 2;
-        return LaneMap.CastleOf(teamTag, lane);
-    }
-
     // 대기열의 맨 앞 하나만 만든다.
     private void Produce(List<Order> orders, string teamTag)
     {
@@ -188,7 +178,6 @@ public partial class SpawnManager
 
         if (playerSpawnPoint == null || enemySpawnPoint == null) FindSpawnPoints();
         Transform point = teamTag == "Player" ? playerSpawnPoint : enemySpawnPoint;
-        if (LaneMap.Team) point = SpawnCastle(teamTag);
         if (point == null || PoolManager.I == null) return;
 
         var order = orders[0];
