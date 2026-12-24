@@ -66,6 +66,7 @@ public class BaseController : MonoBehaviour
     public Transform hitPoint;
 
     private bool isDestroyed = false;
+    public bool IsDestroyed => isDestroyed;
 
     private float raceTraitTimer = 0f;
     private const float DEMONIC_REGEN_INTERVAL = 5.0f;
@@ -226,6 +227,8 @@ public class BaseController : MonoBehaviour
             baseName = isOutpost ? "거점" : "본진";
         }
 
+        if (Versus.Puppet) return; // 체력과 공사 상태는 호스트가 보낸 것을 쓴다
+
         if (isConstructed)
         {
             currentHP = maxHP;
@@ -250,6 +253,11 @@ public class BaseController : MonoBehaviour
     void Update()
     {
         UpdateUI(); // 체력, 최대 체력이 바뀌어도 막대의 길이와 색이 늘 맞게
+        if (Versus.Puppet)
+        {
+            foreach (var u in garrisonedUnits) if (u != null) u.shelterTime += Time.deltaTime; // 상태가 풀리기까지 남은 시간 표시
+            return;
+        }
         TickShield();
         if (!isConstructed) CallBuilder();
         if (isConstructed)
@@ -259,7 +267,7 @@ public class BaseController : MonoBehaviour
 
         sallyTimer -= Time.deltaTime;
         if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
-        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType));
+        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType) && !u.recovering);
 
         if (garrisonedUnits.Count > 0) RecoverGarrison();
 
@@ -282,15 +290,19 @@ public class BaseController : MonoBehaviour
         {
             if (unit == null || unit.isDead) continue;
             if (unit.RegenInShelter(Time.deltaTime)) { any = true; Recoveries++; }
-            if (unit.shelterTime >= SHELTER_RECOVER) continue;
-            unit.shelterTime += Time.deltaTime;
-            if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
+            if (unit.shelterTime < SHELTER_RECOVER)
+            {
+                unit.shelterTime += Time.deltaTime;
+                if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
+            }
+            if (unit.recovering && unit.RecoveryDone) unit.EndRecovery();
         }
         if (!any) return;
         // 효과는 병력마다가 아니라 건물마다 한 번
         LineTacticsArt.LTMotion.Recover(transform.position);
         // 상대의 회복 소리는 관전할 때만 낸다.
         if (CompareTag("Player") || Arena.Enabled) Signals.Raise(Signals.Kind.Recover, transform.position);
+        else Versus.Cue(tag, Signals.Kind.Recover, transform.position);
     }
 
     // 상태 이상이 남은 병력 가운데 가장 먼저 풀리기까지 남은 시간. 없으면 0
@@ -380,8 +392,9 @@ public class BaseController : MonoBehaviour
 
     bool IsTeamInSiege()
     {
-        if (CompareTag("Enemy")) return EnemyBot.enemyState == TacticalState.Siege;
-        return TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege;
+        if (CompareTag("Enemy") && !Versus.Human("Enemy")) return EnemyBot.enemyState == TacticalState.Siege;
+        var command = TacticalCommandManager.Of(tag);
+        return command != null && command.currentState == TacticalState.Siege;
     }
 
     void HandleRaceTraits()
@@ -422,8 +435,8 @@ public class BaseController : MonoBehaviour
         {
             UnitController unit = garrisonedUnits[i];
             if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
-            bool stays = unit != null && LaneHold.IsHeld(this);
-            if (CompareTag("Player") && unit != null && ArmySquads.Get(unit.squadSlot) is { order: ArmySquads.Order.Hold }) stays = true;
+            bool stays = unit != null && (LaneHold.IsHeld(this) || unit.recovering);
+            if (unit != null && (CompareTag("Player") || Versus.Hosting) && ArmySquads.Get(unit.squadSlot, tag) is { order: ArmySquads.Order.Hold }) stays = true;
             if (stays) continue;
             garrisonedUnits.RemoveAt(i);
             if (unit != null) Release(unit);
@@ -485,7 +498,7 @@ public class BaseController : MonoBehaviour
 
     void OnConstructionComplete()
     {
-        if (CompareTag("Player")) Signals.Raise(Signals.Kind.Build, transform.position);
+        Versus.Cue(tag, Signals.Kind.Build, transform.position);
         if (constructionSlider != null) constructionSlider.gameObject.SetActive(false);
         if (currentTask == BaseTask.Idle) currentTask = BaseTask.Iron;
 
@@ -632,6 +645,50 @@ public class BaseController : MonoBehaviour
             GameManager.I.OnGameEnd(CompareTag("Enemy"));
         }
 
+        Destroy(gameObject);
+    }
+
+    // ───────── 상대 PC와 관전 화면: 호스트가 보낸 상태를 그대로 보여 준다 ─────────
+    public void Mirror(bool constructed, bool seen, float hp, float shield, float progress, BaseTask task, bool mended, bool sally)
+    {
+        isConstructed = constructed;
+        if (constructionSlider != null) constructionSlider.gameObject.SetActive(!constructed);
+        Sallying = sally;
+        if (!seen) return; // 안개에 가린 거점은 마지막으로 본 체력을 남긴다
+        if (mirrored && hp < currentHP - 0.5f) ShowDamageText(currentHP - hp);
+        mirrored = true;
+        currentHP = hp;
+        currentShield = shield;
+        currentProgress = progress;
+        currentTask = task;
+        if (mended) workerRepairAt = Time.time;
+        UpdateUI();
+    }
+
+    private bool mirrored;
+
+    public void MirrorLeave(UnitController unit)
+    {
+        garrisonedUnits.Remove(unit);
+        if (unit == null || unit.isDead) return;
+        unit.holdBase = null;
+        unit.holding = false;
+        unit.gameObject.SetActive(true);
+        unit.MarkSortie();
+    }
+
+    public void MirrorRaze()
+    {
+        if (isDestroyed) return;
+        isDestroyed = true;
+        currentHP = 0f;
+        Signals.Mine = CompareTag("Player");
+        Signals.Raise(Signals.Kind.BaseDown, transform.position);
+        foreach (var worker in assignedWorkers) if (worker != null && worker.assignedBase == this) worker.assignedBase = null;
+        assignedWorkers.Clear();
+        activeBases.Remove(this);
+        if (linkedSpot != null) linkedSpot.FreeSpot();
+        linkedSpot = null; // 같은 자리에 곧바로 다시 지을 수 있다
         Destroy(gameObject);
     }
 

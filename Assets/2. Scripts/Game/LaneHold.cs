@@ -12,18 +12,19 @@ public static class LaneHold
     public static bool IsHeld(BaseController b) => b != null && held.Contains(b);
     // 그 갈래 맨 앞 거점이 버티는 중인지
     public static bool IsHeld(int lane) => lane >= 0 && lane < 2 && IsHeld(Front(lane));
-    public static bool Both => IsHeld(LaneMap.LEFT) && IsHeld(LaneMap.RIGHT);
+    public static bool Both(string team) => IsHeld(Front(LaneMap.LEFT, team)) && IsHeld(Front(LaneMap.RIGHT, team));
 
     // 그 갈래에서 적에게 가장 가까운 완성된 아군 거점. 없으면 본진.
-    public static BaseController Front(int lane)
+    public static BaseController Front(int lane, string team = "Player")
     {
+        float forward = team == "Enemy" ? -1f : 1f;
         BaseController home = null, best = null;
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || !b.CompareTag("Player")) continue;
+            if (b == null || !b.CompareTag(team)) continue;
             if (!b.isOutpost) { home = b; continue; }
             if (!b.isConstructed || LaneMap.LaneOf(b.transform.position.x) != lane) continue;
-            if (best == null || b.transform.position.y > best.transform.position.y) best = b;
+            if (best == null || b.transform.position.y * forward > best.transform.position.y * forward) best = b;
         }
         return best != null ? best : home;
     }
@@ -31,9 +32,10 @@ public static class LaneHold
     public static bool Toggle(BaseController b)
     {
         if (b == null || !b.isConstructed) return false;
+        if (b.CompareTag("Player") && Versus.Relay(NetCommand.Kind.Hold, NetPlace.Of(b.transform.position))) return false;
         held.RemoveWhere(x => x == null);
         if (!held.Remove(b)) held.Add(b);
-        Signals.Raise(held.Contains(b) ? Signals.Kind.Hold : Signals.Kind.Command, b.transform.position);
+        Versus.Cue(b.tag, held.Contains(b) ? Signals.Kind.Hold : Signals.Kind.Command, b.transform.position);
         return true;
     }
 
@@ -41,6 +43,14 @@ public static class LaneHold
     {
         if (b == null) return;
         if (on) held.Add(b); else held.Remove(b);
+    }
+
+    // 그 편의 모든 거점을 한꺼번에 버티게 하거나 푼다.
+    public static void SetAll(string team, bool on)
+    {
+        if (team == "Player" && Versus.Relay(NetCommand.Kind.HoldSet, on ? 1 : 0)) return;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isConstructed && b.CompareTag(team)) Set(b, on);
     }
 
     public static bool Stationed(UnitController u, BaseController b) =>

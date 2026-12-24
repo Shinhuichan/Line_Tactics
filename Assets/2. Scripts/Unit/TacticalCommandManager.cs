@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 
@@ -7,6 +8,30 @@ public enum TacticalState { Defend, Attack, Siege }
 public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 {
     protected override bool IsDontDestroy() => false;
+
+    // 이 명령을 내리는 편. 적 편은 사람이 지휘하는 멀티 대전에서만 따로 만든다(봇은 EnemyBot을 쓴다).
+    [System.NonSerialized] public string team = "Player";
+    private static TacticalCommandManager rival;
+    private static bool makingRival;
+
+    public static TacticalCommandManager Of(string tag)
+    {
+        if (tag != "Enemy") return I;
+        if (!Versus.Hosting) return null;
+        if (rival == null)
+        {
+            makingRival = true;
+            rival = new GameObject("[RivalCommand]").AddComponent<TacticalCommandManager>();
+            rival.team = "Enemy";
+            makingRival = false;
+            rival.UpdateRallyPoint();
+        }
+        return rival;
+    }
+
+    // 전진, 후퇴가 따라가는 지점들(내 본진부터 상대 본진까지)
+    private List<Transform> Points => ConstructionManager.I == null ? null
+        : team == "Player" ? ConstructionManager.I.tacticalPoints : ConstructionManager.I.PointsFrom(team, currentLane);
 
     [Header("현재 전술 상태")]
     public TacticalState currentState = TacticalState.Defend; 
@@ -23,9 +48,11 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // 감시탑으로 보내거나, 다시 누르면 원래 집결지로 돌린다.
     public void ToggleTower()
     {
-        if (!watching && !RoadPath.CrossOpen("Player"))
+        if (RoadPath.CrossOpen("Player") && Versus.Relay(NetCommand.Kind.Tower)) return;
+        if (!watching && !RoadPath.CrossOpen(team))
         {
             ShowMessage("중앙 거점을 지어야 감시탑으로 갈 수 있습니다");
+            if (team != "Player") return;
             // 지을 자리(지금 고른 갈래의 중앙)를 비춰 준다.
             var view = FindFirstObjectByType<VerticalScrollCamera>();
             if (view != null) view.JumpTo(currentLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X, 0f);
@@ -35,14 +62,15 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         issuedAt = Time.time;
         retreating = false;
         currentState = TacticalState.Defend;
-        if (watching) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
+        if (watching) Versus.Cue(team, Signals.Kind.Command, Watchtower.At(0));
         ShowMessage(watching ? "감시탑으로!" : "감시탑에서 복귀");
         UpdateUI();
     }
 
     void Update()
     {
-        if (watching && !RoadPath.CrossOpen("Player")) { watching = false; UpdateUI(); }
+        if (Versus.Puppet) return;
+        if (watching && !RoadPath.CrossOpen(team)) { watching = false; UpdateUI(); }
     }
 
     [Header("UI 연결")]
@@ -50,11 +78,12 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     protected override void Awake()
     {
-        base.Awake();
+        if (!makingRival) base.Awake(); // 상대 편의 것은 싱글톤이 아니다
     }
 
     void Start()
     {
+        if (team != "Player") return;
         UpdateRallyPoint();
         UpdateUI();
     }
@@ -63,18 +92,19 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     private void LeaveTower()
     {
         if (!watching || ConstructionManager.I == null) return;
-        for (int i = 0; i < ConstructionManager.I.tacticalPoints.Count; i++)
-            if (Mathf.Abs(ConstructionManager.I.tacticalPoints[i].position.y) < 3f) currentRallyIndex = i;
+        var points = Points;
+        for (int i = 0; i < points.Count; i++)
+            if (Mathf.Abs(points[i].position.y) < 3f) currentRallyIndex = i;
         watching = false;
     }
 
     // ▶ [UI 버튼] 전진
     public void OrderAdvance()
     {
-        if (ConstructionManager.I == null) return;
+        if (ConstructionManager.I == null || Versus.Relay(NetCommand.Kind.Advance)) return;
         LeaveTower();
         
-        if (currentRallyIndex < ConstructionManager.I.tacticalPoints.Count - 1)
+        if (currentRallyIndex < Points.Count - 1)
         {
             currentRallyIndex++;
             watching = false;
@@ -94,6 +124,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // ◀ [UI 버튼] 후퇴
     public void OrderRetreat()
     {
+        if (Versus.Relay(NetCommand.Kind.Retreat)) return;
         LeaveTower();
         if (currentRallyIndex > 0)
         {
@@ -111,10 +142,10 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // [UI 버튼] 전진, 후퇴, 확장 건설이 향할 갈래를 바꾼다.
     public void ToggleLane()
     {
-        if (ConstructionManager.I == null) return;
+        if (ConstructionManager.I == null || Versus.Relay(NetCommand.Kind.Lane)) return;
         currentLane = 1 - currentLane;
         issuedAt = Time.time; // 갈래를 바꾸는 것도 명령이다
-        ConstructionManager.I.SelectLane(currentLane);
+        if (team == "Player") ConstructionManager.I.SelectLane(currentLane);
         UpdateRallyPoint();
         ShowMessage($"{LaneMap.Name(currentLane)} 갈래");
     }
@@ -138,6 +169,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // 🏰 [UI 버튼] 농성 토글
     public void ToggleSiegeMode()
     {
+        if (Versus.Relay(NetCommand.Kind.Siege)) return;
         watching = false;
         if (currentState == TacticalState.Defend || currentState == TacticalState.Attack)
         {
@@ -178,6 +210,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // 🤖 [신규] 봇 전용 강제 명령 함수
     public void SetState(TacticalState newState)
     {
+        if (Versus.Puppet) return;
         if (newState != TacticalState.Defend) watching = false;
         if (currentState == newState) return;
 
@@ -187,16 +220,26 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     private void Announce()
     {
-        if (currentRallyPoint != null) Signals.Raise(retreating ? Signals.Kind.Retreat : Signals.Kind.Command, currentRallyPoint.position);
+        if (currentRallyPoint != null) Versus.Cue(team, retreating ? Signals.Kind.Retreat : Signals.Kind.Command, currentRallyPoint.position);
     }
 
     void UpdateRallyPoint()
     {
-        if (ConstructionManager.I != null && ConstructionManager.I.tacticalPoints.Count > 0)
-        {
-            currentRallyPoint = ConstructionManager.I.tacticalPoints[currentRallyIndex];
-        }
+        var points = Points;
+        if (points != null && points.Count > 0) currentRallyPoint = points[Mathf.Clamp(currentRallyIndex, 0, points.Count - 1)];
         UpdateUI();
+    }
+
+    // 상대 PC와 관전 화면: 호스트가 보낸 상태를 그대로 보여 준다.
+    public void Mirror(TacticalState state, int index, int lane, bool tower, bool back)
+    {
+        if (ConstructionManager.I != null && lane != currentLane) ConstructionManager.I.SelectLane(lane);
+        currentState = state;
+        currentLane = lane;
+        currentRallyIndex = index;
+        watching = tower;
+        retreating = back;
+        UpdateRallyPoint();
     }
 
     // 집결지에 거점이 있으면 그 건물 이름으로 부른다.
@@ -234,6 +277,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     void ShowMessage(string msg)
     {
+        if (team != "Player") { Versus.Toast(team, msg); return; }
         if (UIManager.I != null) UIManager.I.ShowToast(msg);
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(Vector3.zero, msg, Color.white, 40);

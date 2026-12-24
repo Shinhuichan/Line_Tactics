@@ -5,6 +5,8 @@ using System.Diagnostics;
 
 public class LavaZoneController : MonoBehaviour
 {
+    private static int made;
+    [System.NonSerialized] public int id = ++made; // 멀티 대전에서 상대 화면에 그릴 때 쓰는 번호
     private float damagePerTick;
     private float tickInterval;
     private string targetTag;

@@ -33,8 +33,8 @@ public class Music : MonoBehaviour
     {
         var game = GameManager.I;
         if (game == null || !game.isGameStarted) return "lobby";
-        if (game.IsGameOver && !Arena.Enabled) return game.PlayerWon ? "victory" : "defeat";
-        if (Arena.Enabled) return "spectator";
+        if (game.IsGameOver && !Arena.Enabled && !Versus.Watching) return game.PlayerWon ? "victory" : "defeat";
+        if (Arena.Enabled || Versus.Watching) return "spectator";
         return game.playerRace == UnitRace.Demonic ? "demonic" : game.playerRace == UnitRace.Angelic ? "angelic" : "humanic";
     }
 

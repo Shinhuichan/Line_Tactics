@@ -62,8 +62,8 @@ public class LaneHoldControl : MonoBehaviour
         {
             if (Hotkeys.Down(Hotkeys.Act.HoldTop)) Press(LaneHold.Front(LaneMap.LEFT));
             if (Hotkeys.Down(Hotkeys.Act.HoldBottom)) Press(LaneHold.Front(LaneMap.RIGHT));
-            if (Input.GetMouseButtonDown(0)) Click(false);
-            if (Input.GetMouseButtonDown(1)) Click(true);
+            if (TouchInput.Clicked) Click(false);
+            if (TouchInput.AltClicked) Click(true); // 손가락은 길게 누르기
         }
 
         timer += Time.unscaledDeltaTime;
@@ -105,7 +105,7 @@ public class LaneHoldControl : MonoBehaviour
         {
             if (!rally) { TacticalCommandManager.I.ToggleTower(); return; }
             bool on = ProductionRally.ToggleTower();
-            if (on) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
+            if (on && !Versus.Puppet) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
             if (UIManager.I != null)
                 UIManager.I.ShowToast(on ? "감시탑을 병력 집결지로 정했습니다" : RoadPath.CrossOpen("Player") ? "감시탑 집결지를 해제했습니다" : "중앙 거점을 지어야 감시탑에 모일 수 있습니다");
             return;
@@ -123,7 +123,7 @@ public class LaneHoldControl : MonoBehaviour
     {
         if (!b.isConstructed) return;
         bool on = ProductionRally.Toggle(b);
-        if (on) Signals.Raise(Signals.Kind.Command, b.transform.position);
+        if (on && !Versus.Puppet) Signals.Raise(Signals.Kind.Command, b.transform.position);
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(b.transform.position, on ? "병력과 일꾼 집결지" : "집결지 해제 (전체 명령 따름)", Color.white, 32);
         Tag();

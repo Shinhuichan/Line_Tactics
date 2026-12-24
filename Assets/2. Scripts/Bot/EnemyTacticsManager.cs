@@ -254,6 +254,7 @@ public class EnemyTacticsManager : MonoBehaviour
             {
                  Debug.Log($"🏳️ [EnemyBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
                  
+                 StrategyDirector.FellBack(1);
                  if (EnemyCommandManager.I != null)
                     EnemyCommandManager.I.SetState(TacticalState.Defend);
 

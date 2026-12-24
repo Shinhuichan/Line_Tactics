@@ -185,7 +185,7 @@ namespace LineTacticsArt
                 if (step < 1.4f) speed = Mathf.Lerp(speed, step / dt, 1f - Mathf.Exp(-12f * dt));
                 if (speed > (walking ? 0.25f : 0.5f)) movingUntil = now + 0.12f;
                 // 실제 빠르기에 발을 맞춰 미끄러져 보이지 않게 한다.
-                walkFrame += dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 1.6f);
+                walkFrame += dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 2.6f);
             }
             lastPosition = position;
             bool moving = walking = now < movingUntil;
@@ -211,7 +211,9 @@ namespace LineTacticsArt
                     Play(swing, seconds);
                     // 공격이 빠르면 동작도 빠르게 해서 끝까지 보이게 한다.
                     rate = Mathf.Max(1f, Length(swing) / seconds);
-                    attackAt = now;
+                    // 피해는 이미 들어갔다. 준비 동작을 건너뛰어 내지르는 때를 맞춘다.
+                    started = now - seconds * 0.35f;
+                    attackAt = now - 0.4f * 0.55f / rate;
                     swung = false;
                     striking = true;
                 }
@@ -233,14 +235,16 @@ namespace LineTacticsArt
             // 시전 중에는 계속 특수 동작
             bool casting = (spearman != null && spearman.isCasting) || (mage != null && mage.isCastingLava)
                 || (archer != null && archer.isCastingFire) || (shielder != null && (shielder.isSwitching || shielder.isStanceOn && !moving))
-                || (cavalry != null && cavalry.isRetreating);
+                || (cavalry != null && cavalry.isRetreating && !moving);
             if (casting)
             {
                 if (current != Anim.Special) Play(Anim.Special, 0.1f);
                 holdUntil = Mathf.Max(holdUntil, now + 0.05f);
             }
 
-            if (now < holdUntil) return;
+            // 때린 뒤 걷기 시작했으면 동작을 마저 기다리지 않는다. 기다리면 선 자세로 미끄러져 보인다.
+            bool swinging = current == Anim.Attack || current == Anim.Attack2 || current == Anim.Special && now - attackAt < 1f;
+            if (now < holdUntil && !(moving && !casting && swinging && now - attackAt > 0.3f / rate)) return;
 
             Anim next = moving ? Anim.Walk : Anim.Idle;
             building_ = false;

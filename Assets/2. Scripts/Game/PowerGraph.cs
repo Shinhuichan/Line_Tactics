@@ -11,8 +11,11 @@ public class PowerGraph
     private readonly System.Collections.Generic.List<float> a = new System.Collections.Generic.List<float>(), b = new System.Collections.Generic.List<float>();
     public float Top { get; private set; } // 세로축 맨 위 값
 
-    public PowerGraph(int width, int height)
+    private readonly bool output; // 전투력 대신 생산력을 그린다
+
+    public PowerGraph(int width, int height, bool output = false)
     {
+        this.output = output;
         this.width = width;
         this.height = height;
         pixels = new Color32[width * height];
@@ -26,13 +29,16 @@ public class PowerGraph
     {
         var mine = MatchStats.Sides[0];
         var theirs = MatchStats.Sides[1];
-        if (drawn == mine.power.Count && drawnA == mine.powerNow && drawnB == theirs.powerNow) return;
-        drawn = mine.power.Count;
-        drawnA = mine.powerNow;
-        drawnB = theirs.powerNow;
+        var listA = output ? mine.output : mine.power;
+        var listB = output ? theirs.output : theirs.power;
+        float nowA = output ? mine.outputNow : mine.powerNow, nowB = output ? theirs.outputNow : theirs.powerNow;
+        if (drawn == listA.Count && drawnA == nowA && drawnB == nowB) return;
+        drawn = listA.Count;
+        drawnA = nowA;
+        drawnB = nowB;
         a.Clear(); b.Clear();
-        a.AddRange(mine.power); b.AddRange(theirs.power);
-        a.Add(mine.powerNow); b.Add(theirs.powerNow); // 맨 오른쪽은 지금 값
+        a.AddRange(listA); b.AddRange(listB);
+        a.Add(nowA); b.Add(nowB); // 맨 오른쪽은 지금 값
         Top = GraphPainter.Ceiling(GraphPainter.Peak(a, b));
         GraphPainter.Paint(pixels, width, height, a, b, mine.lostMarks, theirs.lostMarks, Mine, Theirs);
         Picture.SetPixels32(pixels);

@@ -1,0 +1,572 @@
+using System;
+using System.Globalization;
+using System.Text;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// 1대1 멀티 대전의 진행: 누가 어느 자리에 있는지, 명령을 어디로 보낼지, 일시정지, 끊김, 끝.
+// 방장 PC(Host)가 모든 계산을 한다. 상대(Guest)와 관전자(Watcher)의 PC는 받은 상태를 그리기만 한다(Puppet).
+// 상대 PC에서는 편이 뒤바뀌어 자기가 "Player"로 보이므로, 혼자 할 때의 화면을 그대로 쓴다.
+public static class Versus
+{
+    public enum Side { None, Host, Guest, Watcher }
+    public static Side Me { get; private set; }
+    public static NetRoom Room;
+
+    public static bool Active => Me != Side.None;
+    public static bool Hosting => Me == Side.Host;
+    public static bool Puppet => Me == Side.Guest || Me == Side.Watcher;
+    public static bool Watching => Me == Side.Watcher;
+
+    // 그 편을 사람이 지휘하는가
+    public static bool Human(string team) => team == "Enemy" ? Hosting : !PlayerBot.AutoPlaying;
+
+    // ───────── 명령 ─────────
+    // 상대 PC에서는 명령을 방장에게 보내고 true를 돌려준다. 그러면 자기 화면에서는 아무것도 바꾸지 않는다.
+    public static bool Relay(NetCommand.Kind kind, int number = 0, int extra = 0, string id = "")
+    {
+        if (!Puppet) return false;
+        if (Me == Side.Guest && Room != null && Room.Alive && !Over) Room.ToHost("CMD " + NetCommand.Of(kind, number, extra, id).Encode());
+        return true;
+    }
+
+    // 명령이 받아들여졌다는 소리와 깃발을 그 명령을 내린 사람에게만 낸다.
+    public static void Cue(string team, Signals.Kind kind, Vector3 at, Vector3? from = null)
+    {
+        if (team != "Enemy") { Signals.Raise(kind, at, from); return; }
+        if (!Hosting || Room == null) return;
+        string line = $"CUE {(int)kind} {Num(at.x)} {Num(-at.y)}";
+        if (from.HasValue) line += $" {Num(from.Value.x)} {Num(-from.Value.y)}";
+        Room.ToGuest(line, true);
+    }
+
+    public static void Toast(string team, string message)
+    {
+        if (team != "Enemy") { if (UIManager.I != null) UIManager.I.ShowToast(message); return; }
+        if (Hosting && Room != null) Room.ToGuest("TOAST " + Convert.ToBase64String(Encoding.UTF8.GetBytes(message)), true);
+    }
+
+    private static string Num(float v) => v.ToString("0.##", CultureInfo.InvariantCulture);
+    private static float Num(string s) => float.TryParse(s, NumberStyles.Float, CultureInfo.InvariantCulture, out float v) ? v : 0f;
+
+    // ───────── 일시정지와 끊김 ─────────
+    public const int PAUSES = 3;
+    public const float PAUSE_LIMIT = 30f, WAIT_LIMIT = 30f, REDIAL = 2f;
+    public static readonly int[] PausesLeft = { PAUSES, PAUSES }; // 0 = 이 화면의 "Player", 1 = "Enemy"
+    public static int PausedBy { get; private set; } = -1;        // 멈춘 편. 아니면 -1
+    public static float PauseTime { get; private set; }           // 저절로 풀리기까지 남은 초
+    public static float WaitTime { get; private set; }            // 끊긴 상대를 기다리는 남은 초
+    public static bool Waiting => WaitTime > 0f;
+
+    // 멈춘 사람만 푼다. 한 사람이 세 번, 한 번에 30초까지.
+    public static bool TogglePause(string team)
+    {
+        if (!Hosting || Over || Waiting) return false;
+        int index = team == "Enemy" ? 1 : 0;
+        if (PausedBy == index) { Resume(); return true; }
+        if (PausedBy >= 0) { Toast(team, "상대가 멈춘 동안에는 풀 수 없습니다"); return false; }
+        if (PausesLeft[index] <= 0) { Toast(team, $"일시정지는 한 판에 {PAUSES}번까지입니다"); return false; }
+        PausesLeft[index]--;
+        PausedBy = index;
+        PauseTime = PAUSE_LIMIT;
+        Signal(Signals.Kind.Pause);
+        return true;
+    }
+
+    private static void Resume()
+    {
+        PausedBy = -1;
+        PauseTime = 0f;
+        Signal(Signals.Kind.Resume);
+    }
+
+    private static void Signal(Signals.Kind kind)
+    {
+        Cue("Player", kind, Vector3.zero);
+        Cue("Enemy", kind, Vector3.zero);
+    }
+
+    // ───────── 시작과 끝 ─────────
+    public static bool Over => GameManager.I != null && GameManager.I.IsGameOver;
+    public static bool Voided { get; private set; }     // 방장이 사라져 무효가 된 판
+    private static string voidWords = "";
+    public enum Cause { Razed, HostGaveUp, GuestGaveUp, GuestLeft, GuestLost }
+    public static Cause Ending { get; private set; }    // 어떻게 끝났는가
+
+    // 결과 화면의 첫 줄. 보는 사람의 자리에서 말한다.
+    public static string Headline(bool playerWon)
+    {
+        bool hostSide = Me != Side.Guest;
+        string host = Watching ? "방장" : hostSide ? "내" : "상대", guest = Watching ? "참가자" : hostSide ? "상대" : "내";
+        string how = Ending == Cause.HostGaveUp ? host + "가 항복했습니다" : Ending == Cause.GuestGaveUp ? guest + "가 항복했습니다"
+                   : Ending == Cause.GuestLeft ? guest + "가 경기에서 나갔습니다" : Ending == Cause.GuestLost ? guest + "의 연결이 돌아오지 않았습니다"
+                   : Watching ? "본진을 무너뜨렸습니다" : playerWon ? "상대 본진을 파괴했습니다" : "내 본진이 파괴되었습니다";
+        how = how.Replace("방장가", "방장이");
+        return (Watching ? playerWon ? "방장 승리: " : "참가자 승리: " : playerWon ? "승리: " : "패배: ") + how;
+    }
+    public static string LastWords = "";                // 로비로 돌아온 뒤 한 번 보여 줄 말
+    public static bool Received { get; private set; }   // 상대·관전 화면: 첫 상태를 받았다
+
+    private static int matchId;
+    private static bool pending;          // 장면을 새로 불러온 뒤 시작할 경기
+    private static int pendingPlayer, pendingEnemy;
+    private static Side pendingSide;
+    private static float sendIn, redialIn;
+    private static int tick;
+    private static string address = "";   // 다시 접속할 곳
+    private static string version = "";
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void Hook()
+    {
+        Me = Side.None;
+        Room = null;
+        pending = false;
+        SceneManager.sceneLoaded -= OnLoaded;
+        SceneManager.sceneLoaded += OnLoaded;
+    }
+
+    private static void OnLoaded(Scene scene, LoadSceneMode mode)
+    {
+        Me = Side.None; // 장면이 바뀌면 경기는 끝난 것이다. 새 경기는 Tick이 시작한다.
+        SceneManager.MoveGameObjectToScene(new GameObject("[Versus]", typeof(VersusRunner)), scene);
+    }
+
+    private static int redialPort; // 다시 접속할 문(인터넷 방은 이 PC 안의 터널 문)
+    public static void Remember(string where, string app) { address = where; version = app; redialPort = Port; }
+
+    // ───────── 인터넷 방(중계) ─────────
+    public static RelayTunnel Tunnel { get; private set; }
+    public static string RoomCode { get; private set; } = "";
+    public static bool Dialing => dialing != null;
+    private static RelayGate.Request dialing;
+    private static Action<RelayGate.Request> arrived;
+
+    public static void HostOnline(string app)
+    {
+        Leave();
+        LastWords = "";
+        if (RelayGate.Host == null) { LastWords = "이 빌드에는 인터넷 방 기능이 없습니다"; return; }
+        // 상대 1명, 관전 4명, 다시 접속하는 사람의 자리
+        Arrive(RelayGate.Host(1 + NetRoom.MAX_WATCHERS + 4), made =>
+        {
+            Room = NetRoom.Open(app, Port);
+            if (!Room.Alive) { made.Link.Dispose(); return; }
+            Tunnel = RelayTunnel.Host(made.Link, Port);
+            RoomCode = made.Code;
+        });
+    }
+
+    public static void JoinOnline(string app, string code, bool watch)
+    {
+        Leave();
+        LastWords = "";
+        if (RelayGate.Join == null) { LastWords = "이 빌드에는 인터넷 방 기능이 없습니다"; return; }
+        Arrive(RelayGate.Join(code), made =>
+        {
+            Tunnel = RelayTunnel.Client(made.Link);
+            address = "127.0.0.1";
+            version = app;
+            redialPort = Tunnel.Port;
+            Room = NetRoom.Join(app, address, watch, Tunnel.Port);
+        });
+    }
+
+    private static void Arrive(RelayGate.Request request, Action<RelayGate.Request> then)
+    {
+        dialing = request;
+        arrived = then;
+    }
+
+    private static void TickRelay()
+    {
+        if (dialing != null && dialing.Done)
+        {
+            var made = dialing;
+            var then = arrived;
+            dialing = null;
+            if (made.Link == null) LastWords = made.Words;
+            else then(made);
+        }
+        if (Tunnel == null) return;
+        Tunnel.Tick();
+        // 방장이 중계 자리를 잃으면(휴대폰이 다른 앱에 오래 있거나 인터넷이 끊기면) 방 코드는 더 쓸 수 없다.
+        if (!Tunnel.Broken || Room == null || Room.Me != NetRoom.Role.Host || !Room.Alive || Over) return;
+        if (Active)
+        {
+            MakeVoid("인터넷 연결이 끊겨 경기가 무효가 되었습니다");
+            Room.Dispose();
+        }
+        else
+        {
+            Leave();
+            LastWords = "인터넷 연결이 끊겼습니다. 방을 다시 만들어 주세요";
+        }
+    }
+
+    public static void Leave()
+    {
+        if (Room != null) Room.Dispose();
+        Room = null;
+        pending = false;
+        if (dialing != null) dialing.Cancelled = true; // 늦게 온 자리는 여는 쪽이 버린다
+        dialing = null;
+        if (Tunnel != null) Tunnel.Dispose(); // 방을 닫은 뒤에: 나간다는 인사가 건너간다
+        Tunnel = null;
+        RoomCode = "";
+    }
+
+    // 결과 화면이나 경기 중에서 로비로. 방도 함께 나간다.
+    public static void Quit(string words = "")
+    {
+        LastWords = words;
+        Leave();
+        Reload();
+    }
+
+    private static void Reload()
+    {
+        Me = Side.None;
+        if (GameManager.I != null) GameManager.I.RestartGame();
+    }
+
+    private static bool Fresh => GameManager.I != null && !GameManager.I.isGameStarted;
+
+    private static void Launch(Side side, int player, int enemy)
+    {
+        pendingSide = side;
+        pendingPlayer = player;
+        pendingEnemy = enemy;
+        pending = true;
+        if (!Fresh) Reload();
+    }
+
+    private static void StartPending()
+    {
+        pending = false;
+        Me = pendingSide;
+        Arena.Enabled = Arena.Running = false;
+        Challenge.Current = Practice.Current = -1;
+        Modes.Current = Modes.Kind.None;
+        PausesLeft[0] = PausesLeft[1] = PAUSES;
+        PausedBy = -1;
+        PauseTime = WaitTime = sendIn = 0f;
+        tick = 0;
+        Voided = Received = false;
+        Ending = Cause.Razed;
+        voidWords = "";
+        lostFor = redialIn = 0f;
+        NetMirror.Reset();
+        NetSnapshot.Reset();
+        Application.runInBackground = true;
+        GameManager.I.StartVersus((UnitRace)pendingPlayer, (UnitRace)pendingEnemy);
+        if (!Hosting) return;
+        // 두 사람이 똑같은 자원 규칙으로 시작한다.
+        if (EnemyResourceManager.I != null) EnemyResourceManager.I.PlayAsHuman();
+        UnitController.RivalStance = UnitController.PlayerStance = Stance.Auto;
+        TacticalCommandManager.Of("Enemy");
+        FogOfWar.Enabled = true;
+    }
+
+    // 방장: 다시 하기나 카운트다운이 끝나면 경기를 연다.
+    private static void OpenMatch()
+    {
+        matchId++;
+        Room.Begin($"START {matchId} {Room.HostRace} {Room.GuestRace}");
+        Launch(Side.Host, Room.HostRace, Room.GuestRace);
+    }
+
+    // GameManager가 판을 끝낸 직후 부른다.
+    public static void Finished(bool playerWon)
+    {
+        if (Me == Side.Watcher || !Active) return;
+        VersusRecord.Add(playerWon, GameManager.I.enemyRace);
+        if (!Hosting) return;
+        PausedBy = -1;
+        WaitTime = PauseTime = 0f;
+        MatchStats.Finish();
+        if (Room == null) return;
+        // 마지막 상태를 먼저 보내 결과 화면 뒤의 전장이 맞게 한다.
+        Room.ToGuest("SNAP " + NetSnapshot.Write(true));
+        Room.ToWatchers("SNAP " + NetSnapshot.Write(false));
+        string stats = NetSnapshot.WriteStats();
+        Room.ToGuest($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
+        Room.ToWatchers($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
+        Room.Finish($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
+    }
+
+    public static void Surrender()
+    {
+        if (Relay(NetCommand.Kind.Surrender)) return;
+        Ending = Cause.HostGaveUp;
+        GameManager.I.OnGameEnd(false);
+    }
+
+    private static bool keptAwake;
+
+    // 방에 있는 동안에는 휴대폰 화면이 꺼지지 않는다.
+    private static void KeepAwake(bool on)
+    {
+        if (on == keptAwake) return;
+        keptAwake = on;
+        Screen.sleepTimeout = on ? SleepTimeout.NeverSleep : SleepTimeout.SystemSetting;
+    }
+
+    private static double leftAt = -1;
+
+    // 휴대폰에서 다른 앱으로 가면 게임이 멈춘다. 돌아왔을 때 처리한다.
+    public static void Paused(bool away)
+    {
+        if (away) { leftAt = NetRoom.Now(); return; }
+        if (leftAt < 0 || Room == null) return;
+        double gone = NetRoom.Now() - leftAt;
+        leftAt = -1;
+        Room.Resume();
+        // 방장이 오래 비웠으면 상대 쪽은 이미 무효로 알고 있다. 방장도 같은 판정을 한다.
+        if (Hosting && !Over && !Voided && gone > WAIT_LIMIT)
+        {
+            MakeVoid("자리를 비운 시간이 길어 경기가 무효가 되었습니다");
+            Room.Dispose();
+        }
+    }
+
+    // ───────── 매 프레임 ─────────
+    public static void Tick(float dt)
+    {
+        dt = Mathf.Min(dt, 0.25f); // 휴대폰이 다른 앱에 있다 돌아온 첫 프레임에 대기 시간이 한꺼번에 흐르지 않게
+        if (pending && Fresh) StartPending();
+        TickRelay();
+        KeepAwake(Room != null || Dialing);
+        if (Room == null) return;
+        Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
+        Room.Tick();
+        if (Hosting) TickHost(dt);
+        else if (Room.Me == NetRoom.Role.Host)
+        {
+            if (Fresh && !pending && Room.CountedDown) OpenMatch();
+        }
+        else TickClient(dt);
+        if (!Room.Alive || Room.Me != NetRoom.Role.Host) return;
+        while (Room.Match.Count > 0)
+            if (Room.Match.Dequeue() == "LOBBY" && Hosting) { GoRoom(); return; }
+        if (Hosting && Over && Room.HasGuest && Room.MyAgain && Room.RivalAgain) OpenMatch();
+    }
+
+    // 방은 그대로 두고 대기실 화면으로 돌아간다.
+    private static void GoRoom()
+    {
+        pending = false;
+        if (!Fresh || Active) Reload();
+    }
+
+    private static void TickHost(float dt)
+    {
+        if (Voided) { Time.timeScale = 0f; return; }
+        if (!Over)
+        {
+            while (Room.Commands.Count > 0 && !Over)
+                if (NetCommand.TryDecode(Room.Commands.Dequeue(), out var command))
+                {
+                    if (command.kind == NetCommand.Kind.Surrender) Ending = Cause.GuestGaveUp;
+                    command.Apply("Enemy");
+                }
+            if (Over) return;
+            if (!Room.HasGuest)
+            {
+                if (Room.GuestLeft) { Ending = Cause.GuestLeft; GameManager.I.OnGameEnd(true); return; }
+                if (!Waiting) WaitTime = WAIT_LIMIT;
+                WaitTime -= dt;
+                if (WaitTime <= 0f) { WaitTime = 0f; Ending = Cause.GuestLost; GameManager.I.OnGameEnd(true); return; }
+            }
+            else if (Waiting) { WaitTime = 0f; Room.ToGuest($"START {matchId} {Room.HostRace} {Room.GuestRace}"); }
+            else if (PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
+
+            Time.timeScale = PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
+            if (Time.timeScale > 0f)
+            {
+                ArmySquads.Tick("Enemy");
+                ArmySquads.ClearEmpty("Enemy");
+            }
+        }
+        sendIn -= dt;
+        if (sendIn > 0f || Over) return;
+        sendIn = NetSnapshot.EVERY;
+        tick++;
+        Room.ToGuest("SNAP " + NetSnapshot.Write(true), true);
+        // 관전 화면은 한 번 걸러 보낸다. 사이는 받는 쪽이 부드럽게 잇는다.
+        if (tick % 2 != 0) return;
+        Room.ToWatchers("SNAP " + NetSnapshot.Write(false));
+        if (tick % 50 == 0) Room.ToWatchers("STATS " + NetSnapshot.WriteStats()); // 5초마다 기록과 전투력 흐름
+    }
+
+    private static void TickClient(float dt)
+    {
+        if (!Room.Alive && Active && !Over && !Voided && !Redial(dt)) return;
+        string last = null;
+        while (Room.Match.Count > 0)
+        {
+            string line = Room.Match.Dequeue();
+            if (line.StartsWith("SNAP ")) { last = line; continue; } // 밀렸으면 맨 나중 상태만 쓴다
+            if (last != null) { Show(last); last = null; }
+            var part = line.Split(' ');
+            switch (part[0])
+            {
+                case "START":
+                    if (part.Length != 4 || !int.TryParse(part[1], out int id) || !int.TryParse(part[2], out int host) || !int.TryParse(part[3], out int guest)) break;
+                    if (host < 0 || host > 2 || guest < 0 || guest > 2) break;
+                    if (Active && !Over && id == matchId) break; // 끊겼다가 돌아온 같은 경기
+                    matchId = id;
+                    if (Room.Me == NetRoom.Role.Guest) Launch(Side.Guest, guest, host); else Launch(Side.Watcher, host, guest);
+                    if (pending && Fresh) StartPending();
+                    if (pending) return; // 남은 줄은 장면을 불러온 뒤에 읽는다
+                    break;
+                case "CUE":
+                    if (!Active || part.Length < 4 || !int.TryParse(part[1], out int kind)) break;
+                    Vector3? from = part.Length >= 6 ? new Vector3(Num(part[4]), Num(part[5]), 0f) : (Vector3?)null;
+                    Signals.Raise((Signals.Kind)kind, new Vector3(Num(part[2]), Num(part[3]), 0f), from);
+                    break;
+                case "TOAST":
+                    if (Active && part.Length == 2 && Text(part[1], out string words)) Toast("Player", words);
+                    break;
+                case "STATS":
+                    if (Active && !Over && part.Length == 2) NetSnapshot.ReadStats(part[1], false);
+                    break;
+                case "OVER":
+                    if (!Active || Over || part.Length < 4) break;
+                    if (int.TryParse(part[2], out int why) && Enum.IsDefined(typeof(Cause), why)) Ending = (Cause)why;
+                    bool hostWon = part[1] == "1";
+                    NetSnapshot.ReadStats(part[3], Me == Side.Guest);
+                    GameManager.I.OnGameEnd(Me == Side.Guest ? !hostWon : hostWon);
+                    break;
+                case "LOBBY": GoRoom(); return;
+            }
+        }
+        if (last != null) Show(last);
+        if (Active && !Over) Time.timeScale = PausedBy >= 0 || Waiting || !Received || !Room.Alive ? 0f : 1f;
+    }
+
+    private static void Show(string line)
+    {
+        if (!Active) return;
+        if (NetSnapshot.Read(line.Substring(5), Me == Side.Guest)) Received = true;
+    }
+
+    // 상태에 실려 온 일시정지 정보
+    public static void Mirror(int pausedBy, float pauseTime, float waitTime, int mine, int theirs)
+    {
+        PausedBy = pausedBy;
+        PauseTime = pauseTime;
+        WaitTime = waitTime;
+        PausesLeft[0] = mine;
+        PausesLeft[1] = theirs;
+    }
+
+    private static bool Text(string code, out string text)
+    {
+        text = "";
+        if (code == "-") return true;
+        try { text = Encoding.UTF8.GetString(Convert.FromBase64String(code)); return true; }
+        catch (FormatException) { return false; }
+    }
+
+    private static float lostFor;
+
+    // 연결이 끊긴 상대: 30초 동안 같은 자리로 다시 접속해 본다. 방장이 사라졌으면 그 판은 무효다.
+    private static bool Redial(float dt)
+    {
+        Time.timeScale = 0f;
+        if (Room.Ended == NetRoom.End.HostLeft) { MakeVoid("방장이 나가 경기가 무효가 되었습니다"); return false; }
+        lostFor += dt;
+        redialIn -= dt;
+        if (lostFor > WAIT_LIMIT) { MakeVoid("방장과 연결이 끊겨 경기가 무효가 되었습니다"); return false; }
+        if (redialIn > 0f) return false;
+        redialIn = REDIAL;
+        Room = NetRoom.Join(version, address, Me == Side.Watcher, redialPort, Room.Token);
+        return false;
+    }
+
+    public static int Port = NetRoom.PORT; // 모의 시험은 다른 문을 쓴다
+    public static float RedialLeft => Me == Side.Guest || Me == Side.Watcher ? Mathf.Max(0f, WAIT_LIMIT - lostFor) : 0f;
+    public static bool Redialing => Puppet && !Over && !Voided && lostFor > 0f;
+    public static void Heard() => lostFor = 0f; // 상태를 다시 받았다
+
+    // 무효: 전적에 남기지 않고 전장을 세운 채 알린다.
+    private static void MakeVoid(string words)
+    {
+        Voided = true;
+        voidWords = words;
+        lostFor = 0f;
+        Time.timeScale = 0f;
+    }
+
+    // 결과 화면 아래에 적을 방의 사정
+    public static string RoomLine
+    {
+        get
+        {
+            if (Room == null || !Room.Alive) return "방이 닫혔습니다";
+            if (Watching) return "두 사람이 다시 시작하면 이어서 관전합니다";
+            if (Me == Side.Host && !Room.HasGuest) return "상대가 방에 없습니다";
+            return Room.RivalAgain ? "상대가 다시 하기를 눌렀습니다" : "둘 다 다시 하기를 누르면 같은 종족으로 바로 시작합니다";
+        }
+    }
+
+    // 화면 가운데에 띄울 말. 없으면 null
+    public static string Notice
+    {
+        get
+        {
+            if (!Active || Over) return null;
+            if (Voided) return voidWords;
+            if (Redialing) return $"연결이 끊겨 다시 잇는 중입니다 ({Mathf.CeilToInt(RedialLeft)}초)";
+            if (Puppet && !Received) return Watching && Room != null && Room.DelayWatchers ? "관전 화면은 30초 늦게 시작합니다" : "전장을 받는 중입니다";
+            if (Waiting) return $"상대의 연결이 끊겼습니다. 기다리는 중 ({Mathf.CeilToInt(WaitTime)}초)";
+            if (PausedBy >= 0)
+            {
+                string who = Watching ? PausedBy == 0 ? "방장이" : "참가자가" : PausedBy == 0 ? "내가" : "상대가";
+                return $"{who} 멈췄습니다 ({Mathf.CeilToInt(PauseTime)}초 뒤 계속)";
+            }
+            return null;
+        }
+    }
+}
+
+// 멀티 대전 전적. 봇과 싸운 기록, 업적과 섞지 않는다.
+public static class VersusRecord
+{
+    private const string WIN = "lt.versus.win", LOSE = "lt.versus.lose";
+    public static int Wins => PlayerPrefs.GetInt(WIN, 0);
+    public static int Losses => PlayerPrefs.GetInt(LOSE, 0);
+
+    public static void Add(bool won, UnitRace against)
+    {
+        Bump(won ? WIN : LOSE);
+        Bump((won ? WIN : LOSE) + "." + (int)against);
+        PlayerPrefs.Save();
+    }
+
+    private static void Bump(string key) => PlayerPrefs.SetInt(key, PlayerPrefs.GetInt(key, 0) + 1);
+
+    public static string Line(int race = -1)
+    {
+        string tail = race < 0 ? "" : "." + race;
+        int w = PlayerPrefs.GetInt(WIN + tail, 0), l = PlayerPrefs.GetInt(LOSE + tail, 0);
+        return $"{w}승 {l}패";
+    }
+}
+
+// 장면마다 하나씩 있어 방과 경기를 돌린다. 다른 것들보다 먼저 돌아 그 프레임의 상태를 맞춘다.
+[DefaultExecutionOrder(-500)]
+public class VersusRunner : MonoBehaviour
+{
+    private void Update()
+    {
+        Versus.Tick(Time.unscaledDeltaTime);
+        if (Versus.Puppet) NetMirror.Frame(Time.deltaTime);
+    }
+
+    private void OnApplicationPause(bool away) => Versus.Paused(away);
+
+    // 게임을 끄면 상대에게 나갔다고 알린다.
+    private void OnApplicationQuit() => Versus.Leave();
+}

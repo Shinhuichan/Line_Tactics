@@ -77,7 +77,12 @@ public class MenuUI : MonoBehaviour
         CaptureKey();
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
-        if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
+        if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);
+        if (page == Page.Codex && tab < 3)
+        {
+            int step = Input.GetKeyDown(KeyCode.RightArrow) ? 1 : Input.GetKeyDown(KeyCode.LeftArrow) ? -1 : 0;
+            if (step != 0) Turn(step);
+        }
     }
 
     private void Toggle(Page next)
@@ -87,7 +92,7 @@ public class MenuUI : MonoBehaviour
         if (page == Page.None)
         {
             timeBefore = Time.timeScale;
-            Time.timeScale = 0f;
+            if (!Versus.Active) Time.timeScale = 0f; // 멀티 대전은 창을 열어도 멈추지 않는다
             GameSettings.MenuOpen = true;
         }
         page = next;
@@ -103,7 +108,7 @@ public class MenuUI : MonoBehaviour
         rebinding = false;
         Save();
         if (shade != null) Destroy(shade.gameObject);
-        Time.timeScale = timeBefore;
+        if (!Versus.Active) Time.timeScale = timeBefore;
         GameSettings.MenuOpen = false;
     }
 
@@ -172,14 +177,16 @@ public class MenuUI : MonoBehaviour
 
     private void DrawCodex()
     {
-        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드" };
+        if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); detailed = PlayerPrefs.GetInt("lt.codex.detail", 0) == 1; }
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
         for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
             Ltk.Button(body, i * 186f, 0f, 178f, 48f, tabs[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { tab = index; chosen = null; Draw(); });
+                       () => { tab = index; chosen = null; PlayerPrefs.SetInt("lt.codex.tab", index); Draw(); });
         }
         if (tab == 3) { DrawUpgrades(); return; }
+        if (tab == 4) { DrawDex(); return; }
 
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
@@ -196,6 +203,88 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Detail(current, entries);
+    }
+
+    // 방향키로 항목 넘기기
+    private void Turn(int step)
+    {
+        var entries = Entries((UnitRace)tab);
+        if (entries.Count == 0) return;
+        int at = Mathf.Max(0, entries.FindIndex(e => e.data == chosen));
+        chosen = entries[(at + step + entries.Count) % entries.Count].data;
+        Draw();
+    }
+
+    private int dexRace = -1, dexPlan;
+    private bool tabLoaded;
+
+    // ───────── 전략 도감 ─────────
+    private void DrawDex()
+    {
+        string[] races = { "휴머닉", "데모닉", "엔젤릭" };
+        if (dexRace < 0) { dexRace = StrategyDex.LastRace; dexPlan = StrategyDex.LastPlan; }
+        for (int i = 0; i < 3; i++)
+        {
+            int index = i;
+            var each = (UnitRace)i;
+            Ltk.Button(body, i * 222f, 60f, 214f, 48f, $"{races[i]} {StrategyDex.Count(each, StrategyDex.BEATEN)}/{StrategyBook.Of(each).Length}",
+                       dexRace == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { dexRace = index; dexPlan = 0; Draw(); });
+        }
+        Ltk.Text(body, 686f, 68f, 680f, 34f, "숫자는 이겨 본 전략 수입니다. 직접 싸운 판만 남습니다.", 19f, Ltk.Ink);
+
+        var race = (UnitRace)dexRace;
+        var plans = StrategyBook.Of(race);
+        dexPlan = Mathf.Clamp(dexPlan, 0, plans.Length - 1);
+        for (int i = 0; i < plans.Length; i++)
+        {
+            int index = i;
+            int state = StrategyDex.State(race, plans[i].name);
+            string label = state == StrategyDex.UNKNOWN ? "? ? ?" : plans[i].name + (state == StrategyDex.BEATEN ? "  (승)" : "");
+            Ltk.Button(body, 0f, 120f + i * 62f, 420f, 54f, label, i == dexPlan ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { dexPlan = index; Draw(); });
+        }
+
+        var plan = plans[dexPlan];
+        int known = StrategyDex.State(race, plan.name);
+        var card = Ltk.Box(body, 440f, 120f, 928f, 620f, Ltk.Card).transform;
+        if (known == StrategyDex.UNKNOWN)
+        {
+            Ltk.Text(card, 30f, 30f, 860f, 40f, "아직 만나지 못한 전략입니다", 28f, Ltk.Ink);
+            Ltk.Text(card, 30f, 90f, 860f, 40f, "이 종족의 적과 싸우면 하나씩 열립니다.", 22f, Ltk.Ink);
+            return;
+        }
+        Ltk.Text(card, 30f, 24f, 560f, 46f, plan.name, 34f, Ltk.Ink);
+        Ltk.Text(card, 600f, 32f, 298f, 34f, $"상대 전적 {StrategyDex.Wins(race, plan.name)}승 {StrategyDex.Losses(race, plan.name)}패", 22f, Ltk.Ink, TextAlignmentOptions.Right);
+        Ltk.Text(card, 30f, 80f, 860f, 34f, $"승부 방식: {plan.finisher}" + (known == StrategyDex.BEATEN ? $"   특징: {StrategyDex.Counter(plan.counter)}" : ""), 22f, Ltk.Ink);
+        string[] stages = { "초반 (0~5분)", "중반 (5~12분)", "후반 (12분~)" };
+        for (int i = 0; i < 3; i++)
+        {
+            float y = 132f + i * 160f;
+            Ltk.Text(card, 30f, y, 860f, 34f, stages[i], 24f, Ltk.Ink);
+            bool open = i == 0 || known == StrategyDex.BEATEN;
+            var words = Ltk.Text(card, 30f, y + 38f, 868f, 110f,
+                                 open ? "병력: " + StrategyDex.Mix(plan.phases[i].mix, UnitName) + "\n연구: " + Studies(plan.phases[i].upgrades)
+                                      : "이 전략을 이기면 열립니다.", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            words.textWrappingMode = TextWrappingModes.Normal;
+        }
+    }
+
+    private static string UnitName(UnitType type)
+    {
+        Angelic.Install();
+        var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(type) : null;
+        return data != null ? data.unitName : type.ToString();
+    }
+
+    private static string Studies(string upgrades)
+    {
+        var names = new List<string>();
+        foreach (var key in upgrades.Split(','))
+        {
+            var upgrade = StrategyBook.Upgrade(key.Trim());
+            if (upgrade != null) names.Add(upgrade.upgradeName);
+        }
+        return names.Count > 0 ? string.Join(", ", names) : "없음";
     }
 
     private static UnitData boneArcher;
@@ -230,12 +319,17 @@ public class MenuUI : MonoBehaviour
         image.raycastTarget = false;
     }
 
+    private bool detailed; // 능력치 대신 자세한 설명
+
     private void Detail(Entry entry, List<Entry> all)
     {
         var d = entry.data;
         var card = Ltk.Box(body, 676f, 60f, 692f, 690f, Ltk.Card).transform;
         Icon(card, 22f, 22f, 150f, d.icon);
-        Ltk.Text(card, 190f, 22f, 480f, 48f, d.unitName, 34f, Ltk.Ink);
+        Ltk.Text(card, 190f, 22f, 300f, 48f, d.unitName, 34f, Ltk.Ink);
+        string guide = entry.kind == "본진" || entry.kind == "확장 거점" ? UnitGuide.Base(entry.kind == "확장 거점", d.race) : UnitGuide.Of(d.type);
+        if (guide != null)
+            Ltk.Button(card, 500f, 22f, 170f, 46f, detailed ? "능력치 보기" : "자세한 설명", Ltk.Gold, Ltk.Ink, () => { detailed = !detailed; PlayerPrefs.SetInt("lt.codex.detail", detailed ? 1 : 0); Draw(); }, 20f);
 
         var tags = new List<(string, Color)> { (entry.kind, Ltk.Purple) };
         bool idle = UnitKinds.CannotAttack(d.type) || entry.kind == "본진" || entry.kind == "확장 거점";
@@ -269,14 +363,25 @@ public class MenuUI : MonoBehaviour
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
 
+        if (detailed && guide != null)
+        {
+            var guideText = Ltk.Text(card, 22f, 176f, 648f, 500f, guide, 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            guideText.textWrappingMode = TextWrappingModes.Normal;
+            guideText.enableAutoSizing = true;
+            guideText.fontSizeMin = 17f;
+            guideText.fontSizeMax = 20f;
+            return;
+        }
+
         var about = Ltk.Text(card, 22f, 188f, 648f, 110f,
                              (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + Source(d.type), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         about.textWrappingMode = TextWrappingModes.Normal;
 
         // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
         float y = 314f;
-        Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
-        if (d.shield > 0f) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
+        if (UnitKinds.IsCastle(d.type)) { Ltk.Text(card, 22f, y, 648f, 32f, "무적이라 체력과 보호막이 없습니다", 20f, Ltk.Ink); y += 36f; }
+        else Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
+        if (d.shield > 0f && !UnitKinds.IsCastle(d.type)) Bar(card, ref y, "보호막", d.shield, Max(all, building, u => u.shield), Ltk.Blue, $"{d.shield:0}");
         Bar(card, ref y, "방어력", d.defense, Max(all, building, u => u.defense), Ltk.Blue, $"{d.defense:0}");
         if (building) return;
         if (idle)
@@ -388,7 +493,7 @@ public class MenuUI : MonoBehaviour
             { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞, 모든 거점 버티기 (안에서 회복)" },
             { $"{Hotkeys.Name(Hotkeys.Act.Advance)} / {Hotkeys.Name(Hotkeys.Act.Retreat)}", "전진, 후퇴" }, { Hotkeys.Name(Hotkeys.Act.Lane), "갈래 바꾸기" },
             { $"{Hotkeys.Name(Hotkeys.Act.HoldTop)} / {Hotkeys.Name(Hotkeys.Act.HoldBottom)}", "위쪽, 아래쪽 버티기" },
-            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { $"{Hotkeys.Name(Hotkeys.Act.Tower)} / {Hotkeys.Name(Hotkeys.Act.Stance)}", "감시탑으로, 교전 방식" }, { "Space / Tab", "일시정지, 배속" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 수비병" }, { $"{Hotkeys.Name(Hotkeys.Act.Tower)} / {Hotkeys.Name(Hotkeys.Act.Stance)}", "감시탑으로, 교전 방식" }, { "Space / Tab", "일시정지, 배속" },
             { "WASD / 휠 / X", "이동, 확대·축소, 중앙" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
             { $"{Hotkeys.Name(Hotkeys.Act.Produce)}+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };
@@ -407,7 +512,7 @@ public class MenuUI : MonoBehaviour
                    () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
         Ltk.Button(right, 346f, 674f, 306f, 56f, $"할 일 표시: {(Todo.Enabled ? "켬" : "끔")}", Ltk.Paper, Ltk.Ink,
                    () => { Todo.Enabled = !Todo.Enabled; Draw(); }, 22f);
-        if (GameManager.I != null && GameManager.I.isGameStarted)
+        if (GameManager.I != null && GameManager.I.isGameStarted && !Versus.Active) // 멀티 대전은 혼자 다시 시작할 수 없다
             Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });
         Ltk.Button(right, 448f, 600f, 204f, 58f, armed == 2 ? "한 번 더: 종료" : "게임 종료", Ltk.Red, Ltk.Cream,

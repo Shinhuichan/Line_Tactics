@@ -17,8 +17,41 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
 
     private float timer = 0f;
 
+    // 멀티 대전에서 사람이 지휘하는 상대: 자원 규칙을 내 편과 똑같이 맞춘다.
+    public void PlayAsHuman()
+    {
+        var mine = ResourceManager.I;
+        if (mine == null) return;
+        maxIron = mine.maxIron;
+        maxOil = mine.maxOil;
+        currentIron = mine.currentIron;
+        currentOil = mine.currentOil;
+        useAutoRegen = true;
+        regenInterval = mine.ironRegenInterval;
+        ironRegenAmount = mine.ironRegenAmount;
+        timer = 0f;
+    }
+
+    public void Mirror(int iron, int oil) { currentIron = iron; currentOil = oil; }
+
+    // 버티기로 자원이 다섯 배가 되는 때
+    private static bool Holding => Versus.Human("Enemy")
+        ? LaneHold.Both("Enemy") || TacticalCommandManager.Of("Enemy").currentState == TacticalState.Siege
+        : EnemyBot.enemyState == TacticalState.Siege;
+
+    private int baseIron, baseOil;
+
+    // 보관량을 처음 크기의 bonus 비율만큼 늘린다.
+    public void Expand(float bonus)
+    {
+        if (baseIron == 0) { baseIron = maxIron; baseOil = maxOil; }
+        maxIron += Mathf.RoundToInt(baseIron * bonus);
+        maxOil += Mathf.RoundToInt(baseOil * bonus);
+    }
+
     void Update()
     {
+        if (Versus.Puppet) return;
         if (useAutoRegen && currentIron < maxIron)
         {
             timer += Time.deltaTime;
@@ -29,8 +62,7 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
                 // 🏰 [신규] 적군도 농성 모드면 자원 수급 5배
                 int amountToAdd = ironRegenAmount;
 
-                // EnemyBot.enemyState는 static 변수이므로 바로 접근 가능
-                if (EnemyBot.enemyState == TacticalState.Siege)
+                if (Holding)
                 {
                     amountToAdd *= 5;
                 }

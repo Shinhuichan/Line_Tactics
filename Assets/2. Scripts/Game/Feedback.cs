@@ -11,7 +11,7 @@ public class Feedback : MonoBehaviour
     private AudioClip command, alert, refuse, crash, hit, done;
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
     private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan, recovered, joined;
-    private AudioClip queued, cancelled, construct, study, pause, resume, siege, brace, razed;
+    private AudioClip crumble, whoosh, guessed, queued, cancelled, construct, study, pause, resume, siege, brace, razed;
     // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
     private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
     private AudioClip bornDeep, bornBright, bornHeavy;
@@ -75,6 +75,9 @@ public class Feedback : MonoBehaviour
         resume = Notes("resume", 0.06f, 440f, 660f);
         siege = Notes("siege", 0.14f, 392f, 523f, 392f, 523f); // 내 거점이 공격받음
         brace = Tone("brace", 0.22f, 220f, 180f, 0.25f);    // 버티기 명령
+        crumble = Tone("crumble", 0.5f, 160f, 40f, 0.9f);   // 길목 건물이 무너짐
+        whoosh = Tone("whoosh", 0.4f, 300f, 900f, 0.95f);   // 관전 카메라가 멀리 날아감
+        guessed = Notes("guessed", 0.11f, 659f, 784f, 1046f); // 승자 예상 적중
         razed = Notes("razed", 0.12f, 784f, 988f, 1175f);   // 적 거점을 부숨
         foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud })
             variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f) };
@@ -103,7 +106,7 @@ public class Feedback : MonoBehaviour
     private void OnBorn(UnitController unit)
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f) return;
+        if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f || Versus.Puppet && !Versus.Received) return;
         if (unit != null && unit.CompareTag("Player") && !unit.IsStaticUnit && !UnitKinds.IsDrone(unit.unitType))
             Play(Heavy(unit.unitType) ? bornHeavy : game.playerRace == UnitRace.Demonic ? bornDeep : game.playerRace == UnitRace.Angelic ? bornBright : born, 0.3f);
     }
@@ -111,7 +114,8 @@ public class Feedback : MonoBehaviour
     private void OnFallen(UnitController unit)
     {
         if (unit == null || !OnScreen(unit.transform.position)) return;
-        if (unit.unitType == UnitType.Bomber) PlayAt(boom, 0.6f, unit.transform.position);
+        if (UnitKinds.IsWork(unit.unitType)) PlayAt(crumble, 0.55f, unit.transform.position);
+        else if (unit.unitType == UnitType.Bomber) PlayAt(boom, 0.6f, unit.transform.position);
         else if (unit.CompareTag("Player")) PlayAt(Heavy(unit.unitType) ? groan : thud, 0.3f, unit.transform.position);
     }
 
@@ -308,6 +312,8 @@ public class Feedback : MonoBehaviour
                 if (from.HasValue) Arrows(from.Value, position);
                 break;
             case Signals.Kind.Alert: Play(alert, 0.6f); break;
+            case Signals.Kind.Swoosh: Play(whoosh, 0.14f); break;
+            case Signals.Kind.Guessed: Play(guessed, 0.6f); break;
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
@@ -373,7 +379,7 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         Din();
-        if (Input.GetKeyDown(KeyCode.M))
+        if (Input.GetKeyDown(KeyCode.M) && !LobbyUI.Typing)
         {
             GameSettings.Muted = !GameSettings.Muted;
             if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.Muted ? "소리 끔 (M: 다시 켜기)" : "소리 켬");

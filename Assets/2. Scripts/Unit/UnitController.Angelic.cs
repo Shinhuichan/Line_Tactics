@@ -90,11 +90,21 @@ public partial class UnitController
 
     public bool Dazzled => Time.time < dazzledUntil;
 
+    // 거인병은 덩치가 커서 공중만 베는 공격에도 맞는다.
+    public static bool Tall(UnitController u) => u.unitType == UnitType.Giant;
+
+    public const float GUARD_ZONE = 7.5f; // 거점 원(지름 15)의 반지름
+
+    // 수비병은 자기 거점 원 안에 들어온 적만 친다.
+    private bool OutsidePost(UnitController target) => IsStaticUnit && castleHome != null &&
+        ((Vector2)(target.transform.position - castleHome.transform.position)).sqrMagnitude > GUARD_ZONE * GUARD_ZONE;
+
     public bool CanHit(UnitController target)
     {
+        if (OutsidePost(target)) return false;
         if (UnitKinds.IsCastle(target.unitType)) return false; // 성채 유닛은 대상이 될 수 없다
         if (target.isFlyingUnit) return (isRangedUnit && unitType != UnitType.Luminar) || unitType == UnitType.SkyBlade;
-        return unitType != UnitType.SkyBlade;
+        return unitType != UnitType.SkyBlade || Tall(target);
     }
 
     private int AlliesWithin(float radius)
@@ -348,7 +358,7 @@ public partial class UnitController
         float best = 8f;
         foreach (var u in activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag(enemyTag) || !u.isFlyingUnit) continue;
+            if (u == null || u.isDead || !u.CompareTag(enemyTag) || !(u.isFlyingUnit || Tall(u))) continue;
             float d = Vector3.Distance(u.transform.position, transform.position);
             if (d < best) { best = d; next = u; }
         }

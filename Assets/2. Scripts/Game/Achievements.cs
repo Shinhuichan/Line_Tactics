@@ -19,11 +19,12 @@ public static class Achievements
         new Entry("population", "대군", "인구 120 도달"),
         new Entry("doctrine", "두 갈래 가르침", "한 종족의 교리 두 가지를 모두 연구해 보기 (두 판에 걸쳐)"),
         new Entry("workers", "빈틈없는 살림", "일꾼을 한 명도 잃지 않고 승리"),
-        new Entry("nocastle", "맨몸의 성", "성채 유닛 없이 승리"),
+        new Entry("nocastle", "맨몸의 성", "수비병 없이 승리"),
         new Entry("hard", "강적을 넘어", "어려움 난이도에서 승리"),
         new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
         new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),
         new Entry("challenges", "도전자", "도전 과제를 모두 성공"),
+        new Entry("strategist", "전략가", "한 종족 봇의 전략을 모두 이겨 보기"),
     };
 
     private static readonly string[][] DOCTRINES =
@@ -69,13 +70,21 @@ public static class Achievements
             if (Difficulty.Current == Difficulty.Level.Hard) Grant("hard");
             if (seconds >= 1200) Grant("long");
         }
+        Strategist();
         PlayerPrefs.Save();
+    }
+
+    // 전략 도감에 기록한 다음에 부른다.
+    public static void Strategist()
+    {
+        for (int i = 0; i < 3; i++)
+            if (StrategyDex.Complete((UnitRace)i)) Grant("strategist");
     }
 
     // 경기 도중에 채운 업적은 바로 알려 준다.
     public static void Progress()
     {
-        if (Arena.Enabled || Challenge.Active || Practice.Active || Modes.Active) return;
+        if (Arena.Enabled || Versus.Active || Challenge.Active || Practice.Active || Modes.Active) return;
         var me = MatchStats.Sides[0];
         int before = Fresh.Count;
         if (me.peakOutposts >= 4) Grant("outposts");

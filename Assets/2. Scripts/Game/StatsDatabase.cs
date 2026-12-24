@@ -18,6 +18,7 @@ public static class StatsDatabase
     {
         public string race, control;
         public int games, wins, losses, army, workers, lostArmy, lostWorkers, kills, outpostsBuilt, outpostsLost, peakArmy;
+        public int peakSum, peakGames; // 판마다의 최대 병력을 더한 값(평균용, 이 값을 적기 시작한 판부터)
         public long iron, oil, damage, seconds;
         public List<UnitRow> units = new List<UnitRow>(); // died: 내 유닛의 사망, defeated: 내가 쓰러뜨린 상대 유닛
     }
@@ -121,6 +122,8 @@ public static class StatsDatabase
         row.outpostsBuilt += side.outpostsBuilt;
         row.outpostsLost += side.outpostsLost;
         row.peakArmy = Mathf.Max(row.peakArmy, side.peakArmy);
+        row.peakSum += side.peakArmy;
+        row.peakGames++;
         row.seconds += seconds;
         foreach (var pair in side.made) Unit(row, pair.Key).produced += pair.Value;
         foreach (var pair in side.died) Unit(row, pair.Key).died += pair.Value;
@@ -177,6 +180,8 @@ public static class StatsDatabase
             total.lostArmy += r.lostArmy; total.lostWorkers += r.lostWorkers;
             total.outpostsBuilt += r.outpostsBuilt; total.outpostsLost += r.outpostsLost;
             total.peakArmy = Mathf.Max(total.peakArmy, r.peakArmy);
+            total.peakSum += r.peakSum;
+            total.peakGames += r.peakGames;
             foreach (var u in r.units)
             {
                 var sum = Unit(total, u.name);

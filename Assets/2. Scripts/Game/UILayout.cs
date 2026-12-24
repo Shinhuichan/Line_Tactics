@@ -62,13 +62,14 @@ public class UILayout : MonoBehaviour
         public void OnPointerClick(PointerEventData e)
         {
             if (SpawnManager.I == null || unit == null) return;
-            if (e.button == PointerEventData.InputButton.Left)
+            bool cancel = e.button == PointerEventData.InputButton.Right || TouchInput.LongPressed; // 길게 누르면 예약 취소
+            if (!cancel && e.button == PointerEventData.InputButton.Left)
             {
                 bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
                 if (!shift) return; // 한 번 누른 것은 버튼이 처리한다
                 for (int i = 0; i < 4; i++) SpawnManager.I.SpawnUnit(unit.unitIndex);
             }
-            else if (e.button == PointerEventData.InputButton.Right)
+            else if (cancel)
             {
                 var data = SpawnManager.I.GetUnitData(unit.unitIndex);
                 var orders = SpawnManager.I.Orders("Player");
@@ -661,7 +662,7 @@ public class UILayout : MonoBehaviour
             if (details && b.Cracked) tag.text += " · 균열(수리 불가)";
             else if (details && Time.time - b.workerRepairAt < 0.5f) tag.text += " · 수리 중";
             int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
-            if (guards > 0) tag.text += $" · 성채 {guards}";
+            if (guards > 0) tag.text += $" · 수비병 {guards}명";
             bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
             if (rich && !details) tag.text += "\n<size=75%>자원 2배</size>";
             // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 관전할 때만 적는다.
@@ -736,6 +737,7 @@ public class UILayout : MonoBehaviour
             text.enableAutoSizing = true;
             text.fontSizeMin = 11f;
             text.fontSizeMax = size;
+            if (text.text == null) text.text = ""; // 글을 한 번도 넣지 않은 글자칸은 text가 비어 있지 않고 null이다
             if (text.text.EndsWith("\n")) text.text = text.text.TrimEnd();
             if (inButton) text.margin = new Vector4(3f, 2f, 3f, 2f);
 
@@ -797,7 +799,7 @@ public class UILayout : MonoBehaviour
                 var count = dashboard.Find("TitleUI/Txt_IdleWorker");
                 var idle = count != null ? count.GetComponent<TMP_Text>() : null;
                 var face = foldLabel.transform.parent.GetComponent<Image>();
-                if (face != null) face.color = !workersOpen && idle != null && !idle.text.EndsWith(" 0") ? Ltk.Red : Ltk.Gold;
+                if (face != null) face.color = !workersOpen && idle != null && idle.text != null && !idle.text.EndsWith(" 0") ? Ltk.Red : Ltk.Gold;
             }
         }
 

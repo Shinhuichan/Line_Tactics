@@ -6,16 +6,16 @@ public enum Stance { Auto, Focus, Spread }
 
 public partial class UnitController
 {
-    public static Stance PlayerStance = Stance.Auto;
+    public static Stance PlayerStance = Stance.Auto, RivalStance = Stance.Auto; // RivalStance는 멀티 대전의 상대 편
     public static string StanceName(Stance s) => s == Stance.Focus ? "집중" : s == Stance.Spread ? "분산" : "자동";
 
     private const float SPLASH_SIGHT = 9f, ELBOW = 1.1f, SPREAD_SPEED = 1.4f, LOOK_EVERY = 0.25f;
-    private static readonly UnitController[] focused = new UnitController[12]; // 분대별로 함께 치는 대상
+    private static readonly UnitController[] focused = new UnitController[MARCHES]; // 분대별로 함께 치는 대상
     private float nextLook;
     private bool splashNear;
     private Vector3 elbow; // 서로 벌어지는 방향
 
-    private Stance MyStance => CompareTag("Player") && !PlayerBot.AutoPlaying ? PlayerStance : Stance.Auto;
+    private Stance MyStance => CompareTag("Player") ? PlayerBot.AutoPlaying ? Stance.Auto : PlayerStance : Versus.Hosting ? RivalStance : Stance.Auto;
     private bool Spreading => MyStance == Stance.Spread || MyStance == Stance.Auto && splashNear;
 
     private int FocusKey()

@@ -60,6 +60,7 @@ public class UnitSpawnButton : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
     void OnClick()
     {
+        if (TouchInput.LongPressed) return; // 길게 누르기는 예약 취소다
         if (SpawnManager.I != null)
         {
             SpawnManager.I.SpawnUnit(unitIndex);
