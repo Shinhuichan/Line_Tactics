@@ -10,7 +10,9 @@ public static class GameRules
     public const float SIEGE_DECAY_START = 20f * 60f;   // 20분
     public const float SIEGE_DECAY_PER_MINUTE = 0.2f;   // 1분마다 성채가 받는 피해 +20%
 
-    public static float BuildSeconds(UnitType type)
+    public static float BuildSeconds(UnitType type) => BaseSeconds(type) * (UnitKinds.IsWorker(type) ? 1f : Challenge.BuildScale);
+
+    private static float BaseSeconds(UnitType type)
     {
         switch (type)
         {

@@ -386,7 +386,7 @@ public class UILayout : MonoBehaviour
             var holder = new GameObject("LtkRoadWork", typeof(RectTransform)).GetComponent<RectTransform>();
             holder.SetParent(bar.parent, false);
             Place(holder, MARGIN, SIDE_Y + 152f, 180f, 70f);
-            Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)} ({Hotkeys.Name(Hotkeys.Act.Work)})\n철 {RoadWorks.PRICE}", Ltk.Gold, Ltk.Ink,
+            Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)} ({Hotkeys.Name(Hotkeys.Act.Work)})\n철 {RoadWorks.Price}", Ltk.Gold, Ltk.Ink,
                        () => { if (!Spectator.Locked) RoadWorks.BeginPlacing(); }, 22f);
             Track(holder);
         }

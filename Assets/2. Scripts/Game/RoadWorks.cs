@@ -8,6 +8,7 @@ using UnityEngine.SceneManagement;
 public static class RoadWorks
 {
     public const int PRICE = 150;
+    public static int Price => Challenge.WorkPrice(PRICE); // 지금 판의 값
     // 목책 그림이 덮어야 하는 반폭. 지상 유닛이 걷는 길은 가운데 선에서 3 안쪽이다.
     public const float WALL_HALF = 3.5f;
     public const float BUILD_SECONDS = 8f, SHRINE_RADIUS = 4f, TURRET_RANGE = 4f, SHRINE_RATE = 12f;
@@ -127,8 +128,8 @@ public static class RoadWorks
     public static bool CanBuild(string team, Segment seg) => !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
 
     public static bool Affordable(string team) =>
-        team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(PRICE, 0)
-                        : ResourceManager.I != null && ResourceManager.I.CheckCost(PRICE, 0);
+        team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(Price, 0)
+                        : ResourceManager.I != null && ResourceManager.I.CheckCost(Price, 0);
 
     public static bool Build(string team, Segment seg)
     {
@@ -138,8 +139,8 @@ public static class RoadWorks
         if (Worker(team, seg.at) == null) return false; // 지으러 보낼 일꾼이 있어야 한다
         var go = PoolManager.I.Get(unitData.type);
         if (go == null) return false;
-        if (team == "Enemy") EnemyResourceManager.I.SpendResource(PRICE, 0);
-        else ResourceManager.I.SpendResource(PRICE, 0);
+        if (team == "Enemy") EnemyResourceManager.I.SpendResource(Price, 0);
+        else ResourceManager.I.SpendResource(Price, 0);
         go.transform.position = seg.at;
         go.transform.rotation = Quaternion.identity;
         var unit = go.GetComponent<UnitController>();
@@ -183,7 +184,7 @@ public static class RoadWorks
         bool own = Segments.Exists(s => s.Occupied && s.work.CompareTag("Player"));
         if (!Affordable("Player") && !own)
         {
-            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {PRICE})");
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {Price})");
             return;
         }
         if (!own && !Segments.Exists(s => CanBuild("Player", s)))
@@ -220,7 +221,7 @@ public static class RoadWorks
     {
         if (seg == null || !seg.Occupied) return;
         var work = seg.work;
-        int refund = work.UnderConstruction ? PRICE : PRICE / 2;
+        int refund = work.UnderConstruction ? Price : Price / 2;
         seg.work = null;
         Demolished = seg;
         if (work.CompareTag("Player")) ResourceManager.I.AddResource(refund, 0);
@@ -244,7 +245,7 @@ public static class RoadWorks
         if (owned >= limit || outposts == 0) return;
         int iron = team == "Enemy" ? (EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0)
                                    : (ResourceManager.I != null ? ResourceManager.I.currentIron : 0);
-        if (iron < PRICE + 200) return;
+        if (iron < Price + 200) return;
 
         float forward = team == "Enemy" ? -1f : 1f;
         Segment best = null;

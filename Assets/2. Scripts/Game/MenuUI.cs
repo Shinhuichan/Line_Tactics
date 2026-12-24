@@ -391,7 +391,7 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, Hotkeys.Names[i] + (Hotkeys.Changed((Hotkeys.Act)i) ? "  (바꿈)" : ""), 19f,
                      Hotkeys.Changed((Hotkeys.Act)i) ? Ltk.Blue : Ltk.Ink);
         }
-        string hint = keyNote.Length > 0 ? keyNote : waiting >= 0 ? "새 글자 키를 누르세요 (Esc 취소)" : "바꿀 키를 누르세요. 겹치면 서로 바뀝니다.";
+        string hint = keyNote.Length > 0 ? keyNote : waiting >= 0 ? "새 글자 키를 누르세요" : "바꿀 키를 누르세요. 겹치면 서로 바뀝니다.";
         Ltk.Text(right, 24f, 556f, 630f, 30f, hint, 18f, Ltk.Purple);
     }
 

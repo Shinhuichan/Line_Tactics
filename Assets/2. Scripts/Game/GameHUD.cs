@@ -737,7 +737,7 @@ public class GameHUD : MonoBehaviour
     {
         if (!RoadWorks.Placing || Camera.main == null) return;
         string name = RoadWorks.NameOf(GameManager.I.playerRace);
-        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.PRICE}) · Shift 연속 · 우클릭/Esc 취소");
+        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.Price}) · Shift 연속 · 우클릭/Esc 취소");
         foreach (var seg in RoadWorks.Segments)
         {
             bool mine = seg.Occupied && seg.work.CompareTag("Player");

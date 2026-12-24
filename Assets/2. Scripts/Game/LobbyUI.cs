@@ -135,7 +135,7 @@ public class LobbyUI : MonoBehaviour
 
     private void DrawChallenges()
     {
-        var panel = Column(460f, 150f, 1000f, 660f);
+        var panel = Column(460f, 150f, 1000f, 748f);
         Ltk.Text(panel, 20f, 20f, 960f, 50f, $"도전 과제  {Challenge.Cleared}/{Challenge.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 76f, 960f, 30f, $"고른 뒤 종족 카드를 누르면 시작합니다. 난이도는 시작 화면 위쪽에서 고릅니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         for (int i = 0; i < Challenge.All.Length; i++)
@@ -147,7 +147,7 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(row, 240f, 24f, 480f, 32f, Challenge.All[i].rule, 22f, Ltk.Ink);
             Ltk.Text(row, 730f, 24f, 190f, 32f, Challenge.BestLabel(i), 22f, Ltk.Ink, TextAlignmentOptions.Right);
         }
-        Ltk.Button(panel, 350f, 575f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Button(panel, 350f, 663f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
     private void DrawCourses()

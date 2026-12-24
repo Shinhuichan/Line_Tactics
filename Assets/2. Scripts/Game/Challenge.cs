@@ -17,8 +17,9 @@ public class Challenge : MonoBehaviour
         new Entry("중앙 쟁탈", "중앙 거점을 3분 연속 지키면 승리"),
         new Entry("버티기", "15분 동안 왕성을 지키면 승리"),
         new Entry("속전", "10분 안에 적 왕성을 부숴야 승리"),
+        new Entry("길목 장인", "병력 생산 시간 2배, 길목 건물 절반 값"),
     };
-    private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4;
+    private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4, ROADS = 5;
     private const int ELITE_CAP = 45, ELITE_ATTACK = 18;
     private const float SURVIVE_SECONDS = 900f, RUSH_SECONDS = 600f, CENTER_SECONDS = 180f;
 
@@ -26,6 +27,8 @@ public class Challenge : MonoBehaviour
     public static bool Active => Current >= 0 && !Arena.Enabled;
     public static string Name => Active ? All[Current].name : "";
 
+    public static float BuildScale => Active && Current == ROADS ? 2f : 1f;
+    public static int WorkPrice(int price) => Active && Current == ROADS ? price / 2 : price;
     public static int ArmyLimit => Active && Current == ELITE ? ELITE_CAP : int.MaxValue;
     // 병력 상한이 있는 판에서는 봇도 더 적은 병력으로 출발한다.
     public static int AttackArmy(int needed) => Active && Current == ELITE ? Mathf.Min(needed, ELITE_ATTACK) : needed;
