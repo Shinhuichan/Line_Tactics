@@ -33,6 +33,7 @@ public class StrategyDirector : MonoBehaviour
         BotSquads.Reset();
         CastleCare.Reset();
         SurrenderCare.Reset();
+        for (int i = 0; i < 2; i++) regroupUntil[i] = waryUntil[i] = beaten[i] = 0f;
         for (int team = 0; team < 2; team++)
         {
             attacking[team] = split[team] = false;
@@ -40,8 +41,28 @@ public class StrategyDirector : MonoBehaviour
         }
     }
 
-    private static readonly float[] regroupUntil = new float[2];
-    public static bool Regrouping(int side) => Time.time < regroupUntil[side];
+    private static readonly float[] regroupUntil = new float[2], waryUntil = new float[2], beaten = new float[2];
+    public const float REGROUP = 20f, WARY = 75f, STRONGER = 1.25f;
+
+    // 물러난 뒤에는 잠시 모으고, 그 뒤에도 물러났을 때보다 뚜렷이 세지기 전에는 다시 나서지 않는다.
+    // 수비병에게 밀려 물러났다가 곧바로 다시 나서기를 되풀이하던 것을 막는다.
+    public static bool Regrouping(int side) =>
+        Time.time < regroupUntil[side] || Time.time < waryUntil[side] && Strength(side) < beaten[side] * STRONGER;
+
+    public static void FellBack(int side)
+    {
+        regroupUntil[side] = Time.time + REGROUP;
+        waryUntil[side] = Time.time + WARY;
+        beaten[side] = Strength(side);
+    }
+
+    private static float Strength(int side)
+    {
+        float sum = 0f;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && u.CompareTag(side == 1 ? "Enemy" : "Player")) sum += Power(u);
+        return sum;
+    }
 
     private float judgeTimer;
     private int losing;
@@ -180,7 +201,7 @@ public class StrategyDirector : MonoBehaviour
             losing = there > here * 1.9f ? losing + 1 : 0;
             if (losing < 2) return;
             losing = 0;
-            regroupUntil[team] = Time.time + 20f;
+            FellBack(team);
             brain.Retreat();
             return;
         }
@@ -188,7 +209,7 @@ public class StrategyDirector : MonoBehaviour
         losing = 0;
         if (brain.State != TacticalState.Defend) return;
         // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
-        if (Regrouping(team) && mine > theirs * 1.3f && army >= 6) regroupUntil[team] = 0f;
+        if (Regrouping(team) && mine > theirs * 1.3f && mine >= beaten[team] * STRONGER && army >= 6) regroupUntil[team] = waryUntil[team] = 0f;
         if (!Regrouping(team) && army >= 12 && mine > theirs * 2.2f) brain.Advance();
         // 상대 병력이 크게 비었으면 12명을 채우기 전에도 그 틈을 친다.
         else if (played > 240f && !Regrouping(team) && army >= 8 && mine > theirs * 3f) brain.Advance();

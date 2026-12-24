@@ -246,6 +246,7 @@ public class PlayerTacticsManager : MonoBehaviour
             if (currentPower <= 0 || powerRatio <= currentRetreatThreshold)
             {
                 Debug.Log($"🏳️ [PlayerBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
+                StrategyDirector.FellBack(0);
                 TacticalCommandManager.I.SetState(TacticalState.Defend);
             }
             return;
