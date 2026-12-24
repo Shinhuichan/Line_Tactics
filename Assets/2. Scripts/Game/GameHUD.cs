@@ -190,6 +190,7 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
             if (Input.GetKeyDown(KeyCode.X)) LookAt(0f);
+            if (Input.GetKeyDown(KeyCode.K)) ChangeMiniMap();
             if (Input.GetKeyDown(KeyCode.Alpha9) && (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)))
             {
                 int next = 1 - ArmySquads.Lane(0);
@@ -552,6 +553,12 @@ public class GameHUD : MonoBehaviour
         }
     }
 
+    private void ChangeMiniMap()
+    {
+        MiniMap.Mode = (MiniMap.Mode + 1) % 3;
+        AddAlert($"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)");
+    }
+
     private void LookAt(float y, float x = 0f)
     {
         var cam = FindFirstObjectByType<VerticalScrollCamera>();
@@ -675,9 +682,22 @@ public class GameHUD : MonoBehaviour
         DrawHoldButtons();
         DrawOffscreenThreat(width);
         DrawWorkTip();
+        DrawMiniMap();
         if (Time.timeScale == 0f && !helpOpen) DrawPause(width);
         else leaveArmed = surrenderArmed = false;
         if (helpOpen) DrawHelp(width);
+    }
+
+    private readonly List<Vector2> pings = new List<Vector2>();
+
+    private void DrawMiniMap()
+    {
+        // 건물을 놓는 중이거나 도움말·일시정지 화면에서는 감춘다.
+        if (helpOpen || Time.timeScale == 0f || RoadWorks.Placing || (SpawnManager.I != null && SpawnManager.I.PlacingDefense)) return;
+        pings.Clear();
+        foreach (var a in alerts)
+            if (a.hasPlace && Time.unscaledTime - a.time <= 6f) pings.Add(new Vector2(a.x, a.y));
+        MiniMap.Draw(pings, (y, x) => LookAt(y, x));
     }
 
     // 성채 유닛 배치 중: 고를 수 있는 본진·거점 위에 표시를 띄운다.
@@ -752,6 +772,7 @@ public class GameHUD : MonoBehaviour
     private bool Covers(Rect rect)
     {
         if (rect.y < 66f + guideHeight + 4f || rect.yMax > Screen.height / scale - 4f) return true;
+        if (MiniMap.Visible && rect.Overlaps(MiniMap.Area)) return true;
         var events = EventSystem.current;
         if (events == null) return false;
         var probe = new PointerEventData(events);
@@ -958,6 +979,7 @@ public class GameHUD : MonoBehaviour
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
+            "K 작은 지도(확대할 때, 항상, 끔)   작은 지도 누르기·끌기: 그곳 보기\n" +
             "대기 병력 아이콘을 분대 칸에 끌어 놓아 편성\n" +
             "분대 칸 누르기: 그곳 보기   오른쪽 클릭: 해산\n" +
             "Shift+클릭 5개 예약   Backspace 취소   Shift+Backspace 모두 취소\n" +

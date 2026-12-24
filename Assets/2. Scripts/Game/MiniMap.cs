@@ -1,0 +1,146 @@
+using UnityEngine;
+
+// 왼쪽 위의 작은 지도. 화면과 같은 방향(내 편 왼쪽, 위쪽 갈래 위)으로 그리고, 누르거나 끌면 그곳을 본다.
+// 기본은 확대해서 전장이 다 안 보일 때만 나온다. K로 바꾼다.
+public static class MiniMap
+{
+    public const int ZOOMED = 0, ALWAYS = 1, HIDDEN = 2;
+    private const string KEY = "lt.minimap";
+    // 가로축은 월드 y(길 방향), 세로축은 월드 x(갈래 방향)
+    private const float HALF_Y = 46f, HALF_X = 21f;
+    public static readonly Rect Area = new Rect(24f, 24f, 320f, 100f); // HUD 좌표
+
+    private static ConstructionSpot[] spots;
+    private static float spotsAt = -10f;
+    private static bool shown;
+    private static int shownFrame = -10;
+
+    public static int Mode
+    {
+        get => Mathf.Clamp(PlayerPrefs.GetInt(KEY, ZOOMED), 0, 2);
+        set => PlayerPrefs.SetInt(KEY, value);
+    }
+
+    public static string ModeName(int mode) => mode == ALWAYS ? "항상" : mode == HIDDEN ? "끔" : "확대할 때";
+
+    public static bool Visible
+    {
+        get
+        {
+            var view = Camera.main;
+            if (view == null || Mode == HIDDEN) return false;
+            return Mode == ALWAYS || view.orthographicSize < HorizontalView.SIZE - 0.1f || view.orthographicSize * view.aspect < HALF_Y - 1f;
+        }
+    }
+
+    // 지금 지도가 그려져 있고 그 화면 좌표(Input.mousePosition)가 지도 위인가. 뒤의 전장이 눌리지 않게 한다.
+    public static bool Blocks(Vector3 mouse)
+    {
+        if (!shown || Time.frameCount - shownFrame > 2) return false;
+        float scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
+        return Area.Contains(new Vector2(mouse.x / scale, (Screen.height - mouse.y) / scale));
+    }
+
+    private static Vector2 Place(float worldX, float worldY) => new Vector2(
+        Area.x + 4f + Mathf.InverseLerp(-HALF_Y, HALF_Y, worldY) * (Area.width - 8f),
+        Area.y + 4f + Mathf.InverseLerp(-HALF_X, HALF_X, worldX) * (Area.height - 8f));
+
+    private static void Box(Rect rect, Color color)
+    {
+        GUI.color = color;
+        GUI.DrawTexture(rect, Texture2D.whiteTexture);
+    }
+
+    private static void Mark(Vector3 at, float size, Color color)
+    {
+        var p = Place(at.x, at.y);
+        Box(new Rect(p.x - size * 0.5f, p.y - size * 0.5f, size, size), color);
+    }
+
+    private static void Frame(Rect r, float thick, Color color)
+    {
+        Box(new Rect(r.x, r.y, r.width, thick), color);
+        Box(new Rect(r.x, r.yMax - thick, r.width, thick), color);
+        Box(new Rect(r.x, r.y, thick, r.height), color);
+        Box(new Rect(r.xMax - thick, r.y, thick, r.height), color);
+    }
+
+    // pings: 최근 알림 자리 (월드 x, y). jump: (y, x)를 보는 함수.
+    public static void Draw(System.Collections.Generic.List<Vector2> pings, System.Action<float, float> jump)
+    {
+        shown = Visible;
+        if (!shown) return;
+        shownFrame = Time.frameCount;
+
+        var input = Event.current;
+        if ((input.type == EventType.MouseDown || input.type == EventType.MouseDrag) && input.button == 0 && Area.Contains(input.mousePosition))
+        {
+            float y = Mathf.Lerp(-HALF_Y, HALF_Y, (input.mousePosition.x - Area.x - 4f) / (Area.width - 8f));
+            float x = Mathf.Lerp(-HALF_X, HALF_X, (input.mousePosition.y - Area.y - 4f) / (Area.height - 8f));
+            jump(y, x);
+            input.Use();
+        }
+        if (input.type != EventType.Repaint) return;
+
+        Color old = GUI.color;
+        Box(Area, new Color(0.08f, 0.1f, 0.09f, 0.88f));
+        Frame(Area, 2f, new Color(0.95f, 0.9f, 0.75f, 0.9f));
+
+        // 거점을 지을 수 있는 자리
+        if (spots == null || Time.unscaledTime - spotsAt > 2f)
+        {
+            spots = Object.FindObjectsByType<ConstructionSpot>(FindObjectsSortMode.None);
+            spotsAt = Time.unscaledTime;
+        }
+        foreach (var spot in spots)
+            if (spot != null) Mark(spot.transform.position, 7f, new Color(0.6f, 0.62f, 0.55f, 0.7f));
+
+        var blue = new Color(0.35f, 0.65f, 1f);
+        var red = new Color(1f, 0.38f, 0.33f);
+        bool blink = Mathf.Repeat(Time.unscaledTime, 0.6f) < 0.3f;
+        var threatened = Spectator.Active ? null : BotHelpers.FindThreatenedBase("Player");
+
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null) continue;
+            bool mine = b.CompareTag("Player");
+            if (!mine && FogView.Active && !FogOfWar.Knows(0, b)) continue;
+            float size = b.isOutpost ? 10f : 14f;
+            Color color = mine ? blue : red;
+            if (!b.isConstructed) color.a = 0.5f;
+            var p = Place(b.transform.position.x, b.transform.position.y);
+            var rect = new Rect(p.x - size * 0.5f, p.y - size * 0.5f, size, size);
+            Box(rect, color);
+            if (LaneHold.IsHeld(b) && mine) Frame(new Rect(rect.x - 3f, rect.y - 3f, size + 6f, size + 6f), 2f, Color.white);
+            if (ProductionRally.Target == b) Box(new Rect(p.x - 2f, p.y - 2f, 4f, 4f), Color.white);
+            if (threatened == b && blink) Frame(new Rect(rect.x - 3f, rect.y - 3f, size + 6f, size + 6f), 3f, Color.yellow);
+        }
+
+        foreach (var unit in UnitController.activeUnits)
+        {
+            if (unit == null || unit.isDead) continue;
+            bool mine = unit.CompareTag("Player");
+            if (!mine && FogView.Active && !FogOfWar.Sees("Player", unit.transform.position)) continue;
+            Color color = mine ? new Color(0.65f, 0.85f, 1f) : new Color(1f, 0.6f, 0.5f);
+            if (unit.roadWork != null) Mark(unit.transform.position, 6f, mine ? blue : red);
+            else Mark(unit.transform.position, UnitKinds.IsWorker(unit.unitType) ? 3f : 4.5f, color);
+        }
+
+        // 최근 알림 자리
+        if (blink)
+            foreach (var ping in pings)
+            {
+                var p = Place(ping.x, ping.y);
+                Frame(new Rect(p.x - 9f, p.y - 9f, 18f, 18f), 2f, Color.white);
+            }
+
+        // 지금 보고 있는 범위
+        var view = Camera.main;
+        Vector3 eye = view.transform.position;
+        float tall = view.orthographicSize, wide = tall * view.aspect;
+        var a = Place(eye.x - tall, eye.y - wide);
+        var c = Place(eye.x + tall, eye.y + wide);
+        Frame(Rect.MinMaxRect(a.x, a.y, c.x, c.y), 1.5f, new Color(1f, 1f, 1f, 0.8f));
+        GUI.color = old;
+    }
+}

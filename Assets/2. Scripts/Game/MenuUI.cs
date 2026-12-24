@@ -359,7 +359,9 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(cap.transform, 6f, 1f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
         }
-        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); Apply(); Draw(); });
+        Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Apply(); Draw(); });
+        Ltk.Button(right, 24f, 674f, 628f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,
+                   () => { MiniMap.Mode = (MiniMap.Mode + 1) % 3; Draw(); }, 22f);
         if (GameManager.I != null && GameManager.I.isGameStarted)
             Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });

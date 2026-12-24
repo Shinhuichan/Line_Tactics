@@ -743,6 +743,11 @@ public class UILayout : MonoBehaviour
             int waiting = SpawnManager.I.QueuedCount("Player", data.type);
             slot.count.text = waiting > 0 ? $"×{alive}<color=#1d7a2f>+{waiting}</color>" : alive > 0 ? $"×{alive}" : "";
             float seconds = GameRules.BuildSeconds(data.type);
+            // 자원이 있어도 못 누르는 까닭(인구, 예약 칸)을 카드에 바로 보여 준다.
+            string blocked = slot.unit == null ? null
+                : SpawnManager.I.Orders("Player").Count >= GameRules.QUEUE_LIMIT ? "예약 가득"
+                : SpawnManager.I.IsPopulationFull("Player", data.type) ? "인구 초과" : null;
+            if (blocked != null) slot.label.text = $"{data.unitName}\n<color=#c0271a>{blocked}</color>";
             slot.time.text = seconds > 0f ? $"{seconds}초" : "";
 
             float ratio = iron > 0 ? Mathf.Clamp01((float)ResourceManager.I.currentIron / iron) : 1f;
@@ -751,7 +756,7 @@ public class UILayout : MonoBehaviour
             slot.saving.sizeDelta = new Vector2(0f, ratio < 1f ? 5f : 0f); // 살 수 있으면 막대를 숨긴다
 
             if (slot.icon != null)
-                slot.icon.color = ResourceManager.I.CheckCost(iron, oil) ? Color.white : new Color(0.45f, 0.45f, 0.45f, 0.8f);
+                slot.icon.color = blocked == null && ResourceManager.I.CheckCost(iron, oil) ? Color.white : new Color(0.45f, 0.45f, 0.45f, 0.8f);
         }
     }
 }
