@@ -94,6 +94,58 @@ public class Spectator : MonoBehaviour
     private Vector3 fling;     // 끌다가 놓으면 잠시 더 미끄러진다
     private TextMeshProUGUI caption;
     private GameObject captionBox;
+    private GameObject forecastBox;
+    private TextMeshProUGUI forecastLabel;
+    private readonly GameObject[] forecastButtons = new GameObject[2];
+
+    // 승자 예상: 관전 첫 1분 동안 자동 카메라 설명 위에 두 단추를 띄운다.
+    private void BuildForecast()
+    {
+        var box = Ltk.Box(canvas.transform, 0f, 0f, 520f, 52f, new Color(0.12f, 0.11f, 0.16f, 0.86f));
+        var rect = (RectTransform)box.transform;
+        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0.5f, 0f);
+        rect.anchoredPosition = new Vector2(0f, 140f);
+        forecastBox = box.gameObject;
+        forecastLabel = Ltk.Text(box.transform, 12f, 10f, 496f, 32f, "", 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        for (int i = 0; i < 2; i++)
+        {
+            int team = i;
+            var button = Ltk.Button(box.transform, 272f + i * 122f, 6f, 116f, 40f, i == 0 ? "내 편" : "적", i == 0 ? Ltk.Blue : Ltk.Red, Ltk.Cream,
+                                    () => Forecast.Choose(team, SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f), 20f);
+            forecastButtons[i] = button.gameObject;
+        }
+        forecastBox.SetActive(false);
+    }
+
+    private void ShowForecast()
+    {
+        if (forecastBox == null) return;
+        float seconds = SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
+        bool open = Forecast.CanPick(seconds);
+        bool picked = Forecast.Pick >= 0 && seconds <= Forecast.WINDOW + Forecast.LINGER;
+        bool on = Arena.Enabled && !GameManager.I.IsGameOver && (open || picked);
+        forecastBox.SetActive(on);
+        if (!on) return;
+        foreach (var button in forecastButtons) button.SetActive(open);
+        forecastLabel.rectTransform.sizeDelta = new Vector2(open ? 254f : 496f, 32f);
+        forecastLabel.text = open ? $"누가 이길까요? {Mathf.CeilToInt(Forecast.WINDOW - seconds)}초"
+            : $"내 예상: {(Forecast.Pick == 0 ? "내 편" : "적")} 승리   (지금까지 {Forecast.Hits}/{Forecast.Tries} 적중)";
+    }
+
+    private string fallenWhose = "거점 함락";
+
+    // 보고 있는 싸움에 양쪽 병력이 얼마나 있는지
+    private static string Fight(Vector2 at)
+    {
+        int mine = 0, theirs = 0;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.IsStaticUnit || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWorker(u.unitType)) continue;
+            if (((Vector2)u.transform.position - at).sqrMagnitude > 81f) continue;
+            if (u.CompareTag("Enemy")) theirs++; else mine++;
+        }
+        return $"교전 중  {mine} : {theirs}";
+    }
 
     // 자동 카메라가 지금 무엇을 보여 주는지
     private void ShowCaption()
@@ -104,12 +156,27 @@ public class Spectator : MonoBehaviour
         captionBox.SetActive(on);
         if (!on) return;
         if (flip) { caption.text = flipped; return; }
-        caption.text = shot.kind == DirectorCamera.Kind.Battle ? "교전 중"
+        caption.text = shot.kind == DirectorCamera.Kind.Battle ? Fight(shot.at)
             : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
-            : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? "거점 함락" : "감시탑 점령")
+            : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? fallenWhose : "감시탑 점령")
             : shot.kind == DirectorCamera.Kind.Build ? "거점 건설"
             : shot.kind == DirectorCamera.Kind.March ? (shot.side == 0 ? "내 편 병력" : "적 병력")
             : "전체 전황";
+    }
+
+    private float stretched = 1f, stretchedShot = -100f;
+
+    // 자동 카메라가 멀리 있는 장면으로 넘어갈 때는 그만큼 천천히 난다. 넘어간 순간의 거리로 정한다.
+    private float Stretch()
+    {
+        if (director.Since != stretchedShot)
+        {
+            stretchedShot = director.Since;
+            float far = (shot.at - glide.At).magnitude;
+            stretched = 1f + 0.5f * Mathf.InverseLerp(18f, 55f, far);
+            if (far > 30f) Signals.Raise(Signals.Kind.Swoosh, shot.at);
+        }
+        return stretched;
     }
 
     // 경기가 끝나는 순간 한 번, 마지막에 무너진 곳으로 천천히 다가간다.
@@ -131,6 +198,7 @@ public class Spectator : MonoBehaviour
         if (kind != Signals.Kind.BaseDown || !Active) return;
         director.Notice(at, Time.unscaledTime);
         fallen = at;
+        fallenWhose = Signals.Mine ? "내 편 거점 함락" : "적 거점 함락";
     }
     private void Count(UnitController u)
     {
@@ -514,8 +582,17 @@ public class Spectator : MonoBehaviour
                 goalSize *= Mathf.Lerp(1.04f, 0.93f, (Time.unscaledTime - director.Since) / 12f);
         }
         else if (mode == View.Whole) { goal = Vector3.zero; goalSize = FULL_SIZE; }
-        else if (mode == View.Follow && Battle(out var battle)) { goal = focus = battle; goalSize = Mathf.Min(size, 16f); }
-        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, squadPick[mode == View.MyMain ? 0 : 1], out var force)) goal = focus = force;
+        else if (mode == View.Follow && Battle(out var battle))
+        {
+            focus = battle;
+            goal = battle + (Vector3)Ahead(battle, true, Time.unscaledDeltaTime);
+            goalSize = Mathf.Min(size, 16f);
+        }
+        else if ((mode == View.MyMain || mode == View.EnemyMain) && MainForce(mode == View.MyMain ? 0 : 1, squadPick[mode == View.MyMain ? 0 : 1], out var force))
+        {
+            focus = force; // 따라가는 병력이 걷는 쪽을 조금 더 보여 준다
+            goal = force + (Vector3)Ahead(force, true, Time.unscaledDeltaTime);
+        }
         else if (mode == View.Unit)
         {
             if (tracked != null && !tracked.isDead && tracked.isActiveAndEnabled) goal = focus = tracked.transform.position;
@@ -536,7 +613,8 @@ public class Spectator : MonoBehaviour
         bool calm = mode == View.Auto || mode == View.Follow || mode == View.MyMain || mode == View.EnemyMain;
         if (mode == View.Unit) calm = false; // 한 유닛은 흔들림 없이 가운데에 둔다
         // 자동 카메라는 느긋하게, 직접 고른 자리는 빠르게 간다.
-        glide.Step(goal, goalSize, Time.unscaledDeltaTime, mode == View.Auto ? PACE_TIME[pace] : calm ? 0.5f : 0.3f, calm);
+        float travel = mode == View.Auto ? PACE_TIME[pace] * Stretch() : finale && mode == View.Free ? 1.6f : calm ? 0.5f : 0.3f;
+        glide.Step(goal, goalSize, Time.unscaledDeltaTime, travel, calm);
         view.orthographicSize = glide.Size;
         view.transform.position = new Vector3(glide.At.x, glide.At.y, at.z);
     }
@@ -842,6 +920,7 @@ public class Spectator : MonoBehaviour
         caption = Ltk.Text(label.transform, 0f, 3f, 220f, 28f, "", 20f, Ltk.Cream, TextAlignmentOptions.Center);
         captionBox.SetActive(false);
 
+        BuildForecast();
         BuildGraph();
 
         // 설명 상자는 맨 나중에 만들어 다른 것 위에 그린다.
@@ -862,6 +941,7 @@ public class Spectator : MonoBehaviour
         for (int team = 0; team < 2; team++) { Describe(team); DrawTech(team); }
         ShowAuto();
         ShowCaption();
+        ShowForecast();
         DrawGraph();
         ShowTracked();
     }

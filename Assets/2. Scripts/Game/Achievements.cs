@@ -24,6 +24,7 @@ public static class Achievements
         new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
         new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),
         new Entry("challenges", "도전자", "도전 과제를 모두 성공"),
+        new Entry("strategist", "전략가", "한 종족 봇의 전략을 모두 이겨 보기"),
     };
 
     private static readonly string[][] DOCTRINES =
@@ -69,7 +70,15 @@ public static class Achievements
             if (Difficulty.Current == Difficulty.Level.Hard) Grant("hard");
             if (seconds >= 1200) Grant("long");
         }
+        Strategist();
         PlayerPrefs.Save();
+    }
+
+    // 전략 도감에 기록한 다음에 부른다.
+    public static void Strategist()
+    {
+        for (int i = 0; i < 3; i++)
+            if (StrategyDex.Complete((UnitRace)i)) Grant("strategist");
     }
 
     // 경기 도중에 채운 업적은 바로 알려 준다.

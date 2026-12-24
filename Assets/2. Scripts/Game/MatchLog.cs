@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 // 경기 결과를 한 줄씩 기록한다(밸런스 확인용). F9로 내 편도 봇에게 맡겨 봇 대 봇으로 돌린다.
 public class MatchLog : MonoBehaviour
 {
-    private bool written, auto;
+    private bool written, auto, studied;
 
     public static string FilePath => Path.Combine(Application.persistentDataPath, "match_log.csv");
 
@@ -35,6 +35,16 @@ public class MatchLog : MonoBehaviour
             if (UIManager.I != null) UIManager.I.ShowToast(bot.autoPlay ? "봇 대 봇: 켬" : "봇 대 봇: 끔");
         }
         if (bot != null && bot.autoPlay) auto = true;
+
+        // 직접 싸운 판만 전략 도감에 남긴다. 봇에게 맡긴 판, 관전, 연습은 뺀다.
+        if (!studied && game.IsGameOver && !auto && !Spectator.Locked && !Practice.Active)
+        {
+            studied = true;
+            StrategyDex.Record(game.enemyRace, StrategyDirector.EnemyPlanName, game.PlayerWon);
+            if (!Challenge.Active && !Modes.Active) Achievements.Strategist();
+        }
+
+        if (game.IsGameOver && Arena.Enabled) Forecast.Settle(game.PlayerWon); // 고른 것이 없으면 아무것도 안 한다
 
         if (written || !game.IsGameOver || Challenge.Active || Practice.Active || Modes.Active) return;
         written = true;
