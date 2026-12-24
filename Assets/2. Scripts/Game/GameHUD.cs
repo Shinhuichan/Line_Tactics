@@ -1179,6 +1179,7 @@ public class GameHUD : MonoBehaviour
             "명령을 받으면 싸우던 것을 두고 먼저 따름 (전진은 3초 뒤 다시 교전)\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             $"거점 위 버튼: 그 거점만 버티기   {Hotkeys.Name(Hotkeys.Act.HoldTop)}/{Hotkeys.Name(Hotkeys.Act.HoldBottom)}: 맨 앞   Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}: 모두\n" +
+            "버티기로 거점에 들어가 3초가 지나면 체력, 보호막, 상태 이상이 모두 회복됩니다\n" +
             "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +
             "Alt+5~8 분대 보기   9 / 0: 모든 분대 전진·후퇴   U: 창 숨기기   Shift+WASD: 빠르게\n" +
             "Space 일시정지   Tab 배속 (Shift: 거꾸로)   1~4 배속(1, 2, 4, 8배)\n" +

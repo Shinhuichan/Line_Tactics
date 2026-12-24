@@ -412,6 +412,7 @@ public class Spectator : MonoBehaviour
             Input.GetKeyDown(KeyCode.X) || Input.GetKeyDown(KeyCode.C) || Input.GetKeyDown(KeyCode.V))
         {
             borrowed = direct = false;
+            Save();
         }
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
@@ -422,29 +423,18 @@ public class Spectator : MonoBehaviour
         // Z, X: 내 본진, 적 본진으로. 거듭 누르면 그 편의 거점을 차례로 본다.
         for (int team = 0; team < 2; team++)
         {
-            if (!Input.GetKeyDown(team == 0 ? KeyCode.Z : KeyCode.X)) continue;
-            var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag(team == 0 ? "Player" : "Enemy"));
-            if (places.Count == 0) continue;
-            places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost)); // 본진이 맨 앞
-            homePick[team] = homePick[team] < 0 ? 0 : (homePick[team] + 1) % places.Count;
-            homePick[1 - team] = -1;
-            mode = View.Free;
-            focus = places[homePick[team] % places.Count].transform.position;
-            size = 16f;
+            if (Input.GetKeyDown(team == 0 ? KeyCode.Z : KeyCode.X)) NextBase(team);
         }
 
         // C, V: 내 편, 적 편의 가장 큰 분대를 따라본다. 거듭 누르면 다음 분대.
         for (int team = 0; team < 2; team++)
         {
-            if (!Input.GetKeyDown(team == 0 ? KeyCode.C : KeyCode.V)) continue;
-            var follow = team == 0 ? View.MyMain : View.EnemyMain;
-            squadPick[team] = mode == follow ? NextSquad(team, squadPick[team]) : -1; // -1: 가장 큰 분대
-            mode = follow;
-            size = Mathf.Min(size, 16f);
+            if (Input.GetKeyDown(team == 0 ? KeyCode.C : KeyCode.V)) NextMain(team);
         }
 
         // 유닛을 누르면 그 유닛을 따라본다.
-        if (Input.GetMouseButtonDown(0) && !OverScreen()) Pick();
+        if (Input.GetMouseButtonDown(0) && !PanelClick() && !OverScreen()) Remember(Pick);
+        if (Input.GetKeyDown(KeyCode.Backspace)) Recall();
 
         float wheel = Input.mouseScrollDelta.y;
         if (Mathf.Abs(wheel) > 0.01f)
@@ -517,6 +507,9 @@ public class Spectator : MonoBehaviour
             }
             goal = focus = shot.at;
             goalSize = shot.size;
+            // 움직이는 병력은 가는 쪽을 조금 앞서 비춘다.
+            bool moving = shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.March;
+            goal += (Vector3)Ahead(shot.at, moving, Time.unscaledDeltaTime);
             // 싸움이 이어지는 동안은 아주 천천히 다가간다.
             if (shot.kind == DirectorCamera.Kind.Battle || shot.kind == DirectorCamera.Kind.Siege)
                 goalSize *= Mathf.Lerp(1.04f, 0.93f, (Time.unscaledTime - director.Since) / 12f);
@@ -554,6 +547,117 @@ public class Spectator : MonoBehaviour
     {
         if (mode == View.Auto) borrowed = true;
         touched = Time.unscaledTime;
+    }
+
+    private void NextBase(int team)
+    {
+        var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag(team == 0 ? "Player" : "Enemy"));
+        if (places.Count == 0) return;
+        places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost)); // 본진이 맨 앞
+        homePick[team] = homePick[team] < 0 ? 0 : (homePick[team] + 1) % places.Count;
+        homePick[1 - team] = -1;
+        borrowed = direct = false;
+        mode = View.Free;
+        focus = places[homePick[team] % places.Count].transform.position;
+        size = 16f;
+    }
+
+    private void NextMain(int team)
+    {
+        var follow = team == 0 ? View.MyMain : View.EnemyMain;
+        squadPick[team] = mode == follow ? NextSquad(team, squadPick[team]) : -1; // -1: 가장 큰 분대
+        borrowed = direct = false;
+        mode = follow;
+        size = Mathf.Min(size, 16f);
+    }
+
+    private Vector2 lastShot, drift;
+    private const float LEAD = 1.2f, LEAD_MAX = 3f;
+
+    private Vector2 Ahead(Vector2 at, bool moving, float dt)
+    {
+        Vector2 step = at - lastShot;
+        lastShot = at;
+        // 장면이 바뀌어 멀리 뛴 것은 움직임이 아니다.
+        if (!moving || step.sqrMagnitude > 16f) { drift = Vector2.zero; return Vector2.zero; }
+        if (dt > 0f) drift = Vector2.Lerp(drift, step / dt, 1f - Mathf.Exp(-dt / 1.5f));
+        return Vector2.ClampMagnitude(drift * LEAD, LEAD_MAX);
+    }
+
+    // Backspace: 방금 보던 화면으로 돌아간다.
+    private struct Spot { public View mode; public Vector3 focus; public float size; public bool direct; }
+    private readonly List<Spot> history = new List<Spot>();
+    private const int HISTORY = 12;
+
+    private void Save()
+    {
+        var now = new Spot { mode = mode, focus = mode == View.Auto && view != null ? view.transform.position : focus, size = mode == View.Auto && view != null ? view.orthographicSize : size, direct = direct };
+        history.Add(now);
+        if (history.Count > HISTORY) history.RemoveAt(0);
+    }
+
+    private void Remember(System.Action move)
+    {
+        Save();
+        var before = history[history.Count - 1];
+        move();
+        if (before.mode == mode && before.focus == focus) history.RemoveAt(history.Count - 1); // 옮기지 않았다
+    }
+
+    private void Recall()
+    {
+        if (history.Count == 0) return;
+        var back = history[history.Count - 1];
+        history.RemoveAt(history.Count - 1);
+        borrowed = false;
+        mode = back.mode == View.Unit && (tracked == null || tracked.isDead) ? View.Free : back.mode;
+        focus = back.focus;
+        size = back.size;
+        direct = back.direct;
+        director.Reset();
+        think = 0f;
+        ShowAuto();
+    }
+
+    // 정보판의 그림을 누르면 그곳이나 그 유닛을 보여 준다.
+    private readonly int[] workerPick = new int[2];
+    private readonly Dictionary<UnitType, int> typePick = new Dictionary<UnitType, int>();
+    private readonly UnitType[] rosterType = new UnitType[ROSTER * 2];
+
+    private bool PanelClick()
+    {
+        if (canvas == null || !canvas.enabled) return false;
+        for (int k = 0; k < STATS * 2; k++)
+        {
+            if (!Over(statIcon[k]) && !Over(stat[k])) continue;
+            int team = k / STATS, what = k % STATS;
+            if (what == 2) Remember(() => NextBase(team));
+            else if (what == 3) Remember(() => Visit(team, u => UnitKinds.IsWorker(u.unitType), ref workerPick[team]));
+            else if (what >= 4) Remember(() => NextMain(team));
+            return true;
+        }
+        for (int k = 0; k < ROSTER * 2; k++)
+        {
+            if (rosterTip[k] == null || !Over(roster[k])) continue;
+            int team = k / ROSTER;
+            var type = rosterType[k];
+            typePick.TryGetValue(type, out int pick);
+            Remember(() => Visit(team, u => u.unitType == type, ref pick));
+            typePick[type] = pick;
+            return true;
+        }
+        return false;
+    }
+
+    // 조건에 맞는 병력을 하나씩 돌아가며 따라본다.
+    private void Visit(int team, System.Func<UnitController, bool> wanted, ref int pick)
+    {
+        string tag = team == 0 ? "Player" : "Enemy";
+        var found = UnitController.activeUnits.Where(u => u != null && !u.isDead && u.isActiveAndEnabled && !u.IsStaticUnit && u.CompareTag(tag) && wanted(u)).ToList();
+        if (found.Count == 0) return;
+        var unit = found[pick++ % found.Count];
+        borrowed = direct = false;
+        Watch(unit);
     }
 
     private void ToggleAuto()
@@ -606,9 +710,15 @@ public class Spectator : MonoBehaviour
             if (d < best) { best = d; near = u; }
         }
         if (near == null) return;
-        tracked = near;
-        trackedSide = near.tag;
         borrowed = direct = false;
+        Watch(near);
+    }
+
+    private void Watch(UnitController unit)
+    {
+        tracked = unit;
+        trackedSide = unit.tag;
+        focus = unit.transform.position;
         mode = View.Unit;
         size = Mathf.Min(size, 12f);
         ShowAuto();
@@ -711,7 +821,7 @@ public class Spectator : MonoBehaviour
         side.anchorMin = side.anchorMax = side.pivot = new Vector2(0.5f, 0f);
         side.anchoredPosition = new Vector2(235f, 46f);
         paceLabel = speed.GetComponentInChildren<TextMeshProUGUI>();
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 1180f, 30f, "관전   Z·X 거점   C·V 분대   유닛 누르기: 따라보기   F5 전체   F6 싸움   F7 정보창   F8 시야   G 전투력   U 숨기기",
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 1180f, 30f, "관전   Z·X 거점   C·V 분대   유닛 누르기: 따라보기   F5 전체   F6 싸움   F7 정보창   F8 시야   G 전투력   U 숨기기   Back 이전",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
@@ -765,7 +875,7 @@ public class Spectator : MonoBehaviour
     // 정보판: 자원·거점·일꾼·병력·분대는 그림 칸, 병력과 생산 대기열은 초상으로 보여 준다.
     private const int STATS = 6, ROSTER = 12, ROSTER_ROW = 6, QUEUE = 6;
     private static readonly string[] STAT_ICON = { "iron", "oil", "base", "worker", "army", "squad" };
-    private static readonly string[] STAT_NAME = { "철\n아래 작은 숫자는 초당 채굴량", "기름\n아래 작은 숫자는 초당 채굴량", "거점\n괄호는 그중 중앙 거점", "일꾼\n빗금 뒤는 권장 수", "병력\n괄호는 그중 대공", "움직이는 분대 수" };
+    private static readonly string[] STAT_NAME = { "<b>철</b>\n아래 작은 숫자는 초당 채굴량", "<b>기름</b>\n아래 작은 숫자는 초당 채굴량", "<b>거점</b> (괄호는 중앙)\n누르면 거점을 차례로 봅니다", "<b>일꾼</b> (빗금 뒤는 권장)\n누르면 일꾼을 따라봅니다", "<b>병력</b> (괄호는 대공)\n누르면 주력 분대를 따라봅니다", "<b>분대</b>\n누르면 분대를 차례로 따라봅니다" };
     private readonly TextMeshProUGUI[] stat = new TextMeshProUGUI[STATS * 2], raceLine = new TextMeshProUGUI[2], note = new TextMeshProUGUI[2];
     private readonly Image[] statIcon = new Image[STATS * 2], roster = new Image[ROSTER * 2], queue = new Image[QUEUE * 2];
     private readonly TextMeshProUGUI[] rosterCount = new TextMeshProUGUI[ROSTER * 2], queueTime = new TextMeshProUGUI[QUEUE * 2];
@@ -869,12 +979,20 @@ public class Spectator : MonoBehaviour
         int moving = 0;
         for (int i = 0; i < BotSquads.COUNT; i++) if (BotSquads.Get(team, i).size > 0) moving++;
 
+        // 상대보다 앞선 수치는 주황색으로
+        var rival = team == 0 ? "Enemy" : "Player";
+        int rivalIron = team == 0 ? EnemyResourceManager.I != null ? EnemyResourceManager.I.currentIron : 0 : ResourceManager.I.currentIron;
+        int rivalOil = team == 0 ? EnemyResourceManager.I != null ? EnemyResourceManager.I.currentOil : 0 : ResourceManager.I.currentOil;
+        int rivalBases = BaseController.activeBases.Count(b => b != null && b.CompareTag(rival));
+        int rivalWorkers = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && UnitKinds.IsWorker(u.unitType));
+        int rivalArmy = UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(rival) && !UnitKinds.IsWorker(u.unitType));
+        string Lead(int mine, int theirs) => mine > theirs ? $"<color=#C45A00><b>{mine}</b></color>" : $"<b>{mine}</b>";
         int s = team * STATS;
-        stat[s].text = $"<b>{iron}</b>\n<size=80%>+{rate.x:0}/초</size>";
-        stat[s + 1].text = $"<b>{oil}</b>\n<size=80%>+{rate.y:0}/초</size>";
-        stat[s + 2].text = $"<b>{bases}</b>" + (rich > 0 ? $" ({rich})" : "");
-        stat[s + 3].text = $"<b>{workers}</b>" + (recommended > 0 ? $"/{recommended}" : "");
-        stat[s + 4].text = $"<b>{army.Count}</b> ({army.Count(u => u.HitsAir)})";
+        stat[s].text = $"{Lead(iron, rivalIron)}\n<size=80%>+{rate.x:0}/초</size>";
+        stat[s + 1].text = $"{Lead(oil, rivalOil)}\n<size=80%>+{rate.y:0}/초</size>";
+        stat[s + 2].text = Lead(bases, rivalBases) + (rich > 0 ? $" ({rich})" : "");
+        stat[s + 3].text = Lead(workers, rivalWorkers) + (recommended > 0 ? $"/{recommended}" : "");
+        stat[s + 4].text = $"{Lead(army.Count, rivalArmy)} ({army.Count(u => u.HitsAir)})";
         stat[s + 5].text = $"<b>{moving}</b>";
 
         note[team].text = $"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}   처치 {lost[1 - team]}   손실 {lost[team]}\n" +
@@ -909,11 +1027,12 @@ public class Spectator : MonoBehaviour
             var data = Data(groups[i].Key);
             Sprite face = groups[i].First().LinkedData?.icon;
             if (face == null) face = data != null ? data.icon : null;
+            rosterType[k] = groups[i].Key;
             roster[k].sprite = rest || face == null ? Ltk.Flat : face;
             roster[k].color = rest || face == null ? (Color)Ltk.Shade : Color.white;
             int count = rest ? groups.Skip(i).Sum(g => g.Count()) : groups[i].Count();
             rosterCount[k].text = rest ? $"+{count}" : face == null ? $"<size=70%>{Name(groups[i].Key)}</size> {count}" : $"<b>{count}</b>";
-            rosterTip[k] = rest ? "<b>그 밖의 병력</b>\n" + string.Join(", ", groups.Skip(i).Select(g => $"{Name(g.Key)} {g.Count()}")) : $"<b>{Name(groups[i].Key)}</b>\n{count}기";
+            rosterTip[k] = rest ? "<b>그 밖의 병력</b>\n" + string.Join(", ", groups.Skip(i).Select(g => $"{Name(g.Key)} {g.Count()}")) : $"<b>{Name(groups[i].Key)}</b>\n{count}기\n누르면 따라봅니다";
         }
 
         var orders = SpawnManager.I.Orders(tag);
