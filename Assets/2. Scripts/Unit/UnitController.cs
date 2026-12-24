@@ -318,6 +318,7 @@ public partial class UnitController : MonoBehaviour
         holding = false;
         botLane = -1;
         botSquad = -1;
+        botTower = false;
         scoutPoint = null;
         aiThinkTimer = 0f;
         currentBestBuffPos = transform.position;

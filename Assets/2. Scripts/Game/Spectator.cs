@@ -793,9 +793,11 @@ public class Spectator : MonoBehaviour
             string where = squad.target != null ? BaseNames.Of(squad.target) : "";
             float strength = 0f;
             foreach (var u in units)
-                if (u.botSquad == i && ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
+                if (u.botSquad == i && !u.botTower && ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
             text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}({strength:0}): {task} {where}" : $"{BotSquads.Names[i]}: 없음");
         }
+
+        if (BotSquads.Guards[team] > 0) text.AppendLine($"감시탑 분견대 {BotSquads.Guards[team]}");
 
         var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();
         text.AppendLine($"\n<b>병력 {army.Count}</b>   대공 {army.Count(u => u.HitsAir)}");

@@ -33,12 +33,13 @@ public partial class UnitController
 
     private static March[] NewMarches()
     {
-        var made = new March[10]; // 플레이어 분대 4개, 두 봇의 분대 3개씩
+        var made = new March[12]; // 플레이어 분대 4개, 두 봇의 분대 3개씩과 감시탑 분견대 1개씩
         for (int i = 0; i < made.Length; i++) made[i] = new March();
         return made;
     }
 
     private int MarchKey() => squadSlot >= 0 && CompareTag("Player") ? squadSlot
+        : botTower && !scoutPoint.HasValue ? 10 + (CompareTag("Enemy") ? 1 : 0)
         : botSquad >= 0 && !scoutPoint.HasValue ? 4 + (CompareTag("Enemy") ? BotSquads.COUNT : 0) + botSquad : -1;
 
     // 줄: 0 방패, 1 근접, 2 원거리, 3 지원
@@ -63,7 +64,7 @@ public partial class UnitController
         if (slot != null) return slot.order != ArmySquads.Order.Hold && MarchInFormation(slot.point, slot.order);
         if (botSquad < 0 || !BotSquads.Enabled || scoutPoint.HasValue) return false;
         var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
-        if (squad.task == BotSquads.Task.Watch) return MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch);
+        if (botTower && RoadPath.CrossOpen(tag)) return MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch);
         if (squad.target == null || (squad.task != BotSquads.Task.Attack && squad.task != BotSquads.Task.Retreat)) return false;
         return MarchInFormation(squad.target.transform.position,
             squad.task == BotSquads.Task.Retreat ? ArmySquads.Order.Retreat : ArmySquads.Order.Advance);

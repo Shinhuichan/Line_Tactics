@@ -36,11 +36,14 @@ public static class BotSquads
     {
         foreach (var s in squads) { s.task = Task.None; s.target = null; s.size = 0; }
         nextScout[0] = nextScout[1] = 0f;
+        Guards[0] = Guards[1] = 0;
     }
 
     public static void Release(int team)
     {
         for (int i = 0; i < COUNT; i++) { squads[team, i].task = Task.None; squads[team, i].size = 0; }
+        Guards[team] = 0;
+        foreach (var u in Army(team == 1 ? "Enemy" : "Player")) u.botTower = false;
     }
 
     private static bool Fights(UnitController u) =>
@@ -96,9 +99,6 @@ public static class BotSquads
             { squad.task = Task.Hold; squad.target = Rich(team); squad.lane = LaneMap.LaneOf(squad.target.transform.position.x); }
             else if (state == TacticalState.Attack) { squad.task = Task.Attack; squad.target = Objective(team, squad.lane); }
             else { squad.task = Task.Hold; squad.target = Front(team, squad.lane); }
-            // 연결 길이 열렸고 감시탑이 내 것이 아니면, 급하지 않을 때 별동대가 가서 차지한다. 차지한 뒤에는 돌아온다.
-            if (i == FLANK && squad.task == Task.Hold && threatened == null && army >= 12 && Watchtower.Owner[0] != team && RoadPath.CrossOpen(tag))
-                squad.task = Task.Watch;
             squad.size = 0;
             squad.hunting = hunting;
             // 병력이 적을 때는 깊이 들어가지 않고 가까운 목표부터 친다.
@@ -118,7 +118,82 @@ public static class BotSquads
             u.botLane = lane >= 0 ? lane : squads[team, role].lane;
             squads[team, role].size++;
         }
+        Tower(team, tag, army, retreating || threatened != null, state == TacticalState.Attack);
         if (!retreating && threatened == null && army >= 5) Scout(team, tag);
+    }
+
+    // ───── 감시탑 분견대 ─────
+    // 분대와 별개로 몇 명만 감시탑에 둔다. 거점만큼 지키지는 않지만, 그쪽 길목도 전방이라
+    // 적이 다가오면 사람을 더 보내고, 감당하기 어렵거나 거점이 급하면 모두 거둔다.
+    public static int TowerTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다.
+    public static readonly int[] Guards = new int[2];
+    private const float ALERT = 18f;
+    private static readonly List<UnitController> pool = new List<UnitController>();
+
+    // 연결 길 둘레에서 눈에 보이는 적 병력
+    private static int Intruders(int team)
+    {
+        int near = 0;
+        foreach (var u in Army(team == 1 ? "Player" : "Enemy"))
+            if (((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < ALERT * ALERT && FogOfWar.Sees(team, u.transform.position)) near++;
+        return near;
+    }
+
+    // 탑은 시야만 주므로 병력을 많이 떼지 않는다. 맞대결에서 셋을 보내면 승률이 내려갔다.
+    public static int TowerParty(int army, bool mine, int intruders, bool busy, bool attacking, bool sealedOff = false)
+    {
+        if (busy || army < 8) return 0;
+        // 중앙 거점을 둘 다 가지면 적은 연결 길에 올 수 없다. 탑은 차지만 해 두고 지키지 않는다.
+        if (mine && sealedOff) return 0;
+        // 공격을 나갈 때는 가진 탑에는 눈만 남기고, 비어 있는 탑은 몇 명만 떼어 빠르게 차지한다.
+        if (attacking) return mine ? (army >= 16 ? 1 : 0) : (army >= 14 && intruders == 0 ? 2 : 0);
+        int want = mine ? (army >= 16 ? 2 : 1) : 2;
+        if (intruders > 0)
+        {
+            int limit = army * 2 / 5; // 병력의 다섯에 둘까지만
+            int need = intruders + 1 + intruders / 4;
+            // 가진 탑은 지킬 만큼 보내고, 못 가진 탑은 뻔히 지는 곳에 보내지 않는다.
+            if (need > limit) return mine ? limit : 0;
+            want = Mathf.Max(want, need);
+        }
+        return want;
+    }
+
+    // 가깝고 덜 센 병사부터 보낸다. 주력은 전선에 남긴다.
+    private static float Cost(UnitController u, Vector3 at) => Vector3.Distance(u.transform.position, at) + ArmyPower.Of(u, 0f) * 0.15f;
+
+    // 위아래 중앙 거점을 모두 이 편이 가졌는가(완공된 것만)
+    private static bool BothCenters(string tag)
+    {
+        bool top = false, bottom = false;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isOutpost || !b.isConstructed || !b.CompareTag(tag) || !ConstructionManager.IsCenter(b.transform.position)) continue;
+            if (b.transform.position.x < 0f) bottom = true; else top = true;
+        }
+        return top && bottom;
+    }
+
+    private static void Tower(int team, string tag, int army, bool busy, bool attacking)
+    {
+        bool use = (TowerTeams & (1 << team)) != 0 && RoadPath.CrossOpen(tag);
+        int want = use ? TowerParty(army, Watchtower.Owner[0] == team, Intruders(team), busy, attacking, BothCenters(tag)) : 0;
+        pool.Clear();
+        foreach (var u in Army(tag))
+            if (!u.scoutPoint.HasValue) pool.Add(u);
+        // 이미 가 있던 병사를 그대로 두고, 모자라면 가까운 병사부터 뽑는다.
+        Vector3 at = Watchtower.At(0);
+        pool.Sort((a, b) => a.botTower != b.botTower ? (a.botTower ? -1 : 1)
+                            : Cost(a, at).CompareTo(Cost(b, at)));
+        int sent = 0;
+        foreach (var u in pool)
+        {
+            u.botTower = sent < want;
+            if (!u.botTower) continue;
+            sent++;
+            if (u.botSquad >= 0) squads[team, u.botSquad].size--;
+        }
+        Guards[team] = sent;
     }
 
     private static readonly float[] nextScout = new float[2];

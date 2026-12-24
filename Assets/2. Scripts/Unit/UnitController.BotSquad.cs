@@ -4,6 +4,7 @@
 public partial class UnitController
 {
     [System.NonSerialized] public int botSquad = -1;
+    [System.NonSerialized] public bool botTower; // 봇의 감시탑 분견대
     [System.NonSerialized] public Vector3? scoutPoint; // 안개 속을 살피러 가는 곳
     [System.NonSerialized] public float scoutUntil;
 
@@ -74,7 +75,7 @@ public partial class UnitController
             if (prey != null) { MoveToPosition(prey.transform.position); return true; }
         }
 
-        if (squad.task == BotSquads.Task.Watch)
+        if (botTower && RoadPath.CrossOpen(tag))
         {
             if (!MarchInFormation(Watchtower.At(0), ArmySquads.Order.Watch)) MoveToTower();
             return true;
