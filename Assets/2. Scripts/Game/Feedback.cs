@@ -14,6 +14,10 @@ public class Feedback : MonoBehaviour
     private AudioClip queued, cancelled, construct, study, pause, resume, siege, brace, razed;
     // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
     private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
+    private AudioClip bornDeep, bornBright, bornHeavy;
+    // 화면 안에서 싸움이 많을수록 커지는 바탕 소리
+    private AudioSource din;
+    private float heat;
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
@@ -72,6 +76,14 @@ public class Feedback : MonoBehaviour
         razed = Notes("razed", 0.12f, 784f, 988f, 1175f);   // 적 거점을 부숨
         foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud })
             variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f) };
+        bornDeep = Tone("born_demonic", 0.2f, 230f, 360f, 0.22f);       // 데모닉은 낮고 거칠게
+        bornBright = Notes("born_angelic", 0.07f, 880f, 1175f);        // 엔젤릭은 맑게
+        bornHeavy = Notes("born_heavy", 0.11f, 196f, 262f);            // 덩치 큰 병력
+        din = gameObject.AddComponent<AudioSource>();
+        din.playOnAwake = false;
+        din.loop = true;
+        din.clip = Melee();
+        din.volume = 0f;
         UnitController.OnSpawned += OnBorn;
         UnitController.OnDied += OnFallen;
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
@@ -90,7 +102,8 @@ public class Feedback : MonoBehaviour
     {
         var game = GameManager.I;
         if (game == null || !game.isGameStarted || Time.timeSinceLevelLoad < 3f) return;
-        if (unit != null && unit.CompareTag("Player") && !unit.IsStaticUnit && !UnitKinds.IsDrone(unit.unitType)) Play(born, 0.3f);
+        if (unit != null && unit.CompareTag("Player") && !unit.IsStaticUnit && !UnitKinds.IsDrone(unit.unitType))
+            Play(Heavy(unit.unitType) ? bornHeavy : game.playerRace == UnitRace.Demonic ? bornDeep : game.playerRace == UnitRace.Angelic ? bornBright : born, 0.3f);
     }
 
     private void OnFallen(UnitController unit)
@@ -171,6 +184,56 @@ public class Feedback : MonoBehaviour
         return clip;
     }
 
+    // 여러 곳에서 부딪히는 소리를 3초짜리로 만들어 이어 돌린다. 끝을 넘는 소리는 앞으로 감아 이음새가 없다.
+    private static AudioClip Melee()
+    {
+        const int rate = 22050, length = rate * 3;
+        var data = new float[length];
+        var random = new System.Random(11);
+        float low = 0f;
+        for (int i = -rate / 4; i < length; i++)
+        {
+            low = Mathf.Lerp(low, (float)(random.NextDouble() * 2.0 - 1.0), 0.04f); // 낮게 웅성거리는 소리
+            if (i >= 0) data[i] = low * 0.5f * Mathf.Min(1f, Mathf.Min(i, length - i) / 500f);
+        }
+        for (int n = 0; n < 46; n++)
+        {
+            int start = random.Next(length);
+            bool metal = n % 3 != 0;
+            float pitch = metal ? 1500f + random.Next(1400) : 90f + random.Next(120);
+            float loud = 0.15f + (float)random.NextDouble() * 0.3f;
+            int span = metal ? rate / 14 : rate / 8;
+            for (int i = 0; i < span; i++)
+            {
+                float fade = 1f - i / (float)span;
+                float angle = i * pitch / rate * 2f * Mathf.PI;
+                float wave = metal ? Mathf.Sin(angle) * 0.6f + Mathf.Sin(angle * 1.47f) * 0.4f
+                                   : Mathf.Sin(angle) * 0.7f + (float)(random.NextDouble() - 0.5) * 0.6f;
+                int at = (start + i) % length;
+                data[at] = Mathf.Clamp(data[at] + wave * loud * fade * fade * Mathf.Min(1f, i / 40f), -1f, 1f);
+            }
+        }
+        var clip = AudioClip.Create("melee", length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    private void Din()
+    {
+        heat = Mathf.Max(0f, heat - Time.unscaledDeltaTime * 0.7f);
+        var game = GameManager.I;
+        bool on = !muted && GameSettings.Sound && Application.isFocused && game != null && game.isGameStarted && !game.IsGameOver;
+        float wanted = on ? Mathf.Clamp01(heat - 0.15f) * 0.22f * GameSettings.Volume : 0f;
+        din.volume = Mathf.MoveTowards(din.volume, wanted, Time.unscaledDeltaTime * 0.35f); // 뚝 끊기지 않게
+        if (din.volume > 0.001f) { if (!din.isPlaying) din.Play(); }
+        else if (din.isPlaying) din.Stop();
+    }
+
+    private void Stir(Vector3 position)
+    {
+        if (OnScreen(position)) heat = Mathf.Min(1.15f, heat + 0.07f);
+    }
+
     // 흰 도형에 어두운 테두리를 두른 작은 그림
     private static Sprite Draw(int size, System.Func<int, int, bool> inside, Vector2 pivot)
     {
@@ -246,8 +309,8 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
-            case Signals.Kind.Shot: if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
-            case Signals.Kind.Swing: if (OnScreen(position)) PlayAt(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
+            case Signals.Kind.Shot: Stir(position); if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
+            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
             case Signals.Kind.Heal: if (OnScreen(position)) PlayAt(chime, 0.12f, position); break;
             case Signals.Kind.Queue: Play(queued, 0.3f); break;
             case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
@@ -305,6 +368,7 @@ public class Feedback : MonoBehaviour
 
     private void Update()
     {
+        Din();
         if (Input.GetKeyDown(KeyCode.M))
         {
             GameSettings.Muted = !GameSettings.Muted;
