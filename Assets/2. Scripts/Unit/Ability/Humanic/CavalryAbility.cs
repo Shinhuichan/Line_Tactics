@@ -84,7 +84,7 @@ public class CavalryAbility : UnitAbility
             if (hit.gameObject == chargeTarget) { OnAttack(chargeTarget); return; }
 
         Vector3 goal = chargeTarget.transform.position;
-        Vector3 next = RoadPath.Next(transform.position, goal, goal.x >= 0f ? 1 : -1);
+        Vector3 next = RoadPath.Next(transform.position, goal, goal.x >= 0f ? 1 : -1, owner.CrossOpen);
         Vector3 way = next - transform.position;
         way.z = 0f;
         float step = owner.moveSpeed * Time.deltaTime;
@@ -214,7 +214,7 @@ public class CavalryAbility : UnitAbility
         GameObject home = GameObject.FindGameObjectWithTag(owner.myBaseTag);
         if (home != null)
         {
-            Vector3 way = RoadPath.Next(transform.position, home.transform.position, transform.position.x >= 0f ? 1 : -1) - transform.position;
+            Vector3 way = RoadPath.Next(transform.position, home.transform.position, transform.position.x >= 0f ? 1 : -1, owner.CrossOpen) - transform.position;
             way.z = 0f;
             if (way.sqrMagnitude > 0.01f) lockedRetreatDir = way.normalized;
         }
