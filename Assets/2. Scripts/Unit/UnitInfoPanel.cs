@@ -56,7 +56,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         AppendStats(sb, data.type, UnitKinds.IsCastle(data.type) ? "<color=#c25a00>무적</color>" : FormatStat("체력", data.hp), !UnitKinds.IsCastle(data.type) && data.shield > 0f ? FormatStat("보호막", data.shield) : null,
                     data.attackDamage, data.defense, data.moveSpeed, data.attackRange, data.attackCooldown, data.detectRange);
         if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type)) AppendAir(sb, data);
-        if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 본진이나 거점에 배치</color>");
+        if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 거점 원 안의 적만 공격</color>");
 
         // 공용 함수 호출
         int owned = 0;
