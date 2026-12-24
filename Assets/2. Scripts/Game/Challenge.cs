@@ -12,6 +12,8 @@ public class Challenge : MonoBehaviour
 
     public static readonly Entry[] All =
     {
+        new Entry("첫 성벽", "적은 쉬움, 시작 철 600을 받고 시작"),
+        new Entry("두 갈래", "적이 공격할 때마다 갈래를 번갈아 옵니다"),
         new Entry("가난한 땅", "모든 광맥과 유전의 매장량이 절반"),
         new Entry("소수 정예", "양쪽 병력 인구 45까지 (일꾼 제외)"),
         new Entry("중앙 쟁탈", "중앙 거점을 3분 연속 지키면 승리"),
@@ -21,7 +23,8 @@ public class Challenge : MonoBehaviour
         new Entry("검은 하늘", "적이 비행 병력을 앞세운 전략을 씁니다"),
         new Entry("세 종족", "휴머닉, 데모닉, 엔젤릭을 이어서 이기기"),
     };
-    private const int POOR = 0, ELITE = 1, CENTER = 2, SURVIVE = 3, RUSH = 4, ROADS = 5, SKY = 6, THREE = 7;
+    private const int FIRST = 0, TWIN = 1, POOR = 2, ELITE = 3, CENTER = 4, SURVIVE = 5, RUSH = 6, ROADS = 7, SKY = 8, THREE = 9;
+    private const int FIRST_IRON = 600;
     private const int ELITE_CAP = 45, ELITE_ATTACK = 18;
     private const float SURVIVE_SECONDS = 900f, RUSH_SECONDS = 600f, CENTER_SECONDS = 180f;
 
@@ -51,6 +54,12 @@ public class Challenge : MonoBehaviour
     public static bool MoreStages { get; private set; }
     public static string StageName => Stage == 0 ? "휴머닉" : Stage == 1 ? "데모닉" : "엔젤릭";
 
+    public static bool EasyEnemy => Active && Current == FIRST;
+    private static int waves;
+
+    // 두 갈래 도전에서 이번 공격이 갈 갈래. 상관없으면 -1
+    public static int NextLane() => Active && Current == TWIN ? waves++ % 2 : -1;
+
     public static float BuildScale => Active && Current == ROADS ? 2f : 1f;
     public static int WorkPrice(int price) => Active && Current == ROADS ? price / 2 : price;
     public static int ArmyLimit => Active && Current == ELITE ? ELITE_CAP : int.MaxValue;
@@ -76,7 +85,7 @@ public class Challenge : MonoBehaviour
             Stage = 0;
         }
         if (!won) return;
-        PlayerPrefs.SetInt("lt.challenge." + Current, Mathf.Max(Best(Current), (int)Difficulty.Current + 1));
+        PlayerPrefs.SetInt("lt.challenge." + Current, Mathf.Max(Best(Current), (int)Difficulty.Of(1) + 1));
         PlayerPrefs.Save();
     }
 
@@ -93,6 +102,7 @@ public class Challenge : MonoBehaviour
     {
         shownPlayed = shownHeld = 0f;
         shownHolder = 0;
+        waves = 0;
         var go = new GameObject("[Challenge]", typeof(Challenge));
         SceneManager.MoveGameObjectToScene(go, scene);
     }
@@ -149,6 +159,7 @@ public class Challenge : MonoBehaviour
     private void Begin()
     {
         begun = true;
+        if (Current == FIRST && ResourceManager.I != null) ResourceManager.I.AddResource(FIRST_IRON, 0);
         if (Current == POOR)
             foreach (var node in Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
             {

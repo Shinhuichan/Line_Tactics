@@ -113,7 +113,7 @@ public class GameHUD : MonoBehaviour
         {
             greeted = true;
             muted = GameSettings.Muted;
-            if (!Arena.Enabled) AddAlert($"상대: {RaceName(GameManager.I.enemyRace)} · 난이도 {Difficulty.Name(Difficulty.Current)}");
+            if (!Arena.Enabled) AddAlert($"상대: {RaceName(GameManager.I.enemyRace)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
         }
         if (greeted && muted != GameSettings.Muted)
         {
@@ -1034,7 +1034,7 @@ public class GameHUD : MonoBehaviour
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
         // 글자색은 스타일에서 정한다. 테마의 어두운 글자에 GUI.color를 곱하면 색이 보이지 않는다.
         GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), $"내 편 · {RaceName(GameManager.I.playerRace)}", Tinted(head, new Color(0.05f, 0.3f, 0.75f)));
-        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"적 · {RaceName(GameManager.I.enemyRace)}" + (watched ? "" : $" · {Difficulty.Name(Difficulty.Current)}"), Tinted(head, new Color(0.75f, 0.1f, 0.08f)));
+        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"적 · {RaceName(GameManager.I.enemyRace)}" + (watched ? "" : $" · {Difficulty.Name(Difficulty.Of(1))}"), Tinted(head, new Color(0.75f, 0.1f, 0.08f)));
         var best = Tinted(cell, new Color(0.8f, 0.36f, 0f));
         best.fontStyle = FontStyle.Bold;
 

@@ -266,6 +266,8 @@ public class StrategyDirector : MonoBehaviour
             if (plan.finisher == "말려 죽이기") split[team] = false;
         }
         AimAtExpansions();
+        int forced = team == 1 ? Challenge.NextLane() : -1;
+        if (forced >= 0) attackLane[team] = forced;
         foreach (var u in UnitController.activeUnits)
             if (u != null && u.CompareTag(MyTag)) u.botLane = -1;
     }
