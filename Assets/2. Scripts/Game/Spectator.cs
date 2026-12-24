@@ -42,7 +42,7 @@ public class Spectator : MonoBehaviour
     private readonly TextMeshProUGUI[] body = new TextMeshProUGUI[2];
     private TextMeshProUGUI hint;
     private readonly LineRenderer[] arrows = new LineRenderer[2 * BotSquads.COUNT];
-    private bool panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1; // F7로 숨긴 것은 다음 판에도
+    private bool panels = true; // F7로 숨긴 것은 다음 판에도(Awake에서 읽는다)
 
     // 최근 10초(게임 시간) 동안 번 양으로 초당 채굴량을 낸다.
     private const float WINDOW = 10f;
@@ -59,6 +59,9 @@ public class Spectator : MonoBehaviour
         return span < 1f ? Vector2.zero : new Vector2((iron - first.y) / span, (oil - first.z) / span);
     }
     private readonly int[] lost = new int[2];
+
+    // PlayerPrefs는 필드 초기값에서 읽으면 Unity가 예외를 내고, 뒤의 필드가 모두 빈 채로 남는다.
+    private void Awake() => panels = PlayerPrefs.GetInt("lt.watch.panels", 1) == 1;
 
     private void OnEnable() { UnitController.OnDied += Count; Signals.Raised += OnSignal; }
     private void OnDisable() { UnitController.OnDied -= Count; Signals.Raised -= OnSignal; }
