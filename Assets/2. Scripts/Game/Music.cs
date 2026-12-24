@@ -53,7 +53,8 @@ public class Music : MonoBehaviour
         }
 
         // 배속이나 일시정지와 상관없이 실제 시간으로 바꾼다.
-        float full = GameSettings.Muted ? 0f : GameSettings.Music * LEVEL;
+        float full = GameSettings.Muted || !Application.isFocused ? 0f : // 창이 뒤에 있으면 조용히
+                      GameSettings.Music * LEVEL;
         for (int i = 0; i < 2; i++)
         {
             float goal = i == live ? full : 0f;

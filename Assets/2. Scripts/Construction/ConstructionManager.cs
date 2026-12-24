@@ -288,6 +288,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         if (!canAfford) return false;
 
         StartConstruction(bestSpot, teamTag, data); 
+        if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Construct, bestSpot.transform.position);
         return true;
     }
 

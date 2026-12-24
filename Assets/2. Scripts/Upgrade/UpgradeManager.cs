@@ -97,6 +97,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         {
             factionDatabase[teamTag].researchTimers[data.id] = seconds;
             if (teamTag == "Player") UIManager.I.ShowToast($"{data.upgradeName} 연구 시작... ({seconds}초)");
+            if (teamTag == "Player" && !PlayerBot.AutoPlaying) Signals.Raise(Signals.Kind.Research, Vector3.zero);
         }
         else
         {

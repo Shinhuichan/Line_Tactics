@@ -353,7 +353,8 @@ public class MenuUI : MonoBehaviour
         Section(left, 18f, "소리", Ltk.Orange);
         Toggle(left, 76f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
         Stepper(left, 142f, "효과음 크기", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
-                d => GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f));
+                d => { GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f);
+                       Signals.Raise(Signals.Kind.Preview, new Vector3(0f, -200f, 0f)); }); // 바꾼 크기를 바로 들려준다
         Stepper(left, 208f, "배경음악", GameSettings.Music > 0f ? $"{Mathf.RoundToInt(GameSettings.Music * 100f)}%" : "끔", GameSettings.Music,
                 d => GameSettings.Music = Mathf.Clamp01(Mathf.Round((GameSettings.Music + d * 0.1f) * 10f) / 10f));
         Section(left, 280f, "카메라", Ltk.Blue);

@@ -322,6 +322,7 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
+                Signals.Raise(Signals.Kind.Siege, threatened.transform.position);
                 AddAlert($"[!] {LaneWord(threatened.transform.position.x)}{BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
                 baseAlertCooldown = 15f;
             }

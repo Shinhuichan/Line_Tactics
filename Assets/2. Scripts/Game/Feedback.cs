@@ -11,6 +11,9 @@ public class Feedback : MonoBehaviour
     private AudioClip command, alert, refuse, crash, hit, done;
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
     private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan;
+    private AudioClip queued, cancelled, construct, study, pause, resume, siege, brace, razed;
+    // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
+    private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
     private Sprite flag, chevron;
     private SpriteRenderer rallyFlag;
     private float nextHit, shake;
@@ -58,6 +61,17 @@ public class Feedback : MonoBehaviour
         upgrade = Notes("upgrade", 0.1f, 659f, 880f, 1319f); // 연구 완료
         retreat = Notes("retreat", 0.09f, 784f, 523f);      // 후퇴 명령
         groan = Tone("groan", 0.3f, 300f, 110f, 0.3f);      // 덩치 큰 아군이 쓰러짐
+        queued = Tone("queued", 0.06f, 700f, 900f, 0f);     // 생산 예약
+        cancelled = Tone("cancelled", 0.1f, 600f, 300f, 0f); // 예약 취소
+        construct = Notes("construct", 0.07f, 330f, 330f, 440f); // 착공
+        study = Notes("study", 0.08f, 440f, 554f);          // 연구 시작
+        pause = Notes("pause", 0.06f, 660f, 440f);
+        resume = Notes("resume", 0.06f, 440f, 660f);
+        siege = Notes("siege", 0.14f, 392f, 523f, 392f, 523f); // 내 거점이 공격받음
+        brace = Tone("brace", 0.22f, 220f, 180f, 0.25f);    // 버티기 명령
+        razed = Notes("razed", 0.12f, 784f, 988f, 1175f);   // 적 거점을 부숨
+        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud })
+            variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f) };
         UnitController.OnSpawned += OnBorn;
         UnitController.OnDied += OnFallen;
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
@@ -82,8 +96,8 @@ public class Feedback : MonoBehaviour
     private void OnFallen(UnitController unit)
     {
         if (unit == null || !OnScreen(unit.transform.position)) return;
-        if (unit.unitType == UnitType.Bomber) Play(boom, 0.6f);
-        else if (unit.CompareTag("Player")) Play(Heavy(unit.unitType) ? groan : thud, 0.3f);
+        if (unit.unitType == UnitType.Bomber) PlayAt(boom, 0.6f, unit.transform.position);
+        else if (unit.CompareTag("Player")) PlayAt(Heavy(unit.unitType) ? groan : thud, 0.3f, unit.transform.position);
     }
 
     private static bool Heavy(UnitType type) =>
@@ -112,7 +126,12 @@ public class Feedback : MonoBehaviour
             for (int i = 0; i < length; i++)
             {
                 float t = i / (float)length;
-                data[n * length + i] = Mathf.Sin(i * pitches[n] / rate * 2f * Mathf.PI) * (1f - t * 0.7f) * Mathf.Min(1f, i / 80f);
+                {
+                    float angle = i * pitches[n] / rate * 2f * Mathf.PI;
+                    // 배음을 조금 섞고 음마다 끝을 둥글려 딱딱 끊기지 않게 한다.
+                    data[n * length + i] = (Mathf.Sin(angle) + 0.25f * Mathf.Sin(angle * 2f)) * 0.8f *
+                                           (1f - t * 0.7f) * Mathf.Min(1f, i / 80f) * Mathf.Min(1f, (length - i) / 120f);
+                }
             }
         var clip = AudioClip.Create(name, data.Length, 1, rate, false);
         clip.SetData(data, 0);
@@ -124,16 +143,30 @@ public class Feedback : MonoBehaviour
         const int rate = 22050;
         var data = new float[(int)(rate * seconds)];
         var random = new System.Random(7);
-        float phase = 0f;
+        float phase = 0f, soft = 0f;
         for (int i = 0; i < data.Length; i++)
         {
             float t = i / (float)data.Length;
             phase += Mathf.Lerp(from, to, t) / rate;
-            float wave = Mathf.Sin(phase * 2f * Mathf.PI);
+            float wave = (Mathf.Sin(phase * 2f * Mathf.PI) + 0.2f * Mathf.Sin(phase * 4f * Mathf.PI)) * 0.85f;
             float grain = (float)(random.NextDouble() * 2.0 - 1.0);
-            data[i] = Mathf.Lerp(wave, grain, noise) * (1f - t) * Mathf.Min(1f, i / 120f);
+            soft = Mathf.Lerp(soft, grain, 0.55f); // 날카로운 잡음을 누그러뜨린다
+            data[i] = Mathf.Lerp(wave, soft * 1.3f, noise) * (1f - t) * Mathf.Sqrt(1f - t) * Mathf.Min(1f, i / 70f) * 1.15f;
+            data[i] = Mathf.Clamp(data[i], -1f, 1f);
         }
         var clip = AudioClip.Create(name, data.Length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    // 같은 소리의 높이를 살짝 바꾼 것
+    private static AudioClip Vary(AudioClip source, float rate)
+    {
+        var from = new float[source.samples];
+        source.GetData(from, 0);
+        var data = new float[(int)(from.Length / rate)];
+        for (int i = 0; i < data.Length; i++) data[i] = from[Mathf.Min(from.Length - 1, (int)(i * rate))];
+        var clip = AudioClip.Create(source.name, data.Length, 1, source.frequency, false);
         clip.SetData(data, 0);
         return clip;
     }
@@ -170,23 +203,31 @@ public class Feedback : MonoBehaviour
     private readonly System.Collections.Generic.Dictionary<AudioClip, AudioSource> voices = new System.Collections.Generic.Dictionary<AudioClip, AudioSource>();
     private readonly System.Collections.Generic.Dictionary<AudioClip, float> ready = new System.Collections.Generic.Dictionary<AudioClip, float>();
 
-    private void Play(AudioClip clip, float volume)
+    // 전장에서 난 소리는 화면의 왼쪽·오른쪽에서 들리고, 넓게 볼수록 작아진다.
+    private void PlayAt(AudioClip clip, float volume, Vector3 at)
     {
-        if (muted || !GameSettings.Sound || clip == null) return;
+        var view = Camera.main.WorldToViewportPoint(at);
+        Play(clip, volume * Mathf.Lerp(1f, 0.6f, VerticalScrollCamera.ZoomedOut), Mathf.Clamp((view.x - 0.5f) * 1.2f, -0.6f, 0.6f));
+    }
+
+    private void Play(AudioClip clip, float volume, float side = 0f)
+    {
+        if (muted || !GameSettings.Sound || clip == null || !Application.isFocused) return;
         ready.TryGetValue(clip, out float at);
         if (Time.unscaledTime < at) return;
-        ready[clip] = Time.unscaledTime + (clip == alert ? 2f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon ? 0.15f : clip == chime ? 0.5f : clip == groan ? 0.4f : clip == click ? 0.05f : 0.2f);
+        ready[clip] = Time.unscaledTime + (clip == alert || clip == siege ? 2f : clip == queued || clip == cancelled ? 0.06f : clip == crash || clip == boom ? 0.6f : clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon ? 0.15f : clip == chime ? 0.5f : clip == groan ? 0.4f : clip == click ? 0.05f : 0.2f);
         if (!voices.TryGetValue(clip, out var voice))
         {
             voices[clip] = voice = gameObject.AddComponent<AudioSource>();
             voice.playOnAwake = false;
-            voice.clip = clip;
         }
         voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f);
+        voice.panStereo = side;
         // 싸움 소리는 높낮이를 조금씩 바꿔 같은 소리가 되풀이되지 않게 한다.
         voice.pitch = clip == hit || clip == shot || clip == thud || clip == clang || clip == bash || clip == zap || clip == twang || clip == cannon || clip == born
             ? Random.Range(0.9f, 1.12f) : 1f;
         voice.Stop();
+        voice.clip = variants.TryGetValue(clip, out var set) ? set[Random.Range(0, set.Length)] : clip;
         voice.Play();
     }
 
@@ -202,10 +243,25 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Alert: Play(alert, 0.6f); break;
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
-            case Signals.Kind.BaseDown: Play(crash, 0.9f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
-            case Signals.Kind.Shot: if (OnScreen(position)) Play(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f); break;
-            case Signals.Kind.Swing: if (OnScreen(position)) Play(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f); break;
-            case Signals.Kind.Heal: if (OnScreen(position)) Play(chime, 0.12f); break;
+            case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
+            case Signals.Kind.Shot: if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
+            case Signals.Kind.Swing: if (OnScreen(position)) PlayAt(Heavy(Signals.Source) ? bash : clang, Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
+            case Signals.Kind.Heal: if (OnScreen(position)) PlayAt(chime, 0.12f, position); break;
+            case Signals.Kind.Queue: Play(queued, 0.3f); break;
+            case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
+            case Signals.Kind.Construct: Play(construct, 0.4f); break;
+            case Signals.Kind.Research: Play(study, 0.4f); break;
+            case Signals.Kind.Pause: Play(pause, 0.35f); break;
+            case Signals.Kind.Resume: Play(resume, 0.35f); break;
+            case Signals.Kind.Preview: Play(command, 0.5f); break;
+            case Signals.Kind.Siege:
+                Play(siege, 0.65f);
+                ready[alert] = Time.unscaledTime + 1f; // 같은 알림의 일반 경보는 겹쳐 내지 않는다
+                break;
+            case Signals.Kind.Hold:
+                Play(brace, 0.55f);
+                marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.75f, 0.95f, 0.55f)), life = 1.6f, bounce = true, at = position });
+                break;
             case Signals.Kind.Upgrade: Play(upgrade, 0.45f); break;
             case Signals.Kind.Retreat:
                 Play(retreat, 0.5f);
@@ -217,7 +273,7 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
                 nextHit = Time.unscaledTime + 0.12f;
-                Play(hit, 0.18f);
+                PlayAt(hit, 0.18f, position);
                 break;
         }
     }
@@ -247,7 +303,11 @@ public class Feedback : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.M)) GameSettings.Muted = !GameSettings.Muted;
+        if (Input.GetKeyDown(KeyCode.M))
+        {
+            GameSettings.Muted = !GameSettings.Muted;
+            if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.Muted ? "소리 끔 (M: 다시 켜기)" : "소리 켬");
+        }
         // 화면의 단추나 창을 누를 때
         var events = UnityEngine.EventSystems.EventSystem.current;
         if (Input.GetMouseButtonDown(0) && events != null && events.IsPointerOverGameObject()) Play(click, 0.3f);
