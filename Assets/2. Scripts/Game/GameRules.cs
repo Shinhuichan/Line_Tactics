@@ -25,8 +25,6 @@ public static class GameRules
             case UnitType.SkyBlade: return 25f;
             case UnitType.Ark: return 28f;
             case UnitType.Seraph: return 30f;
-            case UnitType.Arbiter: return 20f;
-            case UnitType.Luminar: return 24f;
             case UnitType.Swordsman:
             case UnitType.Spearman:
             case UnitType.Archer: return 10f;
@@ -67,8 +65,6 @@ public static class GameRules
             case UnitType.SkyBlade: return 4;
             case UnitType.Ark: return 6;
             case UnitType.Seraph: return 8;
-            case UnitType.Arbiter: return 4;
-            case UnitType.Luminar: return 5;
             case UnitType.AngelServant:
             case UnitType.Worker:
             case UnitType.Slave:

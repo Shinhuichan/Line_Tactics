@@ -22,7 +22,7 @@ public static class Angelic
         // 수비 위치: 휴머닉·데모닉처럼 튼튼한 근접이 앞, 원거리와 지원이 뒤
         d.defendDistance = type == UnitType.Bulwark ? 3f : type == UnitType.Warden ? 2.75f : type == UnitType.Seraph ? 2.5f :
             type == UnitType.Phantom ? 2.25f : type == UnitType.SkyBlade ? 2f : type == UnitType.Guardian ? 1.75f :
-            type == UnitType.Radiant || type == UnitType.Choir || type == UnitType.Arbiter ? 1.5f : type == UnitType.Luminar ? 1.1f : type == UnitType.Ark ? 1.25f :
+            type == UnitType.Radiant || type == UnitType.Choir ? 1.5f : type == UnitType.Ark ? 1.25f :
             type == UnitType.Sentinel ? 0f : 1f;
         d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_" + type);
         return d;
@@ -41,10 +41,6 @@ public static class Angelic
         Units.Add(Make("천검사", UnitType.SkyBlade, 240, 140, 45, 0.8f, 0.75f, 10, 3.0f, 300, 150, false, true, "비행 적만 공격합니다. 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾습니다."));
         Units.Add(Make("방주", UnitType.Ark, 410, 250, 10, 1.0f, 5f, 15, 0.75f, 450, 220, true, true, "빛날개 6개를 따로 내보내 공격합니다. 방주가 잠들어도 싸우며, 잃은 날개는 8초마다 다시 만듭니다."));
         Units.Add(Make("세라핌", UnitType.Seraph, 645, 460, 65, 2.0f, 1f, 25, 1.0f, 450, 200, false, true, "쓰러지면 빛의 고치가 되고, 6초를 버티면 한 번 되살아납니다."));
-        Units.Add(Make("심판관", UnitType.Arbiter, 112, 75, 24, 1.8f, 4f, 5, 1.0f, 220, 100, true, false, "적의 머리 위에 빛기둥을 내려 둘레의 지상·공중 적에게도 피해를 줍니다. 뭉친 병력에 강합니다."));
-        var cannon = Make("광휘포", UnitType.Luminar, 265, 155, 63, 3.0f, 7f, 10, 0.6f, 260, 120, true, false, "멀리서 빛을 쏘는 공성 병기입니다. 거점과 길목 건물에 2.5배의 피해를 줍니다. 공중은 쏘지 못합니다.");
-        cannon.isMechanical = true;
-        Units.Add(cannon);
         Wing = Make("빛날개", UnitType.ArkWing, 100, 0, 10, 1.0f, 5f, 0, 2.5f, 0, 0, true, true, "방주를 따라다니며 따로 공격합니다.");
         Sentinel = Make("성소 파수꾼", UnitType.Sentinel, 150, 100, 30, 1.2f, 9f, 10, 0f, 300, 0, true, false, "성채를 지키는 원거리 수호병입니다. 살 때마다 비싸집니다.");
     }

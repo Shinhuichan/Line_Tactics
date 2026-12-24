@@ -156,8 +156,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
         if (data.targetType == UpgradeTargetType.SpecificUnit && data.specificUnit == type) return true;
         
         bool isRanged = (type == UnitType.Archer || type == UnitType.Mage || type == UnitType.Ballista || type == UnitType.BaseArcher ||
-                         type == UnitType.Radiant || type == UnitType.Ark || type == UnitType.Sentinel ||
-                         type == UnitType.Arbiter || type == UnitType.Luminar);
+                         type == UnitType.Radiant || type == UnitType.Ark || type == UnitType.Sentinel);
         if (data.targetType == UpgradeTargetType.RangedUnits && isRanged) return true;
         if (data.targetType == UpgradeTargetType.MeleeUnits && !isRanged) return true;
 

@@ -55,26 +55,10 @@ public partial class UnitController
         }
     }
 
-    // 광휘포는 건물에 2.5배.
-    private float SiegeBonus => unitType == UnitType.Luminar ? 2.5f : 1f;
-
-    // 심판관의 빛기둥: 맞은 적 둘레의 다른 적에게도 피해.
-    private void Splash(UnitController center, float damage)
-    {
-        Vector3 at = center.transform.position;
-        for (int i = activeUnits.Count - 1; i >= 0; i--)
-        {
-            var u = activeUnits[i];
-            if (u == null || u == center || u.isDead || u.CompareTag(tag) || u.IsStaticUnit) continue;
-            if ((u.transform.position - at).sqrMagnitude <= 2.25f) u.TakeDamage(damage, false);
-        }
-        Signals.Raise(Signals.Kind.Hit, at);
-    }
-
     public bool CanHit(UnitController target)
     {
         if (UnitKinds.IsCastle(target.unitType)) return false; // 성채 유닛은 대상이 될 수 없다
-        if (target.isFlyingUnit) return (isRangedUnit && unitType != UnitType.Luminar) || unitType == UnitType.SkyBlade;
+        if (target.isFlyingUnit) return isRangedUnit || unitType == UnitType.SkyBlade;
         return unitType != UnitType.SkyBlade;
     }
 
@@ -315,11 +299,8 @@ public partial class UnitController
         }
         else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
 
-        else if (unitType == UnitType.Luminar && UnitKinds.IsWork(target.unitType)) damage *= SiegeBonus;
-
         bool alive = !target.isDead;
         target.TakeDamage(damage, false);
-        if (unitType == UnitType.Arbiter) Splash(target, damage * 0.6f);
 
         // 천검사: 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾는다.
         if (unitType != UnitType.SkyBlade || !alive || !target.isDead) return;
