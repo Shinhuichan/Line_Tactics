@@ -295,7 +295,7 @@ public class StrategyDirector : MonoBehaviour
         int forced = team == 1 ? Challenge.NextLane() : -1;
         if (forced >= 0) attackLane[team] = forced;
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag(MyTag)) u.botLane = -1;
+            if (u != null && !u.mate && u.CompareTag(MyTag)) u.botLane = -1;
     }
 
     // 확인한 적 확장 거점이 있는 갈래를 노린다. 그 갈래에 본 병력이 훨씬 많으면 돌아간다.

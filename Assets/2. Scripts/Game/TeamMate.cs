@@ -85,8 +85,8 @@ public class TeamMate : MonoBehaviour
     {
         var build = ConstructionManager.I;
         if (build == null) return;
-        if (team == "Enemy") build.RebuildEnemyCastle();
-        else build.UpdateBuildButtonUI();
+        if (team == "Enemy" || PlayerBot.AutoPlaying) build.RebuildBotCastle(team); // BOT이 맡은 본진도 여기서 챙긴다
+        if (team == "Player") build.UpdateBuildButtonUI();
         if (Castle != null || build.CastleSite(team, Lane) != null) return;
         var cost = build.GetOutpostData(Race);
         if (cost == null || iron < cost.ironCost || oil < cost.oilCost || !build.BuildCastle(team, Lane)) return;

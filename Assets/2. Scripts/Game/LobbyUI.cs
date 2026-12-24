@@ -33,7 +33,7 @@ public class LobbyUI : MonoBehaviour
     public static void Go(Screens screen)
     {
         Current = screen;
-        if (LaneMap.Team) ToggleMap(); // 2대2 맵은 직접 플레이 화면에서만 켠다.
+        if (LaneMap.Team) ToggleMap(); // 화면을 옮기면 1대1로 돌아간다. 2대2는 직접 플레이와 관전 화면에서 켠다.
         Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
         Practice.Current = -1;
         Modes.Current = Modes.Kind.None;
@@ -153,6 +153,7 @@ public class LobbyUI : MonoBehaviour
             Ltk.Button(side, 30f, 350f, 360f, 64f, "양 편 설정 바꾸기", Ltk.Card, Ltk.Ink, SwapSides, 24f);
             Ltk.Button(side, 30f, 424f, 360f, 64f, "종족·전략 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
             Ltk.Button(side, 30f, 510f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+            Ltk.Button(root, 1330f, 180f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
             return;
         }
 

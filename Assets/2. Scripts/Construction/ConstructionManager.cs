@@ -199,8 +199,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return true;
     }
 
-    public bool RebuildEnemyCastle() =>
-        LaneMap.MainCastleDown("Enemy") && CastleSite("Enemy", LaneMap.EnemyMain) == null && RebuildCastle("Enemy");
+    // BOT이 맡은 본진이 무너졌으면 다시 짓는다.
+    public bool RebuildBotCastle(string teamTag) =>
+        LaneMap.MainCastleDown(teamTag) && CastleSite(teamTag, LaneMap.MainLane(teamTag)) == null && RebuildCastle(teamTag);
 
     // 값은 부른 쪽이 치른다.
     public bool BuildCastle(string teamTag, int lane)
@@ -295,7 +296,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         GameObject enemyBase = GameObject.FindGameObjectWithTag("Enemy");
         
         if (enemyBase == null) return false;
-        if (BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Enemy")) >= Difficulty.MaxOutposts(1)) return false;
+        if (BaseController.activeBases.Count(b => b != null && b.isOutpost && !TeamMate.Owns(b) && b.CompareTag("Enemy")) >= Difficulty.MaxOutposts(1)) return false;
 
         switch (policy)
         {
@@ -316,7 +317,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     public bool TryBuildPlayerOutpost(ExpansionPolicy policy)
     {
         // 봇 대 봇 관전에서는 내 편 봇도 난이도의 확장 한도를 지킨다.
-        if (Arena.Enabled && BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag("Player")) >= Difficulty.MaxOutposts(0)) return false;
+        if (Arena.Enabled && BaseController.activeBases.Count(b => b != null && b.isOutpost && !TeamMate.Owns(b) && b.CompareTag("Player")) >= Difficulty.MaxOutposts(0)) return false;
         Vector3 searchOrigin = Vector3.zero;
         GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
         

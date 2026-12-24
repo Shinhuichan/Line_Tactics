@@ -145,7 +145,7 @@ public class PlayerTacticsManager : MonoBehaviour
         if (target == null) return;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
+            if (unit.isDead || !unit.CompareTag(brain.myTeamTag) || unit.mate) continue;
             if (UnitKinds.IsWorker(unit.unitType) ||
                 UnitKinds.IsFixed(unit.unitType)) continue;
             unit.SetStateToAttackMove(target.transform.position);
@@ -166,7 +166,7 @@ public class PlayerTacticsManager : MonoBehaviour
         {
             int army = 0;
             foreach (var u in UnitController.activeUnits)
-                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.IsStaticUnit &&
+                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.mate && !u.IsStaticUnit &&
                     !UnitKinds.IsWorker(u.unitType)) army++;
             if (army < Difficulty.AttackArmy(0, wave.requiredArmy)) return false;
         }
@@ -214,7 +214,7 @@ public class PlayerTacticsManager : MonoBehaviour
         // [추가] 모든 전투 유닛에게 적 기지(Scout이 찾은 타겟)로 공격 이동 명령 하달
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
                 // 일꾼 및 고정형 유닛 제외
                 if (!UnitKinds.IsWorker(unit.unitType) && 
@@ -295,7 +295,7 @@ public class PlayerTacticsManager : MonoBehaviour
         float total = 0f;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
                 if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
@@ -318,7 +318,7 @@ public class PlayerTacticsManager : MonoBehaviour
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead && unit.unitType == type)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead && unit.unitType == type)
             {
                 count++;
             }

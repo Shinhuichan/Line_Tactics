@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 // 휴머닉 수리의 순서(거점, 그다음 인접한 길목 건물)와 봇의 자동 수리.
@@ -51,7 +51,7 @@ public static class RepairCare
         bool any = false;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || u.mate || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
             var w = u.GetComponent<WorkerAbility>();
             if (w == null || w.RepairHome != home) continue;
             w.StopRepair();
@@ -64,7 +64,7 @@ public static class RepairCare
     {
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || u.mate || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
             var w = u.GetComponent<WorkerAbility>();
             if (w != null && w.RepairHome == home) return true;
         }
@@ -88,7 +88,7 @@ public static class RepairCare
         if (home == null || !home.isConstructed || home.buildingRace != UnitRace.Humanic) return false;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || u.mate || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
             var w = u.GetComponent<WorkerAbility>();
             if (w != null && w.RepairHome == home) return false;
         }
@@ -143,7 +143,7 @@ public static class RepairCare
         int jobs = 0;
         foreach (var u in UnitController.activeUnits)
         {
-            if (u == null || u.isDead || !u.gameObject.activeInHierarchy || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            if (u == null || u.isDead || !u.gameObject.activeInHierarchy || u.mate || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
             var w = u.GetComponent<WorkerAbility>();
             if (w == null) continue;
             workers.Add(w);

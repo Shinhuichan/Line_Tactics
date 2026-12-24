@@ -1,4 +1,4 @@
-// 항복. 사람은 직접 누르고, 봇은 되돌릴 수 없을 만큼 밀렸을 때만 한다.
+﻿// 항복. 사람은 직접 누르고, 봇은 되돌릴 수 없을 만큼 밀렸을 때만 한다.
 public static class SurrenderCare
 {
     public const float EARLIEST = 480f;  // 이보다 이른 판은 끝까지 한다(초)
@@ -27,7 +27,7 @@ public static class SurrenderCare
     public static void Give(string team)
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || game.IsGameOver) return;
+        if (game == null || !game.isGameStarted || game.IsGameOver || LaneMap.Team) return; // 팀전은 팀원이 남아 있어 항복하지 않는다
         Who = team;
         MatchStats.Note(team == "Player" ? 0 : 1, "항복");
         game.OnGameEnd(team != "Player");

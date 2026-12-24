@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -180,7 +180,7 @@ public class EnemyBot : MonoBehaviour, IStrategyBot
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag)) continue;
+            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag) || unit.mate) continue;
             
             if (!UnitKinds.IsWorker(unit.unitType)) continue;
 
