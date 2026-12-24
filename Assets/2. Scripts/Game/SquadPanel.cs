@@ -62,6 +62,7 @@ public class SquadPanel : MonoBehaviour
         public void OnPointerClick(PointerEventData e)
         {
             if (e.button == PointerEventData.InputButton.Right) panel.Disband(index);
+            else if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) panel.PutAll(index);
             else if (panel.picked.HasValue) panel.Put(index);
             else panel.Watch(index);
         }
@@ -145,6 +146,15 @@ public class SquadPanel : MonoBehaviour
         Refresh();
     }
 
+    // Shift+클릭: 대기 병력을 모두 이 분대에 넣는다.
+    private void PutAll(int index)
+    {
+        foreach (var u in ArmySquads.All())
+            if (ArmySquads.IsArmy(u) && u.squadSlot < 0) u.squadSlot = index;
+        EndDrag();
+        Refresh();
+    }
+
     // 오른쪽 클릭: 분대를 풀어 모두 대기 병력으로 돌린다.
     private void Disband(int index)
     {
@@ -205,7 +215,9 @@ public class SquadPanel : MonoBehaviour
         bool open = RoadPath.CrossOpen("Player");
         stance.text = $"교전: {UnitController.StanceName(UnitController.PlayerStance)}";
         ArmySquads.CountByType(-1, counts);
-        reserveTitle.text = counts.Count == 0 ? "대기\n없음" : "대기\n병력";
+        int waiting = 0;
+        foreach (var n in counts.Values) waiting += n;
+        reserveTitle.text = waiting == 0 ? "대기\n없음" : $"대기\n{waiting}명";
         Fill(reserve, true);
 
         for (int i = 0; i < ArmySquads.COUNT; i++)
@@ -222,11 +234,13 @@ public class SquadPanel : MonoBehaviour
             card.size = total;
 
             float hp = 0f, max = 0f;
-            int held = 0;
+            int held = 0, antiAir = 0;
             bool fighting = false;
             foreach (var u in ArmySquads.All())
-                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; }
+                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; if (u.HitsAir) antiAir++; }
             card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
+            float ratio = max > 0f ? hp / max : 1f; // 체력이 줄수록 초록 → 노랑 → 빨강
+            card.health.GetComponent<Image>().color = ratio > 0.6f ? new Color32(70, 170, 80, 255) : ratio > 0.35f ? new Color32(225, 165, 30, 255) : new Color32(200, 45, 35, 255);
             // 끌거나 고른 것이 있으면 놓을 수 있는 칸을 밝힌다.
             card.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);
             card.title.text = total > 0 ? $"분대 {i + 1} · {total}명" : $"분대 {i + 1}";
@@ -243,6 +257,8 @@ public class SquadPanel : MonoBehaviour
             int joining = UnitController.Joining(i);
             if (joining > 0) status += $" (합류 {joining})";
             if (fighting) card.title.text += " · 교전";
+            // 공중을 칠 수 있는 인원. 상태 줄이 비어 있을 때만 적는다.
+            if (total > 0 && slot.order == ArmySquads.Order.None && held == 0 && joining == 0) status = antiAir > 0 ? $"대공 {antiAir} · 전체 명령" : "대공 0 · 전체 명령";
             card.status.text = status;
             card.tower.SetActive(open);
             card.status.rectTransform.sizeDelta = new Vector2(open ? CARD - 74f : CARD - 8f, 24f);

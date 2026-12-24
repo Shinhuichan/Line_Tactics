@@ -12,6 +12,8 @@ public static class CommandPriority
 
 public partial class UnitController
 {
+    public bool HitsAir => !UnitKinds.CannotAttack(unitType) && (unitType == UnitType.SkyBlade || unitType == UnitType.Ark || isRangedUnit && unitType != UnitType.Luminar);
+
     public bool Obeying
     {
         get

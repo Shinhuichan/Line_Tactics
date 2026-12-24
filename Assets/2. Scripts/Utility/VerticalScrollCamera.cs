@@ -81,7 +81,7 @@ public class VerticalScrollCamera : MonoBehaviour
         MoveCamera();
     }
 
-    private static bool OverUI => EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+    private static bool OverUI => EventSystem.current != null && EventSystem.current.IsPointerOverGameObject() || HudBlock.Over(Input.mousePosition);
 
     // 마우스 휠로 확대·축소한다. 마우스가 가리키는 곳이 제자리에 남는다. Home 키는 전체 보기.
     void Zoom()

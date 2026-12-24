@@ -169,6 +169,24 @@ public static class MiniMap
             else Mark(unit.transform.position, UnitKinds.IsWorker(unit.unitType) ? 3f : 4.5f, color);
         }
 
+        // 분대 번호: 분대가 모여 있는 가운데에 적는다.
+        var number = new GUIStyle(GUI.skin.label) { fontSize = 20, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+        for (int s = 0; s < ArmySquads.COUNT && !Spectator.Active; s++)
+        {
+            Vector3 sum = Vector3.zero;
+            int n = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (ArmySquads.IsArmy(u) && u.squadSlot == s) { sum += u.transform.position; n++; }
+            if (n == 0) continue;
+            var p = Place(sum.x / n, sum.y / n);
+            var at = new Rect(p.x - 12f, p.y - 15f, 24f, 28f);
+            GUI.color = Color.white;
+            number.normal.textColor = Color.black;
+            GUI.Label(new Rect(at.x + 1.5f, at.y + 1.5f, at.width, at.height), $"{s + 1}", number);
+            number.normal.textColor = Color.white;
+            GUI.Label(at, $"{s + 1}", number);
+        }
+
         // 최근 알림 자리
         if (blink)
             foreach (var ping in pings)

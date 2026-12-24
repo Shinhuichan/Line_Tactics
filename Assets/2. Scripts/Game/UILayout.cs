@@ -396,6 +396,28 @@ public class UILayout : MonoBehaviour
         towerLabel.raycastTarget = false;
     }
 
+    private TextMeshProUGUI upgradeLabel;
+    private string upgradeText;
+
+    // 연구 중이면 업그레이드 단추에 가장 먼저 끝나는 연구의 남은 시간을 적는다.
+    private void RefreshResearch()
+    {
+        if (upgradeLabel == null)
+        {
+            if (!ui.TryGetValue("MasterUI", out var bar) || bar.parent == null) return;
+            var button = bar.parent.Find("Btn_Upgrade");
+            upgradeLabel = button != null ? button.GetComponentInChildren<TextMeshProUGUI>(true) : null;
+            if (upgradeLabel == null) return;
+            upgradeText = upgradeLabel.text;
+        }
+        var upgrades = UpgradeManager.I;
+        float left = float.MaxValue;
+        if (upgrades != null)
+            foreach (var u in upgrades.allUpgrades)
+                if (u != null && upgrades.IsResearching(u, "Player")) left = Mathf.Min(left, upgrades.ResearchRemaining(u, "Player"));
+        upgradeLabel.text = left < float.MaxValue ? $"{upgradeText}\n<size=75%>연구 {Mathf.CeilToInt(left)}초</size>" : upgradeText;
+    }
+
     private readonly Image[] dots = new Image[4];
     private static Sprite dot;
 
@@ -578,9 +600,9 @@ public class UILayout : MonoBehaviour
 
         var box = new GameObject("PopulationBox", typeof(RectTransform), typeof(Image));
         box.transform.SetParent(root, false);
-        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 180f, 40f);
+        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 230f, 40f);
         population = ChildText(box.transform, "PopulationText");
-        Place((RectTransform)population.transform, 0f, 0f, 180f, 40f);
+        Place((RectTransform)population.transform, 0f, 0f, 230f, 40f);
         population.alignment = TextAlignmentOptions.Center;
         population.fontSize = FONT_NORMAL;
     }
@@ -674,7 +696,14 @@ public class UILayout : MonoBehaviour
         if (population != null)
         {
             int used = SpawnManager.I.UsedPopulation("Player"), cap = SpawnManager.I.PopulationCap("Player");
-            population.text = $"인구 {used} / {cap}";
+            int workers = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag("Player") && UnitKinds.IsWorker(u.unitType)) workers++;
+            foreach (var b in BaseController.activeBases)
+                if (b != null && b.CompareTag("Player"))
+                    foreach (var u in b.garrisonedUnits)
+                        if (u != null && UnitKinds.IsWorker(u.unitType)) workers++;
+            population.text = $"인구 {used}/{cap} · 일꾼 {workers}";
             population.color = used >= cap ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
         }
     }
@@ -799,6 +828,7 @@ public class UILayout : MonoBehaviour
         Command("Btn_Siege", false, lane, lane);
         RefreshTower();
         RefreshTodo();
+        RefreshResearch();
         // 관전 중에는 왼쪽 정보판을 가리지 않게 유닛 정보창을 그 오른쪽에 둔다.
         if (ui.TryGetValue("UnitInfoPanel", out var info) && info != null)
             info.anchoredPosition = new Vector2(Spectator.Active ? 350f : 200f, info.anchoredPosition.y);

@@ -81,6 +81,9 @@ public class GameHUD : MonoBehaviour
         HideDebugOverlay();
         Scouting.Reset();
         Todo.Reset();
+        System.Array.Clear(marks, 0, marks.Length);
+        sawFlyer = false;
+        workerWarnAt = 0f;
         notebook = false;
     }
 
@@ -242,6 +245,7 @@ public class GameHUD : MonoBehaviour
             back++; // 거듭 누르면 그 전 알림 자리
         }
         if (Input.GetKeyDown(KeyCode.Comma)) NextWork();
+        Bookmarks();
         if (Input.GetKeyDown(KeyCode.Period)) LookAtIdleWorker();
 
         slowTimer += Time.unscaledDeltaTime;
@@ -289,7 +293,17 @@ public class GameHUD : MonoBehaviour
             else if (!FogView.Active || FogOfWar.Sees(0, b.transform.position)) { enemyBaseHp = b.currentHP; enemyBaseMax = b.maxHP; }
         }
 
-        if (!Spectator.Active) Scouting.Look(playTime);
+        if (!Spectator.Active)
+        {
+            Scouting.Look(playTime);
+            var flyer = sawFlyer ? null : Scouting.Seen.Find(e => e.flying);
+            if (flyer != null && FogView.Active)
+            {
+                sawFlyer = true;
+                AddAlert($"정찰: 적 비행 병력({flyer.name}) 발견 (O: 수첩)", flyer.at.y, flyer.at.x);
+            }
+            ReportWorkers();
+        }
         Todo.Check();
 
         WarnDecay();
@@ -308,7 +322,7 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"[!] {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
+                AddAlert($"[!] {LaneWord(threatened.transform.position.x)}{BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
                 baseAlertCooldown = 15f;
             }
         }
@@ -341,6 +355,26 @@ public class GameHUD : MonoBehaviour
         if (idle.Count == 0) { AddAlert("쉬는 일꾼이 없습니다"); return; }
         var at = idle[idleTurn++ % idle.Count].transform.position;
         LookAt(at.y, at.x);
+    }
+
+    private readonly Vector2?[] marks = new Vector2?[4];
+
+    // Shift+F5~F8: 지금 화면 자리를 저장, F5~F8: 그 자리로. 관전의 F5~F8은 따로 쓴다.
+    private void Bookmarks()
+    {
+        if (Spectator.Active || Camera.main == null) return;
+        for (int i = 0; i < marks.Length; i++)
+        {
+            if (!Input.GetKeyDown(KeyCode.F5 + i)) continue;
+            if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))
+            {
+                var eye = Camera.main.transform.position;
+                marks[i] = new Vector2(eye.x, eye.y);
+                AddAlert($"화면 자리 F{5 + i} 저장");
+            }
+            else if (marks[i].HasValue) LookAt(marks[i].Value.y, marks[i].Value.x);
+            else AddAlert($"Shift+F{5 + i}로 화면 자리를 먼저 저장하세요");
+        }
     }
 
     private void LookAtSquad(int index)
@@ -425,6 +459,27 @@ public class GameHUD : MonoBehaviour
             w.castles = SpawnManager.CastleCount(b);
         }
     }
+
+    private bool sawFlyer;
+    private float workerWarnAt;
+
+    // 일하던 일꾼이 맞으면 알려 준다(수리 일꾼은 따로 알린다).
+    private void ReportWorkers()
+    {
+        if (playTime < workerWarnAt) return;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag("Player") || !UnitKinds.IsWorker(u.unitType) || !u.RecentlyHit) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w != null && w.RepairHome != null) continue;
+            var at = u.transform.position;
+            AddAlert($"[!] {LaneWord(at.x)}일꾼이 공격받고 있습니다", at.y, at.x);
+            workerWarnAt = playTime + 20f;
+            return;
+        }
+    }
+
+    private static string LaneWord(float x) => LaneMap.LaneOf(x) < 0 ? "" : LaneMap.Name(LaneMap.LaneOf(x)) + " 갈래 ";
 
     private float repairWarnAt;
 
@@ -652,12 +707,15 @@ public class GameHUD : MonoBehaviour
             if (HudBlock.Button(new Rect(left + 12f, y, W - 24f, ROW - 3f), "", line)) LookAt(e.at.y, e.at.x);
             GUI.Label(new Rect(left + 22f, y + 2f, 220f, 30f), e.flying ? $"{e.name} (비행)" : e.name);
             GUI.Label(new Rect(left + 260f, y + 2f, 200f, 30f), $"{e.most}");
-            GUI.Label(new Rect(left + 480f, y + 2f, 200f, 30f), Clock(e.last));
+            GUI.Label(new Rect(left + 480f, y + 2f, 240f, 30f), playTime - e.last < 1.5f ? "지금 보임" : Clock(e.last));
         }
         if (places.Count > 0)
         {
-            int posts = places.FindAll(b => b.isOutpost).Count;
-            GUI.Label(new Rect(left + 16f, y + 2f, W - 32f, 30f), $"발견한 적 거점 {posts}곳 (H: 차례로 보기)");
+            GUI.Label(new Rect(left + 16f, y + 2f, 110f, 30f), "적 건물");
+            places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost));
+            for (int i = 0; i < places.Count && i < 5; i++)
+                if (HudBlock.Button(new Rect(left + 126f + i * 124f, y, 120f, 30f), BaseNames.Of(places[i])))
+                    LookAt(places[i].transform.position.y, places[i].transform.position.x);
             y += 34f;
         }
         if (air)
@@ -999,6 +1057,8 @@ public class GameHUD : MonoBehaviour
             if (!leaveArmed) { leaveArmed = true; surrenderArmed = false; }
             else { leaveArmed = false; TimeManager.I.TogglePause(); BackToLobby(); }
         }
+        HudBlock.Add(new Rect(left - 12f, 388f, W + 24f, 36f));
+        GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개");
         DrawHistory(left, 620f, W);
     }
 
@@ -1118,7 +1178,7 @@ public class GameHUD : MonoBehaviour
             "N 알림 자리(거듭: 이전)   , 길목 건물   . 쉬는 일꾼   Ctrl+9 분대 갈래 모두\n" +
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.\n" +
             $"감시탑: Shift+{Hotkeys.Name(Hotkeys.Act.Tower)} 모든 분대, Alt+{Hotkeys.Name(Hotkeys.Act.Tower)} 보기, 탑 누르기로도 보냄\n" +
-            $"O 정찰 수첩   교전 방식 {Hotkeys.Name(Hotkeys.Act.Stance)}: 자동, 집중, 분산   병력이 가 있는 빈 자리에는 거점 짓기 단추가 뜸";
+            $"O 정찰 수첩   Shift+F5~F8 화면 저장, F5~F8 이동\nShift+분대 칸: 대기 병력 전부 편성   교전 방식 {Hotkeys.Name(Hotkeys.Act.Stance)}: 자동, 집중, 분산   병력이 가 있는 빈 자리에는 거점 짓기 단추가 뜸";
         var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
         float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
         float top = Mathf.Max(8f, (Screen.height / scale - tall - 60f) * 0.5f);
@@ -1220,7 +1280,8 @@ public class GameHUD : MonoBehaviour
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {Difficulty.Label}\n" +
                 $"내 편 {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
-                $"적 {RaceName(GameManager.I.enemyRace)}: 병력 {b.army}, 처치 {b.kills}, 손실 {b.lostArmy}, 거점 {b.outpostsBuilt}";
+                $"적 {RaceName(GameManager.I.enemyRace)}: 병력 {b.army}, 처치 {b.kills}, 손실 {b.lostArmy}, 거점 {b.outpostsBuilt}\n" +
+                $"적 전략 {StrategyDirector.EnemyPlanName} · 감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초";
             copiedAt = Time.unscaledTime;
         }
     }
