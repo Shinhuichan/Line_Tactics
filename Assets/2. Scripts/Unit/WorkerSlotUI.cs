@@ -83,29 +83,20 @@ public class WorkerSlotUI : MonoBehaviour
         SetButtonState(ironBtn, BaseTask.Iron, targetBase.HasIronNear);
         SetButtonState(oilBtn, BaseTask.Oil, targetBase.HasOilNear);
         SetButtonState(idleBtn, BaseTask.Idle, true);
-        // 🛠️ [신규] 수리 버튼 활성화 로직
-        // 조건: 
-        // 1. 체력이 50 이상 깎였는가?
-        // 2. 자원(Iron 5)이 충분한가?
-        // 3. 이미 수리 중인 노동자가 없는가?
-        // 4. 농성 중(Siege)이 아닌가?
+        // 수리 단추: 거점이나 인접한 길목 건물이 상했고, 철 5가 있고, 농성 중이 아니면 누를 수 있다.
         // 수리는 휴머닉 전용: 다른 종족에게는 단추를 보이지 않는다.
         if (repairBtn != null) repairBtn.gameObject.SetActive(targetBase.buildingRace == UnitRace.Humanic);
         if (repairBtn != null && targetBase.buildingRace == UnitRace.Humanic)
         {
-            bool hpCondition = (targetBase.currentHP <= targetBase.maxHP - 50f);
-            
             bool resourceCondition = false;
             if (ResourceManager.I != null) resourceCondition = ResourceManager.I.CheckCost(5, 0);
 
-            bool notRepairing = !targetBase.IsBeingRepaired;
-            
             bool notSiege = true;
             if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege)
                 notSiege = false;
 
             // 최종 활성화 여부
-            bool canRepair = hpCondition && resourceCondition && notRepairing && notSiege;
+            bool canRepair = resourceCondition && notSiege && RepairCare.Needs(targetBase, "Player");
             
             repairBtn.interactable = canRepair;
             repairBtn.image.color = canRepair ? inactiveColor : disabledColor;
