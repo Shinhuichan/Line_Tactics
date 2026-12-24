@@ -123,10 +123,11 @@ public class GameHUD : MonoBehaviour
 
     private void AddAlert(string text, float? y = null, float x = 0f)
     {
+        text = text.CorrectJosa(); // "을(를)" 같은 표기를 앞 글자에 맞춘다
         // 같은 알림이 아직 떠 있으면 쌓지 않고 새 것으로 바꾼다.
         alerts.RemoveAll(old => Time.unscaledTime - old.time <= 8f && old.text.EndsWith("] " + text));
         text = $"[{(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}] " + text;
-        if (text.Contains("⚠")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
+        if (text.Contains("[!]")) Signals.Raise(Signals.Kind.Alert, Vector3.zero);
         var added = new Alert { text = text, time = Time.unscaledTime, y = y ?? 0f, x = x, hasPlace = y.HasValue };
         alerts.Add(added);
         history.Add(added);
@@ -286,7 +287,7 @@ public class GameHUD : MonoBehaviour
             BaseController threatened = BotHelpers.FindThreatenedBase("Player");
             if (threatened != null)
             {
-                AddAlert($"⚠ {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
+                AddAlert($"[!] {BaseNames.Of(threatened)}이(가) 공격받고 있습니다 (눌러서 이동)", threatened.transform.position.y, threatened.transform.position.x);
                 baseAlertCooldown = 15f;
             }
         }
@@ -381,7 +382,7 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"⚠ {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y, seen.at.x);
+            if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (성채 유닛 {seen.castles} 함께 잃음)" : "")}", seen.y, seen.at.x);
             else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
         foreach (var b in BaseController.activeBases)
@@ -417,21 +418,21 @@ public class GameHUD : MonoBehaviour
             if (!mine)
             {
                 if (RoadWorks.Demolished == seg) { RoadWorks.Demolished = null; works.Remove(seg); }
-                else if (had) { works.Remove(seg); AddAlert($"⚠ {place}을(를) 잃었습니다", seg.at.y, seg.at.x); }
+                else if (had) { works.Remove(seg); AddAlert($"[!] {place}을(를) 잃었습니다", seg.at.y, seg.at.x); }
                 continue;
             }
             bool now = !seg.work.UnderConstruction;
             float hp = seg.work.currentHP;
             if (now && workHp.TryGetValue(seg, out var last) && hp < last.hp - 0.5f && playTime >= last.quiet)
             {
-                AddAlert($"⚠ {place}이(가) 공격받고 있습니다", seg.at.y, seg.at.x);
+                AddAlert($"[!] {place}이(가) 공격받고 있습니다", seg.at.y, seg.at.x);
                 workHp[seg] = (hp, playTime + 15f);
             }
             else workHp[seg] = (hp, workHp.TryGetValue(seg, out var keep) ? keep.quiet : 0f);
             if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y, seg.at.x); Signals.Raise(Signals.Kind.Done, seg.at); }
             works[seg] = now;
             bool stalled = !now && !seg.work.HasBuilder;
-            if (stalled && waiting.Add(seg)) AddAlert($"⚠ {place}을(를) 지을 일꾼이 없습니다", seg.at.y, seg.at.x);
+            if (stalled && waiting.Add(seg)) AddAlert($"[!] {place}을(를) 지을 일꾼이 없습니다", seg.at.y, seg.at.x);
             else if (!stalled) waiting.Remove(seg);
         }
     }
@@ -492,7 +493,7 @@ public class GameHUD : MonoBehaviour
         if (SpawnManager.I == null) return;
         float time = SpawnManager.I.MatchSeconds;
         if (decayStage == 0 && time >= GameRules.SIEGE_DECAY_START - 60f) { decayStage = 1; AddAlert("1분 뒤부터 양쪽 본진이 약해집니다"); }
-        if (decayStage == 1 && time >= GameRules.SIEGE_DECAY_START) { decayStage = 2; AddAlert("⚠ 장기전: 본진이 받는 피해가 점점 커집니다"); }
+        if (decayStage == 1 && time >= GameRules.SIEGE_DECAY_START) { decayStage = 2; AddAlert("[!] 장기전: 본진이 받는 피해가 점점 커집니다"); }
     }
 
     private void WarnEconomy()
@@ -510,7 +511,7 @@ public class GameHUD : MonoBehaviour
         if (!baseWarned && myBaseMax > 0f && myBaseHp < myBaseMax * 0.35f)
         {
             baseWarned = true;
-            AddAlert("⚠ 아군 본진 체력이 35% 아래입니다 (B로 이동)");
+            AddAlert("[!] 아군 본진 체력이 35% 아래입니다 (B로 이동)");
         }
         oilCooldown -= 0.5f;
         if (oilCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.maxOil > 0 && ResourceManager.I.currentOil >= ResourceManager.I.maxOil)
@@ -686,7 +687,7 @@ public class GameHUD : MonoBehaviour
             var rect = new Rect(at.x / scale - 60f, (Screen.height - at.y) / scale - 20f, 120f, 40f);
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
-            GUI.Box(rect, mine ? "✕ 철거" : $"▼ {name}");
+            GUI.Box(rect, mine ? "X 철거" : $"▼ {name}");
             GUI.color = old;
         }
         var data = RoadWorks.DataOf(GameManager.I.playerRace);
@@ -774,7 +775,7 @@ public class GameHUD : MonoBehaviour
             bool threatened = near > 0;
             if (on) GUI.color = new Color(1f, 0.75f, 0.25f);
             else if (threatened) GUI.color = new Color(1f, 0.45f, 0.4f);
-            string label = on ? (inside > 0 ? $"버티기 해제 ({inside})" : "버티기 해제") : threatened ? $"⚠ 버티기 (적 {near})" : "버티기";
+            string label = on ? (inside > 0 ? $"버티기 해제 ({inside})" : "버티기 해제") : threatened ? $"버티기 (적 {near})" : "버티기";
             if (GUI.Button(rect, label)) LaneHold.Toggle(b);
             GUI.color = old;
         }
