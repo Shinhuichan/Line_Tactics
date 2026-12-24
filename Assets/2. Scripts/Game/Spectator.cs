@@ -100,9 +100,11 @@ public class Spectator : MonoBehaviour
     private void ShowCaption()
     {
         if (captionBox == null) return;
-        bool on = mode == View.Auto;
+        bool flip = Time.unscaledTime < flippedUntil;
+        bool on = mode == View.Auto || flip;
         captionBox.SetActive(on);
         if (!on) return;
+        if (flip) { caption.text = flipped; return; }
         caption.text = shot.kind == DirectorCamera.Kind.Battle ? "교전 중"
             : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
             : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? "거점 함락" : "감시탑 점령")
@@ -166,6 +168,119 @@ public class Spectator : MonoBehaviour
         if (timer <= 0f && Ltk.Font != null) { timer = 0.5f; Draw(); }
         DrawArrows();
         ShowTip();
+        ReadGraph();
+    }
+
+    // 전투력 그래프: 오른쪽 아래에 작게, G로 크게.
+    private PowerGraph smallGraph, bigGraph;
+    private GameObject smallBox, bigBox;
+    private RawImage smallImage, bigImage;
+    private TextMeshProUGUI smallTitle, bigTitle, bigScale, bigTime;
+    private bool bigOpen;
+
+    private RawImage Picture(Transform parent, float x, float y, float width, float height)
+    {
+        var area = Ltk.Area(parent, x, y, width, height, "Graph");
+        var image = area.gameObject.AddComponent<RawImage>();
+        image.raycastTarget = false;
+        return image;
+    }
+
+    private int leader;          // 1: 내 편, -1: 적, 0: 비슷함
+    private float flippedUntil;
+    private string flipped;
+    private RectTransform cursorLine;
+    private GameObject cursorBox;
+    private TextMeshProUGUI cursorText;
+
+    // 뚜렷하게 앞서던 편이 뒤바뀌면 한 번 알린다(작은 병력끼리의 엎치락뒤치락은 빼고).
+    private void WatchLead(float mine, float theirs)
+    {
+        if (mine + theirs < 800f) return;
+        int now = mine > theirs * 1.25f ? 1 : theirs > mine * 1.25f ? -1 : 0;
+        if (now == 0) return;
+        if (leader != 0 && now != leader)
+        {
+            flipped = now > 0 ? "전세 역전: 내 편 우세" : "전세 역전: 적 우세";
+            flippedUntil = Time.unscaledTime + 4f;
+            Signals.Raise(Signals.Kind.Upgrade, Vector3.zero);
+        }
+        leader = now;
+    }
+
+    // 큰 그래프 위에 마우스를 올리면 그때의 전투력을 읽어 준다.
+    private void ReadGraph()
+    {
+        if (cursorBox == null) return;
+        bool on = bigOpen && canvas.enabled &&
+                  RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var at) &&
+                  at.x >= 0f && at.x <= 960f && at.y <= 0f && at.y >= -380f;
+        cursorBox.SetActive(on);
+        if (!on) return;
+        RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var point);
+        var mine = MatchStats.Sides[0].power;
+        var theirs = MatchStats.Sides[1].power;
+        int count = Mathf.Min(mine.Count, theirs.Count) + 1; // 맨 끝은 지금 값
+        int i = Mathf.Clamp(Mathf.RoundToInt(point.x / 960f * (count - 1)), 0, count - 1);
+        float a = i < count - 1 ? mine[i] : MatchStats.Sides[0].powerNow;
+        float b = i < count - 1 ? theirs[i] : MatchStats.Sides[1].powerNow;
+        float x = count > 1 ? 960f * i / (count - 1) : 0f;
+        cursorLine.anchoredPosition = new Vector2(20f + x - 1f, -74f);
+        cursorText.rectTransform.anchoredPosition = new Vector2(Mathf.Clamp(20f + x + 8f, 20f, 740f), -80f);
+        string when = i < count - 1 ? $"{i * 5 / 60}:{i * 5 % 60:00}" : "지금";
+        cursorText.text = $"<b>{when}</b>  <color=#{ColorUtility.ToHtmlStringRGB(PowerGraph.Mine)}>{a:0}</color> : <color=#{ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs)}>{b:0}</color>";
+    }
+
+    private void BuildGraph()
+    {
+        var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 164f, new Color(0.12f, 0.12f, 0.19f, 0.96f));
+        var rect = (RectTransform)box.transform;
+        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(1f, 0f);
+        rect.anchoredPosition = new Vector2(-10f, 8f);
+        smallBox = box.gameObject;
+        smallTitle = Ltk.Text(box.transform, 8f, 4f, 314f, 26f, "", 18f, Ltk.Cream);
+        smallImage = Picture(box.transform, 8f, 30f, 314f, 128f);
+        smallGraph = new PowerGraph(314, 128);
+
+        var large = Ltk.Box(canvas.transform, 0f, 0f, 1000f, 500f, new Color(0.12f, 0.12f, 0.19f, 0.97f));
+        var middle = (RectTransform)large.transform;
+        middle.anchorMin = middle.anchorMax = middle.pivot = new Vector2(0.5f, 0.5f);
+        middle.anchoredPosition = new Vector2(0f, 20f);
+        bigBox = large.gameObject;
+        bigTitle = Ltk.Text(large.transform, 20f, 12f, 960f, 32f, "", 24f, Ltk.Cream);
+        bigScale = Ltk.Text(large.transform, 20f, 46f, 700f, 26f, "", 18f, Ltk.Cream);
+        bigImage = Picture(large.transform, 20f, 74f, 960f, 380f);
+        bigGraph = new PowerGraph(960, 380);
+        bigTime = Ltk.Text(large.transform, 20f, 460f, 960f, 28f, "", 18f, Ltk.Cream);
+        var layer = Ltk.Area(large.transform, 0f, 0f, 1000f, 500f, "Cursor");
+        cursorBox = layer.gameObject;
+        var line = Ltk.Box(layer, 20f, 74f, 2f, 380f, new Color(1f, 1f, 1f, 0.7f), false);
+        line.raycastTarget = false;
+        cursorLine = line.rectTransform;
+        cursorText = Ltk.Text(layer, 30f, 80f, 250f, 28f, "", 20f, Ltk.Cream);
+        cursorBox.SetActive(false);
+        bigBox.SetActive(false);
+    }
+
+    private void DrawGraph()
+    {
+        if (smallBox == null) return;
+        var mine = MatchStats.Sides[0];
+        var theirs = MatchStats.Sides[1];
+        string blue = ColorUtility.ToHtmlStringRGB(PowerGraph.Mine), red = ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs);
+        WatchLead(mine.powerNow, theirs.powerNow);
+        float sum = mine.powerNow + theirs.powerNow;
+        int share = sum > 0f ? Mathf.RoundToInt(100f * mine.powerNow / sum) : 50;
+        smallTitle.text = $"<b>전투력</b>  <color=#{blue}>{mine.powerNow:0}</color> : <color=#{red}>{theirs.powerNow:0}</color>   (G 크게)";
+        smallBox.SetActive(!bigOpen);
+        bigBox.SetActive(bigOpen);
+        if (!bigOpen) { smallGraph.Refresh(); smallImage.texture = smallGraph.Picture; return; }
+        bigGraph.Refresh();
+        bigImage.texture = bigGraph.Picture;
+        bigTitle.text = $"<b>전투력 흐름</b>    <color=#{blue}>● 내 편 {mine.powerNow:0}</color>    <color=#{red}>● 적 {theirs.powerNow:0}</color>    우세 {share} : {100 - share}";
+        bigScale.text = $"세로 맨 위 {bigGraph.Top:0}   최고 <color=#{blue}>{mine.peakPower:0}</color> / <color=#{red}>{theirs.peakPower:0}</color>   점선: 거점을 잃은 때";
+        int seconds = mine.power.Count * 5;
+        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 내 편, 아래로 뻗으면 적이 앞섬      G: 닫기";
     }
 
     // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
@@ -292,6 +407,7 @@ public class Spectator : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
+        if (Input.GetKeyDown(KeyCode.G)) { bigOpen = !bigOpen; DrawGraph(); }
         if (Input.GetKeyDown(KeyCode.F7)) { panels = !panels; PlayerPrefs.SetInt("lt.watch.panels", panels ? 1 : 0); }
         if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 
@@ -590,7 +706,7 @@ public class Spectator : MonoBehaviour
         side.anchorMin = side.anchorMax = side.pivot = new Vector2(0.5f, 0f);
         side.anchoredPosition = new Vector2(235f, 46f);
         paceLabel = speed.GetComponentInChildren<TextMeshProUGUI>();
-        hint = Ltk.Text(canvas.transform, 0f, 0f, 1180f, 30f, "관전   Z·X 거점   C·V 분대   유닛 누르기: 따라보기   F5 전체   F6 싸움   F7 정보창   F8 시야   U 숨기기",
+        hint = Ltk.Text(canvas.transform, 0f, 0f, 1180f, 30f, "관전   Z·X 거점   C·V 분대   유닛 누르기: 따라보기   F5 전체   F6 싸움   F7 정보창   F8 시야   G 전투력   U 숨기기",
                         20f, Ltk.Cream, TextAlignmentOptions.Center);
         var at = hint.rectTransform;
         at.anchorMin = at.anchorMax = at.pivot = new Vector2(0.5f, 0f);
@@ -604,6 +720,8 @@ public class Spectator : MonoBehaviour
         captionBox = label.gameObject;
         caption = Ltk.Text(label.transform, 0f, 3f, 220f, 28f, "", 20f, Ltk.Cream, TextAlignmentOptions.Center);
         captionBox.SetActive(false);
+
+        BuildGraph();
 
         // 설명 상자는 맨 나중에 만들어 다른 것 위에 그린다.
         var note = Ltk.Box(canvas.transform, 0f, 0f, 380f, 130f, new Color(0.98f, 0.96f, 0.9f, 0.98f));
@@ -623,6 +741,7 @@ public class Spectator : MonoBehaviour
         for (int team = 0; team < 2; team++) { body[team].text = Describe(team); DrawTech(team); }
         ShowAuto();
         ShowCaption();
+        DrawGraph();
         ShowTracked();
     }
 
@@ -672,7 +791,10 @@ public class Spectator : MonoBehaviour
             string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
                           squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
             string where = squad.target != null ? BaseNames.Of(squad.target) : "";
-            text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}: {task} {where}" : $"{BotSquads.Names[i]}: 없음");
+            float strength = 0f;
+            foreach (var u in units)
+                if (u.botSquad == i && ArmyPower.Counts(u)) strength += ArmyPower.Of(u, 0f);
+            text.AppendLine(squad.size > 0 ? $"{BotSquads.Names[i]} {squad.size}({strength:0}): {task} {where}" : $"{BotSquads.Names[i]}: 없음");
         }
 
         var army = units.Where(u => !UnitKinds.IsWorker(u.unitType)).ToList();

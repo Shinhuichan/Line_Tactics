@@ -16,6 +16,8 @@ public class MatchStats : MonoBehaviour
         public float repaired; // 일꾼이 수리한 체력
         public int peakOutposts, peakPopulation;
         public readonly List<int> lostMarks = new List<int>(); // 거점을 잃은 때(병력 기록의 몇 번째인지)
+        public readonly List<float> power = new List<float>(); // 5초마다의 전투력
+        public float powerNow, peakPower;
         public float idleSeconds, fullSeconds; // 돈이 있는데 생산이 쉰 시간, 인구가 막힌 시간(내 편만)
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
@@ -62,7 +64,7 @@ public class MatchStats : MonoBehaviour
     public static void OutpostLost(string tag)
     {
         Of(tag).outpostsLost++;
-        Of(tag).lostMarks.Add(Mathf.Max(0, Sides[0].history.Count - 1));
+        Of(tag).lostMarks.Add(Mathf.Max(0, Sides[0].power.Count - 1));
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -147,6 +149,13 @@ public class MatchStats : MonoBehaviour
         elapsed += passed;
         if (elapsed >= Sides[0].history.Count * 10f)
             for (int i = 0; i < 2; i++) Sides[i].history.Add(army[i]);
+        for (int i = 0; i < 2; i++)
+        {
+            Sides[i].powerNow = ArmyPower.Team(i == 0 ? "Player" : "Enemy");
+            Sides[i].peakPower = Mathf.Max(Sides[i].peakPower, Sides[i].powerNow);
+        }
+        if (elapsed >= Sides[0].power.Count * 5f)
+            for (int i = 0; i < 2; i++) Sides[i].power.Add(Sides[i].powerNow);
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) {
                 var side = Of(b.tag);

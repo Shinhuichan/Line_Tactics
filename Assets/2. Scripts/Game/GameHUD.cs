@@ -259,7 +259,9 @@ public class GameHUD : MonoBehaviour
 
     private void RefreshSituation()
     {
-        myPower = enemyPower = 0f;
+        // 우열 막대는 전투력 그래프와 같은 계산을 쓴다. 안개 속이면 상대는 본 병력만 센다.
+        myPower = ArmyPower.Team("Player");
+        enemyPower = ArmyPower.Team("Enemy", FogView.Active);
         myArmy = enemyArmy = 0;
         foreach (var u in UnitController.activeUnits)
         {
@@ -267,8 +269,7 @@ public class GameHUD : MonoBehaviour
                 UnitKinds.IsFixed(u.unitType) || UnitKinds.IsDrone(u.unitType)) continue;
             // 안개: 상대는 본 병력만 센다.
             if (FogView.Active && u.CompareTag("Enemy") && !FogOfWar.Remembers(0, u)) continue;
-            float power = u.currentHP * 0.1f + u.attackDamage;
-            if (u.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
+            if (u.CompareTag("Player")) myArmy++; else enemyArmy++;
         }
         // 거점 안에 있는 병력도 센다.
         foreach (var b in BaseController.activeBases)
@@ -277,8 +278,7 @@ public class GameHUD : MonoBehaviour
             foreach (var u in b.garrisonedUnits)
             {
                 if (u == null || u.isDead || UnitKinds.IsWorker(u.unitType)) continue;
-                float power = u.currentHP * 0.1f + u.attackDamage;
-                if (b.CompareTag("Player")) { myPower += power; myArmy++; } else { enemyPower += power; enemyArmy++; }
+                if (b.CompareTag("Player")) myArmy++; else enemyArmy++;
             }
         }
 
@@ -1318,41 +1318,18 @@ public class GameHUD : MonoBehaviour
         }
     }
 
-    // 시간에 따른 양쪽 병력 수. 파랑이 내 편, 빨강이 적이다.
+    private PowerGraph resultGraph;
+
+    // 시간에 따른 양쪽 전투력. 파랑이 내 편, 빨강(색약 표시는 주황)이 적이다.
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
         var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 344f);
-        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"병력 추이 (파랑: 내 편, {(TeamColors.ColorBlind ? "주황" : "빨강")}: 적, 세로선: 거점을 잃은 때)");
-        GUI.Box(area, "");
-        int count = Mathf.Min(a.history.Count, b.history.Count);
-        if (count == 0) return;
-        int top = 1;
-        for (int i = 0; i < count; i++) top = Mathf.Max(top, Mathf.Max(a.history[i], b.history[i]));
-        int columns = Mathf.Min(count, 100);
-        float step = (area.width - 12f) / columns;
-        Color old = GUI.color;
-        for (int c = 0; c < columns; c++)
-        {
-            int i = columns > 1 ? c * (count - 1) / (columns - 1) : 0;
-            float x = area.x + 6f + c * step, bar = Mathf.Max(1f, step * 0.42f);
-            float ha = (area.height - 36f) * a.history[i] / top, hb = (area.height - 36f) * b.history[i] / top;
-            GUI.color = new Color(0.15f, 0.4f, 0.85f);
-            GUI.DrawTexture(new Rect(x, area.yMax - 6f - ha, bar, ha), Texture2D.whiteTexture);
-            GUI.color = TeamColors.Enemy(new Color(0.85f, 0.2f, 0.15f));
-            GUI.DrawTexture(new Rect(x + bar, area.yMax - 6f - hb, bar, hb), Texture2D.whiteTexture);
-        }
-        // 거점을 잃은 때는 그 편 색의 세로선으로 표시한다.
-        for (int side = 0; side < 2; side++)
-        {
-            GUI.color = side == 0 ? new Color(0.15f, 0.4f, 0.85f) : TeamColors.Enemy(new Color(0.85f, 0.2f, 0.15f));
-            foreach (int at in (side == 0 ? a : b).lostMarks)
-            {
-                float x = area.x + 6f + (count > 1 ? Mathf.Min(at, count - 1) * (columns - 1f) / (count - 1) : 0f) * step + side * 3f;
-                GUI.DrawTexture(new Rect(x, area.y + 36f, 2f, area.height - 42f), Texture2D.whiteTexture);
-            }
-        }
-        GUI.color = old;
-        GUI.Label(new Rect(area.x + 8f, area.y + 4f, 300f, 28f), $"가장 많을 때 {top}명");
+        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"전투력 흐름 (파랑: 내 편, {(TeamColors.ColorBlind ? "주황" : "빨강")}: 적, 점선: 거점을 잃은 때)");
+        if (resultGraph == null) resultGraph = new PowerGraph(Mathf.RoundToInt(area.width), Mathf.RoundToInt(area.height - 34f));
+        resultGraph.Refresh();
+        GUI.DrawTexture(new Rect(area.x, area.y, area.width, area.height - 34f), resultGraph.Picture);
+        GUI.Label(new Rect(area.x, area.yMax - 30f, area.width, 28f),
+                  $"세로 맨 위 {resultGraph.Top:0}   최고 전투력 {a.peakPower:0} : {b.peakPower:0}   최다 병력 {a.peakArmy} : {b.peakArmy}");
     }
 
     private void DrawResultButtons(Rect box)
