@@ -26,6 +26,7 @@ public partial class UnitController
     {
         float cooldown = attackCooldown;
         if (unitRace == UnitRace.Demonic && currentHP < maxHP * 0.4f && Has("DOCTRINE_RAMPAGE")) cooldown /= 1.25f;
+        if (Dazzled) cooldown /= 0.85f;
         return cooldown;
     }
 

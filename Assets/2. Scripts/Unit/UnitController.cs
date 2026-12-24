@@ -2272,7 +2272,11 @@ public partial class UnitController : MonoBehaviour
                 else
                 {
                     BaseController enemyBase = target.GetComponent<BaseController>();
-                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage * SiegeBonus);
+                    if (enemyBase != null)
+                    {
+                        enemyBase.TakeDamage(attackDamage * SiegeBonus);
+                        if (unitType == UnitType.Luminar && Has("RAMPART_CRACK")) enemyBase.Crack(5f);
+                    }
                 }
             }
             AfterStrike(target);

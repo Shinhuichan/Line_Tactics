@@ -26,6 +26,7 @@ public partial class UnitController
     {
         baseShield = maxShield = data.shield;
         isDecoy = reborn = swapped = firstStrike = false;
+        dazzledUntil = 0f;
         blinkTimer = 0f; rayTimer = 0f; rayStacks = 0; rayTarget = null;
         decoyTimer = 4f; decoyLife = 0f; decoy = null;
         cocoonTimer = 0f; auraTimer = 0f; wingTimer = 0f; wingDamage = 0f;
@@ -51,9 +52,16 @@ public partial class UnitController
         {
             attackDamage *= 1f + 0.08f * Level("ANGEL_ATK");
             maxShield = baseShield * (1f + 0.1f * Level("ANGEL_SHIELD"));
+            if (unitType == UnitType.Luminar && Has("CRYSTAL_SIGHT"))
+            {
+                attackRange = Mathf.Max(attackRange, 8.5f);
+                detectRange = Mathf.Max(detectRange, 8.5f);
+            }
             if (Has("RETURN_LIGHT") && IsRetreating()) moveSpeed *= 1.2f;
         }
     }
+
+    private float dazzledUntil; // 눈부심: 이때까지 공격이 느리다
 
     // 광휘포는 건물에 2.5배.
     private float SiegeBonus => unitType == UnitType.Luminar ? 2.5f : 1f;
@@ -62,15 +70,25 @@ public partial class UnitController
     private void Splash(UnitController center, float damage)
     {
         Vector3 at = center.transform.position;
+        float reach = Has("WIDE_JUDGMENT") ? 2f : 1.5f;
+        bool dazzle = Has("DAZZLE");
+        if (dazzle) center.Dazzle(2f);
         int hit = 0; // 둘레 피해는 한 번에 최대 6기
         for (int i = activeUnits.Count - 1; i >= 0 && hit < 6; i--)
         {
             var u = activeUnits[i];
             if (u == null || u == center || u.isDead || u.CompareTag(tag) || u.IsStaticUnit) continue;
-            if ((u.transform.position - at).sqrMagnitude <= 2.25f) { u.TakeDamage(damage, false); hit++; }
+            if ((u.transform.position - at).sqrMagnitude <= reach * reach) { u.TakeDamage(damage, false); if (dazzle) u.Dazzle(2f); hit++; }
         }
         Signals.Raise(Signals.Kind.Hit, at);
     }
+
+    public void Dazzle(float seconds)
+    {
+        if (!Immune && !isDead) dazzledUntil = Time.time + seconds;
+    }
+
+    public bool Dazzled => Time.time < dazzledUntil;
 
     public bool CanHit(UnitController target)
     {

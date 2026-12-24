@@ -48,6 +48,10 @@ public static class RaceUpgrades
         Add(m, "LINGERING_LIGHT", "잔광", "대상이 바뀌어도 광선 세기 절반 유지", UnitRace.Angelic, 100, 100, "FOCUS_LIGHT", "Radiant", false);
         Add(m, "DEEP_SHADOW", "아득한 잔영", "잔영무사 분신 5초", UnitRace.Angelic, 75, 50, null, "Phantom", false);
         Add(m, "SHADOW_SWAP", "자리 바꿈", "체력 40% 아래에서 분신과 자리를 한 번 바꿈", UnitRace.Angelic, 100, 75, "DEEP_SHADOW", "Phantom", false);
+        Add(m, "WIDE_JUDGMENT", "넓은 심판", "심판관의 범위 피해 1.5칸에서 2칸", UnitRace.Angelic, 125, 50, null, "Arbiter", false);
+        Add(m, "DAZZLE", "눈부심", "빛기둥에 맞은 적의 공격 속도 2초간 -15%", UnitRace.Angelic, 100, 100, "WIDE_JUDGMENT", "Arbiter", false);
+        Add(m, "CRYSTAL_SIGHT", "수정 조준경", "광휘포 사거리 7에서 8.5", UnitRace.Angelic, 150, 75, null, "Luminar", false);
+        Add(m, "RAMPART_CRACK", "성벽 균열", "맞은 거점은 5초간 수리와 회복 불가", UnitRace.Angelic, 100, 100, "CRYSTAL_SIGHT", "Luminar", false);
         Add(m, "GRAND_CHORD", "큰 화음", "성가대 범위 4", UnitRace.Angelic, 75, 50, null, "Choir", false);
         Add(m, "AFTERGLOW", "여운", "범위를 벗어나도 효과 5초 유지", UnitRace.Angelic, 75, 50, "GRAND_CHORD", "Choir", false);
         Add(m, "IRON_VOW", "철벽 서약", "성벽기사 피해 상한 10", UnitRace.Angelic, 125, 50, null, "Bulwark", false);

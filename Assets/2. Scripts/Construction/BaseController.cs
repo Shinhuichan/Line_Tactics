@@ -445,9 +445,13 @@ public class BaseController : MonoBehaviour
         OnConstructionFinished?.Invoke(this);
     }
 
+    private float crackedUntil;
+    public bool Cracked => Time.time < crackedUntil; // 성벽 균열: 수리와 회복이 안 된다
+    public void Crack(float seconds) => crackedUntil = Time.time + seconds;
+
     public void Repair(float amount)
     {
-        if (currentHP >= maxHP) return;
+        if (currentHP >= maxHP || Cracked) return;
 
         currentHP += amount;
         if (currentHP > maxHP) currentHP = maxHP;
