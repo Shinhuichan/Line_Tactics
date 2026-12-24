@@ -166,8 +166,12 @@ public class LaneHoldControl : MonoBehaviour
             inside -= hidden;
             string workers = hidden > 0 ? $" · 일꾼 {hidden}" : "";
             tag.text = on && b.Sallying ? $"이길 만해 나가서 싸우는 중{workers}" : on ? $"버티는 중(무적) · {inside}명{workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
-            float healing = b.RecoverLeft;
-            if (healing > 0f && tag.text.Length > 0) tag.text += $"\n회복까지 {Mathf.CeilToInt(healing)}초";
+            if (tag.text.Length > 0)
+            {
+                float cure = b.CureLeft, health = b.ShelterHealth;
+                if (cure > 0f) tag.text += $"\n상태 회복까지 {Mathf.CeilToInt(cure)}초";
+                else if (health < 0.995f) tag.text += $"\n회복 중 {Mathf.FloorToInt(health * 100f)}%";
+            }
             if (ProductionRally.Target == b) tag.text = tag.text.Length > 0 ? "[집결지] " + tag.text : "[집결지]";
             if (Spectator.Active) tag.text = ""; // 관전 중에는 누를 수 없는 안내를 띄우지 않는다.
             tag.color = on ? new Color32(255, 190, 60, 255) : new Color32(235, 235, 235, 200);
