@@ -437,6 +437,7 @@ public class GameHUD : MonoBehaviour
             else workHp[seg] = (hp, workHp.TryGetValue(seg, out var keep) ? keep.quiet : 0f);
             if (had && !done && now) { AddAlert($"{place} 완성", seg.at.y, seg.at.x); Signals.Raise(Signals.Kind.Done, seg.at); }
             works[seg] = now;
+            if (now && hp >= seg.work.maxHP && Time.time - seg.work.mendedAt < 1f) { AddAlert($"{place} 수리 완료", seg.at.y, seg.at.x); seg.work.mendedAt = -10f; }
             bool stalled = !now && !seg.work.HasBuilder;
             if (stalled && waiting.Add(seg)) AddAlert($"[!] {place}을(를) 지을 일꾼이 없습니다", seg.at.y, seg.at.x);
             else if (!stalled) waiting.Remove(seg);

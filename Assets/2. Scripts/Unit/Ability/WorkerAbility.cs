@@ -315,6 +315,7 @@ public class WorkerAbility : UnitAbility
                 owner.StopMoving();
                 float had = mendWork.currentHP;
                 mendWork.Heal(MEND_RATE * Time.deltaTime, false);
+                mendWork.mendedAt = Time.time;
                 MatchStats.Of(owner.tag).repaired += Mathf.Max(0f, mendWork.currentHP - had);
             }
             return;

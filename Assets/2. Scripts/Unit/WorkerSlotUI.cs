@@ -96,10 +96,11 @@ public class WorkerSlotUI : MonoBehaviour
                 notSiege = false;
 
             // 최종 활성화 여부
-            bool canRepair = resourceCondition && notSiege && RepairCare.Needs(targetBase, "Player");
+            bool working = RepairCare.Active(targetBase, "Player"); // 고치는 중에는 눌러서 중지
+            bool canRepair = working || (resourceCondition && notSiege && RepairCare.Needs(targetBase, "Player"));
             
             repairBtn.interactable = canRepair;
-            repairBtn.image.color = canRepair ? inactiveColor : disabledColor;
+            repairBtn.image.color = working ? activeColor : canRepair ? inactiveColor : disabledColor;
         }
     }
 

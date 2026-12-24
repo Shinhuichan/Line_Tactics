@@ -4,6 +4,7 @@ using UnityEngine;
 public partial class UnitController
 {
     [System.NonSerialized] public RoadWorks.Segment roadWork;
+    [System.NonSerialized] public float mendedAt = -10f; // 일꾼이 마지막으로 고친 때 (완료 알림)
     private float workAge;
     private UnitController blocker;
     private float blockedAt;
@@ -34,6 +35,7 @@ public partial class UnitController
     {
         roadWork = seg;
         workAge = 0f;
+        mendedAt = -10f;
         callTimer = 1f;
         builtAt = -1f;
         currentHP = maxHP * 0.3f;

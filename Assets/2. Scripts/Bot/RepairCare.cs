@@ -45,6 +45,43 @@ public static class RepairCare
         return wall != null;
     }
 
+    // 이 거점의 수리 명령을 거둔다. 거둔 일꾼이 있으면 true.
+    public static bool Cancel(BaseController home, string team)
+    {
+        bool any = false;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w == null || w.RepairHome != home) continue;
+            w.StopRepair();
+            any = true;
+        }
+        return any;
+    }
+
+    public static bool Active(BaseController home, string team)
+    {
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || !u.CompareTag(team) || !UnitKinds.IsWorker(u.unitType)) continue;
+            var w = u.GetComponent<WorkerAbility>();
+            if (w != null && w.RepairHome == home) return true;
+        }
+        return false;
+    }
+
+    // 명령을 내릴 때 알려 줄 수리 순서
+    public static string Plan(BaseController home, string team)
+    {
+        int walls = 0;
+        foreach (var seg in RoadWorks.Segments)
+            if (seg.Occupied && seg.work.CompareTag(team) && !seg.work.UnderConstruction && Adjacent(seg, home) && seg.work.currentHP < seg.work.maxHP) walls++;
+        string name = BaseNames.Of(home);
+        if (home.currentHP >= home.maxHP) return $"수리 명령: {name} 앞 길목 건물 {walls}곳";
+        return walls > 0 ? $"수리 명령: {name}, 이어서 길목 건물 {walls}곳" : $"수리 명령: {name}";
+    }
+
     // 이 거점에 수리 명령을 내릴 일이 있는가 (이미 맡은 일꾼이 있으면 없다)
     public static bool Needs(BaseController home, string team)
     {

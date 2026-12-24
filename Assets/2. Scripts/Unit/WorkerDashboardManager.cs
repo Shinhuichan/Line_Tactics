@@ -231,6 +231,8 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         if (targetBase.buildingRace != UnitRace.Humanic) return;
 
         // 2. 이미 수리 중인지 체크 (이중 방지)
+        // 수리 중에 다시 누르면 일꾼을 불러들인다.
+        if (RepairCare.Cancel(targetBase, "Player")) { if (UIManager.I != null) UIManager.I.ShowToast($"수리 중지: {BaseNames.Of(targetBase)}"); RefreshAllSlots(); return; }
         if (!RepairCare.Needs(targetBase, "Player")) return;
 
         // 3. 자원 체크
@@ -275,7 +277,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
             bestWorker.SetStateToRepair(targetBase);
 
             // 7. 피드백
-            ShowMessage("수리 시작!");
+            if (UIManager.I != null) UIManager.I.ShowToast(RepairCare.Plan(targetBase, "Player"));
             RefreshAllSlots(); // 버튼 비활성화 갱신
         }
         else
