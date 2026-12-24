@@ -283,7 +283,8 @@ public class LobbyUI : MonoBehaviour
 
     private void DrawDoor(Transform panel, NetRoom failed)
     {
-        Ltk.Text(panel, 30f, 82f, 940f, 34f, "같은 공유기 안의 PC끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        MobileNet.AskPermission();
+        Ltk.Text(panel, 30f, 82f, 940f, 34f, "같은 공유기(Wi-Fi)의 PC와 휴대폰끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         // 접속이 안 된 까닭, 또는 방금 끝난 경기의 사정
         string words = failed != null ? failed.Status : Versus.LastWords;
         if (words.Length > 0) Ltk.Text(panel, 30f, 128f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);

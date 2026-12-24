@@ -217,7 +217,7 @@ public static class Versus
         string stats = NetSnapshot.WriteStats();
         Room.ToGuest($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
         Room.ToWatchers($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
-        Room.Finish();
+        Room.Finish($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
     }
 
     public static void Surrender()
@@ -227,10 +227,40 @@ public static class Versus
         GameManager.I.OnGameEnd(false);
     }
 
+    private static bool keptAwake;
+
+    // 방에 있는 동안에는 휴대폰 화면이 꺼지지 않는다.
+    private static void KeepAwake(bool on)
+    {
+        if (on == keptAwake) return;
+        keptAwake = on;
+        Screen.sleepTimeout = on ? SleepTimeout.NeverSleep : SleepTimeout.SystemSetting;
+    }
+
+    private static double leftAt = -1;
+
+    // 휴대폰에서 다른 앱으로 가면 게임이 멈춘다. 돌아왔을 때 처리한다.
+    public static void Paused(bool away)
+    {
+        if (away) { leftAt = NetRoom.Now(); return; }
+        if (leftAt < 0 || Room == null) return;
+        double gone = NetRoom.Now() - leftAt;
+        leftAt = -1;
+        Room.Resume();
+        // 방장이 오래 비웠으면 상대 쪽은 이미 무효로 알고 있다. 방장도 같은 판정을 한다.
+        if (Hosting && !Over && !Voided && gone > WAIT_LIMIT)
+        {
+            MakeVoid("자리를 비운 시간이 길어 경기가 무효가 되었습니다");
+            Room.Dispose();
+        }
+    }
+
     // ───────── 매 프레임 ─────────
     public static void Tick(float dt)
     {
+        dt = Mathf.Min(dt, 0.25f); // 휴대폰이 다른 앱에 있다 돌아온 첫 프레임에 대기 시간이 한꺼번에 흐르지 않게
         if (pending && Fresh) StartPending();
+        KeepAwake(Room != null);
         if (Room == null) return;
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.Tick();
@@ -255,6 +285,7 @@ public static class Versus
 
     private static void TickHost(float dt)
     {
+        if (Voided) { Time.timeScale = 0f; return; }
         if (!Over)
         {
             while (Room.Commands.Count > 0 && !Over)
@@ -457,6 +488,8 @@ public class VersusRunner : MonoBehaviour
         Versus.Tick(Time.unscaledDeltaTime);
         if (Versus.Puppet) NetMirror.Frame(Time.deltaTime);
     }
+
+    private void OnApplicationPause(bool away) => Versus.Paused(away);
 
     // 게임을 끄면 상대에게 나갔다고 알린다.
     private void OnApplicationQuit() => Versus.Leave();

@@ -98,12 +98,24 @@ public class VerticalScrollCamera : MonoBehaviour
             ClampTarget();
             return;
         }
-        float wheel = Input.mouseScrollDelta.y;
-        if (Mathf.Abs(wheel) < 0.01f || OverUI) return;
+        float factor;
+        Vector3 focus;
+        if (TouchInput.Active) // 두 손가락을 벌리면 확대한다. 두 손가락 가운데가 제자리에 남는다.
+        {
+            factor = 1f / TouchInput.Pinch;
+            focus = TouchInput.Center;
+        }
+        else
+        {
+            float wheel = Input.mouseScrollDelta.y;
+            if (Mathf.Abs(wheel) < 0.01f || OverUI) return;
+            factor = 1f - wheel * 0.12f;
+            focus = Input.mousePosition;
+        }
         float before = _view.orthographicSize;
-        float after = Mathf.Clamp(before * (1f - wheel * 0.12f), Mathf.Min(MIN_SIZE, _baseSize), _baseSize);
+        float after = Mathf.Clamp(before * factor, Mathf.Min(MIN_SIZE, _baseSize), _baseSize);
         if (Mathf.Approximately(before, after)) return;
-        Vector3 pointed = _view.ScreenToWorldPoint(Input.mousePosition);
+        Vector3 pointed = _view.ScreenToWorldPoint(focus);
         Vector3 shift = (pointed - transform.position) * (1f - after / before);
         shift.z = 0f;
         _view.orthographicSize = after;
@@ -118,7 +130,7 @@ public class VerticalScrollCamera : MonoBehaviour
     {
         // x는 화면 오른쪽, y는 화면 위쪽. 키보드(WASD, 화살표)와 화면 가장자리.
         Vector2 push = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")) * keyboardSpeed;
-        if (useEdgeScrolling && GameSettings.EdgeScroll)
+        if (useEdgeScrolling && GameSettings.EdgeScroll && !TouchInput.Active) // 손가락은 마지막 자리가 남아 있어 가장자리로 밀지 않는다
         {
             Vector3 mouse = Input.mousePosition;
             if (mouse.x >= Screen.width - edgeThickness) push.x += edgeScrollSpeed;
@@ -145,6 +157,15 @@ public class VerticalScrollCamera : MonoBehaviour
                 _targetPosition -= transform.rotation * (Input.mousePosition - _lastMouse) * (2f * _view.orthographicSize / Screen.height);
                 _lastMouse = Input.mousePosition;
             }
+        }
+        // 손가락 하나로 끌면 지도를 잡아 옮긴다.
+        if (_view != null && TouchInput.Pan != Vector2.zero)
+        {
+            Vector3 drag = transform.rotation * (Vector3)TouchInput.Pan * (2f * _view.orthographicSize / Screen.height);
+            _targetPosition -= drag;
+            ClampTarget();
+            transform.position = _targetPosition; // 손가락에 바로 붙는다
+            _currentVelocity = Vector3.zero;
         }
         ClampTarget();
     }

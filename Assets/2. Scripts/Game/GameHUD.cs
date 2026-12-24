@@ -9,6 +9,8 @@ public class GameHUD : MonoBehaviour
 
     private PlayerBot bot;
     private bool helpOpen = false;
+    private bool touchTold;
+    private static float Bar => TouchInput.Active ? 52f : 38f; // 손가락으로 누를 단추는 높게
     private bool debugOpen = false;
     private float scale = 1f;
     private float playTime = 0f;
@@ -177,6 +179,11 @@ public class GameHUD : MonoBehaviour
         if (GameSettings.MenuOpen) return;
 
         if (!Playing) return;
+        if (TouchInput.Active && !touchTold)
+        {
+            touchTold = true;
+            AddAlert("끌기: 지도 이동 · 두 손가락: 확대 · 길게 누르기: 취소, 집결지, 분대 해산");
+        }
         Notices();
         if (bot == null) bot = FindFirstObjectByType<PlayerBot>();
         _ = TimeManager.I; // 배속(Tab, 1~3)과 일시정지(Space)를 켠다.
@@ -904,7 +911,7 @@ public class GameHUD : MonoBehaviour
     {
         var spawn = SpawnManager.I;
         if (spawn == null || !spawn.PlacingDefense || Camera.main == null) return;
-        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"수비병을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · 우클릭/Esc 취소");
+        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"수비병을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소");
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
@@ -923,7 +930,7 @@ public class GameHUD : MonoBehaviour
     {
         if (!RoadWorks.Placing || Camera.main == null) return;
         string name = RoadWorks.NameOf(GameManager.I.playerRace);
-        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.Price}) · Shift 연속 · 우클릭/Esc 취소");
+        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.Price}) · Shift 연속 · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소");
         foreach (var seg in RoadWorks.Segments)
         {
             bool mine = seg.Occupied && seg.work.CompareTag("Player");
@@ -1053,11 +1060,12 @@ public class GameHUD : MonoBehaviour
             Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position + Camera.main.transform.up * (b.isOutpost ? 4.2f : 5.8f));
             if (at.x < 0f || at.x > Screen.width) continue;
             bool on = LaneHold.IsHeld(b);
-            var rect = new Rect(at.x / scale - 80f, (Screen.height - at.y) / scale - 18f, 160f, 36f);
+            float tall = TouchInput.Active ? 52f : 36f;
+            var rect = new Rect(at.x / scale - 80f, (Screen.height - at.y) / scale - tall * 0.5f, 160f, tall);
             if (Covers(rect))
             {
                 Vector3 below = Camera.main.WorldToScreenPoint(b.transform.position - Camera.main.transform.up * (b.isOutpost ? 4.8f : 6.4f));
-                rect.y = (Screen.height - below.y) / scale - 18f;
+                rect.y = (Screen.height - below.y) / scale - tall * 0.5f;
                 if (Covers(rect)) continue;
             }
             Color old = GUI.color;
@@ -1120,7 +1128,7 @@ public class GameHUD : MonoBehaviour
         GUI.Box(area, "");
         GUI.Label(new Rect(left + 10f, 432f, W - 20f, 40f), words, new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 22 });
         if (!button) return;
-        if (!HudBlock.Button(new Rect(left + W * 0.5f - 130f, 482f, 260f, 50f), Versus.Voided ? "로비로" : "계속하기 (Space)")) return;
+        if (!HudBlock.Button(new Rect(left + W * 0.5f - 130f, 482f, 260f, 50f), Versus.Voided ? "로비로" : TouchInput.Active ? "계속하기" : "계속하기 (Space)")) return;
         if (Versus.Voided) Versus.Quit(); else TimeManager.I.TogglePause();
     }
 
@@ -1130,17 +1138,20 @@ public class GameHUD : MonoBehaviour
     private void DrawVersusBar(float width)
     {
         bool watching = Versus.Watching;
-        if (HudBlock.Button(new Rect(width - 68f, 10f, 58f, 38f), "?")) helpOpen = !helpOpen;
+        if (HudBlock.Button(new Rect(width - 68f, 10f, 58f, Bar), TouchInput.Active ? "메뉴" : "?"))
+        {
+            if (TouchInput.Active) MenuUI.ToggleSettings(); else helpOpen = !helpOpen;
+        }
         bool armed = Time.unscaledTime - surrenderAt < 3f;
         string give = watching ? armed ? "한 번 더: 나가기" : "나가기" : armed ? "한 번 더: 항복" : "항복";
-        if (HudBlock.Button(new Rect(width - 252f, 10f, 180f, 38f), give))
+        if (HudBlock.Button(new Rect(width - 252f, 10f, 180f, Bar), give))
         {
             if (!armed) surrenderAt = Time.unscaledTime;
             else { surrenderAt = -9f; if (watching) Versus.Quit(); else Versus.Surrender(); }
         }
         if (watching) return;
-        if (HudBlock.Button(new Rect(width - 386f, 10f, 130f, 38f), Versus.PausedBy == 0 ? "계속" : $"정지 ({Versus.PausesLeft[0]})")) TimeManager.I.TogglePause();
-        if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, 38f), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+        if (HudBlock.Button(new Rect(width - 386f, 10f, 130f, Bar), Versus.PausedBy == 0 ? "계속" : $"정지 ({Versus.PausesLeft[0]})")) TimeManager.I.TogglePause();
+        if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
     }
 
     private void DrawPause(float width)
@@ -1187,15 +1198,15 @@ public class GameHUD : MonoBehaviour
     private void DrawSpeedBar(float width)
     {
         if (Versus.Active) { DrawVersusBar(width); return; }
-        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", "?" };
+        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
         if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * 62f - 34f, 10f, 92f, 38f), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
         for (int i = 0; i < labels.Length; i++)
         {
             bool current = i >= 1 && i <= 4 && Mathf.Approximately(Time.timeScale, 1 << (i - 1));
-            var rect = new Rect(width - 10f - (labels.Length - i) * 62f, 10f, 58f, 38f);
+            var rect = new Rect(width - 10f - (labels.Length - i) * 62f, 10f, 58f, Bar);
             if (!HudBlock.Button(rect, current ? $"[{labels[i]}]" : labels[i])) continue;
             if (i == 0) TimeManager.I.TogglePause();
-            else if (i == 5) helpOpen = !helpOpen;
+            else if (i == 5) { if (TouchInput.Active) MenuUI.ToggleSettings(); else helpOpen = !helpOpen; } // 손가락에는 단축키 도움말 대신 메뉴
             else TimeManager.I.SetSpeed(i - 1);
         }
     }

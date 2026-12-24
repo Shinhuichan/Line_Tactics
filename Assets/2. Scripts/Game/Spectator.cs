@@ -525,20 +525,21 @@ public class Spectator : MonoBehaviour
         }
 
         // 유닛을 누르면 그 유닛을 따라본다.
-        if (Input.GetMouseButtonDown(0) && !PanelClick() && !OverScreen()) Remember(Pick);
+        if (TouchInput.Clicked && !PanelClick() && (TouchInput.Active || !OverScreen())) Remember(Pick);
         if (Input.GetKeyDown(KeyCode.Backspace)) Recall();
 
         float wheel = Input.mouseScrollDelta.y;
-        if (Mathf.Abs(wheel) > 0.01f)
+        bool pinched = !Mathf.Approximately(TouchInput.Pinch, 1f);
+        if (Mathf.Abs(wheel) > 0.01f || pinched)
         {
             // 자동으로 보던 자리와 크기에서 이어서 손으로 움직인다.
             Borrow();
             // 따라보는 중의 휠은 크기만 바꾸고 계속 따라간다.
             if (mode == View.Whole || mode == View.Auto) { focus = view.transform.position; size = view.orthographicSize; mode = View.Free; direct = true; }
-            float after = Mathf.Clamp(size * (1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
+            float after = Mathf.Clamp(size * (pinched ? 1f / TouchInput.Pinch : 1f - wheel * 0.12f), MIN_SIZE, FULL_SIZE);
             if (mode == View.Free && direct) // 직접 할 때처럼 커서가 가리키는 곳이 제자리에 남는다
             {
-                Vector3 pointed = view.ScreenToWorldPoint(Input.mousePosition);
+                Vector3 pointed = view.ScreenToWorldPoint(pinched ? (Vector3)TouchInput.Center : Input.mousePosition);
                 pointed.z = focus.z;
                 focus += (pointed - new Vector3(focus.x, focus.y, pointed.z)) * (1f - after / size);
             }
@@ -553,6 +554,8 @@ public class Spectator : MonoBehaviour
             move -= view.transform.rotation * (Input.mousePosition - lastMouse) * (2f * view.orthographicSize / Screen.height);
             lastMouse = Input.mousePosition;
         }
+        if (TouchInput.Pan != Vector2.zero) // 손가락 하나로 끌어 옮긴다
+            move -= view.transform.rotation * (Vector3)TouchInput.Pan * (2f * view.orthographicSize / Screen.height);
         if (move.sqrMagnitude > 0.0001f)
         {
             Borrow();
@@ -562,8 +565,8 @@ public class Spectator : MonoBehaviour
             direct = true;
             focus += move;
         }
-        if (Input.GetMouseButton(1) || Input.GetMouseButton(2)) touched = Time.unscaledTime;
-        bool dragging = Input.GetMouseButton(1) || Input.GetMouseButton(2);
+        bool dragging = Input.GetMouseButton(1) || Input.GetMouseButton(2) || TouchInput.Dragging;
+        if (dragging) touched = Time.unscaledTime;
         float step = Time.unscaledDeltaTime;
         if (dragging) fling = step > 0f ? Vector3.Lerp(fling, move / step, 0.5f) : Vector3.zero;
         else if (mode == View.Free && direct && fling.sqrMagnitude > 4f)

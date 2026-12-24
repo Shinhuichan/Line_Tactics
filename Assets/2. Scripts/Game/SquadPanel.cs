@@ -61,8 +61,8 @@ public class SquadPanel : MonoBehaviour
         public void OnDrop(PointerEventData e) => panel.Put(index);
         public void OnPointerClick(PointerEventData e)
         {
-            if (e.button == PointerEventData.InputButton.Right) panel.Disband(index);
-            else if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)) panel.PutAll(index);
+            if (e.button == PointerEventData.InputButton.Right || TouchInput.LongPressed) panel.Disband(index); // 길게 누르기도 해산
+            else if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift) || TouchInput.Active && e.clickCount >= 2) panel.PutAll(index); // 두 번 누르면 전부
             else if (panel.picked.HasValue) panel.Put(index);
             else panel.Watch(index);
         }

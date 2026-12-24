@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Net;
+using System.Net.NetworkInformation;
 using System.Net.Sockets;
 using System.Text;
 
@@ -13,7 +14,7 @@ public sealed class NetRoom : IDisposable
     public enum Role { Host, Guest, Watcher }
     public enum End { None, Refused, Lost, HostLeft } // 방이 닫힌 까닭
     public const int PORT = 27015, MAX_WATCHERS = 4;
-    public const double WATCH_DELAY = 30, COUNTDOWN = 3;
+    public const double WATCH_DELAY = 30, COUNTDOWN = 3, LOBBY_SILENCE = 40; // 대기실에서는 휴대폰이 잠깐 다른 앱을 봐도 기다린다
     private const double DIAL = 8, GREETING = 10, SILENCE = 12, PING = 2;
     private const int FROM_CLIENT = 256, FROM_HOST = 1 << 20; // 한 줄의 최대 길이
     private const int CONGESTED = 96 * 1024, HOPELESS = 8 * 1024 * 1024, LINES_PER_TICK = 40;
@@ -74,6 +75,7 @@ public sealed class NetRoom : IDisposable
     // 관전자에게 갈 줄을 시각과 함께 쌓아 둔다. 두 선수가 관전자를 통해 정보를 얻지 못하게 늦게 보낸다.
     private readonly Queue<(double at, string line)> late = new Queue<(double, string)>();
     private string running; // 관전 흐름에서 지금 진행 중인 경기의 시작 줄
+    private string lastOver; // 호스트: 방금 끝난 판의 결과. 끊겼던 상대가 늦게 돌아오면 알려 준다
 
     private NetRoom(string version) { this.version = version.Replace(' ', '_'); }
 
@@ -105,6 +107,18 @@ public sealed class NetRoom : IDisposable
     // 이 PC의 공유기 안 주소
     public static string LocalAddress()
     {
+        // 휴대폰은 이동 통신 주소를 고를 수 있어, 무선랜(wlan)·핫스팟(ap) 주소를 먼저 쓴다.
+        try
+        {
+            foreach (var card in NetworkInterface.GetAllNetworkInterfaces())
+            {
+                string name = card.Name.ToLowerInvariant();
+                if (!name.StartsWith("wlan") && !name.StartsWith("swlan") && !name.StartsWith("ap") && !name.StartsWith("en0")) continue;
+                foreach (var info in card.GetIPProperties().UnicastAddresses)
+                    if (info.Address.AddressFamily == AddressFamily.InterNetwork && Private(info.Address)) return info.Address.ToString();
+            }
+        }
+        catch (Exception) { } // 기기에 따라 목록을 주지 않는다
         try
         {
             using (var probe = new Socket(AddressFamily.InterNetwork, SocketType.Dgram, ProtocolType.Udp))
@@ -114,6 +128,12 @@ public sealed class NetRoom : IDisposable
             }
         }
         catch (SocketException) { return "확인 못 함"; }
+    }
+
+    private static bool Private(IPAddress address)
+    {
+        var b = address.GetAddressBytes();
+        return b[0] == 10 || b[0] == 192 && b[1] == 168 || b[0] == 172 && b[1] >= 16 && b[1] < 32;
     }
 
     // ───────── 대기실 ─────────
@@ -158,13 +178,25 @@ public sealed class NetRoom : IDisposable
     public void Begin(string line)
     {
         Playing = begun = true;
+        lastOver = null;
         GuestLeft = MyAgain = RivalAgain = false;
         Commands.Clear();
         ToGuest(line);
         ToWatchers(line);
     }
 
-    public void Finish() => Playing = false;
+    public void Finish(string over = null)
+    {
+        Playing = false;
+        lastOver = over;
+    }
+
+    // 앱이 뒤로 갔다가 돌아왔다(휴대폰). 그동안 듣지 못한 것을 끊김으로 보지 않는다. 정말 끊겼으면 읽을 때 드러난다.
+    public void Resume()
+    {
+        foreach (var peer in peers) peer.heard = peer.since = Now();
+        pinged = 0;
+    }
 
     // 결과 화면에서: 다시 하기. 둘 다 누르면 호스트가 새 경기를 시작한다.
     public void Again()
@@ -180,6 +212,7 @@ public sealed class NetRoom : IDisposable
         if (!Alive || Me == Role.Watcher || Playing) return;
         if (Me == Role.Guest) { ToHost("LOBBY"); return; }
         Clear();
+        lastOver = null;
         ToGuest("LOBBY");
         ToWatchers("LOBBY");
         Match.Enqueue("LOBBY");
@@ -246,7 +279,7 @@ public sealed class NetRoom : IDisposable
         for (int i = peers.Count - 1; i >= 0; i--)
         {
             var peer = peers[i];
-            bool gone = !Read(peer) || !Flush(peer) || Now() - peer.heard > SILENCE;
+            bool gone = !Read(peer) || !Flush(peer) || Now() - peer.heard > (Playing ? SILENCE : LOBBY_SILENCE);
             if (Me == Role.Host && !peer.joined && Now() - peer.since > GREETING) gone = true;
             if (gone) { Drop(peer); if (!Alive) return; }
         }
@@ -385,9 +418,11 @@ public sealed class NetRoom : IDisposable
             peer.role = role;
             peer.joined = true;
             Count();
-            if (role == Role.Guest && !Playing) Token = Guid.NewGuid().ToString("N");
+            bool back = role == Role.Guest && !Playing && lastOver != null && part[3] == Token; // 결과를 못 받은 상대
+            if (role == Role.Guest && !Playing && !back) Token = Guid.NewGuid().ToString("N");
             Send(peer, role == Role.Guest ? "WELCOME " + Token : "WELCOME");
             Broadcast(RoomLine());
+            if (back) Send(peer, lastOver);
             if (role == Role.Guest)
             {
                 if (MyRace >= 0) Send(peer, "PICKED");

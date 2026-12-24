@@ -62,8 +62,8 @@ public class LaneHoldControl : MonoBehaviour
         {
             if (Hotkeys.Down(Hotkeys.Act.HoldTop)) Press(LaneHold.Front(LaneMap.LEFT));
             if (Hotkeys.Down(Hotkeys.Act.HoldBottom)) Press(LaneHold.Front(LaneMap.RIGHT));
-            if (Input.GetMouseButtonDown(0)) Click(false);
-            if (Input.GetMouseButtonDown(1)) Click(true);
+            if (TouchInput.Clicked) Click(false);
+            if (TouchInput.AltClicked) Click(true); // 손가락은 길게 누르기
         }
 
         timer += Time.unscaledDeltaTime;
