@@ -228,7 +228,7 @@ public class MenuUI : MonoBehaviour
         {
             tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
-            tags.Add(d.type == UnitType.SkyBlade ? ("대공 전용", Ltk.Blue) : d.isRangedUnit ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
+            tags.Add(d.type == UnitType.SkyBlade ? ("대공 전용", Ltk.Blue) : d.isRangedUnit && d.type != UnitType.Luminar ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
         }
         for (int i = 0; i < tags.Count; i++)
         {

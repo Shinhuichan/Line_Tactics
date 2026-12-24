@@ -41,7 +41,7 @@ public enum UnitType
     Giant = 111,
     BaseCorpse = 112,
     // 엔젤릭 (그림 시트가 이름으로 연결된다)
-    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine,
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine, Arbiter, Luminar,
 
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
@@ -2274,7 +2274,7 @@ public partial class UnitController : MonoBehaviour
                 else
                 {
                     BaseController enemyBase = target.GetComponent<BaseController>();
-                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage);
+                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage * SiegeBonus);
                 }
             }
             AfterStrike(target);
