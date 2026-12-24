@@ -1108,7 +1108,7 @@ public class GameHUD : MonoBehaviour
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
         var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 344f);
-        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), "병력 추이 (파랑: 내 편, 빨강: 적)");
+        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), "병력 추이 (파랑: 내 편, 빨강: 적, 세로선: 거점을 잃은 때)");
         GUI.Box(area, "");
         int count = Mathf.Min(a.history.Count, b.history.Count);
         if (count == 0) return;
@@ -1126,6 +1126,16 @@ public class GameHUD : MonoBehaviour
             GUI.DrawTexture(new Rect(x, area.yMax - 6f - ha, bar, ha), Texture2D.whiteTexture);
             GUI.color = new Color(0.85f, 0.2f, 0.15f);
             GUI.DrawTexture(new Rect(x + bar, area.yMax - 6f - hb, bar, hb), Texture2D.whiteTexture);
+        }
+        // 거점을 잃은 때는 그 편 색의 세로선으로 표시한다.
+        for (int side = 0; side < 2; side++)
+        {
+            GUI.color = side == 0 ? new Color(0.15f, 0.4f, 0.85f) : new Color(0.85f, 0.2f, 0.15f);
+            foreach (int at in (side == 0 ? a : b).lostMarks)
+            {
+                float x = area.x + 6f + (count > 1 ? Mathf.Min(at, count - 1) * (columns - 1f) / (count - 1) : 0f) * step + side * 3f;
+                GUI.DrawTexture(new Rect(x, area.y + 36f, 2f, area.height - 42f), Texture2D.whiteTexture);
+            }
         }
         GUI.color = old;
         GUI.Label(new Rect(area.x + 8f, area.y + 4f, 300f, 28f), $"가장 많을 때 {top}명");
