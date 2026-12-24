@@ -43,7 +43,7 @@ public class SkeletonAbility : UnitAbility
         }
 
         // 1. 강제 타겟(적)이 있는 경우 - 공격 이동
-        if (forcedTarget != null && forcedTarget.activeInHierarchy)
+        if (forcedTarget != null && forcedTarget.activeInHierarchy && !masterUnit.Obeying) // 주인이 명령대로 가면 따라간다
         {
             // 🌟 [핵심 수정] 테두리 거리 계산 로직
             Vector3 targetPos = forcedTarget.transform.position;

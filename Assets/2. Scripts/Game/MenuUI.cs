@@ -161,6 +161,7 @@ public class MenuUI : MonoBehaviour
         RoadWorks.EnsureData();
         Add(list, RoadWorks.DataOf(race), "길목 건물");
         if (race == UnitRace.Angelic) Add(list, Angelic.Wing, "소환물");
+        if (race == UnitRace.Demonic) Add(list, BoneArcher(spawn), "소환물");
         return list;
     }
 
@@ -195,6 +196,24 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Detail(current, entries);
+    }
+
+    private static UnitData boneArcher;
+
+    // 해골 궁수는 해골병이 활을 든 것이라 따로 자료가 없다. 백과사전용으로 바뀌는 값만 덮어 만든다.
+    private static UnitData BoneArcher(SpawnManager spawn)
+    {
+        if (boneArcher != null) return boneArcher;
+        var skeleton = spawn != null ? spawn.GetUnitDataByType(UnitType.Skeleton) : null;
+        if (skeleton == null) return null;
+        boneArcher = Instantiate(skeleton);
+        boneArcher.unitName = "해골 궁수";
+        boneArcher.isRangedUnit = true;
+        boneArcher.attackDamage = 10f;
+        boneArcher.attackRange = 2.5f;
+        boneArcher.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_SkeletonArcher") ?? skeleton.icon;
+        boneArcher.description = "해골 궁수 연구를 마치면 해골병의 절반이 활을 들고 일어납니다. 공중 유닛도 쏩니다.";
+        return boneArcher;
     }
 
     // 소환물은 어디서 나오는지 적는다.
