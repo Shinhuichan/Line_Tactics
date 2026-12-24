@@ -25,6 +25,9 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (!watching && !RoadPath.CrossOpen("Player"))
         {
             ShowMessage("중앙 거점을 지어야 감시탑으로 갈 수 있습니다");
+            // 지을 자리(지금 고른 갈래의 중앙)를 비춰 준다.
+            var view = FindFirstObjectByType<VerticalScrollCamera>();
+            if (view != null) view.JumpTo(currentLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X, 0f);
             return;
         }
         watching = !watching;

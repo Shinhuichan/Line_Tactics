@@ -229,7 +229,7 @@ public class SquadPanel : MonoBehaviour
                           : slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
-                          : slot.order == ArmySquads.Order.Watch ? "감시탑 지킴"
+                          : slot.order == ArmySquads.Order.Watch ? (AtTower(i) ? "감시탑 지킴" : "감시탑 가는 중")
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             int joining = UnitController.Joining(i);
@@ -240,6 +240,19 @@ public class SquadPanel : MonoBehaviour
             card.status.rectTransform.sizeDelta = new Vector2(open ? CARD - 74f : CARD - 8f, 24f);
             card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }
+    }
+
+    // 그 분대의 절반 넘게 감시탑 둘레에 와 있는가
+    private static bool AtTower(int index)
+    {
+        int total = 0, there = 0;
+        foreach (var u in ArmySquads.All())
+            if (ArmySquads.IsArmy(u) && u.squadSlot == index)
+            {
+                total++;
+                if (((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < 25f) there++;
+            }
+        return there * 2 > total;
     }
 
     private void Fill(Chip[] chips, bool isReserve)

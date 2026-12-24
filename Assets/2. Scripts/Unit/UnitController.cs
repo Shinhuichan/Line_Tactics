@@ -1578,6 +1578,8 @@ public partial class UnitController : MonoBehaviour
                 }
 
                 float distSqr = (col.transform.position - transform.position).sqrMagnitude;
+                // 닫힌 연결 길 위의 적은 쫓아갈 수 없다. 사거리 밖이면 무시하고 하던 일을 한다.
+                if (!isFlyingUnit && RoadPath.Enabled && RoadPath.InCross(col.transform.position) && distSqr > attackRange * attackRange && !CrossOpen) continue;
                 bool isUnit = !IsBuilding(col.gameObject);
                 if (unitFound && !isUnit) continue;
                 if (isUnit && !unitFound) { unitFound = true; minDistanceSqr = Mathf.Infinity; }

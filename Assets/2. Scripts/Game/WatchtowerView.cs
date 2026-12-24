@@ -17,6 +17,27 @@ public class WatchtowerView : MonoBehaviour
     private const float ART_SIZE = 4f, FRAME_TIME = 0.125f;
     private readonly SpriteRenderer[] towers = new SpriteRenderer[Watchtower.COUNT];
     private Sprite[][] art; // 중립, 내 편, 상대 편
+    private readonly LineRenderer[] arcs = new LineRenderer[Watchtower.COUNT];
+    private bool wasOpen;
+    private int lastOwner = Watchtower.NONE;
+
+    // 연결 길이 처음 열렸을 때, 감시탑을 얻거나 잃었을 때 알려 준다.
+    private void Notice()
+    {
+        if (Spectator.Active || UIManager.I == null) return;
+        bool open = RoadPath.CrossOpen("Player");
+        if (open && !wasOpen)
+        {
+            UIManager.I.ShowToast($"연결 길이 열렸습니다. {Hotkeys.Name(Hotkeys.Act.Tower)} 키로 감시탑에 보낼 수 있습니다");
+            Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
+        }
+        wasOpen = open;
+        int owner = Watchtower.Owner[0];
+        if (owner == lastOwner) return;
+        if (owner == 0) UIManager.I.ShowToast("감시탑을 차지했습니다");
+        else if (lastOwner == 0) { UIManager.I.ShowToast("감시탑을 빼앗겼습니다"); Signals.Raise(Signals.Kind.Alert, Watchtower.At(0)); }
+        lastOwner = owner;
+    }
 
     private static Sprite[] Load(string name)
     {
@@ -70,6 +91,14 @@ public class WatchtowerView : MonoBehaviour
             }
             rings[i] = ring;
 
+            var arc = new GameObject("Capture", typeof(LineRenderer)).GetComponent<LineRenderer>();
+            arc.transform.SetParent(transform, false);
+            arc.material = ring.material;
+            arc.startWidth = arc.endWidth = 0.5f;
+            arc.sortingOrder = 3;
+            arc.positionCount = 0;
+            arcs[i] = arc;
+
             var label = new GameObject("Label").AddComponent<TextMeshPro>();
             label.transform.SetParent(ring.transform, false);
             label.transform.position = Watchtower.At(i);
@@ -87,6 +116,7 @@ public class WatchtowerView : MonoBehaviour
         var game = GameManager.I;
         if (game == null || !game.isGameStarted || Ltk.Font == null || Camera.main == null) return;
         if (rings[0] == null) Build();
+        Notice();
         for (int i = 0; i < Watchtower.COUNT; i++)
         {
             // 안개 속에서 바뀐 주인은 다시 볼 때까지 알 수 없다.
@@ -94,11 +124,22 @@ public class WatchtowerView : MonoBehaviour
             int owner = seenOwner[i];
             Color color = owner == 0 ? BLUE : owner == 1 ? RED : NEUTRAL;
             rings[i].startColor = rings[i].endColor = color;
-            string text = "감시탑";
+            // 색을 구분하기 어려워도 알 수 있게 주인을 글자로도 쓴다.
+            string text = owner == 0 ? (Spectator.Active ? "감시탑 (아래 봇)" : "감시탑 (우리)") : owner == 1 ? (Spectator.Active ? "감시탑 (위 봇)" : "감시탑 (상대)") : "감시탑";
             bool visible = !FogView.Active || FogOfWar.Sees("Player", Watchtower.At(i));
             if (visible && Watchtower.Progress(i) > 0f) text += $" {Mathf.RoundToInt(Watchtower.Progress(i) * 100f)}%";
             if (!Spectator.Active && !RoadPath.CrossOpen("Player")) text += "\n<size=70%>중앙 거점 필요</size>";
             labels[i].text = text;
+            // 차지하는 중이면 테두리 안쪽 선이 그만큼 차오른다.
+            float filled = visible ? Watchtower.Progress(i) : 0f;
+            int points = filled > 0f ? 2 + Mathf.RoundToInt(filled * (POINTS - 2)) : 0;
+            arcs[i].positionCount = points;
+            arcs[i].startColor = arcs[i].endColor = Watchtower.Claimant(i) == 0 ? BLUE : RED;
+            for (int p = 0; p < points; p++)
+            {
+                float a = Mathf.PI * 0.5f - p * filled * Mathf.PI * 2f / (points - 1);
+                arcs[i].SetPosition(p, Watchtower.At(i) + new Vector3(Mathf.Cos(a), Mathf.Sin(a), 0f) * (Watchtower.RADIUS - 0.3f));
+            }
             labels[i].color = color;
             labels[i].transform.rotation = Camera.main.transform.rotation;
             if (towers[i] != null)

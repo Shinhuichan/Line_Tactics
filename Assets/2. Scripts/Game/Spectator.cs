@@ -251,6 +251,7 @@ public class Spectator : MonoBehaviour
         text.AppendLine($"거점 {bases}(중앙 {rich})   일꾼 {workers.Count}" + (recommended > 0 ? $"/{recommended}" : ""));
         text.AppendLine($"인구 {SpawnManager.I.UsedPopulation(tag)}/{SpawnManager.I.PopulationCap(tag)}");
         if (hidden > 0) text.AppendLine($"숨은 병력 {hidden} (무적)");
+        if (Watchtower.Owner[0] == team) text.AppendLine("감시탑 보유");
         text.AppendLine($"처치 {lost[1 - team]}   손실 {lost[team]}");
 
         text.AppendLine("\n<b>분대</b>");
