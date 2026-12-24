@@ -113,6 +113,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (ConstructionManager.I == null) return;
         currentLane = 1 - currentLane;
+        issuedAt = Time.time; // 갈래를 바꾸는 것도 명령이다
         ConstructionManager.I.SelectLane(currentLane);
         UpdateRallyPoint();
         ShowMessage($"{LaneMap.Name(currentLane)} 갈래");

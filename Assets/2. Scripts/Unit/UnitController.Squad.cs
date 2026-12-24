@@ -103,6 +103,6 @@ public partial class UnitController
     // 거점에서 대기하며 가까이 온 적만 상대한다.
     private void Guard(BaseController post)
     {
-        if (!EngageNearby()) MoveToRallyPoint(post.transform);
+        if (Obeying || !EngageNearby()) MoveToRallyPoint(post.transform);
     }
 }

@@ -27,7 +27,10 @@ public partial class UnitController
                 return CommandPriority.Obey(stay, Time.time - slot.issued, Vector2.Distance(transform.position, slot.point));
             }
             var command = TacticalCommandManager.I;
-            if (command == null || Rallying() || command.currentState != TacticalState.Defend) return false;
+            if (Rallying()) // 집결지를 새로 정하면 싸우던 것을 두고 먼저 향한다.
+                return CommandPriority.Obey(false, Time.time - ProductionRally.IssuedAt,
+                    Vector2.Distance(transform.position, ProductionRally.AtTower ? Watchtower.At(0) : ProductionRally.Target.transform.position));
+            if (command == null || command.currentState != TacticalState.Defend) return false;
             if (command.watching && CrossOpen)
                 return CommandPriority.Obey(true, 0f, Vector2.Distance(transform.position, Watchtower.At(0)));
             if (command.currentRallyPoint == null) return false;

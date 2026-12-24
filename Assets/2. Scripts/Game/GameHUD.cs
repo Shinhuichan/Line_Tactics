@@ -1154,6 +1154,7 @@ public class GameHUD : MonoBehaviour
         string help =
             $"조작 방법\n\n{Hotkeys.Name(Hotkeys.Act.Hold)} 버티기   {Hotkeys.Name(Hotkeys.Act.Advance)} 전진   {Hotkeys.Name(Hotkeys.Act.Retreat)} 후퇴   {Hotkeys.Name(Hotkeys.Act.Lane)} 갈래 바꾸기\n" +
             "전진과 후퇴는 거점 한 칸씩, 적은 범위 안에서 알아서 상대\n" +
+            "명령을 받으면 싸우던 것을 두고 먼저 따름 (전진은 3초 뒤 다시 교전)\n" +
             "분대는 방패, 근접, 원거리, 지원 순으로 줄 맞춰 이동\n" +
             $"거점 위 버튼: 그 거점만 버티기   {Hotkeys.Name(Hotkeys.Act.HoldTop)}/{Hotkeys.Name(Hotkeys.Act.HoldBottom)}: 맨 앞   Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}: 모두\n" +
             "WASD·가운데 끌기: 이동   휠: 확대·축소   Home: 전체   Z: 일꾼 창   Ctrl+5~8: 분대 갈래\n" +

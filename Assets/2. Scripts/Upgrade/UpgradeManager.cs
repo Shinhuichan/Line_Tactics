@@ -214,6 +214,9 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
                 if (IsUnlocked(other, teamTag) || IsResearching(other, teamTag)) return "다른 교리 선택";
         if (data.needsOutpost &&
             !BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag(teamTag))) return "거점 필요";
+        if (data.preRequisites != null)
+            foreach (var need in data.preRequisites)
+                if (need != null && !IsUnlocked(need, teamTag)) return $"{need.upgradeName} 필요";
         return "앞 단계 필요";
     }
 
