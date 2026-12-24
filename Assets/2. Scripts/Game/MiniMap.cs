@@ -67,6 +67,17 @@ public static class MiniMap
         Box(new Rect(r.xMax - thick, r.y, thick, r.height), color);
     }
 
+    // 작은 네모를 이어 찍어 비스듬한 선도 긋는다.
+    private static void Line(Vector2 from, Vector2 to, Color color)
+    {
+        int count = Mathf.CeilToInt(Vector2.Distance(from, to) / 2f);
+        for (int i = 0; i <= count; i++)
+        {
+            var p = Vector2.Lerp(from, to, count == 0 ? 0f : (float)i / count);
+            Box(new Rect(p.x - 1.5f, p.y - 1.5f, 3f, 3f), color);
+        }
+    }
+
     // pings: 최근 알림 자리 (월드 x, y). jump: (y, x)를 보는 함수.
     public static void Draw(System.Collections.Generic.List<Vector2> pings, System.Action<float, float> jump)
     {
@@ -87,6 +98,16 @@ public static class MiniMap
         Color old = GUI.color;
         Box(Area, new Color(0.08f, 0.1f, 0.09f, 0.88f));
         Frame(Area, 2f, new Color(0.95f, 0.9f, 0.75f, 0.9f));
+
+        // 두 갈래 길
+        var road = new Color(0.85f, 0.72f, 0.5f, 0.75f);
+        for (int side = -1; side <= 1; side += 2)
+        {
+            float x = side * LaneMap.LANE_X;
+            Line(Place(0f, -LaneMap.END), Place(x, -LaneMap.BEND), road);
+            Line(Place(x, -LaneMap.BEND), Place(x, LaneMap.BEND), road);
+            Line(Place(x, LaneMap.BEND), Place(0f, LaneMap.END), road);
+        }
 
         // 거점을 지을 수 있는 자리
         if (spots == null || Time.unscaledTime - spotsAt > 2f)
@@ -112,6 +133,7 @@ public static class MiniMap
             bool known = !FogView.Active || FogOfWar.Sees("Player", at);
             Color color = !known || Watchtower.Owner[i] == Watchtower.NONE ? new Color(0.92f, 0.9f, 0.8f) : Watchtower.Owner[i] == 0 ? blue : red;
             Frame(new Rect(p.x - 5f, p.y - 5f, 10f, 10f), 2f, color);
+            if (ProductionRally.AtTower) Box(new Rect(p.x - 2f, p.y - 2f, 4f, 4f), Color.white);
         }
         bool blink = Mathf.Repeat(Time.unscaledTime, 0.6f) < 0.3f;
         var threatened = Spectator.Active ? null : BotHelpers.FindThreatenedBase("Player");

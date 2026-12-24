@@ -57,10 +57,20 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         UpdateUI();
     }
 
+    // 감시탑은 중앙 거점 줄에 있으므로, 거기서 나가면 중앙 자리를 기준으로 한 칸 옮긴다.
+    private void LeaveTower()
+    {
+        if (!watching || ConstructionManager.I == null) return;
+        for (int i = 0; i < ConstructionManager.I.tacticalPoints.Count; i++)
+            if (Mathf.Abs(ConstructionManager.I.tacticalPoints[i].position.y) < 3f) currentRallyIndex = i;
+        watching = false;
+    }
+
     // ▶ [UI 버튼] 전진
     public void OrderAdvance()
     {
         if (ConstructionManager.I == null) return;
+        LeaveTower();
         
         if (currentRallyIndex < ConstructionManager.I.tacticalPoints.Count - 1)
         {
@@ -81,6 +91,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // ◀ [UI 버튼] 후퇴
     public void OrderRetreat()
     {
+        LeaveTower();
         if (currentRallyIndex > 0)
         {
             currentRallyIndex--;

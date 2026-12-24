@@ -363,9 +363,10 @@ public class MenuUI : MonoBehaviour
         if (rebinding) DrawRebind(right);
         else for (int i = 0; i < keys.GetLength(0); i++)
         {
-            var cap = Ltk.Box(right, 24f, 218f + i * 37f, 170f, 34f, Ltk.Shade);
-            Ltk.Text(cap.transform, 6f, 1f, 158f, 32f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, keys[i, 1], 19f, Ltk.Ink);
+            // 줄이 늘어도 아래 단추(600)에 닿지 않는 간격
+            var cap = Ltk.Box(right, 24f, 214f + i * 34f, 170f, 31f, Ltk.Shade);
+            Ltk.Text(cap.transform, 6f, 0f, 158f, 31f, keys[i, 0], 19f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(right, 212f, 215f + i * 34f, 440f, 30f, keys[i, 1], 19f, Ltk.Ink);
         }
         Ltk.Button(right, 24f, 600f, 204f, 58f, "설정 기본값", Ltk.Paper, Ltk.Ink, () => { GameSettings.Defaults(); MiniMap.Mode = MiniMap.ZOOMED; Hotkeys.Defaults(); Apply(); Draw(); });
         Ltk.Button(right, 24f, 674f, 628f, 56f, $"작은 지도: {MiniMap.ModeName(MiniMap.Mode)} (K)", Ltk.Paper, Ltk.Ink,

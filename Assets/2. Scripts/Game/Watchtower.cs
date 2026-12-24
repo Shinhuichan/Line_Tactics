@@ -1,10 +1,10 @@
 using UnityEngine;
 
 // 감시탑: 위아래 중앙 거점을 잇는 연결 길 한가운데에 처음부터 서 있는 중립 지점.
-// 병력이 머물거나 지나가면 차지하고 둘레 12칸을 본다. 짓는 비용과 공격은 없다.
+// 병력이 머물거나 지나가면 차지하고 둘레 18칸을 본다. 짓는 비용과 공격은 없다.
 public static class Watchtower
 {
-    public const float SIGHT = 12f, RADIUS = 3f, CAPTURE = 5f; // CAPTURE = 병사 한 명이 머무는 초
+    public const float SIGHT = 18f, RADIUS = 3f, CAPTURE = 5f; // CAPTURE = 병사 한 명이 머무는 초
     private const int MAX_HELPERS = 5;
     public const int COUNT = 1, NONE = -1;
 

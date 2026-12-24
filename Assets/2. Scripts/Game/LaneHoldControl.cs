@@ -100,9 +100,14 @@ public class LaneHoldControl : MonoBehaviour
             return;
         }
         // 감시탑을 누르면 대기 병력을 보낸다(다시 누르면 복귀).
-        if (!rally && Vector2.Distance(point, Watchtower.At(0)) <= 2f && TacticalCommandManager.I != null)
+        // 오른쪽 클릭: 다른 거점처럼 새로 생산한 병력의 집결지로 삼는다.
+        if (Vector2.Distance(point, Watchtower.At(0)) <= 2f && TacticalCommandManager.I != null)
         {
-            TacticalCommandManager.I.ToggleTower();
+            if (!rally) { TacticalCommandManager.I.ToggleTower(); return; }
+            bool on = ProductionRally.ToggleTower();
+            if (on) Signals.Raise(Signals.Kind.Command, Watchtower.At(0));
+            if (UIManager.I != null)
+                UIManager.I.ShowToast(on ? "감시탑을 병력 집결지로 정했습니다" : RoadPath.CrossOpen("Player") ? "감시탑 집결지를 해제했습니다" : "중앙 거점을 지어야 감시탑에 모일 수 있습니다");
             return;
         }
         foreach (var b in BaseController.activeBases)

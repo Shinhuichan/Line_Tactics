@@ -179,13 +179,15 @@ public class Feedback : MonoBehaviour
 
         // 생산 집결지에는 깃발을 계속 세워 둔다.
         var rally = ProductionRally.Target;
-        if (rally != null && rallyFlag == null) rallyFlag = Spawn(flag, rally.transform.position, new Color(0.45f, 0.8f, 1f));
+        bool raised = rally != null || ProductionRally.AtTower;
+        Vector3 place = rally != null ? rally.transform.position : Watchtower.At(0);
+        if (raised && rallyFlag == null) rallyFlag = Spawn(flag, place, new Color(0.45f, 0.8f, 1f));
         if (rallyFlag != null)
         {
-            rallyFlag.enabled = rally != null;
-            if (rally != null) {
+            rallyFlag.enabled = raised;
+            if (raised) {
                 var turn = Camera.main.transform.rotation;
-                rallyFlag.transform.SetPositionAndRotation(rally.transform.position + turn * new Vector3(2f, 0.5f, 0f), turn);
+                rallyFlag.transform.SetPositionAndRotation(place + turn * new Vector3(2f, 0.5f, 0f), turn);
             }
         }
     }

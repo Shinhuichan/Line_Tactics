@@ -754,6 +754,9 @@ public class UILayout : MonoBehaviour
         string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)} ({Hotkeys.Name(Hotkeys.Act.Lane)})";
         Command("Btn_Siege", false, lane, lane);
         RefreshTower();
+        // 관전 중에는 왼쪽 정보판을 가리지 않게 유닛 정보창을 그 오른쪽에 둔다.
+        if (ui.TryGetValue("UnitInfoPanel", out var info) && info != null)
+            info.anchoredPosition = new Vector2(Spectator.Active ? 350f : 200f, info.anchoredPosition.y);
     }
 
     private void Command(string button, bool active, string normal, string running)
