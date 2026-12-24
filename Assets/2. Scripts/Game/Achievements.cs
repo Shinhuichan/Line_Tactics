@@ -22,6 +22,8 @@ public static class Achievements
         new Entry("nocastle", "맨몸의 성", "성채 유닛 없이 승리"),
         new Entry("hard", "강적을 넘어", "어려움 난이도에서 승리"),
         new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
+        new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),
+        new Entry("challenges", "도전자", "도전 과제를 모두 성공"),
     };
 
     private static readonly string[][] DOCTRINES =
@@ -81,6 +83,14 @@ public static class Achievements
         if (Fresh.Count == before) return;
         PlayerPrefs.Save();
         if (UIManager.I != null) UIManager.I.ShowToast("업적 달성: " + Fresh[Fresh.Count - 1]);
+    }
+
+    // 연습과 도전 과제를 끝낸 뒤에 확인한다.
+    public static void Courses()
+    {
+        if (Practice.DoneCount >= Practice.All.Length) Grant("practice");
+        if (Challenge.Cleared >= Challenge.All.Length) Grant("challenges");
+        PlayerPrefs.Save();
     }
 
     private static void Grant(string id)

@@ -73,6 +73,7 @@ public class Practice : MonoBehaviour
         if (Step < course.steps.Length) return;
         PlayerPrefs.SetInt("lt.practice." + Current, 1);
         PlayerPrefs.Save();
+        Achievements.Courses();
         game.OnGameEnd(true);
     }
 
