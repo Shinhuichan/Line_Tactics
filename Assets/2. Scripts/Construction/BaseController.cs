@@ -436,7 +436,7 @@ public class BaseController : MonoBehaviour
             UnitController unit = garrisonedUnits[i];
             if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
             bool stays = unit != null && (LaneHold.IsHeld(this) || unit.recovering);
-            if (unit != null && (CompareTag("Player") || Versus.Hosting) && ArmySquads.Get(unit.squadSlot, tag) is { order: ArmySquads.Order.Hold }) stays = true;
+            if (unit != null && unit.HeldByOrder) stays = true;
             if (stays) continue;
             garrisonedUnits.RemoveAt(i);
             if (unit != null) Release(unit);

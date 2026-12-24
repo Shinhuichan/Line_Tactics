@@ -44,7 +44,7 @@ public class TeamMate : MonoBehaviour
     public float Left => left;
 
     private int Side => team == "Player" ? 0 : 1;
-    private Difficulty.Level Level => Arena.MateLevels[Side];
+    private Difficulty.Level Level => Versus.Hosting ? Difficulty.Level.Normal : Arena.MateLevels[Side];
     private StrategyBook.Phase Phase => plan.phases[StrategyBook.PhaseAt(SpawnManager.I.MatchSeconds)];
 
     public static void Create()
@@ -65,10 +65,12 @@ public class TeamMate : MonoBehaviour
     private void Setup()
     {
         ready = true;
-        race = Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
+        // 온라인에서는 팀원도 편의 종족을 쓴다(사람이 맡거나 이어받고, 상대 화면에도 그 종족으로 보인다).
+        race = Versus.Hosting ? team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace
+             : Arena.MateRace[Side] >= 0 ? (UnitRace)Arena.MateRace[Side] : (UnitRace)Random.Range(0, 3);
         var plans = StrategyBook.Of(race);
         var pool = StrategyBook.Pool(race, Level);
-        plan = plans[Arena.MatePlan[Side] >= 0 ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
+        plan = plans[Arena.MatePlan[Side] >= 0 && !Versus.Hosting ? Arena.MatePlan[Side] % plans.Length : pool[Random.Range(0, pool.Length)]];
         // 팀원의 왕성은 팀원 종족의 것이다.
         if (Castle != null && ConstructionManager.I != null) ConstructionManager.I.ApplyBaseData(Castle.GetComponent<BaseController>(), race, team);
         var mine = ResourceManager.I;
@@ -97,11 +99,26 @@ public class TeamMate : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || game.IsGameOver || Versus.Puppet || ResourceManager.I == null || EnemyResourceManager.I == null) return;
+        // 상대 PC: 계산은 방장이 한다. 건설 버튼의 글자(본진 재건)만 맞춘다.
+        if (Versus.Puppet)
+        {
+            if (team != "Player" || Versus.Watching || ConstructionManager.I == null || (think -= Time.unscaledDeltaTime) > 0f) return;
+            think = 1f;
+            ConstructionManager.I.UpdateBuildButtonUI();
+            return;
+        }
+        if (game == null || !game.isGameStarted || game.IsGameOver || ResourceManager.I == null || EnemyResourceManager.I == null) return;
         if (!ready) Setup();
         regenTimer += Time.deltaTime;
         if (regenTimer >= regenEvery) { regenTimer = 0f; MatchStats.Gather(team, regen, 0); Deposit(regen, 0); }
-        if (TeamOut.Mate(team)) { making = null; if ((think -= Time.deltaTime) <= 0f) { think = 1f; Commander(); } return; }
+        if (TeamOut.Mate(team))
+        {
+            making = null;
+            Seats.Mate(team)?.orders.Clear();
+            if ((think -= Time.deltaTime) <= 0f) { think = 1f; Commander(); }
+            return;
+        }
+        if (Seats.Mate(team) != null) { Drive(); return; }
         if (making != null && (left -= Time.deltaTime) <= 0f) Spawn();
         think -= Time.deltaTime;
         if (think > 0f) return;
@@ -109,6 +126,22 @@ public class TeamMate : MonoBehaviour
         Rebuild();
         Economy();
         Command();
+    }
+
+    // 사람이 맡은 동안: 대표와 같은 방식으로 예약을 만들고 분대를 챙긴다. 짓고 싸우는 것은 그 사람이 정한다.
+    private void Drive()
+    {
+        if (making != null) { iron += making.ironCost; oil += making.oilCost; making = null; } // BOT이 만들던 것은 값을 돌려받는다
+        Seats.Run(Seats.MateOf(team), () =>
+        {
+            SpawnManager.I.ProduceSeat(team);
+            ArmySquads.Tick(team);
+            ArmySquads.ClearEmpty(team);
+        });
+        // 대표가 BOT이면 그 본진의 재건은 그대로 챙긴다.
+        if ((think -= Time.deltaTime) > 0f) return;
+        think = 1f;
+        Commander();
     }
 
     // 무너진 왕성을 다시 짓는다. 적 편은 기존 BOT의 본진도 여기서 챙긴다. 플레이어의 건설 버튼 글자도 맞춘다.
@@ -129,7 +162,7 @@ public class TeamMate : MonoBehaviour
     {
         var build = ConstructionManager.I;
         if (build == null) return;
-        if (team == "Enemy" || PlayerBot.AutoPlaying) build.RebuildBotCastle(team);
+        if (team == "Enemy" && !Versus.Human(team) || PlayerBot.AutoPlaying) build.RebuildBotCastle(team); // 사람이 맡은 편은 직접 다시 짓는다
         if (team == "Player") build.UpdateBuildButtonUI();
     }
 

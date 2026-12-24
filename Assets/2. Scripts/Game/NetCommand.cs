@@ -40,6 +40,13 @@ public struct NetCommand
 
     private static bool Squad(int index) => index >= 0 && index < ArmySquads.COUNT;
 
+    // 그 편 사람이 다룰 수 있는 자기 거점. 팀전에서 아군 BOT의 거점은 뺀다.
+    private static BaseController Mine(int place, string team)
+    {
+        var found = NetPlace.Own(place, team);
+        return found != null && !TeamMate.Owns(found) ? found : null;
+    }
+
     // team은 "Player" 또는 "Enemy". 보낸 사람이 누구인지는 호스트가 정하고, 명령 글에서 읽지 않는다.
     public bool Apply(string team)
     {
@@ -83,7 +90,7 @@ public struct NetCommand
                 RoadWorks.Demolish(old);
                 return true;
             case Kind.Defense:
-                return spawn != null && spawn.BuyDefense(team, NetPlace.Own(number, team));
+                return spawn != null && spawn.BuyDefense(team, Mine(number, team));
             case Kind.Surrender:
                 game.OnGameEnd(team != "Player");
                 return true;
@@ -108,18 +115,18 @@ public struct NetCommand
                 if (team == "Player") UnitController.PlayerStance = (Stance)number; else UnitController.RivalStance = (Stance)number;
                 return true;
 
-            case Kind.RallyBase: return ProductionRally.Of(team).Choose(NetPlace.Own(number, team));
+            case Kind.RallyBase: return ProductionRally.Of(team).Choose(Mine(number, team));
             case Kind.RallyTower: return ProductionRally.Of(team).ChooseTower();
-            case Kind.Hold: return LaneHold.Toggle(NetPlace.Own(number, team));
+            case Kind.Hold: return LaneHold.Toggle(Mine(number, team));
             case Kind.HoldSet:
                 LaneHold.SetAll(team, number != 0);
                 return true;
 
-            case Kind.WorkerPlus: return WorkerOrders.Add(NetPlace.Own(number, team));
-            case Kind.WorkerMinus: return WorkerOrders.Remove(NetPlace.Own(number, team));
+            case Kind.WorkerPlus: return WorkerOrders.Add(Mine(number, team));
+            case Kind.WorkerMinus: return WorkerOrders.Remove(Mine(number, team));
             case Kind.WorkerTask:
-                return Enum.IsDefined(typeof(BaseTask), extra) && WorkerOrders.SetTask(NetPlace.Own(number, team), (BaseTask)extra);
-            case Kind.Repair: return WorkerOrders.Repair(NetPlace.Own(number, team));
+                return Enum.IsDefined(typeof(BaseTask), extra) && WorkerOrders.SetTask(Mine(number, team), (BaseTask)extra);
+            case Kind.Repair: return WorkerOrders.Repair(Mine(number, team));
             case Kind.WorkersAll: return WorkerOrders.All(team, number);
             case Kind.Pause: return Versus.TogglePause(team);
         }

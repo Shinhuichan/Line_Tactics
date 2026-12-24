@@ -12,7 +12,7 @@ public partial class UnitController
     // 버티기: 분대 명령이면 정해 둔 거점으로, 갈래 버티기면 가장 가까운 아군 거점으로 가서 들어간다.
     private bool CheckLaneHold()
     {
-        if (mate) return false;
+        if (BotMate) return false;
         var order = SquadOrder();
         BaseController shelter = null;
         if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
@@ -41,16 +41,30 @@ public partial class UnitController
 
     // 이 유닛을 지휘하는 사람의 전체 명령. 봇이 지휘하는 적이면 null
     private TacticalCommandManager Commander =>
-        mate ? null : CompareTag("Player") ? TacticalCommandManager.I : Versus.Hosting && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
+        mate ? MySeat?.command : CompareTag("Player") ? TacticalCommandManager.I : Versus.RivalHuman && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
 
     // 사람이 지휘하는 병력인가 (일꾼, 성채 유닛, 소환물 제외)
-    private bool Soldier => ArmySquads.IsArmy(this) || Versus.Hosting && ArmySquads.IsArmy(this, "Enemy");
+    private bool Soldier => mate ? !isDead && !isDecoy && !IsStaticUnit && !UnitKinds.IsDrone(unitType) && !UnitKinds.IsWorker(unitType) && MySeat != null
+        : ArmySquads.IsArmy(this) || Versus.RivalHuman && ArmySquads.IsArmy(this, "Enemy");
 
-    private ProductionRally.Point MyRally => ProductionRally.Of(CompareTag("Enemy") ? "Enemy" : "Player");
+    public ProductionRally.Point MyRally => MySeat?.rally ?? ProductionRally.Of(CompareTag("Enemy") ? "Enemy" : "Player");
+    public TacticalCommandManager CommandOf => mate && MySeat != null ? MySeat.command : TacticalCommandManager.Of(tag);
+    public bool HeldByOrder => SquadOrder() is { order: ArmySquads.Order.Hold };
+
+    // 이 유닛이 속한 분대 자리(명령이 없어도)
+    private ArmySquads.Slot SquadData
+    {
+        get
+        {
+            if (squadSlot < 0 || squadSlot >= ArmySquads.COUNT) return null;
+            if (mate) return MySeat?.slots[squadSlot];
+            return CompareTag("Player") ? ArmySquads.Get(squadSlot) : Versus.RivalHuman ? ArmySquads.Get(squadSlot, "Enemy") : null;
+        }
+    }
 
     private ArmySquads.Slot SquadOrder()
     {
-        var slot = squadSlot < 0 ? null : CompareTag("Player") ? ArmySquads.Get(squadSlot) : Versus.Hosting ? ArmySquads.Get(squadSlot, "Enemy") : null;
+        var slot = SquadData;
         if (slot == null || slot.order == ArmySquads.Order.None) return null;
         // 버티던 거점이 부서졌으면 명령을 거둔다.
         if (slot.order == ArmySquads.Order.Hold && slot.target == null) { slot.order = ArmySquads.Order.None; return null; }

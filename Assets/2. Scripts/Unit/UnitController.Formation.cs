@@ -31,17 +31,18 @@ public partial class UnitController
     // 플레이어 분대에서 본대에 아직 합류하지 못한 인원(걷는 중이 아니면 0)
     public static int Joining(int squad) => Time.frameCount - marches[squad].lastFrame <= 10 ? marches[squad].joining : 0;
 
-    private const int RIVAL_SQUAD = 12, MARCHES = RIVAL_SQUAD + ArmySquads.COUNT;
+    private const int RIVAL_SQUAD = 12, MATE_SQUAD = RIVAL_SQUAD + ArmySquads.COUNT, MARCHES = MATE_SQUAD + 2 * ArmySquads.COUNT;
 
     private static March[] NewMarches()
     {
-        var made = new March[MARCHES]; // 플레이어 분대 4개, 두 봇의 분대 3개씩과 감시탑 분견대 1개씩, 멀티 대전 상대의 분대 4개
+        var made = new March[MARCHES]; // 플레이어 분대 4개, 두 봇의 분대 3개씩과 감시탑 분견대 1개씩, 멀티 대전 상대와 사람 팀원의 분대 4개씩
         for (int i = 0; i < made.Length; i++) made[i] = new March();
         return made;
     }
 
-    private int MarchKey() => squadSlot >= 0 && CompareTag("Player") ? squadSlot
-        : squadSlot >= 0 && Versus.Hosting ? RIVAL_SQUAD + squadSlot
+    private int MarchKey() => squadSlot >= 0 && mate && MySeat != null ? MATE_SQUAD + (CompareTag("Enemy") ? ArmySquads.COUNT : 0) + squadSlot
+        : squadSlot >= 0 && !mate && CompareTag("Player") ? squadSlot
+        : squadSlot >= 0 && !mate && Versus.RivalHuman ? RIVAL_SQUAD + squadSlot
         : botTower && !scoutPoint.HasValue ? 10 + (CompareTag("Enemy") ? 1 : 0)
         : botSquad >= 0 && !scoutPoint.HasValue ? 4 + (CompareTag("Enemy") ? BotSquads.COUNT : 0) + botSquad : -1;
 
@@ -136,8 +137,8 @@ public partial class UnitController
 
         // 진형 전체도 길을 따라간다.
         int side0 = key >= 4 && members[0].botLane == LaneMap.RIGHT ? 1 : -1;
-        if (key < 4) side0 = ArmySquads.Get(key).lane == LaneMap.RIGHT ? 1 : -1; // 분대마다 고른 갈래
-        else if (key >= RIVAL_SQUAD) side0 = ArmySquads.Get(key - RIVAL_SQUAD, "Enemy").lane == LaneMap.RIGHT ? 1 : -1;
+        var squad = members[0].SquadData; // 분대마다 고른 갈래
+        if (squad != null && (key < 4 || key >= RIVAL_SQUAD)) side0 = squad.lane == LaneMap.RIGHT ? 1 : -1;
         Vector3 next = members.Exists(u => !u.isFlyingUnit) ? RoadPath.Next(march.anchor, goal, side0, members[0].CrossOpen) : goal;
         Vector3 to = next - march.anchor;
         to.z = 0f;

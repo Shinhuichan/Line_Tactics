@@ -17,6 +17,11 @@ public static partial class Versus
     public static bool Hosting => Me == Side.Host;
     public static bool Puppet => Me == Side.Guest || Me == Side.Watcher;
     public static bool Watching => Me == Side.Watcher;
+    private static int mySeat; // 0 = 방장, 1~3 = 들어온 사람(Seats), -1 = 관전
+    // 이 화면이 방장의 상대 편인가. 그러면 편과 앞뒤가 뒤바뀌어 보인다.
+    public static bool Flipped => Me == Side.Guest && mySeat % 2 == 1;
+    // 방장 PC에서: 상대 편의 대표가 사람인가. 아니면 BOT이 지휘한다.
+    public static bool RivalHuman => Hosting && Seats.Human[1];
 
     // 다시 보기(Game/Replay.cs): 방 없이 관전 화면처럼 그린다.
     public static void AsViewer()
@@ -31,7 +36,7 @@ public static partial class Versus
     public static void Seen() => Received = true;
 
     // 그 편을 사람이 지휘하는가
-    public static bool Human(string team) => team == "Enemy" ? Hosting : !PlayerBot.AutoPlaying;
+    public static bool Human(string team) => team == "Enemy" ? RivalHuman : !PlayerBot.AutoPlaying;
 
     // ───────── 명령 ─────────
     // 상대 PC에서는 명령을 방장에게 보내고 true를 돌려준다. 그러면 자기 화면에서는 아무것도 바꾸지 않는다.
@@ -45,17 +50,27 @@ public static partial class Versus
     // 명령이 받아들여졌다는 소리와 깃발을 그 명령을 내린 사람에게만 낸다.
     public static void Cue(string team, Signals.Kind kind, Vector3 at, Vector3? from = null)
     {
-        if (team != "Enemy") { Signals.Raise(kind, at, from); return; }
+        int seat = SeatFor(team);
+        if (seat == 0) { Signals.Raise(kind, at, from); return; }
         if (!Hosting || Room == null) return;
-        string line = $"CUE {(int)kind} {Num(at.x)} {Num(-at.y)}";
-        if (from.HasValue) line += $" {Num(from.Value.x)} {Num(-from.Value.y)}";
-        Room.ToGuest(line, true);
+        float flip = seat % 2 == 1 ? -1f : 1f;
+        string line = $"CUE {(int)kind} {Num(at.x)} {Num(at.y * flip)}";
+        if (from.HasValue) line += $" {Num(from.Value.x)} {Num(from.Value.y * flip)}";
+        Room.ToSeat(seat, line, true);
     }
+
+    // 사람 팀원의 일을 처리하는 중이면 그 자리, 아니면 그 편의 대표
+    private static int SeatFor(string team) => Seats.Acting >= 0 ? Seats.Acting : Seats.Captain(team);
 
     public static void Toast(string team, string message)
     {
-        if (team != "Enemy") { if (UIManager.I != null) UIManager.I.ShowToast(message); return; }
-        if (Hosting && Room != null) Room.ToGuest("TOAST " + Convert.ToBase64String(Encoding.UTF8.GetBytes(message)), true);
+        ToastSeat(SeatFor(team), message);
+    }
+
+    private static void ToastSeat(int seat, string message)
+    {
+        if (seat == 0) { if (UIManager.I != null) UIManager.I.ShowToast(message); return; }
+        if (Hosting && Room != null) Room.ToSeat(seat, "TOAST " + Convert.ToBase64String(Encoding.UTF8.GetBytes(message)), true);
     }
 
     private static string Num(float v) => v.ToString("0.##", CultureInfo.InvariantCulture);
@@ -108,7 +123,7 @@ public static partial class Versus
     // 결과 화면의 첫 줄. 보는 사람의 자리에서 말한다.
     public static string Headline(bool playerWon)
     {
-        bool hostSide = Me != Side.Guest;
+        bool hostSide = !Flipped;
         string host = Watching ? "방장" : hostSide ? "내" : "상대", guest = Watching ? "참가자" : hostSide ? "상대" : "내";
         string how = Ending == Cause.HostGaveUp ? host + "가 항복했습니다" : Ending == Cause.GuestGaveUp ? guest + "가 항복했습니다"
                    : Ending == Cause.GuestLeft ? guest + "가 경기에서 나갔습니다" : Ending == Cause.GuestLost ? guest + "의 연결이 돌아오지 않았습니다"
@@ -122,6 +137,8 @@ public static partial class Versus
     private static int matchId;
     private static bool pending;          // 장면을 새로 불러온 뒤 시작할 경기
     private static int pendingPlayer, pendingEnemy;
+    private static int pendingSeat, pendingLane, pendingOtherLane;
+    private static bool pendingTeam, reloading; // reloading: 장면을 부르는 중이라 지금 장면에서는 시작하지 않는다
     private static Side pendingSide;
     private static float sendIn, redialIn;
     private static int tick;
@@ -133,7 +150,7 @@ public static partial class Versus
     {
         Me = Side.None;
         Room = null;
-        pending = false;
+        pending = reloading = false;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -141,6 +158,7 @@ public static partial class Versus
     private static void OnLoaded(Scene scene, LoadSceneMode mode)
     {
         Me = Side.None; // 장면이 바뀌면 경기는 끝난 것이다. 새 경기는 Tick이 시작한다.
+        reloading = false;
         SceneManager.MoveGameObjectToScene(new GameObject("[Versus]", typeof(VersusRunner)), scene);
     }
 
@@ -233,6 +251,7 @@ public static partial class Versus
     {
         LastWords = words;
         Leave();
+        LaneMap.Team = false;
         Reload();
     }
 
@@ -244,19 +263,38 @@ public static partial class Versus
 
     private static bool Fresh => GameManager.I != null && !GameManager.I.isGameStarted;
 
-    private static void Launch(Side side, int player, int enemy)
+    private static bool Ready => pending && !reloading && Fresh;
+
+    private static void Launch(Side side, int player, int enemy, bool team, int seat, int lane, int otherLane)
     {
         pendingSide = side;
+        pendingSeat = seat;
+        pendingLane = lane;
+        pendingOtherLane = otherLane;
         pendingPlayer = player;
         pendingEnemy = enemy;
+        pendingTeam = team;
         pending = true;
-        if (!Fresh) Reload();
+        // 맵은 장면이 열릴 때 만들어진다. 1대1과 2대2가 바뀌면 장면을 다시 연다.
+        if (Fresh && LaneMap.Team == pendingTeam) return;
+        LaneMap.Team = pendingTeam;
+        reloading = GameManager.I != null;
+        Reload();
     }
 
     private static void StartPending()
     {
         pending = false;
         Me = pendingSide;
+        mySeat = pendingSeat;
+        Seats.Reset();
+        // 2대2의 위·아래 자리는 방장이 정한다. 장면을 열며 뽑은 것을 덮어쓴다.
+        if (LaneMap.Team) { LaneMap.PlayerMain = pendingLane; LaneMap.EnemyMain = pendingOtherLane; }
+        if (Hosting)
+        {
+            Seats.Human[0] = true;
+            Seats.Human[1] = Room.Has(1);
+        }
         Arena.Enabled = Arena.Running = false;
         Challenge.Current = Practice.Current = -1;
         Modes.Current = Modes.Kind.None;
@@ -274,9 +312,15 @@ public static partial class Versus
         GameManager.I.StartVersus((UnitRace)pendingPlayer, (UnitRace)pendingEnemy);
         if (!Hosting) return;
         // 두 사람이 똑같은 자원 규칙으로 시작한다.
-        if (EnemyResourceManager.I != null) EnemyResourceManager.I.PlayAsHuman();
         UnitController.RivalStance = UnitController.PlayerStance = Stance.Auto;
-        TacticalCommandManager.Of("Enemy");
+        if (RivalHuman)
+        {
+            if (EnemyResourceManager.I != null) EnemyResourceManager.I.PlayAsHuman();
+            TacticalCommandManager.Of("Enemy");
+        }
+        if (LaneMap.Team)
+            for (int seat = 2; seat < Seats.COUNT; seat++)
+                if (Room.Has(seat)) Seats.Take(seat);
         FogOfWar.Enabled = true;
     }
 
@@ -284,25 +328,43 @@ public static partial class Versus
     private static void OpenMatch()
     {
         matchId++;
-        Room.Begin($"START {matchId} {Room.HostRace} {Room.GuestRace}");
-        Launch(Side.Host, Room.HostRace, Room.GuestRace);
+        lanes[0] = lanes[1] = LaneMap.LEFT;
+        if (Room.TeamGame)
+        {
+            Room.Compact();
+            lanes[0] = UnityEngine.Random.Range(0, 2);
+            lanes[1] = UnityEngine.Random.Range(0, 2);
+        }
+        Room.Begin(StartLine, StartLine(-1));
+        Launch(Side.Host, Room.HostRace, Room.GuestRace, Room.TeamGame, 0, lanes[0], lanes[1]);
+    }
+
+    private static readonly int[] lanes = new int[2]; // 편 대표의 갈래. 0 = 방장 편
+
+    // 받는 사람의 눈으로 쓴다: 내 종족, 상대 종족, 2대2, 내 자리, 내 갈래, 상대 대표의 갈래
+    private static string StartLine(int seat)
+    {
+        int side = seat < 0 ? 0 : seat % 2;
+        int mine = side == 0 ? Room.HostRace : Room.GuestRace, other = side == 0 ? Room.GuestRace : Room.HostRace;
+        int lane = seat >= 2 ? 1 - lanes[side] : lanes[side];
+        return $"START {matchId} {mine} {other} {(Room.TeamGame ? 1 : 0)} {seat} {lane} {lanes[1 - side]}";
     }
 
     // GameManager가 판을 끝낸 직후 부른다.
     public static void Finished(bool playerWon)
     {
         if (Me == Side.Watcher || !Active) return;
-        VersusRecord.Add(playerWon, GameManager.I.enemyRace);
+        if (!LaneMap.Team) VersusRecord.Add(playerWon, GameManager.I.enemyRace); // 전적은 1대1만
         if (!Hosting) return;
         PausedBy = -1;
         WaitTime = PauseTime = 0f;
         MatchStats.Finish();
         if (Room == null) return;
         // 마지막 상태를 먼저 보내 결과 화면 뒤의 전장이 맞게 한다.
-        Room.ToGuest("SNAP " + NetSnapshot.Write(true));
+        SendSnapshots(false);
         Room.ToWatchers("SNAP " + NetSnapshot.Write(false));
         string stats = NetSnapshot.WriteStats();
-        Room.ToGuest($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
+        Room.ToPlayers($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
         Room.ToWatchers($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
         Room.Finish($"OVER {(playerWon ? 1 : 0)} {(int)Ending} {stats}");
     }
@@ -310,6 +372,7 @@ public static partial class Versus
     public static void Surrender()
     {
         if (Relay(NetCommand.Kind.Surrender)) return;
+        if (TeamOut.Main("Player") && Seats.Human[2]) { Toast("Player", "탈락한 자리는 지켜보기만 합니다"); return; }
         Ending = Cause.HostGaveUp;
         GameManager.I.OnGameEnd(false);
     }
@@ -346,7 +409,7 @@ public static partial class Versus
     public static void Tick(float dt)
     {
         dt = Mathf.Min(dt, 0.25f); // 휴대폰이 다른 앱에 있다 돌아온 첫 프레임에 대기 시간이 한꺼번에 흐르지 않게
-        if (pending && Fresh) StartPending();
+        if (Ready) StartPending();
         TickRelay();
         KeepAwake(Room != null || Dialing);
         if (Room == null) return;
@@ -361,13 +424,14 @@ public static partial class Versus
         if (!Room.Alive || Room.Me != NetRoom.Role.Host) return;
         while (Room.Match.Count > 0)
             if (Room.Match.Dequeue() == "LOBBY" && Hosting) { GoRoom(); return; }
-        if (Hosting && Over && Room.HasGuest && Room.MyAgain && Room.RivalAgain) OpenMatch();
+        if (Hosting && Over && (Room.HasGuest || Room.TeamGame) && Room.MyAgain && Room.RivalAgain) OpenMatch();
     }
 
     // 방은 그대로 두고 대기실 화면으로 돌아간다.
     private static void GoRoom()
     {
         pending = false;
+        LaneMap.Team = false;
         if (!Fresh || Active) Reload();
     }
 
@@ -377,24 +441,24 @@ public static partial class Versus
         if (!Over)
         {
             while (Room.Commands.Count > 0 && !Over)
-                if (NetCommand.TryDecode(Room.Commands.Dequeue(), out var command))
-                {
-                    if (command.kind == NetCommand.Kind.Surrender) Ending = Cause.GuestGaveUp;
-                    command.Apply("Enemy");
-                }
+            {
+                var (seat, line) = Room.Commands.Dequeue();
+                if (NetCommand.TryDecode(line, out var command)) Execute(seat, command);
+            }
             if (Over) return;
-            if (!Room.HasGuest)
+            SyncMates();
+            if (Seats.Human[1] && !Room.HasGuest && !TeamOut.Main("Enemy"))
             {
                 if (Room.GuestLeft) { Ending = Cause.GuestLeft; GameManager.I.OnGameEnd(true); return; }
                 if (!Waiting) WaitTime = WAIT_LIMIT;
                 WaitTime -= dt;
                 if (WaitTime <= 0f) { WaitTime = 0f; Ending = Cause.GuestLost; GameManager.I.OnGameEnd(true); return; }
             }
-            else if (Waiting) { WaitTime = 0f; Room.ToGuest($"START {matchId} {Room.HostRace} {Room.GuestRace}"); }
+            else if (Waiting) { WaitTime = 0f; Room.ToSeat(1, StartLine(1)); }
             else if (PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
 
             Time.timeScale = PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
-            if (Time.timeScale > 0f)
+            if (Time.timeScale > 0f && RivalHuman)
             {
                 ArmySquads.Tick("Enemy");
                 ArmySquads.ClearEmpty("Enemy");
@@ -404,11 +468,60 @@ public static partial class Versus
         if (sendIn > 0f || Over) return;
         sendIn = NetSnapshot.EVERY;
         tick++;
-        Room.ToGuest("SNAP " + NetSnapshot.Write(true), true);
+        SendSnapshots(true);
         // 관전 화면은 한 번 걸러 보낸다. 사이는 받는 쪽이 부드럽게 잇는다.
         if (tick % 2 != 0) return;
         Room.ToWatchers("SNAP " + NetSnapshot.Write(false));
         if (tick % 50 == 0) Room.ToWatchers("STATS " + NetSnapshot.WriteStats()); // 5초마다 기록과 전투력 흐름
+    }
+
+    // 그 자리의 사람이 보낸 명령을 그 자리에서 실행한다. 항복과 정지는 편의 대표만 한다.
+    private static void Execute(int seat, NetCommand command)
+    {
+        if (Seats.IsMate(seat) && (command.kind == NetCommand.Kind.Surrender || command.kind == NetCommand.Kind.Pause))
+        {
+            ToastSeat(seat, "항복과 일시정지는 편의 대표만 할 수 있습니다");
+            return;
+        }
+        if (seat == 1 && !Seats.Human[1]) return;
+        // 탈락한 자리는 구경만 한다. 동료가 BOT이면 대표는 항복할 수 있다.
+        if (Seats.Out(seat) && command.kind != NetCommand.Kind.Pause && !(command.kind == NetCommand.Kind.Surrender && !Seats.Human[Seats.Partner(seat)]))
+        {
+            ToastSeat(seat, "탈락한 자리는 지켜보기만 합니다");
+            return;
+        }
+        if (command.kind == NetCommand.Kind.Surrender) Ending = Cause.GuestGaveUp;
+        Seats.Run(seat, () => command.Apply(Seats.Team(seat)));
+    }
+
+    // 팀원이 끊기면 바로 BOT이 이어받고, 돌아오면 다시 맡긴다. 경기는 멈추지 않는다.
+    private static void SyncMates()
+    {
+        if (!LaneMap.Team) return;
+        for (int seat = 2; seat < Seats.COUNT; seat++)
+        {
+            if (Room.Has(seat) == Seats.Human[seat]) continue;
+            int captain = Seats.Captain(Seats.Team(seat));
+            if (Seats.Human[seat])
+            {
+                Seats.Release(seat);
+                if (Seats.Human[captain]) ToastSeat(captain, "팀원이 나가 BOT이 이어받습니다");
+            }
+            else
+            {
+                Seats.Take(seat);
+                Room.ToSeat(seat, StartLine(seat));
+            }
+        }
+    }
+
+    private static void SendSnapshots(bool droppable)
+    {
+        for (int s = 1; s < Seats.COUNT; s++)
+        {
+            int seat = s;
+            if (Room.Has(seat)) Seats.Run(seat, () => Room.ToSeat(seat, "SNAP " + NetSnapshot.WriteSeat(seat), droppable));
+        }
     }
 
     private static void TickClient(float dt)
@@ -424,12 +537,13 @@ public static partial class Versus
             switch (part[0])
             {
                 case "START":
-                    if (part.Length != 4 || !int.TryParse(part[1], out int id) || !int.TryParse(part[2], out int host) || !int.TryParse(part[3], out int guest)) break;
-                    if (host < 0 || host > 2 || guest < 0 || guest > 2) break;
+                    if (part.Length != 8 || !int.TryParse(part[1], out int id) || !int.TryParse(part[2], out int mine) || !int.TryParse(part[3], out int other)) break;
+                    if (!int.TryParse(part[5], out int place) || !int.TryParse(part[6], out int lane) || !int.TryParse(part[7], out int across)) break;
+                    if (mine < 0 || mine > 2 || other < 0 || other > 2 || place < -1 || place >= Seats.COUNT || lane < 0 || lane > 1 || across < 0 || across > 1) break;
                     if (Active && !Over && id == matchId) break; // 끊겼다가 돌아온 같은 경기
                     matchId = id;
-                    if (Room.Me == NetRoom.Role.Guest) Launch(Side.Guest, guest, host); else Launch(Side.Watcher, host, guest);
-                    if (pending && Fresh) StartPending();
+                    Launch(Room.Me == NetRoom.Role.Guest ? Side.Guest : Side.Watcher, mine, other, part[4] == "1", place, lane, across);
+                    if (Ready) StartPending();
                     if (pending) return; // 남은 줄은 장면을 불러온 뒤에 읽는다
                     break;
                 case "CUE":
@@ -447,8 +561,8 @@ public static partial class Versus
                     if (!Active || Over || part.Length < 4) break;
                     if (int.TryParse(part[2], out int why) && Enum.IsDefined(typeof(Cause), why)) Ending = (Cause)why;
                     bool hostWon = part[1] == "1";
-                    NetSnapshot.ReadStats(part[3], Me == Side.Guest);
-                    GameManager.I.OnGameEnd(Me == Side.Guest ? !hostWon : hostWon);
+                    NetSnapshot.ReadStats(part[3], Flipped);
+                    GameManager.I.OnGameEnd(Flipped ? !hostWon : hostWon);
                     break;
                 case "LOBBY": GoRoom(); return;
             }
@@ -460,7 +574,7 @@ public static partial class Versus
     private static void Show(string line)
     {
         if (!Active) return;
-        if (NetSnapshot.Read(line.Substring(5), Me == Side.Guest)) Received = true;
+        if (NetSnapshot.Read(line.Substring(5), Flipped)) Received = true;
     }
 
     // 상태에 실려 온 일시정지 정보
@@ -518,7 +632,7 @@ public static partial class Versus
         {
             if (Room == null || !Room.Alive) return "방이 닫혔습니다";
             if (Watching) return "두 사람이 다시 시작하면 이어서 관전합니다";
-            if (Me == Side.Host && !Room.HasGuest) return "상대가 방에 없습니다";
+            if (Me == Side.Host && !Room.HasGuest && !Room.TeamGame) return "상대가 방에 없습니다";
             return Room.RivalAgain ? "상대가 다시 하기를 눌렀습니다" : "둘 다 다시 하기를 누르면 같은 종족으로 바로 시작합니다";
         }
     }

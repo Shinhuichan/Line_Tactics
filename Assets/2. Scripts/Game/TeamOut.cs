@@ -13,6 +13,47 @@ public class TeamOut : MonoBehaviour
     // 직접 플레이하던 사람이 탈락해 구경만 한다.
     public static bool Watching => Main("Player") && !Arena.Enabled && !Versus.Active && !PlayerBot.AutoPlaying;
 
+    // 사람 팀원의 일을 처리하는 동안에는 두 자리를 바꿔 본다(Seats).
+    public static void Swap(string tag)
+    {
+        int side = Side(tag);
+        (main[side], mate[side]) = (mate[side], main[side]);
+    }
+
+    // 온라인: 받는 사람 눈의 탈락 상태를 네 비트로 보낸다(내 편 본진, 팀원, 상대 본진, 팀원).
+    public static int Bits(string mine)
+    {
+        string other = mine == "Enemy" ? "Player" : "Enemy";
+        return (Main(mine) ? 1 : 0) | (Mate(mine) ? 2 : 0) | (Main(other) ? 4 : 0) | (Mate(other) ? 8 : 0);
+    }
+
+    // 상대 PC와 관전 화면: 새로 탈락한 자리의 왕성 터를 열고 알린다. 유닛은 받은 목록에서 저절로 빠진다.
+    public static void Mirror(int bits)
+    {
+        if (!LaneMap.Team) return;
+        for (int i = 0; i < 4; i++)
+        {
+            var flags = i % 2 == 0 ? main : mate;
+            bool gone = (bits & 1 << i) != 0;
+            if (flags[i / 2] == gone) continue;
+            flags[i / 2] = gone;
+            if (!gone) continue;
+            string tag = i < 2 ? "Player" : "Enemy";
+            bool mateSeat = i % 2 == 1;
+            if (ConstructionManager.I != null) ConstructionManager.I.OpenHome(tag, mateSeat ? LaneMap.MateLane(tag) : LaneMap.MainLane(tag));
+            Say(tag, mateSeat);
+        }
+    }
+
+    private static void Say(string tag, bool mateSeat)
+    {
+        if (UIManager.I == null) return;
+        if (tag == "Enemy") UIManager.I.ShowToast(Versus.Watching ? "참가자 편 한 명이 탈락했습니다" : "적 한 명이 탈락했습니다");
+        else if (Versus.Watching) UIManager.I.ShowToast("방장 편 한 명이 탈락했습니다");
+        else if (mateSeat) UIManager.I.ShowToast("아군이 탈락했습니다. 아군 왕성 자리에 거점을 지을 수 있습니다");
+        else UIManager.I.ShowToast("탈락했습니다. 아군의 경기를 관전합니다");
+    }
+
     private static readonly List<(string tag, bool mate)> leaving = new List<(string, bool)>();
 
     public static void Begin()
@@ -70,9 +111,6 @@ public class TeamOut : MonoBehaviour
         if (!mateSeat && SpawnManager.I != null) SpawnManager.I.DropOrders(tag);
         if (ConstructionManager.I != null) ConstructionManager.I.OpenHome(tag, mateSeat ? LaneMap.MateLane(tag) : LaneMap.MainLane(tag));
 
-        if (UIManager.I == null) return;
-        if (tag == "Enemy") UIManager.I.ShowToast("적 한 명이 탈락했습니다");
-        else if (mateSeat) UIManager.I.ShowToast("아군이 탈락했습니다. 아군 왕성 자리에 거점을 지을 수 있습니다");
-        else UIManager.I.ShowToast("탈락했습니다. 아군의 경기를 관전합니다");
+        Say(tag, mateSeat);
     }
 }

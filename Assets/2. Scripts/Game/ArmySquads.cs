@@ -36,7 +36,7 @@ public static class ArmySquads
     private static Slot[] slots = NewSlots(), rivals = NewSlots();
     private static Slot[] Slots(string team) => team == "Enemy" ? rivals : slots;
 
-    private static Slot[] NewSlots()
+    public static Slot[] NewSlots()
     {
         var made = new Slot[COUNT];
         for (int i = 0; i < COUNT; i++) made[i] = new Slot();
@@ -44,6 +44,13 @@ public static class ArmySquads
     }
 
     public static void Reset() { slots = NewSlots(); rivals = NewSlots(); }
+
+    // 사람 팀원의 명령을 처리하는 동안 분대를 바꿔 끼운다(Seats).
+    public static void Swap(string team, ref Slot[] other)
+    {
+        if (team == "Enemy") (rivals, other) = (other, rivals);
+        else (slots, other) = (other, slots);
+    }
 
     public static Slot Get(int index, string team = "Player") => index >= 0 && index < COUNT ? Slots(team)[index] : null;
 
@@ -251,7 +258,7 @@ public static class ArmySquads
     private static void Release(int index, string team)
     {
         foreach (var b in BaseController.activeBases)
-            if (b != null && b.CompareTag(team)) b.ReleaseWhere(u => u.squadSlot == index);
+            if (b != null && b.CompareTag(team)) b.ReleaseWhere(u => u.squadSlot == index && !u.mate);
     }
 
     // 명령이 받아들여졌다는 소리와 깃발, 분대에서 목적지까지의 화살표

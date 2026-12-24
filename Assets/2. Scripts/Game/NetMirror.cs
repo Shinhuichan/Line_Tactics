@@ -48,11 +48,12 @@ public static class NetMirror
     }
 
     // ───────── 거점 ─────────
-    public static BaseController Base(int place, string team)
+    public static BaseController Base(int place, string team, bool castle)
     {
         var b = NetPlace.Base(place);
-        if (b != null && b.CompareTag(team)) return b;
+        if (b != null && b.CompareTag(team) && b.isOutpost != castle) return b;
         if (b != null) Raze(b); // 무너진 자리에 상대가 새로 지었다
+        if (LaneMap.Team && castle && (place / 2 == 0 || place / 2 == 4)) return ConstructionManager.I.MirrorCastle(team, place % 2);
         var spot = NetPlace.Spot(place);
         return spot != null ? ConstructionManager.I.MirrorOutpost(spot, team) : null;
     }

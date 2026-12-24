@@ -14,10 +14,26 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     private static TacticalCommandManager rival;
     private static bool makingRival;
 
+    // 사람 팀원의 명령을 처리하는 동안 그 팀원의 것(Seats)
+    public static TacticalCommandManager Acting;
+    [System.NonSerialized] public bool remote; // 다른 PC의 팀원 것. 이 화면은 건드리지 않는다
+
+    public static TacticalCommandManager Remote(string tag)
+    {
+        makingRival = true;
+        var made = new GameObject("[MateCommand " + tag + "]").AddComponent<TacticalCommandManager>();
+        made.team = tag;
+        made.remote = true;
+        makingRival = false;
+        made.UpdateRallyPoint();
+        return made;
+    }
+
     public static TacticalCommandManager Of(string tag)
     {
+        if (Acting != null && Acting.team == tag) return Acting;
         if (tag != "Enemy") return I;
-        if (!Versus.Hosting) return null;
+        if (!Versus.RivalHuman) return null;
         if (rival == null)
         {
             makingRival = true;
@@ -31,7 +47,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     // 전진, 후퇴가 따라가는 지점들(내 본진부터 상대 본진까지)
     private List<Transform> Points => ConstructionManager.I == null ? null
-        : team == "Player" ? ConstructionManager.I.tacticalPoints : ConstructionManager.I.PointsFrom(team, currentLane);
+        : team == "Player" && !remote ? ConstructionManager.I.tacticalPoints : ConstructionManager.I.PointsFrom(team, currentLane);
 
     [Header("현재 전술 상태")]
     public TacticalState currentState = TacticalState.Defend; 
@@ -52,7 +68,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (!watching && !RoadPath.CrossOpen(team))
         {
             ShowMessage("중앙 거점을 지어야 감시탑으로 갈 수 있습니다");
-            if (team != "Player") return;
+            if (team != "Player" || remote) return;
             // 지을 자리(지금 고른 갈래의 중앙)를 비춰 준다.
             var view = FindFirstObjectByType<VerticalScrollCamera>();
             if (view != null) view.JumpTo(currentLane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X, 0f);
@@ -83,7 +99,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     void Start()
     {
-        if (team != "Player") return;
+        if (team != "Player" || remote) return;
         UpdateRallyPoint();
         UpdateUI();
     }
@@ -145,7 +161,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         if (ConstructionManager.I == null || Versus.Relay(NetCommand.Kind.Lane)) return;
         currentLane = 1 - currentLane;
         issuedAt = Time.time; // 갈래를 바꾸는 것도 명령이다
-        if (team == "Player") ConstructionManager.I.SelectLane(currentLane);
+        if (team == "Player" && !remote) ConstructionManager.I.SelectLane(currentLane);
         UpdateRallyPoint();
         ShowMessage($"{LaneMap.Name(currentLane)} 갈래");
     }
@@ -277,7 +293,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
 
     void ShowMessage(string msg)
     {
-        if (team != "Player") { Versus.Toast(team, msg); return; }
+        if (team != "Player" || remote) { Versus.Toast(team, msg); return; }
         if (UIManager.I != null) UIManager.I.ShowToast(msg);
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(Vector3.zero, msg, Color.white, 40);
