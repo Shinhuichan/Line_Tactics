@@ -226,7 +226,9 @@ public class Feedback : MonoBehaviour
     {
         if (Camera.main == null) return false;
         Vector3 view = Camera.main.WorldToViewportPoint(position);
-        return view.x > 0f && view.x < 1f && view.y > 0f && view.y < 1f;
+        if (view.x <= 0f || view.x >= 1f || view.y <= 0f || view.y >= 1f) return false;
+        // 안개 속의 싸움은 소리로도 새지 않게 한다.
+        return !FogView.Active || FogOfWar.Sees(0, position);
     }
 
     private void Arrows(Vector3 from, Vector3 to)
