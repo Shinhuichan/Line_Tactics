@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
@@ -1299,13 +1299,22 @@ public class GameHUD : MonoBehaviour
     }
 
     // 전장(특히 적 본진)을 덜 가리도록 낮게 그린다.
+    private const float SurrenderLeft = 10f + 7 * 62f + 122f;
+
     private void DrawSituation(float width)
     {
-        float w = 820f, x = (width - w) * 0.5f;
-        HudBlock.Add(new Rect(x, 4, w, 56));
-        GUI.Box(new Rect(x, 4, w, 56), "");
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        GUI.Label(new Rect(x + 14, 9, w - 20, 30), $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Watching ? $"관전 {Versus.Room?.Watchers ?? 1}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}");
+        string words = $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Watching ? $"관전 {Versus.Room?.Watchers ?? 1}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}";
+        // 전투력 막대는 구경할 때만 보인다. 직접 하는 동안에는 글 한 줄만 두고,
+        // 창은 글 길이에 맞춰 오른쪽 위의 항복 단추를 덮지 않게 한다.
+        bool watching = Spectator.Active;
+        float w = watching ? 820f : GUI.skin.label.CalcSize(new GUIContent(words)).x + 32f, high = watching ? 56f : 42f;
+        float x = (width - w) * 0.5f;
+        if (!watching) x = Mathf.Max(10f, Mathf.Min(x, width - SurrenderLeft - 8f - w));
+        HudBlock.Add(new Rect(x, 4, w, high));
+        GUI.Box(new Rect(x, 4, w, high), "");
+        GUI.Label(new Rect(x + 14, 9, w - 20, 30), words);
+        if (!watching) return;
 
         float total = myPower + enemyPower;
         float share = total > 0 ? myPower / total : 0.5f;
