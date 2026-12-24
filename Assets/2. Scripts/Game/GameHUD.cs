@@ -1000,7 +1000,7 @@ public class GameHUD : MonoBehaviour
     {
         bool watched = Arena.Enabled;
         bool win = GameManager.I.PlayerWon;
-        var box = new Rect((width - 760f) * 0.5f, 170f, 760f, 752f);
+        var box = new Rect((width - 760f) * 0.5f, 150f, 760f, 812f); // 단추 두 줄까지 창 안에 담는다
         GUI.Box(box, "");
         GUI.Box(box, ""); // 뒤의 전장이 비치지 않게 겹쳐 그린다
 
@@ -1071,8 +1071,8 @@ public class GameHUD : MonoBehaviour
 
     private void DrawResultTools(Rect box, string headline, MatchStats.Side a, MatchStats.Side b)
     {
-        if (GUI.Button(new Rect(box.x + 110f, box.yMax + 8f, 260f, 46f), graphOpen ? "표 보기" : "병력 추이 보기")) graphOpen = !graphOpen;
-        if (GUI.Button(new Rect(box.x + 390f, box.yMax + 8f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사"))
+        if (GUI.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), graphOpen ? "표 보기" : "병력 추이 보기")) graphOpen = !graphOpen;
+        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사"))
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {Difficulty.Label}\n" +
                 $"내 편 {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
@@ -1084,7 +1084,7 @@ public class GameHUD : MonoBehaviour
     // 시간에 따른 양쪽 병력 수. 파랑이 내 편, 빨강이 적이다.
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
-        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 270f);
+        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, box.height - 310f);
         GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), "병력 추이 (파랑: 내 편, 빨강: 적)");
         GUI.Box(area, "");
         int count = Mathf.Min(a.history.Count, b.history.Count);
@@ -1112,8 +1112,8 @@ public class GameHUD : MonoBehaviour
     {
         // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
         string again = !Arena.HasNext ? "다시 시작 (R)" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초 (R)" : "다음 판 (R)";
-        if (GUI.Button(new Rect(box.x + 110f, box.yMax - 62f, 260f, 46f), again)) GameManager.I.RestartGame();
-        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 62f, 260f, 46f), "로비로 (L)")) BackToLobby();
+        if (GUI.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), again)) GameManager.I.RestartGame();
+        if (GUI.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로 (L)")) BackToLobby();
     }
 
     // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.

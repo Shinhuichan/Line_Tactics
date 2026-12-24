@@ -614,6 +614,8 @@ public partial class UnitController : MonoBehaviour
 
         if (roadWork != null) { TickWork(); return; }
 
+        if (myAbility is BomberAbility bomb && bomb.CheckContact()) return; // 자폭병은 닿는 즉시 터진다
+
         // 2. 종족 특성
         HandleRaceTraits();
         if (TickAngel()) return;
