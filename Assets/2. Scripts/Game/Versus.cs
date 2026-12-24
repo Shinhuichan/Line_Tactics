@@ -132,13 +132,88 @@ public static class Versus
         SceneManager.MoveGameObjectToScene(new GameObject("[Versus]", typeof(VersusRunner)), scene);
     }
 
-    public static void Remember(string where, string app) { address = where; version = app; }
+    private static int redialPort; // 다시 접속할 문(인터넷 방은 이 PC 안의 터널 문)
+    public static void Remember(string where, string app) { address = where; version = app; redialPort = Port; }
+
+    // ───────── 인터넷 방(중계) ─────────
+    public static RelayTunnel Tunnel { get; private set; }
+    public static string RoomCode { get; private set; } = "";
+    public static bool Dialing => dialing != null;
+    private static RelayGate.Request dialing;
+    private static Action<RelayGate.Request> arrived;
+
+    public static void HostOnline(string app)
+    {
+        Leave();
+        LastWords = "";
+        if (RelayGate.Host == null) { LastWords = "이 빌드에는 인터넷 방 기능이 없습니다"; return; }
+        // 상대 1명, 관전 4명, 다시 접속하는 사람의 자리
+        Arrive(RelayGate.Host(1 + NetRoom.MAX_WATCHERS + 4), made =>
+        {
+            Room = NetRoom.Open(app, Port);
+            if (!Room.Alive) { made.Link.Dispose(); return; }
+            Tunnel = RelayTunnel.Host(made.Link, Port);
+            RoomCode = made.Code;
+        });
+    }
+
+    public static void JoinOnline(string app, string code, bool watch)
+    {
+        Leave();
+        LastWords = "";
+        if (RelayGate.Join == null) { LastWords = "이 빌드에는 인터넷 방 기능이 없습니다"; return; }
+        Arrive(RelayGate.Join(code), made =>
+        {
+            Tunnel = RelayTunnel.Client(made.Link);
+            address = "127.0.0.1";
+            version = app;
+            redialPort = Tunnel.Port;
+            Room = NetRoom.Join(app, address, watch, Tunnel.Port);
+        });
+    }
+
+    private static void Arrive(RelayGate.Request request, Action<RelayGate.Request> then)
+    {
+        dialing = request;
+        arrived = then;
+    }
+
+    private static void TickRelay()
+    {
+        if (dialing != null && dialing.Done)
+        {
+            var made = dialing;
+            var then = arrived;
+            dialing = null;
+            if (made.Link == null) LastWords = made.Words;
+            else then(made);
+        }
+        if (Tunnel == null) return;
+        Tunnel.Tick();
+        // 방장이 중계 자리를 잃으면(휴대폰이 다른 앱에 오래 있거나 인터넷이 끊기면) 방 코드는 더 쓸 수 없다.
+        if (!Tunnel.Broken || Room == null || Room.Me != NetRoom.Role.Host || !Room.Alive || Over) return;
+        if (Active)
+        {
+            MakeVoid("인터넷 연결이 끊겨 경기가 무효가 되었습니다");
+            Room.Dispose();
+        }
+        else
+        {
+            Leave();
+            LastWords = "인터넷 연결이 끊겼습니다. 방을 다시 만들어 주세요";
+        }
+    }
 
     public static void Leave()
     {
         if (Room != null) Room.Dispose();
         Room = null;
         pending = false;
+        if (dialing != null) dialing.Cancelled = true; // 늦게 온 자리는 여는 쪽이 버린다
+        dialing = null;
+        if (Tunnel != null) Tunnel.Dispose(); // 방을 닫은 뒤에: 나간다는 인사가 건너간다
+        Tunnel = null;
+        RoomCode = "";
     }
 
     // 결과 화면이나 경기 중에서 로비로. 방도 함께 나간다.
@@ -260,7 +335,8 @@ public static class Versus
     {
         dt = Mathf.Min(dt, 0.25f); // 휴대폰이 다른 앱에 있다 돌아온 첫 프레임에 대기 시간이 한꺼번에 흐르지 않게
         if (pending && Fresh) StartPending();
-        KeepAwake(Room != null);
+        TickRelay();
+        KeepAwake(Room != null || Dialing);
         if (Room == null) return;
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.Tick();
@@ -405,7 +481,7 @@ public static class Versus
         if (lostFor > WAIT_LIMIT) { MakeVoid("방장과 연결이 끊겨 경기가 무효가 되었습니다"); return false; }
         if (redialIn > 0f) return false;
         redialIn = REDIAL;
-        Room = NetRoom.Join(version, address, Me == Side.Watcher, Port, Room.Token);
+        Room = NetRoom.Join(version, address, Me == Side.Watcher, redialPort, Room.Token);
         return false;
     }
 

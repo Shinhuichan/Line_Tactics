@@ -379,7 +379,7 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         Din();
-        if (Input.GetKeyDown(KeyCode.M))
+        if (Input.GetKeyDown(KeyCode.M) && !LobbyUI.Typing)
         {
             GameSettings.Muted = !GameSettings.Muted;
             if (UIManager.I != null) UIManager.I.ShowToast(GameSettings.Muted ? "소리 끔 (M: 다시 켜기)" : "소리 켬");

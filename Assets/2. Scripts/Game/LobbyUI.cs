@@ -226,12 +226,27 @@ public class LobbyUI : MonoBehaviour
 
     private static void CloseRoom() => Versus.Leave();
 
+    // 주소 칸에 글자를 치는 중이면 글자 단축키를 받지 않는다.
+    public static bool Typing => Current == Screens.Versus && Versus.Room == null && !Versus.Dialing;
+    private static TouchScreenKeyboard keyboard;
+    private const int LONGEST = 15;
+
+    // IP 주소에는 점이 있고, 인터넷 방 코드에는 없다.
+    private static bool IsCode(string text) => text.Length > 0 && !text.Contains(".");
+    private static bool Fits(char c) => c >= '0' && c <= '9' || c >= 'A' && c <= 'Z' || c == '.';
+
+    private static string Clean(string text)
+    {
+        var kept = new string((text ?? "").ToUpperInvariant().Where(Fits).ToArray());
+        return kept.Length > LONGEST ? kept.Substring(0, LONGEST) : kept;
+    }
+
     private static string RoomKey()
     {
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
-        return room == null ? address + Versus.LastWords :
-            $"{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{Mathf.CeilToInt((float)room.CountLeft)}";
+        return room == null ? address + Versus.LastWords + Versus.Dialing :
+            $"{Versus.RoomCode}{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
     private void TickRoom()
@@ -247,18 +262,27 @@ public class LobbyUI : MonoBehaviour
         }
         hadGuest = wasRevealed = false;
         if (address.Length == 0 && !edited) address = PlayerPrefs.GetString("lt.net.ip", "");
-        // IP 주소는 숫자와 점만 받는다. Ctrl+V로 붙여 넣을 수 있다.
+        // 휴대폰은 화면 글자판으로 받는다.
+        if (keyboard != null)
+        {
+            string typed = Clean(keyboard.text);
+            if (typed != address) { address = typed; edited = true; edits++; }
+            if (keyboard.status != TouchScreenKeyboard.Status.Visible) keyboard = null;
+            return;
+        }
+        // IP 주소나 방 코드(글자와 숫자)를 받는다. Ctrl+V로 붙여 넣을 수 있다.
         if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.V)) { Paste(); return; }
         if (Input.inputString.Length > 0) edited = true;
         foreach (char c in Input.inputString)
             if (c == '\b') { if (address.Length > 0) address = address.Substring(0, address.Length - 1); }
-            else if ((char.IsDigit(c) || c == '.') && address.Length < 15) address += c;
+            else if (Fits(char.ToUpperInvariant(c)) && address.Length < LONGEST) address += char.ToUpperInvariant(c);
     }
 
     private static void Paste()
     {
         string pasted = (GUIUtility.systemCopyBuffer ?? "").Trim();
-        if (pasted.Length > 15 || pasted.Length == 0 || !pasted.All(c => char.IsDigit(c) || c == '.')) return;
+        pasted = pasted.ToUpperInvariant();
+        if (pasted.Length > LONGEST || pasted.Length == 0 || !pasted.All(Fits)) return;
         address = pasted;
         edited = true;
     }
@@ -284,14 +308,24 @@ public class LobbyUI : MonoBehaviour
     private void DrawDoor(Transform panel, NetRoom failed)
     {
         MobileNet.AskPermission();
-        Ltk.Text(panel, 30f, 82f, 940f, 34f, "같은 공유기(Wi-Fi)의 PC와 휴대폰끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 82f, 940f, 34f, "PC와 휴대폰끼리 1대1로 싸웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         // 접속이 안 된 까닭, 또는 방금 끝난 경기의 사정
         string words = failed != null ? failed.Status : Versus.LastWords;
         if (words.Length > 0) Ltk.Text(panel, 30f, 128f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);
-        Ltk.Button(panel, 250f, 180f, 500f, 90f, "방 만들기", Ltk.Gold, Ltk.Ink, () => Enter(NetRoom.Open(Application.version, Versus.Port)), 34f);
-        Ltk.Text(panel, 30f, 318f, 940f, 34f, "남의 방에 들어가려면 방 만든 사람의 IP를 입력하세요", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (Versus.Dialing)
+        {
+            Ltk.Text(panel, 30f, 330f, 940f, 40f, "중계 서버에 연결하는 중입니다", 28f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Button(panel, 350f, 420f, 300f, 70f, "취소", Ltk.Card, Ltk.Ink, () => { Versus.Leave(); edits++; }, 26f);
+            return;
+        }
+        Ltk.Button(panel, 120f, 180f, 370f, 90f, "인터넷 방 만들기", Ltk.Gold, Ltk.Ink, () => { Versus.HostOnline(Application.version); edits++; }, 32f);
+        Ltk.Button(panel, 510f, 180f, 370f, 90f, "같은 Wi-Fi 방 만들기", Ltk.Card, Ltk.Ink, () => Enter(NetRoom.Open(Application.version, Versus.Port)), 30f);
+        Ltk.Text(panel, 30f, 318f, 940f, 34f, "남의 방에 들어가려면 방 코드(인터넷)나 IP(같은 Wi-Fi)를 입력하세요", 22f, Ltk.Ink, TextAlignmentOptions.Center);
         var field = Ltk.Box(panel, 200f, 364f, 440f, 70f, Ltk.Card).transform;
-        Ltk.Text(field, 10f, 16f, 420f, 42f, address.Length > 0 ? address : "IP 주소", 34f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (TouchInput.Active)
+            Ltk.Button(field, 0f, 0f, 440f, 70f, address.Length > 0 ? address : "눌러서 코드 입력", Ltk.Card, Ltk.Ink,
+                       () => keyboard = TouchScreenKeyboard.Open(address, TouchScreenKeyboardType.ASCIICapable, false), 30f);
+        else Ltk.Text(field, 10f, 16f, 420f, 42f, address.Length > 0 ? address : "방 코드 또는 IP", 34f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Button(panel, 656f, 364f, 144f, 70f, "붙여넣기", Ltk.Card, Ltk.Ink, () => { Paste(); edits++; }, 24f);
         for (int i = 0; i < 2; i++)
         {
@@ -300,6 +334,8 @@ public class LobbyUI : MonoBehaviour
             {
                 PlayerPrefs.SetString("lt.net.ip", address);
                 PlayerPrefs.Save();
+                keyboard = null;
+                if (IsCode(address)) { Versus.JoinOnline(Application.version, address, watch); edits++; return; }
                 Versus.Remember(address, Application.version);
                 Enter(NetRoom.Join(Application.version, address, watch, Versus.Port));
             }, 30f);
@@ -313,7 +349,13 @@ public class LobbyUI : MonoBehaviour
     {
         bool host = room.Me == NetRoom.Role.Host, watcher = room.Me == NetRoom.Role.Watcher;
         Ltk.Text(panel, 30f, 82f, 940f, 36f, room.Status, 26f, Ltk.Ink, TextAlignmentOptions.Center);
-        if (host)
+        if (host && Versus.RoomCode.Length > 0)
+        {
+            string code = Versus.RoomCode;
+            Ltk.Text(panel, 30f, 134f, 620f, 36f, "방 코드: " + code, 34f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Button(panel, 670f, 126f, 180f, 52f, "코드 복사", Ltk.Gold, Ltk.Ink, () => GUIUtility.systemCopyBuffer = code, 24f);
+        }
+        else if (host)
         {
             string ip = NetRoom.LocalAddress();
             Ltk.Text(panel, 30f, 134f, 620f, 36f, "내 IP: " + ip, 28f, Ltk.Ink, TextAlignmentOptions.Right);

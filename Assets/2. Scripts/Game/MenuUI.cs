@@ -77,7 +77,7 @@ public class MenuUI : MonoBehaviour
         CaptureKey();
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
-        if (canvas != null && Input.GetKeyDown(KeyCode.I)) Toggle(Page.Codex);
+        if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);
     }
 
     private void Toggle(Page next)
