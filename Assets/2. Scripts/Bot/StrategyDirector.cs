@@ -124,6 +124,7 @@ public class StrategyDirector : MonoBehaviour
             if (Level == Difficulty.Level.Hard) PunishBoom();
         }
 
+        played += Time.deltaTime;
         bool attackNow = brain.State == TacticalState.Attack;
         if (attackNow && !attacking[team]) ChooseLanes();
         attacking[team] = attackNow;
@@ -135,6 +136,8 @@ public class StrategyDirector : MonoBehaviour
             AnswerAir();
         }
     }
+
+    private float played; // 판이 시작되고 지난 시간
 
     // 싸움터의 전력을 보고, 불리하면 물러나 다시 모이고 크게 앞서면 밀고 나간다. (쉬움은 하지 않는다)
     private void JudgeBattle()
@@ -187,6 +190,8 @@ public class StrategyDirector : MonoBehaviour
         // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
         if (Regrouping(team) && mine > theirs * 1.3f && army >= 6) regroupUntil[team] = 0f;
         if (!Regrouping(team) && army >= 12 && mine > theirs * (hard ? 1.8f : 2.2f)) brain.Advance();
+        // 길게 끌린 판: 아는 적 병력이 거의 없으면 수가 적어도 밀고 나가 끝낸다(양쪽 다 자원이 말라 멈추는 것을 막는다).
+        else if (played > 900f && !Regrouping(team) && army >= 4 && mine > theirs * 3f) brain.Advance();
     }
 
     // 그 갈래에서 상대에게 가장 가까운 내 거점. 없으면 본진.
