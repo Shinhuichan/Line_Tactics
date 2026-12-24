@@ -243,7 +243,7 @@ namespace LineTacticsArt
             }
         }
 
-        Anim DeathAnim() => unit.GetInstanceID() % 2 == 0 && Library.Has(sheet, Anim.Death2) ? Anim.Death2 : Anim.Death;
+        Anim DeathAnim() => (unit.GetEntityId().GetHashCode() & 1) == 0 && Library.Has(sheet, Anim.Death2) ? Anim.Death2 : Anim.Death;
 
         /// <summary>체력이 눈에 띄게 줄면 움찔하고 조각이 튄다. 독처럼 조금씩 닳는 것은 넘긴다.</summary>
         void Feel()
