@@ -161,10 +161,10 @@ public class StatsUI : MonoBehaviour
         {
             var e = Achievements.All[i];
             bool done = Achievements.Has(e.id);
-            var line = Ltk.Box(window, 20f, 130f + i * 54f, 1360f, 50f, done ? Ltk.Gold : Ltk.Shade).transform;
-            Ltk.Text(line, 20f, 7f, 300f, 36f, e.name, 24f, Ltk.Ink);
-            Ltk.Text(line, 340f, 7f, 820f, 36f, e.how, 24f, Ltk.Ink);
-            Ltk.Text(line, 1180f, 7f, 160f, 36f, done ? "달성" : "미달성", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            var line = Ltk.Box(window, 20f, 130f + i * 50f, 1360f, 46f, done ? Ltk.Gold : Ltk.Shade).transform;
+            Ltk.Text(line, 20f, 5f, 300f, 36f, e.name, 24f, Ltk.Ink);
+            Ltk.Text(line, 340f, 5f, 820f, 36f, e.how, 24f, Ltk.Ink);
+            Ltk.Text(line, 1180f, 5f, 160f, 36f, done ? "달성" : "미달성", 24f, Ltk.Ink, TextAlignmentOptions.Right);
         }
     }
 

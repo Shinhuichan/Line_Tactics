@@ -35,6 +35,88 @@ public class MatchStats : MonoBehaviour
     }
 
     public static readonly Side[] Sides = { new Side(), new Side() };
+
+    // 복기 연표: 흐름이 갈린 일만 시각과 함께 남긴다. 결과 화면에서 본다.
+    public struct Moment { public float at; public int team; public string text; }
+    public static readonly List<Moment> Timeline = new List<Moment>();
+    public const int BATTLE_LOSS = 10;     // 이만큼 잃으면 큰 교전으로 친다
+    public const float BATTLE_GAP = 8f;    // 이만큼 아무도 안 죽으면 교전이 끝난 것
+    private static readonly int[] fallen = new int[2];
+    private static float battleStart, lastDeath;
+    private static int towerOwner = Watchtower.NONE;
+    private static Vector2 fellSum;
+    private static readonly bool[] breached = new bool[2];
+    private static bool closed;
+    private static int leader = -1;           // 전투력이 뚜렷이 앞선 편
+    public const float LEAD = 1.3f;           // 이만큼 앞서야 우세로 친다
+    public const int LEAD_ARMY = 16;          // 두 편 병력이 이보다 적으면 우세를 따지지 않는다
+
+    public static float Now => SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
+    public static void Note(int team, string text) => Note(Now, team, text);
+    private static void Note(float at, int team, string text)
+    {
+        if (Timeline.Count < 200) Timeline.Add(new Moment { at = at, team = team, text = text });
+    }
+
+    private static void Fell(int team, Vector2 at)
+    {
+        fellSum = fallen[0] + fallen[1] == 0 ? at : fellSum + at;
+        if (fallen[0] + fallen[1] == 0) battleStart = Now;
+        fallen[team]++;
+        lastDeath = Now;
+    }
+
+    // 두 본진 사이 어디에서 싸웠는지
+    public static string Where(Vector2 at)
+    {
+        BaseController mine = null, theirs = null;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost) { if (b.CompareTag("Enemy")) theirs = b; else mine = b; }
+        if (mine == null || theirs == null) return "큰";
+        float a = Vector2.Distance(at, mine.transform.position), c = Vector2.Distance(at, theirs.transform.position);
+        float lean = a / Mathf.Max(0.01f, a + c);
+        return lean < 0.38f ? "내 진영" : lean > 0.62f ? "적 진영" : "가운데";
+    }
+
+    // 본진이 절반 아래로 깎인 때와 무너진 때
+    private static void Homes()
+    {
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.isOutpost || b.maxHP <= 0f) continue;
+            int team = b.CompareTag("Enemy") ? 1 : 0;
+            if (!breached[team] && b.currentHP > 0f && b.currentHP < b.maxHP * 0.5f) { breached[team] = true; Note(team, "본진 체력이 절반 아래로"); }
+        }
+    }
+
+    // 전투력 우세가 한 편에서 다른 편으로 넘어간 때
+    private static void Lead(float mine, float theirs, int army)
+    {
+        if (army < LEAD_ARMY) return;
+        int now = mine > theirs * LEAD ? 0 : theirs > mine * LEAD ? 1 : -1;
+        if (now < 0 || now == leader) return;
+        if (leader >= 0) Note(now, "전투력 우세를 가져옴");
+        leader = now;
+    }
+
+    private static void Finish()
+    {
+        if (closed) return;
+        closed = true;
+        CloseBattle(true);
+        int loser = GameManager.I.PlayerWon ? 1 : 0;
+        var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(loser == 1 ? "Enemy" : "Player"));
+        if (home == null || home.currentHP <= 0f) Note(loser, "본진 함락");
+    }
+
+    public static void CloseBattle(bool force = false)
+    {
+        if (fallen[0] + fallen[1] == 0 || !force && Now - lastDeath < BATTLE_GAP) return;
+        if (fallen[0] >= BATTLE_LOSS || fallen[1] >= BATTLE_LOSS)
+            for (int i = 0; i < 2; i++)
+                if (fallen[i] > 0) Note(battleStart, i, $"{Where(fellSum * (1f / (fallen[0] + fallen[1])))} 교전, 병력 {fallen[i]} 손실");
+        fallen[0] = fallen[1] = 0;
+    }
     private static readonly HashSet<BaseController> built = new HashSet<BaseController>();
     private float timer;
 
@@ -65,6 +147,7 @@ public class MatchStats : MonoBehaviour
     {
         Of(tag).outpostsLost++;
         Of(tag).lostMarks.Add(Mathf.Max(0, Sides[0].power.Count - 1));
+        Note(tag == "Enemy" ? 1 : 0, "거점 상실");
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -85,6 +168,13 @@ public class MatchStats : MonoBehaviour
     {
         for (int i = 0; i < 2; i++) Sides[i] = new Side();
         built.Clear();
+        Timeline.Clear();
+        fallen[0] = fallen[1] = 0;
+        towerOwner = Watchtower.NONE;
+        breached[0] = breached[1] = closed = false;
+        leader = -1;
+        StrategyDex.Forget();
+        Forecast.Reset();
         Achievements.Fresh.Clear();
     }
 
@@ -108,7 +198,7 @@ public class MatchStats : MonoBehaviour
         if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.died, u);
-        if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else side.lostArmy++;
+        if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else { side.lostArmy++; Fell(u.CompareTag("Enemy") ? 1 : 0, u.transform.position); }
         Sides[u.CompareTag("Enemy") ? 0 : 1].kills++;
     }
 
@@ -120,12 +210,29 @@ public class MatchStats : MonoBehaviour
     }
 
     private float lastSample, elapsed;
+    private UpgradeManager watching;
+
+    private static void Researched(UpgradeData data, string tag)
+    {
+        if (data != null) Note(tag == "Enemy" ? 1 : 0, "연구: " + data.upgradeName);
+    }
+
+    private void OnDestroy() { if (watching != null) watching.OnResearched -= Researched; }
 
     private void Update()
     {
         timer -= Time.unscaledDeltaTime;
-        if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted) return;
+        if (GameManager.I.IsGameOver) { Finish(); return; }
         timer = 0.5f;
+        if (watching == null && UpgradeManager.I != null) { watching = UpgradeManager.I; watching.OnResearched += Researched; }
+        CloseBattle();
+        Homes();
+        if (Watchtower.Owner[0] != towerOwner)
+        {
+            towerOwner = Watchtower.Owner[0];
+            if (towerOwner != Watchtower.NONE) Note(towerOwner, "감시탑 점령");
+        }
         float passed = lastSample > 0f && Time.time > lastSample ? Time.time - lastSample : 0f;
         lastSample = Time.time;
         if (SpawnManager.I != null && ResourceManager.I != null)
@@ -154,12 +261,14 @@ public class MatchStats : MonoBehaviour
             Sides[i].powerNow = ArmyPower.Team(i == 0 ? "Player" : "Enemy");
             Sides[i].peakPower = Mathf.Max(Sides[i].peakPower, Sides[i].powerNow);
         }
+        Lead(Sides[0].powerNow, Sides[1].powerNow, army[0] + army[1]);
         if (elapsed >= Sides[0].power.Count * 5f)
             for (int i = 0; i < 2; i++) Sides[i].power.Add(Sides[i].powerNow);
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) {
                 var side = Of(b.tag);
                 side.outpostsBuilt++;
+                Note(b.CompareTag("Enemy") ? 1 : 0, ConstructionManager.IsCenter(b.transform.position) ? "중앙 거점 확보" : "거점 건설");
                 if (side.firstOutpost < 0f) side.firstOutpost = elapsed;
             }
     }

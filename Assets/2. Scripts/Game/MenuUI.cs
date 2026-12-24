@@ -172,14 +172,16 @@ public class MenuUI : MonoBehaviour
 
     private void DrawCodex()
     {
-        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드" };
+        if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); }
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
         for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
             Ltk.Button(body, i * 186f, 0f, 178f, 48f, tabs[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { tab = index; chosen = null; Draw(); });
+                       () => { tab = index; chosen = null; PlayerPrefs.SetInt("lt.codex.tab", index); Draw(); });
         }
         if (tab == 3) { DrawUpgrades(); return; }
+        if (tab == 4) { DrawDex(); return; }
 
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
@@ -196,6 +198,78 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Detail(current, entries);
+    }
+
+    private int dexRace = -1, dexPlan;
+    private bool tabLoaded;
+
+    // ───────── 전략 도감 ─────────
+    private void DrawDex()
+    {
+        string[] races = { "휴머닉", "데모닉", "엔젤릭" };
+        if (dexRace < 0) { dexRace = StrategyDex.LastRace; dexPlan = StrategyDex.LastPlan; }
+        for (int i = 0; i < 3; i++)
+        {
+            int index = i;
+            var each = (UnitRace)i;
+            Ltk.Button(body, i * 222f, 60f, 214f, 48f, $"{races[i]} {StrategyDex.Count(each, StrategyDex.BEATEN)}/{StrategyBook.Of(each).Length}",
+                       dexRace == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { dexRace = index; dexPlan = 0; Draw(); });
+        }
+        Ltk.Text(body, 686f, 68f, 680f, 34f, "숫자는 이겨 본 전략 수입니다. 직접 싸운 판만 남습니다.", 19f, Ltk.Ink);
+
+        var race = (UnitRace)dexRace;
+        var plans = StrategyBook.Of(race);
+        dexPlan = Mathf.Clamp(dexPlan, 0, plans.Length - 1);
+        for (int i = 0; i < plans.Length; i++)
+        {
+            int index = i;
+            int state = StrategyDex.State(race, plans[i].name);
+            string label = state == StrategyDex.UNKNOWN ? "? ? ?" : plans[i].name + (state == StrategyDex.BEATEN ? "  (승)" : "");
+            Ltk.Button(body, 0f, 120f + i * 62f, 420f, 54f, label, i == dexPlan ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { dexPlan = index; Draw(); });
+        }
+
+        var plan = plans[dexPlan];
+        int known = StrategyDex.State(race, plan.name);
+        var card = Ltk.Box(body, 440f, 120f, 928f, 620f, Ltk.Card).transform;
+        if (known == StrategyDex.UNKNOWN)
+        {
+            Ltk.Text(card, 30f, 30f, 860f, 40f, "아직 만나지 못한 전략입니다", 28f, Ltk.Ink);
+            Ltk.Text(card, 30f, 90f, 860f, 40f, "이 종족의 적과 싸우면 하나씩 열립니다.", 22f, Ltk.Ink);
+            return;
+        }
+        Ltk.Text(card, 30f, 24f, 560f, 46f, plan.name, 34f, Ltk.Ink);
+        Ltk.Text(card, 600f, 32f, 298f, 34f, $"상대 전적 {StrategyDex.Wins(race, plan.name)}승 {StrategyDex.Losses(race, plan.name)}패", 22f, Ltk.Ink, TextAlignmentOptions.Right);
+        Ltk.Text(card, 30f, 80f, 860f, 34f, $"승부 방식: {plan.finisher}" + (known == StrategyDex.BEATEN ? $"   특징: {StrategyDex.Counter(plan.counter)}" : ""), 22f, Ltk.Ink);
+        string[] stages = { "초반 (0~5분)", "중반 (5~12분)", "후반 (12분~)" };
+        for (int i = 0; i < 3; i++)
+        {
+            float y = 132f + i * 160f;
+            Ltk.Text(card, 30f, y, 860f, 34f, stages[i], 24f, Ltk.Ink);
+            bool open = i == 0 || known == StrategyDex.BEATEN;
+            var words = Ltk.Text(card, 30f, y + 38f, 868f, 110f,
+                                 open ? "병력: " + StrategyDex.Mix(plan.phases[i].mix, UnitName) + "\n연구: " + Studies(plan.phases[i].upgrades)
+                                      : "이 전략을 이기면 열립니다.", 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            words.textWrappingMode = TextWrappingModes.Normal;
+        }
+    }
+
+    private static string UnitName(UnitType type)
+    {
+        Angelic.Install();
+        var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(type) : null;
+        return data != null ? data.unitName : type.ToString();
+    }
+
+    private static string Studies(string upgrades)
+    {
+        var names = new List<string>();
+        foreach (var key in upgrades.Split(','))
+        {
+            var upgrade = StrategyBook.Upgrade(key.Trim());
+            if (upgrade != null) names.Add(upgrade.upgradeName);
+        }
+        return names.Count > 0 ? string.Join(", ", names) : "없음";
     }
 
     private static UnitData boneArcher;

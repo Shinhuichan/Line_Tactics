@@ -62,7 +62,7 @@ public class GameHUD : MonoBehaviour
         alerts.Clear();
         history.Clear();
         greeted = false;
-        graphOpen = false;
+        resultView = 0;
         resultFolded = false;
         lastAlertY = null;
         works.Clear();
@@ -155,6 +155,7 @@ public class GameHUD : MonoBehaviour
     private void Update()
     {
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
+        if (GameManager.I != null && GameManager.I.IsGameOver && !resultFolded && Input.GetKeyDown(KeyCode.V)) resultView = (resultView + 1) % 3;
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen) Clean = !Clean; // 관전 중에도 된다
@@ -1257,11 +1258,14 @@ public class GameHUD : MonoBehaviour
         // 새 업적이 있으면 그 줄에 업적을 보여 주고, 없을 때만 다음에 해 볼 것을 알려 준다.
         string note = !watched && fresh.Count > 0
             ? $"새 업적({Achievements.Count}/{Achievements.All.Length}): " + string.Join(", ", fresh.GetRange(0, Mathf.Min(3, fresh.Count))) + (fresh.Count > 3 ? $" 외 {fresh.Count - 3}개" : "")
+            : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
+            : watched && Forecast.Fresh.Length > 0 ? Forecast.Fresh
             : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 연습: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 연습 과정)"
             : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
-        if (graphOpen) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }
+        if (resultView == 1) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }
+        if (resultView == 2) { DrawTimeline(box); DrawResultButtons(box); return; }
         // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
         void Row(string name, string left, string right)
         {
@@ -1304,18 +1308,21 @@ public class GameHUD : MonoBehaviour
 
     private static string Clock(float seconds) => seconds < 0f ? "-" : $"{(int)(seconds / 60f):00}:{(int)(seconds % 60f):00}";
 
-    private bool graphOpen, resultFolded;
+    private bool resultFolded;
+    private int resultView; // 0 표, 1 병력 추이, 2 복기 연표
+    private Vector2 timelineScroll;
     private float copiedAt = -9f;
 
     private void DrawResultTools(Rect box, string headline, MatchStats.Side a, MatchStats.Side b)
     {
-        if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), graphOpen ? "표 보기" : "병력 추이 보기")) graphOpen = !graphOpen;
+        if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 56f, 260f, 46f), resultView == 0 ? "병력 추이 (V)" : resultView == 1 ? "복기 연표 (V)" : "표 (V)")) resultView = (resultView + 1) % 3;
         if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사"))
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {Difficulty.Label}\n" +
                 $"내 편 {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
                 $"적 {RaceName(GameManager.I.enemyRace)}: 병력 {b.army}, 처치 {b.kills}, 손실 {b.lostArmy}, 거점 {b.outpostsBuilt}\n" +
-                $"적 전략 {StrategyDirector.EnemyPlanName} · 감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초";
+                $"적 전략 {StrategyDirector.EnemyPlanName} · 감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초" +
+                Story();
             copiedAt = Time.unscaledTime;
         }
     }
@@ -1332,6 +1339,48 @@ public class GameHUD : MonoBehaviour
         GUI.DrawTexture(new Rect(area.x, area.y, area.width, area.height - 34f), resultGraph.Picture);
         GUI.Label(new Rect(area.x, area.yMax - 30f, area.width, 28f),
                   $"세로 맨 위 {resultGraph.Top:0}   최고 전투력 {a.peakPower:0} : {b.peakPower:0}   최다 병력 {a.peakArmy} : {b.peakArmy}");
+    }
+
+    // 흐름이 갈린 일을 시간순으로. 왼쪽이 내 편, 오른쪽이 적이다.
+    private void DrawTimeline(Rect box)
+    {
+        var list = MatchStats.Timeline;
+        var area = new Rect(box.x + 20f, box.y + 158f, box.width - 40f, 538f);
+        var time = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
+        var text = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 18, clipping = TextClipping.Clip };
+        if (list.Count == 0) { GUI.Label(new Rect(area.x, area.y + 40f, area.width, 30f), "남길 만한 일이 없었습니다", time); return; }
+        int fights = 0;
+        float last = -100f;
+        foreach (var m in list)
+            if (m.text.Contains(" 교전, ") && Mathf.Abs(m.at - last) > 0.01f) { fights++; last = m.at; }
+        GUI.Label(new Rect(box.x, box.y + 124f, box.width, 30f),
+                  $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 내 편, 오른쪽 적", time);
+        // 교전은 끝난 뒤에 적히므로 시작 시각으로 다시 줄 세운다.
+        if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }
+        const float ROW = 32f;
+        timelineScroll = GUI.BeginScrollView(area, timelineScroll, new Rect(0f, 0f, area.width - 24f, list.Count * ROW));
+        float side = (area.width - 24f - 100f) * 0.5f;
+        for (int i = 0; i < list.Count; i++)
+        {
+            var moment = list[i];
+            float y = i * ROW;
+            GUI.Label(new Rect(side, y, 100f, ROW), Clock(moment.at), time);
+            var ink = moment.team == 0 ? new Color(0.05f, 0.3f, 0.75f) : TeamColors.ColorBlind ? new Color(0.72f, 0.36f, 0f) : new Color(0.75f, 0.1f, 0.08f);
+            GUI.Label(new Rect(moment.team == 0 ? 0f : side + 100f, y, side, ROW), moment.text, Tinted(text, ink));
+        }
+        GUI.EndScrollView();
+    }
+
+    private int timelineSorted;
+
+    // 결과 복사에 덧붙이는 연표
+    private static string Story()
+    {
+        var list = new System.Collections.Generic.List<MatchStats.Moment>(MatchStats.Timeline);
+        list.Sort((p, q) => p.at.CompareTo(q.at));
+        var text = new System.Text.StringBuilder();
+        foreach (var m in list) text.Append('\n').Append(Clock(m.at)).Append(m.team == 0 ? " 내 편 " : " 적 ").Append(m.text);
+        return text.ToString();
     }
 
     private void DrawResultButtons(Rect box)
