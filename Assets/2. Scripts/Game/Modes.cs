@@ -18,7 +18,7 @@ public static class Modes
     // ── 오늘의 전장 ─────────────────────────────
     public struct Day { public int seed, mine, enemy, plan, rule; }
 
-    public static int Today => System.DateTime.Now.Year * 10000 + System.DateTime.Now.Month * 100 + System.DateTime.Now.Day;
+    public static int Today => Seed(System.DateTime.Now);
 
     // 같은 날짜는 언제나 같은 조합이다. 게임의 난수와 섞지 않는다.
     public static Day Of(int seed)
@@ -34,6 +34,18 @@ public static class Modes
 
     private static Day daily;
     public static int Best(int seed) => PlayerPrefs.GetInt("lt.daily." + seed, 0); // 가장 빠른 승리(초). 0 = 아직
+
+    // 오늘부터 거꾸로, 이긴 날이 며칠 이어졌는가. 오늘 아직 못 이겼으면 어제부터 센다.
+    public static int Streak(System.DateTime today)
+    {
+        int n = 0;
+        var day = today;
+        if (Best(Seed(day)) == 0) day = day.AddDays(-1);
+        while (n < 999 && Best(Seed(day)) > 0) { n++; day = day.AddDays(-1); }
+        return n;
+    }
+
+    public static int Seed(System.DateTime date) => date.Year * 10000 + date.Month * 100 + date.Day;
 
     // ── 원정 ─────────────────────────────
     public static int Race => PlayerPrefs.GetInt("lt.exp.race", -1);        // -1 = 진행 중인 원정 없음

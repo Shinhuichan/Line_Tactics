@@ -285,7 +285,23 @@ public class BaseController : MonoBehaviour
             if (unit.shelterTime >= SHELTER_RECOVER && unit.RecoverAll()) { any = true; Recoveries++; }
         }
         // 효과는 병력마다가 아니라 건물마다 한 번
-        if (any) LineTacticsArt.LTMotion.Recover(transform.position);
+        if (!any) return;
+        LineTacticsArt.LTMotion.Recover(transform.position);
+        // 상대의 회복 소리는 관전할 때만 낸다.
+        if (CompareTag("Player") || Arena.Enabled) Signals.Raise(Signals.Kind.Recover, transform.position);
+    }
+
+    // 회복할 것이 남은 병력 가운데 가장 먼저 회복되기까지 남은 시간. 없으면 0
+    public float RecoverLeft
+    {
+        get
+        {
+            float left = 0f;
+            foreach (var u in garrisonedUnits)
+                if (u != null && u.shelterTime < SHELTER_RECOVER && (u.currentHP < u.maxHP || u.currentShield < u.maxShield) &&
+                    (left <= 0f || SHELTER_RECOVER - u.shelterTime < left)) left = SHELTER_RECOVER - u.shelterTime;
+            return left;
+        }
     }
 
     // 버티기 중이라도 이길 만한 적이 오면 숨지 않고 나가서 싸운다.

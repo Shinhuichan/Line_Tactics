@@ -143,13 +143,23 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     }
 
     // 고른 빈 자리에 내 거점을 짓는다. 병력을 먼저 보낸 곳에 지을 때 쓴다.
-    public bool TryBuildAt(ConstructionSpot spot)
+    public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
         if (GameManager.I == null || spot == null || spot.isOccupied) return false;
-        UnitData data = GetOutpostData(GameManager.I.playerRace);
-        if (data == null || ResourceManager.I == null || !ResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return false;
-        ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-        StartConstruction(spot, "Player", data);
+        bool mine = teamTag == "Player";
+        UnitData data = GetOutpostData(mine ? GameManager.I.playerRace : GameManager.I.enemyRace);
+        if (data == null) return false;
+        if (mine)
+        {
+            if (ResourceManager.I == null || !ResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return false;
+            ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        }
+        else
+        {
+            if (EnemyResourceManager.I == null || !EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return false;
+            EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
+        }
+        StartConstruction(spot, teamTag, data);
         return true;
     }
 

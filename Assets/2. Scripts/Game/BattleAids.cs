@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 // 보기 도움: 가리킨 유닛과 배치하려는 건물의 사거리 원, F4로 다친 유닛만 체력 막대.
 public class BattleAids : MonoBehaviour
 {
-    private const int DOTS = 48, RINGS = 12;
+    private const int DOTS = 48, RINGS = 90;
     private readonly LineRenderer[] rings = new LineRenderer[RINGS];
     private int used;
     private Material paint;
@@ -46,6 +46,11 @@ public class BattleAids : MonoBehaviour
     {
         var followed = Spectator.Following;
         if (followed != null && !followed.isDead) Ring(followed.transform.position, 1.1f, Color.white); // 관전에서 따라보는 유닛
+        // 따라보는 분대의 구성원
+        if (Spectator.Active)
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.isActiveAndEnabled && Spectator.InShownSquad(u))
+                    Ring(u.transform.position, 0.7f, u.CompareTag("Enemy") ? new Color(1f, 0.55f, 0.4f, 0.9f) : new Color(0.45f, 0.75f, 1f, 0.9f));
         var hovered = UnitController.Hovered;
         if (hovered != null && !hovered.isDead && hovered.isActiveAndEnabled && hovered.roadWork == null && // 길목 건물은 늘 원이 보인다
             !UnitKinds.CannotAttack(hovered.unitType) && hovered.attackRange > 1f &&

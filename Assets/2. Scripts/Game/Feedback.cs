@@ -10,7 +10,7 @@ public class Feedback : MonoBehaviour
     private AudioSource audioSource;
     private AudioClip command, alert, refuse, crash, hit, done;
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
-    private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan;
+    private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan, recovered, joined;
     private AudioClip queued, cancelled, construct, study, pause, resume, siege, brace, razed;
     // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
     private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
@@ -63,6 +63,8 @@ public class Feedback : MonoBehaviour
         cannon = Tone("cannon", 0.2f, 190f, 55f, 0.6f);     // 포탑
         chime = Notes("chime", 0.07f, 1319f, 1760f);        // 치유
         upgrade = Notes("upgrade", 0.1f, 659f, 880f, 1319f); // 연구 완료
+        recovered = Notes("recovered", 0.09f, 784f, 988f, 1175f, 1568f); // 버티기 회복
+        joined = Notes("joined", 0.12f, 523f, 784f);                     // 방에 누가 들어옴
         retreat = Notes("retreat", 0.09f, 784f, 523f);      // 후퇴 명령
         groan = Tone("groan", 0.3f, 300f, 110f, 0.3f);      // 덩치 큰 아군이 쓰러짐
         queued = Tone("queued", 0.06f, 700f, 900f, 0f);     // 생산 예약
@@ -328,6 +330,8 @@ public class Feedback : MonoBehaviour
                 marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.75f, 0.95f, 0.55f)), life = 1.6f, bounce = true, at = position });
                 break;
             case Signals.Kind.Upgrade: Play(upgrade, 0.45f); break;
+            case Signals.Kind.Recover: if (OnScreen(position)) PlayAt(recovered, 0.3f, position); break;
+            case Signals.Kind.Joined: Play(joined, 0.5f); break;
             case Signals.Kind.Retreat:
                 Play(retreat, 0.5f);
                 marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.55f, 0.8f, 1f)), life = 1.6f, bounce = true, at = position });
