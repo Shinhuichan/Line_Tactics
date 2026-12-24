@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb9601219efd27249a42fd2a7167d4d4, type: 3}
   m_Name: BaseCorpse
   m_EditorClassIdentifier: Assembly-CSharp::UnitData
-  unitName: "\uC131\uCC44 \uC2DC\uCCB4\uBCD1"
+  unitName: "\uc218\ube44 \uc2dc\uccb4\ubcd1"
   type: 112
   race: 1
   description: "\uC655\uC131\uC774\uB098 \uC6C0\uB9C9\uC5D0 \uBC30\uCE58\uD558\uB294

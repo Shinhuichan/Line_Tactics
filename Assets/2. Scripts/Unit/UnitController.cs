@@ -194,6 +194,9 @@ public partial class UnitController : MonoBehaviour
     private float stunTimer = 0f;
     // 💤 [신규] 수면 상태
     public bool isSleeping = false;
+    public const float SLEEP_SECONDS = 3f; // 맞지 않아도 이만큼 지나면 깬다
+    private float sleepTimer;
+    private UnitController sleepSource;   // 재운 몽마병. 수확은 이 몽마병이 거둔다.
     // 🗿 [신규] 석화 상태 (행동 불가 + 사망 대기)
     public bool isPetrified = false;
     // 🐍 [신규] 회복 불가 상태 (치유 차단)
@@ -347,6 +350,7 @@ public partial class UnitController : MonoBehaviour
     {
         activeUnits.Add(this);
         sheltered = false; // 밖으로 나오면 다시 맞는다
+        if (currentHP <= 0f) recovering = false;
         hasBarrierFrom = false;
         if (UpgradeManager.I != null) UpgradeManager.I.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
@@ -603,6 +607,7 @@ public partial class UnitController : MonoBehaviour
         HandleShockStatus();
         HandleSlowStatus();
         HandleStunStatus();
+        HandleSleepStatus();
         HandleUnhealableStatus();
         HandleTrumpeterBuff();
         HandleAttackSpeedBuff();
@@ -625,6 +630,7 @@ public partial class UnitController : MonoBehaviour
         TickSecond();
 
         // 3. 농성(Siege) 명령 최우선 처리
+        if (TickRecovery()) return;
         if (CheckAndProcessSiege()) return;
         if (CheckLaneHold()) return;
         if (BreakBarrier()) return;
@@ -1091,7 +1097,7 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     // 💤 수면 (Sleep) 시스템
     // =========================================================
-    public void ApplySleep()
+    public void ApplySleep(UnitController by = null)
     {
         if (sheltered) return;
         if (Immune) return;
@@ -1103,19 +1109,38 @@ public partial class UnitController : MonoBehaviour
         if (!isSleeping)
         {
             isSleeping = true;
+            sleepTimer = SLEEP_SECONDS;
+            sleepSource = by;
             
             if (FloatingTextManager.I != null)
                 FloatingTextManager.I.ShowText(transform.position, "Zzz...", new Color(0.5f, 0.7f, 1f), 30);
         }
     }
 
-    // 잠을 깨우지 않는 피해 (몽마병의 수확). 악몽 전염도 일어나지 않는다.
-    public void TakeDamageAsleep(float damage)
+    void HandleSleepStatus()
     {
-        bool asleep = isSleeping;
-        isSleeping = false;
-        TakeDamage(damage);
-        if (asleep && !isDead) isSleeping = true;
+        if (!isSleeping) return;
+        sleepTimer -= Time.deltaTime;
+        if (sleepTimer <= 0f) CureSleep();
+    }
+
+    // 수확: 재운 적이 깨어나는 순간 몽마병 공격력만큼 더 다치고, 그만큼 몽마병이 회복한다.
+    public const string HARVEST_KEY = "HARVEST";
+    public static int Harvests; // 모의 시험에서 센다
+
+    private void Harvested()
+    {
+        var caster = sleepSource;
+        sleepSource = null;
+        if (isDead || caster == null || caster.isDead || !caster.gameObject.activeInHierarchy || caster.CompareTag(tag)) return;
+        if (UpgradeManager.I == null || !UpgradeManager.I.IsAbilityActive(HARVEST_KEY, caster.tag)) return;
+        float before = currentHP + currentShield;
+        TakeDamage(caster.attackDamage);
+        float dealt = Mathf.Max(0f, before - Mathf.Max(0f, currentHP) - currentShield);
+        if (dealt > 0f) caster.Heal(dealt, true);
+        Harvests++;
+        if (FloatingTextManager.I != null)
+            FloatingTextManager.I.ShowText(transform.position, "Harvest!", new Color(1f, 0.4f, 0.7f), 30);
     }
 
     public void CureSleep()
@@ -1125,6 +1150,7 @@ public partial class UnitController : MonoBehaviour
         isSleeping = false;
         // (선택) 수면 이펙트 제거
         PassNightmare();
+        Harvested();
     }
 
     // =========================================================
@@ -1564,7 +1590,7 @@ public partial class UnitController : MonoBehaviour
             hpSlider.value = currentHP;
             if (hpFillImage == null && hpSlider.fillRect != null)
                 hpFillImage = hpSlider.fillRect.GetComponent<Image>();
-            hpSlider.gameObject.SetActive(true);
+            hpSlider.gameObject.SetActive(!UnitKinds.IsCastle(unitType)); // 수비병은 무적이라 막대를 두지 않는다
         }
     }
 
@@ -1785,7 +1811,7 @@ public partial class UnitController : MonoBehaviour
 
     // 🌟 [신규] 건물 진입 시도 함수
     // targetTransform이 있으면 BaseController를 찾아보고, 없으면 위치 기준으로 찾습니다.
-    bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null)
+    bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null, bool wounded = false)
     {
         float dist = Vector3.Distance(transform.position, targetPos);
         
@@ -1804,7 +1830,7 @@ public partial class UnitController : MonoBehaviour
                 if (col != null) baseCtrl = col.GetComponent<BaseController>();
             }
 
-            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag) && !baseCtrl.Sallying)
+            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag) && (wounded || !baseCtrl.Sallying))
             {
                 baseCtrl.GarrisonUnit(this); // BaseController가 유닛 리스트에 넣고 SetActive(false) 함
                 return true; 

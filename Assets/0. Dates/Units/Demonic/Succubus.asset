@@ -36,7 +36,7 @@ MonoBehaviour:
   attackRange: 4
   detectRange: 8
   attackDamage: 25
-  attackCooldown: 3
+  attackCooldown: 4.5
   explosionRadius: 0
   defendDistance: 1.25
   racialShieldPrefab: {fileID: 0}

@@ -17,6 +17,16 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
 
     private float timer = 0f;
 
+    private int baseIron, baseOil;
+
+    // 보관량을 처음 크기의 bonus 비율만큼 늘린다.
+    public void Expand(float bonus)
+    {
+        if (baseIron == 0) { baseIron = maxIron; baseOil = maxOil; }
+        maxIron += Mathf.RoundToInt(baseIron * bonus);
+        maxOil += Mathf.RoundToInt(baseOil * bonus);
+    }
+
     void Update()
     {
         if (useAutoRegen && currentIron < maxIron)

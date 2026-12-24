@@ -218,7 +218,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
                     ctrl.Initialize(data, teamTag);
                     ctrl.castleHome = home;
                     MatchStats.Of(teamTag).castles++;
-                    MatchStats.Note(teamTag == "Enemy" ? 1 : 0, "성채 유닛 배치: " + data.unitName);
+                    MatchStats.Note(teamTag == "Enemy" ? 1 : 0, "수비병 배치: " + data.unitName);
                     if (FloatingTextManager.I != null && home != null && home.isOutpost && teamTag == "Player")
                         FloatingTextManager.I.ShowText(home.transform.position, data.unitName + " 배치", Color.white, 32);
                 }

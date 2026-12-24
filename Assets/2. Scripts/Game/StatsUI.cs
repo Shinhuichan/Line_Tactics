@@ -100,6 +100,13 @@ public class StatsUI : MonoBehaviour
         Ltk.Text(card, 222f, y, 200f, 32f, value, 24f, Ltk.Ink, TextAlignmentOptions.Right);
     }
 
+    // 판당 평균. 작은 값은 소수 첫째 자리까지 보인다.
+    private static string PerGame(long total, int games)
+    {
+        double value = games > 0 ? (double)total / games : 0;
+        return value >= 100 ? $"{value:N0}" : $"{value:0.#}";
+    }
+
     private static void Summary(Transform card, StatsDatabase.RaceRow t, StatsDatabase.Data data, string control)
     {
         long average = t.seconds / t.games;
@@ -107,19 +114,20 @@ public class StatsUI : MonoBehaviour
         {
             { "전적", $"{t.wins}승 {t.losses}패 ({Mathf.RoundToInt(100f * t.wins / t.games)}%)" },
             { "평균 경기 시간", $"{average / 60:00}:{average % 60:00}" },
-            { "획득한 철", $"{t.iron:N0}" },
-            { "획득한 기름", $"{t.oil:N0}" },
-            { "생산한 병력", $"{t.army:N0}" },
-            { "생산한 일꾼", $"{t.workers:N0}" },
-            { "처치한 유닛", $"{t.kills:N0}" },
-            { "사망한 병력", $"{t.lostArmy:N0}" },
-            { "사망한 일꾼", $"{t.lostWorkers:N0}" },
-            { "가한 피해", $"{t.damage:N0}" },
-            { "지은 거점", $"{t.outpostsBuilt:N0}" },
-            { "잃은 거점", $"{t.outpostsLost:N0}" },
-            { "한 판 최대 병력", $"{t.peakArmy:N0}" },
+            { "획득한 철", PerGame(t.iron, t.games) },
+            { "획득한 기름", PerGame(t.oil, t.games) },
+            { "생산한 병력", PerGame(t.army, t.games) },
+            { "생산한 일꾼", PerGame(t.workers, t.games) },
+            { "처치한 유닛", PerGame(t.kills, t.games) },
+            { "사망한 병력", PerGame(t.lostArmy, t.games) },
+            { "사망한 일꾼", PerGame(t.lostWorkers, t.games) },
+            { "가한 피해", PerGame(t.damage, t.games) },
+            { "지은 거점", PerGame(t.outpostsBuilt, t.games) },
+            { "잃은 거점", PerGame(t.outpostsLost, t.games) },
+            { "판별 최대 병력", t.peakGames > 0 ? PerGame(t.peakSum, t.peakGames) : "-" },
         };
         for (int i = 0; i < rows.GetLength(0); i++) Row(card, 10f + i * 40f, rows[i, 0], rows[i, 1]);
+        Ltk.Text(card, 18f, 524f, 404f, 24f, "전적과 상대별 승패를 뺀 수치는 판당 평균", 17f, Ltk.Purple);
 
         // 내 편으로 뛴 최근 경기에서 상대 종족별 승패
         Ltk.Text(card, 18f, 546f, 400f, 30f, "상대 종족별 (최근 경기)", 24f, Ltk.Purple);
@@ -134,22 +142,22 @@ public class StatsUI : MonoBehaviour
 
     private static void Units(Transform card, StatsDatabase.RaceRow t)
     {
-        Ltk.Text(card, 18f, 8f, 180f, 30f, "내 유닛", 24f, Ltk.Purple);
+        Ltk.Text(card, 18f, 8f, 180f, 30f, "내 유닛 (판당)", 24f, Ltk.Purple);
         Ltk.Text(card, 200f, 8f, 100f, 30f, "생산", 24f, Ltk.Purple, TextAlignmentOptions.Right);
         Ltk.Text(card, 320f, 8f, 100f, 30f, "사망", 24f, Ltk.Purple, TextAlignmentOptions.Right);
         float y = 44f;
         foreach (var u in t.units.Where(u => u.produced > 0 || u.died > 0).OrderByDescending(u => u.produced).Take(10))
         {
             Ltk.Text(card, 18f, y, 180f, 30f, u.name, 24f, Ltk.Ink);
-            Ltk.Text(card, 200f, y, 100f, 30f, $"{u.produced:N0}", 24f, Ltk.Ink, TextAlignmentOptions.Right);
-            Ltk.Text(card, 320f, y, 100f, 30f, $"{u.died:N0}", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Text(card, 200f, y, 100f, 30f, PerGame(u.produced, t.games), 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Text(card, 320f, y, 100f, 30f, PerGame(u.died, t.games), 24f, Ltk.Ink, TextAlignmentOptions.Right);
             y += 34f;
         }
-        Ltk.Text(card, 18f, 396f, 400f, 30f, "가장 많이 처치한 상대 유닛", 24f, Ltk.Purple);
+        Ltk.Text(card, 18f, 396f, 400f, 30f, "많이 처치한 상대 유닛 (판당)", 24f, Ltk.Purple);
         y = 432f;
         foreach (var u in t.units.Where(u => u.defeated > 0).OrderByDescending(u => u.defeated).Take(6))
         {
-            Row(card, y, u.name, $"{u.defeated:N0}");
+            Row(card, y, u.name, PerGame(u.defeated, t.games));
             y += 34f;
         }
     }

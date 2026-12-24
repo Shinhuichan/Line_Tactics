@@ -4,7 +4,7 @@ using UnityEngine;
 // 기본 강화 3단계(세 종족)와 엔젤릭의 업그레이드. 설계 문서 7장, 8장의 값.
 public static class RaceUpgrades
 {
-    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째 능력" };
+    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째·창고" };
     private static readonly HashSet<string> second = new HashSet<string>();
 
     // 업그레이드 창과 백과사전의 탭: 0 기본·종족, 1 유닛 능력, 2 두 번째 능력
@@ -65,12 +65,12 @@ public static class RaceUpgrades
         Add(m, "LAST_BARRIER", "마지막 방벽", "수호자가 쓰러질 때 주변 아군 보호막 50% 충전", UnitRace.Angelic, 100, 50, null, "Guardian", false);
 
         Add(m, "LOGISTICS", "병참", "유닛 생산 시간 -15%", UnitRace.Humanic, 150, 50, null, null, false);
-        Add(m, "FIELD_WORKS", "야전 축성", "거점 건설 시간 -50%, 거점 성채 방어력 +10", UnitRace.Humanic, 125, 25, null, null, false);
+        Add(m, "FIELD_WORKS", "야전 축성", "거점 건설 시간 -50%, 거점 수비병 방어력 +10", UnitRace.Humanic, 125, 25, null, null, false);
         Add(m, "COMRADES", "전우애", "주변 아군이 쓰러지면 6초간 공격 속도 +10% (3번까지)", UnitRace.Humanic, 150, 100, null, null, false);
         Add(m, "CORPSE_FEAST", "시체의 잔치", "가까이서 적이 쓰러지면 최대 체력 5% 회복", UnitRace.Demonic, 125, 75, null, null, false);
         Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -10%", UnitRace.Demonic, 100, 50, null, null, false);
         Add(m, "BONE_WALL", "뼈의 성벽", "왕성 절반일 때 한 번, 움막 파괴 때 해골병 6기 (체력 10, 공격 15, 방어 5)", UnitRace.Demonic, 100, 50, null, null, false);
-        Add(m, "DOCTRINE_PHALANX", "교리: 방진", "성채에서 나온 뒤 10초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
+        Add(m, "DOCTRINE_PHALANX", "교리: 방진", "거점에서 나온 뒤 10초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_MARCH", "교리: 진격", "공격 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_RAMPAGE", "교리: 폭주", "체력 40% 아래에서 공격 속도 +25%", UnitRace.Demonic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_UNDYING", "교리: 불사", "쓰러진 유닛의 20%가 15초 뒤 해골병으로 일어남", UnitRace.Demonic, 200, 150, null, null, true);
@@ -97,27 +97,63 @@ public static class RaceUpgrades
         Add(m, "CHARGE_HORN", "돌격 나팔", "공격에 나서면 주변 아군 이동 속도 +30% (30초에 한 번)", UnitRace.Demonic, 75, 75, "Upgrade_SlaughterHorn", "Trumpeter", false);
         Add(m, "ROCK_THROW", "바위 던지기", "8초마다 멀리 있는 적에게 60 범위 피해", UnitRace.Demonic, 200, 100, "Upgrade_GiantGrowth_1", "Giant", false);
         Add(m, "WHIP", "채찍질", "채집 시간 -20%, 최대 체력 -30%", UnitRace.Demonic, 100, 0, null, "Slave", false);
+        Add(m, "STORE_1", "창고 증축 1", "철재·기름 보관량 +25%", UnitRace.Humanic, 150, 50, null, null, false, true);
+        Add(m, "STORE_2", "창고 증축 2", "철재·기름 보관량 +25% (합계 +50%)", UnitRace.Humanic, 300, 125, "STORE_1", null, false, true);
+        Add(m, "STORE_3", "창고 증축 3", "철재·기름 보관량 +50% (합계 +100%)", UnitRace.Humanic, 500, 250, "STORE_2", null, false, true);
         Exclusive(m, "DOCTRINE_BOND", "DOCTRINE_SOLITUDE");
         Exclusive(m, "DOCTRINE_PHALANX", "DOCTRINE_MARCH");
         Exclusive(m, "DOCTRINE_RAMPAGE", "DOCTRINE_UNDYING");
     }
 
+    public static float StoreBonus(string key) => key == "STORE_1" || key == "STORE_2" ? 0.25f : key == "STORE_3" ? 0.5f : 0f;
+
+    // 보관량 연구가 끝나면 그 편의 창고를 처음 크기의 비율만큼 늘린다.
+    public static void Expand(string team, string key)
+    {
+        float bonus = StoreBonus(key);
+        if (bonus <= 0f) return;
+        if (team == "Enemy") { if (EnemyResourceManager.I != null) EnemyResourceManager.I.Expand(bonus); }
+        else if (ResourceManager.I != null) ResourceManager.I.Expand(bonus);
+    }
+
+    // 봇: 창고가 거의 차면 다음 단계를 연구한다. 넘쳐 버리는 자원을 줄인다.
+    public static void BotStorage(string team)
+    {
+        var m = UpgradeManager.I;
+        if (m == null) return;
+        bool full = team == "Enemy"
+            ? EnemyResourceManager.I != null && (EnemyResourceManager.I.currentIron >= EnemyResourceManager.I.maxIron * 0.9f || EnemyResourceManager.I.currentOil >= EnemyResourceManager.I.maxOil * 0.9f)
+            : ResourceManager.I != null && (ResourceManager.I.currentIron >= ResourceManager.I.maxIron * 0.9f || ResourceManager.I.currentOil >= ResourceManager.I.maxOil * 0.9f);
+        if (!full) return;
+        for (int i = 1; i <= 3; i++)
+        {
+            var next = Find(m, "STORE_" + i);
+            if (next == null || m.IsUnlocked(next, team)) continue;
+            bool can = team == "Enemy" ? EnemyResourceManager.I.CheckCost(next.ironCost, next.oilCost) : ResourceManager.I.CheckCost(next.ironCost, next.oilCost);
+            if (can && !m.IsResearching(next, team) && m.IsResearchable(next, team)) m.PurchaseUpgrade(next, team);
+            return;
+        }
+    }
+
     private static UpgradeData Find(UpgradeManager m, string key) => m.allUpgrades.Find(u => u != null && u.id == "lt." + key);
 
     private static void Add(UpgradeManager m, string key, string title, string about, UnitRace race, int iron, int oil,
-                            string before, string unit, bool needsOutpost)
+                            string before, string unit, bool needsOutpost, bool common = false)
     {
         if (unit != null)
         {
             if (race != UnitRace.Angelic || before != null || key == "LIGHT_FOUNDATION" || key == "LAST_BARRIER") second.Add("lt." + key);
             else unitAbility.Add("lt." + key);
         }
+        if (common) second.Add("lt." + key); // 첫 탭은 칸이 모자라 창고는 셋째 탭에 둔다
         if (Find(m, key) != null) return;
         var d = ScriptableObject.CreateInstance<UpgradeData>();
         d.name = "Upgrade_" + key;
         d.id = "lt." + key;
         d.upgradeName = title; d.description = about;
         d.raceRequirement = race;
+        d.isCommonUpgrade = common;
+        if (common) d.icon = Resources.Load<Sprite>("LTArt/Symbols/iron");
         d.ironCost = iron; d.oilCost = oil;
         d.preRequisites = new List<UpgradeData>();
         if (before != null)
@@ -130,7 +166,7 @@ public static class RaceUpgrades
         d.effectType = UpgradeEffectType.UnlockAbility;
         d.specialAbilityKey = key;
         if (unit != null) d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_" + unit);
-        else if (race == UnitRace.Angelic) d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_Guardian");
+        else if (race == UnitRace.Angelic && !common) d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_Guardian");
         m.allUpgrades.Add(d);
     }
 

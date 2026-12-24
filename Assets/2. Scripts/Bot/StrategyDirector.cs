@@ -31,6 +31,7 @@ public class StrategyDirector : MonoBehaviour
     public static void ResetAll()
     {
         BotSquads.Reset();
+        CastleCare.Reset();
         for (int team = 0; team < 2; team++)
         {
             attacking[team] = split[team] = false;
@@ -229,13 +230,16 @@ public class StrategyDirector : MonoBehaviour
             if (allowed)
             {
                 float theirs = 0f, mine = 0f;
+                // 성채 유닛이 둘 이상이면 병력을 숨기고 성채에 맡기는 편이 낫다.
+                bool walled = SpawnManager.CastleCount(home) >= 2;
                 foreach (var u in UnitController.activeUnits)
                 {
                     if (u == null || Vector3.Distance(u.transform.position, home.transform.position) > 10f) continue;
+                    if (walled && u.IsStaticUnit) continue;
                     if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
                 }
                 foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
-                hold = LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * 2f;
+                hold = LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * (walled ? 1.1f : 2f);
             }
             LaneHold.Set(home, hold); // 내 편 봇은 플레이어의 버티기와 같은 것을 쓴다
         }

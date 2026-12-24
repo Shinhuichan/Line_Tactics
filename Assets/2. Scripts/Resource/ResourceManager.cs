@@ -65,6 +65,17 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
     }
 
     // 💸 자원 소비
+    private int baseIron, baseOil;
+
+    // 보관량을 처음 크기의 bonus 비율만큼 늘린다.
+    public void Expand(float bonus)
+    {
+        if (baseIron == 0) { baseIron = maxIron; baseOil = maxOil; }
+        maxIron += Mathf.RoundToInt(baseIron * bonus);
+        maxOil += Mathf.RoundToInt(baseOil * bonus);
+        UpdateUI();
+    }
+
     public void SpendResource(int iron, int oil)
     {
         currentIron -= iron;

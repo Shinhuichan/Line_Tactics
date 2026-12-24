@@ -5,7 +5,7 @@ public static class Hotkeys
 {
     public enum Act { Advance, Retreat, Lane, Hold, HoldTop, HoldBottom, Work, Castle, Produce, Tower, Stance }
 
-    public static readonly string[] Names = { "전진", "후퇴", "갈래 바꾸기", "맨 앞 버티기", "위쪽 버티기", "아래쪽 버티기", "길목 건물", "성채 유닛", "생산(누른 채 숫자)", "감시탑으로", "교전 방식" };
+    public static readonly string[] Names = { "전진", "후퇴", "갈래 바꾸기", "맨 앞 버티기", "위쪽 버티기", "아래쪽 버티기", "길목 건물", "수비병", "생산(누른 채 숫자)", "감시탑으로", "교전 방식" };
     private static readonly KeyCode[] DEFAULTS = { KeyCode.C, KeyCode.V, KeyCode.G, KeyCode.F, KeyCode.Q, KeyCode.E, KeyCode.R, KeyCode.T, KeyCode.Y, KeyCode.J, KeyCode.P };
     // 이동(WASD), 시야, 메뉴처럼 정해진 일을 하는 키는 고를 수 없다.
     private const string RESERVED = "WASDXBHIMZKNLUO";

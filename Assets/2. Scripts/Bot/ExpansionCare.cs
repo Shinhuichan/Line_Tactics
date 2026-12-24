@@ -25,7 +25,7 @@ public static class ExpansionCare
             // 짓다 만 거점이 있으면 일꾼을 다시 보내는 것이 먼저다.
             if (!b.isConstructed) { build.ResumeAbandoned(team); return false; }
         }
-        if (main == null || owned >= DUE.Length || owned >= Difficulty.MaxOutposts(index) || !build.HasFreeSpot()) return false;
+        if (main == null || owned >= DUE.Length || owned >= Difficulty.MaxOutposts(index) || !build.HasFreeSpot() || !build.HasSafeSpot(team)) return false;
         float due = DUE[owned] * Difficulty.WaveTiming(index);
         if (SpawnManager.I.MatchSeconds < due) return false;
 

@@ -233,7 +233,7 @@ public partial class UnitController
             if (u != null && u != this && !u.isDead && !u.isSleeping && u.CompareTag(tag) &&
                 Vector3.Distance(u.transform.position, transform.position) <= 1.5f)
             {
-                u.ApplySleep();
+                u.ApplySleep(caster);
                 u.nightmare = true;
                 return;
             }
