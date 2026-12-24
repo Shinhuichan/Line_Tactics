@@ -55,10 +55,15 @@ public class LobbyUI : MonoBehaviour
         var game = GameManager.I;
         if (game == null || Ltk.Font == null) return;
         if (canvas == null) canvas = Ltk.Canvas(transform, "LtkLobby", 390);
-        // 연속 대전의 다음 판은 로비를 거치지 않는다.
-        bool visible = !game.isGameStarted && !(Arena.HasNext && Arena.Played > 0);
-        canvas.gameObject.SetActive(visible);
-        if (!visible) return;
+        // 연속 대전의 다음 판은 로비를 거치지 않는다. 판 사이에는 종족 카드를 가리고 안내만 띄운다.
+        bool between = Arena.HasNext && Arena.Played > 0;
+        canvas.gameObject.SetActive(!game.isGameStarted);
+        if (game.isGameStarted) return;
+        if (between)
+        {
+            if (shown != "between") { shown = "between"; DrawBetween(); }
+            return;
+        }
         if (Current == Screens.Versus) TickRoom();
         if (!GameSettings.MenuOpen && Current == Screens.Mode)
         {
@@ -78,6 +83,28 @@ public class LobbyUI : MonoBehaviour
         if (key != shown) { shown = key; Draw(); }
     }
 
+    private void DrawBetween()
+    {
+        Clear();
+        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.17f, 0.2f, 0.19f, 1f), false).rectTransform;
+        back.anchorMin = Vector2.zero; back.anchorMax = Vector2.one;
+        back.pivot = new Vector2(0.5f, 0.5f);
+        back.anchoredPosition = back.sizeDelta = Vector2.zero;
+        var panel = Column(660f, 380f, 600f, 240f);
+        Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 110f, 560f, 40f, $"{Arena.Played + 1} / {Arena.Games}판", 30f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 160f, 560f, 40f, $"내 편 {Arena.MyWins}승 · 적 {Arena.EnemyWins}승", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+    }
+
+    private void Clear()
+    {
+        if (root != null) Destroy(root.gameObject);
+        root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
+        root.anchorMin = Vector2.zero; root.anchorMax = Vector2.one;
+        root.pivot = new Vector2(0.5f, 0.5f);
+        root.anchoredPosition = root.sizeDelta = Vector2.zero;
+    }
+
     private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
 
     private static string Summary() =>
@@ -87,11 +114,7 @@ public class LobbyUI : MonoBehaviour
 
     private void Draw()
     {
-        if (root != null) Destroy(root.gameObject);
-        root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
-        root.anchorMin = Vector2.zero; root.anchorMax = Vector2.one;
-        root.pivot = new Vector2(0.5f, 0.5f);
-        root.anchoredPosition = root.sizeDelta = Vector2.zero;
+        Clear();
 
         if (Current == Screens.Solo)
         {
