@@ -1,4 +1,5 @@
 using TMPro;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -6,7 +7,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus }
     public static Screens Current = Screens.Home;
 
     private Canvas canvas;
@@ -34,6 +35,7 @@ public class LobbyUI : MonoBehaviour
         Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
         Practice.Current = -1;
         Modes.Current = Modes.Kind.None;
+        if (screen != Screens.Versus) CloseRoom();
         if (screen == Screens.Daily || screen == Screens.Expedition) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Expedition) Modes.SettleAbandoned();
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
@@ -57,6 +59,7 @@ public class LobbyUI : MonoBehaviour
         bool visible = !game.isGameStarted && !(Arena.HasNext && Arena.Played > 0);
         canvas.gameObject.SetActive(visible);
         if (!visible) return;
+        if (Current == Screens.Versus) TickRoom();
         if (!GameSettings.MenuOpen && Current == Screens.Mode)
         {
             if (Input.GetKeyDown(KeyCode.Alpha1)) Go(Screens.Watch);
@@ -67,7 +70,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -117,6 +120,7 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Courses) { DrawCourses(); return; }
         if (Current == Screens.Daily) { DrawDaily(); return; }
         if (Current == Screens.Expedition) { DrawExpedition(); return; }
+        if (Current == Screens.Versus) { DrawVersus(); return; }
 
         var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 780f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -134,7 +138,7 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 110f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 330f, "연습 과정", $"적이 공격하지 않는 짧은 연습 ({Practice.DoneCount}/{Practice.All.Length} 완료)", Ltk.Card, () => Go(Screens.Courses));
-        Mode(panel, 440f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
+        Mode(panel, 440f, "플레이어 대 플레이어", "접속 시험 단계: 방 만들기, 참가, 관전", Ltk.Card, () => Go(Screens.Versus));
         Mode(panel, 550f, "오늘의 전장", "날마다 정해지는 조합. 가장 빠른 승리를 남깁니다", Ltk.Card, () => Go(Screens.Daily));
         Mode(panel, 660f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다", Ltk.Card, () => Go(Screens.Expedition));
         Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
@@ -196,6 +200,77 @@ public class LobbyUI : MonoBehaviour
         Ltk.Button(panel, 300f, 652f, 500f, 70f, $"{step + 1}전 시작", Ltk.Gold, Ltk.Ink, () => { if (Modes.StartExpedition()) StartMode(); else edits++; }, 32f);
         Ltk.Button(panel, 200f, 736f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
         Ltk.Button(panel, 600f, 736f, 300f, 60f, "새 원정 (종족 바꾸기)", Ltk.Shade, Ltk.Ink, () => { PlayerPrefs.SetInt("lt.exp.race", -1); PlayerPrefs.Save(); edits++; }, 22f);
+    }
+
+    private static NetRoom room;
+    private static string address = "";
+
+    private static void CloseRoom()
+    {
+        if (room == null) return;
+        room.Dispose();
+        room = null;
+    }
+
+    private static string RoomKey() => Current != Screens.Versus ? "" : room == null ? address :
+        $"{room.Status}{room.HasGuest}{room.Watchers}{room.MyRace}{room.RivalReady}{room.Revealed}{room.Alive}";
+
+    private void TickRoom()
+    {
+        if (room != null) { room.Tick(); return; }
+        // IP 주소는 숫자와 점만 받는다. Ctrl+V로 붙여 넣을 수 있다.
+        if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.V))
+        {
+            string pasted = (GUIUtility.systemCopyBuffer ?? "").Trim();
+            if (pasted.Length <= 15 && pasted.All(c => char.IsDigit(c) || c == '.')) address = pasted;
+            return;
+        }
+        foreach (char c in Input.inputString)
+            if (c == '\b') { if (address.Length > 0) address = address.Substring(0, address.Length - 1); }
+            else if ((char.IsDigit(c) || c == '.') && address.Length < 15) address += c;
+    }
+
+    private void DrawVersus()
+    {
+        var panel = Column(460f, 130f, 1000f, 780f);
+        Ltk.Text(panel, 30f, 20f, 940f, 56f, "플레이어 대 플레이어", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 84f, 940f, 34f, "접속 시험 단계입니다. 같은 공유기 안에서 만나 종족을 고르는 데까지 됩니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 350f, 690f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        if (room == null || !room.Alive)
+        {
+            if (room != null) Ltk.Text(panel, 30f, 128f, 940f, 34f, room.Status, 22f, Ltk.Red, TextAlignmentOptions.Center);
+            Ltk.Button(panel, 250f, 180f, 500f, 90f, "방 만들기", Ltk.Gold, Ltk.Ink, () => { CloseRoom(); Application.runInBackground = true; room = NetRoom.Open(Application.version); edits++; }, 34f);
+            Ltk.Text(panel, 30f, 320f, 940f, 34f, "남의 방에 들어가려면 방 만든 사람의 IP를 입력하세요 (숫자와 점, Ctrl+V 가능)", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            var field = Ltk.Box(panel, 250f, 366f, 500f, 70f, Ltk.Card).transform;
+            Ltk.Text(field, 10f, 16f, 480f, 42f, address.Length > 0 ? address : "IP 주소", 34f, Ltk.Ink, TextAlignmentOptions.Center);
+            for (int i = 0; i < 2; i++)
+            {
+                bool watch = i == 1;
+                Ltk.Button(panel, 250f + i * 260f, 460f, 240f, 80f, watch ? "관전으로 참가" : "대전 참가", Ltk.Card, Ltk.Ink,
+                           () => { CloseRoom(); Application.runInBackground = true; room = NetRoom.Join(Application.version, address, watch); edits++; }, 30f);
+            }
+            return;
+        }
+        Ltk.Text(panel, 30f, 140f, 940f, 40f, room.Status, 28f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (room.Me == NetRoom.Role.Host) Ltk.Text(panel, 30f, 190f, 940f, 36f, "내 IP: " + NetRoom.LocalAddress() + "  (상대에게 알려 주세요)", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 240f, 940f, 34f, $"상대 {(room.HasGuest ? "있음" : "없음")} · 관전 {room.Watchers}/{NetRoom.MAX_WATCHERS}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (room.Revealed)
+        {
+            Ltk.Text(panel, 30f, 340f, 940f, 50f, $"방장 {Modes.RaceName(room.HostRace)}   대   참가 {Modes.RaceName(room.GuestRace)}", 36f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 30f, 420f, 940f, 34f, "여기까지가 지금 단계입니다. 전투는 아직 시작되지 않습니다.", 24f, Ltk.Purple, TextAlignmentOptions.Center);
+        }
+        else if (room.Me == NetRoom.Role.Watcher)
+            Ltk.Text(panel, 30f, 340f, 940f, 34f, "두 사람이 종족을 고르면 함께 공개됩니다", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        else
+        {
+            Ltk.Text(panel, 30f, 320f, 940f, 34f, "종족을 고르세요. 둘 다 고를 때까지 상대에게 보이지 않습니다.", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            for (int i = 0; i < 3; i++)
+            {
+                int race = i;
+                Ltk.Button(panel, 80f + i * 290f, 370f, 260f, 90f, Modes.RaceName(i), room.MyRace == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { room?.PickRace(race); edits++; }, 30f);
+            }
+            if (room.RivalReady) Ltk.Text(panel, 30f, 490f, 940f, 34f, "상대는 종족을 골랐습니다", 24f, Ltk.Green, TextAlignmentOptions.Center);
+        }
     }
 
     private static void StartMode()
