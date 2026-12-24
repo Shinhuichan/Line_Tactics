@@ -23,6 +23,7 @@ public static class LaneMap
         if (centers.Count == 0) return;
         var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);
         Stretch(centers, nodes);
+        MirrorHomes(nodes);
 
         foreach (var spot in centers)
         {
@@ -71,6 +72,36 @@ public static class LaneMap
             if (b == null || b.isOutpost) continue;
             Vector3 p = b.transform.position;
             if (Mathf.Abs(p.y) > SCENE_BEND) b.transform.position = new Vector3(p.x, (p.y < 0f ? -1f : 1f) * END, p.z);
+        }
+    }
+
+    // 아래 본진의 자원 자리를 위 본진과 거울처럼 맞춘다. 씬에서는 위쪽 철광이 더 가까워 위쪽이 10%쯤 더 벌었다.
+    private static void MirrorHomes(ResourceNode[] nodes)
+    {
+        var top = new List<ResourceNode>();
+        var bottom = new List<ResourceNode>();
+        foreach (var node in nodes)
+        {
+            Vector3 p = node.transform.position;
+            if (Mathf.Abs(p.x) > 8f || Mathf.Abs(p.y) < END - 8f) continue;
+            (p.y > 0f ? top : bottom).Add(node);
+        }
+        if (top.Count != bottom.Count) return;
+        System.Comparison<ResourceNode> order = (a, b) =>
+        {
+            int kind = a.resourceType.CompareTo(b.resourceType);
+            if (kind != 0) return kind;
+            int side = a.transform.position.x.CompareTo(b.transform.position.x);
+            return side != 0 ? side : Mathf.Abs(a.transform.position.y).CompareTo(Mathf.Abs(b.transform.position.y));
+        };
+        top.Sort(order);
+        bottom.Sort(order);
+        for (int i = 0; i < top.Count; i++)
+            if (top[i].resourceType != bottom[i].resourceType) return;
+        for (int i = 0; i < top.Count; i++)
+        {
+            Vector3 p = top[i].transform.position;
+            bottom[i].transform.position = new Vector3(p.x, -p.y, bottom[i].transform.position.z);
         }
     }
 
