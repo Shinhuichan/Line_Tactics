@@ -77,12 +77,23 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         for (int lane = 0; lane < 2; lane++)
         {
             lanes[lane].Clear();
-            if (playerBase != null) lanes[lane].Add(playerBase.transform);
+            Transform mine = Castle(playerBase, lane), theirs = Castle(enemyBase, lane);
+            if (mine != null) lanes[lane].Add(mine);
             foreach (var spot in constructionSpots)
                 if (LaneMap.LaneOf(spot.transform.position.x) != 1 - lane) lanes[lane].Add(spot.transform);
-            if (enemyBase != null) lanes[lane].Add(enemyBase.transform);
+            if (theirs != null) lanes[lane].Add(theirs);
         }
         SelectLane(LaneMap.LEFT);
+    }
+
+    // 그 편의 그 갈래 왕성. 1대1은 왕성이 하나뿐이다.
+    private static Transform Castle(GameObject any, int lane)
+    {
+        if (any == null) return null;
+        if (LaneMap.Team)
+            foreach (var b in BaseController.activeBases)
+                if (b != null && !b.isOutpost && b.CompareTag(any.tag) && LaneMap.LaneOf(b.transform.position.x) == lane) return b.transform;
+        return any.transform;
     }
 
     public UnitData GetOutpostData(UnitRace race)

@@ -13,6 +13,10 @@ public static class LaneMap
     public const float CENTER = 3f;     // 이 안쪽은 어느 갈래도 아니다(본진 앞)
     public const int LEFT = 0, RIGHT = 1;
 
+    // 2대2 팀전 맵: 편마다 왕성이 둘이고 한 갈래씩 맡는다. 길은 곧게 뻗고, 두 왕성 사이를 뒷길이 잇는다.
+    public static bool Team;
+    public static float HomeX(int lane) => !Team ? 0f : lane == LEFT ? -LANE_X : LANE_X;
+
     public static int LaneOf(float x) => x < -CENTER ? LEFT : x > CENTER ? RIGHT : -1;
     public static string Name(int lane) => lane == LEFT ? "위쪽" : "아래쪽"; // 가로 화면 기준
 
@@ -24,6 +28,7 @@ public static class LaneMap
         var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);
         Stretch(centers, nodes);
         MirrorHomes(nodes);
+        if (Team) SplitHomes(nodes);
 
         foreach (var spot in centers)
         {
@@ -102,6 +107,26 @@ public static class LaneMap
         {
             Vector3 p = top[i].transform.position;
             bottom[i].transform.position = new Vector3(p.x, -p.y, bottom[i].transform.position.z);
+        }
+    }
+
+    // 가운데의 왕성과 그 자원을 왼쪽 갈래로 옮기고, 좌우를 뒤집은 한 벌을 오른쪽 갈래에 만든다.
+    private static void SplitHomes(ResourceNode[] nodes)
+    {
+        foreach (var node in nodes)
+        {
+            Vector3 p = node.transform.position;
+            if (Mathf.Abs(p.x) > 8f || Mathf.Abs(p.y) < END - 8f) continue;
+            var other = Object.Instantiate(node.gameObject, new Vector3(LANE_X - p.x, p.y, p.z), node.transform.rotation, node.transform.parent);
+            other.name = node.name + "_R";
+            node.transform.position = new Vector3(p.x - LANE_X, p.y, p.z);
+        }
+        foreach (var castle in BaseController.activeBases.FindAll(b => b != null && !b.isOutpost))
+        {
+            Vector3 p = castle.transform.position;
+            var other = Object.Instantiate(castle.gameObject, new Vector3(LANE_X, p.y, p.z), castle.transform.rotation);
+            other.name = castle.name + "_R";
+            castle.transform.position = new Vector3(-LANE_X, p.y, p.z);
         }
     }
 

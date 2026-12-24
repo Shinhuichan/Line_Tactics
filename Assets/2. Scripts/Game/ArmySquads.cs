@@ -15,7 +15,7 @@ public static class ArmySquads
 
     // 그 편에서 본 자리. 상대 편은 앞뒤가 뒤집힌다.
     public static Vector3 Point(int lane, int step, string team = "Player") =>
-        new Vector3(step <= 0 || step >= LAST_STEP ? 0f : (lane == LaneMap.LEFT ? -1f : 1f) * LaneMap.LANE_X, Forward(team) * STEP_Y[Mathf.Clamp(step, 0, LAST_STEP)], 0f);
+        new Vector3(step <= 0 || step >= LAST_STEP ? LaneMap.HomeX(lane) : (lane == LaneMap.LEFT ? -1f : 1f) * LaneMap.LANE_X, Forward(team) * STEP_Y[Mathf.Clamp(step, 0, LAST_STEP)], 0f);
 
     private static float Forward(string team) => team == "Enemy" ? -1f : 1f;
 

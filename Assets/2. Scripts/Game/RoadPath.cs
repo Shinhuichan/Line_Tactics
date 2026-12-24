@@ -6,7 +6,7 @@ public static class RoadPath
     public static bool Enabled = true;
     private const float HALF_WIDTH = 3f, NEAR = 7f, END = LaneMap.END, BEND = LaneMap.BEND, STEP = 4f;
 
-    public static float X(int side, float y) => side * LaneMap.LANE_X * Mathf.Clamp01((END - Mathf.Abs(y)) / (END - BEND));
+    public static float X(int side, float y) => side * LaneMap.LANE_X * (LaneMap.Team ? 1f : Mathf.Clamp01((END - Mathf.Abs(y)) / (END - BEND)));
 
     private static int SideOf(float x) => x < -LaneMap.CENTER ? -1 : x > LaneMap.CENTER ? 1 : 0;
 
@@ -25,14 +25,22 @@ public static class RoadPath
         {
             for (int i = 0; i + 1 < Path.Length; i++)
             {
-                Vector2 a = new Vector2(Path[i].x * side * LaneMap.LANE_X, Path[i].y), b = new Vector2(Path[i + 1].x * side * LaneMap.LANE_X, Path[i + 1].y);
+                Vector2 a = new Vector2((LaneMap.Team ? 1f : Path[i].x) * side * LaneMap.LANE_X, Path[i].y), b = new Vector2((LaneMap.Team ? 1f : Path[i + 1].x) * side * LaneMap.LANE_X, Path[i + 1].y);
                 Vector2 d = b - a;
                 float t = Mathf.Clamp01(((at.x - a.x) * d.x + (at.y - a.y) * d.y) / (d.x * d.x + d.y * d.y));
                 if (Within(at, a + d * t, EDGE, ref best, ref nearest)) return p;
             }
             for (int y = -1; y <= 1; y++)
                 if (Within(at, new Vector2(side * LaneMap.LANE_X, y * BEND), SPOT, ref best, ref nearest)) return p;
-            if (Within(at, new Vector2(0f, side * END), HOME, ref best, ref nearest)) return p;
+            if (!LaneMap.Team)
+            {
+                if (Within(at, new Vector2(0f, side * END), HOME, ref best, ref nearest)) return p;
+                continue;
+            }
+            // 팀전: 갈래 끝의 두 왕성 터와, 같은 편 왕성을 잇는 뒷길
+            for (int end = -1; end <= 1; end += 2)
+                if (Within(at, new Vector2(side * LaneMap.LANE_X, end * END), HOME, ref best, ref nearest)) return p;
+            if (Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.LANE_X, LaneMap.LANE_X), side * END), EDGE, ref best, ref nearest)) return p;
         }
         return new Vector3(best.x, best.y, p.z);
     }
@@ -48,6 +56,11 @@ public static class RoadPath
 
     // 중앙 거점 원 바깥의 연결 길 위인가(갈래와 겹치지 않는 부분)
     public static bool InCross(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
+
+    private static bool InHomeLink(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - HALF_WIDTH && Mathf.Abs(Mathf.Abs(p.y) - END) <= HALF_WIDTH;
+
+    private static Vector3 Along(Vector3 from, float goalX, float roadY) =>
+        new Vector3(Mathf.MoveTowards(from.x, goalX, STEP), Mathf.MoveTowards(from.y, roadY, 2f), from.z);
 
     // 연결 길을 따라 goalX 쪽으로 한 걸음. 가는 동안 길 가운데로 모인다.
     private static Vector3 Across(Vector3 from, float goalX) =>
@@ -71,6 +84,12 @@ public static class RoadPath
     {
         if (!Enabled || (to - from).sqrMagnitude <= NEAR * NEAR) return to;
         int fromSide = SideOf(from.x), toSide = SideOf(to.x);
+        if (LaneMap.Team && InHomeLink(from)) // 뒷길 위: 가려는 갈래 쪽으로 빠져나간다.
+        {
+            if (InHomeLink(to) && from.y * to.y > 0f) return to;
+            int exit = toSide != 0 ? toSide : preferred;
+            return Along(from, exit * LaneMap.LANE_X, from.y >= 0f ? END : -END);
+        }
         if (cross && InCross(to)) // 감시탑 쪽으로: 중앙 거점 줄까지 간 뒤 연결 길로 꺾는다.
         {
             if (InCross(from)) return to;
@@ -93,6 +112,12 @@ public static class RoadPath
         // 갈래를 바꾸려면 본진 쪽 갈림목까지 돌아간다.
         if (fromSide != 0 && toSide != 0 && fromSide != toSide)
         {
+            if (LaneMap.Team) // 팀전은 뒷길로 건넌다.
+            {
+                float back = from.y + to.y >= 0f ? END : -END;
+                return Mathf.Abs(from.y - back) <= HALF_WIDTH ? Along(from, toSide * LaneMap.LANE_X, back)
+                    : Next(from, new Vector3(fromSide * LaneMap.LANE_X, back, to.z), fromSide);
+            }
             toSide = fromSide;
             to = new Vector3(0f, from.y + to.y >= 0f ? END : -END, to.z);
         }
