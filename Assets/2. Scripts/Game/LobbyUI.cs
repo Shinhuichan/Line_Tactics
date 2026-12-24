@@ -6,7 +6,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges }
     public static Screens Current = Screens.Home;
 
     private Canvas canvas;
@@ -31,6 +31,7 @@ public class LobbyUI : MonoBehaviour
     public static void Go(Screens screen)
     {
         Current = screen;
+        Challenge.Current = -1; // 도전 과제는 목록에서 고른 직후에만 걸린다.
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Watch) Arena.Enabled = true;
     }
@@ -39,7 +40,7 @@ public class LobbyUI : MonoBehaviour
     public static bool Back()
     {
         if (Current == Screens.Home) return false;
-        Go(Current == Screens.Mode ? Screens.Home : Screens.Mode);
+        Go(Current == Screens.Mode || Current == Screens.Challenges ? Screens.Home : Screens.Mode);
         return true;
     }
 
@@ -62,7 +63,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + edits + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -71,7 +72,7 @@ public class LobbyUI : MonoBehaviour
     private static string Summary() =>
         $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
-    private static string SoloSummary() => $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
+    private static string SoloSummary() => Challenge.Active ? $"난이도 {Difficulty.Name(Difficulty.Current)} · {Challenge.All[Challenge.Current].rule}" : $"난이도 {Difficulty.Name(Difficulty.Current)} · 상대 {RaceName(Arena.DirectEnemy)}";
 
     private void Draw()
     {
@@ -85,9 +86,9 @@ public class LobbyUI : MonoBehaviour
         {
             Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
             var tip = Ltk.Box(root, 30f, 100f, 420f, 128f, Ltk.Paper).transform;
-            Ltk.Text(tip, 16f, 8f, 390f, 36f, "플레이어 대 BOT", 28f, Ltk.Ink);
+            Ltk.Text(tip, 16f, 8f, 390f, 36f, Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
             Ltk.Text(tip, 16f, 48f, 390f, 32f, "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
+            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), Challenge.Active ? 18f : 20f, Ltk.Purple);
             return;
         }
 
@@ -108,22 +109,42 @@ public class LobbyUI : MonoBehaviour
             return;
         }
 
-        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 700f : 660f);
+        if (Current == Screens.Challenges) { DrawChallenges(); return; }
+
+        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 660f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
         if (Current == Screens.Home)
         {
             Ltk.Button(panel, 60f, 130f, 480f, 130f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f);
-            Ltk.Button(panel, 60f, 290f, 480f, 80f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
-            Ltk.Button(panel, 60f, 385f, 480f, 80f, "기록실", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
-            Ltk.Button(panel, 60f, 480f, 480f, 80f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
-            Ltk.Button(panel, 60f, 575f, 480f, 80f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
-            Ltk.Text(panel, 20f, 662f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Button(panel, 60f, 278f, 480f, 76f, "도전 과제", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
+            Ltk.Button(panel, 60f, 364f, 480f, 76f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
+            Ltk.Button(panel, 60f, 450f, 480f, 76f, "기록실", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
+            Ltk.Button(panel, 60f, 536f, 480f, 76f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
+            Ltk.Button(panel, 60f, 622f, 480f, 76f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
+            Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
         Mode(panel, 120f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 260f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
         Mode(panel, 400f, "플레이어 대 플레이어", "아직 준비 중입니다", Ltk.Shade, null);
         Ltk.Button(panel, 150f, 560f, 300f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    private void DrawChallenges()
+    {
+        var panel = Column(460f, 150f, 1000f, 660f);
+        Ltk.Text(panel, 20f, 20f, 960f, 50f, "도전 과제", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 76f, 960f, 30f, $"고른 뒤 종족 카드를 누르면 시작합니다. 난이도는 시작 화면 위쪽에서 고릅니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        for (int i = 0; i < Challenge.All.Length; i++)
+        {
+            int index = i;
+            var row = Ltk.Button(panel, 30f, 120f + i * 88f, 940f, 80f, "", Challenge.Best(i) > 0 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                 () => { Go(Screens.Solo); Challenge.Current = index; }).transform;
+            Ltk.Text(row, 20f, 22f, 200f, 36f, Challenge.All[i].name, 28f, Ltk.Ink);
+            Ltk.Text(row, 240f, 24f, 480f, 32f, Challenge.All[i].rule, 22f, Ltk.Ink);
+            Ltk.Text(row, 730f, 24f, 190f, 32f, Challenge.BestLabel(i), 22f, Ltk.Ink, TextAlignmentOptions.Right);
+        }
+        Ltk.Button(panel, 350f, 575f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
     private static string LastMatch()
