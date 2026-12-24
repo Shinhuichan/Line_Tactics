@@ -69,7 +69,7 @@ public static class RaceUpgrades
         Add(m, "COMRADES", "전우애", "주변 아군이 쓰러지면 6초간 공격 속도 +10% (3번까지)", UnitRace.Humanic, 150, 100, null, null, false);
         Add(m, "CORPSE_FEAST", "시체의 잔치", "가까이서 적이 쓰러지면 최대 체력 5% 회복", UnitRace.Demonic, 125, 75, null, null, false);
         Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -10%", UnitRace.Demonic, 100, 50, null, null, false);
-        Add(m, "BONE_WALL", "뼈의 성벽", "움막이 파괴되면 해골병 6기가 나옴", UnitRace.Demonic, 100, 50, null, null, false);
+        Add(m, "BONE_WALL", "뼈의 성벽", "왕성이 절반일 때 한 번, 움막 파괴 때 해골병 6기", UnitRace.Demonic, 100, 50, null, null, false);
         Add(m, "DOCTRINE_PHALANX", "교리: 방진", "성채에서 나온 뒤 10초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_MARCH", "교리: 진격", "공격 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_RAMPAGE", "교리: 폭주", "체력 40% 아래에서 공격 속도 +25%", UnitRace.Demonic, 200, 150, null, null, true);

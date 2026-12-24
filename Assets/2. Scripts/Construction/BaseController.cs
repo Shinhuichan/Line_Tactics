@@ -522,10 +522,26 @@ public class BaseController : MonoBehaviour
         ShowDamageText(damage);
         UpdateUI();
 
+        // 뼈의 성벽: 왕성 체력이 처음 절반 아래로 떨어지면 해골병이 일어난다(움막은 파괴될 때).
+        if (!isOutpost && !boneRaised && currentHP > 0 && currentHP <= maxHP * 0.5f
+            && buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
+        {
+            boneRaised = true;
+            RaiseBoneWall();
+        }
+
         if (currentHP <= 0)
         {
             DestroyBase();
         }
+    }
+
+    private bool boneRaised;
+
+    private void RaiseBoneWall()
+    {
+        for (int i = 0; i < 6; i++)
+            UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);
     }
 
     void DestroyBase()
@@ -549,9 +565,9 @@ public class BaseController : MonoBehaviour
         foreach (var u in UnitController.activeUnits.ToArray())
             if (u != null && u.IsStaticUnit && u.castleHome == this) u.Collapse();
 
-        if (buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
-            for (int i = 0; i < 6; i++)
-                UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);
+        // 왕성이 무너지면 그대로 패배이므로 여기서는 움막만 해골병을 남긴다.
+        if (isOutpost && buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
+            RaiseBoneWall();
 
         Debug.Log($"{gameObject.name} 파괴됨!");
         if (isOutpost) MatchStats.OutpostLost(tag);
