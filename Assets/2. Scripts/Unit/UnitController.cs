@@ -659,7 +659,7 @@ public partial class UnitController : MonoBehaviour
 
         // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
         if (isAttackMoving && CompareTag("Player") && TacticalCommandManager.I != null
-            && (TacticalCommandManager.I.currentState != TacticalState.Attack || Rallying() || SquadOrder() != null))
+            && (TacticalCommandManager.I.currentState != TacticalState.Attack || TacticalCommandManager.I.watching || Rallying() || SquadOrder() != null))
         {
             CancelAttackMove();
         }
@@ -1724,6 +1724,8 @@ public partial class UnitController : MonoBehaviour
 
         // 분대 명령이 있으면 전체 명령보다 먼저 따른다.
         if (DriveSquad()) return;
+
+        if (TacticalCommandManager.I.watching && ArmySquads.IsArmy(this) && CrossOpen) { MoveToTower(); return; }
 
         // 2. [추가] 공격(Attack) 상태일 때 전역 추적 로직 추가
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.

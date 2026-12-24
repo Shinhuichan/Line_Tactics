@@ -26,6 +26,7 @@ public class SquadPanel : MonoBehaviour
     private class Card
     {
         public TextMeshProUGUI title, status, lane;
+        public GameObject tower;
         public Image back;
         public RectTransform health; // 분대의 남은 체력
         public int size;
@@ -111,6 +112,11 @@ public class SquadPanel : MonoBehaviour
                 });
             }
             card.status = Text(root, 4f, 43f, CARD - 8f, 24f, 15f);
+            // 감시탑 단추는 연결 길이 열렸을 때만 상태 줄 오른쪽에 나온다.
+            var watch = Box("SquadCommand", root, CARD - 66f, 41f, 62f, 28f, true);
+            watch.gameObject.AddComponent<Button>().onClick.AddListener(() => { ArmySquads.SetOrder(index, ArmySquads.Order.Watch); Refresh(); });
+            Text(watch, 0f, 0f, 62f, 28f, 17f).text = "감시탑";
+            card.tower = watch.gameObject;
             Command(root, 4f, "전진", () => ArmySquads.SetOrder(index, ArmySquads.Order.Advance));
             Command(root, 63f, "후퇴", () => ArmySquads.SetOrder(index, ArmySquads.Order.Retreat));
             Command(root, 122f, "버티기", () => ArmySquads.SetOrder(index, ArmySquads.Order.Hold));
@@ -189,6 +195,7 @@ public class SquadPanel : MonoBehaviour
 
     private void Refresh()
     {
+        bool open = RoadPath.CrossOpen("Player");
         ArmySquads.CountByType(-1, counts);
         reserveTitle.text = counts.Count == 0 ? "대기\n없음" : "대기\n병력";
         Fill(reserve, true);
@@ -222,12 +229,15 @@ public class SquadPanel : MonoBehaviour
                           : slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
+                          : slot.order == ArmySquads.Order.Watch ? "감시탑 지킴"
                           : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             int joining = UnitController.Joining(i);
             if (joining > 0) status += $" (합류 {joining})";
             if (fighting) card.title.text += " · 교전";
             card.status.text = status;
+            card.tower.SetActive(open);
+            card.status.rectTransform.sizeDelta = new Vector2(open ? CARD - 74f : CARD - 8f, 24f);
             card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }
     }

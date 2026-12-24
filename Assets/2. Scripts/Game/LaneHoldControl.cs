@@ -45,6 +45,12 @@ public class LaneHoldControl : MonoBehaviour
                 piece.transform.localScale = new Vector3(0.55f, 1f, 1f);
                 piece.size = new Vector2(source.size.x, d.magnitude + 4f);
             }
+        // 위아래 중앙 거점을 잇는 연결 길. 갈래 길보다 아래에 깐다.
+        var link = Instantiate(road.gameObject, ground.transform).GetComponent<SpriteRenderer>();
+        link.transform.position = new Vector3(0f, 0f, z - 0.0002f);
+        link.transform.rotation = Quaternion.Euler(0f, 0f, 90f);
+        link.transform.localScale = new Vector3(0.55f, 1f, 1f);
+        link.size = new Vector2(source.size.x, 2f * x);
         source.enabled = false;
     }
 

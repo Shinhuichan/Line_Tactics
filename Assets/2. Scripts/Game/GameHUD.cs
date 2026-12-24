@@ -186,6 +186,7 @@ public class GameHUD : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.B)) LookAtHome();
             if (Hotkeys.Down(Hotkeys.Act.Castle) && SpawnManager.I != null) { RoadWorks.CancelPlacing(); SpawnManager.I.BeginDefensePlacement(); }
             if (Hotkeys.Down(Hotkeys.Act.Work)) RoadWorks.BeginPlacing();
+            if (Hotkeys.Down(Hotkeys.Act.Tower) && TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleTower();
             bool shift = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             if (Input.GetKeyDown(KeyCode.Backspace)) { if (shift) CancelAllOrders(); else CancelLastOrder(); }
             if (Input.GetKeyDown(KeyCode.H)) LookAtEnemyHome();
@@ -989,7 +990,7 @@ public class GameHUD : MonoBehaviour
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             $"{Hotkeys.Name(Hotkeys.Act.Castle)} 성채 유닛 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
-            "감시탑: 병력이 머물거나 지나가면 차지, 둘레 12칸이 보임\n" +
+            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 12칸이 보임\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +

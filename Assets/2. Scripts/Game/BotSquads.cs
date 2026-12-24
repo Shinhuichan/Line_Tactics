@@ -9,7 +9,7 @@ public static class BotSquads
     public static bool Enabled = true;
     public static int Teams = 3; // 분대를 쓰는 편(비트). 모의 시험에서 한쪽만 켜서 비교한다.
 
-    public enum Task { None, Hold, Attack, Defend, Retreat }
+    public enum Task { None, Hold, Attack, Defend, Retreat, Watch }
 
     public class Squad
     {
@@ -96,6 +96,9 @@ public static class BotSquads
             { squad.task = Task.Hold; squad.target = Rich(team); squad.lane = LaneMap.LaneOf(squad.target.transform.position.x); }
             else if (state == TacticalState.Attack) { squad.task = Task.Attack; squad.target = Objective(team, squad.lane); }
             else { squad.task = Task.Hold; squad.target = Front(team, squad.lane); }
+            // 연결 길이 열렸고 감시탑이 내 것이 아니면, 급하지 않을 때 별동대가 가서 차지한다. 차지한 뒤에는 돌아온다.
+            if (i == FLANK && squad.task == Task.Hold && threatened == null && army >= 12 && Watchtower.Owner[0] != team && RoadPath.CrossOpen(tag))
+                squad.task = Task.Watch;
             squad.size = 0;
             squad.hunting = hunting;
             // 병력이 적을 때는 깊이 들어가지 않고 가까운 목표부터 친다.

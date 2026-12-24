@@ -354,7 +354,7 @@ public class MenuUI : MonoBehaviour
             { $"{Hotkeys.Name(Hotkeys.Act.Hold)} / Shift+{Hotkeys.Name(Hotkeys.Act.Hold)}", "맨 앞 거점, 모든 거점 버티기" },
             { $"{Hotkeys.Name(Hotkeys.Act.Advance)} / {Hotkeys.Name(Hotkeys.Act.Retreat)}", "전진, 후퇴" }, { Hotkeys.Name(Hotkeys.Act.Lane), "갈래 바꾸기" },
             { $"{Hotkeys.Name(Hotkeys.Act.HoldTop)} / {Hotkeys.Name(Hotkeys.Act.HoldBottom)}", "위쪽, 아래쪽 버티기" },
-            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { "Space / Tab", "일시정지, 배속" },
+            { $"{Hotkeys.Name(Hotkeys.Act.Work)} / {Hotkeys.Name(Hotkeys.Act.Castle)}", "길목 건물, 성채 유닛" }, { Hotkeys.Name(Hotkeys.Act.Tower), "감시탑으로 보내기" }, { "Space / Tab", "일시정지, 배속" },
             { "WASD / 휠 / X", "이동, 확대·축소, 중앙" }, { "B / H / N", "본진, 적 본진, 마지막 경보" },
             { $"{Hotkeys.Name(Hotkeys.Act.Produce)}+숫자 / Z", "생산(Backspace 취소), 일꾼 창" }, { "I / Esc / M", "백과사전, 설정, 음소거" },
         };
@@ -386,13 +386,13 @@ public class MenuUI : MonoBehaviour
         for (int i = 0; i < Hotkeys.Names.Length; i++)
         {
             int index = i;
-            Ltk.Button(right, 24f, 218f + i * 37f, 170f, 34f, waiting == i ? "키 입력..." : Hotkeys.Name((Hotkeys.Act)i),
+            Ltk.Button(right, 24f, 218f + i * 33f, 170f, 31f, waiting == i ? "키 입력..." : Hotkeys.Name((Hotkeys.Act)i),
                        waiting == i ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { waiting = index; keyNote = ""; Draw(); }, 19f);
-            Ltk.Text(right, 212f, 220f + i * 37f, 440f, 32f, Hotkeys.Names[i] + (Hotkeys.Changed((Hotkeys.Act)i) ? "  (바꿈)" : ""), 19f,
+            Ltk.Text(right, 212f, 219f + i * 33f, 440f, 29f, Hotkeys.Names[i] + (Hotkeys.Changed((Hotkeys.Act)i) ? "  (바꿈)" : ""), 19f,
                      Hotkeys.Changed((Hotkeys.Act)i) ? Ltk.Blue : Ltk.Ink);
         }
         string hint = keyNote.Length > 0 ? keyNote : waiting >= 0 ? "새 글자 키를 누르세요" : "바꿀 키를 누르세요. 겹치면 서로 바뀝니다.";
-        Ltk.Text(right, 24f, 556f, 630f, 30f, hint, 18f, Ltk.Purple);
+        Ltk.Text(right, 24f, 558f, 630f, 30f, hint, 18f, Ltk.Purple);
     }
 
     private void CaptureKey()
