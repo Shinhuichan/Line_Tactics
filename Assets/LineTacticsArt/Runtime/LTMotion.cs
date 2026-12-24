@@ -220,6 +220,7 @@ namespace LineTacticsArt
             Color wood = new Color(0.45f, 0.3f, 0.16f), light = new Color(1f, 0.95f, 0.65f);
             switch (type)
             {
+                case "Skeleton" when unit.isRangedUnit:
                 case "Archer": case "BaseArcher": Fly(muzzle, hit, Arrow(), 0.85f, 0.75f, wood, 26f, 0.08f); break;
                 case "Ballista": case "Turret": Fly(muzzle, hit, Arrow(), 1.6f, 1.15f, wood, 30f); break;
                 case "Harpooner": Fly(muzzle, hit, Arrow(), 1.4f, 1.0f, new Color(0.28f, 0.2f, 0.3f), 24f, 0.05f); break;
