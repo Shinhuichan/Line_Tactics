@@ -9,6 +9,8 @@ public class MatchStats : MonoBehaviour
     {
         public int iron, oil, army, workers, lostArmy, lostWorkers, kills, peakArmy, outpostsBuilt, outpostsLost, castles, works, razed;
         public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
+        public float firstOutpost = -1f;
+        public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
         public readonly Dictionary<string, int> produced = new Dictionary<string, int>(); // 병력만
         public readonly Dictionary<string, int> made = new Dictionary<string, int>();     // 일꾼까지
@@ -93,7 +95,7 @@ public class MatchStats : MonoBehaviour
         table[name] = count + 1;
     }
 
-    private float lastSample;
+    private float lastSample, elapsed;
 
     private void Update()
     {
@@ -110,7 +112,14 @@ public class MatchStats : MonoBehaviour
             if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType))
                 army[u.CompareTag("Enemy") ? 1 : 0]++;
         for (int i = 0; i < 2; i++) Sides[i].peakArmy = Mathf.Max(Sides[i].peakArmy, army[i]);
+        elapsed += passed;
+        if (elapsed >= Sides[0].history.Count * 10f)
+            for (int i = 0; i < 2; i++) Sides[i].history.Add(army[i]);
         foreach (var b in BaseController.activeBases)
-            if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) Of(b.tag).outpostsBuilt++;
+            if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) {
+                var side = Of(b.tag);
+                side.outpostsBuilt++;
+                if (side.firstOutpost < 0f) side.firstOutpost = elapsed;
+            }
     }
 }

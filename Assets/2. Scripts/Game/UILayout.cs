@@ -504,6 +504,12 @@ public class UILayout : MonoBehaviour
         root.gameObject.AddComponent<SquadPanel>().Build(font);
     }
 
+    private readonly Dictionary<BaseController, (float hp, float until)> seenHp = new Dictionary<BaseController, (float, float)>();
+
+    // 거의 바닥난 자원은 주황색으로 적는다.
+    private static string Stock(string label, int amount) =>
+        amount < 300 ? $"<color=#ffb23f>{label} {amount}</color>" : $"{label} {amount}";
+
     // 이 거점 일꾼 가운데 길목 공사에 나간 수
     private static string Building(BaseController b)
     {
@@ -537,12 +543,21 @@ public class UILayout : MonoBehaviour
             }
             bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
+            if (!b.isConstructed) tag.text += $" (건설 {Mathf.Clamp(Mathf.FloorToInt(b.currentProgress * 100f), 0, 99)}%)";
+            int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
+            if (guards > 0) tag.text += $" · 성채 {guards}";
             bool rich = b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
             if (rich && !details) tag.text += "\n<size=75%>자원 2배</size>";
             // 아군 건물 아래에는 남은 자원과 일꾼 수를 붙인다. 적의 것은 정보가 새므로 관전할 때만 적는다.
             if (details)
-                tag.text += $"\n<size=75%>철 {b.GetSurroundingResourceAmount(ResourceType.Iron)} · 기름 {b.GetSurroundingResourceAmount(ResourceType.Oil)} · 일꾼 {b.assignedWorkers.Count}{Building(b)}{(rich ? " · 자원 2배" : "")}</size>";
+                tag.text += $"\n<size=75%>{Stock("철", b.GetSurroundingResourceAmount(ResourceType.Iron))} · {Stock("기름", b.GetSurroundingResourceAmount(ResourceType.Oil))} · 일꾼 {b.assignedWorkers.Count}{Building(b)}{(rich ? " · 자원 2배" : "")}</size>";
             tag.color = b.CompareTag("Player") ? new Color32(120, 190, 255, 255) : new Color32(255, 130, 120, 255);
+            // 맞고 있는 아군 건물은 이름이 노랗게 깜빡인다.
+            seenHp.TryGetValue(b, out var last);
+            if (b.currentHP < last.hp - 0.5f) last.until = Time.unscaledTime + 2f;
+            seenHp[b] = (b.currentHP, last.until);
+            if (b.CompareTag("Player") && Time.unscaledTime < last.until && (int)(Time.unscaledTime * 4f) % 2 == 0)
+                tag.color = new Color32(255, 225, 60, 255);
         }
     }
 

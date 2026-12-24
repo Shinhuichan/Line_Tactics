@@ -28,6 +28,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     private Dictionary<string, FactionData> factionDatabase = new Dictionary<string, FactionData>();
     public List<UpgradeData> allUpgrades;
     public event Action<string> OnUpgradeCompleted;
+    public event Action<UpgradeData, string> OnResearched;
 
     protected override void Awake()
     {
@@ -130,6 +131,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
 
         if (teamTag == "Player") { UIManager.I.ShowToast($"{data.upgradeName} 완료!"); Signals.Raise(Signals.Kind.Done, Vector3.zero); }
         OnUpgradeCompleted?.Invoke(teamTag);
+        OnResearched?.Invoke(data, teamTag);
         foreach (var unit in UnitController.activeUnits.ToArray())
             if (unit != null && !unit.isDead && unit.CompareTag(teamTag)) unit.RecalculateStats();
     }
