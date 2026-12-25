@@ -45,6 +45,10 @@ public class WorkerSlotUI : MonoBehaviour
     public void Setup(BaseController baseCtrl)
     {
         targetBase = baseCtrl;
+        // 대기 칸의 일꾼을 이 줄에 끌어 놓으면 이 거점에 배정한다.
+        var drop = GetComponent<WorkerDrop>();
+        if (drop == null) drop = gameObject.AddComponent<WorkerDrop>();
+        drop.row = this;
         baseNameText.text = BaseNames.Of(baseCtrl);
         // 이름을 누르면 그 거점을 비춘다.
         baseNameText.raycastTarget = true;

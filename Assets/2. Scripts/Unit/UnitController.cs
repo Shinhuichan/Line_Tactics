@@ -1720,7 +1720,8 @@ public partial class UnitController : MonoBehaviour
              isSiege = (EnemyBot.enemyState == TacticalState.Siege);
 
         // 노동병 로직
-        if (unitType == UnitType.Worker)
+        // 분대의 일꾼은 병사처럼 움직인다. 그 밖의 일꾼은 제자리에 있는다.
+        if (UnitKinds.IsWorker(unitType) && squadSlot < 0 && (unitType == UnitType.Worker || WorkerPost.Manual(tag)))
         {
             if (!isSiege) return; 
         }

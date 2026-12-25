@@ -392,7 +392,7 @@ public class BaseController : MonoBehaviour
                 if (worker.targetConstructionSite == this) return;
                 continue;
             }
-            float d = Vector3.Distance(worker.transform.position, transform.position);
+            float d = Vector3.Distance(worker.transform.position, transform.position) + (worker.owner.squadSlot >= 0 ? 10000f : 0f);
             if (d < best) { best = d; nearest = worker; }
         }
         if (nearest != null) nearest.SetStateToBuild(this);

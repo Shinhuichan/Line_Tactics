@@ -40,7 +40,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
     }
 
     // 🌟 [핵심 로직] 값 갱신 및 새 건물 감지
-    void CheckAndRefreshDashboard()
+    public void CheckAndRefreshDashboard()
     {
         // 현재 완성된 아군 기지 목록을 가져옴
         List<BaseController> currentBases = GetConstructedPlayerBases();
@@ -142,7 +142,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
             if (!w.CompareTag("Player") || w.IsMate) continue;
             
             // 소속이 없으면(assignedBase == null) 백수로 간주
-            if (w.assignedBase == null)
+            if (WorkerPost.Waiting(w))
             {
                 idleCount++;
             }

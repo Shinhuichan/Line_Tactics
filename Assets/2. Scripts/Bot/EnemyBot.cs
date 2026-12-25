@@ -154,8 +154,8 @@ public class EnemyBot : MonoBehaviour, IStrategyBot
     void Update()
     {
         if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver || Versus.Puppet) return;
-        // 상대가 사람이면 자원이 바닥난 일꾼을 옮기는 편의만 남긴다(내 편도 똑같다).
-        if (Versus.Human(myTeamTag)) { ManageIdleWorkers(); return; }
+        // 상대가 사람이면 일꾼도 그 사람이 직접 옮긴다(내 편도 똑같다).
+        if (Versus.Human(myTeamTag)) return;
         if (!isInitialized) InitializeBot();
         
         gameTime += Time.deltaTime;

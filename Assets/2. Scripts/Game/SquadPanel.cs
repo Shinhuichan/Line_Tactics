@@ -40,6 +40,7 @@ public class SquadPanel : MonoBehaviour
     private TextMeshProUGUI reserveTitle, stance;
     private UnitType? picked;   // 눌러서 고른 대기 병력
     private static SquadPanel current;
+    private bool pickedAll;     // 고른 일꾼을 전부 옮기는가
     // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
     private Image ghost;
     private float timer;
@@ -51,7 +52,7 @@ public class SquadPanel : MonoBehaviour
         public Chip chip;
         public void OnBeginDrag(PointerEventData e) => panel.BeginDrag(chip);
         public void OnDrag(PointerEventData e) => panel.Drag(e.position);
-        public void OnEndDrag(PointerEventData e) => panel.EndDrag();
+        public void OnEndDrag(PointerEventData e) => panel.DropOnMap(e);
     }
 
     private class Target : MonoBehaviour, IDropHandler, IPointerClickHandler
@@ -82,7 +83,7 @@ public class SquadPanel : MonoBehaviour
             source.panel = this;
             source.chip = reserve[i];
             var chip = reserve[i];
-            reserve[i].root.GetComponent<Button>().onClick.AddListener(() => picked = picked == chip.type ? (UnitType?)null : chip.type);
+            reserve[i].root.GetComponent<Button>().onClick.AddListener(() => Pick(chip.type));
         }
 
         // 대기 줄 오른쪽: 교전 방식(자동 → 집중 → 분산)
@@ -142,10 +143,61 @@ public class SquadPanel : MonoBehaviour
         picked = null;
     }
 
+    // 일꾼은 한 번 누르면 한 명, 한 번 더 누르면 전부, 또 누르면 고르기를 푼다.
+    private void Pick(UnitType type)
+    {
+        if (picked != type) { picked = type; pickedAll = false; }
+        else if (UnitKinds.IsWorker(type) && !pickedAll) pickedAll = true;
+        else picked = null;
+        Refresh();
+    }
+
+    private bool All => pickedAll || Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+
+    // 고른 일꾼을 거점에 배정한다(일꾼 창의 거점 줄, 전장의 거점).
+    public static bool PostPicked(BaseController home)
+    {
+        var panel = current;
+        if (panel == null || !panel.picked.HasValue || !UnitKinds.IsWorker(panel.picked.Value)) return false;
+        WorkerPost.Assign(home, panel.picked.Value, panel.All);
+        panel.EndDrag();
+        panel.Refresh();
+        if (WorkerDashboardManager.I != null) WorkerDashboardManager.I.CheckAndRefreshDashboard();
+        return true;
+    }
+
+    // 화면의 그 자리에 있는 내 거점
+    private static BaseController BaseAt(Vector2 screen)
+    {
+        if (Camera.main == null) return null;
+        Vector2 at = Camera.main.ScreenToWorldPoint(screen);
+        BaseController best = null;
+        float near = 16f;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.CompareTag("Player")) continue;
+            float d = ((Vector2)b.transform.position - at).sqrMagnitude;
+            if (d < near) { near = d; best = b; }
+        }
+        return best;
+    }
+
+    // 창 밖, 전장의 거점 위에 놓았을 때
+    private void DropOnMap(PointerEventData e)
+    {
+        if (ghost != null && e.pointerCurrentRaycast.gameObject == null)
+        {
+            var home = BaseAt(e.position);
+            if (home != null && PostPicked(home)) return;
+        }
+        EndDrag();
+    }
+
     private void Put(int index)
     {
         if (!picked.HasValue) return;
-        ArmySquads.Assign(index, picked.Value);
+        if (UnitKinds.IsWorker(picked.Value)) WorkerPost.Enlist(index, picked.Value, All);
+        else ArmySquads.Assign(index, picked.Value);
         // 놓는 순간 끌던 조각이 사라지면 끝 신호(OnEndDrag)가 오지 않으므로 여기서 잔상을 지운다.
         EndDrag();
         Refresh();
@@ -154,7 +206,8 @@ public class SquadPanel : MonoBehaviour
     // Shift+클릭: 대기 병력을 모두 이 분대에 넣는다.
     private void PutAll(int index)
     {
-        ArmySquads.AssignAll(index);
+        if (picked.HasValue && UnitKinds.IsWorker(picked.Value)) WorkerPost.Enlist(index, picked.Value, true);
+        else ArmySquads.AssignAll(index);
         EndDrag();
         Refresh();
     }
@@ -172,13 +225,14 @@ public class SquadPanel : MonoBehaviour
         float sum = 0f, across = 0f;
         int n = 0;
         foreach (var u in UnitController.activeUnits)
-            if (ArmySquads.IsArmy(u) && u.squadSlot == index) { sum += u.transform.position.y; across += u.transform.position.x; n++; }
+            if (ArmySquads.IsMember(u) && u.squadSlot == index) { sum += u.transform.position.y; across += u.transform.position.x; n++; }
         var view = FindFirstObjectByType<VerticalScrollCamera>();
         if (n > 0 && view != null) view.JumpTo(across / n, sum / n);
     }
 
     private void BeginDrag(Chip chip)
     {
+        if (picked != chip.type) pickedAll = false;
         picked = chip.type;
         var canvas = GetComponentInParent<Canvas>().rootCanvas.transform;
         ghost = new GameObject("DragIcon", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
@@ -205,6 +259,9 @@ public class SquadPanel : MonoBehaviour
         current = this;
         if (ghost != null && !Input.GetMouseButton(0)) EndDrag(); // 칸 밖에 놓는 등 어떤 경우에도 남지 않게
         ArmySquads.Tick();
+        // 일꾼을 눌러 고른 뒤 전장의 거점을 눌러도 배정한다.
+        if (ghost == null && picked.HasValue && UnitKinds.IsWorker(picked.Value) && Input.GetMouseButtonDown(0) &&
+            EventSystem.current != null && !EventSystem.current.IsPointerOverGameObject() && BaseAt(Input.mousePosition) is { } home) PostPicked(home);
         timer += Time.unscaledDeltaTime;
         if (timer < 0.2f) return;
         timer = 0f;
@@ -238,7 +295,7 @@ public class SquadPanel : MonoBehaviour
             int held = 0, antiAir = 0;
             bool fighting = false;
             foreach (var u in ArmySquads.All())
-                if (ArmySquads.IsArmy(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; if (u.HitsAir) antiAir++; }
+                if (ArmySquads.IsMember(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; if (u.HitsAir) antiAir++; }
             card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
             float ratio = max > 0f ? hp / max : 1f; // 체력이 줄수록 초록 → 노랑 → 빨강
             card.health.GetComponent<Image>().color = ratio > 0.6f ? new Color32(70, 170, 80, 255) : ratio > 0.35f ? new Color32(225, 165, 30, 255) : new Color32(200, 45, 35, 255);
@@ -272,7 +329,7 @@ public class SquadPanel : MonoBehaviour
     {
         int total = 0, there = 0;
         foreach (var u in ArmySquads.All())
-            if (ArmySquads.IsArmy(u) && u.squadSlot == index)
+            if (ArmySquads.IsMember(u) && u.squadSlot == index)
             {
                 total++;
                 if (((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < 25f) there++;
@@ -346,4 +403,12 @@ public class SquadPanel : MonoBehaviour
         rect.gameObject.AddComponent<Button>().onClick.AddListener(action);
         Text(rect, 0f, 0f, 56f, 34f, 20f).text = label;
     }
+}
+
+// 일꾼 창의 거점 줄: 대기 칸의 일꾼을 끌어 놓거나, 고른 뒤 누르면 배정한다.
+public class WorkerDrop : MonoBehaviour, IDropHandler, IPointerClickHandler
+{
+    public WorkerSlotUI row;
+    public void OnDrop(PointerEventData e) => SquadPanel.PostPicked(row.Target);
+    public void OnPointerClick(PointerEventData e) => SquadPanel.PostPicked(row.Target);
 }

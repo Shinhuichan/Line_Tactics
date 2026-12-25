@@ -631,7 +631,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
             if (LaneMap.Team && w.GetComponent<UnitController>().mate != TeamMate.Owns(targetBuilding)) continue;
             if (w.currentState == WorkerState.Building) continue;
 
-            float dst = Vector3.Distance(w.transform.position, targetPos);
+            float dst = Vector3.Distance(w.transform.position, targetPos) + (w.owner.squadSlot >= 0 ? 10000f : 0f);
             if (dst < minDst)
             {
                 minDst = dst;

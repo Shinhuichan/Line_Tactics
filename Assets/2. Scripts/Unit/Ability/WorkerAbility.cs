@@ -117,6 +117,9 @@ public class WorkerAbility : UnitAbility
             (rally.HasIronNear || rally.HasOilNear))
             bestBase = rally;
 
+        // 사람이 뽑은 일꾼은 대기 칸에서 기다린다. 생산 집결지를 거점으로 정해 두었으면 그곳에서 일한다.
+        if (bestBase != rally && WorkerPost.StartsWaiting(owner)) bestBase = null;
+
         if (bestBase != null)
         {
             JoinBase(bestBase);
@@ -232,6 +235,8 @@ public class WorkerAbility : UnitAbility
         switch (currentState)
         {
             case WorkerState.Idle:
+                if (owner.squadSlot >= 0) { SetStateToAttack(); break; }
+                if (WalkToPost()) break;
                 ResumeWork();
                 break;
             case WorkerState.MovingToResource:
@@ -250,11 +255,38 @@ public class WorkerAbility : UnitAbility
                 ProcessRepairing();
                 break;
             case WorkerState.Attack:
+                if (owner.squadSlot >= 0) WhileEnlisted();
                 break;
         }
     }
 
-    private float resumeTimer;
+    private float resumeTimer, idleTimer;
+    private Vector3 idleAt;
+
+    // 배정받은 거점에 할 일이 없어도 거점까지는 간다. "나를 지켜라!"의 대기 일꾼은 시작 거점에 모인다.
+    private bool WalkToPost()
+    {
+        if (owner.mate || !WorkerPost.Manual(owner.tag)) return false;
+        Vector3 post;
+        if (assignedBase != null) post = assignedBase.transform.position;
+        else if (Protect.Active && Protect.Home(owner.tag) is { } home) post = home.transform.position;
+        else return false;
+        bool mines = assignedBase != null && assignedBase.currentTask != BaseTask.Idle &&
+                     (assignedBase.HasIronNear || assignedBase.HasOilNear);
+        if (mines || (transform.position - post).sqrMagnitude < 12f) return false;
+        MoveTowards(post);
+        return true;
+    }
+
+    // 분대의 일꾼: 잠시 한자리에 서 있으면 수리할 것을 찾는다.
+    private void WhileEnlisted()
+    {
+        if ((transform.position - idleAt).sqrMagnitude > 0.04f) { idleAt = transform.position; idleTimer = 0f; return; }
+        idleTimer += Time.deltaTime;
+        if (idleTimer < 2f) return;
+        idleTimer = 0f;
+        WorkerPost.TryRepair(this);
+    }
 
     // 소속 거점이 채굴 중인데 손을 놓고 있으면 다시 일하러 간다.
     private void ResumeWork()
@@ -288,7 +320,8 @@ public class WorkerAbility : UnitAbility
         autoRepair = false;
         currentState = WorkerState.Idle;
         owner.isManualMove = false;
-        if (assignedBase != null) AutoMineFromBaseTask(assignedBase);
+        if (owner.squadSlot >= 0) SetStateToAttack();
+        else if (assignedBase != null) AutoMineFromBaseTask(assignedBase);
     }
 
     public void SetStateToRepair(BaseController baseTarget)
@@ -693,6 +726,15 @@ public class WorkerAbility : UnitAbility
         // 2. 현재 소속 기지 주변 검색 (Local Search)
         ResourceNode node = assignedBase.GetAvailableResource(type);
 
+        // 사람이 배정한 일꾼은 거점을 옮기지 않는다. 다른 자원이 있으면 그것을 캔다.
+        if (node == null && WorkerPost.Manual(owner.tag) && !owner.mate)
+        {
+            var other = type == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+            node = assignedBase.GetAvailableResource(other);
+            if (node == null) { SetStateToIdle(); return; }
+            targetResourceType = other;
+        }
+
         // 3. [수정] 기지 주변에 없다면 전역 검색 (Global Search)
         if (node == null)
         {
@@ -758,8 +800,18 @@ public class WorkerAbility : UnitAbility
 
         if (targetConstructionSite.isConstructed)
         {
+            // 분대의 일꾼은 분대로, 사람이 다른 거점에 배정해 둔 일꾼은 그 거점으로 돌아간다.
+            if (owner.squadSlot >= 0)
+            {
+                targetConstructionSite = null;
+                currentState = WorkerState.Idle;
+                SetStateToAttack();
+                return;
+            }
             // 1. 소속 변경
             BaseController newBase = targetConstructionSite;
+            if (!owner.mate && WorkerPost.Manual(owner.tag) && assignedBase != null && assignedBase != newBase && assignedBase.isConstructed)
+                newBase = assignedBase;
             TransferBase(newBase);
             targetConstructionSite = null;
             // 건설 상태에서는 채굴 명령이 무시되므로 먼저 건설을 끝낸다.
@@ -806,7 +858,7 @@ public class WorkerAbility : UnitAbility
     public bool Builds(UnitController work) => roadTarget == work && !goingBack && currentState == WorkerState.Building;
     private const float MEND_RATE = 60f;
     public bool Free => currentState != WorkerState.Building && currentState != WorkerState.Repairing &&
-                        currentState != WorkerState.Attack && shelter == null;
+                        (currentState != WorkerState.Attack || owner.squadSlot >= 0 && !owner.RecentlyHit) && shelter == null;
 
     public void StartRoadJob(RoadWorks.Segment seg, UnitController work)
     {
@@ -887,7 +939,13 @@ public class WorkerAbility : UnitAbility
             return;
         }
         // 캐던 일꾼은 하던 자원으로, 쉬던 일꾼은 서 있던 자리로 돌아간다.
-        if (jobFrom == WorkerState.MovingToResource || jobFrom == WorkerState.Mining || jobFrom == WorkerState.ReturningToBase)
+        if (owner.squadSlot >= 0)
+        {
+            EndRoadJob();
+            currentState = WorkerState.Idle;
+            SetStateToAttack();
+        }
+        else if (jobFrom == WorkerState.MovingToResource || jobFrom == WorkerState.Mining || jobFrom == WorkerState.ReturningToBase)
         {
             EndRoadJob();
             currentState = WorkerState.Idle;

@@ -192,7 +192,7 @@ public static class RoadWorks
             if (u == null || u.isDead || !u.gameObject.activeInHierarchy || !u.CompareTag(team) || u.mate || !UnitKinds.IsWorker(u.unitType)) continue;
             var worker = u.GetComponent<WorkerAbility>();
             if (worker == null || !worker.Free) continue;
-            float d = (u.transform.position - at).sqrMagnitude;
+            float d = (u.transform.position - at).sqrMagnitude + (u.squadSlot >= 0 ? 1000000f : 0f);
             if (d < nearest) { nearest = d; best = worker; }
         }
         return best;

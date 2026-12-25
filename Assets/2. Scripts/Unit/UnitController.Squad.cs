@@ -99,7 +99,7 @@ public partial class UnitController
         // 거점에 거의 다 오면 진형을 풀고 각자 자리를 잡는다.
         // 연결 길이 닫히면(중앙 거점을 잃으면) 감시탑 명령은 거둔다.
         if (slot.order == ArmySquads.Order.Watch && !CrossOpen) { slot.order = ArmySquads.Order.None; return false; }
-        if (MarchInFormation(slot.point, slot.order)) return true;
+        if (!UnitKinds.IsWorker(unitType) && MarchInFormation(slot.point, slot.order)) return true;
         if (slot.order == ArmySquads.Order.Watch) { MoveToTower(); return true; }
         if (slot.order == ArmySquads.Order.Advance && !Obeying && EngageNearby()) return true;
         if (!IsRetreating() && !Obeying && DefendPost(slot.point)) return true;

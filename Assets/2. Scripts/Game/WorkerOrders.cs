@@ -17,7 +17,7 @@ public static class WorkerOrders
         float bestScore = Mathf.Infinity;
         foreach (var w in Object.FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!w.CompareTag(home.tag) || w.IsMate != TeamMate.Owns(home) || w.assignedBase == home) continue;
+            if (!w.CompareTag(home.tag) || w.IsMate != TeamMate.Owns(home) || w.assignedBase == home || w.owner.squadSlot >= 0) continue;
             if (w.currentState == WorkerState.Repairing) continue; // 수리 중인 인원은 제외
             float score = Vector3.Distance(w.transform.position, home.transform.position);
             if (w.assignedBase != null) score += 10000f;
@@ -86,7 +86,7 @@ public static class WorkerOrders
         if (what < 0 || what > 2) return false;
         foreach (var w in Object.FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!w.CompareTag(team) || w.IsMate || w.currentState == WorkerState.Building) continue;
+            if (!w.CompareTag(team) || w.IsMate || w.currentState == WorkerState.Building || w.owner.squadSlot >= 0) continue;
             if (what == 2) w.SetStateToAttack();
             else w.SetStateToMine(what == 0 ? ResourceType.Iron : ResourceType.Oil);
         }
@@ -106,7 +106,18 @@ public static class WorkerOrders
         return true;
     }
 
-    private static void Apply(WorkerAbility worker, BaseTask task)
+    // 분대의 일꾼이 스스로 하는 수리
+    public static void RepairBy(BaseController home, WorkerAbility worker)
+    {
+        string team = home.tag;
+        var command = TacticalCommandManager.Of(team);
+        if (command != null && command.currentState == TacticalState.Siege) return;
+        if (!Pay(team, true)) return;
+        worker.SetStateToRepair(home);
+        Versus.Toast(team, $"분대 일꾼이 {BaseNames.Of(home)} 수리를 시작했습니다");
+    }
+
+    public static void Apply(WorkerAbility worker, BaseTask task)
     {
         if (task == BaseTask.Iron) worker.SetStateToMine(ResourceType.Iron);
         else if (task == BaseTask.Oil) worker.SetStateToMine(ResourceType.Oil);

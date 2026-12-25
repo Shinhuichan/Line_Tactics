@@ -60,6 +60,13 @@ public static class ArmySquads
                !UnitKinds.IsWorker(u.unitType);
     }
 
+    // 분대에 들어갈 수 있는 일꾼
+    public static bool IsHand(UnitController u, string team = "Player") =>
+        u != null && !u.isDead && u.CompareTag(team) && !u.mate && UnitKinds.IsWorker(u.unitType);
+
+    // 분대의 인원: 병사와 분대에 넣은 일꾼
+    public static bool IsMember(UnitController u, string team = "Player") => IsArmy(u, team) || IsHand(u, team);
+
     // 전장에 있는 병력과 거점 안에 들어가 있는 병력. 버티는 중에도 분대 인원은 그대로다.
     public static IEnumerable<UnitController> All(string team = "Player")
     {
@@ -75,7 +82,9 @@ public static class ArmySquads
         result.Clear();
         foreach (var u in All())
         {
-            if (!IsArmy(u) || u.squadSlot != index) continue;
+            if (!IsMember(u) || u.squadSlot != index) continue;
+            // 대기 칸의 일꾼은 배정받은 거점이 없는 일꾼만 센다.
+            if (index < 0 && IsHand(u) && !WorkerPost.Waiting(u.GetComponent<WorkerAbility>())) continue;
             result.TryGetValue(u.unitType, out int n);
             result[u.unitType] = n + 1;
         }
@@ -104,7 +113,11 @@ public static class ArmySquads
     {
         if (team == "Player" && Versus.Relay(NetCommand.Kind.SquadRemove, index, (int)type)) return;
         foreach (var u in All(team))
-            if (IsArmy(u, team) && u.squadSlot == index && u.unitType == type) { u.squadSlot = -1; return; }
+            if (IsMember(u, team) && u.squadSlot == index && u.unitType == type)
+            {
+                if (IsHand(u, team)) WorkerPost.Dismiss(u); else u.squadSlot = -1;
+                return;
+            }
     }
 
     // 분대를 풀어 모두 대기 병력으로 돌린다.
@@ -112,7 +125,8 @@ public static class ArmySquads
     {
         if (team == "Player" && Versus.Relay(NetCommand.Kind.SquadDisband, index)) return;
         foreach (var u in UnitController.activeUnits)
-            if (IsArmy(u, team) && u.squadSlot == index) u.squadSlot = -1;
+            if (IsMember(u, team) && u.squadSlot == index)
+                if (IsHand(u, team)) WorkerPost.Dismiss(u); else u.squadSlot = -1;
         SetOrder(index, Order.None, -1, team);
         Get(index, team).choice = -1;
     }
@@ -126,6 +140,9 @@ public static class ArmySquads
         float forward = Forward(team);
         slot.viaHome = false;
         slot.issued = Time.time;
+        // 수리하던 분대 일꾼은 새 명령을 따른다.
+        foreach (var u in All(team))
+            if (IsHand(u, team) && u.squadSlot == index) u.GetComponent<WorkerAbility>()?.StopRepair();
         if (slot.order == Order.Hold && order != Order.Hold) Release(index, team);
         if (order == Order.None) { slot.order = order; slot.target = null; return; }
         if (!Center(index, out var center, team)) return;
@@ -226,7 +243,7 @@ public static class ArmySquads
             if (!slot.viaHome) continue;
             int total = 0, home = 0;
             foreach (var u in All(team))
-                if (IsArmy(u, team) && u.squadSlot == i)
+                if (IsMember(u, team) && u.squadSlot == i)
                 {
                     total++;
                     if (u.transform.position.y * Forward(team) < -LaneMap.END + 9f) home++;
@@ -249,7 +266,7 @@ public static class ArmySquads
         center = Vector3.zero;
         int n = 0;
         foreach (var u in All(team))
-            if (IsArmy(u, team) && u.squadSlot == index) { center += u.transform.position; n++; }
+            if (IsMember(u, team) && u.squadSlot == index) { center += u.transform.position; n++; }
         if (n > 0) center /= n;
         return n > 0;
     }

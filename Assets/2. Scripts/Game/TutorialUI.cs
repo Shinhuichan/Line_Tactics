@@ -208,7 +208,7 @@ public class TutorialUI : MonoBehaviour
                 if (wanted != null && SpawnManager.I.GetUnitData(b.unitIndex) == wanted) return (RectTransform)b.transform;
             return null;
         }
-        string name = mark == "pop" ? "PopulationBox" : mark == "queue" ? "QueueBar" : mark == "squad" ? "SquadPanel" :
+        string name = mark == "pop" ? "PopulationBox" : mark == "queue" ? "QueueBar" : mark == "squad" || mark == "post" ? "SquadPanel" :
                       mark == "advance" ? "Btn_Advance" : mark == "retreat" ? "Btn_Retreat" : mark == "lane" ? "Btn_Siege" :
                       mark == "work" ? "LtkRoadWork" : mark == "outpost" ? "Btn_Outpost" : mark == "upgrade" ? "Btn_Upgrade" : null;
         var found = name == null ? null : GameObject.Find(name);

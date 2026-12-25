@@ -142,7 +142,6 @@ public class PlayerBot : MonoBehaviour, IStrategyBot
         {
             if (director != null) director.Stop();
             tactics.OnManualUpdate();
-            ManageIdleWorkers(); // 자원이 바닥난 일꾼을 가까운 기지로 옮기는 편의만 남긴다.
             return;
         }
 

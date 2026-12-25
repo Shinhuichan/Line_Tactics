@@ -28,7 +28,7 @@ public class WorkerCommandManager : MonoBehaviour
             if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 열외
-                if (worker.currentState == WorkerState.Building) continue;
+                if (worker.currentState == WorkerState.Building || worker.owner.squadSlot >= 0) continue;
 
                 worker.SetStateToAttack();
             }
@@ -45,7 +45,7 @@ public class WorkerCommandManager : MonoBehaviour
             if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 건드리지 않음
-                if (worker.currentState == WorkerState.Building) continue;
+                if (worker.currentState == WorkerState.Building || worker.owner.squadSlot >= 0) continue;
 
                 worker.SetStateToMine(type);
             }
