@@ -10,7 +10,11 @@ public static class GameRules
     public const float SIEGE_DECAY_START = 20f * 60f;   // 20분
     public const float SIEGE_DECAY_PER_MINUTE = 0.2f;   // 1분마다 성채가 받는 피해 +20%
 
-    public static float BuildSeconds(UnitType type) => BaseSeconds(type) * (UnitKinds.IsWorker(type) ? 1f : Challenge.BuildScale);
+    public static float BuildSeconds(UnitType type) => Practice.Active ? LESSON_SECONDS
+        : BaseSeconds(type) * (UnitKinds.IsWorker(type) ? 1f : Challenge.BuildScale);
+
+    // 튜토리얼에서만: 기다리지 않도록 생산·연구·건설을 빠르게 한다.
+    public const float LESSON_SECONDS = 1.5f, LESSON_RESEARCH_SECONDS = 3f, LESSON_BUILD_SPEED = 5f;
 
     private static float BaseSeconds(UnitType type)
     {
@@ -103,6 +107,7 @@ public static class GameRules
     // 철과 기름 합계 100 이하 30초, 200 이하 45초, 그 이상 60초. 채굴 숙련 I, II만 30초, 60초로 따로 정했다.
     public static float ResearchSeconds(UpgradeData data)
     {
+        if (Practice.Active) return LESSON_RESEARCH_SECONDS;
         if (data.name == "Upgrade_Mining_1") return 30f;
         if (data.name == "Upgrade_Mining_2") return 60f;
         int total = data.ironCost + data.oilCost;

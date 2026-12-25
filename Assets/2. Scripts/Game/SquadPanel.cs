@@ -41,6 +41,10 @@ public class SquadPanel : MonoBehaviour
     private UnitType? picked;   // 눌러서 고른 대기 병력
     private static SquadPanel current;
     private bool pickedAll;     // 고른 일꾼을 전부 옮기는가
+    private BaseController from; // 거점 칸에서 끌어낸 일꾼이면 그 거점
+    private int fromJob;
+
+    public static bool HoldingWorker => current != null && current.picked.HasValue && UnitKinds.IsWorker(current.picked.Value);
     // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
     private Image ghost;
     private float timer;
@@ -76,6 +80,7 @@ public class SquadPanel : MonoBehaviour
         // 대기 병력 줄은 분대 창 바로 위에 놓는다.
         var strip = Box("Reserve", transform, 0f, HEIGHT + 9f, WIDTH, 52f, true);
         reserveTitle = Text(strip, 0f, 0f, 64f, 52f, 15f);
+        strip.gameObject.AddComponent<ReserveDrop>().panel = this; // 거점의 일꾼을 여기에 놓으면 대기로 돌아온다
         for (int i = 0; i < RESERVE; i++)
         {
             reserve[i] = MakeChip(strip, 66f + i * 48.5f, 3f, 46f);
@@ -155,15 +160,49 @@ public class SquadPanel : MonoBehaviour
     private bool All => pickedAll || Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
 
     // 고른 일꾼을 거점에 배정한다(일꾼 창의 거점 줄, 전장의 거점).
-    public static bool PostPicked(BaseController home)
+    public static bool PostPicked(BaseController home, int job = 0)
     {
         var panel = current;
         if (panel == null || !panel.picked.HasValue || !UnitKinds.IsWorker(panel.picked.Value)) return false;
-        WorkerPost.Assign(home, panel.picked.Value, panel.All);
+        if (panel.from == home && (job == 0 || job == panel.fromJob)) { panel.EndDrag(); return true; }
+        panel.TakeOut();
+        WorkerPost.Assign(home, panel.picked.Value, panel.All, "Player", job);
         panel.EndDrag();
         panel.Refresh();
         if (WorkerDashboardManager.I != null) WorkerDashboardManager.I.CheckAndRefreshDashboard();
         return true;
+    }
+
+    // 거점 칸에서 끌어낸 일꾼은 먼저 그 거점에서 뺀다.
+    private void TakeOut()
+    {
+        if (from != null) WorkerPost.Take(from, fromJob);
+        from = null;
+    }
+
+    public static void DragOut(BaseController home, int job)
+    {
+        var panel = current;
+        if (panel == null || home == null || home.assignedWorkers.Count == 0) return;
+        var worker = home.assignedWorkers.Find(w => w != null && w.owner != null && w.Doing == job);
+        if (worker == null) return;
+        var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(worker.owner.unitType) : null;
+        panel.from = home;
+        panel.fromJob = job;
+        panel.picked = worker.owner.unitType;
+        panel.pickedAll = false;
+        panel.Ghost(data != null ? data.icon : null);
+    }
+
+    public static void DragTo(Vector2 position) { if (current != null) current.Drag(position); }
+    public static void DragDone(PointerEventData e) { if (current != null) current.DropOnMap(e); }
+    public void BackToReserve()
+    {
+        if (from == null) return;
+        TakeOut();
+        EndDrag();
+        Refresh();
+        if (WorkerDashboardManager.I != null) WorkerDashboardManager.I.CheckAndRefreshDashboard();
     }
 
     // 화면의 그 자리에 있는 내 거점
@@ -196,7 +235,7 @@ public class SquadPanel : MonoBehaviour
     private void Put(int index)
     {
         if (!picked.HasValue) return;
-        if (UnitKinds.IsWorker(picked.Value)) WorkerPost.Enlist(index, picked.Value, All);
+        if (UnitKinds.IsWorker(picked.Value)) { TakeOut(); WorkerPost.Enlist(index, picked.Value, All); }
         else ArmySquads.Assign(index, picked.Value);
         // 놓는 순간 끌던 조각이 사라지면 끝 신호(OnEndDrag)가 오지 않으므로 여기서 잔상을 지운다.
         EndDrag();
@@ -234,11 +273,18 @@ public class SquadPanel : MonoBehaviour
     {
         if (picked != chip.type) pickedAll = false;
         picked = chip.type;
+        from = null;
+        Ghost(chip.icon.sprite);
+    }
+
+    private void Ghost(Sprite sprite)
+    {
+        if (ghost != null) Destroy(ghost.gameObject);
         var canvas = GetComponentInParent<Canvas>().rootCanvas.transform;
         ghost = new GameObject("DragIcon", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
         ghost.transform.SetParent(canvas, false);
         ((RectTransform)ghost.transform).sizeDelta = new Vector2(56f, 56f);
-        ghost.sprite = chip.icon.sprite;
+        ghost.sprite = sprite;
         ghost.preserveAspect = true;
         ghost.raycastTarget = false; // 아래의 분대 칸이 놓기를 받아야 한다
     }
@@ -252,6 +298,7 @@ public class SquadPanel : MonoBehaviour
     {
         if (ghost != null) Destroy(ghost.gameObject);
         picked = null;
+        from = null;
     }
 
     private void Update()
@@ -405,10 +452,30 @@ public class SquadPanel : MonoBehaviour
     }
 }
 
-// 일꾼 창의 거점 줄: 대기 칸의 일꾼을 끌어 놓거나, 고른 뒤 누르면 배정한다.
+// 일꾼 창의 거점 줄(이름 쪽): 놓으면 그 거점의 명령대로 일한다.
 public class WorkerDrop : MonoBehaviour, IDropHandler, IPointerClickHandler
 {
     public WorkerSlotUI row;
     public void OnDrop(PointerEventData e) => SquadPanel.PostPicked(row.Target);
     public void OnPointerClick(PointerEventData e) => SquadPanel.PostPicked(row.Target);
+}
+
+// 거점 줄의 칸 [철] [기름] [수리]: 놓으면 그 일을 맡고, 끌면 한 명을 다른 거점, 분대, 대기 칸으로 옮긴다.
+public class WorkerSlotDrag : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IDropHandler, IPointerClickHandler, IPointerEnterHandler, IPointerExitHandler
+{
+    public WorkerSlotUI row;
+    public int job;
+    public void OnBeginDrag(PointerEventData e) => SquadPanel.DragOut(row.Target, job);
+    public void OnDrag(PointerEventData e) => SquadPanel.DragTo(e.position);
+    public void OnEndDrag(PointerEventData e) => SquadPanel.DragDone(e);
+    public void OnDrop(PointerEventData e) => SquadPanel.PostPicked(row.Target, job);
+    public void OnPointerClick(PointerEventData e) => SquadPanel.PostPicked(row.Target, job);
+    public void OnPointerEnter(PointerEventData e) => row.Hover(job, true);
+    public void OnPointerExit(PointerEventData e) => row.Hover(job, false);
+}
+
+public class ReserveDrop : MonoBehaviour, IDropHandler
+{
+    public SquadPanel panel;
+    public void OnDrop(PointerEventData e) => panel.BackToReserve();
 }

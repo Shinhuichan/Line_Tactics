@@ -35,6 +35,93 @@ public class WorkerSlotUI : MonoBehaviour
         showAt = Time.unscaledTime + STYLE_WAIT;
     }
 
+    // 단추 자리에는 일꾼을 끌어다 놓는 큰 칸 [철] [기름] [수리]를 둔다. 인원 수도 칸에 적는다.
+    private class Box { public RectTransform rect; public Image back; public Outline line; public TextMeshProUGUI text; public bool over; }
+    private readonly Box[] boxes = new Box[3];
+    private static readonly string[] BoxNames = { "철", "기름", "수리" };
+
+    public void Hover(int job, bool on) { if (boxes[job - 1] != null) boxes[job - 1].over = on; }
+
+    private void LateUpdate()
+    {
+        if (targetBase == null || minusBtn == null || idleBtn == null) return;
+        if (boxes[0] == null) Build();
+        if (workerCountText != null) workerCountText.enabled = false;
+        // 단추는 자리를 잡는 데만 쓰고 보이지 않게 한다. 지우면 줄 배치가 바뀐다.
+        var parent = (RectTransform)boxes[0].rect.parent;
+        var corners = new Vector3[4];
+        ((RectTransform)minusBtn.transform).GetWorldCorners(corners);
+        Vector3 low = parent.InverseTransformPoint(corners[0]), high = parent.InverseTransformPoint(corners[2]);
+        ((RectTransform)idleBtn.transform).GetWorldCorners(corners);
+        float right = parent.InverseTransformPoint(corners[2]).x;
+        if (repairBtn != null)
+        {
+            ((RectTransform)repairBtn.transform).GetWorldCorners(corners);
+            right = Mathf.Max(right, parent.InverseTransformPoint(corners[2]).x);
+        }
+        int shown = targetBase.buildingRace == UnitRace.Humanic ? 3 : 2; // 수리는 휴머닉 전용
+        float gap = 8f, width = (right - low.x - gap * (shown - 1)) / shown;
+        bool holding = SquadPanel.HoldingWorker;
+        for (int i = 0; i < 3; i++)
+        {
+            var box = boxes[i];
+            box.rect.gameObject.SetActive(i < shown);
+            box.rect.localPosition = new Vector3(low.x + width * 0.5f + i * (width + gap), (low.y + high.y) * 0.5f, 0f);
+            box.rect.sizeDelta = new Vector2(width, (high.y - low.y) * 1.12f);
+            box.back.color = holding ? (box.over ? new Color(1f, 0.8f, 0.2f) : new Color(1f, 0.93f, 0.62f)) : new Color(1f, 1f, 1f, 0.92f);
+            box.line.effectColor = holding ? new Color(0.85f, 0.5f, 0.05f) : new Color(0.35f, 0.32f, 0.4f, 0.9f);
+            box.line.effectDistance = holding ? new Vector2(3f, -3f) : new Vector2(2f, -2f);
+            box.text.text = $"{BoxNames[i]} {Count(i + 1)}";
+        }
+    }
+
+    private int Count(int job)
+    {
+        int n = 0;
+        foreach (var w in targetBase.assignedWorkers)
+            if (w != null && w.Doing == job) n++;
+        return n;
+    }
+
+    private void Build()
+    {
+        foreach (var button in new[] { minusBtn, plusBtn, ironBtn, oilBtn, idleBtn, repairBtn })
+        {
+            if (button == null) continue;
+            var group = button.GetComponent<CanvasGroup>();
+            if (group == null) group = button.gameObject.AddComponent<CanvasGroup>();
+            group.alpha = 0f;
+            group.interactable = group.blocksRaycasts = false;
+        }
+        for (int i = 0; i < 3; i++)
+        {
+            var box = boxes[i] = new Box();
+            box.rect = (RectTransform)new GameObject("WorkerSlot", typeof(RectTransform), typeof(Image), typeof(Outline)).transform;
+            box.rect.SetParent(minusBtn.transform.parent, false);
+            box.rect.anchorMin = box.rect.anchorMax = box.rect.pivot = new Vector2(0.5f, 0.5f);
+            box.rect.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
+            box.back = box.rect.GetComponent<Image>();
+            box.line = box.rect.GetComponent<Outline>();
+            var drag = box.rect.gameObject.AddComponent<WorkerSlotDrag>();
+            drag.row = this;
+            drag.job = i + 1;
+
+            var label = (RectTransform)new GameObject("WorkerSlotText", typeof(RectTransform)).transform;
+            label.SetParent(box.rect, false);
+            label.anchorMin = Vector2.zero;
+            label.anchorMax = Vector2.one;
+            label.sizeDelta = Vector2.zero;
+            box.text = label.gameObject.AddComponent<TextMeshProUGUI>();
+            if (Ltk.Font != null) box.text.font = Ltk.Font;
+            box.text.color = new Color32(36, 34, 44, 255);
+            box.text.alignment = TextAlignmentOptions.Center;
+            box.text.enableAutoSizing = true;
+            box.text.fontSizeMin = 12f;
+            box.text.fontSizeMax = 24f;
+            box.text.raycastTarget = false;
+        }
+    }
+
     private void Update()
     {
         if (cover == null || Time.unscaledTime < showAt) return;
@@ -65,8 +152,6 @@ public class WorkerSlotUI : MonoBehaviour
         // Debug.Log($"[UI] 슬롯 생성됨: {baseCtrl.name}");
 
         // 버튼 리스너 연결 (람다식으로 연결하여 안전하게 처리)
-        SetupButton(minusBtn, () => WorkerDashboardManager.I.OnMinusClick(targetBase), "(-)");
-        SetupButton(plusBtn, () => WorkerDashboardManager.I.OnPlusClick(targetBase), "(+)");
         SetupButton(ironBtn, () => WorkerDashboardManager.I.OnTaskChange(targetBase, BaseTask.Iron), "Iron");
         SetupButton(oilBtn, () => WorkerDashboardManager.I.OnTaskChange(targetBase, BaseTask.Oil), "Oil");
         SetupButton(idleBtn, () => WorkerDashboardManager.I.OnTaskChange(targetBase, BaseTask.Idle), "Idle");
@@ -91,87 +176,7 @@ public class WorkerSlotUI : MonoBehaviour
     {
         if (targetBase == null) return;
 
-        // 1. 인원 수 표시
-        int arrived = 0;
-        int total = targetBase.assignedWorkers.Count;
-        foreach(var w in targetBase.assignedWorkers)
-        {
-            if (w != null && Vector3.Distance(w.transform.position, targetBase.transform.position) <= 5.0f) 
-                arrived++; 
-        }
-        int incoming = total - arrived;
-        workerCountText.text = incoming > 0 ? $"{arrived} (+{incoming})" : $"{arrived}";
-        baseNameText.text = $"{BaseNames.Of(targetBase)}\n<size=85%>{Mining()}</size>";
+        baseNameText.text = $"{BaseNames.Of(targetBase)}\n<size=80%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
 
-        // 2. 버튼 상태 갱신
-        // 🌟 [수정] 대문자 Property 사용! (HasIronNear)
-        // 이제 리스트에 자원이 1개라도 있으면 무조건 버튼이 활성화됩니다.
-        SetButtonState(ironBtn, BaseTask.Iron, targetBase.HasIronNear);
-        SetButtonState(oilBtn, BaseTask.Oil, targetBase.HasOilNear);
-        SetButtonState(idleBtn, BaseTask.Idle, true);
-        // 수리 단추: 거점이나 인접한 길목 건물이 상했고, 철 5가 있고, 농성 중이 아니면 누를 수 있다.
-        // 수리는 휴머닉 전용: 다른 종족에게는 단추를 보이지 않는다.
-        if (repairBtn != null) repairBtn.gameObject.SetActive(targetBase.buildingRace == UnitRace.Humanic);
-        if (repairBtn != null && targetBase.buildingRace == UnitRace.Humanic)
-        {
-            bool resourceCondition = false;
-            if (ResourceManager.I != null) resourceCondition = ResourceManager.I.CheckCost(5, 0);
-
-            bool notSiege = true;
-            if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege)
-                notSiege = false;
-
-            // 최종 활성화 여부
-            bool working = RepairCare.Active(targetBase, "Player"); // 고치는 중에는 눌러서 중지
-            bool canRepair = working || (resourceCondition && notSiege && RepairCare.Needs(targetBase, "Player"));
-            
-            repairBtn.interactable = canRepair;
-            Tint(repairBtn, working ? activeColor : canRepair ? inactiveColor : disabledColor);
-        }
     }
-
-    // 이 거점의 일꾼들이 지금 실제로 캐는 자원. 한쪽이 바닥나면 명령과 달리 다른 쪽을 캘 수 있다.
-    private string Mining()
-    {
-        int iron = 0, oil = 0;
-        foreach (var w in targetBase.assignedWorkers)
-        {
-            if (w == null || w.currentState != WorkerState.MovingToResource && w.currentState != WorkerState.Mining &&
-                w.currentState != WorkerState.ReturningToBase) continue;
-            if (w.targetResourceType == ResourceType.Oil) oil++; else iron++;
-        }
-        if (iron == 0 && oil == 0) return "<color=#8A6A50>캐는 일꾼 없음</color>";
-        string text = iron > 0 ? $"<color=#2F5F9E>철 캐는 중 {iron}</color>" : "";
-        if (oil > 0) text += (iron > 0 ? "  " : "") + $"<color=#7A3FB0>{(iron > 0 ? "기름" : "기름 캐는 중")} {oil}</color>";
-        return text;
-    }
-
-    // 단추 위를 그림(Img_...)이 덮고 있어, 단추 색만 바꾸면 보이지 않는다. 그림에도 같은 색을 입힌다.
-    private static void Tint(Button btn, Color color)
-    {
-        btn.image.color = color;
-        foreach (Transform child in btn.transform)
-        {
-            var face = child.GetComponent<Image>();
-            if (face != null) face.color = color;
-        }
-    }
-
-    void SetButtonState(Button btn, BaseTask taskType, bool isAvailable)
-    {
-        // 1. 클릭 가능 여부 설정
-        btn.interactable = isAvailable;
-
-        // 2. 색상 설정 (현재 선택된 태스크면 초록색)
-        if (!isAvailable)
-        {
-            Tint(btn, disabledColor);
-        }
-        else
-        {
-            Tint(btn, (targetBase.currentTask == taskType) ? activeColor : inactiveColor);
-        }
-    }
-
-    
 }

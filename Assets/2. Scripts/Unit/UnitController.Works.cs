@@ -26,6 +26,7 @@ public partial class UnitController
     public void Construct(float seconds)
     {
         if (!UnderConstruction) return;
+        if (Practice.Active) seconds *= GameRules.LESSON_BUILD_SPEED;
         workAge += seconds;
         builtAt = Time.time;
         currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * seconds);

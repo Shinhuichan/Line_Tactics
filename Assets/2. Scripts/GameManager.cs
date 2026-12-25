@@ -46,7 +46,7 @@ public class GameManager : SingletonBehaviour<GameManager>
             UpdateTimerUI();
         }
 
-        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) RestartGame();
+        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) NextMatch.Key();
     }
 
     public void RestartGame()

@@ -113,7 +113,7 @@ public class UILayout : MonoBehaviour
         font = anyText != null ? anyText.font : null;
         TmpFont = font;
         // 한글은 글자가 많아 글꼴 그림 한 장이 차면 뒤의 글자가 빈 네모로 나온다. 장을 더 만들게 한다.
-        if (font != null) font.isMultiAtlasTexturesEnabled = true;
+        foreach (var each in Resources.FindObjectsOfTypeAll<TMP_FontAsset>()) each.isMultiAtlasTexturesEnabled = true;
         if (font != null && font.sourceFontFile != null) HudFont = font.sourceFontFile;
 
         LayoutBottomBar();

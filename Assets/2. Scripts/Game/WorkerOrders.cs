@@ -51,6 +51,8 @@ public static class WorkerOrders
         if (home == null || !home.isConstructed || Allys(home)) return false;
         home.currentTask = task;
         foreach (var w in home.assignedWorkers)
+            w.job = 0;
+        foreach (var w in home.assignedWorkers)
             if (w.currentState != WorkerState.Repairing) Apply(w, task); // 수리하던 일꾼은 하던 일을 마친다
         return true;
     }

@@ -17,6 +17,7 @@ public class LobbyUI : MonoBehaviour
     private RectTransform root;
     private GameObject picture; // 첫 화면과 방식 화면에 까는 로비 그림
     private string shown = "";
+    private int waited;
     private static int edits; // 설정을 바꾸면 눌린 버튼이 남지 않도록 다시 그린다(Enter가 두 번 먹는 것을 막는다)
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -75,6 +76,17 @@ public class LobbyUI : MonoBehaviour
         canvas.gameObject.SetActive(!game.isGameStarted);
         if (guide != null) guide.gameObject.SetActive(!game.isGameStarted && !GameSettings.MenuOpen);
         if (game.isGameStarted) { ModeGuide.Close(); return; }
+        // 이어하기: 장면의 다른 것들이 자리를 잡은 다음 틀에 바로 시작한다.
+        if (NextMatch.Race != null)
+        {
+            if (++waited < 2) return;
+            var next = NextMatch.Race;
+            NextMatch.Race = null;
+            var cards = FindFirstObjectByType<RaceSelectionUI>();
+            if (cards != null) cards.OnClickRace(next);
+            else game.SelectRaceAndStart(next);
+            return;
+        }
         if (between)
         {
             if (shown != "between") { shown = "between"; DrawBetween(); }

@@ -1501,7 +1501,7 @@ public class GameHUD : MonoBehaviour
             : !watched && Records.Fresh.Length > 0 ? Records.Fresh
             : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
             : watched && Forecast.Fresh.Length > 0 ? Forecast.Fresh
-            : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 장: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 튜토리얼)"
+            : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 장: {Practice.All[Practice.Current + 1].name}"
             : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Fit(Tinted(cell, new Color(0.05f, 0.3f, 0.75f)), note, box.width - 20f));
@@ -1696,8 +1696,36 @@ public class GameHUD : MonoBehaviour
         // 연속 대전이 남아 있어도 여기서 그만두고 로비로 돌아갈 수 있다.
         string again = (!Arena.HasNext ? "다시 시작" : ArenaRunner.Countdown > 0 ? $"다음 판 {ArenaRunner.Countdown}초" : "다음 판") + Hotkeys.Key("R");
         if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;
+        if (NextMatch.Expedition || NextMatch.Lesson) { DrawNextButtons(box); return; }
         if (HudBlock.Button(new Rect(box.x + 110f, box.yMax - 108f, 260f, 46f), again)) GameManager.I.RestartGame();
         if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 108f, 260f, 46f), "로비로" + Hotkeys.Key("L"))) BackToLobby();
+    }
+
+    // 원정·튜토리얼의 결과 창: 다음 판/장 이어하기(두 규칙 중 고르는 판은 단추 둘), 로비로.
+    private void DrawNextButtons(Rect box)
+    {
+        var labels = new System.Collections.Generic.List<string>();
+        var actions = new System.Collections.Generic.List<System.Action>();
+        if (NextMatch.Expedition && Modes.Running)
+        {
+            bool retry = !GameManager.I.PlayerWon;
+            var choices = retry ? null : Modes.Choices(Modes.Step);
+            if (choices == null) { labels.Add(retry ? "다시 도전" : "다음 판 이어하기"); actions.Add(() => NextMatch.Battle()); }
+            else
+                foreach (int rule in choices)
+                {
+                    int picked = rule;
+                    labels.Add("다음 판: " + Challenge.All[rule].name);
+                    actions.Add(() => NextMatch.Battle(picked));
+                }
+        }
+        if (NextMatch.HasLesson) { labels.Add("다음 장 이어하기"); actions.Add(NextMatch.Chapter); }
+        labels.Add("로비로" + Hotkeys.Key("L"));
+        actions.Add(BackToLobby);
+        float width = labels.Count == 3 ? 236f : 280f, gap = 12f;
+        float x = box.center.x - (labels.Count * width + (labels.Count - 1) * gap) * 0.5f;
+        for (int i = 0; i < labels.Count; i++)
+            if (HudBlock.Button(new Rect(x + i * (width + gap), box.yMax - 108f, width, 46f), labels[i])) actions[i]();
     }
 
     // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.

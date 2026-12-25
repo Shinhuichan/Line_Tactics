@@ -19,6 +19,15 @@ public class WorkerAbility : UnitAbility
 
     [Header("소속 관리")]
     public BaseController assignedBase; 
+    [System.NonSerialized] public int job; // 사람이 칸에 놓아 맡긴 일: 0 거점 명령대로, 1 철, 2 기름
+    private BaseTask Order => job == 1 ? BaseTask.Iron : job == 2 ? BaseTask.Oil : assignedBase.currentTask;
+
+    // 일꾼 창의 어느 칸에 세는가: 1 철, 2 기름, 3 수리
+    public int Doing =>
+        currentState == WorkerState.Repairing ? 3 :
+        currentState == WorkerState.MovingToResource || currentState == WorkerState.Mining || currentState == WorkerState.ReturningToBase
+            ? (targetResourceType == ResourceType.Oil ? 2 : 1)
+            : assignedBase != null && Order == BaseTask.Oil ? 2 : 1;
 
     [Header("채집 설정")]
     public float miningDuration = 0.5f; 
@@ -77,6 +86,7 @@ public class WorkerAbility : UnitAbility
         base.Initialize(unit);
         currentState = WorkerState.Idle;
         currentLoad = 0;
+        job = 0;
         pendingResourceType = null;
         targetConstructionSite = null;
         EndRoadJob();
@@ -139,7 +149,7 @@ public class WorkerAbility : UnitAbility
     // 🤖 [신규] 기지 명령에 따라 자동 채굴 시작
     void AutoMineFromBaseTask(BaseController baseCtrl)
     {
-        switch (baseCtrl.currentTask)
+        switch (job == 1 ? BaseTask.Iron : job == 2 ? BaseTask.Oil : baseCtrl.currentTask)
         {
             case BaseTask.Iron: SetStateToMine(ResourceType.Iron); break;
             case BaseTask.Oil: SetStateToMine(ResourceType.Oil); break;
@@ -271,7 +281,7 @@ public class WorkerAbility : UnitAbility
         if (assignedBase != null) post = assignedBase.transform.position;
         else if (Protect.Active && Protect.Home(owner.tag) is { } home) post = home.transform.position;
         else return false;
-        bool mines = assignedBase != null && assignedBase.currentTask != BaseTask.Idle &&
+        bool mines = assignedBase != null && Order != BaseTask.Idle &&
                      (assignedBase.HasIronNear || assignedBase.HasOilNear);
         if (mines || (transform.position - post).sqrMagnitude < 12f) return false;
         MoveTowards(post);
@@ -294,9 +304,9 @@ public class WorkerAbility : UnitAbility
         resumeTimer += Time.deltaTime;
         if (resumeTimer < 1f) return;
         resumeTimer = 0f;
-        if (assignedBase == null || !assignedBase.isConstructed || assignedBase.currentTask == BaseTask.Idle) return;
+        if (assignedBase == null || !assignedBase.isConstructed || Order == BaseTask.Idle) return;
 
-        ResourceType wanted = assignedBase.currentTask == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
+        ResourceType wanted = Order == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
         ResourceType other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
         if (assignedBase.GetAvailableResource(wanted) != null) SetStateToMine(wanted);
         else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
@@ -680,7 +690,7 @@ public class WorkerAbility : UnitAbility
             return;
         }
 
-        BaseTask baseOrder = assignedBase.currentTask;
+        BaseTask baseOrder = Order;
         if (baseOrder == BaseTask.Idle)
         {
             SetStateToIdle(); 
@@ -819,7 +829,7 @@ public class WorkerAbility : UnitAbility
 
             // 2. 강제 채굴 시작 (기지 명령 따름)
             // 우선순위: 기지 명령(Oil/Iron) -> Iron(기본)
-            ResourceType targetRes = (newBase.currentTask == BaseTask.Oil) ? ResourceType.Oil : ResourceType.Iron;
+            ResourceType targetRes = (Order == BaseTask.Oil) ? ResourceType.Oil : ResourceType.Iron;
             
             Debug.Log($"✅ [Worker] Construction Finished at {newBase.name}. Starting mining {targetRes}.");
             

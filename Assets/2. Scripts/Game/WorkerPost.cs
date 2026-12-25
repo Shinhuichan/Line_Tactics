@@ -17,17 +17,20 @@ public static class WorkerPost
     public static bool Waiting(WorkerAbility w) => w != null && w.assignedBase == null && w.owner != null && w.owner.squadSlot < 0;
 
     // 대기 중인 일꾼을 거점에 배정한다. all이 아니면 거점에서 가장 가까운 한 명.
-    public static int Assign(BaseController home, UnitType type, bool all, string team = "Player")
+    public static int Assign(BaseController home, UnitType type, bool all, string team = "Player", int job = 0)
     {
         if (home == null || !home.CompareTag(team) || TeamMate.Owns(home)) return 0;
         if (!home.isConstructed) { Versus.Toast(team, "다 지은 거점에만 일꾼을 배정할 수 있습니다"); return 0; }
-        if (team == "Player" && Versus.Relay(NetCommand.Kind.WorkerPost, NetPlace.Of(home.transform.position), (int)type * 2 + (all ? 1 : 0))) return 0;
+        if (team == "Player" && Versus.Relay(NetCommand.Kind.WorkerPost, NetPlace.Of(home.transform.position), (int)type * 8 + job * 2 + (all ? 1 : 0))) return 0;
+        if (job == 3 && (home.buildingRace != UnitRace.Humanic || !RepairCare.Needs(home, team))) { Versus.Toast(team, "고칠 것이 없습니다"); return 0; }
         var list = Waiters(type, team, home.transform.position);
         int moved = 0;
         foreach (var w in list)
         {
             w.TransferBase(home);
-            WorkerOrders.Apply(w, home.currentTask);
+            w.job = job == 3 ? 0 : job;
+            WorkerOrders.Apply(w, job == 1 ? BaseTask.Iron : job == 2 ? BaseTask.Oil : home.currentTask);
+            if (job == 3) WorkerOrders.RepairBy(home, w);
             moved++;
             if (!all) break;
         }
@@ -44,11 +47,29 @@ public static class WorkerPost
         foreach (var w in list)
         {
             w.owner.squadSlot = index;
+            w.job = 0;
             w.SetStateToAttack();
             moved++;
             if (!all) break;
         }
         return moved;
+    }
+
+    // 거점의 칸에서 한 명을 끌어낸다. 빈손인 일꾼이 먼저. 끌어낸 일꾼은 대기한다.
+    public static bool Take(BaseController home, int job, string team = "Player")
+    {
+        if (home == null || !home.CompareTag(team) || TeamMate.Owns(home)) return false;
+        if (team == "Player" && Versus.Relay(NetCommand.Kind.WorkerTake, NetPlace.Of(home.transform.position), job)) return true;
+        WorkerAbility leaving = null;
+        foreach (var w in home.assignedWorkers)
+            if (w != null && w.Doing == job && (leaving == null || w.currentLoad == 0)) leaving = w;
+        if (leaving == null) return false;
+        leaving.StopRepair();
+        home.assignedWorkers.Remove(leaving);
+        leaving.assignedBase = null;
+        leaving.job = 0;
+        leaving.SetStateToIdle();
+        return true;
     }
 
     // 분대에서 나온 일꾼은 다시 대기한다.

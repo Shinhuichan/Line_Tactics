@@ -1,0 +1,34 @@
+// 원정과 튜토리얼: 한 판·한 장이 끝나면 로비를 거치지 않고 다음으로 이어 간다.
+public static class NextMatch
+{
+    public static string Race; // 장면이 다시 열리면 로비가 이 종족으로 바로 시작한다
+
+    public static bool Expedition => Modes.Active && Modes.Current == Modes.Kind.Expedition;
+    public static bool Lesson => Practice.Active && Practice.Completed;
+    public static bool HasLesson => Lesson && Practice.Current + 1 < Practice.All.Length;
+
+    // 원정의 다음 판(졌으면 다시 도전). rule 은 두 규칙 중 고른 것, -1 이면 지금 것.
+    public static void Battle(int rule = -1)
+    {
+        if (rule >= 0) Modes.Choose(Modes.Step, rule);
+        if (!Modes.StartExpedition()) return;
+        Race = ((UnitRace)Modes.MyRace).ToString();
+        GameManager.I.RestartGame();
+    }
+
+    public static void Chapter()
+    {
+        if (!HasLesson) return;
+        Race = GameManager.I.playerRace.ToString();
+        Practice.Current++;
+        GameManager.I.RestartGame();
+    }
+
+    // 다시 하기 단축키: 고를 것이 하나뿐일 때만 이어 간다.
+    public static void Key()
+    {
+        if (Expedition) { if (Modes.Running && Modes.Choices(Modes.Step) == null) Battle(); }
+        else if (Lesson) Chapter();
+        else GameManager.I.RestartGame();
+    }
+}

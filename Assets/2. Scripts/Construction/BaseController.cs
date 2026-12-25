@@ -486,7 +486,7 @@ public class BaseController : MonoBehaviour
     {
         if (isConstructed) return;
 
-        float progressIncrease = workAmount / constructionTime;
+        float progressIncrease = workAmount / constructionTime * (Practice.Active ? GameRules.LESSON_BUILD_SPEED : 1f);
         if (UnitController.Researched("FIELD_WORKS", tag)) progressIncrease *= 2f;
         currentProgress += progressIncrease;
 
