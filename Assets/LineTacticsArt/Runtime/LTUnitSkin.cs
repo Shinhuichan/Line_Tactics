@@ -205,8 +205,8 @@ namespace LineTacticsArt
             {
                 float step = ((Vector2)(position - lastPosition)).magnitude;
                 // 배속에서는 한 화면 사이에 멀리 가므로, 순간 이동으로 볼 거리도 그만큼 늘린다.
-                if (step < Mathf.Max(1.4f, 14f * dt)) speed = Mathf.Lerp(speed, step / dt, 1f - Mathf.Exp(-12f * dt));
-                if (speed > (walking ? 0.25f : 0.5f)) movingUntil = now + Mathf.Max(0.12f, dt * 1.5f);
+                if (step < Mathf.Max(1.4f, 14f * dt)) speed = Mathf.Lerp(speed, step / dt, 1f - Mathf.Exp(-12f * Mathf.Min(dt, Time.unscaledDeltaTime * 1.5f))); // 배속에서 한두 장 멈춘 것에 흔들리지 않게
+                if (speed > (walking ? 0.25f : 0.5f)) movingUntil = now + Mathf.Max(0.12f, Time.timeScale * 0.15f); // 배속에서도 실제 0.15초는 걷기를 유지
                 // 실제 빠르기에 발을 맞춰 미끄러져 보이지 않게 한다.
                 // 배속에서 한 번에 너무 많이 넘기면 다리가 느리거나 거꾸로 도는 것처럼 보여 끌리는 느낌이 난다.
                 walkFrame += Mathf.Min(Mathf.Min(1f, Time.unscaledDeltaTime * StridePerSecond), dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 2.6f));
