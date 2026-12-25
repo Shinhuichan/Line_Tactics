@@ -26,13 +26,18 @@ public class FogView : MonoBehaviour
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
-    // 관전 중 F8로 한 편의 시야를 겪어 볼 수 있다. -1은 전부 보기.
-    public static int Watching = -1;
+    // 관전 시야. 기본은 두 편의 시야를 합친 것(BOTH)이고, F8로 한 편의 시야나 전부 보기(-1)로 바꾼다.
+    public const int BOTH = 2;
+    public static int Watching = BOTH;
 
     private static bool Running => FogOfWar.Enabled && GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
     public static bool Active => Running && !Spectator.Active;
-    // 관전 시야: 전체 → 내 편 → 적
-    public static void NextView() => Watching = Watching >= 1 ? -1 : Watching + 1;
+    // 관전 시야: 합친 시야 → 파랑 → 빨강 → 전부
+    public static void NextView()
+    {
+        Watching = Watching == BOTH ? 0 : Watching == 0 ? 1 : Watching == 1 ? -1 : BOTH;
+        Spectator.Announce("시야: " + (Watching == BOTH ? "두 편 합침" : Watching == -1 ? "안개 없음" : Sides.Team(Watching)));
+    }
     private static int Viewer => !Running ? -1 : Spectator.Active ? Watching : 0;
 
     private void LateUpdate()
@@ -58,22 +63,23 @@ public class FogView : MonoBehaviour
         FogOfWar.Refresh();
 
         string other = me == 0 ? "Enemy" : "Player";
+        bool both = me == BOTH; // 유닛과 건물은 제 편 눈에 늘 보이므로 감출 것이 없고, 아무도 못 보는 땅만 어둡다
         foreach (var u in UnitController.activeUnits)
-            if (u != null) Apply(u.gameObject, !u.CompareTag(other) || FogOfWar.Sees(me, u.transform.position)); // 재사용된 유닛은 다시 보이게
+            if (u != null) Apply(u.gameObject, both || !u.CompareTag(other) || FogOfWar.Sees(me, u.transform.position)); // 재사용된 유닛은 다시 보이게
         foreach (var b in BaseController.activeBases)
         {
             if (b == null) continue;
-            bool known = !b.CompareTag(other) || FogOfWar.Knows(me, b);
+            bool known = both || !b.CompareTag(other) || FogOfWar.Knows(me, b);
             Apply(b.gameObject, known);
             // 알고는 있지만 지금 안 보이는 적 거점은 건물만 남기고 체력바는 감춘다.
-            if (known) Bars(b.gameObject, !b.CompareTag(other) || FogOfWar.Sees(me, b.transform.position));
+            if (known) Bars(b.gameObject, both || !b.CompareTag(other) || FogOfWar.Sees(me, b.transform.position));
         }
 
         if (drawn == FogOfWar.Version) return;
         drawn = FogOfWar.Version;
         for (int i = 0; i < pixels.Length; i++)
         {
-            float goal = FogOfWar.Cell(me, i) ? 0f : DARK * 255f;
+            float goal = (both ? FogOfWar.Cell(0, i) || FogOfWar.Cell(1, i) : FogOfWar.Cell(me, i)) ? 0f : DARK * 255f;
             pixels[i].a = (byte)Mathf.MoveTowards(pixels[i].a, goal, 70f);
         }
         texture.SetPixels32(pixels);
