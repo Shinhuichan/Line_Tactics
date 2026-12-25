@@ -2379,6 +2379,8 @@ public partial class UnitController : MonoBehaviour
     // -----------------------------------------------------------
     // 👇 [수정 1] TakeDamage 함수에서 방어력 변수 교체
     // -----------------------------------------------------------
+    public const float BIG_HIT = 35f; // 이만큼 넘게 깎이면 묵직한 타격으로 친다
+
     public void TakeDamage(float rawDamage, bool isTrueDamage = false)
     {
         if (isDead || sheltered || UnitKinds.IsCastle(unitType)) return; // 성채 유닛은 무적
@@ -2416,6 +2418,7 @@ public partial class UnitController : MonoBehaviour
         finalDamage = AngelGuard(finalDamage);
         finalDamage = DoctrineGuard(finalDamage);
         finalDamage = SecondGuard(finalDamage);
+        if (finalDamage >= BIG_HIT) Signals.Raise(Signals.Kind.Smash, transform.position);
 
         MatchStats.Damage(tag, Mathf.Min(finalDamage, currentHP + currentShield));
 

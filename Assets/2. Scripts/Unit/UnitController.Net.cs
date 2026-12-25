@@ -71,6 +71,7 @@ public partial class UnitController
         if (!isDead && hp < currentHP - 0.5f)
         {
             Signals.Raise(Signals.Kind.Hit, transform.position);
+            if (currentHP - hp >= BIG_HIT) Signals.Raise(Signals.Kind.Smash, transform.position);
             if (FloatingTextManager.I != null) FloatingTextManager.I.ShowText(transform.position, $"-{Mathf.RoundToInt(currentHP - hp)}", CompareTag("Player") ? Color.red : Color.white, 20);
         }
         maxHP = topHp;

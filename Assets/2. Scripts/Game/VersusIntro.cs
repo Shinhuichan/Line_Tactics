@@ -38,7 +38,9 @@ public class VersusIntro : MonoBehaviour
         var game = GameManager.I;
         if (game == null || !game.isGameStarted || Ltk.Font == null) { Finish(); return; }
         if (!built) Build();
+        float before = time;
         time += Mathf.Min(Time.unscaledDeltaTime, 0.05f);
+        if (before < HIT && time >= HIT) Feedback.Clash();
         if (time >= LENGTH && !(Wait?.Invoke() ?? false)) { Finish(); return; }
         Time.timeScale = 0f;
 
