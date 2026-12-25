@@ -14,6 +14,7 @@ public class LobbyUI : MonoBehaviour
 
     private Canvas canvas;
     private RectTransform root;
+    private GameObject picture; // 첫 화면과 방식 화면에 까는 로비 그림
     private string shown = "";
     private static int edits; // 설정을 바꾸면 눌린 버튼이 남지 않도록 다시 그린다(Enter가 두 번 먹는 것을 막는다)
 
@@ -110,6 +111,7 @@ public class LobbyUI : MonoBehaviour
     private void Clear()
     {
         if (root != null) Destroy(root.gameObject);
+        if (picture != null) Destroy(picture);
         root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
         // 1920x1080 배치를 화면 가운데에 둔다. 가로로 긴 휴대폰에서 왼쪽으로 쏠리지 않는다.
         root.anchorMin = root.anchorMax = root.pivot = new Vector2(0.5f, 0.5f);
@@ -145,7 +147,10 @@ public class LobbyUI : MonoBehaviour
             return;
         }
 
-        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.17f, 0.2f, 0.19f, 1f), false).rectTransform;
+        // 첫 화면은 그림을 그대로 보이고, 방식 화면은 단추가 잘 읽히게 어둡게 덮는다.
+        bool art = (Current == Screens.Home || Current == Screens.Mode) && LayPicture();
+        float dim = !art ? 1f : Current == Screens.Home ? 0f : 0.72f;
+        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.11f, 0.13f, 0.15f, dim), false).rectTransform;
         back.anchorMin = back.anchorMax = back.pivot = new Vector2(0.5f, 0.5f);
         back.anchoredPosition = Vector2.zero;
         back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
@@ -171,34 +176,72 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Protect) { DrawProtect(); return; }
         if (Current == Screens.Wardrobe) { WardrobeUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
 
-        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 800f);
-        Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
-        if (Current == Screens.Home)
-        {
-            Ltk.Button(root, 1340f, 280f, 420f, 130f, "옷장 (스킨)", Ltk.Card, Ltk.Ink, () => Go(Screens.Wardrobe), 36f);
-            Ltk.Button(panel, 60f, 130f, 480f, 130f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f);
-            Ltk.Button(panel, 60f, 278f, 480f, 76f, $"도전 과제 ({Challenge.Cleared}/{Challenge.All.Length})", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
-            Ltk.Button(panel, 60f, 364f, 480f, 76f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
-            Ltk.Button(panel, 60f, 450f, 480f, 76f, $"기록실 · 업적 {Achievements.Count}/{Achievements.All.Length}", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenArchive(), 30f);
-            // 다시 볼 경기가 있으면 백과사전과 환경설정을 한 줄로 모은다.
-            bool tape = Replay.Available;
-            Ltk.Button(panel, 60f, 536f, tape ? 236f : 480f, 76f, "백과사전", Ltk.Card, Ltk.Ink, MenuUI.ToggleCodex, 30f);
-            Ltk.Button(panel, tape ? 304f : 60f, tape ? 536f : 622f, tape ? 236f : 480f, 76f, "환경설정", Ltk.Card, Ltk.Ink, MenuUI.ToggleSettings, 30f);
-            if (tape) Ltk.Button(panel, 60f, 622f, 480f, 76f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink, () => Replay.Play(), 30f);
-            Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
-            return;
-        }
-        Mode(panel, 104f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
-        Mode(panel, 203f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
-        Mode(panel, 302f, "연습 과정", $"적이 공격하지 않는 짧은 연습, {Practice.DoneCount}/{Practice.All.Length} 완료 (3)", Ltk.Card, () => Go(Screens.Courses));
-        Mode(panel, 401f, "함께 하기", "같은 공유기의 친구와 1대1, 관전 4명까지 (4)", Ltk.Card, () => Go(Screens.Versus));
-        Mode(panel, 500f, "오늘의 전장", "날마다 정해지는 조합에 도전합니다 (5)", Ltk.Card, () => Go(Screens.Daily));
-        Mode(panel, 599f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다 (6)", Ltk.Card, () => Go(Screens.Expedition));
-        Mode(panel, 698f, "나를 지켜라!", "본진 없이 군주를 지키며 버팁니다 (7)", Ltk.Card, () => Go(Screens.Protect));
-        // 최종 보상 광고는 방식 단추 옆 빈자리에 둔다.
-        RewardAd.Make(root, 1310f, 250f, 560f, 270f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
-        RewardAd.Make(root, 1310f, 544f, 560f, 270f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
-        Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
+        if (Current == Screens.Home) { DrawHome(art); return; }
+        DrawModes();
+    }
+
+    // 승인된 시안: 로비 그림을 90 올려 보이고, 아래 띠 160에 단추를 한 줄로 둔다. 제목은 그림에 있다.
+    private void DrawHome(bool art)
+    {
+        if (!art) Ltk.Text(root, 560f, 150f, 800f, 80f, "LINE TACTICS", 56f, Ltk.Cream, TextAlignmentOptions.Center);
+        // 가로로 긴 화면에서도 띠가 끝까지 닿게 넓게 깐다.
+        Ltk.Box(root, -1040f, 916f, 4000f, 4f, Ltk.Ink, false);
+        Ltk.Box(root, -1040f, 920f, 4000f, 900f, Ltk.Paper, false);
+        Dock(40f, "도전 과제", () => Go(Screens.Challenges));
+        Dock(260f, "전략 전적표", () => ArenaUI.OpenRecords());
+        Dock(480f, "기록실", () => ArenaUI.OpenArchive());
+        Size(Ltk.Button(root, 730f, 940f, 460f, 120f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f), 56f);
+        Dock(1235f, "옷장", () => Go(Screens.Wardrobe));
+        Dock(1455f, "백과사전", MenuUI.ToggleCodex);
+        Dock(1675f, "환경설정", MenuUI.ToggleSettings);
+    }
+
+    private void Dock(float x, string name, UnityEngine.Events.UnityAction click) =>
+        Size(Ltk.Button(root, x, 958f, 205f, 84f, name, Ltk.Card, Ltk.Ink, click, 30f), 30f);
+
+    // Ltk.Text는 글씨를 세 크기로 맞춘다. 시안의 큰 단추 글씨는 따로 키운다.
+    private static void Size(Button button, float size)
+    {
+        var text = button.GetComponentInChildren<TextMeshProUGUI>();
+        text.fontSize = text.fontSizeMax = size;
+    }
+
+    // 한 창에 방식 일곱 가지를 두 줄씩 놓고, 최종 보상 광고는 오른쪽에 세운다.
+    private void DrawModes()
+    {
+        var panel = Column(100f, 110f, 1720f, 860f);
+        Ltk.Text(panel, 30f, 30f, 1660f, 60f, "방식 선택", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Mode(panel, 0, "BOT 대 BOT", Ltk.Card, () => Go(Screens.Watch));
+        Mode(panel, 1, "플레이어 대 BOT", Ltk.Gold, () => Go(Screens.Solo));
+        Mode(panel, 2, "연습 과정", Ltk.Card, () => Go(Screens.Courses));
+        Mode(panel, 3, "함께 하기", Ltk.Card, () => Go(Screens.Versus));
+        Mode(panel, 4, "오늘의 전장", Ltk.Card, () => Go(Screens.Daily));
+        Mode(panel, 5, Modes.Running ? $"원정 이어하기 {Modes.Step + 1}/{Modes.STAGES}" : "원정", Ltk.Card, () => Go(Screens.Expedition));
+        Mode(panel, 6, "나를 지켜라!", Ltk.Card, () => Go(Screens.Protect));
+        RewardAd.Make(panel, 1140f, 120f, 530f, 320f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
+        RewardAd.Make(panel, 1140f, 464f, 530f, 320f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
+        Size(Ltk.Button(panel, 40f, 756f, 205f, 72f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 30f), 30f);
+    }
+
+    private bool LayPicture()
+    {
+        var texture = Resources.Load<Texture2D>("LTArt/World/lobby");
+        if (texture == null) return false;
+        picture = new GameObject("LobbyPicture", typeof(RectTransform));
+        picture.transform.SetParent(canvas.transform, false);
+        picture.transform.SetAsFirstSibling();
+        var holder = (RectTransform)picture.transform;
+        holder.anchorMin = Vector2.zero;
+        holder.anchorMax = Vector2.one;
+        holder.offsetMin = new Vector2(0f, 180f); // 가운데가 90 올라가 아래 띠에 병사가 덜 가린다
+        holder.offsetMax = Vector2.zero;
+        var image = new GameObject("Art", typeof(RectTransform));
+        image.transform.SetParent(picture.transform, false);
+        image.AddComponent<RawImage>().texture = texture;
+        var fit = image.AddComponent<AspectRatioFitter>();
+        fit.aspectRatio = (float)texture.width / texture.height;
+        fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent; // 화면 비율이 달라도 빈틈 없이
+        return true;
     }
 
     private static int ChristmasCount() => (Modes.Cleared(0) ? 1 : 0) + (Modes.Cleared(1) ? 1 : 0) + (Modes.Cleared(2) ? 1 : 0);
@@ -582,20 +625,9 @@ public class LobbyUI : MonoBehaviour
         Ltk.Button(panel, 350f, 395f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
-    private static string LastMatch()
-    {
-        var matches = StatsDatabase.Load().matches;
-        if (matches.Count == 0) return "아직 저장된 경기가 없습니다";
-        var m = matches[matches.Count - 1];
-        return $"최근: {m.mine.race} {(m.mine.won ? "승" : "패")} (상대 {m.enemy.race}, {m.seconds / 60}분) · 총 {matches.Count}판";
-    }
-
-    private static void Mode(Transform panel, float y, string name, string about, Color color, UnityEngine.Events.UnityAction click)
-    {
-        var button = Ltk.Button(panel, 40f, y, 520f, 90f, "", color, Ltk.Ink, click).transform;
-        Ltk.Text(button, 10f, 4f, 500f, 48f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(button, 10f, 52f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
-    }
+    // 왼쪽 위부터 두 칸씩. 마지막 하나는 한 줄을 다 쓴다.
+    private static void Mode(Transform panel, int i, string name, Color color, UnityEngine.Events.UnityAction click) =>
+        Size(Ltk.Button(panel, 40f + i % 2 * 540f, 120f + i / 2 * 154f, i == 6 ? 1060f : 520f, 134f, name, color, Ltk.Ink, click, 36f), 40f);
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
 

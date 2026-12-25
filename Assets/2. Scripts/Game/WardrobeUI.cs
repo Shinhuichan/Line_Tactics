@@ -27,6 +27,7 @@ public class WardrobeUI : MonoBehaviour
 
     public static void Draw(RectTransform panel, UnityEngine.Events.UnityAction back)
     {
+        Angelic.Install(); // 로비에서는 경기를 시작하기 전이라 엔젤릭 병사 목록이 아직 없을 수 있다
         var view = panel.gameObject.AddComponent<WardrobeUI>();
         Ltk.Text(panel, 30f, 18f, 1540f, 52f, "옷장", 44f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < 3; i++)

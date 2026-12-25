@@ -49,8 +49,8 @@ public class RewardAd : MonoBehaviour
         Ltk.Text(box.transform, 16f, 10f, w - 32f, 34f, mode + " 최종 보상", 24f, Ltk.Cream, TextAlignmentOptions.Center);
         Ltk.Text(box.transform, 16f, h * 0.5f - 46f, w - 32f, 60f, snow ? "크리스마스 스킨" : "설날 스킨", 36f, Ltk.Gold, TextAlignmentOptions.Center);
         Ltk.Text(box.transform, 16f, h * 0.5f + 14f, w - 32f, 34f, goal, 24f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h - 78f, w - 32f, 30f, earned ? "획득! 그림이 준비되면 바로 입을 수 있습니다" : progress, 20f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h - 44f, w - 32f, 28f, "스킨 그림은 준비 중입니다", 19f, Ltk.Shade, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, h - 78f, w - 32f, 30f, earned ? (snow ? "획득! 옷장에서 입어 보세요" : "획득! 그림이 준비되면 바로 입을 수 있습니다") : progress, 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, h - 44f, w - 32f, 28f, snow ? "옷장에서 미리 볼 수 있습니다" : "스킨 그림은 준비 중입니다", 19f, Ltk.Shade, TextAlignmentOptions.Center);
     }
 
     private void Update()
