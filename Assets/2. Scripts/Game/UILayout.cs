@@ -332,12 +332,17 @@ public class UILayout : MonoBehaviour
             if (ui.TryGetValue("Btn_Siege", out var siege)) siege.gameObject.SetActive(false);
             if (panel.Find("LaneRow") == null) BuildLanes(panel, row);
 
-            if (panel.Find("Btn_Hold") == null)
+            // 둘째 줄은 [후퇴] [버티기] [전진], 셋째 줄은 감시탑 한 줄.
+            if (row.Find("Btn_Hold") == null)
             {
                 var go = new GameObject("Btn_Hold", typeof(RectTransform), typeof(Image), typeof(Button));
-                go.transform.SetParent(panel, false);
-                go.transform.SetSiblingIndex(row.GetSiblingIndex());
-                ((RectTransform)go.transform).sizeDelta = new Vector2(390f, 42f);
+                go.transform.SetParent(row, false);
+                ui["Btn_Hold"] = (RectTransform)go.transform;
+                if (ui.TryGetValue("Btn_Advance", out var advance))
+                {
+                    go.transform.SetSiblingIndex(advance.GetSiblingIndex()); // 후퇴와 전진 사이
+                    ((RectTransform)go.transform).sizeDelta = advance.sizeDelta;
+                }
                 go.GetComponent<Button>().onClick.AddListener(() =>
                 {
                     var hud = FindFirstObjectByType<GameHUD>();
@@ -352,11 +357,13 @@ public class UILayout : MonoBehaviour
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
                 label.text = $"버티기{Hotkeys.Key(Hotkeys.Act.Hold)}";
-                label.fontSize = 24f;
+                label.enableAutoSizing = true;
+                label.fontSizeMin = 14f;
+                label.fontSizeMax = 24f;
                 label.alignment = TextAlignmentOptions.Center;
                 label.color = new Color32(36, 34, 44, 255);
                 label.raycastTarget = false;
-                BuildTower((RectTransform)go.transform, label);
+                BuildTower(panel, row);
             }
         }
     }
@@ -418,17 +425,13 @@ public class UILayout : MonoBehaviour
     private Button towerButton;
     private TextMeshProUGUI towerLabel;
 
-    // 버티기 단추의 오른쪽 절반은 감시탑 단추다. 중앙 거점을 지으면 눌린다.
-    private void BuildTower(RectTransform hold, TextMeshProUGUI holdLabel)
+    // 감시탑 단추는 지휘 창의 한 줄을 다 쓴다. 중앙 거점을 지으면 눌린다.
+    private void BuildTower(RectTransform panel, RectTransform after)
     {
-        ((RectTransform)holdLabel.transform).anchorMax = new Vector2(0.5f, 1f);
         var go = new GameObject("Btn_Tower", typeof(RectTransform), typeof(Image), typeof(Button));
-        go.transform.SetParent(hold, false);
-        var rect = (RectTransform)go.transform;
-        rect.anchorMin = new Vector2(0.5f, 0f);
-        rect.anchorMax = Vector2.one;
-        rect.offsetMin = new Vector2(2f, 0f);
-        rect.offsetMax = Vector2.zero;
+        go.transform.SetParent(panel, false);
+        go.transform.SetSiblingIndex(after.GetSiblingIndex() + 1);
+        ((RectTransform)go.transform).sizeDelta = new Vector2(390f, 40f);
         towerButton = go.GetComponent<Button>();
         towerButton.onClick.AddListener(() => { if (TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleTower(); });
         towerLabel = new GameObject("Text", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
@@ -436,7 +439,8 @@ public class UILayout : MonoBehaviour
         var area = (RectTransform)towerLabel.transform;
         area.anchorMin = Vector2.zero;
         area.anchorMax = Vector2.one;
-        area.offsetMin = area.offsetMax = Vector2.zero;
+        area.offsetMin = new Vector2(6f, 2f);
+        area.offsetMax = new Vector2(-6f, -2f);
         if (font != null) towerLabel.font = font;
         towerLabel.enableAutoSizing = true;
         towerLabel.fontSizeMin = 14f;
@@ -516,7 +520,7 @@ public class UILayout : MonoBehaviour
         if (towerButton == null) return;
         bool open = RoadPath.CrossOpen("Player"), watching = TacticalCommandManager.I.watching;
         towerButton.interactable = open;
-        towerLabel.text = !open ? "감시탑: 중앙 거점 필요" : watching ? $"감시탑 {AtTower()}명{Hotkeys.Key(Hotkeys.Act.Tower)}" : $"감시탑으로{Hotkeys.Key(Hotkeys.Act.Tower)}";
+        towerLabel.text = !open ? "중앙 거점을 지으면 감시탑이 열려요" : watching ? $"감시탑 {AtTower()}명{Hotkeys.Key(Hotkeys.Act.Tower)}" : $"감시탑으로{Hotkeys.Key(Hotkeys.Act.Tower)}";
         towerLabel.color = !open ? new Color32(120, 115, 110, 255) : watching ? new Color32(190, 30, 20, 255) : new Color32(36, 34, 44, 255);
     }
 
