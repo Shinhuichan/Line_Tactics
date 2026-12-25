@@ -80,6 +80,7 @@ public static class WorkerShelter
             if (b == null || !b.isConstructed) continue;
             bool losing = pushed.Contains(b), holding = !(b.CompareTag("Player") && TeamMate.Owns(b)) && Holding(b); // 내 버티기 명령은 아군 일꾼에게 닿지 않는다
             var safe = losing ? Safe(b) : null;
+            bool bare = losing && safe == null && Unguarded(b);
 
             foreach (var w in b.assignedWorkers.ToArray())
             {
@@ -93,7 +94,16 @@ public static class WorkerShelter
                     if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
                     Move(w, safe);
                 }
-                else if (losing || holding) w.shelter = b;
+                else if (losing || holding)
+                {
+                    // 봇: 막을 것이 하나도 없는 거점에서 모두 숨으면 철이 끊겨 끝까지 못 막는다. 적이 바로 옆에 온 일꾼만 숨는다.
+                    if (losing && bare && !Near(w.owner, DANGER))
+                    {
+                        w.shelter = null;
+                        if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
+                    }
+                    else w.shelter = b;
+                }
                 else
                 {
                     w.shelter = null;
@@ -102,6 +112,22 @@ public static class WorkerShelter
                 }
             }
         }
+    }
+
+    private const float DANGER = 3f;
+
+    private static bool Unguarded(BaseController b)
+    {
+        int bit = b.CompareTag("Enemy") ? 2 : 1;
+        bool bot = bit == 2 ? !Versus.Human("Enemy") : PlayerBot.AutoPlaying;
+        return bot && (BotHelpers.GuardTeams & bit) != 0 && SpawnManager.CastleCount(b) == 0;
+    }
+
+    private static bool Near(UnitController worker, float range)
+    {
+        foreach (var u in UnitController.activeUnits)
+            if (Fighter(u) && !u.CompareTag(worker.tag) && (u.transform.position - worker.transform.position).sqrMagnitude < range * range) return true;
+        return false;
     }
 
     // 가장 가까운 안전한 거점. 캘 자원이 있는 곳을 먼저 고른다.
