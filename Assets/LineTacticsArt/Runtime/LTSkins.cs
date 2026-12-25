@@ -97,6 +97,38 @@ namespace LineTacticsArt
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void Reset() { readAt = -1f; shown.Clear(); }
 
+        // 옷장용 정면 그림(낮은 카메라). 동작 하나가 한 줄이고 ArtSource/front.py 가 굽는다.
+        const float FrontElevation = 10f, FrontMargin = 1.16f;
+        static readonly System.Collections.Generic.Dictionary<string, Sprite[]> fronts = new System.Collections.Generic.Dictionary<string, Sprite[]>();
+
+        /// <summary>유닛의 정면 모습. 그림이 없으면 null.</summary>
+        public static Sprite FrontSprite(UnitType type, string skin, Anim anim, int frame) =>
+            Table.Find(type, out UnitSheet sheet) ? Front(sheet, skin, anim, frame) : null;
+
+        /// <summary>군주의 정면 모습. 그림이 없으면 null.</summary>
+        public static Sprite MonarchFront(UnitRace race, string skin, Anim anim, int frame) => Front(Table.Lord(race), skin, anim, frame);
+
+        static Sprite Front(UnitSheet sheet, string skin, Anim anim, int frame)
+        {
+            string path = "LTArt/Front/" + (string.IsNullOrEmpty(skin) ? "" : Folder(skin)) + sheet.name + "_" + anim.ToString().ToLowerInvariant();
+            if (!fronts.TryGetValue(path, out Sprite[] frames) || (frames != null && frames[0] == null))
+            {
+                Texture2D tex = Resources.Load<Texture2D>(path);
+                frames = null;
+                if (tex != null)
+                {
+                    int count = Library.Frames[(int)anim], w = tex.width / count;
+                    float ortho = sheet.ortho * FrontMargin;
+                    var pivot = new Vector2(0.5f, 0.5f - sheet.centerZ * Mathf.Cos(FrontElevation * Mathf.Deg2Rad) / ortho);
+                    frames = new Sprite[count];
+                    for (int i = 0; i < count; i++)
+                        frames[i] = Sprite.Create(tex, new Rect(i * w, 0, w, tex.height), pivot, w / ortho, 0, SpriteMeshType.FullRect);
+                }
+                fronts[path] = frames;
+            }
+            return frames == null ? null : frames[Mathf.Clamp(frame, 0, frames.Length - 1)];
+        }
+
         public static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
 
         internal static UnitSheet Dress(UnitSheet s, string skin) =>

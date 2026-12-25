@@ -71,3 +71,6 @@
 
 ## 건설 단계 그림
 `Resources/LTArt/Buildings[/Xmas|/Seol]/{이름}_build.png`(4칸: 터 닦기, 1/4, 절반, 3/4). 굽기 `ArtSource/construct.py bake base|xmas|seol`. 새 건물은 NAMES 에 넣고 굽는다.
+
+## 옷장 정면 그림
+`Resources/LTArt/Front[/Xmas|/Seol]/{이름}_{동작}.png`(한 줄). 굽기 `ArtSource/front.py bake base|xmas|seol 이름...`. 새 유닛을 추가하면 함께 굽는다.

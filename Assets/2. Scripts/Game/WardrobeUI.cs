@@ -83,8 +83,9 @@ public class WardrobeUI : MonoBehaviour
         Ltk.Box(panel, 1200f, 160f, 360f, 520f, Ltk.Shade);
         if (drawn)
         {
-            view.buildings.Add((Picture(panel, 1220f, 170f, 320f, 250f), false));
-            view.buildings.Add((Picture(panel, 1260f, 430f, 240f, 200f), true));
+            // 그림이 정사각이라 칸도 정사각이어야 가운데에 온다(그림은 칸의 왼쪽 위 기준으로 줄어든다).
+            view.buildings.Add((Picture(panel, 1255f, 170f, 250f, 250f), false));
+            view.buildings.Add((Picture(panel, 1280f, 430f, 200f, 200f), true));
             Ltk.Text(panel, 1200f, 636f, 360f, 30f, "본진과 거점", 20f, Ltk.Ink, TextAlignmentOptions.Center);
         }
 
@@ -132,7 +133,8 @@ public class WardrobeUI : MonoBehaviour
             if (image == null) continue;
             var anim = motion;
             int frame = (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim];
-            var sprite = Skins.UnitSprite(type, look, anim, 0, frame);
+            // 옷장에서는 얼굴이 보이는 정면 그림을 쓰고, 없으면 게임 그림의 아래 방향을 쓴다.
+            var sprite = Skins.FrontSprite(type, look, anim, frame) ?? Skins.UnitSprite(type, look, anim, 0, frame);
             // 그 동작이 없는 유닛은 대기 모습으로 둔다.
             if (sprite == null) sprite = Skins.UnitSprite(type, look, Anim.Idle, 0, (int)(time * Library.Fps[0]) % Library.Frames[0]);
             image.sprite = sprite;
@@ -142,7 +144,8 @@ public class WardrobeUI : MonoBehaviour
         if (lord != null)
         {
             var anim = lordMotion < 0 ? motion : LordMotions[lordMotion].anim;
-            var sprite = Skins.MonarchSprite((UnitRace)race, look, anim, 0, (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim]);
+            int step = (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim];
+            var sprite = Skins.MonarchFront((UnitRace)race, look, anim, step) ?? Skins.MonarchSprite((UnitRace)race, look, anim, 0, step);
             lord.sprite = sprite;
             lord.enabled = sprite != null;
             if (sprite != null) Stand(lord.rectTransform, sprite, MONARCH_SCALE, new Vector2(1060f, 465f));
