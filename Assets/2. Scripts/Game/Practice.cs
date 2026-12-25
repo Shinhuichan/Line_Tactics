@@ -347,8 +347,8 @@ public class Practice : MonoBehaviour
                 Do("우리 성 위의 버티기 단추를 눌러 보렴.", "hold", () => LaneHold.IsHeld(0) || LaneHold.IsHeld(1) ||
                    TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege, () => GiveArmy(8)),
                 Say("버티는 동안 병사들은 푹 쉬면서 상처가 나아. 다시 누르면 밖으로 나온단다.", "hold")),
-            About("길목 건물", "길에 튼튼한 문을 세우는 법, 알려 줄까?", "길목 건물은 일꾼이 가서 지어.", null,
-                Do("이 단추를 누르고 우리 성 옆 빛나는 자리를 골라 봐. 일꾼이 가서 뚝딱 지을 거야.", "work", () => Me.works > mark, () => mark = Me.works),
+            About("길목 건물", "길에 튼튼한 문을 세우는 법, 알려 줄까?", "길목 건물은 일꾼이 가서 지어. 일꾼이 없으면 먼저 뽑아야 해.", null,
+                Do("건물은 일꾼이 가야 지어져. 일꾼이 없으면 먼저 뽑으렴. 이 단추를 누르고 성 옆 빛나는 자리를 골라 봐.", "work", () => Me.works > mark, () => mark = Me.works),
                 Say("다 지어질 때까지는 적을 못 막아. 미리미리 지어 두렴.")),
             About("전장의 안개", "어두운 곳의 비밀, 알려 줄까?", "내 병사나 건물이 없는 곳은 안 보여.", null,
                 Say("우리 친구들이 없는 곳은 안개에 가려져 보이지 않아. 궁금하면 병사를 보내 봐야 해.")),
