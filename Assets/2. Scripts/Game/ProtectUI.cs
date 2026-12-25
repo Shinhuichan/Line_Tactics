@@ -31,7 +31,8 @@ public class ProtectUI : MonoBehaviour
         var game = GameManager.I;
         var protect = Protect.I;
         bool on = Protect.Active && game != null && game.isGameStarted && protect != null && protect.Monarch != null;
-        if (canvas != null) canvas.gameObject.SetActive(on && !game.IsGameOver);
+        // 업그레이드 창이나 설정·백과사전이 열리면 덮지 않도록 감춘다(기술 단축키는 그대로).
+        if (canvas != null) canvas.gameObject.SetActive(on && !game.IsGameOver && !GameSettings.WindowOpen && !GameSettings.MenuOpen);
         if (crown != null) crown.gameObject.SetActive(on && !game.IsGameOver);
         if (!on || Ltk.Font == null) return;
         if (!built) Build();
