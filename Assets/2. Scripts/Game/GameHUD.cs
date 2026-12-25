@@ -1041,6 +1041,7 @@ public class GameHUD : MonoBehaviour
     {
         var build = ConstructionManager.I;
         if (Spectator.Locked || helpOpen || Camera.main == null || build == null || RoadWorks.Placing) return;
+        if (Time.timeScale == 0f) return; // 일시정지 창·지난 알림·설명 창 위에 겹치지 않게
         if (SpawnManager.I != null && SpawnManager.I.PlacingDefense) return;
         var data = build.GetOutpostData(GameManager.I.playerRace);
         if (data == null || ResourceManager.I == null) return;
@@ -1049,11 +1050,13 @@ public class GameHUD : MonoBehaviour
             if (spot == null || spot.isOccupied || !spot.Allows("Player") || TeamMate.Owns(spot) || string.IsNullOrEmpty(spot.owner) && !ArmyAt(spot.transform.position)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(spot.transform.position);
             if (at.x < 0f || at.x > Screen.width) continue;
-            var rect = new Rect(ScreenFit.ToHud(at).x - 120f, ScreenFit.ToHud(at).y - 22f, 240f, 44f);
-            if (Covers(rect)) continue;
             bool afford = ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+            string label = afford ? $"여기에 거점 짓기 · 철 {data.ironCost}" : $"거점 짓기: 철 {data.ironCost} 필요";
+            float width = Mathf.Max(240f, GUI.skin.button.CalcSize(new GUIContent(label)).x + 36f); // 글자가 잘리지 않는 폭
+            var rect = new Rect(ScreenFit.ToHud(at).x - width * 0.5f, ScreenFit.ToHud(at).y - 22f, width, 44f);
+            if (Covers(rect)) continue;
             GUI.enabled = afford;
-            if (HudBlock.Button(rect, afford ? $"여기에 거점 짓기 · 철 {data.ironCost}" : $"거점 짓기: 철 {data.ironCost} 필요"))
+            if (HudBlock.Button(rect, label))
             {
                 TakeCommand();
                 if (build.TryBuildAt(spot)) AddAlert("거점 건설 지시", spot.transform.position.y, spot.transform.position.x);
