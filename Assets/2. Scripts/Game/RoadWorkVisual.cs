@@ -124,14 +124,14 @@ public class RoadWorkVisual : MonoBehaviour
         return outpostSize = renderer.sprite.bounds.size.x * renderer.transform.lossyScale.x * 1.5f;
     }
 
-    // 스킨을 입은 편의 길목 건물은 Work_* 대신 Xmas/Work_* 를 쓴다. Draw 가 건물마다 정해 둔다.
+    // 스킨을 입은 편의 길목 건물은 Work_* 대신 스킨 폴더(Xmas/, Seol/)의 Work_* 를 쓴다. Draw 가 건물마다 정해 둔다.
     private static string dressed = "";
 
     private static Sprite Picture(string name, int frames, float ortho, float centerZ, int frame)
     {
-        if (dressed == Skins.Christmas)
+        if (dressed.Length > 0)
         {
-            var skin = Library.Sheet($"LTArt/Buildings/Xmas/Work_{name}_idle", 1, frames, ortho * Skins.BuildingMargin, centerZ);
+            var skin = Library.Sheet($"LTArt/Buildings/{Skins.Folder(dressed)}Work_{name}_idle", 1, frames, ortho * Skins.BuildingMargin, centerZ);
             if (skin != null) return skin[frame % frames];
         }
         var sheet = Library.Sheet($"LTArt/Buildings/Work_{name}_idle", 1, frames, ortho, centerZ);

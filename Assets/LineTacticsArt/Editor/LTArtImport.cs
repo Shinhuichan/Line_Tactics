@@ -45,6 +45,13 @@ namespace LineTacticsArt.EditorTools
         [MenuItem("LineTactics Art/크리스마스 스킨 끄기 (시험용)")]
         static void XmasOff() => Xmas(false);
 
+        [MenuItem("LineTactics Art/설날 스킨 켜기 (시험용)")]
+        static void SeolOn()
+        {
+            foreach (UnitRace race in System.Enum.GetValues(typeof(UnitRace))) Skins.Set(race, Skins.NewYear);
+            Debug.Log("설날 스킨을 켰습니다. 내 편에 적용됩니다. 끄기는 '크리스마스 스킨 끄기'입니다.");
+        }
+
         static void Xmas(bool on)
         {
             foreach (UnitRace race in System.Enum.GetValues(typeof(UnitRace))) Skins.Set(race, on ? Skins.Christmas : "");
