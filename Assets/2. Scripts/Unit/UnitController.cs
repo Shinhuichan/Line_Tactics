@@ -631,6 +631,8 @@ public partial class UnitController : MonoBehaviour
 
         // 2. 종족 특성
         HandleRaceTraits();
+        // 목책에 막히면 후퇴·버티기 중이든 무엇보다 먼저 목책을 친다. 그냥 두면 밀고 밀려나기를 되풀이한다.
+        if (BreakBarrier()) return;
         if (TickAngel()) return;
         TickSecond();
 
@@ -640,7 +642,6 @@ public partial class UnitController : MonoBehaviour
         if (TickRecovery()) return;
         if (CheckAndProcessSiege()) return;
         if (CheckLaneHold()) return;
-        if (BreakBarrier()) return;
 
         // 4. 스킬(Ability) 업데이트
         if (myAbility != null)

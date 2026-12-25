@@ -8,6 +8,7 @@ public partial class UnitController
     private float workAge;
     private UnitController blocker;
     private float blockedAt;
+    private Vector3 blockedAlong;
     private Vector3 barrierFrom;
     private bool hasBarrierFrom;
 
@@ -100,16 +101,22 @@ public partial class UnitController
                 transform.position = p;
                 if (rb != null) rb.position = p; // 물리 갱신이 되돌리지 않게
                 blocker = wall;
+                blockedAlong = seg.along;
                 blockedAt = Time.time;
             }
         barrierFrom = p;
         hasBarrierFrom = true;
     }
 
-    // 막혔으면 사거리의 적을, 없으면 목책을 친다.
+    // 막혔으면 사거리의 적을, 없으면 목책을 친다. 때릴 수 없는 병력은 그 앞에서 기다린다.
+    // 멈춘 동안에는 다시 밀리지 않으므로 목책 곁에 있으면 잠시 막힌 것으로 본다. 그 뒤 한 번 다시 걸어 본다(명령이 바뀌었을 수 있다).
+    private const float STUCK_HOLD = 1.5f, STUCK_NEAR = 1.2f;
+
     private bool BreakBarrier()
     {
-        if (blocker == null || blocker.isDead || Time.time - blockedAt > 0.3f) return false;
+        if (isFlyingUnit || blocker == null || blocker.isDead || !blocker.gameObject.activeInHierarchy || Time.time - blockedAt > STUCK_HOLD) return false;
+        Vector3 off = transform.position - blocker.transform.position;
+        if (Mathf.Abs(off.x * blockedAlong.x + off.y * blockedAlong.y) > STUCK_NEAR) return false;
         StopMoving();
         var foe = FindBestTarget();
         var target = foe != null ? foe : blocker.gameObject;
