@@ -18,6 +18,7 @@ public static class RoadPath
     public static Vector3 Clamp(Vector3 p, bool cross = false)
     {
         if (!Enabled) return p;
+        if (Protect.Active) return ProtectMap.Clamp(p);
         Vector2 at = p, best = at;
         float nearest = float.MaxValue;
         if (cross && Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.LANE_X, LaneMap.LANE_X), 0f), EDGE, ref best, ref nearest)) return p;
@@ -49,6 +50,7 @@ public static class RoadPath
     // 중앙 거점을 하나라도 다 지은 편만 들어설 수 있다.
     public static bool CrossOpen(string tag)
     {
+        if (Protect.Active) return true;
         if (LaneMap.Team) return true; // 팀전은 서로 돕기 쉽도록 처음부터 열려 있다.
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(tag) && ConstructionManager.IsCenter(b.transform.position)) return true;
@@ -56,7 +58,7 @@ public static class RoadPath
     }
 
     // 중앙 거점 원 바깥의 연결 길 위인가(갈래와 겹치지 않는 부분)
-    public static bool InCross(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
+    public static bool InCross(Vector3 p) => !Protect.Active && Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
 
     private static bool InHomeLink(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - HALF_WIDTH && Mathf.Abs(Mathf.Abs(p.y) - END) <= HALF_WIDTH;
 
@@ -83,6 +85,7 @@ public static class RoadPath
     // from에서 to로 갈 때 지금 향해야 할 지점. preferred는 어느 갈래도 아닐 때 고를 쪽(-1, 1).
     public static Vector3 Next(Vector3 from, Vector3 to, int preferred, bool cross = false)
     {
+        if (Enabled && Protect.Active) return ProtectMap.Next(from, to);
         if (!Enabled || (to - from).sqrMagnitude <= NEAR * NEAR) return to;
         int fromSide = SideOf(from.x), toSide = SideOf(to.x);
         if (LaneMap.Team && InHomeLink(from)) // 뒷길 위: 가려는 갈래 쪽으로 빠져나간다.

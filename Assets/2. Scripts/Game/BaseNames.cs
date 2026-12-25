@@ -24,6 +24,15 @@ public static class BaseNames
         return (b.CompareTag("Player") ? "" : "적 ") + name;
     }
 
+    // 어느 편의 눈으로 부를 때: 그 편의 상대 건물에만 "적"을 붙인다(관전의 분대 칸).
+    public static string For(BaseController b, string viewerTag)
+    {
+        string name = Of(b);
+        if (b == null) return name;
+        if (name.StartsWith("적 ")) name = name.Substring(2);
+        return (b.CompareTag(viewerTag) ? "" : "적 ") + name;
+    }
+
     // 길목 건물
     public static string Of(UnitController work, string name) =>
         (work.CompareTag("Player") ? "" : "적 ") + name + " " + Number(work, work.tag + name);

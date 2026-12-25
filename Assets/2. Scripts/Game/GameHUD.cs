@@ -462,8 +462,13 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (수비병 {seen.castles}명 함께 잃음)" : "")}", seen.y, seen.at.x);
-            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
+            if (Spectator.Active)
+            {
+                if (seen.mine || !FogView.Active || FogOfWar.Sees(0, seen.at))
+                    AddAlert($"{Spectator.SideName(seen.mine ? 0 : 1)} {(seen.name.StartsWith("적 ") ? seen.name.Substring(2) : seen.name)}이(가) 부서졌습니다", seen.y, seen.at.x);
+            }
+            else if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (수비병 {seen.castles}명 함께 잃음)" : "")}", seen.y, seen.at.x);
+            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"{seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
         // 수리가 끝난 내 건물은 한 번 알려 준다.
         foreach (var b in BaseController.activeBases)

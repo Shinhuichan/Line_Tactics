@@ -56,7 +56,7 @@ public static class ArmySquads
 
     public static bool IsArmy(UnitController u, string team = "Player")
     {
-        return u != null && !u.isDead && !u.isDecoy && u.CompareTag(team) && !u.mate && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) &&
+        return u != null && !u.isDead && !u.isDecoy && u.CompareTag(team) && !u.mate && !u.monarch && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) &&
                !UnitKinds.IsWorker(u.unitType);
     }
 

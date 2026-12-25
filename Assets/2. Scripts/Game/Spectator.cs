@@ -1341,7 +1341,7 @@ public class Spectator : MonoBehaviour
                 var squad = BotSquads.Get(team, i);
                 string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
                               squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
-                string where = squad.target != null ? BaseNames.Of(squad.target) : "";
+                string where = squad.target != null ? BaseNames.For(squad.target, team == 0 ? "Player" : "Enemy") : "";
                 DrawGroup(team, i, army.Where(u => u.botSquad == i && !u.botTower && !u.mate).ToList(), SquadName(team, i), $"{task} {where}");
                 if (ShownSquad(team) == i) squadBack[head].color = Ltk.Gold; // 따라보는 분대
                 continue;

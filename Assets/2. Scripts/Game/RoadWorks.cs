@@ -134,13 +134,23 @@ public static class RoadWorks
 
     public static bool CanBuild(string team, Segment seg) => !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
 
+    // 적 병력이 올라선 길목에는 짓지 못한다. 짓던 것은 그대로 둔다. 숨은 적은 세지 않는다(위치가 드러나지 않게).
+    public const float BLOCK_RANGE = 4f;
+    public static bool Blocked(string team, Segment seg)
+    {
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && !u.isStealthed && u.gameObject.activeInHierarchy && !u.CompareTag(team) && !u.IsStaticUnit &&
+                ((Vector2)(u.transform.position - seg.at)).sqrMagnitude <= BLOCK_RANGE * BLOCK_RANGE) return true;
+        return false;
+    }
+
     public static bool Affordable(string team) =>
         team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(Price, 0)
                         : ResourceManager.I != null && ResourceManager.I.CheckCost(Price, 0);
 
     public static bool Build(string team, Segment seg)
     {
-        if (GameManager.I == null || PoolManager.I == null || seg == null || !CanBuild(team, seg) || !Affordable(team)) return false;
+        if (GameManager.I == null || PoolManager.I == null || seg == null || !CanBuild(team, seg) || Blocked(team, seg) || !Affordable(team)) return false;
         var unitData = DataOf(Race(team));
         if (unitData == null) return false;
         if (Worker(team, seg.at) == null) return false; // 지으러 보낼 일꾼이 있어야 한다
@@ -166,6 +176,7 @@ public static class RoadWorks
     public static bool Order(string team, Segment seg)
     {
         if (seg == null || !CanBuild(team, seg)) return false;
+        if (Blocked(team, seg)) { Versus.Toast(team, "길목에 적이 있어 지을 수 없습니다"); return false; }
         if (!Affordable(team)) { Versus.Toast(team, $"자원이 부족합니다 (철 {Price})"); return false; }
         if (Worker(team, seg.at) == null) { Versus.Toast(team, "지으러 보낼 일꾼이 없습니다"); return false; }
         return Build(team, seg);
@@ -270,7 +281,7 @@ public static class RoadWorks
         float forward = team == "Enemy" ? -1f : 1f;
         Segment best = null;
         foreach (var s in Segments)
-            if (CanBuild(team, s) && (best == null || s.at.y * forward > best.at.y * forward)) best = s;
+            if (CanBuild(team, s) && !Blocked(team, s) && (best == null || s.at.y * forward > best.at.y * forward)) best = s;
         if (best != null) Build(team, best);
     }
 }

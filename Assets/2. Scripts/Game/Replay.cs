@@ -180,7 +180,7 @@ public static class Replay
     private static void TickRecord()
     {
         var game = GameManager.I;
-        if (!game.isGameStarted || Versus.Active || LaneMap.Team || SpawnManager.I == null || EnemyResourceManager.I == null) return;
+        if (!game.isGameStarted || Versus.Active || LaneMap.Team || Protect.Active || SpawnManager.I == null || EnemyResourceManager.I == null) return;
         if (recording == null)
         {
             if (game.IsGameOver) return;

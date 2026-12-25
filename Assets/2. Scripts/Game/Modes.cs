@@ -5,7 +5,7 @@ using UnityEngine;
 // 결과는 전적, 업적, 도전 별에 섞지 않고 여기에만 남긴다.
 public static class Modes
 {
-    public enum Kind { None, Daily, Expedition }
+    public enum Kind { None, Daily, Expedition, Protect }
     public static Kind Current = Kind.None;
     public static bool Active => Current != Kind.None && !Arena.Enabled;
 
@@ -114,6 +114,15 @@ public static class Modes
     // ── 경기 ─────────────────────────────
     private static int playingStep;
 
+    private static int protectRace, protectEnemy;
+
+    public static void StartProtect(int race)
+    {
+        protectRace = race;
+        protectEnemy = new System.Random().Next(3);
+        Current = Kind.Protect;
+    }
+
     public static void StartDaily()
     {
         daily = Of(Today);
@@ -131,10 +140,10 @@ public static class Modes
         return true;
     }
 
-    public static int MyRace => Current == Kind.Daily ? daily.mine : Race;
-    public static int EnemyRace => !Active ? -1 : Current == Kind.Daily ? daily.enemy : StepEnemy(playingStep);
-    public static int Rule => !Active ? -1 : Current == Kind.Daily ? daily.rule : StepRule(playingStep);
-    public static Difficulty.Level Level => Current == Kind.Daily ? Difficulty.Level.Normal : StepLevel(playingStep);
+    public static int MyRace => Current == Kind.Daily ? daily.mine : Current == Kind.Protect ? protectRace : Race;
+    public static int EnemyRace => !Active ? -1 : Current == Kind.Daily ? daily.enemy : Current == Kind.Protect ? protectEnemy : StepEnemy(playingStep);
+    public static int Rule => !Active || Current == Kind.Protect ? -1 : Current == Kind.Daily ? daily.rule : StepRule(playingStep);
+    public static Difficulty.Level Level => Current == Kind.Daily || Current == Kind.Protect ? Difficulty.Level.Normal : StepLevel(playingStep);
     public static int EnemyPlan => Active && Current == Kind.Daily ? daily.plan : -1;
 
     public static string Line
@@ -142,6 +151,7 @@ public static class Modes
         get
         {
             if (!Active) return null;
+            if (Current == Kind.Protect) return "나를 지켜라!   군주가 쓰러지면 끝";
             string head = Current == Kind.Daily ? "오늘의 전장" : $"원정 {playingStep + 1}/{STAGES}";
             return head + "   " + (Rule < 0 ? Difficulty.Name(Level) : Challenge.All[Rule].rule);
         }
@@ -153,6 +163,7 @@ public static class Modes
     {
         Result = "";
         if (!Active) return;
+        if (Current == Kind.Protect) { Result = global::Protect.Record(protectRace, seconds); return; }
         if (Current == Kind.Daily)
         {
             int best = Best(daily.seed);
