@@ -425,10 +425,13 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
         (playerDefOilCost, oil) = (oil, playerDefOilCost);
     }
 
+    public void RefreshSpawnPoints() => FindSpawnPoints();
+
     void FindSpawnPoints()
     {
         GameObject pBase = Protect.Home("Player");
         if (pBase != null) playerSpawnPoint = pBase.transform;
+        if (Protect.Entry != null) playerSpawnPoint = Protect.Entry;
 
         GameObject eBase = GameObject.FindGameObjectWithTag("Enemy");
         if (eBase != null) enemySpawnPoint = eBase.transform;

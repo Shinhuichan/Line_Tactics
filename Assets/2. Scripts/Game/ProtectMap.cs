@@ -5,7 +5,7 @@ using UnityEngine;
 public static class ProtectMap
 {
     public const int GATE = 0, A = 1, B = 2, C = 3, D = 4, E = 5, F = 6, TOWER = 7, FRONT = 8,
-                     J4 = 9, J5 = 10, G1 = 11, G3 = 12, G4 = 13, G5 = 14;
+                     J4 = 9, J5 = 10, G1 = 11, G3 = 12, G4 = 13, G5 = 14, ENTRY = 15;
 
     private static readonly float X = LaneMap.LANE_X, Y = LaneMap.BEND, END = LaneMap.END;
     private const float SIDE = 21f, MID = -10f, EDGE = 2.7f;
@@ -14,26 +14,26 @@ public static class ProtectMap
     {
         new Vector2(0f, -END), new Vector2(-X, -Y), new Vector2(X, -Y), new Vector2(-X, 0f), new Vector2(X, 0f),
         new Vector2(-X, Y), new Vector2(X, Y), new Vector2(0f, 0f), new Vector2(0f, END),
-        new Vector2(-X, MID), new Vector2(X, MID), new Vector2(-SIDE, Y), new Vector2(SIDE, Y), new Vector2(-SIDE, MID), new Vector2(SIDE, MID),
+        new Vector2(-X, MID), new Vector2(X, MID), new Vector2(-SIDE, Y), new Vector2(SIDE, Y), new Vector2(-SIDE, MID), new Vector2(SIDE, MID), new Vector2(0f, -END - 12f),
     };
 
     private static readonly int[,] Edges =
     {
         { GATE, A }, { A, J4 }, { J4, C }, { C, E }, { E, FRONT },
-        { GATE, B }, { B, J5 }, { J5, D }, { D, F }, { F, FRONT },
-        { C, TOWER }, { TOWER, D }, { GATE, TOWER }, { TOWER, FRONT },
+        { ENTRY, GATE }, { GATE, B }, { B, J5 }, { J5, D }, { D, F }, { F, FRONT },
+        { C, TOWER }, { TOWER, D }, { TOWER, FRONT },
         { E, G1 }, { F, G3 }, { J4, G4 }, { J5, G5 },
     };
 
     // 지금 맵에는 없어서 새로 깔아야 하는 길
-    public static readonly int[,] NewRoads = { { GATE, TOWER }, { TOWER, FRONT }, { E, G1 }, { F, G3 }, { J4, G4 }, { J5, G5 } };
+    public static readonly int[,] NewRoads = { { ENTRY, GATE }, { TOWER, FRONT }, { E, G1 }, { F, G3 }, { J4, G4 }, { J5, G5 } };
 
     // 적이 나오는 길목: ① ② ③ ④ ⑤
     public static readonly int[] Gates = { G1, FRONT, G3, G4, G5 };
     public static readonly float[] GateOpens = { 0f, 0f, 300f, 900f, 900f };
 
     public static string SpotName(int node) =>
-        node == GATE ? "증원 길목" : node == TOWER ? "감시탑" : node >= A && node <= F ? "거점 " + "ABCDEF"[node - A] : "길";
+        node == GATE ? "시작 거점" : node == TOWER ? "감시탑" : node >= A && node <= F ? "거점 " + "ABCDEF"[node - A] : "길";
 
     private static float Radius(int node) => node == GATE || node == FRONT ? 8f : node >= A && node <= F ? 7f : node >= G1 ? 4f : node == TOWER ? 4f : 0f;
 

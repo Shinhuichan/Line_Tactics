@@ -72,7 +72,6 @@ public partial class UnitController
         Vector3 at = transform.position;
         // 길이 닫혀도 이미 연결 길 위에 있는 유닛은 순간이동시키지 않고 걸어 나오게 한다.
         Vector3 on = RoadPath.Clamp(at, RoadPath.InCross(at) || CrossOpen);
-        if (Protect.Active && CompareTag("Enemy")) on = Protect.KeepFromGate(on);
         if (on.x != at.x || on.y != at.y) transform.position = on;
     }
 

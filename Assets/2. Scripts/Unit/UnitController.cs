@@ -734,7 +734,7 @@ public partial class UnitController : MonoBehaviour
         }
         else if (!isManualMove && !IsStaticUnit && Escorting())
         {
-            MoveToPosition(Protect.EscortSpot(this)); // 명령이 없는 병력은 군주를 호위한다.
+            Escort(canAttack); // 명령이 없는 병력은 군주를 호위한다.
         }
         else if (!isManualMove && !IsStaticUnit && DriveBotSquad())
         {

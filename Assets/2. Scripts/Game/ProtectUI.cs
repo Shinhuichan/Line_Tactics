@@ -66,22 +66,29 @@ public class ProtectUI : MonoBehaviour
             tag.transform.SetPositionAndRotation(new Vector3(at.x, at.y, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
         }
         var gate = ProtectMap.Nodes[ProtectMap.GATE];
-        Label("증원 길목", new Color32(150, 210, 255, 255), 14f).transform.SetPositionAndRotation(new Vector3(gate.x, gate.y, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
+        Label("증원 길", new Color32(150, 210, 255, 255), 14f).transform.SetPositionAndRotation(new Vector3(gate.x - 4f, gate.y - 9f, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
         crown = Label("", Ltk.Gold, 14f);
 
         canvas = Ltk.Canvas(transform, "LtkProtect", 180);
         var root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
         root.anchorMin = root.anchorMax = root.pivot = new Vector2(0.5f, 1f);
         root.anchoredPosition = new Vector2(0f, -112f);
-        root.sizeDelta = new Vector2(760f, 200f);
-        var box = Ltk.Box(root, 0f, 0f, 760f, 92f, Ltk.Paper);
+        root.sizeDelta = new Vector2(760f, 232f);
+        var box = Ltk.Box(root, 0f, 0f, 760f, 124f, Ltk.Paper);
         panel = box.gameObject;
         status = Ltk.Text(box.transform, 18f, 8f, 480f, 36f, "", 24f, Ltk.Ink);
         plan = Ltk.Text(box.transform, 18f, 48f, 480f, 36f, "", 24f, Ltk.Purple);
         var button = Ltk.Button(box.transform, 510f, 14f, 232f, 64f, "기술", Ltk.Gold, Ltk.Ink, () => Protect.I?.UseSkill(), 24f);
         skill = button.GetComponentInChildren<TextMeshProUGUI>();
 
-        var card = Ltk.Box(root, 0f, 100f, 760f, 96f, Ltk.Card);
+        var race = GameManager.I.playerRace;
+        string about = race == UnitRace.Demonic ? "망자의 부름: 마왕 곁에 해골병 5기를 부릅니다" :
+            race == UnitRace.Angelic ? "가호: 천신 둘레 아군의 보호막을 가득 채웁니다" :
+            "왕의 깃발: 둘레 아군 공격 속도 30% 증가(10초). 곁의 아군은 늘 피해 감소";
+        var hint = Ltk.Text(box.transform, 18f, 86f, 724f, 32f, about, 20f, Ltk.Ink);
+        hint.fontSize = hint.fontSizeMax = 20f;
+
+        var card = Ltk.Box(root, 0f, 132f, 760f, 96f, Ltk.Card);
         supports = card.gameObject;
         Ltk.Text(card.transform, 16f, 4f, 728f, 30f, "대장을 잡았습니다. 지원 하나를 고르세요", 20f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < Protect.Supports.Length; i++)
