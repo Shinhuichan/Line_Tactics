@@ -79,7 +79,16 @@ namespace LineTacticsArt
             int tick = unfinished ? 0 : Mathf.FloorToInt(Time.time * 8f);
             Sprite sprite = null;
             string skin = building != null && !TeamMate.Owns(building) ? Skins.Worn(gameObject.tag, building.buildingRace) : "";
-            if (skin.Length > 0) sprite = Library.Building(Skins.Dress(sheet, skin), tick); // 크기 계산은 원래 시트 값을 그대로 쓴다.
+            // 짓는 중에는 진행률에 맞는 공사 그림을 쓴다. 크기 계산은 원래 시트 값을 그대로 쓰므로 바닥이 흔들리지 않는다.
+            bool staged = false;
+            if (unfinished && skin.Length > 0)
+            {
+                PropSheet worn = Skins.Dress(sheet, skin);
+                sprite = Library.Construction(worn.name, worn.ortho, worn.centerZ, building.currentProgress);
+            }
+            if (unfinished && sprite == null) sprite = Library.Construction(sheet.name, sheet.ortho, sheet.centerZ, building.currentProgress);
+            staged = sprite != null;
+            if (sprite == null && skin.Length > 0) sprite = Library.Building(Skins.Dress(sheet, skin), tick);
             if (sprite == null) sprite = Library.Building(sheet, tick);
             original.enabled = sprite == null;
             body.enabled = sprite != null;
@@ -114,7 +123,7 @@ namespace LineTacticsArt
                 team.color = CompareTag("Player") ? (TeamMate.Owns(building, "Player") ? UnitSkin.MateColor : new Color(0.15f, 0.55f, 1f, 0.9f)) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
             }
 
-            body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
+            body.color = unfinished && !staged ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
                        : wear.Hurting ? new Color(1f, 0.78f, 0.74f) : Color.white;
         }
 
@@ -160,7 +169,7 @@ namespace LineTacticsArt
             return shake >= 0f && shake < 1f ? Mathf.Sin(shake * 18f) * 0.04f * world * (1f - shake) : 0f;
         }
 
-        /// <summary>짓는 동안 먼지가 일고, 다 지으면 반짝인다. 그림의 크기는 바꾸지 않는다(짙어지는 것으로 진행을 보인다).</summary>
+        /// <summary>짓는 동안 먼지가 일고, 다 지으면 반짝인다. 그림의 크기는 바꾸지 않는다(공사 단계 그림으로 진행을 보인다).</summary>
         void Raise(Vector3 ground, float world, bool unfinished)
         {
             float now = Time.time;

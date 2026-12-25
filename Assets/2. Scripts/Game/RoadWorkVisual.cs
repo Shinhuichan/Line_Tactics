@@ -138,6 +138,17 @@ public class RoadWorkVisual : MonoBehaviour
         return sheet == null ? null : sheet[frame % frames];
     }
 
+    // 짓는 중인 길목 건물의 공사 그림(Work_*_build). 진행률에 따라 네 단계다.
+    private static Sprite Site(string name, float ortho, float centerZ, float progress)
+    {
+        if (dressed.Length > 0)
+        {
+            var skin = Library.Construction($"{Skins.Folder(dressed)}Work_{name}", ortho * Skins.BuildingMargin, centerZ, progress);
+            if (skin != null) return skin;
+        }
+        return Library.Construction("Work_" + name, ortho, centerZ, progress);
+    }
+
     private void Draw(UnitController unit, Look look)
     {
         // 예전 임시 그림과 유닛 틀의 그림은 감춘다.
@@ -152,16 +163,13 @@ public class RoadWorkVisual : MonoBehaviour
         Vector3 up = upright * Vector3.up;
         Vector3 at = unit.roadWork.at;
         float health = unit.maxHP > 0f ? unit.currentHP / unit.maxHP : 1f;
-        // 짓는 동안 체력은 30%에서 100%까지 오른다.
-        float built = unit.UnderConstruction ? Mathf.Clamp01((health - 0.3f) / 0.7f) : 1f;
+        float built = unit.UnderConstruction ? unit.BuildPercent / 100f : 1f;
         Color team = player ? new Color(0.15f, 0.55f, 1f, 0.9f) : new Color(1f, 0.2f, 0.15f, 0.9f);
 
         if (unit.unitType == UnitType.Palisade)
         {
             // 길에 수직인 방향으로 말뚝을 늘어놓는다. 비스듬한 길이면 목책도 함께 기운다.
             Vector3 across = new Vector3(-unit.roadWork.along.y, unit.roadWork.along.x, 0f);
-            bool site = unit.UnderConstruction && built <= 0f; // 일꾼이 오기 전에는 양 끝 말뚝으로 자리만 표시한다
-            int shown = Mathf.CeilToInt(built * POSTS);
             for (int i = 0; i < POSTS; i++)
             {
                 var post = look.body[i];
@@ -169,9 +177,10 @@ public class RoadWorkVisual : MonoBehaviour
                 bool broken = !unit.UnderConstruction &&
                               (health < 0.25f && i % 2 == 1 || health < 0.55f && i % 4 == 2);
                 string kind = broken ? "PostBroken" : i == 0 || i == POSTS - 1 ? (player ? "PostBlue" : "PostRed") : "Post";
-                post.sprite = Picture(kind, 1, 3.2f, 1.05f, 0);
-                post.enabled = seen && (site ? i == 0 || i == POSTS - 1 : i < shown);
-                post.color = new Color(1f, 1f, 1f, unit.UnderConstruction ? 0.45f : 1f); // 아직 막지 못하는 것이 눈에 띄게
+                // 짓는 동안에는 모든 말뚝 자리에 덜 세운 말뚝을 보인다. 완공 전에는 뾰족한 끝이 없다.
+                post.sprite = unit.UnderConstruction ? Site(kind, 3.2f, 1.05f, built) : Picture(kind, 1, 3.2f, 1.05f, 0);
+                post.enabled = seen;
+                post.color = Color.white;
                 p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
                 post.transform.SetPositionAndRotation(p, upright);
             }
@@ -181,13 +190,13 @@ public class RoadWorkVisual : MonoBehaviour
         {
             var body = look.body[0];
             bool turret = unit.unitType == UnitType.Turret;
-            body.sprite = Picture(turret ? "Turret" : "Shrine", 8, 6.2f, 2f, Mathf.FloorToInt(Time.time * 8f));
-            bool site = unit.UnderConstruction && built <= 0f; // 일꾼이 오기 전에는 건물이 보이지 않는다
-            body.enabled = seen && !site;
-            body.color = new Color(1f, 1f, 1f, 0.45f + 0.55f * built);
+            string work = turret ? "Turret" : "Shrine";
+            body.sprite = unit.UnderConstruction ? Site(work, 6.2f, 2f, built) : Picture(work, 8, 6.2f, 2f, Mathf.FloorToInt(Time.time * 8f));
+            body.enabled = seen;
+            body.color = Color.white;
             // 포탑과 신전은 거점(움막) 그림의 0.75배쯤으로 보이게 한다.
             float size = (turret ? 0.55f : 0.5f) * OutpostSize() / 3f;
-            body.transform.localScale = new Vector3(size, size * (0.25f + 0.75f * built), 1f); // 짓는 만큼 솟는다
+            body.transform.localScale = new Vector3(size, size, 1f);
             Vector3 p = at - up * 0.35f;
             p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
             body.transform.SetPositionAndRotation(p, upright);
@@ -198,17 +207,7 @@ public class RoadWorkVisual : MonoBehaviour
             look.ring.transform.SetPositionAndRotation(new Vector3(p.x, p.y, unit.transform.position.z + 0.5f), upright);
             look.ring.transform.localScale = new Vector3((turret ? 3.8f : 4.6f) * size, (turret ? 2.3f : 2.8f) * size, 1f);
 
-            for (int i = 1; i <= SITE; i++)
-            {
-                var stake = look.body[i];
-                stake.enabled = seen && unit.UnderConstruction && built < 0.5f;
-                if (!stake.enabled) continue;
-                stake.sprite = Picture("Post", 1, 3.2f, 1.05f, 0);
-                Vector3 corner = at + right(upright) * ((i % 2 == 0 ? 1f : -1f) * 1.3f) + up * (i <= 2 ? -0.9f : 0.2f);
-                corner.z = unit.transform.position.z + Vector3.Dot(corner, up) * 0.002f;
-                stake.transform.localScale = new Vector3(0.6f, 0.45f, 1f);
-                stake.transform.SetPositionAndRotation(corner, upright);
-            }
+            for (int i = 1; i <= SITE; i++) look.body[i].enabled = false; // 공사 터는 공사 그림에 들어 있다
         }
 
         if (LTMotion.Enabled && seen)

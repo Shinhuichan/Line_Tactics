@@ -55,6 +55,15 @@ namespace LineTacticsArt
         /// <summary>두 번째 동작처럼 일부 유닛에만 있는 시트가 있는지 본다.</summary>
         public static bool Has(UnitSheet sheet, Anim anim) => Unit(sheet, anim, 0, 0) != null;
 
+        public const int BuildStages = 4;
+
+        /// <summary>짓는 중인 건물. progress 0~1 을 네 단계 그림(터 닦기, 1/4, 절반, 3/4 높이)으로 고른다. 없으면 null.</summary>
+        public static Sprite Construction(string name, float ortho, float centerZ, float progress)
+        {
+            Sprite[] s = Sheet($"LTArt/Buildings/{name}_build", 1, BuildStages, ortho, centerZ);
+            return s == null ? null : s[Mathf.Clamp((int)(progress * BuildStages), 0, BuildStages - 1)];
+        }
+
         public static Sprite Building(PropSheet sheet, int frame)
         {
             Sprite[] s = Sheet($"LTArt/Buildings/{sheet.name}_idle", 1, 8, sheet.ortho, sheet.centerZ);

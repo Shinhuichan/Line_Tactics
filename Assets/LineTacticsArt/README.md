@@ -68,3 +68,6 @@
 ## 대전 준비(VS) 화면 그림
 `Runtime/LTStage.cs`: `Stage.Draw(정사각 영역, 종족, 스킨, 고른 뒤 지난 초, 좌우 뒤집기)`, `Stage.Monarch(...)`(Sprite), `Stage.Backdrop / Vs / Shadow`.
 그림은 `Resources/LTArt/Stage`, 굽기는 `ArtSource/stage.py`(군주 9종), `ArtSource/vsart.py`(VS 글자, 그림자, 배경). 설정 창은 오른쪽.
+
+## 건설 단계 그림
+`Resources/LTArt/Buildings[/Xmas|/Seol]/{이름}_build.png`(4칸: 터 닦기, 1/4, 절반, 3/4). 굽기 `ArtSource/construct.py bake base|xmas|seol`. 새 건물은 NAMES 에 넣고 굽는다.
