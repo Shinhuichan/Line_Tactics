@@ -13,7 +13,7 @@ namespace LineTacticsArt
         Wear wear;
         int lastAmount = -1;
         float dugAt = -10f;
-        float dustAt, finishedAt = -10f;
+        float dustAt;
         bool wasUnfinished, quitting;
         float careAt, crackAt, lastMissing;
         int lastInside;
@@ -160,14 +160,12 @@ namespace LineTacticsArt
             return shake >= 0f && shake < 1f ? Mathf.Sin(shake * 18f) * 0.04f * world * (1f - shake) : 0f;
         }
 
-        /// <summary>짓는 동안 땅에서 올라오며 먼지가 일고, 다 지으면 통 튄다.</summary>
+        /// <summary>짓는 동안 먼지가 일고, 다 지으면 반짝인다. 그림의 크기는 바꾸지 않는다(짙어지는 것으로 진행을 보인다).</summary>
         void Raise(Vector3 ground, float world, bool unfinished)
         {
             float now = Time.time;
-            Vector3 scale = body.transform.localScale;
             if (unfinished)
             {
-                scale.y *= 0.35f + 0.65f * Mathf.Clamp01(building.currentProgress);
                 if (now >= dustAt)
                 {
                     dustAt = now + 0.35f;
@@ -176,13 +174,9 @@ namespace LineTacticsArt
             }
             else if (wasUnfinished)
             {
-                finishedAt = now;
                 LTMotion.Sparkle(ground + View.Up * (1.2f * world), 2f * world, 18, new Color(1f, 0.9f, 0.45f));
             }
             wasUnfinished = unfinished;
-            float pop = (now - finishedAt) / 0.35f;
-            if (pop >= 0f && pop < 1f) scale.y *= 1f + 0.14f * Mathf.Sin(pop * Mathf.PI);
-            body.transform.localScale = scale;
         }
 
         void OnApplicationQuit() { quitting = true; }
