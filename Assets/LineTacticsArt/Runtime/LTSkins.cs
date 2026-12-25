@@ -69,6 +69,21 @@ namespace LineTacticsArt
             return Library.Unit(sheet, anim, direction, frame);
         }
 
+        static readonly System.Collections.Generic.Dictionary<string, Sprite> portraits = new System.Collections.Generic.Dictionary<string, Sprite>();
+
+        /// <summary>군주 초상(정보창, 옷장). 그림이 없으면 null.</summary>
+        public static Sprite MonarchPortrait(UnitRace race, string skin)
+        {
+            string name = "LTArt/Icons/Lord_" + Table.Lord(race).name + (string.IsNullOrEmpty(skin) ? "" : "_" + skin);
+            if (!portraits.TryGetValue(name, out Sprite sprite) || sprite == null)
+            {
+                Texture2D tex = Resources.Load<Texture2D>(name);
+                if (tex == null) return null;
+                portraits[name] = sprite = Sprite.Create(tex, new Rect(0, 0, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100f);
+            }
+            return sprite;
+        }
+
         /// <summary>미리보기용 왕성(outpost = false)과 거점 그림. 8장이 반복된다.</summary>
         public static Sprite BuildingSprite(UnitRace race, bool outpost, string skin, int frame)
         {
@@ -82,7 +97,7 @@ namespace LineTacticsArt
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void Reset() { readAt = -1f; shown.Clear(); }
 
-        static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
+        public static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
 
         internal static UnitSheet Dress(UnitSheet s, string skin) =>
             new UnitSheet(Folder(skin) + s.name, s.ortho * (Table.IsLord(s.name) ? 1f : UnitMargin), s.centerZ, s.prefabScale, s.worldScale);

@@ -57,4 +57,10 @@
 
 - 국왕 `King`, 마왕 `DemonKing`, 천신 `SkyGod` 전용 시트(`ArtSource/lords.py`). 원래 모습, 크리스마스(`Units/Xmas`), 설날(`Units/Seol`).
 - 동작: 대기, 걷기, 공격, 기술(Special), 겁먹음(Scared), 달아남(Flee), 심심함(Idle2), 쓰러짐. `UnitController.monarch` 와 `Protect` 의 상태를 읽어 자동으로 바꾼다.
+- 초상 `Icons/Lord_*`(`ArtSource/lord_icons.py`): `Skins.MonarchPortrait(race, skin)`. 정보창에는 자동으로 뜬다.
 - 옷장 미리보기: `LineTacticsArt.Skins.MonarchSprite(race, skin, anim, direction, frame)`.
+
+## 설날 스킨
+
+- 휴머닉 갓과 고름(죽으면 복주머니), 데모닉 도깨비 뿔과 색동 갈기(윷가락), 엔젤릭 족두리와 고름(방패연). 걷기는 어깨춤, 사자춤, 부채춤. 수치 변화 없음.
+- 유닛 `Units/Seol`(`ArtSource/seol.py`), 건물과 길목 건물 `Buildings/Seol`(`ArtSource/seol_bld.py`): 청사초롱, 오방색 깃발, 복주머니, 방패연.

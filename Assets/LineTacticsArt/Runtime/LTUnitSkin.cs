@@ -82,6 +82,13 @@ namespace LineTacticsArt
                 if (Library.Has(dressed, Anim.Idle)) sheet = dressed;
             }
 
+            // 정보창에 바탕이 된 병사 대신 군주 초상이 뜨게 한다. 군주의 데이터는 판마다 새로 만든 복사본이다.
+            if (builtLord && unit.LinkedData != null && unit.LinkedData.unitName == Protect.MonarchName(unit.unitRace))
+            {
+                Sprite face = Skins.MonarchPortrait(unit.unitRace, builtSkin);
+                if (face != null) unit.LinkedData.icon = face;
+            }
+
             if (original == null) original = GetComponent<SpriteRenderer>();
             worker = GetComponent<WorkerAbility>();
             shielder = GetComponent<ShielderAbility>();
