@@ -45,3 +45,10 @@
 - 6차: 탈것·기계·비행 유닛에도 두 번째 공격(`ArtSource/rigatk.py`), 새 연구 4종 아이콘.
 - 5차(다듬기): 방향 전환에 여유를 두어 깜빡임 제거, 걷기 판정과 발 빠르기를 실제 이동에 맞춤, 화면 밖 효과는 만들지 않음, 붐비거나 멀리 볼 때 꾸밈 효과 생략, 매 프레임 글자 생성 제거.
 - 관전 아이콘: `Symbols/army, squad, iron, oil, base, worker`(`ArtSource/staticons.py`). 버티기 상태 해제 효과는 `LineTacticsArt.LTMotion.Recover(건물 위치)`, 체력·보호막이 서서히 차는 동안의 십자 표시와 균열·입성 효과는 자동.
+
+## 크리스마스 스킨
+
+- 종족마다 하나: 휴머닉 산타 마을, 데모닉 순록 뿔 도깨비, 엔젤릭 눈꽃 화환. 유닛 42종과 건물 6종(`Resources/LTArt/Units/Xmas`, `Buildings/Xmas`). 굽기 `ArtSource/xmas.py`, `xmas_bld.py`.
+- 동작이 다르다. 걷기: 산타는 깡총, 데모닉은 뒤뚱, 엔젤릭은 떠서 미끄러짐. 죽으면 눈사람, 선물 상자, 별과 눈송이가 남는다.
+- 켜고 끄기: `LineTacticsArt.Skins.Set(race, "xmas" 또는 "")` / `Skins.On(race)`(PlayerPrefs `lt.skin.on.<종족 번호>`). 미리보기: `Skins.UnitSprite`, `Skins.BuildingSprite`, `Skins.Has`. 내 편에만 적용, 수치 변화 없음. 멀티에서 상대의 선택은 `Skins.Show(tag, race, skin)`, 판 사이에는 `Skins.ClearShown()`. 해금 판단은 게임 코드의 몫. 에디터 메뉴 `LineTactics Art > 크리스마스 스킨 켜기 (시험용)`.
+- 길목 건물(목책, 포탑, 신전)도 같은 스킨을 쓴다(`ArtSource/xmas_works.py`).

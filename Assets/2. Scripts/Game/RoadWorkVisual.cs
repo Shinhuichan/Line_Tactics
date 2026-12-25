@@ -124,8 +124,16 @@ public class RoadWorkVisual : MonoBehaviour
         return outpostSize = renderer.sprite.bounds.size.x * renderer.transform.lossyScale.x * 1.5f;
     }
 
+    // 스킨을 입은 편의 길목 건물은 Work_* 대신 Xmas/Work_* 를 쓴다. Draw 가 건물마다 정해 둔다.
+    private static string dressed = "";
+
     private static Sprite Picture(string name, int frames, float ortho, float centerZ, int frame)
     {
+        if (dressed == Skins.Christmas)
+        {
+            var skin = Library.Sheet($"LTArt/Buildings/Xmas/Work_{name}_idle", 1, frames, ortho * Skins.BuildingMargin, centerZ);
+            if (skin != null) return skin[frame % frames];
+        }
         var sheet = Library.Sheet($"LTArt/Buildings/Work_{name}_idle", 1, frames, ortho, centerZ);
         return sheet == null ? null : sheet[frame % frames];
     }
@@ -136,6 +144,8 @@ public class RoadWorkVisual : MonoBehaviour
         foreach (var r in unit.GetComponentsInChildren<SpriteRenderer>()) r.enabled = false;
 
         bool player = unit.CompareTag("Player");
+        dressed = Skins.Worn(unit.tag, unit.unitType == UnitType.Palisade ? UnitRace.Humanic
+            : unit.unitType == UnitType.Turret ? UnitRace.Demonic : UnitRace.Angelic);
         bool seen = !FogView.Active || player || FogOfWar.Sees(0, unit.transform.position);
         var camera = Camera.main;
         Quaternion upright = camera != null ? camera.transform.rotation : Quaternion.identity;

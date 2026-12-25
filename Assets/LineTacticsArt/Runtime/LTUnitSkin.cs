@@ -31,6 +31,10 @@ namespace LineTacticsArt
         int direction;
         UnitType builtFor;
         bool builtArcher;
+        string builtSkin;
+
+        // 2대2의 팀원 병력은 원래 모습이다.
+        string WantSkin => LaneMap.Team && unit.mate ? "" : Skins.Worn(gameObject.tag, unit.unitRace);
 
         bool BoneArcher => unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
 
@@ -68,6 +72,12 @@ namespace LineTacticsArt
             builtFor = unit.unitType;
             builtArcher = BoneArcher;
             if (builtArcher) sheet = Table.SkeletonArcher;
+            builtSkin = WantSkin;
+            if (builtSkin.Length > 0)
+            {
+                UnitSheet dressed = Skins.Dress(sheet, builtSkin);
+                if (Library.Has(dressed, Anim.Idle)) sheet = dressed;
+            }
 
             if (original == null) original = GetComponent<SpriteRenderer>();
             worker = GetComponent<WorkerAbility>();
@@ -189,6 +199,8 @@ namespace LineTacticsArt
             }
             lastPosition = position;
             bool moving = walking = now < movingUntil;
+            // 걷다가 잠깐 멈출 때마다 두리번거리지 않게, 충분히 서 있은 뒤에만 한다.
+            if (moving) fidgetAt = Mathf.Max(fidgetAt, now + 2.5f);
 
             // 죽었지만 능력이 연출 중이라 아직 남아 있는 경우 (자폭병, 열기구)
             if (unit.isDead)
@@ -315,7 +327,7 @@ namespace LineTacticsArt
 
         void LateUpdate()
         {
-            if (!ready || builtFor != unit.unitType || builtArcher != BoneArcher) Build();
+            if (!ready || builtFor != unit.unitType || builtArcher != BoneArcher || builtSkin != WantSkin) Build();
             if (!ready) return;
 
             // 이긴 쪽은 제자리에서 뛰며 기뻐한다. 이때는 게임 시간이 멈춰 있다.
