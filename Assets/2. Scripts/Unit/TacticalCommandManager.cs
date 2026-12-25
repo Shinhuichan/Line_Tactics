@@ -275,7 +275,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
             else if (currentRallyPoint != null)
             {
                 string raw = currentRallyPoint.name;
-                locName = raw == "MyBase" ? "아군 본진" : raw == "EnemyBase" ? "적 본진"
+                locName = raw == "MyBase" ? Sides.Color(0) + " 본진" : raw == "EnemyBase" ? Sides.Color(1) + " 본진"
                         : BaseAt(currentRallyPoint.position) ?? LaneMap.Name(currentLane) + " 갈래";
             }
             

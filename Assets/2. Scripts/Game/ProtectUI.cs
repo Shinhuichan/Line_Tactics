@@ -61,7 +61,7 @@ public class ProtectUI : MonoBehaviour
         for (int i = 0; i < ProtectMap.Gates.Length; i++)
         {
             Vector2 at = ProtectMap.Nodes[ProtectMap.Gates[i]];
-            var tag = Label("적 길목 " + (i + 1), new Color32(255, 120, 100, 255), 14f);
+            var tag = Label("침공 길목 " + (i + 1), new Color32(255, 120, 100, 255), 14f);
             tag.transform.SetPositionAndRotation(new Vector3(at.x, at.y, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
         }
         crown = Label("", Ltk.Gold, 14f);

@@ -168,7 +168,7 @@ public class ArenaUI : MonoBehaviour
     private bool direct; // 직접 플레이 화면의 2대2 설정 창(내 자리는 사람이라 빼고 보여 준다)
     private int net = -1; // 온라인 대기실에서 설정 중인 BOT 자리(1~3). 아니면 -1
 
-    private static string SeatName(int s) => LaneMap.Team ? (s < 2 ? "내 편 " : "적 ") + (s % 2 + 1) : s < 2 ? "내 편" : "적";
+    private static string SeatName(int s) => LaneMap.Team ? Sides.Color(s / 2) + " " + (s % 2 + 1) : Sides.Color(s / 2);
     private int PlanOf(int s) => net >= 0 ? NetBots.Plan[net] : s % 2 == 0 ? Arena.Plan[s / 2] : Arena.MatePlan[s / 2];
     private Difficulty.Level LevelOf(int s) => net >= 0 ? NetBots.Level[net] : s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
     private int RaceOf(int s) => net >= 0 ? NetBots.Race[net] : s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
@@ -261,13 +261,13 @@ public class ArenaUI : MonoBehaviour
         if (net >= 0)
         {
             count = 0;
-            string who = net == 1 ? "상대 편 BOT 1" : net == 2 ? "방장 편 BOT (팀원)" : "상대 편 BOT 2";
+            string who = net == 1 ? Sides.Color(1) + " 팀 BOT 1" : net == 2 ? Sides.Color(0) + " 팀 BOT (팀원)" : Sides.Color(1) + " 팀 BOT 2";
             Ltk.Text(panel, 12f, 16f, 532f, 36f, who, 26f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         for (int i = 0; i < count; i++)
         {
             int s = first + i * step;
-            string label = direct ? (s == 1 ? "아군 BOT" : $"적 BOT {s - 1}") : SeatName(s);
+            string label = direct ? (s == 1 ? Sides.Color(0) + " BOT" : $"{Sides.Color(1)} BOT {s - 1}") : SeatName(s);
             Ltk.Button(panel, 12f + i * width, 14f, width - 6f, 40f, $"{label} {Difficulty.Name(LevelOf(s))}",
                        seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
                        () => { seat = s; Redrawn(); }, 20f);
@@ -342,8 +342,8 @@ public class ArenaUI : MonoBehaviour
         // 2대2는 편마다 두 자리의 전략을 한 줄에 나란히 적는다(양옆 정보판 사이에 들어가는 폭).
         float card = team ? 528f : 330f, wide = card * 2f + 160f;
         score.sizeDelta = new Vector2(wide, 44f);
-        Side(0f, card, "내 편", mine, mineMate, Ltk.Blue, phase);
-        Side(card + 160f, card, "적", theirs, theirsMate, Ltk.Red, phase);
+        Side(0f, card, Sides.Team(0), mine, mineMate, Ltk.Blue, phase);
+        Side(card + 160f, card, Sides.Team(1), theirs, theirsMate, Ltk.Red, phase);
         var middle = Ltk.Box(score, card + 6f, 0f, 148f, 44f, Ltk.Paper).transform;
         Ltk.Text(middle, 4f, 6f, 70f, 32f, $"{Arena.MyWins} : {Arena.EnemyWins}", 26f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(middle, 76f, 8f, 68f, 28f, $"{Arena.Played}/{Arena.Games}판", 18f, Ltk.Purple, TextAlignmentOptions.Center);

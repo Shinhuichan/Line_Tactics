@@ -125,7 +125,7 @@ public class WatchtowerView : MonoBehaviour
             Color color = owner == 0 ? BLUE : owner == 1 ? RED : NEUTRAL;
             rings[i].startColor = rings[i].endColor = color;
             // 색을 구분하기 어려워도 알 수 있게 주인을 글자로도 쓴다.
-            string text = owner == 0 ? (Versus.Watching ? "감시탑 (방장)" : Spectator.Active ? $"감시탑 ({Faction(0)})" : "감시탑 (우리)") : owner == 1 ? (Versus.Watching ? "감시탑 (참가자)" : Spectator.Active ? $"감시탑 ({Faction(1)})" : "감시탑 (상대)") : "감시탑";
+            string text = owner == 0 || owner == 1 ? $"감시탑 ({Sides.Team(owner)})" : "감시탑";
             bool visible = !FogView.Active || FogOfWar.Sees("Player", Watchtower.At(i));
             if (visible && Watchtower.Progress(i) > 0f) text += $" {Mathf.RoundToInt(Watchtower.Progress(i) * 100f)}%";
             if (!Spectator.Active && !RoadPath.CrossOpen("Player")) text += "\n<size=70%>중앙 거점 필요</size>";
@@ -151,16 +151,5 @@ public class WatchtowerView : MonoBehaviour
             // 그림이 있으면 이름표는 화면에서 그림 아래에 둔다.
             labels[i].transform.position = Watchtower.At(i) - (towers[i] != null ? Camera.main.transform.up * 2.6f : Vector3.zero);
         }
-    }
-
-    // 관전에서는 화면 위치가 아니라 진영 이름으로 부른다. 같은 종족끼리면 팀 색을 붙인다.
-    private static string Faction(int team)
-    {
-        string color = team == 0 ? "파랑" : TeamColors.ColorBlind ? "주황" : "빨강";
-        var game = GameManager.I;
-        if (LaneMap.Team || game == null) return color + " 팀";
-        var race = team == 0 ? game.playerRace : game.enemyRace;
-        string name = Modes.RaceName((int)race);
-        return game.playerRace == game.enemyRace ? color + " " + name : name;
     }
 }

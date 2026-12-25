@@ -104,7 +104,7 @@ public class LobbyUI : MonoBehaviour
         var panel = Column(660f, 380f, 600f, 240f);
         Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 110f, 560f, 40f, $"{Arena.Played + 1} / {Arena.Games}판", 30f, Ltk.Purple, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 20f, 160f, 560f, 40f, $"내 편 {Arena.MyWins}승 · 적 {Arena.EnemyWins}승", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 160f, 560f, 40f, $"{Sides.Color(0)} {Arena.MyWins}승 · {Sides.Color(1)} {Arena.EnemyWins}승", 26f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 
     private void Clear()
@@ -120,8 +120,8 @@ public class LobbyUI : MonoBehaviour
     private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
 
     private static string Summary() => LaneMap.Team
-        ? $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
-        : $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
+        ? $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
+        : $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
     private static string SoloSummary() => Practice.Active ? "적은 공격하지 않습니다" : Challenge.EnemyRace >= 0 ? $"난이도 {Difficulty.Name(Difficulty.Of(1))} · {Challenge.Stage + 1}/3 상대 {Challenge.StageName}" : $"난이도 {Difficulty.Name(Difficulty.Of(1))} · 상대 {RaceName(Arena.DirectEnemy)}";
 
@@ -139,7 +139,7 @@ public class LobbyUI : MonoBehaviour
             if (!Practice.Active && !Challenge.Active)
             {
                 Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
-                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, "BOT 설정 (아군 1 · 적 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
+                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, $"BOT 설정 ({Sides.Color(0)} 1 · {Sides.Color(1)} 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
                 if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "위·아래 왕성 중 내 자리는 판마다 무작위이고 아군 BOT과 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
             }
             return;
@@ -512,7 +512,8 @@ public class LobbyUI : MonoBehaviour
             char state = room.Layout[seat];
             bool mine = !watcher && seat == room.Seat, captain = room.Captain(seat), person = state >= '2';
             var card = Ltk.Box(panel, 40f + seat % 2 * 470f, 126f + 70f + seat / 2 * 118f, 450f, 108f, mine ? Ltk.Gold : person ? Ltk.Card : Ltk.Shade).transform;
-            string title = (seat % 2 == 0 ? "방장 편" : "상대 편") + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
+            // 경기에서는 내 편이 파랑으로 보인다. 관전자는 방장 편이 파랑이다.
+            string title = Sides.Color(seat % 2 == (watcher ? 0 : room.Seat % 2) ? 0 : 1) + " 팀" + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
             Ltk.Text(card, 14f, 8f, 290f, 30f, title, 22f, Ltk.Ink);
             string body = state == '0' ? "BOT" : state == '1' ? "빈 자리" : !captain ? "팀원" :
                           room.Revealed ? Modes.RaceName(seat % 2 == 0 ? room.HostRace : room.GuestRace) :
