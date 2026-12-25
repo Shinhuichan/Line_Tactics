@@ -57,7 +57,8 @@ public class ArenaUI : MonoBehaviour
         bool setting = inLobby && LobbyUI.Current == LobbyUI.Screens.Watch && !(Arena.HasNext && Arena.Played > 0);
         lobby.gameObject.SetActive(setting);
         if (!setting) shown = shown == "lobby" ? "" : shown;
-        score.gameObject.SetActive(watching && !GameSettings.WindowOpen);
+        // 결과 창 위의 단추와 겹치므로 결과가 펼쳐진 동안은 감춘다.
+        score.gameObject.SetActive(watching && !GameSettings.WindowOpen && !GameHUD.ResultOpen);
         if (inLobby) { if (setting && shown != "lobby") DrawLobby(); return; }
         if (watching && timer <= 0f) { timer = 0.5f; DrawScore(); }
     }

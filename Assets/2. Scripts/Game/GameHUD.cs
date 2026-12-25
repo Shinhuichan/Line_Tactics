@@ -1524,7 +1524,10 @@ public class GameHUD : MonoBehaviour
 
     private static string Clock(float seconds) => seconds < 0f ? "-" : $"{(int)(seconds / 60f):00}:{(int)(seconds % 60f):00}";
 
-    private bool resultFolded;
+    private static bool resultFolded;
+
+    // 결과 창이 펼쳐져 있다. 그 동안 위쪽의 관전 판은 감춘다.
+    public static bool ResultOpen => GameManager.I != null && GameManager.I.IsGameOver && !resultFolded;
     private int resultView; // 0 표, 1 병력 추이, 2 복기 연표
     private Vector2 timelineScroll;
     private float copiedAt = -9f;
