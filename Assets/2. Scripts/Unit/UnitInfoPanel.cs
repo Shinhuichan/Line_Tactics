@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Text; 
+using System.Collections.Generic;
 using System.Collections;
 
 public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
@@ -164,7 +165,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     // ========================================================================
     // 🛠️ [공용] 내부 정보 갱신 및 패널 활성화
     // ========================================================================
-    private void ShowGenericInfo(string title, Sprite icon, string mainText, string bottomText)
+    private void ShowGenericInfo(string title, Sprite icon, string mainText, string bottomText, UnitController researchOf = null)
     {
         // 1. 패널 활성화 및 페이드 인. 이미 떠 있으면 내용만 바꾼다(매 프레임 갱신해도 깜박이지 않게).
         bool shown = panelRoot != null && panelRoot.activeSelf;
@@ -188,7 +189,59 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
         // 하단 텍스트 (비용 등)
         if (costText != null) costText.text = bottomText;
+        ShowResearch(researchOf);
         Grow();
+    }
+
+    // 그 유닛에 적용 중인 연구를 아이콘으로 늘어놓는다. 수치와 비용 사이에 둔다.
+    private const float ICON = 30f, ICON_GAP = 4f;
+    private RectTransform research;
+    private readonly List<Image> researchIcons = new List<Image>();
+    private readonly List<UpgradeData> applied = new List<UpgradeData>();
+    private float researchHeight;
+
+    private void ShowResearch(UnitController unit)
+    {
+        researchHeight = 0f;
+        if (unit != null) RaceUpgrades.AppliedTo(unit, applied);
+        else applied.Clear();
+        applied.RemoveAll(d => d.icon == null);
+        var stat = statsText != null ? statsText.transform.parent as RectTransform : null;
+        if (stat == null || applied.Count == 0 && research == null) return;
+        var data = stat.parent as RectTransform;
+        if (research == null)
+        {
+            research = new GameObject("Area_Research", typeof(RectTransform)).GetComponent<RectTransform>();
+            research.SetParent(data, false);
+            research.SetSiblingIndex(stat.GetSiblingIndex() + 1);
+        }
+        research.gameObject.SetActive(applied.Count > 0);
+        if (applied.Count == 0) return;
+
+        float width = data.sizeDelta.x - 10f;
+        int perRow = Mathf.Max(1, Mathf.FloorToInt((width + ICON_GAP) / (ICON + ICON_GAP)));
+        for (int i = 0; i < applied.Count || i < researchIcons.Count; i++)
+        {
+            if (i >= researchIcons.Count)
+            {
+                var image = new GameObject("Icon", typeof(RectTransform)).AddComponent<Image>();
+                image.transform.SetParent(research, false);
+                image.raycastTarget = false;
+                image.preserveAspect = true;
+                var rect = image.rectTransform;
+                rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0f, 1f);
+                rect.sizeDelta = new Vector2(ICON, ICON);
+                researchIcons.Add(image);
+            }
+            var icon = researchIcons[i];
+            icon.gameObject.SetActive(i < applied.Count);
+            if (i >= applied.Count) continue;
+            icon.sprite = applied[i].icon;
+            icon.rectTransform.anchoredPosition = new Vector2(i % perRow * (ICON + ICON_GAP), -(i / perRow) * (ICON + ICON_GAP));
+        }
+        int rows = (applied.Count + perRow - 1) / perRow;
+        researchHeight = rows * (ICON + ICON_GAP) - ICON_GAP;
+        research.sizeDelta = new Vector2(width, researchHeight);
     }
 
     // 헬퍼: 스탯 문자열 포맷팅
@@ -221,9 +274,10 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 실시간 스탯: 버프와 연구가 반영된 값을 항목마다 한 줄씩
         StringBuilder sb = new StringBuilder();
         bool guard = UnitKinds.IsCastle(unit.unitType);
-        AppendStats(sb, unit.unitType, guard ? "<color=#c25a00>무적</color>" : FormatStat("체력", Mathf.RoundToInt(unit.currentHP), $" / {Mathf.RoundToInt(unit.maxHP)}"),
-                    !guard && unit.maxShield > 0f ? FormatStat("보호막", Mathf.RoundToInt(unit.currentShield), $" / {Mathf.RoundToInt(unit.maxShield)}") : null,
-                    unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange);
+        AppendStats(sb, unit.unitType, guard ? "<color=#c25a00>무적</color>" : Gauge("체력", unit.currentHP, unit.maxHP, staticData.hp),
+                    !guard && unit.maxShield > 0f ? Gauge("보호막", unit.currentShield, unit.maxShield, staticData.shield) : null,
+                    unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange, staticData,
+                    unit.unitType == UnitType.Skeleton && unit.isRangedUnit ? 2.5f : staticData.attackRange);
         if (!UnitKinds.CannotAttack(unit.unitType) && !UnitKinds.IsWorker(unit.unitType)) AppendAir(sb, staticData);
         if (ArmyPower.Counts(unit)) sb.Append($"\n<color=#6b5d4f>전투력 {ArmyPower.Of(unit, 0f):0}</color>");
         // 생산하지 않고 소환되는 병사는 어디서 오는지 적는다.
@@ -237,7 +291,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 해골 궁수는 이름과 초상이 따로다.
         bool bow = unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
         Sprite portrait = bow ? Resources.Load<Sprite>("LTArt/Icons/Unit_SkeletonArcher") : null;
-        ShowGenericInfo(bow ? "해골 궁수" : staticData.unitName, portrait != null ? portrait : staticData.icon, sb.ToString(), costInfo);
+        ShowGenericInfo(bow ? "해골 궁수" : staticData.unitName, portrait != null ? portrait : staticData.icon, sb.ToString(), costInfo, unit);
     }
 
     // 길목 건물: 공격 0, 사거리 0.5 같은 뜻 없는 수치는 빼고 하는 일을 적는다.
@@ -263,21 +317,43 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     }
 
     // 유닛과 건물의 수치를 한 줄에 하나씩 쓴다.
-    private void AppendStats(StringBuilder sb, UnitType type, string hp, string shield, float attack, float defense, float speed, float range, float cooldown, float sight)
+    private void AppendStats(StringBuilder sb, UnitType type, string hp, string shield, float attack, float defense, float speed, float range, float cooldown, float sight,
+                             UnitData origin = null, float originRange = 0f)
     {
         sb.AppendLine(hp);
         if (shield != null) sb.AppendLine(shield);
         if (UnitKinds.CannotAttack(type)) sb.AppendLine("<color=#c25a00>공격 불가</color>");
-        else sb.AppendLine(FormatStat("공격력", attack));
-        sb.AppendLine(FormatStat("방어력", defense));
-        sb.AppendLine(FormatStat("이동 속도", speed));
+        else sb.AppendLine(Changed("공격력", attack, origin != null ? origin.attackDamage : attack));
+        sb.AppendLine(Changed("방어력", defense, origin != null ? origin.defense : defense));
+        sb.AppendLine(Changed("이동 속도", speed, origin != null ? origin.moveSpeed : speed));
         if (!UnitKinds.CannotAttack(type))
         {
-            sb.AppendLine(FormatStat("사거리", range));
-            sb.AppendLine(FormatStat("공격 간격", cooldown, "초"));
+            sb.AppendLine(Changed("사거리", range, origin != null ? originRange : range));
+            sb.AppendLine(Changed("공격 간격", cooldown, origin != null ? origin.attackCooldown : cooldown, "초", true));
         }
-        sb.Append(FormatStat("감지 범위", sight));
+        sb.Append(Changed("감지 범위", sight, origin != null ? origin.detectRange : sight));
     }
+
+    // 원래 값과 다르면 "원래 값(+차이)"로 적는다. 좋아진 차이는 초록, 나빠진 차이는 빨강(공격 간격은 줄어야 좋다).
+    private string Changed(string label, float now, float origin, string suffix = "", bool lowerIsBetter = false)
+    {
+        float diff = now - origin;
+        if (Mathf.Abs(diff) < 0.005f) return FormatStat(label, Round(now), suffix);
+        return $"<color={colorLabel}>{label}</color> <color={colorValue}>{Round(origin)}</color>{Difference(diff, lowerIsBetter)}<color={colorValue}>{suffix}</color>";
+    }
+
+    // 체력과 보호막: "남은 값 / 원래 최대(+차이)"
+    private string Gauge(string label, float current, float max, float origin)
+    {
+        float diff = Mathf.Round(max) - Mathf.Round(origin);
+        string now = $"<color={colorLabel}>{label}</color> <color={colorValue}>{Mathf.RoundToInt(current)} / {Mathf.RoundToInt(diff == 0f ? max : origin)}</color>";
+        return diff == 0f ? now : now + Difference(diff, false);
+    }
+
+    private static float Round(float value) => Mathf.Round(value * 100f) / 100f;
+
+    private static string Difference(float diff, bool lowerIsBetter) =>
+        $"<color={(diff > 0f != lowerIsBetter ? "#1d6b32" : "#b02a1e")}>({(diff > 0f ? "+" : "-")}{Round(Mathf.Abs(diff))})</color>";
 
     private void AppendAir(StringBuilder sb, UnitData data)
     {
@@ -304,7 +380,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         float costHeight = string.IsNullOrEmpty(costText.text) ? 25f : Mathf.Max(25f, Mathf.Ceil(costText.GetPreferredValues(costText.text, width, 0f).y) + 12f);
         stat.sizeDelta = new Vector2(stat.sizeDelta.x, statHeight);
         cost.sizeDelta = new Vector2(cost.sizeDelta.x, costHeight);
-        float height = ROW_NAME + statHeight + costHeight + 4f * GAP;
+        float height = ROW_NAME + statHeight + costHeight + 4f * GAP + (researchHeight > 0f ? researchHeight + GAP : 0f);
         data.sizeDelta = new Vector2(data.sizeDelta.x, height);
         info.sizeDelta = new Vector2(info.sizeDelta.x, Mathf.Max(MIN_HEIGHT, height + 10f));
     }

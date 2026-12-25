@@ -135,6 +135,45 @@ public static class RaceUpgrades
         }
     }
 
+    // 유닛 전용 연구가 어느 유닛의 것인지(이름). 그 연구의 선행인 씬 쪽 업그레이드("Upgrade_…")도 함께 적는다.
+    private static readonly Dictionary<string, string> unitOf = new Dictionary<string, string>();
+
+    // 정보창에 보일, 이 유닛에 실제로 적용되는 끝난 연구. 단계가 있으면 가장 높은 것만.
+    public static void AppliedTo(UnitController u, List<UpgradeData> result)
+    {
+        result.Clear();
+        var m = UpgradeManager.I;
+        if (m == null || u == null) return;
+        foreach (var d in m.allUpgrades)
+            if (d != null && m.IsUnlocked(d, u.tag) && Affects(d, u)) result.Add(d);
+        for (int i = result.Count - 1; i >= 0; i--)
+            if (result.Exists(other => Outranks(other, result[i]))) result.RemoveAt(i);
+    }
+
+    private static bool Outranks(UpgradeData a, UpgradeData b)
+    {
+        string x = a.specialAbilityKey, y = b.specialAbilityKey;
+        if (string.IsNullOrEmpty(x) || string.IsNullOrEmpty(y) || x.Length != y.Length || x.Length < 3 || x[x.Length - 2] != '_') return false;
+        return x.Substring(0, x.Length - 1) == y.Substring(0, y.Length - 1) && x[x.Length - 1] > y[y.Length - 1];
+    }
+
+    private static bool Affects(UpgradeData d, UnitController u)
+    {
+        if (!d.isCommonUpgrade && d.raceRequirement != u.unitRace) return false;
+        string key = d.specialAbilityKey ?? "", type = u.unitType.ToString();
+        if (u.unitType == UnitType.Skeleton) type = u.isRangedUnit && key.StartsWith("SKELETON") ? "Necromancer" : type;
+        if (unitOf.TryGetValue(d.id ?? "", out var unit) || unitOf.TryGetValue(d.name, out unit)) return unit == type;
+        if (d.id != null && d.id.StartsWith("lt."))
+        {
+            if (key.Contains("_ATK_")) return !UnitKinds.CannotAttack(u.unitType);
+            if (key == "FIELD_WORKS") return UnitKinds.IsCastle(u.unitType); // 거점 수비병의 방어력
+            return key.StartsWith("HUMAN_DEF") || key.StartsWith("DEMON_HP") || key.StartsWith("ANGEL_SHIELD") || key.StartsWith("DOCTRINE") ||
+                   key == "SHIELD_CYCLE" || key == "SANCTUARY" || key == "RETURN_LIGHT" || key == "CORPSE_FEAST" ||
+                   key == "BLOOD_PACT" || key == "COMRADES";
+        }
+        return d.targetType == UpgradeTargetType.AllUnits || d.targetType == UpgradeTargetType.SpecificUnit && d.specificUnit == u.unitType;
+    }
+
     private static UpgradeData Find(UpgradeManager m, string key) => m.allUpgrades.Find(u => u != null && u.id == "lt." + key);
 
     private static void Add(UpgradeManager m, string key, string title, string about, UnitRace race, int iron, int oil,
@@ -142,6 +181,8 @@ public static class RaceUpgrades
     {
         if (unit != null)
         {
+            unitOf["lt." + key] = unit;
+            if (before != null && before.StartsWith("Upgrade_")) unitOf[before] = unit;
             if (race != UnitRace.Angelic || before != null || key == "LIGHT_FOUNDATION" || key == "LAST_BARRIER") second.Add("lt." + key);
             else unitAbility.Add("lt." + key);
         }
