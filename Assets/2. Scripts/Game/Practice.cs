@@ -94,13 +94,17 @@ public class Practice : MonoBehaviour
         if (!begun) Begin();
         var step = NowStep;
         Refill(step);
-        if (State != Phase.Say || step?.done == null || !step.done()) return;
+        if (State != Phase.Say || step?.done == null || !step.done()) { doneAt = 0f; return; }
+        // 해낸 것(완공·생산)이 화면에 보이도록 잠깐 둔 다음 칭찬한다.
+        if (doneAt <= 0f) doneAt = Time.time + 1.5f;
+        if (Time.time < doneAt) return;
+        doneAt = 0f;
         Signals.Raise(Signals.Kind.Command, new Vector3(0f, -200f, 0f)); // 소리만
         State = Phase.Praise;
     }
 
     // 해 보는 단계에서 막히지 않게: 자원이 모자라면 채워 주고, 싸울 병사가 다 쓰러졌으면 다시 보내 준다.
-    private float refillAt;
+    private float refillAt, doneAt;
 
     private void Refill(Step step)
     {
@@ -269,6 +273,10 @@ public class Practice : MonoBehaviour
     private static bool Alive(UnitController u) => u != null && !u.isDead && u.gameObject.activeInHierarchy;
     private bool Cleared => foes.Count > 0 && !foes.Exists(Alive);
 
+    // 다 지어진 내 길목 건물 수. 지시만 해서는 넘어가지 않고, 완공을 보고 나서 칭찬한다.
+    private static int Finished() => RoadWorks.Segments.Count(s => s.Occupied && s.work.CompareTag("Player") && !s.work.UnderConstruction);
+    private static bool OutpostDone() => BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.isConstructed && b.CompareTag("Player"));
+
     private static bool HasOutpost() => BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag("Player"));
 
     private static void BuildOutpost()
@@ -348,7 +356,7 @@ public class Practice : MonoBehaviour
                    TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege, () => GiveArmy(8)),
                 Say("버티는 동안 병사들은 푹 쉬면서 상처가 나아. 다시 누르면 밖으로 나온단다.", "hold")),
             About("길목 건물", "길에 튼튼한 문을 세우는 법, 알려 줄까?", "길목 건물은 일꾼이 가서 지어. 일꾼이 없으면 먼저 뽑아야 해.", null,
-                Do("건물은 일꾼이 가야 지어져. 일꾼이 없으면 먼저 뽑으렴. 이 단추를 누르고 성 옆 빛나는 자리를 골라 봐.", "work", () => Me.works > mark, () => mark = Me.works),
+                Do("일꾼이 가야 지어져. 없으면 먼저 뽑으렴. 이 단추를 누르고 빛나는 자리를 골라, 다 지어지는 걸 지켜보자.", "work", () => Finished() > mark, () => mark = Finished()),
                 Say("다 지어질 때까지는 적을 못 막아. 미리미리 지어 두렴.")),
             About("전장의 안개", "어두운 곳의 비밀, 알려 줄까?", "내 병사나 건물이 없는 곳은 안 보여.", null,
                 Say("우리 친구들이 없는 곳은 안개에 가려져 보이지 않아. 궁금하면 병사를 보내 봐야 해.")),
@@ -360,7 +368,7 @@ public class Practice : MonoBehaviour
         new Course { name = "5. 더 커지자", about = "거점, 두 배 자원, 연구, 감시탑", topics = () => new[]
         {
             About("거점", "집을 하나 더 짓는 법, 알려 줄까?", "거점을 지으면 자원을 더 캐고 병사도 모일 수 있어.", BuildOutpost,
-                Do("빈 자리에 뜬 '거점 짓기' 단추를 눌러 새 집을 지어 보렴. 안 보이면 왼쪽의 거점 단추를 써.", "outpost", HasOutpost),
+                Do("빈 자리에 뜬 '거점 짓기' 단추를 눌러 새 집을 지어 보렴. 안 보이면 왼쪽의 거점 단추를 써.", "outpost", OutpostDone),
                 Say("새 집 근처의 돌도 캘 수 있게 됐어!")),
             About("두 배 자원", "보물이 많은 곳, 알려 줄까?", "가운데 거점은 자원이 두 배야.", null,
                 Say("맵 가운데 거점은 자원이 두 배란다. 적도 탐내니까 잘 지켜야 해.")),

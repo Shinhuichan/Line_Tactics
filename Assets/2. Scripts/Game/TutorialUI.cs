@@ -77,7 +77,7 @@ public class TutorialUI : MonoBehaviour
         var step = t.NowStep;
         var bubble = Bubble(area, race, 360f, 240f);
         string line = t.State == Practice.Phase.Ask ? t.Now.ask : t.State == Practice.Phase.Gist ? t.Now.gist + " 더 들어 볼래?" :
-                      t.State == Practice.Phase.Praise ? (step?.mark == "work" || step?.mark == "outpost" ? "잘 골랐어! 일꾼이 가서 짓고 있단다." : "잘했어!") : step?.text ?? "";
+                      t.State == Practice.Phase.Praise ? (step?.mark == "work" || step?.mark == "outpost" ? "다 지었어! 잘했어!" : "잘했어!") : step?.text ?? "";
         Ltk.Text(bubble, 20f, 10f, 520f, 28f, $"{Protect.MonarchName(race)} · {t.Now?.name}", 20f, Ltk.Purple);
         var words = Ltk.Text(bubble, 20f, 42f, 520f, 116f, line, 24f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         words.textWrappingMode = TextWrappingModes.Normal;
