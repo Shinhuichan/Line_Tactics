@@ -31,7 +31,7 @@ public class TutorialUI : MonoBehaviour
         var t = Practice.I;
         var game = GameManager.I;
         bool on = Practice.Active && t != null && t.Topics != null && game != null && game.isGameStarted && !game.IsGameOver &&
-                  !GameSettings.MenuOpen && Ltk.Font != null;
+                  !GameSettings.MenuOpen && !GameSettings.WindowOpen && Ltk.Font != null; // 업그레이드 창 위에 겹치지 않게
         if (canvas == null)
         {
             if (!on) return;
