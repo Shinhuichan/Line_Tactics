@@ -61,6 +61,14 @@ namespace LineTacticsArt
             return Library.Unit(sheet, anim, direction, frame);
         }
 
+        /// <summary>미리보기용 군주 그림. 동작: 대기 Idle, 걷기 Walk, 공격 Attack, 기술 Special, 겁먹음 Scared, 달아남 Flee, 심심함 Idle2, 쓰러짐 Death.</summary>
+        public static Sprite MonarchSprite(UnitRace race, string skin, Anim anim, int direction, int frame)
+        {
+            UnitSheet sheet = Table.Lord(race);
+            if (!string.IsNullOrEmpty(skin)) sheet = Dress(sheet, skin);
+            return Library.Unit(sheet, anim, direction, frame);
+        }
+
         /// <summary>미리보기용 왕성(outpost = false)과 거점 그림. 8장이 반복된다.</summary>
         public static Sprite BuildingSprite(UnitRace race, bool outpost, string skin, int frame)
         {
@@ -77,7 +85,7 @@ namespace LineTacticsArt
         static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
 
         internal static UnitSheet Dress(UnitSheet s, string skin) =>
-            new UnitSheet(Folder(skin) + s.name, s.ortho * UnitMargin, s.centerZ, s.prefabScale, s.worldScale);
+            new UnitSheet(Folder(skin) + s.name, s.ortho * (Table.IsLord(s.name) ? 1f : UnitMargin), s.centerZ, s.prefabScale, s.worldScale);
 
         internal static PropSheet Dress(PropSheet s, string skin) => new PropSheet(Folder(skin) + s.name, s.ortho * BuildingMargin, s.centerZ);
     }

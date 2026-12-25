@@ -5,6 +5,15 @@ namespace LineTacticsArt
     /// <summary>UnitType 과 스프라이트 시트의 대응표. prefabScale 은 프리팹의 원래 크기.</summary>
     public static class Table
     {
+        /// <summary>"나를 지켜라!"의 군주. 종족 순서(휴머닉, 데모닉, 엔젤릭). 그림은 ArtSource/lords.py.</summary>
+        static readonly UnitSheet[] Lords =
+        {
+            new UnitSheet("King", 6.0f, 1.45f, 1f), new UnitSheet("DemonKing", 6.0f, 1.45f, 1f), new UnitSheet("SkyGod", 6.0f, 1.45f, 1f),
+        };
+        public static UnitSheet Lord(UnitRace race) =>
+            Lords[race == UnitRace.Demonic ? 1 : race == UnitRace.Angelic ? 2 : 0];
+        public static bool IsLord(string name) => name == "King" || name == "DemonKing" || name == "SkyGod";
+
         public static readonly Dictionary<UnitType, UnitSheet> Units = new Dictionary<UnitType, UnitSheet>
         {
             { UnitType.Swordsman, new UnitSheet("Swordman", 5.25f, 1.15f, 0.5f, 1.0f) },

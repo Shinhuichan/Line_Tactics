@@ -3,15 +3,15 @@ using UnityEngine;
 
 namespace LineTacticsArt
 {
-    public enum Anim { Idle, Walk, Attack, Special, Death, Idle2, Attack2, Death2 }
+    public enum Anim { Idle, Walk, Attack, Special, Death, Idle2, Attack2, Death2, Scared, Flee }
 
     /// <summary>Resources/LTArt 의 스프라이트 시트를 불러와 잘라 쓰는 곳.</summary>
     public static class Library
     {
         public const int Directions = 8;           // S, SE, E, NE, N, NW, W, SW
         public const float Elevation = 38f;        // 굽기에 사용한 카메라 각도
-        public static readonly int[] Frames = { 8, 8, 10, 10, 10, 12, 10, 10 };
-        public static readonly float[] Fps = { 8f, 12f, 16f, 12f, 12f, 8f, 16f, 12f };
+        public static readonly int[] Frames = { 8, 8, 10, 10, 10, 12, 10, 10, 8, 8 };
+        public static readonly float[] Fps = { 8f, 12f, 16f, 12f, 12f, 8f, 16f, 12f, 10f, 14f };
 
         static readonly Dictionary<string, Sprite[]> cache = new Dictionary<string, Sprite[]>();
 

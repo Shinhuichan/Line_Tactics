@@ -52,3 +52,9 @@
 - 동작이 다르다. 걷기: 산타는 깡총, 데모닉은 뒤뚱, 엔젤릭은 떠서 미끄러짐. 죽으면 눈사람, 선물 상자, 별과 눈송이가 남는다.
 - 켜고 끄기: `LineTacticsArt.Skins.Set(race, "xmas" 또는 "")` / `Skins.On(race)`(PlayerPrefs `lt.skin.on.<종족 번호>`). 미리보기: `Skins.UnitSprite`, `Skins.BuildingSprite`, `Skins.Has`. 내 편에만 적용, 수치 변화 없음. 멀티에서 상대의 선택은 `Skins.Show(tag, race, skin)`, 판 사이에는 `Skins.ClearShown()`. 해금 판단은 게임 코드의 몫. 에디터 메뉴 `LineTactics Art > 크리스마스 스킨 켜기 (시험용)`.
 - 길목 건물(목책, 포탑, 신전)도 같은 스킨을 쓴다(`ArtSource/xmas_works.py`).
+
+## 군주 ("나를 지켜라!")
+
+- 국왕 `King`, 마왕 `DemonKing`, 천신 `SkyGod` 전용 시트(`ArtSource/lords.py`). 원래 모습, 크리스마스(`Units/Xmas`), 설날(`Units/Seol`).
+- 동작: 대기, 걷기, 공격, 기술(Special), 겁먹음(Scared), 달아남(Flee), 심심함(Idle2), 쓰러짐. `UnitController.monarch` 와 `Protect` 의 상태를 읽어 자동으로 바꾼다.
+- 옷장 미리보기: `LineTacticsArt.Skins.MonarchSprite(race, skin, anim, direction, frame)`.

@@ -30,7 +30,8 @@ namespace LineTacticsArt
         Vector3 lastPosition;
         int direction;
         UnitType builtFor;
-        bool builtArcher;
+        bool builtArcher, builtLord;
+        float skillWait;
         string builtSkin;
 
         // 2대2의 팀원 병력은 원래 모습이다.
@@ -69,6 +70,8 @@ namespace LineTacticsArt
         {
             unit = GetComponent<UnitController>();
             if (unit == null || !Table.Find(unit.unitType, out sheet)) return;
+            builtLord = unit.monarch; // 군주 표시는 생긴 다음에 붙으므로 그때 다시 만든다.
+            if (builtLord) { sheet = Table.Lord(unit.unitRace); skillWait = Protect.I != null ? Protect.I.SkillWait : 0f; }
             builtFor = unit.unitType;
             builtArcher = BoneArcher;
             if (builtArcher) sheet = Table.SkeletonArcher;
@@ -244,6 +247,13 @@ namespace LineTacticsArt
                 Play(Anim.Special, Length(Anim.Special));
             lastScale = scale;
 
+            if (builtLord && Protect.I != null)
+            {
+                // 기술을 쓰면 다시 기다리는 시간이 새로 찬다.
+                if (Protect.I.SkillWait > skillWait + 1f) Play(Anim.Special, Length(Anim.Special));
+                skillWait = Protect.I.SkillWait;
+            }
+
             // 시전 중에는 계속 특수 동작
             bool casting = (spearman != null && spearman.isCasting) || (mage != null && mage.isCastingLava)
                 || (archer != null && archer.isCastingFire) || (shielder != null && (shielder.isSwitching || shielder.isStanceOn && !moving))
@@ -271,6 +281,16 @@ namespace LineTacticsArt
                     hammerAt = now + Length(Anim.Special) * 0.5f;
                     LTMotion.Chips(position + transform.up * 0.6f, 0.3f, 4, new Color(1f, 0.85f, 0.35f));
                 }
+            }
+
+            // 군주는 겁을 먹고, 달아나고, 심심해한다.
+            if (builtLord && Protect.I != null)
+            {
+                Protect p = Protect.I;
+                if (p.Fleeing) next = moving ? Anim.Flee : Anim.Scared;
+                else if (!moving && p.Courage < 45f) next = Anim.Scared;
+                else if (!moving && (p.Sighing || p.Wandering)) next = Anim.Idle2;
+                if (next != Anim.Walk && next != Anim.Idle && !Library.Has(sheet, next)) next = moving ? Anim.Walk : Anim.Idle;
             }
 
             // 가만히 서 있으면 가끔 두리번거린다.
@@ -327,7 +347,7 @@ namespace LineTacticsArt
 
         void LateUpdate()
         {
-            if (!ready || builtFor != unit.unitType || builtArcher != BoneArcher || builtSkin != WantSkin) Build();
+            if (!ready || builtFor != unit.unitType || builtArcher != BoneArcher || builtLord != unit.monarch || builtSkin != WantSkin) Build();
             if (!ready) return;
 
             // 이긴 쪽은 제자리에서 뛰며 기뻐한다. 이때는 게임 시간이 멈춰 있다.
@@ -351,6 +371,7 @@ namespace LineTacticsArt
             int n = Library.Frames[(int)current];
             int frame = Mathf.FloorToInt(Mathf.Max(0f, Time.time - started) * Library.Fps[(int)current] * rate);
             if (current == Anim.Walk) frame = (int)walkFrame % n;
+            else if (current == Anim.Scared || current == Anim.Flee || (builtLord && current == Anim.Idle2)) frame %= n;
             else if (current == Anim.Idle || (building_ && current == Anim.Special)) frame %= n;
             else if (current == Anim.Attack && (worker != null || unit.unitType == UnitType.FlagBearer || unit.unitType == UnitType.Healer)) frame %= n;
             else if (shielder != null && current == Anim.Special) frame = Mathf.Min(frame, 7);
