@@ -9,10 +9,14 @@ public class Protect : MonoBehaviour
 {
     public const int CHASE = 0, HARASS = 1, ASSASSIN = 2, BOSS = 3;
     public const float REWARD_SECONDS = 1200f;
-    private const float FIRST_DEPART = 60f, MOVE_EVERY = 180f, NOTICE = 30f;
+    private const float FIRST_DEPART = 60f, MOVE_EVERY = 240f, NOTICE = 30f;
     private const float FIRST_WAVE = 60f, WAVE_SLOW = 75f, WAVE_FAST = 30f;
     private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f;
-    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4, START_WORKERS = 3;
+    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4, ESCORT_REFILL = 6, START_WORKERS = 3;
+
+    public const float PHASE = 300f; // 낮과 밤이 5분마다 바뀐다.
+    public static bool Night(float t) => (int)(t / PHASE) % 2 == 1;
+    private bool night;
 
     public static bool Active => Modes.Current == Modes.Kind.Protect && !Arena.Enabled;
 
@@ -81,6 +85,11 @@ public class Protect : MonoBehaviour
         SkillWait = Mathf.Max(0f, SkillWait - passed);
         Schedule(passed);
         Waves(passed);
+        if (Night(Now) != night)
+        {
+            night = !night;
+            RefillEscort();
+        }
         tick += passed;
         if (tick < 0.25f) return;
         TickCourage(tick);
@@ -145,16 +154,27 @@ public class Protect : MonoBehaviour
         }
 
         Summon();
-        for (int i = 0; i < START_ESCORT; i++)
-            if (Ally(0, Gate + Vector3.up * 2f) is { } guard)
-            {
-                guard.royal = guard.bodyguard = true;
-                guard.squadSlot = -1;
-            }
+        for (int i = 0; i < START_ESCORT; i++) Guard(0, Gate + Vector3.up * 2f);
         Destination = ProtectMap.GATE;
         NextDestination = first;
         MoveIn = FIRST_DEPART;
         waveIn = FIRST_WAVE;
+    }
+
+    private void Guard(int tier, Vector3 at)
+    {
+        if (Ally(tier, at) is not { } guard) return;
+        guard.royal = guard.bodyguard = true;
+        guard.squadSlot = -1;
+    }
+
+    // 낮과 밤이 바뀔 때마다 쓰러진 호위를 군주 곁에 다시 채운다. 시간이 갈수록 나은 병사가 온다.
+    private void RefillEscort()
+    {
+        int alive = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && u != Monarch && !u.isDead && u.royal && u.bodyguard && u.CompareTag("Player")) alive++;
+        for (int i = alive; i < ESCORT_REFILL; i++) Guard(Mathf.Min(3, (int)(Now / PHASE)), Monarch.transform.position);
     }
 
     private static void Vanish(UnitController u)

@@ -47,7 +47,8 @@ public class ModeStage : MonoBehaviour
         if (Protect.Active)
         {
             float t = SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
-            return t < 300f ? Look.Day : t < 600f ? Look.Dusk : Look.Night;
+            // 밤이 오기 40초 전부터 노을
+            return Protect.Night(t) ? Look.Night : t % (Protect.PHASE * 2f) > Protect.PHASE - 40f ? Look.Dusk : Look.Day;
         }
         if (Modes.Active && Modes.Current == Modes.Kind.Expedition) return StageLook(Modes.Stage);
         if (Modes.Active && Modes.Current == Modes.Kind.Daily)
@@ -143,8 +144,9 @@ public class ModeStage : MonoBehaviour
         }
         if (Protect.Active && look != last && greeted)
         {
-            if (look == Look.Dusk) Show("해가 집니다", "적의 발소리가 커집니다", null);
-            if (look == Look.Night) Show("밤이 되었습니다", $"{Protect.MonarchName(GameManager.I.playerRace)}: 긴 밤이 되겠구나", null);
+            if (look == Look.Dusk) Show("해가 집니다", "곧 밤이 옵니다", null);
+            if (look == Look.Night) Show("밤이 되었습니다", "새 호위가 군주 곁에 모였습니다", null);
+            if (look == Look.Day) Show("날이 밝았습니다", "새 호위가 군주 곁에 모였습니다", null);
         }
         last = look;
     }
