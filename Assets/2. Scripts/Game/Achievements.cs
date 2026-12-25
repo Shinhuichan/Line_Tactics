@@ -25,6 +25,12 @@ public static class Achievements
         new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),
         new Entry("challenges", "도전자", "도전 과제를 모두 성공"),
         new Entry("strategist", "전략가", "한 종족 봇의 전략을 모두 이겨 보기"),
+        new Entry("tower", "망루의 주인", "한 판에서 감시탑을 5분 넘게 지키기"),
+        new Entry("center", "한가운데", "한 판에서 중앙 거점을 5분 넘게 지키기"),
+        new Entry("blitz", "번개 같은 승리", "8분 안에 승리"),
+        new Entry("razer", "길 열기", "한 판에서 적 길목 건물 3개 부수기"),
+        new Entry("veteran", "백전노장", "한 판에서 적 200기 처치"),
+        new Entry("builder", "길 위의 건축가", "한 판에서 길목 건물 4개 짓기"),
     };
 
     private static readonly string[][] DOCTRINES =
@@ -54,6 +60,8 @@ public static class Achievements
         var me = MatchStats.Sides[0];
         if (me.peakOutposts >= 4) Grant("outposts");
         if (me.peakPopulation >= GameRules.MAX_POPULATION) Grant("population");
+        Deeds(me);
+        if (won && seconds <= 480) Grant("blitz");
 
         if (UpgradeManager.I != null)
             foreach (var u in UpgradeManager.I.allUpgrades)
@@ -74,6 +82,15 @@ public static class Achievements
         PlayerPrefs.Save();
     }
 
+    private static void Deeds(MatchStats.Side me)
+    {
+        if (me.towerSeconds >= 300f) Grant("tower");
+        if (me.centerSeconds >= 300f) Grant("center");
+        if (me.razed >= 3) Grant("razer");
+        if (me.kills >= 200) Grant("veteran");
+        if (me.works >= 4) Grant("builder");
+    }
+
     // 전략 도감에 기록한 다음에 부른다.
     public static void Strategist()
     {
@@ -89,6 +106,7 @@ public static class Achievements
         int before = Fresh.Count;
         if (me.peakOutposts >= 4) Grant("outposts");
         if (me.peakPopulation >= GameRules.MAX_POPULATION) Grant("population");
+        Deeds(me);
         if (Fresh.Count == before) return;
         PlayerPrefs.Save();
         if (UIManager.I != null) UIManager.I.ShowToast("업적 달성: " + Fresh[Fresh.Count - 1]);

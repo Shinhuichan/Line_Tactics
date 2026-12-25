@@ -40,7 +40,7 @@ public class MatchStats : MonoBehaviour
     public static readonly Side[] Sides = { new Side(), new Side() };
 
     // 복기 연표: 흐름이 갈린 일만 시각과 함께 남긴다. 결과 화면에서 본다.
-    public struct Moment { public float at; public int team; public string text; }
+    public struct Moment { public float at; public int team; public string text; public bool placed; public Vector2 place; }
     public static readonly List<Moment> Timeline = new List<Moment>();
     public const int BATTLE_LOSS = 10;     // 이만큼 잃으면 큰 교전으로 친다
     public const float BATTLE_GAP = 8f;    // 이만큼 아무도 안 죽으면 교전이 끝난 것
@@ -55,10 +55,11 @@ public class MatchStats : MonoBehaviour
     public const int LEAD_ARMY = 16;          // 두 편 병력이 이보다 적으면 우세를 따지지 않는다
 
     public static float Now => SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;
-    public static void Note(int team, string text) => Note(Now, team, text);
-    private static void Note(float at, int team, string text)
+    // place: 그 일이 벌어진 자리. 있으면 눌러서 가 볼 수 있다.
+    public static void Note(int team, string text, Vector2? place = null) => Note(Now, team, text, place);
+    private static void Note(float at, int team, string text, Vector2? place)
     {
-        if (Timeline.Count < 200) Timeline.Add(new Moment { at = at, team = team, text = text });
+        if (Timeline.Count < 200) Timeline.Add(new Moment { at = at, team = team, text = text, placed = place.HasValue, place = place ?? Vector2.zero });
     }
 
     private static void Fell(int team, Vector2 at)
@@ -101,7 +102,7 @@ public class MatchStats : MonoBehaviour
         {
             if (b == null || b.isOutpost || b.maxHP <= 0f) continue;
             int team = b.CompareTag("Enemy") ? 1 : 0;
-            if (!breached[team] && b.currentHP > 0f && b.currentHP < b.maxHP * 0.5f) { breached[team] = true; Note(team, "본진 체력이 절반 아래로"); }
+            if (!breached[team] && b.currentHP > 0f && b.currentHP < b.maxHP * 0.5f) { breached[team] = true; Note(team, "본진 체력이 절반 아래로", (Vector2)b.transform.position); }
         }
     }
 
@@ -122,7 +123,7 @@ public class MatchStats : MonoBehaviour
         CloseBattle(true);
         int loser = GameManager.I.PlayerWon ? 1 : 0;
         var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(loser == 1 ? "Enemy" : "Player"));
-        if (home == null || home.currentHP <= 0f) Note(loser, "본진 함락");
+        if (home == null || home.currentHP <= 0f) Note(loser, "본진 함락", home != null ? (Vector2?)home.transform.position : null);
     }
 
     public static void CloseBattle(bool force = false)
@@ -130,7 +131,8 @@ public class MatchStats : MonoBehaviour
         if (fallen[0] + fallen[1] == 0 || !force && Now - lastDeath < BATTLE_GAP) return;
         if (fallen[0] >= BATTLE_LOSS || fallen[1] >= BATTLE_LOSS)
             for (int i = 0; i < 2; i++)
-                if (fallen[i] > 0) Note(battleStart, i, $"{Where(fellSum * (1f / (fallen[0] + fallen[1])))} 교전, 병력 {fallen[i]} 손실");
+                if (fallen[i] > 0) Note(battleStart, i, $"{Where(fellSum * (1f / (fallen[0] + fallen[1])))} 교전, 병력 {fallen[i]} 손실",
+                                        fellSum * (1f / (fallen[0] + fallen[1])));
         fallen[0] = fallen[1] = 0;
     }
     private static readonly HashSet<BaseController> built = new HashSet<BaseController>();
@@ -159,11 +161,11 @@ public class MatchStats : MonoBehaviour
         return null;
     }
 
-    public static void OutpostLost(string tag)
+    public static void OutpostLost(string tag, Vector2? place = null)
     {
         Of(tag).outpostsLost++;
         Of(tag).lostMarks.Add(Mathf.Max(0, Sides[0].power.Count - 1));
-        Note(tag == "Enemy" ? 1 : 0, "거점 상실");
+        Note(tag == "Enemy" ? 1 : 0, "거점 상실", place);
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -262,7 +264,7 @@ public class MatchStats : MonoBehaviour
         if (Watchtower.Owner[0] != towerOwner)
         {
             towerOwner = Watchtower.Owner[0];
-            if (towerOwner != Watchtower.NONE) Note(towerOwner, "감시탑 점령");
+            if (towerOwner != Watchtower.NONE) Note(towerOwner, "감시탑 점령", Watchtower.At(0));
         }
         float passed = lastSample > 0f && Time.time > lastSample ? Time.time - lastSample : 0f;
         lastSample = Time.time;
@@ -302,7 +304,7 @@ public class MatchStats : MonoBehaviour
             if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) {
                 var side = Of(b.tag);
                 side.outpostsBuilt++;
-                Note(b.CompareTag("Enemy") ? 1 : 0, ConstructionManager.IsCenter(b.transform.position) ? "중앙 거점 확보" : "거점 건설");
+                Note(b.CompareTag("Enemy") ? 1 : 0, ConstructionManager.IsCenter(b.transform.position) ? "중앙 거점 확보" : "거점 건설", (Vector2)b.transform.position);
                 if (side.firstOutpost < 0f) side.firstOutpost = elapsed;
             }
     }

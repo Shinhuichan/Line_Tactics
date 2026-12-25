@@ -12,6 +12,8 @@ public class Feedback : MonoBehaviour
     private AudioClip shot, thud, boom, born, hammer, fanfare, click;
     private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan, recovered, joined;
     private AudioClip fire, hiss, moan, holy, rip, ring, growl, fade, horn;
+    private AudioClip slash, gong, stomp, gallop, thrust, spit, flap;
+    private AudioSource drums, nature;
     // 싸움에서 자주 겹치는 소리: 간격을 두고, 높낮이를 흩뜨린다.
     private readonly HashSet<AudioClip> combat = new HashSet<AudioClip>();
     private readonly Dictionary<UnitType, UnitRace> races = new Dictionary<UnitType, UnitRace>();
@@ -97,9 +99,19 @@ public class Feedback : MonoBehaviour
         crash = Echo(crash, 0.13f, 0.45f);
         boom = Echo(boom, 0.11f, 0.4f);
         fanfare = Echo(fanfare, 0.12f, 0.3f);
-        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade })
+        // 유닛의 몸집과 무기에 따라 때리는 소리를 더 나눈다.
+        slash = Echo(Tone("slash", 0.07f, 2600f, 700f, 0.7f), 0.05f, 0.7f);   // 암살병: 두 번 긋는 소리
+        gong = Echo(Tone("gong", 0.16f, 620f, 590f, 0.12f), 0.045f, 0.3f);    // 방패
+        stomp = Echo(Tone("stomp", 0.24f, 95f, 34f, 0.5f), 0.08f, 0.35f);     // 거인병
+        gallop = Notes("gallop", 0.045f, 190f, 150f, 230f);                    // 기마병
+        thrust = Tone("thrust", 0.09f, 500f, 1500f, 0.6f);                    // 창
+        spit = Tone("spit", 0.1f, 700f, 220f, 0.75f);                         // 데모닉의 뱉기
+        flap = Echo(Tone("flap", 0.09f, 230f, 130f, 0.9f), 0.07f, 0.6f);      // 날것
+        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade,
+                                       slash, gong, stomp, gallop, thrust, spit, flap })
         {
-            variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f) };
+            // 높이를 바꾼 것 넷과 먼 곳에서 울리는 것 하나
+            variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f), Vary(family, 1.17f), Echo(Vary(family, 0.95f), 0.05f, 0.25f) };
             combat.Add(family);
         }
         bornDeep = Tone("born_demonic", 0.2f, 230f, 360f, 0.22f);       // 데모닉은 낮고 거칠게
@@ -110,6 +122,8 @@ public class Feedback : MonoBehaviour
         din.loop = true;
         din.clip = Melee();
         din.volume = 0f;
+        drums = Loop(Drums());
+        nature = Loop(Nature());
         UnitController.OnSpawned += OnBorn;
         UnitController.OnDied += OnFallen;
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
@@ -163,6 +177,15 @@ public class Feedback : MonoBehaviour
     // 때리는 소리: 덩치가 크면 둔탁하게, 아니면 종족의 무기 소리
     private AudioClip SwingOf(UnitType type)
     {
+        switch (type)
+        {
+            case UnitType.Assassin: case UnitType.SkyBlade: case UnitType.Phantom: return slash;
+            case UnitType.Shielder: case UnitType.Bulwark: case UnitType.Guardian: return gong;
+            case UnitType.Giant: case UnitType.Gluttony: return stomp;
+            case UnitType.Cavalry: return gallop;
+            case UnitType.Spearman: case UnitType.Sentinel: return thrust;
+            case UnitType.Gargoyle: return flap;
+        }
         if (Heavy(type)) return bash;
         var race = RaceOf(type);
         return race == UnitRace.Demonic ? rip : race == UnitRace.Angelic ? ring : clang;
@@ -177,6 +200,8 @@ public class Feedback : MonoBehaviour
         switch (type)
         {
             case UnitType.Turret: return cannon;
+            case UnitType.Gargoyle: case UnitType.Balloon: return flap;
+            case UnitType.Skirmisher: case UnitType.Gluttony: return spit;
             case UnitType.Ballista: case UnitType.Harpooner: return twang;
             case UnitType.Mage: return fire;
             case UnitType.Medusa: case UnitType.Succubus: return hiss;
@@ -299,10 +324,81 @@ public class Feedback : MonoBehaviour
         heat = Mathf.Max(0f, heat - Time.unscaledDeltaTime * 0.7f);
         var game = GameManager.I;
         bool on = !muted && GameSettings.Sound && Application.isFocused && game != null && game.isGameStarted && !game.IsGameOver;
-        float wanted = on ? Mathf.Clamp01(heat - 0.15f) * 0.22f * GameSettings.Volume : 0f;
-        din.volume = Mathf.MoveTowards(din.volume, wanted, Time.unscaledDeltaTime * 0.35f); // 뚝 끊기지 않게
-        if (din.volume > 0.001f) { if (!din.isPlaying) din.Play(); }
-        else if (din.isPlaying) din.Stop();
+        float level = GameSettings.Volume * GameSettings.Combat;
+        Drift(din, on ? Mathf.Clamp01(heat - 0.15f) * 0.22f * level : 0f, 0.35f);
+        // 큰 싸움에는 북이 울리고, 조용할 때는 바람과 새소리가 들린다.
+        Drift(drums, on ? Mathf.Clamp01((heat - 0.75f) * 2.5f) * 0.16f * level : 0f, 0.18f);
+        Drift(nature, on && GameSettings.Ambience ? Mathf.Clamp01(1f - heat * 1.6f) * 0.11f * GameSettings.Volume : 0f, 0.04f);
+    }
+
+    // 바탕 소리의 크기를 뚝 끊기지 않게 옮기고, 들리지 않으면 멈춘다.
+    private static void Drift(AudioSource source, float wanted, float rate)
+    {
+        source.volume = Mathf.MoveTowards(source.volume, wanted, Time.unscaledDeltaTime * rate);
+        if (source.volume > 0.001f) { if (!source.isPlaying) source.Play(); }
+        else if (source.isPlaying) source.Stop();
+    }
+
+    private AudioSource Loop(AudioClip clip)
+    {
+        var source = gameObject.AddComponent<AudioSource>();
+        source.playOnAwake = false;
+        source.loop = true;
+        source.clip = clip;
+        source.volume = 0f;
+        return source;
+    }
+
+    // 2초에 한 번 돌아오는 북 장단
+    private static AudioClip Drums()
+    {
+        const int rate = 22050, length = rate * 2;
+        var data = new float[length];
+        float[] beats = { 0f, 0.5f, 0.75f, 1f, 1.5f, 1.75f };
+        foreach (float beat in beats)
+        {
+            int start = (int)(beat * rate), span = rate / 4;
+            float loud = beat == 0f || beat == 1f ? 0.9f : 0.55f, phase = 0f;
+            for (int i = 0; i < span && start + i < length; i++)
+            {
+                float t = i / (float)span;
+                phase += Mathf.Lerp(105f, 55f, t) / rate;
+                data[start + i] = Mathf.Sin(phase * 2f * Mathf.PI) * loud * (1f - t) * (1f - t) * Mathf.Min(1f, i / 90f);
+            }
+        }
+        var clip = AudioClip.Create("drums", length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    // 8초짜리 바람 소리에 새 울음을 몇 번 섞는다. 끝과 처음을 부드럽게 잇는다.
+    private static AudioClip Nature()
+    {
+        const int rate = 22050, length = rate * 8;
+        var data = new float[length];
+        var random = new System.Random(5);
+        float wind = 0f;
+        for (int i = 0; i < length; i++)
+        {
+            wind = Mathf.Lerp(wind, (float)(random.NextDouble() * 2.0 - 1.0), 0.025f);
+            float swell = 0.65f + 0.35f * Mathf.Sin(i / (float)length * Mathf.PI * 4f);
+            data[i] = wind * 1.6f * swell * Mathf.Min(1f, Mathf.Min(i, length - i) / 3000f);
+        }
+        float[] calls = { 1.1f, 1.32f, 4.4f, 6.2f, 6.38f, 6.56f };
+        foreach (float call in calls)
+        {
+            int start = (int)(call * rate), span = rate / 9;
+            float phase = 0f, high = 2300f + random.Next(900);
+            for (int i = 0; i < span; i++)
+            {
+                float t = i / (float)span;
+                phase += (high + 500f * Mathf.Sin(t * Mathf.PI * 3f)) / rate;
+                data[start + i] = Mathf.Clamp(data[start + i] + Mathf.Sin(phase * 2f * Mathf.PI) * 0.22f * Mathf.Sin(t * Mathf.PI), -1f, 1f);
+            }
+        }
+        var clip = AudioClip.Create("nature", length, 1, rate, false);
+        clip.SetData(data, 0);
+        return clip;
     }
 
     private void Stir(Vector3 position)
@@ -362,7 +458,7 @@ public class Feedback : MonoBehaviour
             voices[clip] = voice = gameObject.AddComponent<AudioSource>();
             voice.playOnAwake = false;
         }
-        voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f);
+        voice.volume = Mathf.Clamp01(volume * GameSettings.Volume * 1.25f * (combat.Contains(clip) ? GameSettings.Combat : 1f));
         voice.panStereo = side;
         // 싸움 소리는 높낮이를 조금씩 바꿔 같은 소리가 되풀이되지 않게 한다.
         voice.pitch = combat.Contains(clip) || clip == born

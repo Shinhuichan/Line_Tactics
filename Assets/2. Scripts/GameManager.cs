@@ -156,6 +156,9 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (Arena.Enabled) Achievements.Fresh.Clear();
         else if (Challenge.Active || Practice.Active || Modes.Active || LaneMap.Team) { } // 판 수치가 달라 일반 업적은 세지 않는다.
         else Achievements.Evaluate(isPlayerWin, playerRace, seconds);
+        Records.Fresh = "";
+        if (!Arena.Enabled && !Challenge.Active && !Practice.Active && !Modes.Active && !LaneMap.Team)
+            Records.Evaluate(isPlayerWin, playerRace, seconds, MatchStats.Sides[0].kills);
         Challenge.Finished(isPlayerWin);
         Modes.Finished(isPlayerWin, seconds);
         if (Challenge.Active && isPlayerWin) Achievements.Courses();

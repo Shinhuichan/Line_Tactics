@@ -637,7 +637,7 @@ public class BaseController : MonoBehaviour
             RaiseBoneWall();
 
         Debug.Log($"{gameObject.name} 파괴됨!");
-        if (isOutpost) MatchStats.OutpostLost(tag);
+        if (isOutpost) MatchStats.OutpostLost(tag, transform.position);
 
         // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
         // 팀전은 두 자리가 모두 탈락해야 진다(TeamOut이 판정한다).

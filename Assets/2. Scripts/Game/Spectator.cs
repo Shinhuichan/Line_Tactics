@@ -159,14 +159,33 @@ public class Spectator : MonoBehaviour
         bool on = mode == View.Auto || flip;
         captionBox.SetActive(on);
         if (!on) return;
-        if (flip) { caption.text = flipped; return; }
-        caption.text = shot.kind == DirectorCamera.Kind.Battle ? Fight(shot.at)
+        string words = flip ? flipped
+            : shot.kind == DirectorCamera.Kind.Battle ? Fight(shot.at)
             : shot.kind == DirectorCamera.Kind.Siege ? "거점 공격"
             : shot.kind == DirectorCamera.Kind.Event ? (shot.score >= 100f ? fallenWhose : "감시탑 점령")
             : shot.kind == DirectorCamera.Kind.Build ? "거점 건설"
             : shot.kind == DirectorCamera.Kind.Clash ? "두 병력이 다가섭니다"
             : shot.kind == DirectorCamera.Kind.March ? SideName(shot.side == 0 ? 0 : 1) + " 병력"
             : "전체 전황";
+        if (caption.text == words) return;
+        // 글이 바뀌면 살짝 사라졌다가 떠오르고, 상자는 글 길이에 맞춘다.
+        bool recount = shot.kind == DirectorCamera.Kind.Battle && !flip && caption.text != null && caption.text.StartsWith("교전 중");
+        caption.text = words;
+        float wide = Mathf.Clamp(caption.GetPreferredValues(words, 1000f, 40f).x + 36f, 220f, 620f);
+        ((RectTransform)captionBox.transform).sizeDelta = new Vector2(wide, 34f);
+        caption.rectTransform.sizeDelta = new Vector2(wide, 28f);
+        if (!recount) captionFade.alpha = 0.1f; // 병력 수만 바뀐 것은 깜빡이지 않는다
+    }
+
+    private CanvasGroup captionFade;
+
+    // 관전 도우미가 알릴 말
+    public static void Announce(string words)
+    {
+        if (instance == null || !Active) return;
+        instance.flipped = words;
+        instance.flippedUntil = Time.unscaledTime + 3.5f;
+        instance.ShowCaption();
     }
 
     private float stretched = 1f, stretchedShot = -100f;
@@ -295,6 +314,7 @@ public class Spectator : MonoBehaviour
         DrawArrows();
         ShowTip();
         ReadGraph();
+        if (captionFade != null) captionFade.alpha = Mathf.MoveTowards(captionFade.alpha, 1f, Time.unscaledDeltaTime * 4f);
     }
 
     // 전투력 그래프: 오른쪽 아래에 작게, G로 크게.
@@ -1062,6 +1082,7 @@ public class Spectator : MonoBehaviour
         at.anchoredPosition = new Vector2(0f, 10f);
 
         BuildTouchRow();
+        gameObject.AddComponent<SpectatorAids>().Build(canvas.transform);
 
         var label = Ltk.Box(canvas.transform, 0f, 0f, 220f, 34f, new Color(0.12f, 0.11f, 0.16f, 0.78f));
         label.raycastTarget = false;
@@ -1069,6 +1090,8 @@ public class Spectator : MonoBehaviour
         above.anchorMin = above.anchorMax = above.pivot = new Vector2(0.5f, 0f);
         above.anchoredPosition = new Vector2(0f, 96f);
         captionBox = label.gameObject;
+        captionFade = captionBox.AddComponent<CanvasGroup>();
+        captionFade.blocksRaycasts = false;
         caption = Ltk.Text(label.transform, 0f, 3f, 220f, 28f, "", 20f, Ltk.Cream, TextAlignmentOptions.Center);
         captionBox.SetActive(false);
 

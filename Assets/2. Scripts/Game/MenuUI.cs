@@ -457,6 +457,12 @@ public class MenuUI : MonoBehaviour
         var left = Ltk.Box(body, 0f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(left, 18f, "소리", Ltk.Orange);
         Toggle(left, 72f, "효과음", GameSettings.Sound, v => GameSettings.Sound = v);
+        // 켬·끔 단추 왼쪽의 빈 자리에 전투음 크기와 자연 소리를 둔다.
+        Ltk.Button(left, 140f, 72f, 170f, 56f, "전투음 " + (GameSettings.Combat <= 0f ? "끔" : $"{Mathf.RoundToInt(GameSettings.Combat * 100f)}%"), Ltk.Paper, Ltk.Ink,
+                   () => { GameSettings.Combat = GameSettings.Combat > 0.8f ? 0.7f : GameSettings.Combat > 0.5f ? 0.4f : GameSettings.Combat > 0.2f ? 0f : 1f; Apply(); Save(); Draw(); }, 20f);
+        bool breeze = GameSettings.Ambience;
+        Ltk.Button(left, 320f, 72f, 170f, 56f, breeze ? "자연 소리 켬" : "자연 소리 끔", Ltk.Paper, Ltk.Ink,
+                   () => { GameSettings.Ambience = !breeze; Save(); Draw(); }, 20f);
         Stepper(left, 132f, "효과음 크기", $"{Mathf.RoundToInt(GameSettings.Volume * 100f)}%", GameSettings.Volume,
                 d => { GameSettings.Volume = Mathf.Clamp01(Mathf.Round((GameSettings.Volume + d * 0.1f) * 10f) / 10f);
                        Signals.Raise(Signals.Kind.Preview, new Vector3(0f, -200f, 0f)); }); // 바꾼 크기를 바로 들려준다
@@ -588,6 +594,8 @@ public class MenuUI : MonoBehaviour
     {
         GameSettings.Volume = PlayerPrefs.GetFloat("lt.volume", 0.8f);
         GameSettings.Music = PlayerPrefs.GetFloat("lt.music", 0.6f);
+        GameSettings.Combat = PlayerPrefs.GetFloat("lt.combat", 1f);
+        GameSettings.Ambience = PlayerPrefs.GetInt("lt.ambience", 1) == 1;
         GameSettings.CameraSpeed = PlayerPrefs.GetFloat("lt.camera", 1f);
         GameSettings.Sound = PlayerPrefs.GetInt("lt.sound", 1) == 1;
         GameSettings.EdgeScroll = PlayerPrefs.GetInt("lt.edge", 1) == 1;
@@ -601,6 +609,8 @@ public class MenuUI : MonoBehaviour
     {
         PlayerPrefs.SetFloat("lt.volume", GameSettings.Volume);
         PlayerPrefs.SetFloat("lt.music", GameSettings.Music);
+        PlayerPrefs.SetFloat("lt.combat", GameSettings.Combat);
+        PlayerPrefs.SetInt("lt.ambience", GameSettings.Ambience ? 1 : 0);
         PlayerPrefs.SetFloat("lt.camera", GameSettings.CameraSpeed);
         PlayerPrefs.SetInt("lt.sound", GameSettings.Sound ? 1 : 0);
         PlayerPrefs.SetInt("lt.edge", GameSettings.EdgeScroll ? 1 : 0);

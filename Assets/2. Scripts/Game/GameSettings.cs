@@ -4,6 +4,8 @@ public static class GameSettings
     public static float Volume = 0.8f;
     public static bool Sound = true;
     public static float Music = 0.6f; // 배경음악 크기, 0이면 끔
+    public static float Combat = 1f;    // 전투음 크기 (효과음 크기에 곱한다)
+    public static bool Ambience = true; // 조용할 때의 바람과 새소리
     public static bool Muted;         // M 키: 효과음과 음악 모두
     public static float CameraSpeed = 1f;
     public static bool EdgeScroll = true;
@@ -24,7 +26,7 @@ public static class GameSettings
 
     public static void Defaults()
     {
-        Volume = 0.8f; CameraSpeed = 1f; Music = 0.6f;
+        Volume = 0.8f; CameraSpeed = 1f; Music = 0.6f; Combat = 1f; Ambience = true;
         Sound = EdgeScroll = ScreenShake = ConfineCursor = true;
     }
 }

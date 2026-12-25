@@ -165,14 +165,17 @@ public class StatsUI : MonoBehaviour
     private static void Medals(Transform window)
     {
         Ltk.Text(window, 30f, 90f, 600f, 34f, $"업적 {Achievements.Count} / {Achievements.All.Length}", 24f, Ltk.Purple);
+        Ltk.Text(window, 420f, 90f, 940f, 34f, Records.Summary(), 20f, Ltk.Ink, TextAlignmentOptions.Right);
         for (int i = 0; i < Achievements.All.Length; i++)
         {
             var e = Achievements.All[i];
             bool done = Achievements.Has(e.id);
-            var line = Ltk.Box(window, 20f, 130f + i * 50f, 1360f, 46f, done ? Ltk.Gold : Ltk.Shade).transform;
-            Ltk.Text(line, 20f, 5f, 300f, 36f, e.name, 24f, Ltk.Ink);
-            Ltk.Text(line, 340f, 5f, 820f, 36f, e.how, 24f, Ltk.Ink);
-            Ltk.Text(line, 1180f, 5f, 160f, 36f, done ? "달성" : "미달성", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+            // 두 줄 세로로: 왼쪽을 채우고 오른쪽으로 넘어간다.
+            int half = (Achievements.All.Length + 1) / 2;
+            var line = Ltk.Box(window, 20f + (i / half) * 685f, 130f + (i % half) * 56f, 675f, 52f, done ? Ltk.Gold : Ltk.Shade).transform;
+            Ltk.Text(line, 14f, 8f, 180f, 36f, e.name, 22f, Ltk.Ink);
+            Ltk.Text(line, 200f, 4f, 375f, 44f, e.how, 19f, Ltk.Ink).textWrappingMode = TextWrappingModes.Normal;
+            Ltk.Text(line, 580f, 8f, 82f, 36f, done ? "달성" : "-", 20f, Ltk.Ink, TextAlignmentOptions.Right);
         }
     }
 
