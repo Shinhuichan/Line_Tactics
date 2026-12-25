@@ -2,7 +2,7 @@
 Same models and canvases scale as the base art; adds costumes, its own body motion and death."""
 import sys,os,math,numpy as np,bpy
 from mathutils import Matrix
-import kit,all,units
+import kit,all,units,outfits
 from kit import *
 from common import Burst
 from PIL import Image
@@ -103,13 +103,15 @@ REVEAL=dict(humanic=Snowman,demonic=Gift,angelic=Ascend)
 def make(n):
     r=race(n); palette(r); c=all.grown(n); kit.STYLE='color'; kit.LINE=.045 if n=='Giant' else .035*getattr(c,'lw',c.ortho)/3.8
     sc=kit.Scene(int(round(c.size*K)),c.ortho*K,c.cz); un=c(sc); return sc,un,r
+SKIRT={'Healer','Mage','FlagBearer','Succubus','Medusa','Necromancer','Choir','Seraph','Radiant','AngelServant','Sentinel'}
+def OUTFIT(un,n,r): return outfits.Outfit(un,'santa',r,False)
 class Skin:
     def __init__(k,n):
         k.n=n; k.sc,k.un,k.race=make(n); un=k.un
         k.head=anchor(un); rad=radius(k.head) if k.head is not None else .3
         if getattr(un,'man',None) is not None and un.man.helm is not None: rad*=1.3   # over the rider's helmet
         if hasattr(un,'hood'): rad=.46
-        k.rad=rad
+        k.rad=rad; k.outfit=OUTFIT(un,n,k.race)
         machine=not (hasattr(un,'hd') or getattr(un,'man',None) is not None or n in('Gargoyle','Succubus'))
         if k.race=='humanic': k.hat=santa(rad); k.neck=scarf(rad,'xgreen','xwhite')
         elif k.race=='demonic': k.hat=antlers(rad); k.neck=scarf(rad,'xred','xwhite',True)
@@ -153,6 +155,7 @@ class Skin:
                 if k.neck.tail is not None:
                     swing={'walk':.9,'attack':.6,'special':.8}.get(anim,.25)+.18*S(2*pi*u*(2 if anim=='walk' else 1))
                     L=np.eye(4); L[:3,:3]=Rx(-swing)@Ry(.2); L[:3,3]=(k.rad*.32,-k.rad*.66,-k.rad*.9); k.neck.tail.place(M@L,vis)
+        k.outfit.set()
         lift,roll,pitch,turn,sq=k.motion(anim,u,yaw)
         shrink=float(kf(u,(0,1),(.36,1),(.52,0))) if dead else 1.
         if dead: lift=float(kf(u,(0,0),(.18,.28),(.36,0),(1,0))) if not k.air else 0; turn=2*pi*float(kf(u,(0,0),(.45,1),(1,1)))
