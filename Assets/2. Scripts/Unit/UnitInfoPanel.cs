@@ -27,6 +27,29 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
     private Coroutine fadeCoroutine;
 
+    // 떠 있는 동안 같은 대상을 다시 읽는다. 대상이 사라지면 false.
+    private System.Func<bool> live;
+    private float refreshIn;
+    private const float REFRESH = 0.1f;
+
+    private void Follow(System.Func<bool> source)
+    {
+        live = source;
+        refreshIn = REFRESH;
+    }
+
+    // 안개에 들어간 적의 수치는 더 따라가지 않는다.
+    private static bool Hidden(Component target) =>
+        FogView.Active && target.CompareTag("Enemy") && !FogOfWar.Sees(0, target.transform.position);
+
+    void Update()
+    {
+        if (live == null || panelRoot == null || !panelRoot.activeSelf) return;
+        refreshIn -= Time.unscaledDeltaTime; // 일시정지 중에 연구나 명령을 바꿔도 따라간다
+        if (refreshIn > 0f) return;
+        if (!live()) HideInfo();
+    }
+
     void Start()
     {
         if (canvasGroup != null)
@@ -43,6 +66,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     public void ShowUnitInfo(UnitData data)
     {
         if (data == null) return;
+        Follow(() => { ShowUnitInfo(data); return true; });
 
         // 비용 텍스트 생성
         string ironStr = $"<color={colorIron}>철재: {data.ironCost}</color>";
@@ -71,6 +95,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     public void ShowResourceInfo(ResourceNode node)
     {
         if (node == null) return;
+        Follow(() => { if (node == null || !node.gameObject.activeInHierarchy) return false; ShowResourceInfo(node); return true; });
 
         // 아이콘이 없으면 표시하지 않거나 기본값 처리 (여기선 예외처리)
         if (node.icon == null) 
@@ -98,6 +123,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     public void ShowBaseInfo(BaseController baseCtrl)
     {
         if (baseCtrl == null) return;
+        Follow(() => { if (baseCtrl == null || !baseCtrl.gameObject.activeInHierarchy || baseCtrl.IsDestroyed || Hidden(baseCtrl)) return false; ShowBaseInfo(baseCtrl); return true; });
 
         StringBuilder sb = new StringBuilder();
 
@@ -173,6 +199,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
 
     public void HideInfo()
     {
+        live = null;
         if (panelRoot != null) panelRoot.SetActive(false);
         if (canvasGroup != null) canvasGroup.alpha = 0f;
     }
@@ -181,6 +208,8 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
     public void ShowDynamicUnitInfo(UnitController unit)
     {
         if (unit == null || unit.LinkedData == null) return;
+        var shownData = unit.LinkedData; // 재사용된 몸에 다른 병사가 들어오면 닫는다
+        Follow(() => { if (unit == null || unit.isDead || !unit.gameObject.activeInHierarchy || unit.LinkedData != shownData || Hidden(unit)) return false; ShowDynamicUnitInfo(unit); return true; });
 
         UnitData staticData = unit.LinkedData;
         if (UnitKinds.IsWork(unit.unitType)) { ShowWorkInfo(unit, staticData); return; }
