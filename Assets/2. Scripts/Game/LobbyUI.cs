@@ -104,6 +104,7 @@ public class LobbyUI : MonoBehaviour
         Clear();
         var cards = FindFirstObjectByType<RaceSelectionUI>();
         if (cards != null) cards.HideChoices();
+        Canvas.ForceUpdateCanvases(); // 화면 배율을 먼저 잡고 그림을 놓는다
         picture = LobbyArt.Make(canvas.transform, false); // 판 사이의 그림도 잘리지 않게
         var panel = Column(660f, 380f, 600f, 240f);
         Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);

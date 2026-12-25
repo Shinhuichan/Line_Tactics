@@ -106,6 +106,13 @@ public class LobbyArt : MonoBehaviour
 
     private void Update() => Layout();
 
+    // 새 캔버스는 첫 화면을 그리기 직전에야 배율이 잡힌다. 그때 바로 다시 놓지 않으면, 경기를 불러오느라
+    // 멈춘 그 한 장에 그림이 왼쪽 위로 몰리고 오른쪽 아래가 빈다.
+    private void OnRectTransformDimensionsChange()
+    {
+        if (art != null && fadeTop != null) Layout();
+    }
+
     private void Layout()
     {
         var size = ((RectTransform)transform).rect.size;
