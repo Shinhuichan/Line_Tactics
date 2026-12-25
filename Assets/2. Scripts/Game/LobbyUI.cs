@@ -169,6 +169,7 @@ public class LobbyUI : MonoBehaviour
         Ltk.Box(root, -1040f, 916f, 4000f, 4f, Ltk.Ink, false);
         Ltk.Box(root, -1040f, 920f, 4000f, 900f, Ltk.Paper, false);
         Dock(40f, "도전 과제", () => Go(Screens.Challenges));
+        if (Challenge.Cleared == Challenge.All.Length) ModeStage.Art(root, 200f, 900f, 96f, 96f, "Icons/Stamp_Win"); // 모두 깬 장식
         Dock(260f, "전략 전적표", () => ArenaUI.OpenRecords());
         Dock(480f, "기록실", () => ArenaUI.OpenArchive());
         Size(Ltk.Button(root, 730f, 940f, 460f, 120f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f), 56f);
@@ -356,7 +357,7 @@ public class LobbyUI : MonoBehaviour
             Ltk.Box(map, at.x - size / 2f - 5f, at.y - size / 2f - 5f, size + 10f, size + 10f, Ltk.Ink);
             var node = Ltk.Box(map, at.x - size / 2f, at.y - size / 2f, size, size, fill).transform;
             ProfileUI.Picture(node, 10f, 10f, size - 20f, Profile.Lord((UnitRace)Modes.StepEnemy(i)));
-            if (i < step)
+            if (i < step && !ModeStage.Art(map, at.x - 40f, at.y - 40f, 80f, 80f, "Icons/Stamp_Win"))
             {
                 var stamp = Ltk.Box(map, at.x - 34f, at.y - 24f, 68f, 48f, Ltk.Red).rectTransform;
                 Ltk.Text(stamp, 0f, 6f, 68f, 36f, "승", 36f, Ltk.Cream, TextAlignmentOptions.Center);
@@ -635,8 +636,9 @@ public class LobbyUI : MonoBehaviour
             int index = i;
             var row = Ltk.Button(panel, 30f + (i / 5) * 675f, 120f + (i % 5) * 92f, 665f, 84f, "", Challenge.Best(i) > 0 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                  () => { Go(Screens.Solo); Challenge.Select(index); }).transform;
-            Ltk.Text(row, 18f, 8f, 400f, 36f, Challenge.All[i].name, 28f, Ltk.Ink);
-            Ltk.Text(row, 18f, 46f, 630f, 32f, Challenge.All[i].rule, 20f, Ltk.Ink);
+            float left = ModeStage.Art(row, 10f, 8f, 68f, 68f, "Icons/Challenge_" + i) ? 90f : 18f;
+            Ltk.Text(row, left, 8f, 430f - left, 36f, Challenge.All[i].name, 28f, Ltk.Ink);
+            Ltk.Text(row, left, 46f, 648f - left, 32f, Challenge.All[i].rule, 20f, Ltk.Ink);
             Ltk.Text(row, 455f, 10f, 190f, 32f, Challenge.BestLabel(i), 22f, Ltk.Ink, TextAlignmentOptions.Right);
         }
         Ltk.Button(panel, 550f, 582f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);

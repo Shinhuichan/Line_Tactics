@@ -149,6 +149,24 @@ public class ModeStage : MonoBehaviour
         last = look;
     }
 
+    // 구워 둔 그림을 얹는다. 그림이 없으면 false.
+    public static bool Art(Transform parent, float x, float y, float width, float height, string path)
+    {
+        var texture = Resources.Load<Texture2D>("LTArt/" + path);
+        if (texture == null) return false;
+        var image = Ltk.Area(parent, x, y, width, height).gameObject.AddComponent<RawImage>();
+        image.texture = texture;
+        image.raycastTarget = false;
+        return true;
+    }
+
+    private static string Flag()
+    {
+        string mode = Protect.Active ? "Protect" : Modes.Active ? (Modes.Current == Modes.Kind.Daily ? "Daily" : "Expedition") :
+                      Watching ? "Watch" : Challenge.Active ? "Challenge" : Versus.Active ? "Versus" : "Bot";
+        return "Icons/ModeFlag_" + mode;
+    }
+
     // ───────── 깃발 알림 ─────────
     public static void Announce(string title, string line)
     {
@@ -210,6 +228,7 @@ public class ModeStage : MonoBehaviour
         var head = Ltk.Text(card, left, 16f, 876f - left, 62f, title, 36f, Ltk.Gold, TextAlignmentOptions.Center);
         head.fontSize = head.fontSizeMax = 50f;
         Ltk.Text(card, left, 86f, 876f - left, 44f, line, 24f, Ltk.Cream, TextAlignmentOptions.Center);
+        Art(card, -104f, 0f, 96f, 128f, Flag()); // 모드 깃발
         shown = 0f;
     }
 
@@ -283,12 +302,22 @@ public class ModeStage : MonoBehaviour
         }
         else if (win && !Watching && (Modes.Active || Challenge.Active))
             Stamp(area, Modes.Active ? $"{System.DateTime.Now.Month}월 {System.DateTime.Now.Day}일\n승리" : "도전\n성공");
+        else if (win && !Watching && Art(area, 100f, 316f, 140f, 140f, "Icons/Stamp_Win")) { }
         else
             Ltk.Text(area, 20f, 350f, 300f, 60f, Watching ? "" : win ? "승리!" : "다음에는 이깁니다", 36f, win ? Ltk.Blue : Ltk.Red, TextAlignmentOptions.Center);
     }
 
     private static void Stamp(Transform parent, string text)
     {
+        var holder = Ltk.Area(parent, 90f, 300f, 160f, 160f);
+        if (Art(holder, 0f, 0f, 160f, 160f, "Icons/Stamp_Ring"))
+        {
+            Ltk.Text(holder, 28f, 32f, 104f, 96f, text, 24f, Ltk.Red, TextAlignmentOptions.Center);
+            holder.pivot = new Vector2(0.5f, 0.5f);
+            holder.anchoredPosition = new Vector2(170f, -380f);
+            holder.localRotation = Quaternion.Euler(0f, 0f, 12f);
+            return;
+        }
         var ring = Ltk.Box(parent, 90f, 310f, 160f, 140f, Ltk.Red);
         ring.raycastTarget = false;
         Ltk.Box(ring.transform, 8f, 8f, 144f, 124f, Ltk.Paper).raycastTarget = false;
