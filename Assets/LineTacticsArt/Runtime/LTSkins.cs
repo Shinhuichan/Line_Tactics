@@ -1,0 +1,84 @@
+using UnityEngine;
+
+namespace LineTacticsArt
+{
+    /// <summary>
+    /// 스킨. 종족마다 하나를 고른다("" = 원래 모습, "xmas" = 크리스마스). 수치는 바뀌지 않는다.
+    /// 고른 것은 PlayerPrefs "lt.skin.on.&lt;종족 번호&gt;" 에 있고 내 편(Player)에 적용된다.
+    /// 해금 조건은 여기서 판단하지 않는다. 멀티에서 상대나 다른 자리의 선택은 Show 로 그 판에만 알린다.
+    /// </summary>
+    public static class Skins
+    {
+        public const string Christmas = "xmas", NewYear = "seol";
+        public const float UnitMargin = 1.16f, BuildingMargin = 1.08f; // ArtSource/xmas.py, xmas_bld.py 와 같은 값
+
+        /// <summary>스킨 이름 목록. 그림이 아직 없는 것도 있으니 Has 로 확인한다.</summary>
+        public static readonly string[] All = { Christmas, NewYear };
+
+        static readonly string[] chosen = new string[3];
+        static float readAt = -1f;
+        static readonly System.Collections.Generic.Dictionary<(string, UnitRace), string> shown =
+            new System.Collections.Generic.Dictionary<(string, UnitRace), string>();
+
+        public static string Key(UnitRace race) => "lt.skin.on." + (int)race;
+
+        /// <summary>내가 그 종족에 고른 스킨.</summary>
+        public static string On(UnitRace race)
+        {
+            // 유닛마다 매 프레임 묻는다. 다른 코드가 키를 직접 써도 곧 따라가게 잠깐만 기억한다.
+            if (readAt < 0f || Time.unscaledTime - readAt > 0.5f)
+            {
+                readAt = Time.unscaledTime;
+                for (int i = 0; i < chosen.Length; i++) chosen[i] = PlayerPrefs.GetString(Key((UnitRace)i), "");
+            }
+            return chosen[(int)race];
+        }
+
+        public static void Set(UnitRace race, string skin)
+        {
+            PlayerPrefs.SetString(Key(race), skin ?? "");
+            PlayerPrefs.Save();
+            readAt = -1f;
+        }
+
+        /// <summary>이 판에서 tag 편의 그 종족이 입을 스킨을 정한다. 저장하지 않는다.</summary>
+        public static void Show(string tag, UnitRace race, string skin) => shown[(tag, race)] = skin ?? "";
+
+        /// <summary>Show 로 알린 것을 모두 지운다. 다음 판을 시작하기 전에 부른다.</summary>
+        public static void ClearShown() => shown.Clear();
+
+        public static string Worn(string tag, UnitRace race) =>
+            shown.TryGetValue((tag, race), out string skin) ? skin : tag == "Player" ? On(race) : "";
+
+        /// <summary>그 스킨의 그림이 들어 있는지.</summary>
+        public static bool Has(string skin, UnitRace race) => BuildingSprite(race, false, skin, 0) != null;
+
+        /// <summary>미리보기용 유닛 그림. 방향 0 = 아래를 봄. 그림이 없으면 null.</summary>
+        public static Sprite UnitSprite(UnitType type, string skin, Anim anim, int direction, int frame)
+        {
+            if (!Table.Find(type, out UnitSheet sheet)) return null;
+            if (!string.IsNullOrEmpty(skin)) sheet = Dress(sheet, skin);
+            return Library.Unit(sheet, anim, direction, frame);
+        }
+
+        /// <summary>미리보기용 왕성(outpost = false)과 거점 그림. 8장이 반복된다.</summary>
+        public static Sprite BuildingSprite(UnitRace race, bool outpost, string skin, int frame)
+        {
+            PropSheet sheet = race == UnitRace.Demonic ? (outpost ? Table.HutDemonic : Table.CastleDemonic)
+                : race == UnitRace.Angelic ? (outpost ? Table.HutAngelic : Table.CastleAngelic)
+                : (outpost ? Table.HutHumanic : Table.CastleHumanic);
+            if (!string.IsNullOrEmpty(skin)) sheet = Dress(sheet, skin);
+            return Library.Building(sheet, frame);
+        }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void Reset() { readAt = -1f; shown.Clear(); }
+
+        static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
+
+        internal static UnitSheet Dress(UnitSheet s, string skin) =>
+            new UnitSheet(Folder(skin) + s.name, s.ortho * UnitMargin, s.centerZ, s.prefabScale, s.worldScale);
+
+        internal static PropSheet Dress(PropSheet s, string skin) => new PropSheet(Folder(skin) + s.name, s.ortho * BuildingMargin, s.centerZ);
+    }
+}

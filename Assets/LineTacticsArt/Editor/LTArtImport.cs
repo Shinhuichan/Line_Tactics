@@ -39,6 +39,18 @@ namespace LineTacticsArt.EditorTools
             { "Upgrade_SkirmisherFrenzy", "Upgrade_Frenzy" },
         };
 
+        [MenuItem("LineTactics Art/크리스마스 스킨 켜기 (시험용)")]
+        static void XmasOn() => Xmas(true);
+
+        [MenuItem("LineTactics Art/크리스마스 스킨 끄기 (시험용)")]
+        static void XmasOff() => Xmas(false);
+
+        static void Xmas(bool on)
+        {
+            foreach (UnitRace race in System.Enum.GetValues(typeof(UnitRace))) Skins.Set(race, on ? Skins.Christmas : "");
+            Debug.Log(on ? "크리스마스 스킨을 켰습니다. 내 편에 적용됩니다." : "크리스마스 스킨을 껐습니다.");
+        }
+
         [MenuItem("LineTactics Art/새 아이콘 적용")]
         static void Apply()
         {

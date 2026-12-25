@@ -17,7 +17,7 @@ public class PlayerProductionManager : MonoBehaviour
 
     private WorkerCare care;
     private float workerTimer;
-    private bool savingForWorker, savingForBase;
+    private bool savingForWorker, savingForBase, guarding;
     public WorkerCare Workers => care;
 
     public void Initialize(PlayerBot bot)
@@ -113,6 +113,8 @@ public class PlayerProductionManager : MonoBehaviour
         bool mayHire = !savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag);
         savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
         if (bought) {  }
+        guarding = brain.autoPlay && BotHelpers.Threatened(brain.myTeamTag);
+        if (guarding) savingForWorker = savingForBase = false;
     }
 
     public void OnUpdate()
@@ -147,6 +149,13 @@ public class PlayerProductionManager : MonoBehaviour
         if (buildQueue.Count > 0)
         {
             BuildStep nextStep = buildQueue.Peek();
+            // 막아야 하는데 다음 것을 당장 살 수 없으면 대기열은 두고 기름 안 드는 병력을 먼저 뽑는다.
+            if (guarding && !(nextStep.stepType == BuildStepType.Unit && CanAffordUnit((int)nextStep.unitType)))
+            {
+                var guard = BotHelpers.GuardUnit(brain.myTeamTag);
+                if (CanAffordUnit((int)guard) && !SpawnManager.I.IsPopulationFull(brain.myTeamTag, guard) && TryPurchaseUnit((int)guard)) spawnTimer = 0f;
+                return;
+            }
             if ((savingForWorker || savingForBase) && nextStep.stepType != BuildStepType.Expansion) return;
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 

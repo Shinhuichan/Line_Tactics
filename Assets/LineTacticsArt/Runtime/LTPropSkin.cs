@@ -74,7 +74,11 @@ namespace LineTacticsArt
                 grown = transform.lossyScale.x / startScale; // 그림을 붙인 뒤에 커진 만큼
             }
 
-            Sprite sprite = Library.Building(sheet, Mathf.FloorToInt(Time.time * 8f));
+            int tick = Mathf.FloorToInt(Time.time * 8f);
+            Sprite sprite = null;
+            string skin = building != null && !TeamMate.Owns(building) ? Skins.Worn(gameObject.tag, building.buildingRace) : "";
+            if (skin.Length > 0) sprite = Library.Building(Skins.Dress(sheet, skin), tick); // 크기 계산은 원래 시트 값을 그대로 쓴다.
+            if (sprite == null) sprite = Library.Building(sheet, tick);
             original.enabled = sprite == null;
             body.enabled = sprite != null;
             if (team != null) team.enabled = sprite != null;

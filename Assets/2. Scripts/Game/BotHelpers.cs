@@ -61,6 +61,38 @@ public static class BotHelpers
         return data != null && iron >= keepIron + data.ironCost && !SpawnManager.I.IsPopulationFull(team, type) && SpawnManager.I.Orders(team).Count < 3;
     }
 
+    public static int GuardTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
+
+    // 내 거점 앞에 적 병력이 둘 이상 와 있고 거기 내 병력이 더 약하다. 이때는 거점·일꾼·연구 값을 모으지 않고 병력부터 뽑는다.
+    public static bool Threatened(string team)
+    {
+        if ((GuardTeams & (team == "Enemy" ? 2 : 1)) == 0) return false;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isConstructed || !b.CompareTag(team)) continue;
+            float theirs = 0f, mine = 0f;
+            int count = 0;
+            foreach (var u in UnitController.activeUnits)
+            {
+                if (u == null || u.isDead || u.isDecoy || u.IsStaticUnit || UnitKinds.IsWorker(u.unitType)) continue;
+                if ((u.transform.position - b.transform.position).sqrMagnitude > 14f * 14f) continue;
+                if (u.CompareTag(team)) mine += u.currentHP * 0.1f + u.attackDamage;
+                else if (FogOfWar.Sees(team, u.transform.position)) { theirs += u.currentHP * 0.1f + u.attackDamage; count++; }
+            }
+            foreach (var u in b.garrisonedUnits)
+                if (u != null && !UnitKinds.IsWorker(u.unitType)) mine += u.currentHP * 0.1f + u.attackDamage;
+            if (count >= 2 && theirs > mine) return true;
+        }
+        return false;
+    }
+
+    // 막아야 할 때 바로 뽑는, 기름이 안 드는 병력
+    public static UnitType GuardUnit(string team)
+    {
+        var race = team == "Enemy" ? GameManager.I.enemyRace : GameManager.I.playerRace;
+        return race == UnitRace.Demonic ? UnitType.Skirmisher : race == UnitRace.Angelic ? UnitType.Warden : UnitType.Swordsman;
+    }
+
     private static bool IsRich(BaseController b) => b.isOutpost && ConstructionManager.IsCenter(b.transform.position);
 
     // 성채 방어 유닛 가격은 1.5배씩 올라 창고 한도를 넘을 수 있다. 그러면 대기열에서 버려야 생산이 멈추지 않는다.
