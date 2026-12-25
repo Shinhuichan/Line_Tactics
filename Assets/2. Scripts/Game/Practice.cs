@@ -156,6 +156,15 @@ public class Practice : MonoBehaviour
         else NextTopic();
     }
 
+    // 해 보는 단계에서 막히면 그냥 넘어갈 수 있다.
+    public void Skip()
+    {
+        if (State != Phase.Say || NowStep?.done == null) return;
+        StepIndex++;
+        if (StepIndex < Now.steps.Length) Enter();
+        else NextTopic();
+    }
+
     private void Enter()
     {
         State = Phase.Say;
@@ -319,7 +328,8 @@ public class Practice : MonoBehaviour
         new Course { name = "4. 우리 집 지키기", about = "버티기, 회복, 길목 건물, 안개", topics = () => new[]
         {
             About("버티기", "적이 몰려올 때 꼭꼭 숨는 법, 알려 줄까?", "버티기를 누르면 병사가 건물 안에서 싸우고 다친 곳이 나아.", () => GiveArmy(8),
-                Do("우리 성 위의 버티기 단추를 눌러 보렴.", "hold", () => LaneHold.IsHeld(0) || LaneHold.IsHeld(1), () => GiveArmy(8)),
+                Do("우리 성 위의 버티기 단추를 눌러 보렴.", "hold", () => LaneHold.IsHeld(0) || LaneHold.IsHeld(1) ||
+                   TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Siege, () => GiveArmy(8)),
                 Say("버티는 동안 병사들은 푹 쉬면서 상처가 나아. 다시 누르면 밖으로 나온단다.", "hold")),
             About("길목 건물", "길에 튼튼한 문을 세우는 법, 알려 줄까?", "길목 건물은 일꾼이 가서 지어.", null,
                 Do("이 단추를 누르고 우리 성 옆 빛나는 자리를 골라 봐. 일꾼이 가서 뚝딱 지을 거야.", "work", () => Me.works > mark, () => mark = Me.works),

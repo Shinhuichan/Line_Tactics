@@ -96,7 +96,10 @@ public class TutorialUI : MonoBehaviour
         else if (t.State == Practice.Phase.Praise || step?.done == null)
             Ltk.Button(bubble, 360f, 168f, 184f, 58f, "다음", Ltk.Gold, Ltk.Ink, t.Next, 24f);
         else
-            Ltk.Text(bubble, 20f, 178f, 520f, 36f, "직접 해 보자!", 24f, Ltk.Orange, TextAlignmentOptions.Right);
+        {
+            Ltk.Text(bubble, 200f, 178f, 340f, 36f, "직접 해 보자!", 24f, Ltk.Orange, TextAlignmentOptions.Right);
+            if (step.mark != "enemy") Ltk.Button(bubble, 16f, 168f, 170f, 58f, "넘어가기", Ltk.Card, Ltk.Ink, t.Skip, 24f);
+        }
     }
 
     // 군주 초상과 말풍선 상자

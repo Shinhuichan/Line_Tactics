@@ -161,6 +161,7 @@ public static class ArmySquads
     {
         var slot = Get(index, team);
         if (slot == null) return;
+        if (team == "Player" && order == Order.Advance) FirstGuide.Advanced = true; // 분대 칸의 전진 단추도
         if (team == "Player" && Versus.Relay(NetCommand.Kind.SquadOrder, index, (int)order)) return;
         float forward = Forward(team);
         slot.viaHome = false;

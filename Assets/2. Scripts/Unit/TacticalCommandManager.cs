@@ -117,6 +117,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     // ▶ [UI 버튼] 전진
     public void OrderAdvance()
     {
+        if (this == I) FirstGuide.Advanced = true; // 더 갈 곳이 없어도 누른 것으로 친다(튜토리얼)
         if (ConstructionManager.I == null || Versus.Relay(NetCommand.Kind.Advance)) return;
         LeaveTower();
         
