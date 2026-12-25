@@ -70,7 +70,11 @@ public class Practice : MonoBehaviour
         if (!Reached()) return;
         Step++;
         Signals.Raise(Signals.Kind.Command, new Vector3(0f, -200f, 0f)); // 소리만
-        if (Step < course.steps.Length) return;
+        if (Step < course.steps.Length)
+        {
+            ModeStage.Announce("잘했습니다!", $"다음: {Hotkeys.Fill(course.steps[Step])}");
+            return;
+        }
         PlayerPrefs.SetInt("lt.practice." + Current, 1);
         PlayerPrefs.Save();
         Achievements.Courses();
