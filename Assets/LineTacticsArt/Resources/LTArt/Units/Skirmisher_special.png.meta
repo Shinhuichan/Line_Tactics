@@ -1,0 +1,2431 @@
+fileFormatVersion: 2
+guid: 1efd9a6e7232c8b448221d1ab9cb5c27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4712038727575123653
+    second: Skirmisher_special_0
+  - first:
+      213: 3775077464019785379
+    second: Skirmisher_special_1
+  - first:
+      213: -4967570223373769527
+    second: Skirmisher_special_2
+  - first:
+      213: 3059876324532305563
+    second: Skirmisher_special_3
+  - first:
+      213: 976693610432913579
+    second: Skirmisher_special_4
+  - first:
+      213: 3917228463989118315
+    second: Skirmisher_special_5
+  - first:
+      213: -7340204931652675918
+    second: Skirmisher_special_6
+  - first:
+      213: -1476464442914991520
+    second: Skirmisher_special_7
+  - first:
+      213: 1013188921702095362
+    second: Skirmisher_special_8
+  - first:
+      213: 5829318945209431411
+    second: Skirmisher_special_9
+  - first:
+      213: -5937488828070774978
+    second: Skirmisher_special_10
+  - first:
+      213: 3659873208047545045
+    second: Skirmisher_special_11
+  - first:
+      213: 5142752570663209536
+    second: Skirmisher_special_12
+  - first:
+      213: 4844225196772164606
+    second: Skirmisher_special_13
+  - first:
+      213: -7803754439624410071
+    second: Skirmisher_special_14
+  - first:
+      213: 6327243530164248013
+    second: Skirmisher_special_15
+  - first:
+      213: -5220697577263489689
+    second: Skirmisher_special_16
+  - first:
+      213: -7705936439963762114
+    second: Skirmisher_special_17
+  - first:
+      213: -4285852463870195969
+    second: Skirmisher_special_18
+  - first:
+      213: 7181777074030410007
+    second: Skirmisher_special_19
+  - first:
+      213: -3465566014596116934
+    second: Skirmisher_special_20
+  - first:
+      213: 3578344694735406766
+    second: Skirmisher_special_21
+  - first:
+      213: 5687140147895560113
+    second: Skirmisher_special_22
+  - first:
+      213: -9192586305696147705
+    second: Skirmisher_special_23
+  - first:
+      213: -7662172336682099213
+    second: Skirmisher_special_24
+  - first:
+      213: 2577259088366915755
+    second: Skirmisher_special_25
+  - first:
+      213: 7474905903773222867
+    second: Skirmisher_special_26
+  - first:
+      213: 7835312212281973106
+    second: Skirmisher_special_27
+  - first:
+      213: 29899708410756347
+    second: Skirmisher_special_28
+  - first:
+      213: 284114470542373566
+    second: Skirmisher_special_29
+  - first:
+      213: -2810674817483306545
+    second: Skirmisher_special_30
+  - first:
+      213: 2451529288639240741
+    second: Skirmisher_special_31
+  - first:
+      213: 4992888118302306476
+    second: Skirmisher_special_32
+  - first:
+      213: -437452502669043936
+    second: Skirmisher_special_33
+  - first:
+      213: 8328992180923067468
+    second: Skirmisher_special_34
+  - first:
+      213: -7986218071374665744
+    second: Skirmisher_special_35
+  - first:
+      213: 918509510298981751
+    second: Skirmisher_special_36
+  - first:
+      213: -1549381970448579886
+    second: Skirmisher_special_37
+  - first:
+      213: -1333700305193800825
+    second: Skirmisher_special_38
+  - first:
+      213: -5897873587439720239
+    second: Skirmisher_special_39
+  - first:
+      213: 9116871594866921993
+    second: Skirmisher_special_40
+  - first:
+      213: -4129414941751371214
+    second: Skirmisher_special_41
+  - first:
+      213: -2366352699172556404
+    second: Skirmisher_special_42
+  - first:
+      213: -5454856700280123019
+    second: Skirmisher_special_43
+  - first:
+      213: -356595635465104513
+    second: Skirmisher_special_44
+  - first:
+      213: -7417098807765237804
+    second: Skirmisher_special_45
+  - first:
+      213: -8911292598802656867
+    second: Skirmisher_special_46
+  - first:
+      213: -8402831739336065460
+    second: Skirmisher_special_47
+  - first:
+      213: 1986550030237830066
+    second: Skirmisher_special_48
+  - first:
+      213: 7177529459332448026
+    second: Skirmisher_special_49
+  - first:
+      213: -651071605656242126
+    second: Skirmisher_special_50
+  - first:
+      213: 4324013668474265398
+    second: Skirmisher_special_51
+  - first:
+      213: 111777766368220056
+    second: Skirmisher_special_52
+  - first:
+      213: 3598697955744003355
+    second: Skirmisher_special_53
+  - first:
+      213: -935226250510202359
+    second: Skirmisher_special_54
+  - first:
+      213: 3797015457678839452
+    second: Skirmisher_special_55
+  - first:
+      213: 9219956339327547282
+    second: Skirmisher_special_56
+  - first:
+      213: -9028075150549202601
+    second: Skirmisher_special_57
+  - first:
+      213: -7536316529072104310
+    second: Skirmisher_special_58
+  - first:
+      213: 6399396448789337187
+    second: Skirmisher_special_59
+  - first:
+      213: 3865697256632279149
+    second: Skirmisher_special_60
+  - first:
+      213: 438901079147505860
+    second: Skirmisher_special_61
+  - first:
+      213: 136086439646595753
+    second: Skirmisher_special_62
+  - first:
+      213: 2946676233169913195
+    second: Skirmisher_special_63
+  - first:
+      213: -154962874711044959
+    second: Skirmisher_special_64
+  - first:
+      213: 5411038507011400352
+    second: Skirmisher_special_65
+  - first:
+      213: -3296983901279245645
+    second: Skirmisher_special_66
+  - first:
+      213: -8531373077638493163
+    second: Skirmisher_special_67
+  - first:
+      213: -4400213731058204144
+    second: Skirmisher_special_68
+  - first:
+      213: -8604853031207839314
+    second: Skirmisher_special_69
+  - first:
+      213: 7161497273596725588
+    second: Skirmisher_special_70
+  - first:
+      213: 8250191188152351051
+    second: Skirmisher_special_71
+  - first:
+      213: 4882270949723121872
+    second: Skirmisher_special_72
+  - first:
+      213: 1050383468712563896
+    second: Skirmisher_special_73
+  - first:
+      213: -5697179834456610628
+    second: Skirmisher_special_74
+  - first:
+      213: 2289393274735216100
+    second: Skirmisher_special_75
+  - first:
+      213: 6208481738403145169
+    second: Skirmisher_special_76
+  - first:
+      213: 806629292519344538
+    second: Skirmisher_special_77
+  - first:
+      213: 3018847300253071923
+    second: Skirmisher_special_78
+  - first:
+      213: 732765228794451029
+    second: Skirmisher_special_79
+  - first:
+      213: -686460913249469447
+    second: Skirmisher_special_80
+  - first:
+      213: -7981636226028709312
+    second: Skirmisher_special_81
+  - first:
+      213: -960492277595663811
+    second: Skirmisher_special_82
+  - first:
+      213: 2937239016187616458
+    second: Skirmisher_special_83
+  - first:
+      213: 6801594284233104299
+    second: Skirmisher_special_84
+  - first:
+      213: -8841099441972725727
+    second: Skirmisher_special_85
+  - first:
+      213: -2214759708778295508
+    second: Skirmisher_special_86
+  - first:
+      213: -5568145813962877165
+    second: Skirmisher_special_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skirmisher_special_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1154
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6bffcd146846140800000000000000
+      internalID: 4712038727575123653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_1
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1148
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a65b7ac3f4c36430800000000000000
+      internalID: 3775077464019785379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_2
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1154
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4affe7335af0bb0800000000000000
+      internalID: -4967570223373769527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_3
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1148
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e30642e4dd67a20800000000000000
+      internalID: 3059876324532305563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1154
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06f38f9a9ed8d00800000000000000
+      internalID: 976693610432913579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1148
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65de1c988acc5630800000000000000
+      internalID: 3917228463989118315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_6
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1154
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b69546318a522a90800000000000000
+      internalID: -7340204931652675918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_7
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1148
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0629e8c696b828be0800000000000000
+      internalID: -1476464442914991520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_8
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1154
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a1a68c4f19f0e00800000000000000
+      internalID: 1013188921702095362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_9
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1148
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375b9a312b6e5e050800000000000000
+      internalID: 5829318945209431411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_10
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1154
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37bdf87e5dc99da0800000000000000
+      internalID: -5937488828070774978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_11
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 995
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daa4a8ba4b7ac230800000000000000
+      internalID: 3659873208047545045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_12
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 992
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a8b1e273abe5740800000000000000
+      internalID: 5142752570663209536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_13
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 982
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef30a9196252a3340800000000000000
+      internalID: 4844225196772164606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_14
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 982
+        width: 78
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c3fc7eeae73b390800000000000000
+      internalID: -7803754439624410071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_15
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 995
+        width: 69
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd14dea772eec750800000000000000
+      internalID: 6327243530164248013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_16
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 992
+        width: 89
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d9773c63b5c87b0800000000000000
+      internalID: -5220697577263489689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_17
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 995
+        width: 67
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32c83ab2a30f0590800000000000000
+      internalID: -7705936439963762114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_18
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 982
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6c84b34e79584c0800000000000000
+      internalID: -4285852463870195969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_19
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 995
+        width: 71
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71970a9b23ccaa360800000000000000
+      internalID: 7181777074030410007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_20
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 995
+        width: 88
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e05523216d7efc0800000000000000
+      internalID: -3465566014596116934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_21
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 995
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea68b9d7a85d8a130800000000000000
+      internalID: 3578344694735406766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 834
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b76d2f25d7ccee40800000000000000
+      internalID: 5687140147895560113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_23
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 834
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7075cd9957f5d6080800000000000000
+      internalID: -9192586305696147705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_24
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 835
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd1d301bde7aa590800000000000000
+      internalID: -7662172336682099213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_25
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 826
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0d1486c7344c320800000000000000
+      internalID: 2577259088366915755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_26
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 826
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d78fd3d0533cb760800000000000000
+      internalID: 7474905903773222867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_27
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 834
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279d85d91fe9cbc60800000000000000
+      internalID: 7835312212281973106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_28
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 834
+        width: 96
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcf5ba50a93a6000800000000000000
+      internalID: 29899708410756347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_29
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 834
+        width: 79
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2f93c0b9061f300800000000000000
+      internalID: 284114470542373566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_30
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 826
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc985c4252a7ef8d0800000000000000
+      internalID: -2810674817483306545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_31
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 834
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52adec536e4950220800000000000000
+      internalID: 2451529288639240741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_32
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 834
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca07da64a4d4a4540800000000000000
+      internalID: 4992888118302306476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_33
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 834
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0275e4c344bdde9f0800000000000000
+      internalID: -437452502669043936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_34
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 675
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cece87246869370800000000000000
+      internalID: 8328992180923067468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_35
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 675
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f768e41af04b2190800000000000000
+      internalID: -7986218071374665744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_36
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 694
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775503c78833fbc00800000000000000
+      internalID: 918509510298981751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_37
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 683
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2840e8e4d7f7ae0800000000000000
+      internalID: -1549381970448579886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_38
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 675
+        width: 86
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78be71083aebd7de0800000000000000
+      internalID: -1333700305193800825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_39
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 675
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d82f72783b862ea0800000000000000
+      internalID: -5897873587439720239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_40
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 675
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90254ea8962a58e70800000000000000
+      internalID: 9116871594866921993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_41
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 675
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a18b23dfe51b6c0800000000000000
+      internalID: -4129414941751371214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_42
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 675
+        width: 87
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c817880f1c6092fd0800000000000000
+      internalID: -2366352699172556404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_43
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 675
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571d42f6bb47c44b0800000000000000
+      internalID: -5454856700280123019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_44
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 675
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73d5aba82e1d0bf0800000000000000
+      internalID: -356595635465104513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_45
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 675
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dffd2b8eeb211990800000000000000
+      internalID: -7417098807765237804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_46
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 516
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91dcce689ab45480800000000000000
+      internalID: -8911292598802656867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_47
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 516
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4efe7d9d05236b80800000000000000
+      internalID: -8402831739336065460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_48
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 516
+        width: 82
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb0ed03ab4a19b10800000000000000
+      internalID: 1986550030237830066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_49
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 516
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f796cd305bb9360800000000000000
+      internalID: 7177529459332448026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_50
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 516
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238348df2dde6f6f0800000000000000
+      internalID: -651071605656242126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_51
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 516
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f9759958bf10c30800000000000000
+      internalID: 4324013668474265398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_52
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 516
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8931a2a494d1d8100800000000000000
+      internalID: 111777766368220056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_53
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 516
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15bb0a59b421f130800000000000000
+      internalID: 3598697955744003355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_54
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 516
+        width: 72
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a08b12ea86503f0800000000000000
+      internalID: -935226250510202359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_55
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 516
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e4d99f075b1b430800000000000000
+      internalID: 3797015457678839452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_56
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 355
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297ba32f07dd3ff70800000000000000
+      internalID: 9219956339327547282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_57
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 355
+        width: 63
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759cbfdbb75d5b280800000000000000
+      internalID: -9028075150549202601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_58
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 355
+        width: 79
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c90c1cb00a96790800000000000000
+      internalID: -7536316529072104310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_59
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 355
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3641cfa2a293fc850800000000000000
+      internalID: 6399396448789337187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_60
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 355
+        width: 89
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60e4ce6c27b5a530800000000000000
+      internalID: 3865697256632279149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_61
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 355
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c86f12c43a471600800000000000000
+      internalID: 438901079147505860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_62
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 355
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa02e555e973e100800000000000000
+      internalID: 136086439646595753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_63
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 355
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65cd220c62b4e820800000000000000
+      internalID: 2946676233169913195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_64
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 355
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac8973261679ddf0800000000000000
+      internalID: -154962874711044959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_65
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 355
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2ef5c6aded71b40800000000000000
+      internalID: 5411038507011400352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_66
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 194
+        width: 81
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baa1162c92ce32d0800000000000000
+      internalID: -3296983901279245645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_67
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 194
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cc60513697a9980800000000000000
+      internalID: -8531373077638493163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_68
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 194
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012ca78ccec4fe2c0800000000000000
+      internalID: -4400213731058204144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_69
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 194
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9d96232cb659880800000000000000
+      internalID: -8604853031207839314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_70
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 186
+        width: 96
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45949acb3dfb26360800000000000000
+      internalID: 7161497273596725588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_71
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 194
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49f0ea9c219e7270800000000000000
+      internalID: 8250191188152351051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_72
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 194
+        width: 96
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8a477bf8f41c340800000000000000
+      internalID: 4882270949723121872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_73
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 194
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b41e8a1336b39e00800000000000000
+      internalID: 1050383468712563896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_74
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 187
+        width: 96
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8e1b1202d8fe0b0800000000000000
+      internalID: -5697179834456610628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_75
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 194
+        width: 81
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5c2cbbd0f85cf10800000000000000
+      internalID: 2289393274735216100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_76
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 33
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5e4044f35f82650800000000000000
+      internalID: 6208481738403145169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_77
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 46
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a994a0e5119b13b00800000000000000
+      internalID: 806629292519344538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_78
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 62
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a3bb200a915e920800000000000000
+      internalID: 3018847300253071923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_79
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 33
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5541d0ed71e4b2a00800000000000000
+      internalID: 732765228794451029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_80
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 33
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb3399bf633976f0800000000000000
+      internalID: -686460913249469447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_81
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 33
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a5b2514288b3190800000000000000
+      internalID: -7981636226028709312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_82
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 22
+        width: 76
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d329768cc55aba2f0800000000000000
+      internalID: -960492277595663811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_83
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 33
+        width: 68
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd744b25b23c820800000000000000
+      internalID: 2937239016187616458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_84
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 32
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab9a0217fd146e50800000000000000
+      internalID: 6801594284233104299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_85
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 33
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128bf4156ea1e4580800000000000000
+      internalID: -8841099441972725727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_86
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 22
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f0c6777c79341e0800000000000000
+      internalID: -2214759708778295508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_special_87
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 33
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3171a2d22e8f9b2b0800000000000000
+      internalID: -5568145813962877165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skirmisher_special_0: 4712038727575123653
+      Skirmisher_special_1: 3775077464019785379
+      Skirmisher_special_10: -5937488828070774978
+      Skirmisher_special_11: 3659873208047545045
+      Skirmisher_special_12: 5142752570663209536
+      Skirmisher_special_13: 4844225196772164606
+      Skirmisher_special_14: -7803754439624410071
+      Skirmisher_special_15: 6327243530164248013
+      Skirmisher_special_16: -5220697577263489689
+      Skirmisher_special_17: -7705936439963762114
+      Skirmisher_special_18: -4285852463870195969
+      Skirmisher_special_19: 7181777074030410007
+      Skirmisher_special_2: -4967570223373769527
+      Skirmisher_special_20: -3465566014596116934
+      Skirmisher_special_21: 3578344694735406766
+      Skirmisher_special_22: 5687140147895560113
+      Skirmisher_special_23: -9192586305696147705
+      Skirmisher_special_24: -7662172336682099213
+      Skirmisher_special_25: 2577259088366915755
+      Skirmisher_special_26: 7474905903773222867
+      Skirmisher_special_27: 7835312212281973106
+      Skirmisher_special_28: 29899708410756347
+      Skirmisher_special_29: 284114470542373566
+      Skirmisher_special_3: 3059876324532305563
+      Skirmisher_special_30: -2810674817483306545
+      Skirmisher_special_31: 2451529288639240741
+      Skirmisher_special_32: 4992888118302306476
+      Skirmisher_special_33: -437452502669043936
+      Skirmisher_special_34: 8328992180923067468
+      Skirmisher_special_35: -7986218071374665744
+      Skirmisher_special_36: 918509510298981751
+      Skirmisher_special_37: -1549381970448579886
+      Skirmisher_special_38: -1333700305193800825
+      Skirmisher_special_39: -5897873587439720239
+      Skirmisher_special_4: 976693610432913579
+      Skirmisher_special_40: 9116871594866921993
+      Skirmisher_special_41: -4129414941751371214
+      Skirmisher_special_42: -2366352699172556404
+      Skirmisher_special_43: -5454856700280123019
+      Skirmisher_special_44: -356595635465104513
+      Skirmisher_special_45: -7417098807765237804
+      Skirmisher_special_46: -8911292598802656867
+      Skirmisher_special_47: -8402831739336065460
+      Skirmisher_special_48: 1986550030237830066
+      Skirmisher_special_49: 7177529459332448026
+      Skirmisher_special_5: 3917228463989118315
+      Skirmisher_special_50: -651071605656242126
+      Skirmisher_special_51: 4324013668474265398
+      Skirmisher_special_52: 111777766368220056
+      Skirmisher_special_53: 3598697955744003355
+      Skirmisher_special_54: -935226250510202359
+      Skirmisher_special_55: 3797015457678839452
+      Skirmisher_special_56: 9219956339327547282
+      Skirmisher_special_57: -9028075150549202601
+      Skirmisher_special_58: -7536316529072104310
+      Skirmisher_special_59: 6399396448789337187
+      Skirmisher_special_6: -7340204931652675918
+      Skirmisher_special_60: 3865697256632279149
+      Skirmisher_special_61: 438901079147505860
+      Skirmisher_special_62: 136086439646595753
+      Skirmisher_special_63: 2946676233169913195
+      Skirmisher_special_64: -154962874711044959
+      Skirmisher_special_65: 5411038507011400352
+      Skirmisher_special_66: -3296983901279245645
+      Skirmisher_special_67: -8531373077638493163
+      Skirmisher_special_68: -4400213731058204144
+      Skirmisher_special_69: -8604853031207839314
+      Skirmisher_special_7: -1476464442914991520
+      Skirmisher_special_70: 7161497273596725588
+      Skirmisher_special_71: 8250191188152351051
+      Skirmisher_special_72: 4882270949723121872
+      Skirmisher_special_73: 1050383468712563896
+      Skirmisher_special_74: -5697179834456610628
+      Skirmisher_special_75: 2289393274735216100
+      Skirmisher_special_76: 6208481738403145169
+      Skirmisher_special_77: 806629292519344538
+      Skirmisher_special_78: 3018847300253071923
+      Skirmisher_special_79: 732765228794451029
+      Skirmisher_special_8: 1013188921702095362
+      Skirmisher_special_80: -686460913249469447
+      Skirmisher_special_81: -7981636226028709312
+      Skirmisher_special_82: -960492277595663811
+      Skirmisher_special_83: 2937239016187616458
+      Skirmisher_special_84: 6801594284233104299
+      Skirmisher_special_85: -8841099441972725727
+      Skirmisher_special_86: -2214759708778295508
+      Skirmisher_special_87: -5568145813962877165
+      Skirmisher_special_9: 5829318945209431411
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

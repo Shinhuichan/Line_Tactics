@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 2a913308ad559144494ded96f3a66115
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -822199835783634821
+    second: Giant_walk_0
+  - first:
+      213: -3668167358174841079
+    second: Giant_walk_1
+  - first:
+      213: -9204770360928964985
+    second: Giant_walk_2
+  - first:
+      213: -7439703805433064370
+    second: Giant_walk_3
+  - first:
+      213: -4829104293978390279
+    second: Giant_walk_4
+  - first:
+      213: -8477347911856749115
+    second: Giant_walk_5
+  - first:
+      213: 3833667526053934976
+    second: Giant_walk_6
+  - first:
+      213: 6869116811613706236
+    second: Giant_walk_7
+  - first:
+      213: -135911825578620601
+    second: Giant_walk_8
+  - first:
+      213: -8320713801004222210
+    second: Giant_walk_9
+  - first:
+      213: -3910508894436286437
+    second: Giant_walk_10
+  - first:
+      213: 2155547715493185894
+    second: Giant_walk_11
+  - first:
+      213: -7821278890437041607
+    second: Giant_walk_12
+  - first:
+      213: -2482310032332618901
+    second: Giant_walk_13
+  - first:
+      213: -9015532925015187943
+    second: Giant_walk_14
+  - first:
+      213: 7979247606405072050
+    second: Giant_walk_15
+  - first:
+      213: -4504005343470898226
+    second: Giant_walk_16
+  - first:
+      213: 5565801817351742745
+    second: Giant_walk_17
+  - first:
+      213: 956971177367552939
+    second: Giant_walk_18
+  - first:
+      213: -6374200100002282119
+    second: Giant_walk_19
+  - first:
+      213: -936417354610043304
+    second: Giant_walk_20
+  - first:
+      213: -8611191187243266319
+    second: Giant_walk_21
+  - first:
+      213: 2728325045862027714
+    second: Giant_walk_22
+  - first:
+      213: -2368736020116382166
+    second: Giant_walk_23
+  - first:
+      213: 8517239628809308956
+    second: Giant_walk_24
+  - first:
+      213: 1158878846618390186
+    second: Giant_walk_25
+  - first:
+      213: -3912896720031197117
+    second: Giant_walk_26
+  - first:
+      213: -4112830852259536989
+    second: Giant_walk_27
+  - first:
+      213: -5086273159082641632
+    second: Giant_walk_28
+  - first:
+      213: 6745024515694851573
+    second: Giant_walk_29
+  - first:
+      213: 7358539046338649569
+    second: Giant_walk_30
+  - first:
+      213: 1057030524938800822
+    second: Giant_walk_31
+  - first:
+      213: -4020996664010405645
+    second: Giant_walk_32
+  - first:
+      213: -5725700608669038801
+    second: Giant_walk_33
+  - first:
+      213: 8271695632021301735
+    second: Giant_walk_34
+  - first:
+      213: 7751901155625738572
+    second: Giant_walk_35
+  - first:
+      213: -1154113706379378646
+    second: Giant_walk_36
+  - first:
+      213: 4269595458856120777
+    second: Giant_walk_37
+  - first:
+      213: -109478248270841851
+    second: Giant_walk_38
+  - first:
+      213: 5749145948182670209
+    second: Giant_walk_39
+  - first:
+      213: -2154124723199345518
+    second: Giant_walk_40
+  - first:
+      213: -1270456336917697283
+    second: Giant_walk_41
+  - first:
+      213: 2162147586401237281
+    second: Giant_walk_42
+  - first:
+      213: -835921480913549854
+    second: Giant_walk_43
+  - first:
+      213: 3627919599812459856
+    second: Giant_walk_44
+  - first:
+      213: 7145319259067036116
+    second: Giant_walk_45
+  - first:
+      213: 1403705074121707183
+    second: Giant_walk_46
+  - first:
+      213: 5271329642830596496
+    second: Giant_walk_47
+  - first:
+      213: 748956098772338788
+    second: Giant_walk_48
+  - first:
+      213: -3640956481985511046
+    second: Giant_walk_49
+  - first:
+      213: -1446519116390582402
+    second: Giant_walk_50
+  - first:
+      213: 2794069224718580885
+    second: Giant_walk_51
+  - first:
+      213: 3455945664198418835
+    second: Giant_walk_52
+  - first:
+      213: -8875456891449734639
+    second: Giant_walk_53
+  - first:
+      213: 8679550101956831326
+    second: Giant_walk_54
+  - first:
+      213: -9182093214827295209
+    second: Giant_walk_55
+  - first:
+      213: 3639537130218170550
+    second: Giant_walk_56
+  - first:
+      213: 5714749933140572033
+    second: Giant_walk_57
+  - first:
+      213: -7702503456706914606
+    second: Giant_walk_58
+  - first:
+      213: -1280011930132463488
+    second: Giant_walk_59
+  - first:
+      213: -9136444960890429379
+    second: Giant_walk_60
+  - first:
+      213: -4857411368762845289
+    second: Giant_walk_61
+  - first:
+      213: -2600809406637812284
+    second: Giant_walk_62
+  - first:
+      213: -6898045575286719365
+    second: Giant_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant_walk_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2035
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b706bb50b95f694f0800000000000000
+      internalID: -822199835783634821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 2035
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9073e47f83d081dc0800000000000000
+      internalID: -3668167358174841079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_2
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 2035
+        width: 115
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee8cd2026124080800000000000000
+      internalID: -9204770360928964985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_3
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 2035
+        width: 117
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e445a036eccd0c890800000000000000
+      internalID: -7439703805433064370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 2035
+        width: 118
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0ca16fa339bfcb0800000000000000
+      internalID: -4829104293978390279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 2035
+        width: 117
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c501643df86a5a80800000000000000
+      internalID: -8477347911856749115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 2035
+        width: 114
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0873565ad4ce33530800000000000000
+      internalID: 3833667526053934976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_7
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 2035
+        width: 113
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf716e49851045f50800000000000000
+      internalID: 6869116811613706236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1754
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7498c9b2ae42d1ef0800000000000000
+      internalID: -135911825578620601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_9
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1754
+        width: 83
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8f37d02e2e68c80800000000000000
+      internalID: -8320713801004222210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_10
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1754
+        width: 92
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ae1811e41bb9c0800000000000000
+      internalID: -3910508894436286437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_11
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1754
+        width: 101
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66940660a3b0aed10800000000000000
+      internalID: 2155547715493185894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1754
+        width: 106
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9322d3eb94c357390800000000000000
+      internalID: -7821278890437041607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1754
+        width: 105
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630d6c6d201d8dd0800000000000000
+      internalID: -2482310032332618901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1754
+        width: 97
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e91af229462e280800000000000000
+      internalID: -9015532925015187943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_15
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 1754
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b409a21c6bfbbe60800000000000000
+      internalID: 7979247606405072050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1473
+        width: 60
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3b4fbd00f8e71c0800000000000000
+      internalID: -4504005343470898226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_17
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1473
+        width: 59
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91569759343bd3d40800000000000000
+      internalID: 5565801817351742745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_18
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1473
+        width: 59
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3c74f2738d74d00800000000000000
+      internalID: 956971177367552939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_19
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1473
+        width: 59
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975ca10f7ca4a87a0800000000000000
+      internalID: -6374200100002282119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1473
+        width: 61
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85615f8906d2103f0800000000000000
+      internalID: -936417354610043304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1473
+        width: 59
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe046f3d37ee7880800000000000000
+      internalID: -8611191187243266319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1473
+        width: 59
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c158668c25fcd520800000000000000
+      internalID: 2728325045862027714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_23
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 1473
+        width: 59
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e5a4ac32f802fd0800000000000000
+      internalID: -2368736020116382166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1194
+        width: 94
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b0f0ee050533670800000000000000
+      internalID: 8517239628809308956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_25
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1194
+        width: 94
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae4766cb2a251010800000000000000
+      internalID: 1158878846618390186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_26
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1194
+        width: 92
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348dfbf1a2992b9c0800000000000000
+      internalID: -3912896720031197117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_27
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 1194
+        width: 86
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af9dcd612a4ce6c0800000000000000
+      internalID: -4112830852259536989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1194
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0277642928de969b0800000000000000
+      internalID: -5086273159082641632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 1194
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5fa437f042b9d50800000000000000
+      internalID: 6745024515694851573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1194
+        width: 86
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed5bd28648ce1660800000000000000
+      internalID: 7358539046338649569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_31
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 1194
+        width: 90
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec8bb79a35bae00800000000000000
+      internalID: 1057030524938800822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 915
+        width: 114
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f801a696dc8238c0800000000000000
+      internalID: -4020996664010405645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_33
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 915
+        width: 114
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f274b0ae1a93a80b0800000000000000
+      internalID: -5725700608669038801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_34
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 915
+        width: 115
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9a7cc1a57fac270800000000000000
+      internalID: 8271695632021301735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_35
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 915
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41230b9709449b60800000000000000
+      internalID: 7751901155625738572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 915
+        width: 118
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2009d4e2b3cbffe0800000000000000
+      internalID: -1154113706379378646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 915
+        width: 116
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c17db3d276a04b30800000000000000
+      internalID: 4269595458856120777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 915
+        width: 115
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5083f2dfc1e0b7ef0800000000000000
+      internalID: -109478248270841851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_39
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 915
+        width: 113
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bed4397c119cf40800000000000000
+      internalID: 5749145948182670209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_40
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 634
+        width: 82
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cf0df2af20b12e0800000000000000
+      internalID: -2154124723199345518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_41
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 634
+        width: 83
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc606751be6e5ee0800000000000000
+      internalID: -1270456336917697283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_42
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 634
+        width: 92
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129f96736cd710e10800000000000000
+      internalID: 2162147586401237281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_43
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 634
+        width: 101
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5870e87d53664f0800000000000000
+      internalID: -835921480913549854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 634
+        width: 107
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dbf7c87a5f85230800000000000000
+      internalID: 3627919599812459856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 634
+        width: 105
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1b2733206492360800000000000000
+      internalID: 7145319259067036116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 634
+        width: 97
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae0078e356fa7310800000000000000
+      internalID: 1403705074121707183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_47
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 634
+        width: 87
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09987e6a166872940800000000000000
+      internalID: 5271329642830596496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_48
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 353
+        width: 60
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46800bb8a93d46a00800000000000000
+      internalID: 748956098772338788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_49
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 353
+        width: 59
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a710998ce59b87dc0800000000000000
+      internalID: -3640956481985511046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_50
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 353
+        width: 59
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e773ab2178eecebe0800000000000000
+      internalID: -1446519116390582402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_51
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 353
+        width: 59
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cb331082786c620800000000000000
+      internalID: 2794069224718580885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 353
+        width: 61
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391299d654cf5ff20800000000000000
+      internalID: 3455945664198418835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 353
+        width: 59
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a88dd3bfa04d480800000000000000
+      internalID: -8875456891449734639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 353
+        width: 59
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58a75dd4d4f37870800000000000000
+      internalID: 8679550101956831326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_55
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 353
+        width: 59
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ec1b3bed6a29080800000000000000
+      internalID: -9182093214827295209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_56
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 74
+        width: 94
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8af71acbb328230800000000000000
+      internalID: 3639537130218170550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_57
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 74
+        width: 94
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187f70149cede4f40800000000000000
+      internalID: 5714749933140572033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_58
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 74
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d614cd6ae53b1590800000000000000
+      internalID: -7702503456706914606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_59
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 74
+        width: 86
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080413c6eeb7c3ee0800000000000000
+      internalID: -1280011930132463488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 74
+        width: 82
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30e73c07b3d43180800000000000000
+      internalID: -9136444960890429379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 74
+        width: 82
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79752f48812079cb0800000000000000
+      internalID: -4857411368762845289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 74
+        width: 86
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5dbd4df9118ebd0800000000000000
+      internalID: -2600809406637812284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_walk_63
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 74
+        width: 90
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c7490c8183540a0800000000000000
+      internalID: -6898045575286719365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant_walk_0: -822199835783634821
+      Giant_walk_1: -3668167358174841079
+      Giant_walk_10: -3910508894436286437
+      Giant_walk_11: 2155547715493185894
+      Giant_walk_12: -7821278890437041607
+      Giant_walk_13: -2482310032332618901
+      Giant_walk_14: -9015532925015187943
+      Giant_walk_15: 7979247606405072050
+      Giant_walk_16: -4504005343470898226
+      Giant_walk_17: 5565801817351742745
+      Giant_walk_18: 956971177367552939
+      Giant_walk_19: -6374200100002282119
+      Giant_walk_2: -9204770360928964985
+      Giant_walk_20: -936417354610043304
+      Giant_walk_21: -8611191187243266319
+      Giant_walk_22: 2728325045862027714
+      Giant_walk_23: -2368736020116382166
+      Giant_walk_24: 8517239628809308956
+      Giant_walk_25: 1158878846618390186
+      Giant_walk_26: -3912896720031197117
+      Giant_walk_27: -4112830852259536989
+      Giant_walk_28: -5086273159082641632
+      Giant_walk_29: 6745024515694851573
+      Giant_walk_3: -7439703805433064370
+      Giant_walk_30: 7358539046338649569
+      Giant_walk_31: 1057030524938800822
+      Giant_walk_32: -4020996664010405645
+      Giant_walk_33: -5725700608669038801
+      Giant_walk_34: 8271695632021301735
+      Giant_walk_35: 7751901155625738572
+      Giant_walk_36: -1154113706379378646
+      Giant_walk_37: 4269595458856120777
+      Giant_walk_38: -109478248270841851
+      Giant_walk_39: 5749145948182670209
+      Giant_walk_4: -4829104293978390279
+      Giant_walk_40: -2154124723199345518
+      Giant_walk_41: -1270456336917697283
+      Giant_walk_42: 2162147586401237281
+      Giant_walk_43: -835921480913549854
+      Giant_walk_44: 3627919599812459856
+      Giant_walk_45: 7145319259067036116
+      Giant_walk_46: 1403705074121707183
+      Giant_walk_47: 5271329642830596496
+      Giant_walk_48: 748956098772338788
+      Giant_walk_49: -3640956481985511046
+      Giant_walk_5: -8477347911856749115
+      Giant_walk_50: -1446519116390582402
+      Giant_walk_51: 2794069224718580885
+      Giant_walk_52: 3455945664198418835
+      Giant_walk_53: -8875456891449734639
+      Giant_walk_54: 8679550101956831326
+      Giant_walk_55: -9182093214827295209
+      Giant_walk_56: 3639537130218170550
+      Giant_walk_57: 5714749933140572033
+      Giant_walk_58: -7702503456706914606
+      Giant_walk_59: -1280011930132463488
+      Giant_walk_6: 3833667526053934976
+      Giant_walk_60: -9136444960890429379
+      Giant_walk_61: -4857411368762845289
+      Giant_walk_62: -2600809406637812284
+      Giant_walk_63: -6898045575286719365
+      Giant_walk_7: 6869116811613706236
+      Giant_walk_8: -135911825578620601
+      Giant_walk_9: -8320713801004222210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

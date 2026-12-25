@@ -30,7 +30,7 @@ MonoBehaviour:
     \uD68C\uC804\uB825\uC73C\uB85C \uC2B9\uBD80\uD569\uB2C8\uB2E4.\r\n"
   fallbackStrategy: {fileID: 11400000, guid: bda00a113f393d54baf2ff80dc3d69bc, type: 2}
   transitionTimeLimit: 0
-  switchOnAttackFailure: 0
+  switchOnAttackFailure: 1
   openingBuildOrder:
   - stepType: 0
     unitType: 113

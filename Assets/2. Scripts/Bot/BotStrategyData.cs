@@ -34,6 +34,8 @@ public struct AttackWave
     public float timing;
     public float requiredPowerRatio;
     public List<UnitCountPair> requiredUnits;
+    [Tooltip("종류와 상관없이 필요한 전투 병력 수")]
+    public int requiredArmy;
 
     // 🏳️ [신규] 후퇴 임계점 (0.0 ~ 1.0)
     // 0.0: 전멸할 때까지 싸움 (Power <= 0)
@@ -92,6 +94,9 @@ public class BotStrategyData : ScriptableObject
     // ---------------------------------------------------------
     [Header("⚔️ 공격 웨이브 설정")]
     public List<AttackWave> attackWaves = new List<AttackWave>();
+
+    [Tooltip("모든 웨이브를 보낸 뒤 마지막 웨이브를 반복하는 최소 간격(초)입니다. (0 = 반복 안 함)")]
+    public float repeatWaveInterval = 120f;
 
     // ---------------------------------------------------------
     // ⚙️ 경제 설정

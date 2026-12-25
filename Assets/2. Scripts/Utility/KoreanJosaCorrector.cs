@@ -27,11 +27,13 @@ public static class KoreanJosaCorrector
             // match.Value 전체에서 앞글자를 뺀 나머지 문자열을 조사 원형으로 보고 처리합니다.
             string originalJosa = match.Value.Substring(1); 
 
-            // 한글이 아니면 원본 그대로 반환
-            if (prevChar < 0xAC00 || prevChar > 0xD7A3) return match.Value;
+            // 숫자는 읽는 소리로 가린다(영, 일, 삼, 육, 칠, 팔은 받침이 있다).
+            bool digit = prevChar >= '0' && prevChar <= '9';
+            // 한글도 숫자도 아니면 원본 그대로 반환
+            if (!digit && (prevChar < 0xAC00 || prevChar > 0xD7A3)) return match.Value;
 
             // 받침 유무 확인 (글자 - 0xAC00) % 28 > 0 이면 받침 있음
-            bool hasJongsung = (prevChar - 0xAC00) % 28 > 0;
+            bool hasJongsung = digit ? "013678".IndexOf(prevChar) >= 0 : (prevChar - 0xAC00) % 28 > 0;
 
             return prevChar + SelectJosa(originalJosa, hasJongsung);
         });

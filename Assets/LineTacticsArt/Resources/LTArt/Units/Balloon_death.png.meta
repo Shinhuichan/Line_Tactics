@@ -1,0 +1,3003 @@
+fileFormatVersion: 2
+guid: e7a4f94fdfc96084a8d9a29af4e44b90
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2753464392974252571
+    second: Balloon_death_0
+  - first:
+      213: 1666788429316658696
+    second: Balloon_death_1
+  - first:
+      213: 9088012771535901583
+    second: Balloon_death_2
+  - first:
+      213: 199587717087302581
+    second: Balloon_death_3
+  - first:
+      213: -2572470425849604045
+    second: Balloon_death_4
+  - first:
+      213: -5474260079334647677
+    second: Balloon_death_5
+  - first:
+      213: 5299146798434319901
+    second: Balloon_death_6
+  - first:
+      213: -2521867611877259565
+    second: Balloon_death_7
+  - first:
+      213: 3928060187065043471
+    second: Balloon_death_8
+  - first:
+      213: 4132266971601026721
+    second: Balloon_death_9
+  - first:
+      213: -2695756090227550427
+    second: Balloon_death_10
+  - first:
+      213: 5891935110086564347
+    second: Balloon_death_11
+  - first:
+      213: -2544478452500704583
+    second: Balloon_death_12
+  - first:
+      213: -894062091771107774
+    second: Balloon_death_13
+  - first:
+      213: 8633666413903272129
+    second: Balloon_death_14
+  - first:
+      213: 2426478677046671892
+    second: Balloon_death_15
+  - first:
+      213: 9117316600948640099
+    second: Balloon_death_16
+  - first:
+      213: -8271120107998544504
+    second: Balloon_death_17
+  - first:
+      213: -979286245246812885
+    second: Balloon_death_18
+  - first:
+      213: -6222568719130244048
+    second: Balloon_death_19
+  - first:
+      213: -5155623276690739839
+    second: Balloon_death_20
+  - first:
+      213: -6393301915816060022
+    second: Balloon_death_21
+  - first:
+      213: -7512503098299346266
+    second: Balloon_death_22
+  - first:
+      213: 7859806634236084792
+    second: Balloon_death_23
+  - first:
+      213: -6212855201590028430
+    second: Balloon_death_24
+  - first:
+      213: -6969747685187888383
+    second: Balloon_death_25
+  - first:
+      213: -1138722739996497332
+    second: Balloon_death_26
+  - first:
+      213: -2698256541460131327
+    second: Balloon_death_27
+  - first:
+      213: 8667826274040459756
+    second: Balloon_death_28
+  - first:
+      213: -9133839937303696482
+    second: Balloon_death_29
+  - first:
+      213: 639751846313819822
+    second: Balloon_death_30
+  - first:
+      213: 6168529127904057245
+    second: Balloon_death_31
+  - first:
+      213: 4109106206434213962
+    second: Balloon_death_32
+  - first:
+      213: 1850919251184547143
+    second: Balloon_death_33
+  - first:
+      213: 8453490049473268117
+    second: Balloon_death_34
+  - first:
+      213: 7826825692456686896
+    second: Balloon_death_35
+  - first:
+      213: -6561247736093127677
+    second: Balloon_death_36
+  - first:
+      213: -3584882453730902514
+    second: Balloon_death_37
+  - first:
+      213: -5402409042520177179
+    second: Balloon_death_38
+  - first:
+      213: 5244545432976064707
+    second: Balloon_death_39
+  - first:
+      213: 2275231685917430721
+    second: Balloon_death_40
+  - first:
+      213: 7571001396154908659
+    second: Balloon_death_41
+  - first:
+      213: -7490844755104255792
+    second: Balloon_death_42
+  - first:
+      213: 3209653358974791874
+    second: Balloon_death_43
+  - first:
+      213: -4076113414854469423
+    second: Balloon_death_44
+  - first:
+      213: -934674295272232480
+    second: Balloon_death_45
+  - first:
+      213: -2299402388782571246
+    second: Balloon_death_46
+  - first:
+      213: 6883977758192025547
+    second: Balloon_death_47
+  - first:
+      213: 7329508214340176351
+    second: Balloon_death_48
+  - first:
+      213: -7409752939171777540
+    second: Balloon_death_49
+  - first:
+      213: -5252221318115324439
+    second: Balloon_death_50
+  - first:
+      213: -1110639382029218812
+    second: Balloon_death_51
+  - first:
+      213: -2207497943991568893
+    second: Balloon_death_52
+  - first:
+      213: 6649516779739707888
+    second: Balloon_death_53
+  - first:
+      213: -2614134334803326086
+    second: Balloon_death_54
+  - first:
+      213: 6393048187617665021
+    second: Balloon_death_55
+  - first:
+      213: 1571699096050076644
+    second: Balloon_death_56
+  - first:
+      213: -2541188723153908621
+    second: Balloon_death_57
+  - first:
+      213: -9053623776535259813
+    second: Balloon_death_58
+  - first:
+      213: 2724230897797023364
+    second: Balloon_death_59
+  - first:
+      213: 208107413000170458
+    second: Balloon_death_60
+  - first:
+      213: -5878948002076850762
+    second: Balloon_death_61
+  - first:
+      213: -6154023372853788164
+    second: Balloon_death_62
+  - first:
+      213: 327154466327690284
+    second: Balloon_death_63
+  - first:
+      213: -596602961854035718
+    second: Balloon_death_64
+  - first:
+      213: -3499312685307266210
+    second: Balloon_death_65
+  - first:
+      213: -7083107397367279765
+    second: Balloon_death_66
+  - first:
+      213: -5845021519389871292
+    second: Balloon_death_67
+  - first:
+      213: -2523965674341644627
+    second: Balloon_death_68
+  - first:
+      213: -8930610948572726767
+    second: Balloon_death_69
+  - first:
+      213: -5467302819858929950
+    second: Balloon_death_70
+  - first:
+      213: 3208515287905328378
+    second: Balloon_death_71
+  - first:
+      213: 76493392409816802
+    second: Balloon_death_72
+  - first:
+      213: -5236507174906219442
+    second: Balloon_death_73
+  - first:
+      213: -3025083045346183591
+    second: Balloon_death_74
+  - first:
+      213: 1444574754720236114
+    second: Balloon_death_75
+  - first:
+      213: 5113247000291525831
+    second: Balloon_death_76
+  - first:
+      213: -3760036870578231450
+    second: Balloon_death_77
+  - first:
+      213: 1024286900347034990
+    second: Balloon_death_78
+  - first:
+      213: -8255979427401435994
+    second: Balloon_death_79
+  - first:
+      213: 2855213988392509088
+    second: Balloon_death_80
+  - first:
+      213: -3494791028806697988
+    second: Balloon_death_81
+  - first:
+      213: -1794764699194126133
+    second: Balloon_death_82
+  - first:
+      213: -5407318506313694175
+    second: Balloon_death_83
+  - first:
+      213: 2858019741157018522
+    second: Balloon_death_84
+  - first:
+      213: -6465778231812487515
+    second: Balloon_death_85
+  - first:
+      213: -226517473183310691
+    second: Balloon_death_86
+  - first:
+      213: 4686335122296078295
+    second: Balloon_death_87
+  - first:
+      213: -6692406955420592792
+    second: Balloon_death_88
+  - first:
+      213: -2834338859651517896
+    second: Balloon_death_89
+  - first:
+      213: -8099993680370416013
+    second: Balloon_death_90
+  - first:
+      213: -6617784292362587642
+    second: Balloon_death_91
+  - first:
+      213: -7295706168824356633
+    second: Balloon_death_92
+  - first:
+      213: -8820048700654397649
+    second: Balloon_death_93
+  - first:
+      213: 971733738647362314
+    second: Balloon_death_94
+  - first:
+      213: 7217089797185761763
+    second: Balloon_death_95
+  - first:
+      213: -7985943854072259372
+    second: Balloon_death_96
+  - first:
+      213: 3498416738799343458
+    second: Balloon_death_97
+  - first:
+      213: -7937746555694199084
+    second: Balloon_death_98
+  - first:
+      213: -1491542251256566920
+    second: Balloon_death_99
+  - first:
+      213: -5325527539095345479
+    second: Balloon_death_100
+  - first:
+      213: -7858198825737469797
+    second: Balloon_death_101
+  - first:
+      213: 1707941077072449277
+    second: Balloon_death_102
+  - first:
+      213: 5711677020978801535
+    second: Balloon_death_103
+  - first:
+      213: -949578998554438164
+    second: Balloon_death_104
+  - first:
+      213: 5745891605875686722
+    second: Balloon_death_105
+  - first:
+      213: -8182173551405449176
+    second: Balloon_death_106
+  - first:
+      213: 5097147301186392832
+    second: Balloon_death_107
+  - first:
+      213: 7364988089835780477
+    second: Balloon_death_108
+  - first:
+      213: 1743383544525794630
+    second: Balloon_death_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Balloon_death_0
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2393
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5451b19bab9c9d0800000000000000
+      internalID: -2753464392974252571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_1
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 2392
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8069625de3f912710800000000000000
+      internalID: 1666788429316658696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_2
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 2387
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f835c91277b1f1e70800000000000000
+      internalID: 9088012771535901583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_3
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 2361
+        width: 95
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b31582a8f315c200800000000000000
+      internalID: 199587717087302581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_4
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 2361
+        width: 105
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3385908f6cfbc4cd0800000000000000
+      internalID: -2572470425849604045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_5
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 2361
+        width: 112
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388182336758704b0800000000000000
+      internalID: -5474260079334647677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_6
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 2361
+        width: 113
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e7355efe95a8940800000000000000
+      internalID: 5299146798434319901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_7
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 2361
+        width: 107
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d64e77b4c6800dd0800000000000000
+      internalID: -2521867611877259565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_8
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 2353
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0acd5aade5438630800000000000000
+      internalID: 3928060187065043471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_9
+      rect:
+        serializedVersion: 2
+        x: 3012
+        y: 2348
+        width: 98
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aebb5fbae2c85930800000000000000
+      internalID: 4132266971601026721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_10
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 2395
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52714e06e10c69ad0800000000000000
+      internalID: -2695756090227550427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2361
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf99c5c04cb54c150800000000000000
+      internalID: 5891935110086564347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_12
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2361
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b25f04245230bcd0800000000000000
+      internalID: -2544478452500704583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_13
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2361
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24627d4b347a793f0800000000000000
+      internalID: -894062091771107774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_14
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2068
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8dced3cd1f0d770800000000000000
+      internalID: 8633666413903272129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_15
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 2066
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a3d6030859ca120800000000000000
+      internalID: 2426478677046671892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_16
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 2036
+        width: 92
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c0589427378e70800000000000000
+      internalID: 9117316600948640099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_17
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 2036
+        width: 91
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88df7248514173d80800000000000000
+      internalID: -8271120107998544504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_18
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 2036
+        width: 94
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d33a23950e862f0800000000000000
+      internalID: -979286245246812885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_19
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 2036
+        width: 101
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cc8c1f7bef4a9a0800000000000000
+      internalID: -6222568719130244048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_20
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 2027
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dec1d02fb8378b0800000000000000
+      internalID: -5155623276690739839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_21
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 2012
+        width: 101
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b95fdd7cd6647a0800000000000000
+      internalID: -6393301915816060022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_22
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 2003
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a298db2c3a3eb790800000000000000
+      internalID: -7512503098299346266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_23
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 1999
+        width: 102
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83286e4ad74a31d60800000000000000
+      internalID: 7859806634236084792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_24
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 2066
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277d94c7c1187c9a0800000000000000
+      internalID: -6212855201590028430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_25
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2036
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b564a586b764f90800000000000000
+      internalID: -6969747685187888383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_26
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2036
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a69d083b17230f0800000000000000
+      internalID: -1138722739996497332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_27
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1743
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1021565b8fddd8ad0800000000000000
+      internalID: -2698256541460131327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_28
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1741
+        width: 93
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1baf6721e4a4870800000000000000
+      internalID: 8667826274040459756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_29
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1711
+        width: 93
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bacbd58f41e3180800000000000000
+      internalID: -9133839937303696482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_30
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1711
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae7fe72aead0e800800000000000000
+      internalID: 639751846313819822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_31
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1711
+        width: 93
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d971f5f3f840b9550800000000000000
+      internalID: 6168529127904057245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_32
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1709
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a404dd2e25a760930800000000000000
+      internalID: 4109106206434213962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_33
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 1693
+        width: 101
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74579ca9049cfa910800000000000000
+      internalID: 1850919251184547143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_34
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 1675
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59947275964d05570800000000000000
+      internalID: 8453490049473268117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_35
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 1670
+        width: 109
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03518cdbf787e9c60800000000000000
+      internalID: 7826825692456686896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_36
+      rect:
+        serializedVersion: 2
+        x: 3033
+        y: 1667
+        width: 109
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c45de62f3c1f4a0800000000000000
+      internalID: -6561247736093127677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_37
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1711
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0eb6dfd660ff3ec0800000000000000
+      internalID: -3584882453730902514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_38
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1711
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e50a395999c605b0800000000000000
+      internalID: -5402409042520177179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_39
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1418
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c08fe4d84e58c840800000000000000
+      internalID: 5244545432976064707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_40
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1416
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c352d4e92f339f10800000000000000
+      internalID: 2275231685917430721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_41
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 1386
+        width: 92
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffbccb28a9911960800000000000000
+      internalID: 7571001396154908659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_42
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1386
+        width: 91
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0b968226c2b0890800000000000000
+      internalID: -7490844755104255792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_43
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1386
+        width: 94
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0f4d979bafa8c20800000000000000
+      internalID: 3209653358974791874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_44
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1386
+        width: 101
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d81563027cbe67c0800000000000000
+      internalID: -4076113414854469423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_45
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1377
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e92c993eae5703f0800000000000000
+      internalID: -934674295272232480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_46
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1362
+        width: 101
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2112eecc5b1e610e0800000000000000
+      internalID: -2299402388782571246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_47
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 1353
+        width: 100
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfb9b65c4dc88f50800000000000000
+      internalID: 6883977758192025547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_48
+      rect:
+        serializedVersion: 2
+        x: 3057
+        y: 1415
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9cd0633e4a7b560800000000000000
+      internalID: 7329508214340176351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_49
+      rect:
+        serializedVersion: 2
+        x: 3062
+        y: 1426
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3724bd5f44b2990800000000000000
+      internalID: -7409752939171777540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_50
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1349
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed8004e98c5c17b0800000000000000
+      internalID: -5252221318115324439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_51
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1386
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cc690dd573690f0800000000000000
+      internalID: -1110639382029218812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_52
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1386
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3063af5d0546d51e0800000000000000
+      internalID: -2207497943991568893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_53
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1093
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f97260d744d74c50800000000000000
+      internalID: 6649516779739707888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_54
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1092
+        width: 93
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b45ea3caab8bbd0800000000000000
+      internalID: -2614134334803326086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_55
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1087
+        width: 92
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd7ee647ba8b850800000000000000
+      internalID: 6393048187617665021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_56
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1061
+        width: 95
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb0ed9200ccfc510800000000000000
+      internalID: 1571699096050076644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_57
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1061
+        width: 105
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cce21f152ebbcd0800000000000000
+      internalID: -2541188723153908621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_58
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1061
+        width: 112
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55d595b4211b5280800000000000000
+      internalID: -9053623776535259813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_59
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 1061
+        width: 113
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486c55561996ec520800000000000000
+      internalID: 2724230897797023364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_60
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1061
+        width: 107
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb200be69853e200800000000000000
+      internalID: 208107413000170458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_61
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1053
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5873ba0f7c96ea0800000000000000
+      internalID: -5878948002076850762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_62
+      rect:
+        serializedVersion: 2
+        x: 3058
+        y: 1090
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf149990954889aa0800000000000000
+      internalID: -6154023372853788164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_63
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 1100
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cf428f0494a8400800000000000000
+      internalID: 327154466327690284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_64
+      rect:
+        serializedVersion: 2
+        x: 3066
+        y: 1048
+        width: 97
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af88eb264c078b7f0800000000000000
+      internalID: -596602961854035718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_65
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1061
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bfd3227a1ff6fc0800000000000000
+      internalID: -3499312685307266210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_66
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1061
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f4bf9995fb3bd90800000000000000
+      internalID: -7083107397367279765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_67
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1061
+        width: 43
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443b04875ef42eea0800000000000000
+      internalID: -5845021519389871292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_68
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 768
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6469b779219fcd0800000000000000
+      internalID: -2523965674341644627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_69
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 767
+        width: 93
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11abb1f98a8101480800000000000000
+      internalID: -8930610948572726767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_70
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 763
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e621d66d0d3024b0800000000000000
+      internalID: -5467302819858929950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_71
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 736
+        width: 91
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcd108a7afe68c20800000000000000
+      internalID: 3208515287905328378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_72
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 736
+        width: 94
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee604ac552cf0100800000000000000
+      internalID: 76493392409816802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_73
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 736
+        width: 101
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e443ee7f7703457b0800000000000000
+      internalID: -5236507174906219442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_74
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 736
+        width: 102
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95675127ffeb406d0800000000000000
+      internalID: -3025083045346183591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_75
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 736
+        width: 101
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252c892f5192c0410800000000000000
+      internalID: 1444574754720236114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_76
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 736
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4453d3e07e5f640800000000000000
+      internalID: 5113247000291525831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_77
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 765
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66720d2436aa1dbc0800000000000000
+      internalID: -3760036870578231450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_78
+      rect:
+        serializedVersion: 2
+        x: 3063
+        y: 736
+        width: 100
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d554b428ff63e00800000000000000
+      internalID: 1024286900347034990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_79
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 736
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4fdcce37edc6d80800000000000000
+      internalID: -8255979427401435994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_80
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 736
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae9cdfaef1cf9720800000000000000
+      internalID: 2855213988392509088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_81
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 736
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb31c35312008fc0800000000000000
+      internalID: -3494791028806697988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_82
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 443
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc09f11e307b717e0800000000000000
+      internalID: -1794764699194126133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_83
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 442
+        width: 93
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124c6cbb77855f4b0800000000000000
+      internalID: -5407318506313694175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_84
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 438
+        width: 93
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bc7b8efc9b9a720800000000000000
+      internalID: 2858019741157018522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_85
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 411
+        width: 93
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a60d5094f0f446a0800000000000000
+      internalID: -6465778231812487515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_86
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 411
+        width: 93
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c5d7bee8f3bdcf0800000000000000
+      internalID: -226517473183310691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_87
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 411
+        width: 97
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dff4e6e6f4390140800000000000000
+      internalID: 4686335122296078295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_88
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 411
+        width: 101
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8655dc9f45bcf13a0800000000000000
+      internalID: -6692406955420592792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_89
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 411
+        width: 105
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832b269f2d76aa8d0800000000000000
+      internalID: -2834338859651517896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_90
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 411
+        width: 109
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376cc9ec9aa079f80800000000000000
+      internalID: -8099993680370416013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_91
+      rect:
+        serializedVersion: 2
+        x: 3033
+        y: 411
+        width: 109
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6027195af38e824a0800000000000000
+      internalID: -6617784292362587642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_92
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 411
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0299dc4e170ca90800000000000000
+      internalID: -7295706168824356633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_93
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 411
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2759d7ff64e89580800000000000000
+      internalID: -8820048700654397649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_94
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 411
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b9654dfaa4c7d00800000000000000
+      internalID: 971733738647362314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_95
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 118
+        width: 93
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e17a59cee0482460800000000000000
+      internalID: 7217089797185761763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_96
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 117
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc1fc5406a3c2190800000000000000
+      internalID: -7985943854072259372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_97
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 112
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2675a601d7fdc8030800000000000000
+      internalID: 3498416738799343458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_98
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 86
+        width: 91
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de44c6409577d190800000000000000
+      internalID: -7937746555694199084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_99
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 86
+        width: 94
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bad5a993afc4be0800000000000000
+      internalID: -1491542251256566920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_100
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 86
+        width: 101
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b669a64bece716b0800000000000000
+      internalID: -5325527539095345479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_101
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 86
+        width: 102
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90c6817dc112f290800000000000000
+      internalID: -7858198825737469797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_102
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 86
+        width: 101
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe833c4c53d3b710800000000000000
+      internalID: 1707941077072449277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_103
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 86
+        width: 100
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7be3332df3f34f40800000000000000
+      internalID: 5711677020978801535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_104
+      rect:
+        serializedVersion: 2
+        x: 3012
+        y: 86
+        width: 97
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5ddf09eea62d2f0800000000000000
+      internalID: -949578998554438164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_105
+      rect:
+        serializedVersion: 2
+        x: 3106
+        y: 125
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d7e16f8f18dbf40800000000000000
+      internalID: 5745891605875686722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_106
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 86
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820c1e98184137e80800000000000000
+      internalID: -8182173551405449176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_107
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 86
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0035e0fe674bcb640800000000000000
+      internalID: 5097147301186392832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_108
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 86
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79f4a575a1b53660800000000000000
+      internalID: 7364988089835780477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Balloon_death_109
+      rect:
+        serializedVersion: 2
+        x: 3101
+        y: 110
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64da8bec81eb13810800000000000000
+      internalID: 1743383544525794630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Balloon_death_0: -2753464392974252571
+      Balloon_death_1: 1666788429316658696
+      Balloon_death_10: -2695756090227550427
+      Balloon_death_100: -5325527539095345479
+      Balloon_death_101: -7858198825737469797
+      Balloon_death_102: 1707941077072449277
+      Balloon_death_103: 5711677020978801535
+      Balloon_death_104: -949578998554438164
+      Balloon_death_105: 5745891605875686722
+      Balloon_death_106: -8182173551405449176
+      Balloon_death_107: 5097147301186392832
+      Balloon_death_108: 7364988089835780477
+      Balloon_death_109: 1743383544525794630
+      Balloon_death_11: 5891935110086564347
+      Balloon_death_12: -2544478452500704583
+      Balloon_death_13: -894062091771107774
+      Balloon_death_14: 8633666413903272129
+      Balloon_death_15: 2426478677046671892
+      Balloon_death_16: 9117316600948640099
+      Balloon_death_17: -8271120107998544504
+      Balloon_death_18: -979286245246812885
+      Balloon_death_19: -6222568719130244048
+      Balloon_death_2: 9088012771535901583
+      Balloon_death_20: -5155623276690739839
+      Balloon_death_21: -6393301915816060022
+      Balloon_death_22: -7512503098299346266
+      Balloon_death_23: 7859806634236084792
+      Balloon_death_24: -6212855201590028430
+      Balloon_death_25: -6969747685187888383
+      Balloon_death_26: -1138722739996497332
+      Balloon_death_27: -2698256541460131327
+      Balloon_death_28: 8667826274040459756
+      Balloon_death_29: -9133839937303696482
+      Balloon_death_3: 199587717087302581
+      Balloon_death_30: 639751846313819822
+      Balloon_death_31: 6168529127904057245
+      Balloon_death_32: 4109106206434213962
+      Balloon_death_33: 1850919251184547143
+      Balloon_death_34: 8453490049473268117
+      Balloon_death_35: 7826825692456686896
+      Balloon_death_36: -6561247736093127677
+      Balloon_death_37: -3584882453730902514
+      Balloon_death_38: -5402409042520177179
+      Balloon_death_39: 5244545432976064707
+      Balloon_death_4: -2572470425849604045
+      Balloon_death_40: 2275231685917430721
+      Balloon_death_41: 7571001396154908659
+      Balloon_death_42: -7490844755104255792
+      Balloon_death_43: 3209653358974791874
+      Balloon_death_44: -4076113414854469423
+      Balloon_death_45: -934674295272232480
+      Balloon_death_46: -2299402388782571246
+      Balloon_death_47: 6883977758192025547
+      Balloon_death_48: 7329508214340176351
+      Balloon_death_49: -7409752939171777540
+      Balloon_death_5: -5474260079334647677
+      Balloon_death_50: -5252221318115324439
+      Balloon_death_51: -1110639382029218812
+      Balloon_death_52: -2207497943991568893
+      Balloon_death_53: 6649516779739707888
+      Balloon_death_54: -2614134334803326086
+      Balloon_death_55: 6393048187617665021
+      Balloon_death_56: 1571699096050076644
+      Balloon_death_57: -2541188723153908621
+      Balloon_death_58: -9053623776535259813
+      Balloon_death_59: 2724230897797023364
+      Balloon_death_6: 5299146798434319901
+      Balloon_death_60: 208107413000170458
+      Balloon_death_61: -5878948002076850762
+      Balloon_death_62: -6154023372853788164
+      Balloon_death_63: 327154466327690284
+      Balloon_death_64: -596602961854035718
+      Balloon_death_65: -3499312685307266210
+      Balloon_death_66: -7083107397367279765
+      Balloon_death_67: -5845021519389871292
+      Balloon_death_68: -2523965674341644627
+      Balloon_death_69: -8930610948572726767
+      Balloon_death_7: -2521867611877259565
+      Balloon_death_70: -5467302819858929950
+      Balloon_death_71: 3208515287905328378
+      Balloon_death_72: 76493392409816802
+      Balloon_death_73: -5236507174906219442
+      Balloon_death_74: -3025083045346183591
+      Balloon_death_75: 1444574754720236114
+      Balloon_death_76: 5113247000291525831
+      Balloon_death_77: -3760036870578231450
+      Balloon_death_78: 1024286900347034990
+      Balloon_death_79: -8255979427401435994
+      Balloon_death_8: 3928060187065043471
+      Balloon_death_80: 2855213988392509088
+      Balloon_death_81: -3494791028806697988
+      Balloon_death_82: -1794764699194126133
+      Balloon_death_83: -5407318506313694175
+      Balloon_death_84: 2858019741157018522
+      Balloon_death_85: -6465778231812487515
+      Balloon_death_86: -226517473183310691
+      Balloon_death_87: 4686335122296078295
+      Balloon_death_88: -6692406955420592792
+      Balloon_death_89: -2834338859651517896
+      Balloon_death_9: 4132266971601026721
+      Balloon_death_90: -8099993680370416013
+      Balloon_death_91: -6617784292362587642
+      Balloon_death_92: -7295706168824356633
+      Balloon_death_93: -8820048700654397649
+      Balloon_death_94: 971733738647362314
+      Balloon_death_95: 7217089797185761763
+      Balloon_death_96: -7985943854072259372
+      Balloon_death_97: 3498416738799343458
+      Balloon_death_98: -7937746555694199084
+      Balloon_death_99: -1491542251256566920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

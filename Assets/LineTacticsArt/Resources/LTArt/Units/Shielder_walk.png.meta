@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: f34e43fcacca88d40abedaddb0cc12ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2796977819572959074
+    second: Shielder_walk_0
+  - first:
+      213: -1316757229104898761
+    second: Shielder_walk_1
+  - first:
+      213: -6356280592131599532
+    second: Shielder_walk_2
+  - first:
+      213: 8474494726242715694
+    second: Shielder_walk_3
+  - first:
+      213: -2526787943509449198
+    second: Shielder_walk_4
+  - first:
+      213: -7169818313324612154
+    second: Shielder_walk_5
+  - first:
+      213: -7877800319074708654
+    second: Shielder_walk_6
+  - first:
+      213: -7115730453487241609
+    second: Shielder_walk_7
+  - first:
+      213: 1026373133503215230
+    second: Shielder_walk_8
+  - first:
+      213: -1882173017184014676
+    second: Shielder_walk_9
+  - first:
+      213: -939473128795693251
+    second: Shielder_walk_10
+  - first:
+      213: -2326641624756874197
+    second: Shielder_walk_11
+  - first:
+      213: 8226631459631034471
+    second: Shielder_walk_12
+  - first:
+      213: 256749573195901926
+    second: Shielder_walk_13
+  - first:
+      213: 8227360451004770212
+    second: Shielder_walk_14
+  - first:
+      213: 5128144330698152682
+    second: Shielder_walk_15
+  - first:
+      213: 5541083576077045427
+    second: Shielder_walk_16
+  - first:
+      213: -4384730822334021575
+    second: Shielder_walk_17
+  - first:
+      213: 8321965307950046150
+    second: Shielder_walk_18
+  - first:
+      213: 4894067640366254840
+    second: Shielder_walk_19
+  - first:
+      213: -4165209015146506113
+    second: Shielder_walk_20
+  - first:
+      213: -2263427114451068065
+    second: Shielder_walk_21
+  - first:
+      213: -6653080189043163666
+    second: Shielder_walk_22
+  - first:
+      213: 1839802305703586937
+    second: Shielder_walk_23
+  - first:
+      213: -8795291039891108188
+    second: Shielder_walk_24
+  - first:
+      213: -1953912832276147469
+    second: Shielder_walk_25
+  - first:
+      213: 3464028028780445171
+    second: Shielder_walk_26
+  - first:
+      213: 949493386402635392
+    second: Shielder_walk_27
+  - first:
+      213: 5806714946787664198
+    second: Shielder_walk_28
+  - first:
+      213: -1118714482764140355
+    second: Shielder_walk_29
+  - first:
+      213: -4060645181339077214
+    second: Shielder_walk_30
+  - first:
+      213: 6208052959139245237
+    second: Shielder_walk_31
+  - first:
+      213: -7131427935785824929
+    second: Shielder_walk_32
+  - first:
+      213: -8642798345522964130
+    second: Shielder_walk_33
+  - first:
+      213: -2151282245118616522
+    second: Shielder_walk_34
+  - first:
+      213: 4301230301795281398
+    second: Shielder_walk_35
+  - first:
+      213: 1681232298493147087
+    second: Shielder_walk_36
+  - first:
+      213: -4116040909825022635
+    second: Shielder_walk_37
+  - first:
+      213: 4616540064625552571
+    second: Shielder_walk_38
+  - first:
+      213: 7796243500228715056
+    second: Shielder_walk_39
+  - first:
+      213: -2615922663648066219
+    second: Shielder_walk_40
+  - first:
+      213: 8980464372378089911
+    second: Shielder_walk_41
+  - first:
+      213: -2481724098276233745
+    second: Shielder_walk_42
+  - first:
+      213: 7875380421210210797
+    second: Shielder_walk_43
+  - first:
+      213: 6531556085006593502
+    second: Shielder_walk_44
+  - first:
+      213: 2230773840962252122
+    second: Shielder_walk_45
+  - first:
+      213: 4948946050272819316
+    second: Shielder_walk_46
+  - first:
+      213: 3553357684213840883
+    second: Shielder_walk_47
+  - first:
+      213: -6709518224664944035
+    second: Shielder_walk_48
+  - first:
+      213: 1057976753945914820
+    second: Shielder_walk_49
+  - first:
+      213: 6826813997051155817
+    second: Shielder_walk_50
+  - first:
+      213: 3741332451557485272
+    second: Shielder_walk_51
+  - first:
+      213: 3812044765394752054
+    second: Shielder_walk_52
+  - first:
+      213: -2895969923663518306
+    second: Shielder_walk_53
+  - first:
+      213: 5644275613715223812
+    second: Shielder_walk_54
+  - first:
+      213: 3121850199747579323
+    second: Shielder_walk_55
+  - first:
+      213: 1638654340573479232
+    second: Shielder_walk_56
+  - first:
+      213: 4606153238967802526
+    second: Shielder_walk_57
+  - first:
+      213: 7980651114160417814
+    second: Shielder_walk_58
+  - first:
+      213: -6041428124801060298
+    second: Shielder_walk_59
+  - first:
+      213: -5337220299440688460
+    second: Shielder_walk_60
+  - first:
+      213: -5326229865536408230
+    second: Shielder_walk_61
+  - first:
+      213: -5144509638360251201
+    second: Shielder_walk_62
+  - first:
+      213: 2973316564111967470
+    second: Shielder_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shielder_walk_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1150
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9805bbfd732f29d0800000000000000
+      internalID: -2796977819572959074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1152
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d56cfc640f9bde0800000000000000
+      internalID: -1316757229104898761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1154
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453594d7a74f9c7a0800000000000000
+      internalID: -6356280592131599532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e284e90cd047b9570800000000000000
+      internalID: 8474494726242715694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_4
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1150
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216216cb0cb0fecd0800000000000000
+      internalID: -2526787943509449198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_5
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1152
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5323a3b30bf7c90800000000000000
+      internalID: -7169818313324612154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1154
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253d712295e6ca290800000000000000
+      internalID: -7877800319074708654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1154
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776b6727ad8df3d90800000000000000
+      internalID: -7115730453487241609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 993
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76b67d4de86e3e00800000000000000
+      internalID: 1026373133503215230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_9
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 993
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeebe0fc9d21e5e0800000000000000
+      internalID: -1882173017184014676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_10
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 993
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f9b1aba2256f2f0800000000000000
+      internalID: -939473128795693251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_11
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 993
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b249ab4f4cb16bfd0800000000000000
+      internalID: -2326641624756874197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_12
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 991
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7607c59d9bdda2270800000000000000
+      internalID: 8226631459631034471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_13
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 992
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb23926068209300800000000000000
+      internalID: 256749573195901926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 993
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7ac316db47d2270800000000000000
+      internalID: 8227360451004770212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 993
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea52344914da2740800000000000000
+      internalID: 5128144330698152682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 833
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bec2de8722e5ec40800000000000000
+      internalID: 5541083576077045427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 833
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93003136c8e4623c0800000000000000
+      internalID: -4384730822334021575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_18
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb9c7d1b5f8d7370800000000000000
+      internalID: 8321965307950046150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_19
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 833
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fac3cac6983be340800000000000000
+      internalID: 4894067640366254840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_20
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 833
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7810fc08743236c0800000000000000
+      internalID: -4165209015146506113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_21
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 833
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b18241801b690e0800000000000000
+      internalID: -2263427114451068065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedb4ed41d28ba3a0800000000000000
+      internalID: -6653080189043163666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 833
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c2868037a488910800000000000000
+      internalID: 1839802305703586937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_24
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 673
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae4d1f0669d0f580800000000000000
+      internalID: -8795291039891108188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_25
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 673
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f25a1e91ae42e4e0800000000000000
+      internalID: -1953912832276147469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_26
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 673
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd74739323b21030800000000000000
+      internalID: 3464028028780445171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_27
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 673
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e9c1d44374d2d00800000000000000
+      internalID: 949493386402635392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_28
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 673
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641ea339a78959050800000000000000
+      internalID: 5806714946787664198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_29
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 673
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db032c9ea178970f0800000000000000
+      internalID: -1118714482764140355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 673
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5f167c8b0b5a7c0800000000000000
+      internalID: -4060645181339077214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 673
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcae40564f672650800000000000000
+      internalID: 6208052959139245237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_32
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 512
+        width: 56
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d403a8314180d90800000000000000
+      internalID: -7131427935785824929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_33
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5915cd32bc9e0880800000000000000
+      internalID: -8642798345522964130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_34
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c9910323c1522e0800000000000000
+      internalID: -2151282245118616522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_35
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f967abab2a01bb30800000000000000
+      internalID: 4301230301795281398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_36
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 512
+        width: 56
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7f8903edfe45710800000000000000
+      internalID: 1681232298493147087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_37
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55567e8a992e0e6c0800000000000000
+      internalID: -4116040909825022635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc6d53babe311040800000000000000
+      internalID: 4616540064625552571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 514
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032a49d3822d13c60800000000000000
+      internalID: 7796243500228715056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 353
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5550d59723062bbd0800000000000000
+      internalID: -2615922663648066219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_41
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 353
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9b5a124c401ac70800000000000000
+      internalID: 8980464372378089911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_42
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 353
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fede7b3d4152f8dd0800000000000000
+      internalID: -2481724098276233745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_43
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 353
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de10d4d74c8fa4d60800000000000000
+      internalID: 7875380421210210797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_44
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddeb5557afb4aa50800000000000000
+      internalID: 6531556085006593502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_45
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 353
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5de9cc3dfc45fe10800000000000000
+      internalID: 2230773840962252122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 353
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478751b46303ea440800000000000000
+      internalID: 4948946050272819316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 353
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb787fbcff005130800000000000000
+      internalID: 3553357684213840883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_48
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 193
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5226d429b003e2a0800000000000000
+      internalID: -6709518224664944035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 193
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd21979040beae00800000000000000
+      internalID: 1057976753945914820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_50
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 193
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96516e90927bdbe50800000000000000
+      internalID: 6826813997051155817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_51
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 193
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8daa9b1da02ebe330800000000000000
+      internalID: 3741332451557485272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_52
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 193
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632dd3d548a17e430800000000000000
+      internalID: 3812044765394752054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_53
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 193
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9522dba2b27fc7d0800000000000000
+      internalID: -2895969923663518306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 193
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40555e914ce745e40800000000000000
+      internalID: 5644275613715223812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 193
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdcfe5673a035b20800000000000000
+      internalID: 3121850199747579323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_56
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 31
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041c887d07badb610800000000000000
+      internalID: 1638654340573479232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_57
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 32
+        width: 52
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ad0b567f75cef30800000000000000
+      internalID: 4606153238967802526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_58
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 33
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c6bdfa7e7f0ce60800000000000000
+      internalID: 7980651114160417814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_59
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 33
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632bd2d1129882ca0800000000000000
+      internalID: -6041428124801060298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_60
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 33
+        width: 50
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b275db5a626ee5b0800000000000000
+      internalID: -5337220299440688460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_61
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 33
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5530a8282e6516b0800000000000000
+      internalID: -5326229865536408230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 33
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4c6fd9db70b98b0800000000000000
+      internalID: -5144509638360251201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 33
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4cda869a7534920800000000000000
+      internalID: 2973316564111967470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shielder_walk_0: -2796977819572959074
+      Shielder_walk_1: -1316757229104898761
+      Shielder_walk_10: -939473128795693251
+      Shielder_walk_11: -2326641624756874197
+      Shielder_walk_12: 8226631459631034471
+      Shielder_walk_13: 256749573195901926
+      Shielder_walk_14: 8227360451004770212
+      Shielder_walk_15: 5128144330698152682
+      Shielder_walk_16: 5541083576077045427
+      Shielder_walk_17: -4384730822334021575
+      Shielder_walk_18: 8321965307950046150
+      Shielder_walk_19: 4894067640366254840
+      Shielder_walk_2: -6356280592131599532
+      Shielder_walk_20: -4165209015146506113
+      Shielder_walk_21: -2263427114451068065
+      Shielder_walk_22: -6653080189043163666
+      Shielder_walk_23: 1839802305703586937
+      Shielder_walk_24: -8795291039891108188
+      Shielder_walk_25: -1953912832276147469
+      Shielder_walk_26: 3464028028780445171
+      Shielder_walk_27: 949493386402635392
+      Shielder_walk_28: 5806714946787664198
+      Shielder_walk_29: -1118714482764140355
+      Shielder_walk_3: 8474494726242715694
+      Shielder_walk_30: -4060645181339077214
+      Shielder_walk_31: 6208052959139245237
+      Shielder_walk_32: -7131427935785824929
+      Shielder_walk_33: -8642798345522964130
+      Shielder_walk_34: -2151282245118616522
+      Shielder_walk_35: 4301230301795281398
+      Shielder_walk_36: 1681232298493147087
+      Shielder_walk_37: -4116040909825022635
+      Shielder_walk_38: 4616540064625552571
+      Shielder_walk_39: 7796243500228715056
+      Shielder_walk_4: -2526787943509449198
+      Shielder_walk_40: -2615922663648066219
+      Shielder_walk_41: 8980464372378089911
+      Shielder_walk_42: -2481724098276233745
+      Shielder_walk_43: 7875380421210210797
+      Shielder_walk_44: 6531556085006593502
+      Shielder_walk_45: 2230773840962252122
+      Shielder_walk_46: 4948946050272819316
+      Shielder_walk_47: 3553357684213840883
+      Shielder_walk_48: -6709518224664944035
+      Shielder_walk_49: 1057976753945914820
+      Shielder_walk_5: -7169818313324612154
+      Shielder_walk_50: 6826813997051155817
+      Shielder_walk_51: 3741332451557485272
+      Shielder_walk_52: 3812044765394752054
+      Shielder_walk_53: -2895969923663518306
+      Shielder_walk_54: 5644275613715223812
+      Shielder_walk_55: 3121850199747579323
+      Shielder_walk_56: 1638654340573479232
+      Shielder_walk_57: 4606153238967802526
+      Shielder_walk_58: 7980651114160417814
+      Shielder_walk_59: -6041428124801060298
+      Shielder_walk_6: -7877800319074708654
+      Shielder_walk_60: -5337220299440688460
+      Shielder_walk_61: -5326229865536408230
+      Shielder_walk_62: -5144509638360251201
+      Shielder_walk_63: 2973316564111967470
+      Shielder_walk_7: -7115730453487241609
+      Shielder_walk_8: 1026373133503215230
+      Shielder_walk_9: -1882173017184014676
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

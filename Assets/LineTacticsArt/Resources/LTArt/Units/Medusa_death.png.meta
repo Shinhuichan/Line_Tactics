@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 93e35bb42888c9545bfe754195c3d5ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -484257442741472700
+    second: Medusa_death_0
+  - first:
+      213: -8359790379763240080
+    second: Medusa_death_1
+  - first:
+      213: -1042394978822685884
+    second: Medusa_death_2
+  - first:
+      213: 1890192959291730860
+    second: Medusa_death_3
+  - first:
+      213: -2190315056528361213
+    second: Medusa_death_4
+  - first:
+      213: 7778328143929848248
+    second: Medusa_death_5
+  - first:
+      213: 8168386285419438892
+    second: Medusa_death_6
+  - first:
+      213: -317920407436156870
+    second: Medusa_death_7
+  - first:
+      213: 4023752553849376152
+    second: Medusa_death_8
+  - first:
+      213: 5019438625955705232
+    second: Medusa_death_9
+  - first:
+      213: 2264251020242444907
+    second: Medusa_death_10
+  - first:
+      213: -4661370677528594805
+    second: Medusa_death_11
+  - first:
+      213: -3444508419202169619
+    second: Medusa_death_12
+  - first:
+      213: 3678074413610421879
+    second: Medusa_death_13
+  - first:
+      213: -7954625359536030736
+    second: Medusa_death_14
+  - first:
+      213: 2597435538590226798
+    second: Medusa_death_15
+  - first:
+      213: 6397143942446352484
+    second: Medusa_death_16
+  - first:
+      213: -3860987641061362200
+    second: Medusa_death_17
+  - first:
+      213: 8247620084708724720
+    second: Medusa_death_18
+  - first:
+      213: -8872582498654324674
+    second: Medusa_death_19
+  - first:
+      213: 2800734002068820602
+    second: Medusa_death_20
+  - first:
+      213: 1519710160911230953
+    second: Medusa_death_21
+  - first:
+      213: -3007966079011314900
+    second: Medusa_death_22
+  - first:
+      213: 3414730562673849148
+    second: Medusa_death_23
+  - first:
+      213: 2746329161660391862
+    second: Medusa_death_24
+  - first:
+      213: 1104011728814388162
+    second: Medusa_death_25
+  - first:
+      213: 8516303688678871798
+    second: Medusa_death_26
+  - first:
+      213: 4930056355133285872
+    second: Medusa_death_27
+  - first:
+      213: 5866006500119890811
+    second: Medusa_death_28
+  - first:
+      213: -1329334852230274074
+    second: Medusa_death_29
+  - first:
+      213: -8819830617999377600
+    second: Medusa_death_30
+  - first:
+      213: 1932048637493446887
+    second: Medusa_death_31
+  - first:
+      213: 8618270849262562819
+    second: Medusa_death_32
+  - first:
+      213: 1025366608163480908
+    second: Medusa_death_33
+  - first:
+      213: -2722779253979327985
+    second: Medusa_death_34
+  - first:
+      213: -4737589939944120414
+    second: Medusa_death_35
+  - first:
+      213: 459549186570552938
+    second: Medusa_death_36
+  - first:
+      213: 1911300661012078947
+    second: Medusa_death_37
+  - first:
+      213: 6358371679737647286
+    second: Medusa_death_38
+  - first:
+      213: -4384440528629042526
+    second: Medusa_death_39
+  - first:
+      213: -5637460808351730238
+    second: Medusa_death_40
+  - first:
+      213: -7818247966998808144
+    second: Medusa_death_41
+  - first:
+      213: -8960470824164945805
+    second: Medusa_death_42
+  - first:
+      213: -2118358443654748888
+    second: Medusa_death_43
+  - first:
+      213: 121396512088364165
+    second: Medusa_death_44
+  - first:
+      213: 2947748143031699272
+    second: Medusa_death_45
+  - first:
+      213: 6723133545109698771
+    second: Medusa_death_46
+  - first:
+      213: -7504557630239112181
+    second: Medusa_death_47
+  - first:
+      213: 1642762492080833926
+    second: Medusa_death_48
+  - first:
+      213: 7749267233761860870
+    second: Medusa_death_49
+  - first:
+      213: -7938955256339721850
+    second: Medusa_death_50
+  - first:
+      213: 758158057739120014
+    second: Medusa_death_51
+  - first:
+      213: 452294034379230190
+    second: Medusa_death_52
+  - first:
+      213: 922324950221066507
+    second: Medusa_death_53
+  - first:
+      213: 6187507287349717595
+    second: Medusa_death_54
+  - first:
+      213: -3236398039145352278
+    second: Medusa_death_55
+  - first:
+      213: 2105618553375827999
+    second: Medusa_death_56
+  - first:
+      213: -1283452681695320131
+    second: Medusa_death_57
+  - first:
+      213: 8817149283443524833
+    second: Medusa_death_58
+  - first:
+      213: 459369722330889714
+    second: Medusa_death_59
+  - first:
+      213: 200553998332452167
+    second: Medusa_death_60
+  - first:
+      213: -5964986128029215707
+    second: Medusa_death_61
+  - first:
+      213: -7197984455871832638
+    second: Medusa_death_62
+  - first:
+      213: 5175437134502079312
+    second: Medusa_death_63
+  - first:
+      213: -9205072052230636089
+    second: Medusa_death_64
+  - first:
+      213: 3414293603877502713
+    second: Medusa_death_65
+  - first:
+      213: -6155989181915280590
+    second: Medusa_death_66
+  - first:
+      213: 8682626237412219945
+    second: Medusa_death_67
+  - first:
+      213: 693153416407616602
+    second: Medusa_death_68
+  - first:
+      213: 2800822328415711688
+    second: Medusa_death_69
+  - first:
+      213: 2172425506562230697
+    second: Medusa_death_70
+  - first:
+      213: 1906181690768776637
+    second: Medusa_death_71
+  - first:
+      213: -5688643455180001072
+    second: Medusa_death_72
+  - first:
+      213: -8536258022889947115
+    second: Medusa_death_73
+  - first:
+      213: 8368315259542458837
+    second: Medusa_death_74
+  - first:
+      213: 2200213276384206142
+    second: Medusa_death_75
+  - first:
+      213: 913741055582452722
+    second: Medusa_death_76
+  - first:
+      213: -2609348237725700546
+    second: Medusa_death_77
+  - first:
+      213: 8488767508077032715
+    second: Medusa_death_78
+  - first:
+      213: 65551235504587313
+    second: Medusa_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medusa_death_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 2048
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4423e89eb629749f0800000000000000
+      internalID: -484257442741472700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_1
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2047
+        width: 70
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073fb7111fe0cfb80800000000000000
+      internalID: -8359790379763240080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_2
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 2048
+        width: 71
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b7f932a4ba881f0800000000000000
+      internalID: -1042394978822685884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_3
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 2043
+        width: 71
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab27875b705b3a10800000000000000
+      internalID: 1890192959291730860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_4
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 2036
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309ff659f007a91e0800000000000000
+      internalID: -2190315056528361213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_5
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 2030
+        width: 72
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1bc5d4c3c22fb60800000000000000
+      internalID: 7778328143929848248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_6
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 2032
+        width: 72
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2329927c00fb5170800000000000000
+      internalID: 8168386285419438892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_7
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 2029
+        width: 72
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30abe7e215869bf0800000000000000
+      internalID: -317920407436156870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_8
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 2029
+        width: 72
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d434401ad37d730800000000000000
+      internalID: 4023752553849376152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_9
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 2029
+        width: 72
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091f6ff06d0a8a540800000000000000
+      internalID: 5019438625955705232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_10
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1767
+        width: 71
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62eddf6e4c3c6f10800000000000000
+      internalID: 2264251020242444907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_11
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1767
+        width: 69
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b867c77d01c7f4fb0800000000000000
+      internalID: -4661370677528594805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_12
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1768
+        width: 76
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4cc9fa7d5a230d0800000000000000
+      internalID: -3444508419202169619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_13
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1765
+        width: 90
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ec3b021352b0330800000000000000
+      internalID: 3678074413610421879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_14
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1758
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb7a83816e7b9190800000000000000
+      internalID: -7954625359536030736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_15
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1754
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6955ac4cd1fb0420800000000000000
+      internalID: 2597435538590226798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_16
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1755
+        width: 99
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4688e8aa58837c850800000000000000
+      internalID: 6397143942446352484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_17
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 1753
+        width: 103
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e53d5462340b6ac0800000000000000
+      internalID: -3860987641061362200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_18
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 1753
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffc07fe4ce657270800000000000000
+      internalID: 8247620084708724720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_19
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 1753
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387c57f9314ed480800000000000000
+      internalID: -8872582498654324674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_20
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1487
+        width: 75
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a729ba76cb43ed620800000000000000
+      internalID: 2800734002068820602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_21
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 1487
+        width: 64
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e76aaee658171510800000000000000
+      internalID: 1519710160911230953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_22
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1487
+        width: 79
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c232b1cb9ce8146d0800000000000000
+      internalID: -3007966079011314900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_23
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1487
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3338dfca5f836f20800000000000000
+      internalID: 3414730562673849148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_24
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1487
+        width: 108
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1601562dbec1620800000000000000
+      internalID: 2746329161660391862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_25
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1483
+        width: 107
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3b8db61dc325f00800000000000000
+      internalID: 1104011728814388162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_26
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1483
+        width: 108
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f29d03651dff2670800000000000000
+      internalID: 8516303688678871798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_27
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 1475
+        width: 106
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5606a62241b6440800000000000000
+      internalID: 4930056355133285872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_28
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 1475
+        width: 108
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b47c915dd386150800000000000000
+      internalID: 5866006500119890811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_29
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 1477
+        width: 109
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3a449bef04d8de0800000000000000
+      internalID: -1329334852230274074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1207
+        width: 68
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b780b48caa99580800000000000000
+      internalID: -8819830617999377600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_31
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1207
+        width: 69
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e80396dff300da10800000000000000
+      internalID: 1932048637493446887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_32
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1208
+        width: 75
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e26640daf3a9770800000000000000
+      internalID: 8618270849262562819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_33
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1205
+        width: 91
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45a12c5f75da3e00800000000000000
+      internalID: 1025366608163480908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_34
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1200
+        width: 100
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0252c4c1beb63ad0800000000000000
+      internalID: -2722779253979327985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_35
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1189
+        width: 99
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af9a2aec03b04eb0800000000000000
+      internalID: -4737589939944120414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_36
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1194
+        width: 98
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a668b56ec85a06600800000000000000
+      internalID: 459549186570552938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_37
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 1185
+        width: 101
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361289e13dd468a10800000000000000
+      internalID: 1911300661012078947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_38
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 1186
+        width: 100
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b09aa8ca597d3850800000000000000
+      internalID: 6358371679737647286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_39
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 1185
+        width: 100
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a27d38a1965723c0800000000000000
+      internalID: -4384440528629042526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_40
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 928
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5320b6347b3c1b0800000000000000
+      internalID: -5637460808351730238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_41
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 926
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9bd1995e0008390800000000000000
+      internalID: -7818247966998808144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_42
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 928
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3709561924306a380800000000000000
+      internalID: -8960470824164945805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_43
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 923
+        width: 70
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825620318341a92e0800000000000000
+      internalID: -2118358443654748888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_44
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 913
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5849ffb0c794fa100800000000000000
+      internalID: 121396512088364165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_45
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 902
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c8b8715188e820800000000000000
+      internalID: 2947748143031699272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_46
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 908
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8b6cda65e5d4d50800000000000000
+      internalID: 6723133545109698771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_47
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 900
+        width: 72
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04862d98947ad790800000000000000
+      internalID: -7504557630239112181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_48
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 900
+        width: 72
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68540d668c34cc610800000000000000
+      internalID: 1642762492080833926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_49
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 899
+        width: 72
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d13f1ed7dea8b60800000000000000
+      internalID: 7749267233761860870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_50
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 648
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681962ab14a23d190800000000000000
+      internalID: -7938955256339721850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_51
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 646
+        width: 69
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8de3239cb4858a00800000000000000
+      internalID: 758158057739120014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_52
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 648
+        width: 76
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebc335270fd64600800000000000000
+      internalID: 452294034379230190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_53
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 645
+        width: 90
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b011861d7a1cccc00800000000000000
+      internalID: 922324950221066507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_54
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 639
+        width: 100
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5aee9358117ed550800000000000000
+      internalID: 6187507287349717595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_55
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 629
+        width: 99
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa378fc61210613d0800000000000000
+      internalID: -3236398039145352278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_56
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 635
+        width: 99
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1820721be8a83d10800000000000000
+      internalID: 2105618553375827999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_57
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 624
+        width: 103
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db727850692403ee0800000000000000
+      internalID: -1283452681695320131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_58
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 624
+        width: 104
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4cd3bde8ecc5a70800000000000000
+      internalID: 8817149283443524833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_59
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 624
+        width: 102
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd3a102452006600800000000000000
+      internalID: 459369722330889714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_60
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 367
+        width: 75
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dd3e48cc288c200800000000000000
+      internalID: 200553998332452167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_61
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 367
+        width: 64
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5249fac68bc183da0800000000000000
+      internalID: -5964986128029215707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_62
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 367
+        width: 79
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdd9f0264f9b1c90800000000000000
+      internalID: -7197984455871832638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_63
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 367
+        width: 99
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bac5737a8d2d740800000000000000
+      internalID: 5175437134502079312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_64
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 367
+        width: 108
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdbae23db3014080800000000000000
+      internalID: -9205072052230636089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_65
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 361
+        width: 107
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feb10a61f1026f20800000000000000
+      internalID: 3414293603877502713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_66
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 365
+        width: 108
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bcac27478819aa0800000000000000
+      internalID: -6155989181915280590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_67
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 364
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c11767f82ee7870800000000000000
+      internalID: 8682626237412219945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_68
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 364
+        width: 108
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c03d71c539e9900800000000000000
+      internalID: 693153416407616602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_69
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 362
+        width: 109
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1733c71158ed620800000000000000
+      internalID: 2800822328415711688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_70
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 88
+        width: 68
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9c3abfc71062e10800000000000000
+      internalID: 2172425506562230697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_71
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 87
+        width: 69
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd50abf52e147a10800000000000000
+      internalID: 1906181690768776637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_72
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 88
+        width: 75
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d03520dae0ed01b0800000000000000
+      internalID: -5688643455180001072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_73
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 85
+        width: 91
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51001922e8e198980800000000000000
+      internalID: -8536258022889947115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_74
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 78
+        width: 100
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1528d246a322470800000000000000
+      internalID: 8368315259542458837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_75
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 74
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d9af0515ab88e10800000000000000
+      internalID: 2200213276384206142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_76
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 75
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbbeaa16a24eac00800000000000000
+      internalID: 913741055582452722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_77
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 73
+        width: 101
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e611b4a9bb9cbd0800000000000000
+      internalID: -2609348237725700546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_78
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 73
+        width: 100
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b053fcbb2192ec570800000000000000
+      internalID: 8488767508077032715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_death_79
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 73
+        width: 100
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132c6da5082e8e000800000000000000
+      internalID: 65551235504587313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Medusa_death_0: -484257442741472700
+      Medusa_death_1: -8359790379763240080
+      Medusa_death_10: 2264251020242444907
+      Medusa_death_11: -4661370677528594805
+      Medusa_death_12: -3444508419202169619
+      Medusa_death_13: 3678074413610421879
+      Medusa_death_14: -7954625359536030736
+      Medusa_death_15: 2597435538590226798
+      Medusa_death_16: 6397143942446352484
+      Medusa_death_17: -3860987641061362200
+      Medusa_death_18: 8247620084708724720
+      Medusa_death_19: -8872582498654324674
+      Medusa_death_2: -1042394978822685884
+      Medusa_death_20: 2800734002068820602
+      Medusa_death_21: 1519710160911230953
+      Medusa_death_22: -3007966079011314900
+      Medusa_death_23: 3414730562673849148
+      Medusa_death_24: 2746329161660391862
+      Medusa_death_25: 1104011728814388162
+      Medusa_death_26: 8516303688678871798
+      Medusa_death_27: 4930056355133285872
+      Medusa_death_28: 5866006500119890811
+      Medusa_death_29: -1329334852230274074
+      Medusa_death_3: 1890192959291730860
+      Medusa_death_30: -8819830617999377600
+      Medusa_death_31: 1932048637493446887
+      Medusa_death_32: 8618270849262562819
+      Medusa_death_33: 1025366608163480908
+      Medusa_death_34: -2722779253979327985
+      Medusa_death_35: -4737589939944120414
+      Medusa_death_36: 459549186570552938
+      Medusa_death_37: 1911300661012078947
+      Medusa_death_38: 6358371679737647286
+      Medusa_death_39: -4384440528629042526
+      Medusa_death_4: -2190315056528361213
+      Medusa_death_40: -5637460808351730238
+      Medusa_death_41: -7818247966998808144
+      Medusa_death_42: -8960470824164945805
+      Medusa_death_43: -2118358443654748888
+      Medusa_death_44: 121396512088364165
+      Medusa_death_45: 2947748143031699272
+      Medusa_death_46: 6723133545109698771
+      Medusa_death_47: -7504557630239112181
+      Medusa_death_48: 1642762492080833926
+      Medusa_death_49: 7749267233761860870
+      Medusa_death_5: 7778328143929848248
+      Medusa_death_50: -7938955256339721850
+      Medusa_death_51: 758158057739120014
+      Medusa_death_52: 452294034379230190
+      Medusa_death_53: 922324950221066507
+      Medusa_death_54: 6187507287349717595
+      Medusa_death_55: -3236398039145352278
+      Medusa_death_56: 2105618553375827999
+      Medusa_death_57: -1283452681695320131
+      Medusa_death_58: 8817149283443524833
+      Medusa_death_59: 459369722330889714
+      Medusa_death_6: 8168386285419438892
+      Medusa_death_60: 200553998332452167
+      Medusa_death_61: -5964986128029215707
+      Medusa_death_62: -7197984455871832638
+      Medusa_death_63: 5175437134502079312
+      Medusa_death_64: -9205072052230636089
+      Medusa_death_65: 3414293603877502713
+      Medusa_death_66: -6155989181915280590
+      Medusa_death_67: 8682626237412219945
+      Medusa_death_68: 693153416407616602
+      Medusa_death_69: 2800822328415711688
+      Medusa_death_7: -317920407436156870
+      Medusa_death_70: 2172425506562230697
+      Medusa_death_71: 1906181690768776637
+      Medusa_death_72: -5688643455180001072
+      Medusa_death_73: -8536258022889947115
+      Medusa_death_74: 8368315259542458837
+      Medusa_death_75: 2200213276384206142
+      Medusa_death_76: 913741055582452722
+      Medusa_death_77: -2609348237725700546
+      Medusa_death_78: 8488767508077032715
+      Medusa_death_79: 65551235504587313
+      Medusa_death_8: 4023752553849376152
+      Medusa_death_9: 5019438625955705232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

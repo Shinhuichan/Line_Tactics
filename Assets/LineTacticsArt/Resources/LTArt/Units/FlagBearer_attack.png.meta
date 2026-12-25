@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: a294cf58bba2c184aac9a47df26bb128
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 197667383477766822
+    second: FlagBearer_attack_0
+  - first:
+      213: 7998541540698107829
+    second: FlagBearer_attack_1
+  - first:
+      213: 3298117825051397069
+    second: FlagBearer_attack_2
+  - first:
+      213: 7781366196568792843
+    second: FlagBearer_attack_3
+  - first:
+      213: 5825363951145386947
+    second: FlagBearer_attack_4
+  - first:
+      213: -9032927507444057317
+    second: FlagBearer_attack_5
+  - first:
+      213: -3502016207214430422
+    second: FlagBearer_attack_6
+  - first:
+      213: 8878443607222020403
+    second: FlagBearer_attack_7
+  - first:
+      213: 1822415201532783529
+    second: FlagBearer_attack_8
+  - first:
+      213: -2070351573903209175
+    second: FlagBearer_attack_9
+  - first:
+      213: -2907314061695781143
+    second: FlagBearer_attack_10
+  - first:
+      213: -8898595451413147275
+    second: FlagBearer_attack_11
+  - first:
+      213: -3406338715189373424
+    second: FlagBearer_attack_12
+  - first:
+      213: 1271444866927313972
+    second: FlagBearer_attack_13
+  - first:
+      213: 6991562814519191684
+    second: FlagBearer_attack_14
+  - first:
+      213: 5039886658785625274
+    second: FlagBearer_attack_15
+  - first:
+      213: 5353728375658122167
+    second: FlagBearer_attack_16
+  - first:
+      213: 6819859700466648862
+    second: FlagBearer_attack_17
+  - first:
+      213: -2396817779129185813
+    second: FlagBearer_attack_18
+  - first:
+      213: 3937245276446709173
+    second: FlagBearer_attack_19
+  - first:
+      213: -2460303864305190198
+    second: FlagBearer_attack_20
+  - first:
+      213: -7429105591513384029
+    second: FlagBearer_attack_21
+  - first:
+      213: 2391873824906175373
+    second: FlagBearer_attack_22
+  - first:
+      213: -3349841583521414086
+    second: FlagBearer_attack_23
+  - first:
+      213: -9111316165387269941
+    second: FlagBearer_attack_24
+  - first:
+      213: -2689433367199336467
+    second: FlagBearer_attack_25
+  - first:
+      213: -5467127370456706061
+    second: FlagBearer_attack_26
+  - first:
+      213: -6469012427967113280
+    second: FlagBearer_attack_27
+  - first:
+      213: -681728462076329377
+    second: FlagBearer_attack_28
+  - first:
+      213: -6761605973632221986
+    second: FlagBearer_attack_29
+  - first:
+      213: -5960019634325068775
+    second: FlagBearer_attack_30
+  - first:
+      213: -824976049972525864
+    second: FlagBearer_attack_31
+  - first:
+      213: -7115657626117083771
+    second: FlagBearer_attack_32
+  - first:
+      213: -8649777937890600824
+    second: FlagBearer_attack_33
+  - first:
+      213: -826371176134491444
+    second: FlagBearer_attack_34
+  - first:
+      213: 8026129705958634538
+    second: FlagBearer_attack_35
+  - first:
+      213: -3169022715923032600
+    second: FlagBearer_attack_36
+  - first:
+      213: 8071924598192082017
+    second: FlagBearer_attack_37
+  - first:
+      213: 743485165801354074
+    second: FlagBearer_attack_38
+  - first:
+      213: 3621993227947644238
+    second: FlagBearer_attack_39
+  - first:
+      213: 3735848365059899446
+    second: FlagBearer_attack_40
+  - first:
+      213: 7846509578428078522
+    second: FlagBearer_attack_41
+  - first:
+      213: 4835010732292488809
+    second: FlagBearer_attack_42
+  - first:
+      213: 3119082628366776897
+    second: FlagBearer_attack_43
+  - first:
+      213: -6895317477091932037
+    second: FlagBearer_attack_44
+  - first:
+      213: -6343282819989512168
+    second: FlagBearer_attack_45
+  - first:
+      213: -487796050649538447
+    second: FlagBearer_attack_46
+  - first:
+      213: -3884078052797933414
+    second: FlagBearer_attack_47
+  - first:
+      213: 8626709182495867065
+    second: FlagBearer_attack_48
+  - first:
+      213: 227990179505087565
+    second: FlagBearer_attack_49
+  - first:
+      213: -19071408654148384
+    second: FlagBearer_attack_50
+  - first:
+      213: -8199338681967011062
+    second: FlagBearer_attack_51
+  - first:
+      213: 8596448089322475873
+    second: FlagBearer_attack_52
+  - first:
+      213: -3840787070325582533
+    second: FlagBearer_attack_53
+  - first:
+      213: -128885507526062557
+    second: FlagBearer_attack_54
+  - first:
+      213: 8778871717128643498
+    second: FlagBearer_attack_55
+  - first:
+      213: -2588877896071361412
+    second: FlagBearer_attack_56
+  - first:
+      213: 5540705699402112897
+    second: FlagBearer_attack_57
+  - first:
+      213: -136127243233018008
+    second: FlagBearer_attack_58
+  - first:
+      213: 7674196283736780548
+    second: FlagBearer_attack_59
+  - first:
+      213: -5689654607276290473
+    second: FlagBearer_attack_60
+  - first:
+      213: 7075969154367454764
+    second: FlagBearer_attack_61
+  - first:
+      213: 2847282172862243517
+    second: FlagBearer_attack_62
+  - first:
+      213: 4542116304621015465
+    second: FlagBearer_attack_63
+  - first:
+      213: 7572983375427282289
+    second: FlagBearer_attack_64
+  - first:
+      213: -5652780308137922090
+    second: FlagBearer_attack_65
+  - first:
+      213: 7609598327323099099
+    second: FlagBearer_attack_66
+  - first:
+      213: 5912179371728401452
+    second: FlagBearer_attack_67
+  - first:
+      213: -3318978976423708847
+    second: FlagBearer_attack_68
+  - first:
+      213: 1717971457642477165
+    second: FlagBearer_attack_69
+  - first:
+      213: 7925522398453652473
+    second: FlagBearer_attack_70
+  - first:
+      213: 6133201135830308140
+    second: FlagBearer_attack_71
+  - first:
+      213: 5206549510384035316
+    second: FlagBearer_attack_72
+  - first:
+      213: 3326015880175075961
+    second: FlagBearer_attack_73
+  - first:
+      213: 8277502270132342235
+    second: FlagBearer_attack_74
+  - first:
+      213: 440187776567565506
+    second: FlagBearer_attack_75
+  - first:
+      213: -2781098908060232207
+    second: FlagBearer_attack_76
+  - first:
+      213: 7411299601257357228
+    second: FlagBearer_attack_77
+  - first:
+      213: -5671648400119626914
+    second: FlagBearer_attack_78
+  - first:
+      213: -7267884345106654092
+    second: FlagBearer_attack_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagBearer_attack_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1729
+        width: 84
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa8fdf10714eb200800000000000000
+      internalID: 197667383477766822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_1
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1726
+        width: 92
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf24863727800f60800000000000000
+      internalID: 7998541540698107829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1724
+        width: 106
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb829d00b445cd20800000000000000
+      internalID: 3298117825051397069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1721
+        width: 108
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f17bd0457fcfb60800000000000000
+      internalID: 7781366196568792843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1730
+        width: 80
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3036346a9d7d050800000000000000
+      internalID: 5825363951145386947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1728
+        width: 88
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b31fc5a4894a280800000000000000
+      internalID: -9032927507444057317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1725
+        width: 104
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b25360d6566fc0800000000000000
+      internalID: -3502016207214430422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 1723
+        width: 114
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3396ec6bb61963b70800000000000000
+      internalID: 8878443607222020403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1731
+        width: 90
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab22a068f48a4910800000000000000
+      internalID: 1822415201532783529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1729
+        width: 84
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d04557632a443e0800000000000000
+      internalID: -2070351573903209175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1489
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6ff16b34527a7d0800000000000000
+      internalID: -2907314061695781143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_11
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1487
+        width: 92
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571dc9e6596d18480800000000000000
+      internalID: -8898595451413147275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_12
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1484
+        width: 100
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0161a707cf04ab0d0800000000000000
+      internalID: -3406338715189373424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_13
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1482
+        width: 108
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43442bcbe5415a110800000000000000
+      internalID: 1271444866927313972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1490
+        width: 80
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4882f304655070160800000000000000
+      internalID: 6991562814519191684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1488
+        width: 88
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4c525b63641f540800000000000000
+      internalID: 5039886658785625274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1485
+        width: 96
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb0807a7934c4a40800000000000000
+      internalID: 5353728375658122167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 1483
+        width: 104
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e170150b34205ae50800000000000000
+      internalID: 6819859700466648862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_18
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1491
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be90aa3cdeaccbed0800000000000000
+      internalID: -2396817779129185813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_19
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1489
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5d030f7b7e3a630800000000000000
+      internalID: 3937245276446709173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_20
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1249
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca7190bbae3bddd0800000000000000
+      internalID: -2460303864305190198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_21
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1246
+        width: 92
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abf9fa53d386e890800000000000000
+      internalID: -7429105591513384029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_22
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1244
+        width: 100
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8366113294a13120800000000000000
+      internalID: 2391873824906175373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_23
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1241
+        width: 108
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34cf58f3d8f281d0800000000000000
+      internalID: -3349841583521414086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_24
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1250
+        width: 80
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc841dda83a1e8180800000000000000
+      internalID: -9111316165387269941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1248
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7300d0a963daad0800000000000000
+      internalID: -2689433367199336467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1245
+        width: 96
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3dc166f9cd024b0800000000000000
+      internalID: -5467127370456706061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 1243
+        width: 104
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7de6798737936a0800000000000000
+      internalID: -6469012427967113280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 1251
+        width: 76
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52caa063930a86f0800000000000000
+      internalID: -681728462076329377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_29
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1249
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcfd760133f922a0800000000000000
+      internalID: -6761605973632221986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_30
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1009
+        width: 84
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91463b958b1c94da0800000000000000
+      internalID: -5960019634325068775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_31
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1007
+        width: 92
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4ce2947a81d84f0800000000000000
+      internalID: -824976049972525864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_32
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1004
+        width: 102
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dedf3e61b104d90800000000000000
+      internalID: -7115657626117083771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_33
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1002
+        width: 108
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88815024bc0d5f780800000000000000
+      internalID: -8649777937890600824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1010
+        width: 80
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2c1e92bc32884f0800000000000000
+      internalID: -826371176134491444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1008
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24ffdc717a826f60800000000000000
+      internalID: 8026129705958634538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1005
+        width: 96
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5934c41ae5504d0800000000000000
+      internalID: -3169022715923032600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 1003
+        width: 104
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c0af8b7ac350070800000000000000
+      internalID: 8071924598192082017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 1011
+        width: 79
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53bc53b1d3615a00800000000000000
+      internalID: 743485165801354074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1009
+        width: 84
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4590b296a7e34230800000000000000
+      internalID: 3621993227947644238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 769
+        width: 84
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6308e1e6b4668d330800000000000000
+      internalID: 3735848365059899446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_41
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 766
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9d7e493e664ec60800000000000000
+      internalID: 7846509578428078522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_42
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 764
+        width: 106
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ebe7fd4a8691340800000000000000
+      internalID: 4835010732292488809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_43
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 761
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ab4e8ff15394b20800000000000000
+      internalID: 3119082628366776897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 770
+        width: 80
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78846c9949ee40a0800000000000000
+      internalID: -6895317477091932037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 768
+        width: 88
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810efa422e128f7a0800000000000000
+      internalID: -6343282819989512168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 765
+        width: 104
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170223e83100b39f0800000000000000
+      internalID: -487796050649538447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 763
+        width: 114
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a989617f69bf81ac0800000000000000
+      internalID: -3884078052797933414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 771
+        width: 90
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b044439b4a38b770800000000000000
+      internalID: 8626709182495867065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_49
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 769
+        width: 84
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44adad3cdbf92300800000000000000
+      internalID: 227990179505087565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_50
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 529
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec9dc5a7ae3cbff0800000000000000
+      internalID: -19071408654148384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_51
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 527
+        width: 92
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b9c3429e8163e80800000000000000
+      internalID: -8199338681967011062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_52
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 524
+        width: 100
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161d626cdf7bc4770800000000000000
+      internalID: 8596448089322475873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_53
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 522
+        width: 108
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3594574288c2bac0800000000000000
+      internalID: -3840787070325582533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 530
+        width: 80
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e8633505b163ef0800000000000000
+      internalID: -128885507526062557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 528
+        width: 88
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa32d247051d4d970800000000000000
+      internalID: 8778871717128643498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_56
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 525
+        width: 96
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c4ecd1545721cd0800000000000000
+      internalID: -2588877896071361412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 523
+        width: 104
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f58d94a7a84ec40800000000000000
+      internalID: 5540705699402112897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_58
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 531
+        width: 76
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fb7d65ef06c1ef0800000000000000
+      internalID: -136127243233018008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_59
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 529
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fe0c44cd8308a60800000000000000
+      internalID: 7674196283736780548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_60
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 289
+        width: 84
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ec1ae97494a01b0800000000000000
+      internalID: -5689654607276290473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_61
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 286
+        width: 92
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e71bfa474e23260800000000000000
+      internalID: 7075969154367454764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_62
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 284
+        width: 100
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2a1c8fc04938720800000000000000
+      internalID: 2847282172862243517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_63
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 281
+        width: 108
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a11271c6b6d80f30800000000000000
+      internalID: 4542116304621015465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 290
+        width: 80
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175284ea144a81960800000000000000
+      internalID: 7572983375427282289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 288
+        width: 88
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1bd1c624a4d81b0800000000000000
+      internalID: -5652780308137922090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 285
+        width: 96
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfff7f7c59ba9960800000000000000
+      internalID: 7609598327323099099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 283
+        width: 104
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24734480d74c0250800000000000000
+      internalID: 5912179371728401452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_68
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 291
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1577645a43e90f1d0800000000000000
+      internalID: -3318978976423708847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 289
+        width: 84
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d663a0340f577d710800000000000000
+      internalID: 1717971457642477165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_70
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 49
+        width: 84
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb5b3351ac1dfd60800000000000000
+      internalID: 7925522398453652473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_71
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 47
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25103d10f18d1550800000000000000
+      internalID: 6133201135830308140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_72
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 44
+        width: 102
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5ace7b131614840800000000000000
+      internalID: 5206549510384035316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_73
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 42
+        width: 108
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972c42f22d1682e20800000000000000
+      internalID: 3326015880175075961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 50
+        width: 80
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd4ab665789fd270800000000000000
+      internalID: 8277502270132342235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 48
+        width: 88
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc57c8537cdb1600800000000000000
+      internalID: 440187776567565506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 45
+        width: 96
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5d7db274d8769d0800000000000000
+      internalID: -2781098908060232207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 43
+        width: 104
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf50f878b93ad660800000000000000
+      internalID: 7411299601257357228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_78
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 51
+        width: 79
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5305fb64d14a41b0800000000000000
+      internalID: -5671648400119626914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBearer_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 49
+        width: 84
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c9b4de1b9432b90800000000000000
+      internalID: -7267884345106654092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagBearer_attack_0: 197667383477766822
+      FlagBearer_attack_1: 7998541540698107829
+      FlagBearer_attack_10: -2907314061695781143
+      FlagBearer_attack_11: -8898595451413147275
+      FlagBearer_attack_12: -3406338715189373424
+      FlagBearer_attack_13: 1271444866927313972
+      FlagBearer_attack_14: 6991562814519191684
+      FlagBearer_attack_15: 5039886658785625274
+      FlagBearer_attack_16: 5353728375658122167
+      FlagBearer_attack_17: 6819859700466648862
+      FlagBearer_attack_18: -2396817779129185813
+      FlagBearer_attack_19: 3937245276446709173
+      FlagBearer_attack_2: 3298117825051397069
+      FlagBearer_attack_20: -2460303864305190198
+      FlagBearer_attack_21: -7429105591513384029
+      FlagBearer_attack_22: 2391873824906175373
+      FlagBearer_attack_23: -3349841583521414086
+      FlagBearer_attack_24: -9111316165387269941
+      FlagBearer_attack_25: -2689433367199336467
+      FlagBearer_attack_26: -5467127370456706061
+      FlagBearer_attack_27: -6469012427967113280
+      FlagBearer_attack_28: -681728462076329377
+      FlagBearer_attack_29: -6761605973632221986
+      FlagBearer_attack_3: 7781366196568792843
+      FlagBearer_attack_30: -5960019634325068775
+      FlagBearer_attack_31: -824976049972525864
+      FlagBearer_attack_32: -7115657626117083771
+      FlagBearer_attack_33: -8649777937890600824
+      FlagBearer_attack_34: -826371176134491444
+      FlagBearer_attack_35: 8026129705958634538
+      FlagBearer_attack_36: -3169022715923032600
+      FlagBearer_attack_37: 8071924598192082017
+      FlagBearer_attack_38: 743485165801354074
+      FlagBearer_attack_39: 3621993227947644238
+      FlagBearer_attack_4: 5825363951145386947
+      FlagBearer_attack_40: 3735848365059899446
+      FlagBearer_attack_41: 7846509578428078522
+      FlagBearer_attack_42: 4835010732292488809
+      FlagBearer_attack_43: 3119082628366776897
+      FlagBearer_attack_44: -6895317477091932037
+      FlagBearer_attack_45: -6343282819989512168
+      FlagBearer_attack_46: -487796050649538447
+      FlagBearer_attack_47: -3884078052797933414
+      FlagBearer_attack_48: 8626709182495867065
+      FlagBearer_attack_49: 227990179505087565
+      FlagBearer_attack_5: -9032927507444057317
+      FlagBearer_attack_50: -19071408654148384
+      FlagBearer_attack_51: -8199338681967011062
+      FlagBearer_attack_52: 8596448089322475873
+      FlagBearer_attack_53: -3840787070325582533
+      FlagBearer_attack_54: -128885507526062557
+      FlagBearer_attack_55: 8778871717128643498
+      FlagBearer_attack_56: -2588877896071361412
+      FlagBearer_attack_57: 5540705699402112897
+      FlagBearer_attack_58: -136127243233018008
+      FlagBearer_attack_59: 7674196283736780548
+      FlagBearer_attack_6: -3502016207214430422
+      FlagBearer_attack_60: -5689654607276290473
+      FlagBearer_attack_61: 7075969154367454764
+      FlagBearer_attack_62: 2847282172862243517
+      FlagBearer_attack_63: 4542116304621015465
+      FlagBearer_attack_64: 7572983375427282289
+      FlagBearer_attack_65: -5652780308137922090
+      FlagBearer_attack_66: 7609598327323099099
+      FlagBearer_attack_67: 5912179371728401452
+      FlagBearer_attack_68: -3318978976423708847
+      FlagBearer_attack_69: 1717971457642477165
+      FlagBearer_attack_7: 8878443607222020403
+      FlagBearer_attack_70: 7925522398453652473
+      FlagBearer_attack_71: 6133201135830308140
+      FlagBearer_attack_72: 5206549510384035316
+      FlagBearer_attack_73: 3326015880175075961
+      FlagBearer_attack_74: 8277502270132342235
+      FlagBearer_attack_75: 440187776567565506
+      FlagBearer_attack_76: -2781098908060232207
+      FlagBearer_attack_77: 7411299601257357228
+      FlagBearer_attack_78: -5671648400119626914
+      FlagBearer_attack_79: -7267884345106654092
+      FlagBearer_attack_8: 1822415201532783529
+      FlagBearer_attack_9: -2070351573903209175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2717 @@
+fileFormatVersion: 2
+guid: 8faacd776a467714dacb2071faea144c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8426321135632491021
+    second: Necromancer_attack_0
+  - first:
+      213: -7133594158617903558
+    second: Necromancer_attack_1
+  - first:
+      213: -4083105170699007355
+    second: Necromancer_attack_2
+  - first:
+      213: 1284529183557976759
+    second: Necromancer_attack_3
+  - first:
+      213: 2209560377434965791
+    second: Necromancer_attack_4
+  - first:
+      213: 5646104304751844616
+    second: Necromancer_attack_5
+  - first:
+      213: -7464045921448915829
+    second: Necromancer_attack_6
+  - first:
+      213: 7402327609020076040
+    second: Necromancer_attack_7
+  - first:
+      213: 1709720067244535221
+    second: Necromancer_attack_8
+  - first:
+      213: 959157768091900843
+    second: Necromancer_attack_9
+  - first:
+      213: -114433656551125677
+    second: Necromancer_attack_10
+  - first:
+      213: 2002016410058289177
+    second: Necromancer_attack_11
+  - first:
+      213: -3495200900038859497
+    second: Necromancer_attack_12
+  - first:
+      213: -8031415105577012700
+    second: Necromancer_attack_13
+  - first:
+      213: 4262815788684407718
+    second: Necromancer_attack_14
+  - first:
+      213: -6742240443509674801
+    second: Necromancer_attack_15
+  - first:
+      213: -7762808428231769306
+    second: Necromancer_attack_16
+  - first:
+      213: -7829189409530891927
+    second: Necromancer_attack_17
+  - first:
+      213: -3478645408836872851
+    second: Necromancer_attack_18
+  - first:
+      213: -4277179855755554734
+    second: Necromancer_attack_19
+  - first:
+      213: -7859689547889703446
+    second: Necromancer_attack_20
+  - first:
+      213: 874156561607592595
+    second: Necromancer_attack_21
+  - first:
+      213: -4810201425969310365
+    second: Necromancer_attack_22
+  - first:
+      213: 6183359813536695198
+    second: Necromancer_attack_23
+  - first:
+      213: 6604855377014551702
+    second: Necromancer_attack_24
+  - first:
+      213: -5038085353760572567
+    second: Necromancer_attack_25
+  - first:
+      213: 8576343769894635993
+    second: Necromancer_attack_26
+  - first:
+      213: -5956105509049773698
+    second: Necromancer_attack_27
+  - first:
+      213: -3988071332548505444
+    second: Necromancer_attack_28
+  - first:
+      213: -5644416911757561083
+    second: Necromancer_attack_29
+  - first:
+      213: -6708737175113932708
+    second: Necromancer_attack_30
+  - first:
+      213: -7320326118390501565
+    second: Necromancer_attack_31
+  - first:
+      213: -669267568277438251
+    second: Necromancer_attack_32
+  - first:
+      213: -4497582433127367641
+    second: Necromancer_attack_33
+  - first:
+      213: 4955690867807735697
+    second: Necromancer_attack_34
+  - first:
+      213: -1136000683262074822
+    second: Necromancer_attack_35
+  - first:
+      213: 7493058485608575395
+    second: Necromancer_attack_36
+  - first:
+      213: -5728480792656276265
+    second: Necromancer_attack_37
+  - first:
+      213: 3796615004681300746
+    second: Necromancer_attack_38
+  - first:
+      213: -1255571875400276807
+    second: Necromancer_attack_39
+  - first:
+      213: 1012288271652608096
+    second: Necromancer_attack_40
+  - first:
+      213: 7665859534439067321
+    second: Necromancer_attack_41
+  - first:
+      213: 629443668180945667
+    second: Necromancer_attack_42
+  - first:
+      213: -1975491003802187256
+    second: Necromancer_attack_43
+  - first:
+      213: 8015108475439310611
+    second: Necromancer_attack_44
+  - first:
+      213: 2582743355745863029
+    second: Necromancer_attack_45
+  - first:
+      213: -3076678509603626863
+    second: Necromancer_attack_46
+  - first:
+      213: -6538435102382247453
+    second: Necromancer_attack_47
+  - first:
+      213: 4283486648307881784
+    second: Necromancer_attack_48
+  - first:
+      213: 7109764309225292020
+    second: Necromancer_attack_49
+  - first:
+      213: -6949035665364336155
+    second: Necromancer_attack_50
+  - first:
+      213: -1460206826398513100
+    second: Necromancer_attack_51
+  - first:
+      213: 7796285623775582707
+    second: Necromancer_attack_52
+  - first:
+      213: -1384591778017770566
+    second: Necromancer_attack_53
+  - first:
+      213: 6621271426132419485
+    second: Necromancer_attack_54
+  - first:
+      213: 6329799782167066863
+    second: Necromancer_attack_55
+  - first:
+      213: 6023660075561522865
+    second: Necromancer_attack_56
+  - first:
+      213: -8489826535638672198
+    second: Necromancer_attack_57
+  - first:
+      213: 8575180828559786029
+    second: Necromancer_attack_58
+  - first:
+      213: 6890830780169476541
+    second: Necromancer_attack_59
+  - first:
+      213: 5591877553484374631
+    second: Necromancer_attack_60
+  - first:
+      213: 3969072509549235129
+    second: Necromancer_attack_61
+  - first:
+      213: -7995684602440651190
+    second: Necromancer_attack_62
+  - first:
+      213: 520176852307258457
+    second: Necromancer_attack_63
+  - first:
+      213: -2354014429779374700
+    second: Necromancer_attack_64
+  - first:
+      213: -2854113616090662621
+    second: Necromancer_attack_65
+  - first:
+      213: 9101949761074383335
+    second: Necromancer_attack_66
+  - first:
+      213: -6813848317668571748
+    second: Necromancer_attack_67
+  - first:
+      213: -6771169966637984164
+    second: Necromancer_attack_68
+  - first:
+      213: -5104891874060942325
+    second: Necromancer_attack_69
+  - first:
+      213: 6233125571838789060
+    second: Necromancer_attack_70
+  - first:
+      213: -5808882298595433571
+    second: Necromancer_attack_71
+  - first:
+      213: 2045182549886132501
+    second: Necromancer_attack_72
+  - first:
+      213: 6337496642364729412
+    second: Necromancer_attack_73
+  - first:
+      213: 1191119863311414427
+    second: Necromancer_attack_74
+  - first:
+      213: 7532492142305023052
+    second: Necromancer_attack_75
+  - first:
+      213: 6876003764575523433
+    second: Necromancer_attack_76
+  - first:
+      213: 1708722614442151487
+    second: Necromancer_attack_77
+  - first:
+      213: 4415913402699583572
+    second: Necromancer_attack_78
+  - first:
+      213: 6200681092396323491
+    second: Necromancer_attack_79
+  - first:
+      213: -869989265657312785
+    second: Necromancer_attack_80
+  - first:
+      213: -7243828714939039339
+    second: Necromancer_attack_81
+  - first:
+      213: 2056932323899209352
+    second: Necromancer_attack_82
+  - first:
+      213: -9136409566568921599
+    second: Necromancer_attack_83
+  - first:
+      213: -521253268413961763
+    second: Necromancer_attack_84
+  - first:
+      213: -6594142931020249849
+    second: Necromancer_attack_85
+  - first:
+      213: 8551412731976236339
+    second: Necromancer_attack_86
+  - first:
+      213: 3165458303157585082
+    second: Necromancer_attack_87
+  - first:
+      213: -3710109679635401860
+    second: Necromancer_attack_88
+  - first:
+      213: -7591741402042994656
+    second: Necromancer_attack_89
+  - first:
+      213: 5964145442815123890
+    second: Necromancer_attack_90
+  - first:
+      213: -3752198403428718862
+    second: Necromancer_attack_91
+  - first:
+      213: -1537149502117485237
+    second: Necromancer_attack_92
+  - first:
+      213: 3682047484510641321
+    second: Necromancer_attack_93
+  - first:
+      213: 1698608365330224891
+    second: Necromancer_attack_94
+  - first:
+      213: -6065196334968672650
+    second: Necromancer_attack_95
+  - first:
+      213: -3322473617143873373
+    second: Necromancer_attack_96
+  - first:
+      213: -7299175437599508775
+    second: Necromancer_attack_97
+  - first:
+      213: -4063666812360747312
+    second: Necromancer_attack_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Necromancer_attack_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1446
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd524b5291bf0b80800000000000000
+      internalID: -8426321135632491021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1446
+        width: 75
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e37cb78e1600d90800000000000000
+      internalID: -7133594158617903558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_2
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1447
+        width: 75
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58acceffa75e557c0800000000000000
+      internalID: -4083105170699007355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_3
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1447
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b288999c7093d110800000000000000
+      internalID: 1284529183557976759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_4
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1411
+        width: 55
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f170aced47fe9ae10800000000000000
+      internalID: 2209560377434965791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1403
+        width: 78
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d998963fdfa5e40800000000000000
+      internalID: 5646104304751844616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1403
+        width: 78
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c85d8d7c16a6890800000000000000
+      internalID: -7464045921448915829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1403
+        width: 78
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80055bebdb95ab660800000000000000
+      internalID: 7402327609020076040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1406
+        width: 66
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda779b7552ab710800000000000000
+      internalID: 1709720067244535221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1425
+        width: 55
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab9ca288ec9f4d00800000000000000
+      internalID: 959157768091900843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_10
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1423
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35dcbe61233796ef0800000000000000
+      internalID: -114433656551125677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_11
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1246
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910f60c515798cb10800000000000000
+      internalID: 2002016410058289177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1261
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715ee8ebc4d8e7fc0800000000000000
+      internalID: -3495200900038859497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1247
+        width: 77
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4223064838eaa8090800000000000000
+      internalID: -8031415105577012700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_14
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1247
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3f57bdf50982b30800000000000000
+      internalID: 4262815788684407718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_15
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1257
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc655ed900ce62a0800000000000000
+      internalID: -6742240443509674801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_16
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1247
+        width: 66
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62346d71dd6f44490800000000000000
+      internalID: -7762808428231769306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_17
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1221
+        width: 91
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96139ad76b1295390800000000000000
+      internalID: -7829189409530891927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1213
+        width: 108
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d651cba6e6e59bfc0800000000000000
+      internalID: -3478645408836872851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1213
+        width: 111
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250db39259764a4c0800000000000000
+      internalID: -4277179855755554734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1213
+        width: 113
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae50f25aff5cce290800000000000000
+      internalID: -7859689547889703446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1217
+        width: 108
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a82b4e2c0a12c00800000000000000
+      internalID: 874156561607592595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1232
+        width: 90
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3659503e94bbe3db0800000000000000
+      internalID: -4810201425969310365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_23
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1233
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93c7445df4bfc550800000000000000
+      internalID: 6183359813536695198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_24
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1046
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694f7cba8f829ab50800000000000000
+      internalID: 6604855377014551702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_25
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1046
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bb00d4010251ab0800000000000000
+      internalID: -5038085353760572567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_26
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1047
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d94434283b450770800000000000000
+      internalID: 8576343769894635993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_27
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1046
+        width: 78
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e715758a899a75da0800000000000000
+      internalID: -5956105509049773698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_28
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1057
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c901784b04687a8c0800000000000000
+      internalID: -3988071332548505444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_29
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1047
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503bb7269b00ba1b0800000000000000
+      internalID: -5644416911757561083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_30
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 1046
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5060e96517c5e2a0800000000000000
+      internalID: -6708737175113932708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1037
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fe1591e2af86a90800000000000000
+      internalID: -7320326118390501565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1037
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0422d41b846b6f0800000000000000
+      internalID: -669267568277438251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_33
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1037
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cf7653b906591c0800000000000000
+      internalID: -4497582433127367641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 1041
+        width: 129
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fc350869626c440800000000000000
+      internalID: 4955690867807735697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 1046
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a302099b56d1c30f0800000000000000
+      internalID: -1136000683262074822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1053
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1fce32ef0bcf760800000000000000
+      internalID: 7493058485608575395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 1062
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d41313e1195080b0800000000000000
+      internalID: -5728480792656276265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_38
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 846
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b62fe3b3940b430800000000000000
+      internalID: 3796615004681300746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_39
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 844
+        width: 73
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4abc81800539ee0800000000000000
+      internalID: -1255571875400276807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_40
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 845
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068d52ad1de5c0e00800000000000000
+      internalID: 1012288271652608096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_41
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 846
+        width: 79
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be284091aa926a60800000000000000
+      internalID: 7665859534439067321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_42
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 847
+        width: 99
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b4b086eab3cb800800000000000000
+      internalID: 629443668180945667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 847
+        width: 110
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a046d0665a594e0800000000000000
+      internalID: -1975491003802187256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 847
+        width: 106
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31768ca41b26b3f60800000000000000
+      internalID: 8015108475439310611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_45
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 847
+        width: 105
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5758b39e56fb7d320800000000000000
+      internalID: 2582743355745863029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 847
+        width: 98
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1906ffa42317d45d0800000000000000
+      internalID: -3076678509603626863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 846
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1bf8f9aefc245a0800000000000000
+      internalID: -6538435102382247453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 878
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83715886960027b30800000000000000
+      internalID: 4283486648307881784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_49
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 646
+        width: 73
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0cf1858f4faa260800000000000000
+      internalID: 7109764309225292020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_50
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 668
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1407241e0109f90800000000000000
+      internalID: -6949035665364336155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_51
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 646
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4388aedb0ad4cbbe0800000000000000
+      internalID: -1460206826398513100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_52
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 646
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9d0a4e778f13c60800000000000000
+      internalID: 7796285623775582707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_53
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 673
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab303502d11f8cce0800000000000000
+      internalID: -1384591778017770566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_54
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 668
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d932114f74b73eb50800000000000000
+      internalID: 6621271426132419485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_55
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 647
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8b96b7d57f7d750800000000000000
+      internalID: 6329799782167066863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_56
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 647
+        width: 55
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b61c8b8ce6589350800000000000000
+      internalID: 6023660075561522865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 647
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc52923fb31e2a80800000000000000
+      internalID: -8489826535638672198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 647
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20cb03c789210770800000000000000
+      internalID: 8575180828559786029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 647
+        width: 78
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9545bd51621af50800000000000000
+      internalID: 6890830780169476541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 647
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762aae202075a9d40800000000000000
+      internalID: 5591877553484374631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 646
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb437b1b6af41730800000000000000
+      internalID: 3969072509549235129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_62
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 446
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ee67f873f990190800000000000000
+      internalID: -7995684602440651190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_63
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 446
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ca726571a083700800000000000000
+      internalID: 520176852307258457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_64
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 467
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d4bd4295cd45fd0800000000000000
+      internalID: -2354014429779374700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_65
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 447
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3297f44b9c62468d0800000000000000
+      internalID: -2854113616090662621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_66
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 457
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e94a40651f905e70800000000000000
+      internalID: 9101949761074383335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_67
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 483
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95c8ff6e095071a0800000000000000
+      internalID: -6813848317668571748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_68
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 447
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56dfb06ac8f702a0800000000000000
+      internalID: -6771169966637984164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_69
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 447
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04c1dd23e7c729b0800000000000000
+      internalID: -5104891874060942325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 447
+        width: 108
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5cadddea2808650800000000000000
+      internalID: 6233125571838789060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 447
+        width: 111
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d932a228354b26fa0800000000000000
+      internalID: -5808882298595433571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 447
+        width: 113
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5116aca71b2f16c10800000000000000
+      internalID: 2045182549886132501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 446
+        width: 108
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44861656e9f43f750800000000000000
+      internalID: 6337496642364729412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 446
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b6917435b78010800000000000000
+      internalID: 1191119863311414427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_75
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 246
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44138fc1b9c88860800000000000000
+      internalID: 7532492142305023052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_76
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 246
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962d5c54ef87c6f50800000000000000
+      internalID: 6876003764575523433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_77
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 247
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e40852a2a96b710800000000000000
+      internalID: 1708722614442151487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_78
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 259
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4509bced7d9784d30800000000000000
+      internalID: 4415913402699583572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_79
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 247
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a293c5d99e3d0650800000000000000
+      internalID: 6200681092396323491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_80
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 246
+        width: 121
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9c71e4f5d2de3f0800000000000000
+      internalID: -869989265657312785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 237
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591c848c920c87b90800000000000000
+      internalID: -7243828714939039339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 237
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886f70dec01bb8c10800000000000000
+      internalID: 2056932323899209352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 237
+        width: 134
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106cd2ee7e3f43180800000000000000
+      internalID: -9136409566568921599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 241
+        width: 129
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9ac220ae224c8f0800000000000000
+      internalID: -521253268413961763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 246
+        width: 110
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705826601f5ec74a0800000000000000
+      internalID: -6594142931020249849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_86
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 43
+        width: 63
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d32398298bca670800000000000000
+      internalID: 8551412731976236339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_87
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 72
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4c40f2e87fdeb20800000000000000
+      internalID: 3165458303157585082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_88
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 46
+        width: 73
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73f79347ea038cc0800000000000000
+      internalID: -3710109679635401860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_89
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 45
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020f998ea67b4a690800000000000000
+      internalID: -7591741402042994656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_90
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 75
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1a2cb4ea6e4c250800000000000000
+      internalID: 5964145442815123890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_91
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 45
+        width: 73
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6e7dc9e638debc0800000000000000
+      internalID: -3752198403428718862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_92
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 21
+        width: 99
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b456e970ca2faaae0800000000000000
+      internalID: -1537149502117485237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_93
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 13
+        width: 110
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac9068cda2491330800000000000000
+      internalID: 3682047484510641321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_94
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 13
+        width: 106
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6d3040f4ba29710800000000000000
+      internalID: 1698608365330224891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_95
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 13
+        width: 105
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee031711814dba0800000000000000
+      internalID: -6065196334968672650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_96
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 17
+        width: 98
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0488239d334e1d0800000000000000
+      internalID: -3322473617143873373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_97
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 38
+        width: 82
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ff98bc9e14ba90800000000000000
+      internalID: -7299175437599508775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_attack_98
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 34
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d691bb7094fa97c0800000000000000
+      internalID: -4063666812360747312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Necromancer_attack_0: -8426321135632491021
+      Necromancer_attack_1: -7133594158617903558
+      Necromancer_attack_10: -114433656551125677
+      Necromancer_attack_11: 2002016410058289177
+      Necromancer_attack_12: -3495200900038859497
+      Necromancer_attack_13: -8031415105577012700
+      Necromancer_attack_14: 4262815788684407718
+      Necromancer_attack_15: -6742240443509674801
+      Necromancer_attack_16: -7762808428231769306
+      Necromancer_attack_17: -7829189409530891927
+      Necromancer_attack_18: -3478645408836872851
+      Necromancer_attack_19: -4277179855755554734
+      Necromancer_attack_2: -4083105170699007355
+      Necromancer_attack_20: -7859689547889703446
+      Necromancer_attack_21: 874156561607592595
+      Necromancer_attack_22: -4810201425969310365
+      Necromancer_attack_23: 6183359813536695198
+      Necromancer_attack_24: 6604855377014551702
+      Necromancer_attack_25: -5038085353760572567
+      Necromancer_attack_26: 8576343769894635993
+      Necromancer_attack_27: -5956105509049773698
+      Necromancer_attack_28: -3988071332548505444
+      Necromancer_attack_29: -5644416911757561083
+      Necromancer_attack_3: 1284529183557976759
+      Necromancer_attack_30: -6708737175113932708
+      Necromancer_attack_31: -7320326118390501565
+      Necromancer_attack_32: -669267568277438251
+      Necromancer_attack_33: -4497582433127367641
+      Necromancer_attack_34: 4955690867807735697
+      Necromancer_attack_35: -1136000683262074822
+      Necromancer_attack_36: 7493058485608575395
+      Necromancer_attack_37: -5728480792656276265
+      Necromancer_attack_38: 3796615004681300746
+      Necromancer_attack_39: -1255571875400276807
+      Necromancer_attack_4: 2209560377434965791
+      Necromancer_attack_40: 1012288271652608096
+      Necromancer_attack_41: 7665859534439067321
+      Necromancer_attack_42: 629443668180945667
+      Necromancer_attack_43: -1975491003802187256
+      Necromancer_attack_44: 8015108475439310611
+      Necromancer_attack_45: 2582743355745863029
+      Necromancer_attack_46: -3076678509603626863
+      Necromancer_attack_47: -6538435102382247453
+      Necromancer_attack_48: 4283486648307881784
+      Necromancer_attack_49: 7109764309225292020
+      Necromancer_attack_5: 5646104304751844616
+      Necromancer_attack_50: -6949035665364336155
+      Necromancer_attack_51: -1460206826398513100
+      Necromancer_attack_52: 7796285623775582707
+      Necromancer_attack_53: -1384591778017770566
+      Necromancer_attack_54: 6621271426132419485
+      Necromancer_attack_55: 6329799782167066863
+      Necromancer_attack_56: 6023660075561522865
+      Necromancer_attack_57: -8489826535638672198
+      Necromancer_attack_58: 8575180828559786029
+      Necromancer_attack_59: 6890830780169476541
+      Necromancer_attack_6: -7464045921448915829
+      Necromancer_attack_60: 5591877553484374631
+      Necromancer_attack_61: 3969072509549235129
+      Necromancer_attack_62: -7995684602440651190
+      Necromancer_attack_63: 520176852307258457
+      Necromancer_attack_64: -2354014429779374700
+      Necromancer_attack_65: -2854113616090662621
+      Necromancer_attack_66: 9101949761074383335
+      Necromancer_attack_67: -6813848317668571748
+      Necromancer_attack_68: -6771169966637984164
+      Necromancer_attack_69: -5104891874060942325
+      Necromancer_attack_7: 7402327609020076040
+      Necromancer_attack_70: 6233125571838789060
+      Necromancer_attack_71: -5808882298595433571
+      Necromancer_attack_72: 2045182549886132501
+      Necromancer_attack_73: 6337496642364729412
+      Necromancer_attack_74: 1191119863311414427
+      Necromancer_attack_75: 7532492142305023052
+      Necromancer_attack_76: 6876003764575523433
+      Necromancer_attack_77: 1708722614442151487
+      Necromancer_attack_78: 4415913402699583572
+      Necromancer_attack_79: 6200681092396323491
+      Necromancer_attack_8: 1709720067244535221
+      Necromancer_attack_80: -869989265657312785
+      Necromancer_attack_81: -7243828714939039339
+      Necromancer_attack_82: 2056932323899209352
+      Necromancer_attack_83: -9136409566568921599
+      Necromancer_attack_84: -521253268413961763
+      Necromancer_attack_85: -6594142931020249849
+      Necromancer_attack_86: 8551412731976236339
+      Necromancer_attack_87: 3165458303157585082
+      Necromancer_attack_88: -3710109679635401860
+      Necromancer_attack_89: -7591741402042994656
+      Necromancer_attack_9: 959157768091900843
+      Necromancer_attack_90: 5964145442815123890
+      Necromancer_attack_91: -3752198403428718862
+      Necromancer_attack_92: -1537149502117485237
+      Necromancer_attack_93: 3682047484510641321
+      Necromancer_attack_94: 1698608365330224891
+      Necromancer_attack_95: -6065196334968672650
+      Necromancer_attack_96: -3322473617143873373
+      Necromancer_attack_97: -7299175437599508775
+      Necromancer_attack_98: -4063666812360747312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

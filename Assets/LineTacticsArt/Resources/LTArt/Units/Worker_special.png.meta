@@ -1,0 +1,2535 @@
+fileFormatVersion: 2
+guid: be67bbae191f0c648aeafe84a21f8dd3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 547016584684534618
+    second: Worker_special_0
+  - first:
+      213: -7529966963972379246
+    second: Worker_special_1
+  - first:
+      213: -7974767089155585361
+    second: Worker_special_2
+  - first:
+      213: -4543888116483798937
+    second: Worker_special_3
+  - first:
+      213: -4549035175487862036
+    second: Worker_special_4
+  - first:
+      213: 2319368424584434163
+    second: Worker_special_5
+  - first:
+      213: 543041579094676366
+    second: Worker_special_6
+  - first:
+      213: -430774177890275787
+    second: Worker_special_7
+  - first:
+      213: 349598079721377094
+    second: Worker_special_8
+  - first:
+      213: 6742417426564106011
+    second: Worker_special_9
+  - first:
+      213: -3302888649084948023
+    second: Worker_special_10
+  - first:
+      213: 2718233459604146232
+    second: Worker_special_11
+  - first:
+      213: 8811798536534576045
+    second: Worker_special_12
+  - first:
+      213: -7945178914122745501
+    second: Worker_special_13
+  - first:
+      213: -6131096007656677557
+    second: Worker_special_14
+  - first:
+      213: -8023176622129903637
+    second: Worker_special_15
+  - first:
+      213: -4765670730868465236
+    second: Worker_special_16
+  - first:
+      213: 7764337925694255161
+    second: Worker_special_17
+  - first:
+      213: -1399501949754558668
+    second: Worker_special_18
+  - first:
+      213: 6629929783883771696
+    second: Worker_special_19
+  - first:
+      213: 6105850674563197787
+    second: Worker_special_20
+  - first:
+      213: -4186633510445992514
+    second: Worker_special_21
+  - first:
+      213: 848366646677906227
+    second: Worker_special_22
+  - first:
+      213: -3681255731773323147
+    second: Worker_special_23
+  - first:
+      213: 547016274401091679
+    second: Worker_special_24
+  - first:
+      213: -221452475370390924
+    second: Worker_special_25
+  - first:
+      213: -2668349552155200934
+    second: Worker_special_26
+  - first:
+      213: -3248601600928291492
+    second: Worker_special_27
+  - first:
+      213: -8162216961677840952
+    second: Worker_special_28
+  - first:
+      213: -8267964932353752027
+    second: Worker_special_29
+  - first:
+      213: -6831935222335745284
+    second: Worker_special_30
+  - first:
+      213: -1068681790680947298
+    second: Worker_special_31
+  - first:
+      213: 4565712041308308439
+    second: Worker_special_32
+  - first:
+      213: 99222570977542574
+    second: Worker_special_33
+  - first:
+      213: -8847750208151186169
+    second: Worker_special_34
+  - first:
+      213: -6723143067710507789
+    second: Worker_special_35
+  - first:
+      213: -7516173972210315698
+    second: Worker_special_36
+  - first:
+      213: 802926098958373793
+    second: Worker_special_37
+  - first:
+      213: 214136080862515509
+    second: Worker_special_38
+  - first:
+      213: 8641100319293907606
+    second: Worker_special_39
+  - first:
+      213: 25847390004370358
+    second: Worker_special_40
+  - first:
+      213: -6598911746563584165
+    second: Worker_special_41
+  - first:
+      213: -3764201236073138059
+    second: Worker_special_42
+  - first:
+      213: 5493969352563450376
+    second: Worker_special_43
+  - first:
+      213: -2201347796087496264
+    second: Worker_special_44
+  - first:
+      213: 8512738672530056408
+    second: Worker_special_45
+  - first:
+      213: -1531539672943665941
+    second: Worker_special_46
+  - first:
+      213: 3347384650836571900
+    second: Worker_special_47
+  - first:
+      213: -2744748365308878882
+    second: Worker_special_48
+  - first:
+      213: -8698902309046041161
+    second: Worker_special_49
+  - first:
+      213: -1080065206118734134
+    second: Worker_special_50
+  - first:
+      213: -3803798474204645114
+    second: Worker_special_51
+  - first:
+      213: 2354458558269165755
+    second: Worker_special_52
+  - first:
+      213: 3872699282922519746
+    second: Worker_special_53
+  - first:
+      213: -7506725632573062141
+    second: Worker_special_54
+  - first:
+      213: 3090001389325511122
+    second: Worker_special_55
+  - first:
+      213: -939389119470187879
+    second: Worker_special_56
+  - first:
+      213: -141833641380628294
+    second: Worker_special_57
+  - first:
+      213: -4945874842658025955
+    second: Worker_special_58
+  - first:
+      213: 519728738295407375
+    second: Worker_special_59
+  - first:
+      213: 2056468092697044438
+    second: Worker_special_60
+  - first:
+      213: 8907615080774721150
+    second: Worker_special_61
+  - first:
+      213: -4257216240466933405
+    second: Worker_special_62
+  - first:
+      213: -3126822065315679248
+    second: Worker_special_63
+  - first:
+      213: -5536126018026547468
+    second: Worker_special_64
+  - first:
+      213: 7897576752774698559
+    second: Worker_special_65
+  - first:
+      213: -6822376382445730780
+    second: Worker_special_66
+  - first:
+      213: 2657610754814683587
+    second: Worker_special_67
+  - first:
+      213: 1124922648257404617
+    second: Worker_special_68
+  - first:
+      213: -1105019533419073386
+    second: Worker_special_69
+  - first:
+      213: 7708018677151806326
+    second: Worker_special_70
+  - first:
+      213: -1116032768348614066
+    second: Worker_special_71
+  - first:
+      213: 1016818277747950802
+    second: Worker_special_72
+  - first:
+      213: 2686427527644668817
+    second: Worker_special_73
+  - first:
+      213: -693489117380051878
+    second: Worker_special_74
+  - first:
+      213: -4321295484868327944
+    second: Worker_special_75
+  - first:
+      213: -1579273756608341456
+    second: Worker_special_76
+  - first:
+      213: 6504553270576705391
+    second: Worker_special_77
+  - first:
+      213: -7779185944523545964
+    second: Worker_special_78
+  - first:
+      213: 2560527214331653792
+    second: Worker_special_79
+  - first:
+      213: -6764355894450286396
+    second: Worker_special_80
+  - first:
+      213: -2429424742980297524
+    second: Worker_special_81
+  - first:
+      213: -7023022225897267661
+    second: Worker_special_82
+  - first:
+      213: 2538671220279018395
+    second: Worker_special_83
+  - first:
+      213: 2962880444425540680
+    second: Worker_special_84
+  - first:
+      213: -7209860914238491874
+    second: Worker_special_85
+  - first:
+      213: 741526346246000941
+    second: Worker_special_86
+  - first:
+      213: -4200614275431187318
+    second: Worker_special_87
+  - first:
+      213: -3047817196167978964
+    second: Worker_special_88
+  - first:
+      213: -8178345633075818658
+    second: Worker_special_89
+  - first:
+      213: 925316373115197609
+    second: Worker_special_90
+  - first:
+      213: -3953293994090801669
+    second: Worker_special_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Worker_special_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1152
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7e508fa4679700800000000000000
+      internalID: 547016584684534618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1152
+        width: 58
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29deff511fe208790800000000000000
+      internalID: -7529966963972379246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1152
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faac764a59fe35190800000000000000
+      internalID: -7974767089155585361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1152
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7684dd525ddd0f0c0800000000000000
+      internalID: -4543888116483798937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_4
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1190
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea0a461c949ed0c0800000000000000
+      internalID: -4549035175487862036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_5
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1145
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1dc9a2b4d003020800000000000000
+      internalID: 2319368424584434163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_6
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1152
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8394346075498700800000000000000
+      internalID: 543041579094676366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_7
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1152
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e6074ea25950af0800000000000000
+      internalID: -430774177890275787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_8
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1152
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d83fbe9950ad400800000000000000
+      internalID: 349598079721377094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_9
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1136
+        width: 54
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17c1c53de0e19d50800000000000000
+      internalID: 6742417426564106011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_10
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1183
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c13f9ae548c922d0800000000000000
+      internalID: -3302888649084948023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_11
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 1152
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83849400eea19b520800000000000000
+      internalID: 2718233459604146232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_12
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1132
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab4372051cc94a70800000000000000
+      internalID: 8811798536534576045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_13
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1140
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3693aca7fdd0db190800000000000000
+      internalID: -7945178914122745501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_14
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fdecb3aa8f9eaa0800000000000000
+      internalID: -6131096007656677557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_15
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 991
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be78abbee53f7a090800000000000000
+      internalID: -8023176622129903637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_16
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 991
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1eb1a48bfecddb0800000000000000
+      internalID: -4765670730868465236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_17
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 991
+        width: 58
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9307919c43870cb60800000000000000
+      internalID: 7764337925694255161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_18
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 988
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437b96e3468f39ce0800000000000000
+      internalID: -1399501949754558668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_19
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 979
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fac26f20e320c50800000000000000
+      internalID: 6629929783883771696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_20
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 993
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b2bec96d65cb450800000000000000
+      internalID: 6105850674563197787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 991
+        width: 51
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5be15010716e5c0800000000000000
+      internalID: -4186633510445992514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_22
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 991
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333a68668f006cb00800000000000000
+      internalID: 848366646677906227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_23
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 991
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578c7448a6d89ecc0800000000000000
+      internalID: -3681255731773323147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_24
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 983
+        width: 63
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50e8024764679700800000000000000
+      internalID: 547016274401091679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_25
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 991
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47abaee952e3decf0800000000000000
+      internalID: -221452475370390924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_26
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a527737483e18fad0800000000000000
+      internalID: -2668349552155200934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_27
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 47
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5567e74e06aae2d0800000000000000
+      internalID: -3248601600928291492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_28
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 831
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd268b2beaf9be80800000000000000
+      internalID: -8162216961677840952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_29
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 831
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5240ba713b9424d80800000000000000
+      internalID: -8267964932353752027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_30
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 831
+        width: 75
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2d238cc171031a0800000000000000
+      internalID: -6831935222335745284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_31
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 857
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95a880d2974b21f0800000000000000
+      internalID: -1068681790680947298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_32
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 831
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3c7e059eaac5f30800000000000000
+      internalID: 4565712041308308439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_33
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 831
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea141d01762806100800000000000000
+      internalID: 99222570977542574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_34
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 831
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70592c5201a763580800000000000000
+      internalID: -8847750208151186169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_35
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 831
+        width: 71
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f43cfa200992b2a0800000000000000
+      internalID: -6723143067710507789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_36
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e0e5c389f21b790800000000000000
+      internalID: -7516173972210315698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_37
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3dd4d6801942b00800000000000000
+      internalID: 802926098958373793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_38
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 671
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531976981a3c8f200800000000000000
+      internalID: 214136080862515509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_39
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 671
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692270835fa5be770800000000000000
+      internalID: 8641100319293907606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_40
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 671
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbd4937014db5000800000000000000
+      internalID: 25847390004370358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_41
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 671
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fcce1aab4fb64a0800000000000000
+      internalID: -6598911746563584165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_42
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 671
+        width: 49
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57836cc5beed2cbc0800000000000000
+      internalID: -3764201236073138059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_43
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 671
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8026d6294008e3c40800000000000000
+      internalID: 5493969352563450376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_44
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 671
+        width: 48
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1ad1bb7dd3371e0800000000000000
+      internalID: -2201347796087496264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_45
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 671
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d462e168b2532670800000000000000
+      internalID: 8512738672530056408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_46
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 671
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec56ca28c0eebae0800000000000000
+      internalID: -1531539672943665941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_47
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf675bfca9c447e20800000000000000
+      internalID: 3347384650836571900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_48
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf1eef67e1b8e9d0800000000000000
+      internalID: -2744748365308878882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_49
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b54c7d407a474780800000000000000
+      internalID: -8698902309046041161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_50
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 512
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6a80fda66d201f0800000000000000
+      internalID: -1080065206118734134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_51
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 512
+        width: 53
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609fbdbe071363bc0800000000000000
+      internalID: -3803798474204645114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_52
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 571
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb013049597bca020800000000000000
+      internalID: 2354458558269165755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_53
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccb188ba779eb530800000000000000
+      internalID: 3872699282922519746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_54
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 512
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304c92c3fc0c2d790800000000000000
+      internalID: -7506725632573062141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_55
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 567
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9e53e54e3e1ea20800000000000000
+      internalID: 3090001389325511122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_56
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99acc1ca29e96f2f0800000000000000
+      internalID: -939389119470187879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_57
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 574
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8be4cfd0b180ef0800000000000000
+      internalID: -141833641380628294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_58
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 512
+        width: 52
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ec3d3f809bc5bb0800000000000000
+      internalID: -4945874842658025955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_59
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03e8a9a882763700800000000000000
+      internalID: 519728738295407375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_60
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 351
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5e12da5da0a8c10800000000000000
+      internalID: 2056468092697044438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_61
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 351
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e5d7da8b43e9b70800000000000000
+      internalID: 8907615080774721150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_62
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 351
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c1fe82645be4c0800000000000000
+      internalID: -4257216240466933405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_63
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 351
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f37101f5eb4b94d0800000000000000
+      internalID: -3126822065315679248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_64
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 351
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6dabfd7babb23b0800000000000000
+      internalID: -5536126018026547468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_65
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 351
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36d487a634d99d60800000000000000
+      internalID: 7897576752774698559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_66
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 351
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424ce40a3dc0251a0800000000000000
+      internalID: -6822376382445730780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_67
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 351
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9acff96eab1e420800000000000000
+      internalID: 2657610754814683587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_68
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 397
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce9c2140378c9f00800000000000000
+      internalID: 1124922648257404617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_69
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 351
+        width: 60
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69030b8c69e2aa0f0800000000000000
+      internalID: -1105019533419073386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_70
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 351
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673b5b5e52268fa60800000000000000
+      internalID: 7708018677151806326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_71
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 191
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4292e43c1e0380f0800000000000000
+      internalID: -1116032768348614066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_72
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 191
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d48a4616d67c1e00800000000000000
+      internalID: 1016818277747950802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_73
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 191
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19367146a9b184520800000000000000
+      internalID: 2686427527644668817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_74
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 191
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c76fe625b3066f0800000000000000
+      internalID: -693489117380051878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_75
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 191
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f58ce6d6aca704c0800000000000000
+      internalID: -4321295484868327944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_76
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 191
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a534eb2ea451ae0800000000000000
+      internalID: -1579273756608341456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_77
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 191
+        width: 47
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f645bacb0d44a50800000000000000
+      internalID: 6504553270576705391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_78
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 191
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49266fe6997ca0490800000000000000
+      internalID: -7779185944523545964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_79
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 191
+        width: 71
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae65f76fe1d88320800000000000000
+      internalID: 2560527214331653792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_80
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 191
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c098f0372e2022a0800000000000000
+      internalID: -6764355894450286396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_81
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 31
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc5d126113f84ed0800000000000000
+      internalID: -2429424742980297524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_82
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 31
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e58bfbe76398e90800000000000000
+      internalID: -7023022225897267661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_83
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 31
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b930d3e360c2b3320800000000000000
+      internalID: 2538671220279018395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_84
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 31
+        width: 59
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8449fe1f0144e1920800000000000000
+      internalID: 2962880444425540680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_85
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 30
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1377dea2bd61fb90800000000000000
+      internalID: -7209860914238491874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_86
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 21
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21169b784e6a4a00800000000000000
+      internalID: 741526346246000941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_87
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 31
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c3d72829b64b5c0800000000000000
+      internalID: -4200614275431187318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_88
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 31
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20a41a786af3b5d0800000000000000
+      internalID: -3047817196167978964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_89
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 31
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f062a3afda08e80800000000000000
+      internalID: -8178345633075818658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_90
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 24
+        width: 64
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8526cb65267dc00800000000000000
+      internalID: 925316373115197609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worker_special_91
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 31
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5588dce041329c0800000000000000
+      internalID: -3953293994090801669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Worker_special_0: 547016584684534618
+      Worker_special_1: -7529966963972379246
+      Worker_special_10: -3302888649084948023
+      Worker_special_11: 2718233459604146232
+      Worker_special_12: 8811798536534576045
+      Worker_special_13: -7945178914122745501
+      Worker_special_14: -6131096007656677557
+      Worker_special_15: -8023176622129903637
+      Worker_special_16: -4765670730868465236
+      Worker_special_17: 7764337925694255161
+      Worker_special_18: -1399501949754558668
+      Worker_special_19: 6629929783883771696
+      Worker_special_2: -7974767089155585361
+      Worker_special_20: 6105850674563197787
+      Worker_special_21: -4186633510445992514
+      Worker_special_22: 848366646677906227
+      Worker_special_23: -3681255731773323147
+      Worker_special_24: 547016274401091679
+      Worker_special_25: -221452475370390924
+      Worker_special_26: -2668349552155200934
+      Worker_special_27: -3248601600928291492
+      Worker_special_28: -8162216961677840952
+      Worker_special_29: -8267964932353752027
+      Worker_special_3: -4543888116483798937
+      Worker_special_30: -6831935222335745284
+      Worker_special_31: -1068681790680947298
+      Worker_special_32: 4565712041308308439
+      Worker_special_33: 99222570977542574
+      Worker_special_34: -8847750208151186169
+      Worker_special_35: -6723143067710507789
+      Worker_special_36: -7516173972210315698
+      Worker_special_37: 802926098958373793
+      Worker_special_38: 214136080862515509
+      Worker_special_39: 8641100319293907606
+      Worker_special_4: -4549035175487862036
+      Worker_special_40: 25847390004370358
+      Worker_special_41: -6598911746563584165
+      Worker_special_42: -3764201236073138059
+      Worker_special_43: 5493969352563450376
+      Worker_special_44: -2201347796087496264
+      Worker_special_45: 8512738672530056408
+      Worker_special_46: -1531539672943665941
+      Worker_special_47: 3347384650836571900
+      Worker_special_48: -2744748365308878882
+      Worker_special_49: -8698902309046041161
+      Worker_special_5: 2319368424584434163
+      Worker_special_50: -1080065206118734134
+      Worker_special_51: -3803798474204645114
+      Worker_special_52: 2354458558269165755
+      Worker_special_53: 3872699282922519746
+      Worker_special_54: -7506725632573062141
+      Worker_special_55: 3090001389325511122
+      Worker_special_56: -939389119470187879
+      Worker_special_57: -141833641380628294
+      Worker_special_58: -4945874842658025955
+      Worker_special_59: 519728738295407375
+      Worker_special_6: 543041579094676366
+      Worker_special_60: 2056468092697044438
+      Worker_special_61: 8907615080774721150
+      Worker_special_62: -4257216240466933405
+      Worker_special_63: -3126822065315679248
+      Worker_special_64: -5536126018026547468
+      Worker_special_65: 7897576752774698559
+      Worker_special_66: -6822376382445730780
+      Worker_special_67: 2657610754814683587
+      Worker_special_68: 1124922648257404617
+      Worker_special_69: -1105019533419073386
+      Worker_special_7: -430774177890275787
+      Worker_special_70: 7708018677151806326
+      Worker_special_71: -1116032768348614066
+      Worker_special_72: 1016818277747950802
+      Worker_special_73: 2686427527644668817
+      Worker_special_74: -693489117380051878
+      Worker_special_75: -4321295484868327944
+      Worker_special_76: -1579273756608341456
+      Worker_special_77: 6504553270576705391
+      Worker_special_78: -7779185944523545964
+      Worker_special_79: 2560527214331653792
+      Worker_special_8: 349598079721377094
+      Worker_special_80: -6764355894450286396
+      Worker_special_81: -2429424742980297524
+      Worker_special_82: -7023022225897267661
+      Worker_special_83: 2538671220279018395
+      Worker_special_84: 2962880444425540680
+      Worker_special_85: -7209860914238491874
+      Worker_special_86: 741526346246000941
+      Worker_special_87: -4200614275431187318
+      Worker_special_88: -3047817196167978964
+      Worker_special_89: -8178345633075818658
+      Worker_special_9: 6742417426564106011
+      Worker_special_90: 925316373115197609
+      Worker_special_91: -3953293994090801669
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

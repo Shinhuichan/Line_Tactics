@@ -1,0 +1,2821 @@
+fileFormatVersion: 2
+guid: 4675929b9ecaae14ab0b8b8dc08d0e9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5797125892684087940
+    second: Gluttony_special_0
+  - first:
+      213: -7240293373132059810
+    second: Gluttony_special_1
+  - first:
+      213: -7092886057075898385
+    second: Gluttony_special_2
+  - first:
+      213: -140165631347445275
+    second: Gluttony_special_3
+  - first:
+      213: -5788442924153142486
+    second: Gluttony_special_4
+  - first:
+      213: 5351460582312245513
+    second: Gluttony_special_5
+  - first:
+      213: 5528442486111337971
+    second: Gluttony_special_6
+  - first:
+      213: -5986395989555177331
+    second: Gluttony_special_7
+  - first:
+      213: -1306598322837768393
+    second: Gluttony_special_8
+  - first:
+      213: -4091287819865589337
+    second: Gluttony_special_9
+  - first:
+      213: -5856909019481021353
+    second: Gluttony_special_10
+  - first:
+      213: -8338984164010735694
+    second: Gluttony_special_11
+  - first:
+      213: 8983425218994879684
+    second: Gluttony_special_12
+  - first:
+      213: -1679780510167524989
+    second: Gluttony_special_13
+  - first:
+      213: 7063524976993309753
+    second: Gluttony_special_14
+  - first:
+      213: -3020530596611896091
+    second: Gluttony_special_15
+  - first:
+      213: 8943086449119210117
+    second: Gluttony_special_16
+  - first:
+      213: -341378316575232576
+    second: Gluttony_special_17
+  - first:
+      213: 3595377764251494343
+    second: Gluttony_special_18
+  - first:
+      213: -1985560217631812747
+    second: Gluttony_special_19
+  - first:
+      213: 5692252395479898556
+    second: Gluttony_special_20
+  - first:
+      213: 4139097573007596851
+    second: Gluttony_special_21
+  - first:
+      213: 1845786007473945098
+    second: Gluttony_special_22
+  - first:
+      213: -4492240192802814787
+    second: Gluttony_special_23
+  - first:
+      213: -403558724495083804
+    second: Gluttony_special_24
+  - first:
+      213: 925832877653407503
+    second: Gluttony_special_25
+  - first:
+      213: -931987077173314407
+    second: Gluttony_special_26
+  - first:
+      213: -4244831738678067690
+    second: Gluttony_special_27
+  - first:
+      213: -2273256719222725034
+    second: Gluttony_special_28
+  - first:
+      213: 919096018083239302
+    second: Gluttony_special_29
+  - first:
+      213: -8564630795098435488
+    second: Gluttony_special_30
+  - first:
+      213: 7023124441808769749
+    second: Gluttony_special_31
+  - first:
+      213: 4037643557965248670
+    second: Gluttony_special_32
+  - first:
+      213: -3631336866035724858
+    second: Gluttony_special_33
+  - first:
+      213: -1113555358485362268
+    second: Gluttony_special_34
+  - first:
+      213: -1037335531489295496
+    second: Gluttony_special_35
+  - first:
+      213: 3648418516050667458
+    second: Gluttony_special_36
+  - first:
+      213: 2628499531687870749
+    second: Gluttony_special_37
+  - first:
+      213: 2394487300833230147
+    second: Gluttony_special_38
+  - first:
+      213: -8255453758232500594
+    second: Gluttony_special_39
+  - first:
+      213: -2936229529207430140
+    second: Gluttony_special_40
+  - first:
+      213: -4598218604859165719
+    second: Gluttony_special_41
+  - first:
+      213: 6406775289479817568
+    second: Gluttony_special_42
+  - first:
+      213: 1943183987286823540
+    second: Gluttony_special_43
+  - first:
+      213: 6518992648177511952
+    second: Gluttony_special_44
+  - first:
+      213: 6456031508195812680
+    second: Gluttony_special_45
+  - first:
+      213: -4428354189385496278
+    second: Gluttony_special_46
+  - first:
+      213: -8601717280843388400
+    second: Gluttony_special_47
+  - first:
+      213: -9085773751076685672
+    second: Gluttony_special_48
+  - first:
+      213: -8571698019983634429
+    second: Gluttony_special_49
+  - first:
+      213: -4756703835741318466
+    second: Gluttony_special_50
+  - first:
+      213: 4395981408656990923
+    second: Gluttony_special_51
+  - first:
+      213: 7710988324689885380
+    second: Gluttony_special_52
+  - first:
+      213: 783142959484239424
+    second: Gluttony_special_53
+  - first:
+      213: -430368312090235869
+    second: Gluttony_special_54
+  - first:
+      213: 2561385905028881345
+    second: Gluttony_special_55
+  - first:
+      213: -1582905883709229932
+    second: Gluttony_special_56
+  - first:
+      213: 6190591242838696118
+    second: Gluttony_special_57
+  - first:
+      213: -5678492614033621146
+    second: Gluttony_special_58
+  - first:
+      213: 7699597723785856907
+    second: Gluttony_special_59
+  - first:
+      213: -3477283790540315414
+    second: Gluttony_special_60
+  - first:
+      213: -8817890499221829594
+    second: Gluttony_special_61
+  - first:
+      213: -7304602695630084732
+    second: Gluttony_special_62
+  - first:
+      213: 5460508504938628087
+    second: Gluttony_special_63
+  - first:
+      213: -2269373769614921289
+    second: Gluttony_special_64
+  - first:
+      213: 7926853954864827156
+    second: Gluttony_special_65
+  - first:
+      213: -1990328227799247056
+    second: Gluttony_special_66
+  - first:
+      213: -6282810839782440313
+    second: Gluttony_special_67
+  - first:
+      213: 8067042754409705095
+    second: Gluttony_special_68
+  - first:
+      213: -6097815701778166164
+    second: Gluttony_special_69
+  - first:
+      213: -3784756811807298213
+    second: Gluttony_special_70
+  - first:
+      213: -6717183190324999924
+    second: Gluttony_special_71
+  - first:
+      213: -7125513999074140037
+    second: Gluttony_special_72
+  - first:
+      213: -8351671296147072889
+    second: Gluttony_special_73
+  - first:
+      213: 8362849864606820249
+    second: Gluttony_special_74
+  - first:
+      213: 1523308647555120099
+    second: Gluttony_special_75
+  - first:
+      213: -7215691836604879590
+    second: Gluttony_special_76
+  - first:
+      213: -8853868924808660241
+    second: Gluttony_special_77
+  - first:
+      213: -7539168376857530365
+    second: Gluttony_special_78
+  - first:
+      213: -3566828677516454370
+    second: Gluttony_special_79
+  - first:
+      213: 6526119752857488485
+    second: Gluttony_special_80
+  - first:
+      213: 4607183106983334718
+    second: Gluttony_special_81
+  - first:
+      213: -2678707594970068594
+    second: Gluttony_special_82
+  - first:
+      213: -3683247310012184899
+    second: Gluttony_special_83
+  - first:
+      213: 3478794198075360138
+    second: Gluttony_special_84
+  - first:
+      213: 4499857139979372234
+    second: Gluttony_special_85
+  - first:
+      213: 3681302977049823687
+    second: Gluttony_special_86
+  - first:
+      213: 5849390910839702645
+    second: Gluttony_special_87
+  - first:
+      213: -7027133311000545657
+    second: Gluttony_special_88
+  - first:
+      213: 4724100849178563194
+    second: Gluttony_special_89
+  - first:
+      213: 787839880661619256
+    second: Gluttony_special_90
+  - first:
+      213: -5814241569770578866
+    second: Gluttony_special_91
+  - first:
+      213: 8745507400376659243
+    second: Gluttony_special_92
+  - first:
+      213: 3780432255819812666
+    second: Gluttony_special_93
+  - first:
+      213: -7759177919093963947
+    second: Gluttony_special_94
+  - first:
+      213: -2978393023781486902
+    second: Gluttony_special_95
+  - first:
+      213: 6266376481713506639
+    second: Gluttony_special_96
+  - first:
+      213: 7105795836183035403
+    second: Gluttony_special_97
+  - first:
+      213: 5097838789832044626
+    second: Gluttony_special_98
+  - first:
+      213: 7542431710103471105
+    second: Gluttony_special_99
+  - first:
+      213: 8483677872283811853
+    second: Gluttony_special_100
+  - first:
+      213: 7954045350685862121
+    second: Gluttony_special_101
+  - first:
+      213: 1126115087555303047
+    second: Gluttony_special_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gluttony_special_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1593
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48287afe847837050800000000000000
+      internalID: 5797125892684087940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1593
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b49d0b98f458b90800000000000000
+      internalID: -7240293373132059810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_2
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1593
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe78ba7f5b1019d90800000000000000
+      internalID: -7092886057075898385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1593
+        width: 84
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e131d5d9180e0ef0800000000000000
+      internalID: -140165631347445275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_4
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1593
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a238a3734d15bafa0800000000000000
+      internalID: -5788442924153142486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_5
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1593
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909f93edb05344a40800000000000000
+      internalID: 5351460582312245513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_6
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1649
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdf7d17629f8bc40800000000000000
+      internalID: 5528442486111337971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_7
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 1593
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889db5909c0ceca0800000000000000
+      internalID: -5986395989555177331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_8
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1660
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737322f7fb70edde0800000000000000
+      internalID: -1306598322837768393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_9
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 1593
+        width: 76
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a977078763d837c0800000000000000
+      internalID: -4091287819865589337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_10
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 1593
+        width: 84
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7546d0c274418bea0800000000000000
+      internalID: -5856909019481021353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_11
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 1593
+        width: 83
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7488ca51af54c80800000000000000
+      internalID: -8338984164010735694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_12
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 1626
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccb974f3a98bac70800000000000000
+      internalID: 8983425218994879684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_13
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1372
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38917de968830b8e0800000000000000
+      internalID: -1679780510167524989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1372
+        width: 72
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93419cbda8ea60260800000000000000
+      internalID: 7063524976993309753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_15
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1372
+        width: 71
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eccfb30d6be416d0800000000000000
+      internalID: -3020530596611896091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_16
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1372
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a2c533eb93c1c70800000000000000
+      internalID: 8943086449119210117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_17
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 1428
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd2382da3e234bf0800000000000000
+      internalID: -341378316575232576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_18
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1372
+        width: 78
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c76c87070955e130800000000000000
+      internalID: 3595377764251494343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_19
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1440
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57398e3808fd174e0800000000000000
+      internalID: -1985560217631812747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_20
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1372
+        width: 80
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb912741561fefe40800000000000000
+      internalID: 5692252395479898556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_21
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1372
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d9cc11057017930800000000000000
+      internalID: 4139097573007596851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_22
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1372
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0afeda289c8d9910800000000000000
+      internalID: 1845786007473945098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_23
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 1372
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db48146785b58a1c0800000000000000
+      internalID: -4492240192802814787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_24
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1372
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6f57c6a75466af0800000000000000
+      internalID: -403558724495083804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_25
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1419
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07b8e1d81839dc00800000000000000
+      internalID: 925832877653407503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_26
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1409
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c74d1f0bae013f0800000000000000
+      internalID: -931987077173314407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_27
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e3ac416045715c0800000000000000
+      internalID: -4244831738678067690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_28
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1151
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656a57fde05c370e0800000000000000
+      internalID: -2273256719222725034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_29
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1151
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685d35875f841cc00800000000000000
+      internalID: 919096018083239302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_30
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 1151
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06059c15ba1542980800000000000000
+      internalID: -8564630795098435488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_31
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1151
+        width: 86
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2106f3876277160800000000000000
+      internalID: 7023124441808769749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_32
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1219
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98b9227c67980830800000000000000
+      internalID: 4037643557965248670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_33
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1151
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd09282c56ea9dc0800000000000000
+      internalID: -3631336866035724858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_34
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1151
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a94fb32d4bdb80f0800000000000000
+      internalID: -1113555358485362268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_35
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 1151
+        width: 76
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87380b484d4aa91f0800000000000000
+      internalID: -1037335531489295496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_36
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1151
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c768296f49c1a230800000000000000
+      internalID: 3648418516050667458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_37
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 1216
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11498ec56e4a7420800000000000000
+      internalID: 2628499531687870749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_38
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 1151
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d3959738dea3120800000000000000
+      internalID: 2394487300833230147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_39
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1183
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8663e0db8cbe6d80800000000000000
+      internalID: -8255453758232500594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_40
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1197
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404249cccca6047d0800000000000000
+      internalID: -2936229529207430140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_41
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1179
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3f6c19a88df20c0800000000000000
+      internalID: -4598218604859165719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_42
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 932
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069e1356e2079e850800000000000000
+      internalID: 6406775289479817568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_43
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 932
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472557f7a8397fa10800000000000000
+      internalID: 1943183987286823540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_44
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 932
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ee000464d187a50800000000000000
+      internalID: 6518992648177511952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_45
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 932
+        width: 85
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845adb0837e689950800000000000000
+      internalID: 6456031508195812680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_46
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 932
+        width: 86
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a298012c3535b82c0800000000000000
+      internalID: -4428354189385496278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_47
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 932
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aadf8f4bf80a880800000000000000
+      internalID: -8601717280843388400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_48
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 998
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898718179e8d8e180800000000000000
+      internalID: -9085773751076685672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_49
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 932
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d4fcc0163b0980800000000000000
+      internalID: -8571698019983634429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_50
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 932
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb296e0401bccfdb0800000000000000
+      internalID: -4756703835741318466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_51
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 932
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2a83edcc9a10d30800000000000000
+      internalID: 4395981408656990923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_52
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 932
+        width: 83
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c83358d60fe20b60800000000000000
+      internalID: 7710988324689885380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_53
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 713
+        width: 80
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef7645f584eda00800000000000000
+      internalID: 783142959484239424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_54
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 713
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ce643ec46070af0800000000000000
+      internalID: -430368312090235869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_55
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 713
+        width: 68
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb50f9e8eedb8320800000000000000
+      internalID: 2561385905028881345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_56
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 713
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494b2a04c73680ae0800000000000000
+      internalID: -1582905883709229932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_57
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 713
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b06b0bafe569e550800000000000000
+      internalID: 6190591242838696118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_58
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 713
+        width: 83
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fb8d0bd01f131b0800000000000000
+      internalID: -5678492614033621146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_59
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 713
+        width: 84
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8789a7e5577ada60800000000000000
+      internalID: 7699597723785856907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_60
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 713
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4ee91e0d43ebfc0800000000000000
+      internalID: -3477283790540315414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_61
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 713
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62847956f4f80a580800000000000000
+      internalID: -8817890499221829594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_62
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 713
+        width: 83
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485ab9dbc86d0aa90800000000000000
+      internalID: -7304602695630084732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_63
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 492
+        width: 72
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3cdd1ed8f97cb40800000000000000
+      internalID: 5460508504938628087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_64
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 492
+        width: 72
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1738784909180e0800000000000000
+      internalID: -2269373769614921289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_65
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 492
+        width: 71
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b4e167ca7d10e60800000000000000
+      internalID: 7926853954864827156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_66
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 492
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037d793a50fe064e0800000000000000
+      internalID: -1990328227799247056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_67
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 562
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7824bc734d8fec8a0800000000000000
+      internalID: -6282810839782440313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_68
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 492
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78eaa74e4a4e3ff60800000000000000
+      internalID: 8067042754409705095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_69
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 492
+        width: 75
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e86b54de4306ba0800000000000000
+      internalID: -6097815701778166164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_70
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 492
+        width: 76
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d6cfe6bb7d97bc0800000000000000
+      internalID: -3784756811807298213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_71
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 492
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0904714a75c7c2a0800000000000000
+      internalID: -6717183190324999924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_72
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 492
+        width: 87
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70ec1b35c61d1d90800000000000000
+      internalID: -7125513999074140037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_73
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 492
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788d3588437e81c80800000000000000
+      internalID: -8351671296147072889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_74
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 542
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99720d1c4afce0470800000000000000
+      internalID: 8362849864606820249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_75
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 521
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebbdc4e421e32510800000000000000
+      internalID: 1523308647555120099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_76
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 512
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dea764186bcdb90800000000000000
+      internalID: -7215691836604879590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_77
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaf8e86f1db02580800000000000000
+      internalID: -8853868924808660241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_78
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 271
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3007c833e4e7f5790800000000000000
+      internalID: -7539168376857530365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_79
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1694f53734108ec0800000000000000
+      internalID: -3566828677516454370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_80
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 271
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c0bbe965f619a50800000000000000
+      internalID: 6526119752857488485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_81
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 321
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e331cea30a000ff30800000000000000
+      internalID: 4607183106983334718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_82
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 271
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e890ba082a153dad0800000000000000
+      internalID: -2678707594970068594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_83
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 330
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db68fc2161a72ecc0800000000000000
+      internalID: -3683247310012184899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_84
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 271
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83c8f644e8274030800000000000000
+      internalID: 3478794198075360138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_85
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 271
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6c9704a34b27e30800000000000000
+      internalID: 4499857139979372234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_86
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 271
+        width: 78
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c984a1ad8d961330800000000000000
+      internalID: 3681302977049823687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_87
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 271
+        width: 91
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574cff0ca063d2150800000000000000
+      internalID: 5849390910839702645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_88
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 271
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7867f782c7b9a7e90800000000000000
+      internalID: -7027133311000545657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_89
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 318
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72d86661b06f8140800000000000000
+      internalID: 4724100849178563194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_90
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 52
+        width: 72
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832d8b28238feea00800000000000000
+      internalID: 787839880661619256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_91
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 52
+        width: 73
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cd383f81aaf4fa0800000000000000
+      internalID: -5814241569770578866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_92
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 52
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d200c15a84e5970800000000000000
+      internalID: 8745507400376659243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_93
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 52
+        width: 77
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f81996b1bc67430800000000000000
+      internalID: 3780432255819812666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_94
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 52
+        width: 86
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553895fdaccd15490800000000000000
+      internalID: -7759177919093963947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_95
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 52
+        width: 84
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceb008335f9aa6d0800000000000000
+      internalID: -2978393023781486902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_96
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 52
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49456d9534a6f650800000000000000
+      internalID: 6266376481713506639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_97
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 101
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0eb3263aabdc9260800000000000000
+      internalID: 7105795836183035403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_98
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 52
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250752eae592fb640800000000000000
+      internalID: 5097838789832044626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_99
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 52
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1040c57cda91ca860800000000000000
+      internalID: 7542431710103471105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_100
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 52
+        width: 83
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00815e83141cb570800000000000000
+      internalID: 8483677872283811853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_101
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 74
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e86af6aa12726e60800000000000000
+      internalID: 7954045350685862121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_special_102
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78611f9a4b3c0af00800000000000000
+      internalID: 1126115087555303047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gluttony_special_0: 5797125892684087940
+      Gluttony_special_1: -7240293373132059810
+      Gluttony_special_10: -5856909019481021353
+      Gluttony_special_100: 8483677872283811853
+      Gluttony_special_101: 7954045350685862121
+      Gluttony_special_102: 1126115087555303047
+      Gluttony_special_11: -8338984164010735694
+      Gluttony_special_12: 8983425218994879684
+      Gluttony_special_13: -1679780510167524989
+      Gluttony_special_14: 7063524976993309753
+      Gluttony_special_15: -3020530596611896091
+      Gluttony_special_16: 8943086449119210117
+      Gluttony_special_17: -341378316575232576
+      Gluttony_special_18: 3595377764251494343
+      Gluttony_special_19: -1985560217631812747
+      Gluttony_special_2: -7092886057075898385
+      Gluttony_special_20: 5692252395479898556
+      Gluttony_special_21: 4139097573007596851
+      Gluttony_special_22: 1845786007473945098
+      Gluttony_special_23: -4492240192802814787
+      Gluttony_special_24: -403558724495083804
+      Gluttony_special_25: 925832877653407503
+      Gluttony_special_26: -931987077173314407
+      Gluttony_special_27: -4244831738678067690
+      Gluttony_special_28: -2273256719222725034
+      Gluttony_special_29: 919096018083239302
+      Gluttony_special_3: -140165631347445275
+      Gluttony_special_30: -8564630795098435488
+      Gluttony_special_31: 7023124441808769749
+      Gluttony_special_32: 4037643557965248670
+      Gluttony_special_33: -3631336866035724858
+      Gluttony_special_34: -1113555358485362268
+      Gluttony_special_35: -1037335531489295496
+      Gluttony_special_36: 3648418516050667458
+      Gluttony_special_37: 2628499531687870749
+      Gluttony_special_38: 2394487300833230147
+      Gluttony_special_39: -8255453758232500594
+      Gluttony_special_4: -5788442924153142486
+      Gluttony_special_40: -2936229529207430140
+      Gluttony_special_41: -4598218604859165719
+      Gluttony_special_42: 6406775289479817568
+      Gluttony_special_43: 1943183987286823540
+      Gluttony_special_44: 6518992648177511952
+      Gluttony_special_45: 6456031508195812680
+      Gluttony_special_46: -4428354189385496278
+      Gluttony_special_47: -8601717280843388400
+      Gluttony_special_48: -9085773751076685672
+      Gluttony_special_49: -8571698019983634429
+      Gluttony_special_5: 5351460582312245513
+      Gluttony_special_50: -4756703835741318466
+      Gluttony_special_51: 4395981408656990923
+      Gluttony_special_52: 7710988324689885380
+      Gluttony_special_53: 783142959484239424
+      Gluttony_special_54: -430368312090235869
+      Gluttony_special_55: 2561385905028881345
+      Gluttony_special_56: -1582905883709229932
+      Gluttony_special_57: 6190591242838696118
+      Gluttony_special_58: -5678492614033621146
+      Gluttony_special_59: 7699597723785856907
+      Gluttony_special_6: 5528442486111337971
+      Gluttony_special_60: -3477283790540315414
+      Gluttony_special_61: -8817890499221829594
+      Gluttony_special_62: -7304602695630084732
+      Gluttony_special_63: 5460508504938628087
+      Gluttony_special_64: -2269373769614921289
+      Gluttony_special_65: 7926853954864827156
+      Gluttony_special_66: -1990328227799247056
+      Gluttony_special_67: -6282810839782440313
+      Gluttony_special_68: 8067042754409705095
+      Gluttony_special_69: -6097815701778166164
+      Gluttony_special_7: -5986395989555177331
+      Gluttony_special_70: -3784756811807298213
+      Gluttony_special_71: -6717183190324999924
+      Gluttony_special_72: -7125513999074140037
+      Gluttony_special_73: -8351671296147072889
+      Gluttony_special_74: 8362849864606820249
+      Gluttony_special_75: 1523308647555120099
+      Gluttony_special_76: -7215691836604879590
+      Gluttony_special_77: -8853868924808660241
+      Gluttony_special_78: -7539168376857530365
+      Gluttony_special_79: -3566828677516454370
+      Gluttony_special_8: -1306598322837768393
+      Gluttony_special_80: 6526119752857488485
+      Gluttony_special_81: 4607183106983334718
+      Gluttony_special_82: -2678707594970068594
+      Gluttony_special_83: -3683247310012184899
+      Gluttony_special_84: 3478794198075360138
+      Gluttony_special_85: 4499857139979372234
+      Gluttony_special_86: 3681302977049823687
+      Gluttony_special_87: 5849390910839702645
+      Gluttony_special_88: -7027133311000545657
+      Gluttony_special_89: 4724100849178563194
+      Gluttony_special_9: -4091287819865589337
+      Gluttony_special_90: 787839880661619256
+      Gluttony_special_91: -5814241569770578866
+      Gluttony_special_92: 8745507400376659243
+      Gluttony_special_93: 3780432255819812666
+      Gluttony_special_94: -7759177919093963947
+      Gluttony_special_95: -2978393023781486902
+      Gluttony_special_96: 6266376481713506639
+      Gluttony_special_97: 7105795836183035403
+      Gluttony_special_98: 5097838789832044626
+      Gluttony_special_99: 7542431710103471105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

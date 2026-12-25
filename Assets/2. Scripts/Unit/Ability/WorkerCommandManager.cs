@@ -1,10 +1,11 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class WorkerCommandManager : MonoBehaviour
 {
     // 버튼 1: 철 캐기 명령
     public void CommandAllMineIron()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 0)) return;
         CommandAllWorkersToMine(ResourceType.Iron);
         ShowCommandMessage("모든 일꾼: 철 채집 시작!");
     }
@@ -12,6 +13,7 @@ public class WorkerCommandManager : MonoBehaviour
     // 버튼 2: 기름 캐기 명령
     public void CommandAllMineOil()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 1)) return;
         CommandAllWorkersToMine(ResourceType.Oil);
         ShowCommandMessage("모든 일꾼: 기름 채집 시작!");
     }
@@ -19,10 +21,11 @@ public class WorkerCommandManager : MonoBehaviour
     // 내부 로직: 공격 명령
     public void CommandAllAttack()
     {
+        if (Versus.Relay(NetCommand.Kind.WorkersAll, 2)) return;
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach (var worker in workers)
         {
-            if (worker.CompareTag("Player"))
+            if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 열외
                 if (worker.currentState == WorkerState.Building) continue;
@@ -39,7 +42,7 @@ public class WorkerCommandManager : MonoBehaviour
         WorkerAbility[] workers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
         foreach (var worker in workers)
         {
-            if (worker.CompareTag("Player"))
+            if (worker.CompareTag("Player") && !worker.IsMate)
             {
                 // 🏗️ 건설 중인 노동자는 건드리지 않음
                 if (worker.currentState == WorkerState.Building) continue;

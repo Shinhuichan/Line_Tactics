@@ -53,6 +53,20 @@ public class WorkerAbility : UnitAbility
     private ResourceType savedResourceBeforeSiege;  
     private bool wasSiegeMode = false;
     private WorkerState lastState = WorkerState.Idle;
+    // 실제로 짓거나 고친 마지막 때. 현장으로 가는 도중에 잠깐 멈춰도 망치질로 보이지 않게 그림이 본다.
+    private float workedAt = -10f;
+    private Vector3 restedAt;
+    private float restedFrom;
+    public bool Hammering
+    {
+        get
+        {
+            if (!Versus.Puppet) return Time.time - workedAt < 0.25f;
+            // 손님 화면에는 호스트의 공사 시각이 오지 않으므로, 한자리에 잠시 서 있으면 일하는 것으로 본다.
+            if ((transform.position - restedAt).sqrMagnitude > 0.01f) { restedAt = transform.position; restedFrom = Time.time; }
+            return Time.time - restedFrom > 0.6f;
+        }
+    }
 
     // 🤖 [신규] 스마트 기능 활성화 여부 (PlayerBot 등에서 강제로 켜고 싶을 때 사용)
     [Header("AI 설정")]
@@ -61,12 +75,18 @@ public class WorkerAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        currentState = WorkerState.Idle;
+        currentLoad = 0;
+        pendingResourceType = null;
+        targetConstructionSite = null;
+        EndRoadJob();
+        shelter = evacuatedFrom = null;
         currentMaxCapacity = 10; 
 
         // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)
         if (owner.CompareTag("Enemy"))
         {
-            isBotMode = true;
+            isBotMode = !Versus.Human("Enemy");
         }
 
         FindAndJoinNearestBase();
@@ -90,6 +110,12 @@ public class WorkerAbility : UnitAbility
                 bestBase = b;
             }
         }
+
+        // 생산 집결지를 거점으로 정해 두었으면 새 일꾼은 그곳에서 일한다.
+        var rally = owner.MyRally.Target;
+        if (rally != null && rally.isConstructed && rally.CompareTag(owner.tag) &&
+            (rally.HasIronNear || rally.HasOilNear))
+            bestBase = rally;
 
         if (bestBase != null)
         {
@@ -154,6 +180,7 @@ public class WorkerAbility : UnitAbility
             }
         }
         targetConstructionSite = null;
+        EndRoadJob();
         currentState = WorkerState.Idle;
         return false; 
     }
@@ -187,11 +214,25 @@ public class WorkerAbility : UnitAbility
         else currentMaxCapacity = oilCap;
     }
 
+    // 버티기와 대피(Game/WorkerShelter.cs)
+    [System.NonSerialized] public BaseController shelter, evacuatedFrom;
+
+    // 들어갈 거점으로 걸어가서 안으로 숨는다. 나오면 하던 일을 다시 한다.
+    private void ProcessShelter()
+    {
+        owner.isManualMove = true;
+        if (Vector3.Distance(transform.position, shelter.transform.position) > 1.6f) { MoveTowards(shelter.transform.position); return; }
+        currentState = WorkerState.Idle;
+        shelter.GarrisonUnit(owner);
+    }
+
     public override void OnUpdate()
     {
+        if (shelter != null && currentState != WorkerState.Building) { ProcessShelter(); return; }
         switch (currentState)
         {
             case WorkerState.Idle:
+                ResumeWork();
                 break;
             case WorkerState.MovingToResource:
                 ProcessMoveToResource();
@@ -213,35 +254,89 @@ public class WorkerAbility : UnitAbility
         }
     }
 
+    private float resumeTimer;
+
+    // 소속 거점이 채굴 중인데 손을 놓고 있으면 다시 일하러 간다.
+    private void ResumeWork()
+    {
+        resumeTimer += Time.deltaTime;
+        if (resumeTimer < 1f) return;
+        resumeTimer = 0f;
+        if (assignedBase == null || !assignedBase.isConstructed || assignedBase.currentTask == BaseTask.Idle) return;
+
+        ResourceType wanted = assignedBase.currentTask == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
+        ResourceType other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+        if (assignedBase.GetAvailableResource(wanted) != null) SetStateToMine(wanted);
+        else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
+    }
+
+    // 수리는 휴머닉만 한다. 데모닉 건물은 스스로 낫고, 엔젤릭은 보호막이 다시 찬다.
+    public bool CanRepair => owner != null && owner.unitType == UnitKinds.Worker(UnitRace.Humanic);
+    public BaseController RepairSite => currentState == WorkerState.Repairing && mendWork == null ? targetConstructionSite : null;
+    public UnitController MendWork => currentState == WorkerState.Repairing ? mendWork : null;
+    public BaseController RepairHome => currentState == WorkerState.Repairing ? repairHome : null;
+    private BaseController repairHome; // 수리 명령을 받은 거점: 거점부터, 그다음 인접한 길목 건물
+    [System.NonSerialized] public bool autoRepair; // 자동 수리로 보낸 일이면 위험할 때 스스로 물린다.
+    private UnitController mendWork;
+
+    public void StopRepair()
+    {
+        if (currentState != WorkerState.Repairing) return;
+        targetConstructionSite = null;
+        mendWork = null;
+        repairHome = null;
+        autoRepair = false;
+        currentState = WorkerState.Idle;
+        owner.isManualMove = false;
+        if (assignedBase != null) AutoMineFromBaseTask(assignedBase);
+    }
+
     public void SetStateToRepair(BaseController baseTarget)
     {
-        if (baseTarget == null) return;
+        if (baseTarget == null || !CanRepair) return;
 
-        targetConstructionSite = baseTarget; 
+        EndRoadJob();
+        mendWork = null;
+        autoRepair = false;
+        repairHome = baseTarget;
+        targetConstructionSite = baseTarget.currentHP < baseTarget.maxHP ? baseTarget : null; 
         currentState = WorkerState.Repairing;
         owner.isManualMove = true; 
     }
 
+    // 수리 명령은 거점을 먼저 고치고, 이어서 그 거점에 붙은 길목 건물을 적에게 가까운 것부터 고친다.
     void ProcessRepairing()
     {
-        if (targetConstructionSite == null || targetConstructionSite.currentHP >= targetConstructionSite.maxHP)
+        bool baseDone = targetConstructionSite == null || !targetConstructionSite.gameObject.activeInHierarchy ||
+                        targetConstructionSite.currentHP >= targetConstructionSite.maxHP;
+        bool wallDone = mendWork == null || mendWork.isDead || !mendWork.gameObject.activeSelf || mendWork.roadWork == null ||
+                        mendWork.currentHP >= mendWork.maxHP;
+        // 길목 건물을 고치는 중에 거점이 다시 상하면 거점으로 돌아간다.
+        bool homeFirst = mendWork != null && repairHome != null && repairHome.gameObject.activeInHierarchy &&
+                         repairHome.maxHP - repairHome.currentHP >= 50f && !repairHome.IsBeingRepaired;
+        if ((baseDone && wallDone) || homeFirst)
         {
-            targetConstructionSite = null;
-            
-            if (assignedBase != null)
-            {
-                BaseTask task = assignedBase.currentTask;
-                if (task == BaseTask.Iron) SetStateToMine(ResourceType.Iron);
-                else if (task == BaseTask.Oil) SetStateToMine(ResourceType.Oil);
-                else SetStateToIdle();
-            }
+            if (!RepairCare.Next(repairHome, this, out var site, out var wall)) { StopRepair(); return; }
+            targetConstructionSite = site;
+            mendWork = wall;
+        }
+
+        if (mendWork != null)
+        {
+            if (Vector3.Distance(transform.position, mendWork.transform.position) > 1.8f) MoveTowards(mendWork.transform.position);
             else
             {
-                SetStateToIdle();
+                owner.StopMoving();
+                workedAt = Time.time;
+                float had = mendWork.currentHP;
+                mendWork.Heal(MEND_RATE * Time.deltaTime, false);
+                mendWork.mendedAt = Time.time;
+                MatchStats.Of(owner.tag).repaired += Mathf.Max(0f, mendWork.currentHP - had);
             }
             return;
         }
 
+        if (targetConstructionSite == null) return;
         float dist = Vector3.Distance(transform.position, targetConstructionSite.transform.position);
         
         if (dist > interactionRange)
@@ -250,8 +345,12 @@ public class WorkerAbility : UnitAbility
         }
         else
         {
+            workedAt = Time.time;
             float repairAmount = 100f * Time.deltaTime;
+            float before = targetConstructionSite.currentHP;
             targetConstructionSite.Repair(repairAmount);
+            MatchStats.Of(owner.tag).repaired += Mathf.Max(0f, targetConstructionSite.currentHP - before);
+            targetConstructionSite.workerRepairAt = Time.time;
         }
     }
 
@@ -414,8 +513,15 @@ public class WorkerAbility : UnitAbility
             return;
         }
 
+        // 버티기에서 나왔거나 밀려난 일꾼은 자원까지 다시 걸어간다.
+        if (GetDistanceToTargetEdge(targetNodeTransform) > interactionRange + 1f)
+        {
+            currentState = WorkerState.MovingToResource;
+            return;
+        }
+
         miningTimer += Time.deltaTime;
-        if (miningTimer >= miningDuration)
+        if (miningTimer >= miningDuration * (UnitController.Researched("WHIP", tag) ? 0.8f : 1f))
         {
             miningTimer = 0f;
             int power = (targetResourceType == ResourceType.Iron) ? ironMiningPower : oilMiningPower;
@@ -496,18 +602,29 @@ public class WorkerAbility : UnitAbility
         }
     }
 
+    public bool IsMate => owner != null && owner.mate;
+
     void DepositResource()
     {
-        if (owner.CompareTag("Player"))
+        var partner = owner.mate ? TeamMate.Of(owner.tag) : null;
+        if (partner != null) // 팀원의 일꾼은 팀원의 자원이 된다.
+        {
+            int gainedIron = heldResourceType == ResourceType.Iron ? currentLoad : 0, gainedOil = currentLoad - gainedIron;
+            MatchStats.Gather(owner.tag, gainedIron, gainedOil);
+            partner.Deposit(gainedIron, gainedOil);
+        }
+        else if (owner.CompareTag("Player"))
         {
             if (ResourceManager.I != null) 
             {
+                MatchStats.Gather("Player", heldResourceType == ResourceType.Iron ? currentLoad : 0, heldResourceType == ResourceType.Iron ? 0 : currentLoad);
                 if(heldResourceType == ResourceType.Iron) ResourceManager.I.AddResource(currentLoad, 0);
                 else ResourceManager.I.AddResource(0, currentLoad);
             }
         }
         else if (owner.CompareTag("Enemy") && EnemyResourceManager.I != null)
         {
+             MatchStats.Gather("Enemy", heldResourceType == ResourceType.Iron ? currentLoad : 0, heldResourceType == ResourceType.Iron ? 0 : currentLoad);
              if(heldResourceType == ResourceType.Iron) EnemyResourceManager.I.AddResource(currentLoad, 0);
              else EnemyResourceManager.I.AddResource(0, currentLoad);
         }
@@ -623,6 +740,7 @@ public class WorkerAbility : UnitAbility
 
     public void SetStateToBuild(BaseController site)
     {
+        EndRoadJob();
         targetConstructionSite = site;
         currentState = WorkerState.Building;
         owner.isManualMove = true; 
@@ -631,9 +749,10 @@ public class WorkerAbility : UnitAbility
     // 🏗️ [핵심 수정] 건설 완료 시 처리 로직 개선
     void ProcessBuilding()
     {
+        if (roadTarget != null) { ProcessRoadJob(); return; }
         if (targetConstructionSite == null)
         {
-            currentState = WorkerState.Idle;
+            SetStateToIdle();
             return;
         }
 
@@ -643,6 +762,8 @@ public class WorkerAbility : UnitAbility
             BaseController newBase = targetConstructionSite;
             TransferBase(newBase);
             targetConstructionSite = null;
+            // 건설 상태에서는 채굴 명령이 무시되므로 먼저 건설을 끝낸다.
+            currentState = WorkerState.Idle;
 
             // 2. 강제 채굴 시작 (기지 명령 따름)
             // 우선순위: 기지 명령(Oil/Iron) -> Iron(기본)
@@ -669,7 +790,115 @@ public class WorkerAbility : UnitAbility
         }
         else
         {
+            workedAt = Time.time;
             targetConstructionSite.Construct(Time.deltaTime);
+        }
+    }
+
+    // 길목 건물 공사: 자리까지 가서 짓고, 끝나면 하던 곳으로 돌아간다.
+    private UnitController roadTarget;
+    private RoadWorks.Segment roadJob;
+    private Vector3 jobHome;
+    private WorkerState jobFrom;
+    private ResourceType jobResource;
+    private bool goingBack;
+
+    public bool Builds(UnitController work) => roadTarget == work && !goingBack && currentState == WorkerState.Building;
+    private const float MEND_RATE = 60f;
+    public bool Free => currentState != WorkerState.Building && currentState != WorkerState.Repairing &&
+                        currentState != WorkerState.Attack && shelter == null;
+
+    public void StartRoadJob(RoadWorks.Segment seg, UnitController work)
+    {
+        jobHome = transform.position;
+        jobFrom = currentState;
+        jobResource = targetResourceType;
+        roadJob = seg;
+        roadTarget = work;
+        goingBack = false;
+        targetConstructionSite = null;
+        currentState = WorkerState.Building;
+        owner.isManualMove = true;
+    }
+
+    // ───────── 멀티 대전: 호스트가 보내고, 상대·관전 화면이 그대로 놓는다 ─────────
+    public void WriteNet(System.IO.BinaryWriter w, string mine)
+    {
+        byte Place(BaseController b) => b == null ? (byte)255 : (byte)NetPlace.Of(b.transform.position, mine);
+        w.Write((byte)currentState);
+        w.Write((byte)((int)targetResourceType | (int)heldResourceType << 1 | (evacuatedFrom != null ? 4 : 0) | (goingBack ? 8 : 0)));
+        w.Write((byte)Mathf.Clamp(currentLoad, 0, 255));
+        w.Write((byte)Mathf.Clamp(currentMaxCapacity, 0, 255));
+        w.Write(Place(assignedBase));
+        w.Write(Place(targetConstructionSite));
+        w.Write(Place(RepairHome));
+        var wall = currentState == WorkerState.Repairing ? mendWork : roadTarget;
+        w.Write(wall != null && wall.roadWork != null ? (byte)NetPlace.Road(RoadWorks.Segments.IndexOf(wall.roadWork), mine) : (byte)255);
+    }
+
+    // worker가 없어도(받은 유닛을 못 만들었어도) 읽을 만큼은 읽는다.
+    public static void ReadNet(System.IO.BinaryReader r, WorkerAbility worker)
+    {
+        int state = r.ReadByte(), flags = r.ReadByte(), load = r.ReadByte(), capacity = r.ReadByte();
+        int home = r.ReadByte(), site = r.ReadByte(), repair = r.ReadByte(), road = r.ReadByte();
+        if (worker != null) worker.Mirror(state, flags, load, capacity, home, site, repair, road);
+    }
+
+    private void Mirror(int state, int flags, int load, int capacity, int home, int site, int repair, int road)
+    {
+        currentState = (WorkerState)state;
+        targetResourceType = (ResourceType)(flags & 1);
+        heldResourceType = (ResourceType)(flags >> 1 & 1);
+        goingBack = (flags & 8) != 0;
+        currentLoad = load;
+        currentMaxCapacity = capacity;
+        var place = NetPlace.Base(home);
+        if (place != null && !place.CompareTag(tag)) place = null;
+        evacuatedFrom = (flags & 4) != 0 ? place : null;
+        if (place != assignedBase)
+        {
+            if (assignedBase != null) assignedBase.assignedWorkers.Remove(this);
+            assignedBase = place;
+            if (place != null && !place.assignedWorkers.Contains(this)) place.assignedWorkers.Add(this);
+        }
+        targetConstructionSite = NetPlace.Base(site);
+        repairHome = NetPlace.Base(repair);
+        var wall = road < RoadWorks.Segments.Count ? RoadWorks.Segments[road].work : null;
+        mendWork = currentState == WorkerState.Repairing ? wall : null;
+        roadTarget = currentState == WorkerState.Repairing ? null : wall;
+        if (roadTarget != null) RoadWorks.Segments[road].builder = this;
+    }
+
+    private void EndRoadJob()
+    {
+        roadTarget = null;
+        roadJob = null;
+        goingBack = false;
+    }
+
+    private void ProcessRoadJob()
+    {
+        if (!goingBack)
+        {
+            // 다 지었거나, 부서졌거나, 헐렸으면 돌아간다.
+            if (roadJob.work != roadTarget || !roadJob.Occupied || !roadTarget.UnderConstruction) goingBack = true;
+            else if (Vector3.Distance(transform.position, roadJob.at) > 1.8f) MoveTowards(roadJob.at);
+            else { owner.StopMoving(); workedAt = Time.time; roadTarget.Construct(Time.deltaTime); }
+            return;
+        }
+        // 캐던 일꾼은 하던 자원으로, 쉬던 일꾼은 서 있던 자리로 돌아간다.
+        if (jobFrom == WorkerState.MovingToResource || jobFrom == WorkerState.Mining || jobFrom == WorkerState.ReturningToBase)
+        {
+            EndRoadJob();
+            currentState = WorkerState.Idle;
+            SetStateToMine(jobResource);
+        }
+        else if (Vector3.Distance(transform.position, jobHome) > 1f) MoveTowards(jobHome);
+        else
+        {
+            EndRoadJob();
+            owner.StopMoving();
+            SetStateToIdle();
         }
     }
 

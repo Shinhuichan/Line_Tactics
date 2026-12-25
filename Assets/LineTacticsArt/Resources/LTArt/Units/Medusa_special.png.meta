@@ -1,0 +1,2509 @@
+fileFormatVersion: 2
+guid: b695297e8b2d24c4f829934362c2c54e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6250837416550972966
+    second: Medusa_special_0
+  - first:
+      213: -6468655293740619295
+    second: Medusa_special_1
+  - first:
+      213: 8146811818800201063
+    second: Medusa_special_2
+  - first:
+      213: -6548662895615269895
+    second: Medusa_special_3
+  - first:
+      213: -5948529351197754131
+    second: Medusa_special_4
+  - first:
+      213: 6316801955611396623
+    second: Medusa_special_5
+  - first:
+      213: 9027083526334664899
+    second: Medusa_special_6
+  - first:
+      213: 4425760816201690274
+    second: Medusa_special_7
+  - first:
+      213: 7227269570841289201
+    second: Medusa_special_8
+  - first:
+      213: 173305367126399711
+    second: Medusa_special_9
+  - first:
+      213: -2222970587165606613
+    second: Medusa_special_10
+  - first:
+      213: 6763420132321941166
+    second: Medusa_special_11
+  - first:
+      213: -7717609733691838720
+    second: Medusa_special_12
+  - first:
+      213: -4764234512317556315
+    second: Medusa_special_13
+  - first:
+      213: 5274335885325708022
+    second: Medusa_special_14
+  - first:
+      213: -1154316363263423872
+    second: Medusa_special_15
+  - first:
+      213: -9080937824534283607
+    second: Medusa_special_16
+  - first:
+      213: 2927419663854219765
+    second: Medusa_special_17
+  - first:
+      213: -5396834482173755277
+    second: Medusa_special_18
+  - first:
+      213: -4864308474207270879
+    second: Medusa_special_19
+  - first:
+      213: -2812430978019231386
+    second: Medusa_special_20
+  - first:
+      213: 4968330508006527988
+    second: Medusa_special_21
+  - first:
+      213: -3499983750757657861
+    second: Medusa_special_22
+  - first:
+      213: -8952145981478755349
+    second: Medusa_special_23
+  - first:
+      213: -528202699697706231
+    second: Medusa_special_24
+  - first:
+      213: 1251016732721912344
+    second: Medusa_special_25
+  - first:
+      213: 3217208882745509984
+    second: Medusa_special_26
+  - first:
+      213: -2769747065545958518
+    second: Medusa_special_27
+  - first:
+      213: 7628738097286013567
+    second: Medusa_special_28
+  - first:
+      213: -7689672902438308990
+    second: Medusa_special_29
+  - first:
+      213: 1926580095345529769
+    second: Medusa_special_30
+  - first:
+      213: 5537282173549925472
+    second: Medusa_special_31
+  - first:
+      213: -5440923364342338476
+    second: Medusa_special_32
+  - first:
+      213: -5903972720869893351
+    second: Medusa_special_33
+  - first:
+      213: -6847138735734914385
+    second: Medusa_special_34
+  - first:
+      213: -1249164176884909198
+    second: Medusa_special_35
+  - first:
+      213: 330897377890441447
+    second: Medusa_special_36
+  - first:
+      213: 5430875451250303389
+    second: Medusa_special_37
+  - first:
+      213: -114438472502616712
+    second: Medusa_special_38
+  - first:
+      213: -7686392176881844230
+    second: Medusa_special_39
+  - first:
+      213: 6292857017999360037
+    second: Medusa_special_40
+  - first:
+      213: -3807102685654302547
+    second: Medusa_special_41
+  - first:
+      213: 5900347919494088309
+    second: Medusa_special_42
+  - first:
+      213: -5031717721743473010
+    second: Medusa_special_43
+  - first:
+      213: 3431545114300779808
+    second: Medusa_special_44
+  - first:
+      213: -4875741648367034683
+    second: Medusa_special_45
+  - first:
+      213: -7002873397487371567
+    second: Medusa_special_46
+  - first:
+      213: 88759043678156315
+    second: Medusa_special_47
+  - first:
+      213: 1959318591902091829
+    second: Medusa_special_48
+  - first:
+      213: -6526337668241946557
+    second: Medusa_special_49
+  - first:
+      213: -6528596365667132958
+    second: Medusa_special_50
+  - first:
+      213: 6406228344287957295
+    second: Medusa_special_51
+  - first:
+      213: 1192960721060045713
+    second: Medusa_special_52
+  - first:
+      213: -8302068845067537513
+    second: Medusa_special_53
+  - first:
+      213: -551448205731006058
+    second: Medusa_special_54
+  - first:
+      213: 1410376672198503700
+    second: Medusa_special_55
+  - first:
+      213: 1312813110777584359
+    second: Medusa_special_56
+  - first:
+      213: -7881165020747470078
+    second: Medusa_special_57
+  - first:
+      213: -2865669906203638321
+    second: Medusa_special_58
+  - first:
+      213: -8731422386057837549
+    second: Medusa_special_59
+  - first:
+      213: 6193296950128877193
+    second: Medusa_special_60
+  - first:
+      213: -1919619752013215230
+    second: Medusa_special_61
+  - first:
+      213: -5861497143775260457
+    second: Medusa_special_62
+  - first:
+      213: -2955388416416927296
+    second: Medusa_special_63
+  - first:
+      213: 8555343886556543632
+    second: Medusa_special_64
+  - first:
+      213: -8868898822681570303
+    second: Medusa_special_65
+  - first:
+      213: -6288276657159734820
+    second: Medusa_special_66
+  - first:
+      213: -4543576653308746069
+    second: Medusa_special_67
+  - first:
+      213: 3843532750820776507
+    second: Medusa_special_68
+  - first:
+      213: 546248440124533884
+    second: Medusa_special_69
+  - first:
+      213: -689141959562529652
+    second: Medusa_special_70
+  - first:
+      213: 3067039847374869344
+    second: Medusa_special_71
+  - first:
+      213: -5981602681322547117
+    second: Medusa_special_72
+  - first:
+      213: -988878873326593115
+    second: Medusa_special_73
+  - first:
+      213: 1151224183376887709
+    second: Medusa_special_74
+  - first:
+      213: -3755838212603008023
+    second: Medusa_special_75
+  - first:
+      213: -1488809404135891082
+    second: Medusa_special_76
+  - first:
+      213: -2161668725604392939
+    second: Medusa_special_77
+  - first:
+      213: -6764591379866073132
+    second: Medusa_special_78
+  - first:
+      213: -4069776734753425446
+    second: Medusa_special_79
+  - first:
+      213: 7848135075063378250
+    second: Medusa_special_80
+  - first:
+      213: 4597725453209278757
+    second: Medusa_special_81
+  - first:
+      213: 8124780411254221467
+    second: Medusa_special_82
+  - first:
+      213: 7527632371186399676
+    second: Medusa_special_83
+  - first:
+      213: -5596345855445962377
+    second: Medusa_special_84
+  - first:
+      213: 5313413295634028328
+    second: Medusa_special_85
+  - first:
+      213: -450180347954096059
+    second: Medusa_special_86
+  - first:
+      213: -1568091458240140847
+    second: Medusa_special_87
+  - first:
+      213: -832262810427854636
+    second: Medusa_special_88
+  - first:
+      213: -2488988686492353589
+    second: Medusa_special_89
+  - first:
+      213: -1734382218392145096
+    second: Medusa_special_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Medusa_special_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 2048
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ebd32138f6fb650800000000000000
+      internalID: 6250837416550972966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_1
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 2048
+        width: 76
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9e3226848ba36a0800000000000000
+      internalID: -6468655293740619295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_2
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 2048
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d3a8f7f2a4f0170800000000000000
+      internalID: 8146811818800201063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 2048
+        width: 88
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f32211fac97e15a0800000000000000
+      internalID: -6548662895615269895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_4
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2048
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec7fdd5214927da0800000000000000
+      internalID: -5948529351197754131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_5
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 2043
+        width: 86
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ac5b829e9c9a750800000000000000
+      internalID: 6316801955611396623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_6
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 2043
+        width: 86
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c055f0c3a4a64d70800000000000000
+      internalID: 9027083526334664899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_7
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 2008
+        width: 86
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac6b8e73067b6d30800000000000000
+      internalID: 4425760816201690274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_8
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 2002
+        width: 84
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f12cf9026b6c4460800000000000000
+      internalID: 7227269570841289201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_9
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 2048
+        width: 70
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdadc3d2054b76200800000000000000
+      internalID: 173305367126399711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_10
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 2018
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d3add570c6621e0800000000000000
+      internalID: -2222970587165606613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_11
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 2015
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea656c5b6ce7cdd50800000000000000
+      internalID: 6763420132321941166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_12
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1768
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f633c36da85e490800000000000000
+      internalID: -7717609733691838720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_13
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1768
+        width: 77
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9d7aaf3f902edb0800000000000000
+      internalID: -4764234512317556315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_14
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1768
+        width: 85
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa2fe60b84323940800000000000000
+      internalID: 5274335885325708022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_15
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1768
+        width: 86
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a4349226b0bffe0800000000000000
+      internalID: -1154316363263423872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_16
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1768
+        width: 105
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aab93559270af180800000000000000
+      internalID: -9080937824534283607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_17
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 1768
+        width: 117
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f136849ca840a820800000000000000
+      internalID: 2927419663854219765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_18
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1768
+        width: 116
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3704472d1a79a15b0800000000000000
+      internalID: -5396834482173755277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_19
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 1746
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12804f407318e7cb0800000000000000
+      internalID: -4864308474207270879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_20
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 1768
+        width: 115
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669fbd72dec38f8d0800000000000000
+      internalID: -2812430978019231386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_21
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 1739
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f31770164e03f440800000000000000
+      internalID: 4968330508006527988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_22
+      rect:
+        serializedVersion: 2
+        x: 2345
+        y: 1732
+        width: 115
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf25378825f8d6fc0800000000000000
+      internalID: -3499983750757657861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_23
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 1768
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3a48c09a693c380800000000000000
+      internalID: -8952145981478755349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_24
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1748
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bad1371727ba8f0800000000000000
+      internalID: -528202699697706231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1487
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a95f917118c5110800000000000000
+      internalID: 1251016732721912344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_26
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1487
+        width: 79
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0680740fe62d5ac20800000000000000
+      internalID: 3217208882745509984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_27
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1487
+        width: 89
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd378f7b1ef89d0800000000000000
+      internalID: -2769747065545958518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_28
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1487
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72e83571e8bed960800000000000000
+      internalID: 7628738097286013567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_29
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 1487
+        width: 125
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283b733ac3bc84590800000000000000
+      internalID: -7689672902438308990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_30
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1487
+        width: 146
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a39866a3669cba10800000000000000
+      internalID: 1926580095345529769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_31
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1487
+        width: 146
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064db8f8cc068dc40800000000000000
+      internalID: 5537282173549925472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_32
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 1487
+        width: 144
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c60420705fd74b0800000000000000
+      internalID: -5440923364342338476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_33
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 1484
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b14f84710e01ea0800000000000000
+      internalID: -5903972720869893351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_34
+      rect:
+        serializedVersion: 2
+        x: 2341
+        y: 1477
+        width: 136
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa204b8f8931af0a0800000000000000
+      internalID: -6847138735734914385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_35
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 1487
+        width: 74
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bb1aaacc31aaee0800000000000000
+      internalID: -1249164176884909198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_36
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1207
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8944a7965979400800000000000000
+      internalID: 330897377890441447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_37
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1208
+        width: 72
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91e92be2785e5b40800000000000000
+      internalID: 5430875451250303389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_38
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1208
+        width: 79
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dd7d9c0de696ef0800000000000000
+      internalID: -114438472502616712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_39
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1208
+        width: 85
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affbd941a03745590800000000000000
+      internalID: -7686392176881844230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_40
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1208
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5200d2ced18b45750800000000000000
+      internalID: 6292857017999360037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_41
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 1208
+        width: 118
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0c32e37447a2bc0800000000000000
+      internalID: -3807102685654302547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_42
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1208
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57609a0eb2f32e150800000000000000
+      internalID: 5900347919494088309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_43
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 1208
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e864179246fbb2ab0800000000000000
+      internalID: -5031717721743473010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_44
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 1208
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d00a0b91c4f9f20800000000000000
+      internalID: 3431545114300779808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_45
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 1207
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce5188bdc2e55cb0800000000000000
+      internalID: -4875741648367034683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_46
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 927
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da7bbf6fbbc0de90800000000000000
+      internalID: -7002873397487371567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_47
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 928
+        width: 76
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b163a0541e55b3100800000000000000
+      internalID: 88759043678156315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_48
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 928
+        width: 86
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a8420e0e5e03b10800000000000000
+      internalID: 1959318591902091829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_49
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 928
+        width: 88
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3480030087acd65a0800000000000000
+      internalID: -6526337668241946557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_50
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 928
+        width: 87
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e911860234c565a0800000000000000
+      internalID: -6528596365667132958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_51
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 928
+        width: 86
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21925bccbe77e850800000000000000
+      internalID: 6406228344287957295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_52
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 928
+        width: 86
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19327c9847f3e8010800000000000000
+      internalID: 1192960721060045713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_53
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 928
+        width: 86
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79379e42f5029cc80800000000000000
+      internalID: -8302068845067537513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_54
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 928
+        width: 84
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699706157ccd858f0800000000000000
+      internalID: -551448205731006058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_55
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 927
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41da3e16c1aa29310800000000000000
+      internalID: 1410376672198503700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_56
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 647
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea9f54919c083210800000000000000
+      internalID: 1312813110777584359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_57
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 648
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bec1a7b2a70a290800000000000000
+      internalID: -7881165020747470078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_58
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 648
+        width: 85
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5843d37681b38d0800000000000000
+      internalID: -2865669906203638321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_59
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 648
+        width: 86
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3140127d991c3d680800000000000000
+      internalID: -8731422386057837549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_60
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 648
+        width: 104
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e11fc33c203f550800000000000000
+      internalID: 6193296950128877193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_61
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 648
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20acd6191042c55e0800000000000000
+      internalID: -1919619752013215230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_62
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 648
+        width: 116
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d01f4d3767c7aea0800000000000000
+      internalID: -5861497143775260457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_63
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 648
+        width: 115
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c13a22c4e95cf6d0800000000000000
+      internalID: -2955388416416927296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_64
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 648
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a3389cfefaab670800000000000000
+      internalID: 8555343886556543632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_65
+      rect:
+        serializedVersion: 2
+        x: 2622
+        y: 647
+        width: 71
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1045f2d92875be480800000000000000
+      internalID: -8868898822681570303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_66
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 367
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9fc9072bd8bb8a0800000000000000
+      internalID: -6288276657159734820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_67
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 367
+        width: 79
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba626c15b19f1f0c0800000000000000
+      internalID: -4543576653308746069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_68
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 367
+        width: 89
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a90474ca8f65530800000000000000
+      internalID: 3843532750820776507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_69
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 366
+        width: 95
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cebb8ef0aa49700800000000000000
+      internalID: 546248440124533884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_70
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 366
+        width: 126
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84757cf90daf66f0800000000000000
+      internalID: -689141959562529652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_71
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 366
+        width: 146
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0635fb6cd70509a20800000000000000
+      internalID: 3067039847374869344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_72
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 366
+        width: 146
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358de30ad041dfca0800000000000000
+      internalID: -5981602681322547117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_73
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 366
+        width: 144
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abda7d67ebc642f0800000000000000
+      internalID: -988878873326593115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_74
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 364
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb40b9b48f9ff00800000000000000
+      internalID: 1151224183376887709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_75
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 357
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eba5ff7b0590ebc0800000000000000
+      internalID: -3755838212603008023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_76
+      rect:
+        serializedVersion: 2
+        x: 2306
+        y: 367
+        width: 113
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f18382cbfa65be0800000000000000
+      internalID: -1488809404135891082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_77
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 367
+        width: 73
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51067404fb53002e0800000000000000
+      internalID: -2161668725604392939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_78
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 88
+        width: 66
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7c968faf75f12a0800000000000000
+      internalID: -6764591379866073132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_79
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 88
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad77fd15f9f3587c0800000000000000
+      internalID: -4069776734753425446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_80
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 88
+        width: 79
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41bf62054d2aec60800000000000000
+      internalID: 7848135075063378250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_81
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 88
+        width: 85
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5299f4d90f66ecf30800000000000000
+      internalID: 4597725453209278757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_82
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 88
+        width: 106
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a2cd2bcb401c070800000000000000
+      internalID: 8124780411254221467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_83
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 88
+        width: 118
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9fb4c22c5877860800000000000000
+      internalID: 7527632371186399676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_84
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 88
+        width: 118
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771f9ed5819c552b0800000000000000
+      internalID: -5596345855445962377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_85
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 66
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8279a1f9d390db940800000000000000
+      internalID: 5313413295634028328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_86
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 88
+        width: 116
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5489553db53a0c9f0800000000000000
+      internalID: -450180347954096059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_87
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 59
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9a54870250d3ae0800000000000000
+      internalID: -1568091458240140847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_88
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 52
+        width: 113
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0fda822653374f0800000000000000
+      internalID: -832262810427854636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_89
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 88
+        width: 66
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb38a31af5557dd0800000000000000
+      internalID: -2488988686492353589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Medusa_special_90
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 68
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8337bffbf8c3ee7e0800000000000000
+      internalID: -1734382218392145096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Medusa_special_0: 6250837416550972966
+      Medusa_special_1: -6468655293740619295
+      Medusa_special_10: -2222970587165606613
+      Medusa_special_11: 6763420132321941166
+      Medusa_special_12: -7717609733691838720
+      Medusa_special_13: -4764234512317556315
+      Medusa_special_14: 5274335885325708022
+      Medusa_special_15: -1154316363263423872
+      Medusa_special_16: -9080937824534283607
+      Medusa_special_17: 2927419663854219765
+      Medusa_special_18: -5396834482173755277
+      Medusa_special_19: -4864308474207270879
+      Medusa_special_2: 8146811818800201063
+      Medusa_special_20: -2812430978019231386
+      Medusa_special_21: 4968330508006527988
+      Medusa_special_22: -3499983750757657861
+      Medusa_special_23: -8952145981478755349
+      Medusa_special_24: -528202699697706231
+      Medusa_special_25: 1251016732721912344
+      Medusa_special_26: 3217208882745509984
+      Medusa_special_27: -2769747065545958518
+      Medusa_special_28: 7628738097286013567
+      Medusa_special_29: -7689672902438308990
+      Medusa_special_3: -6548662895615269895
+      Medusa_special_30: 1926580095345529769
+      Medusa_special_31: 5537282173549925472
+      Medusa_special_32: -5440923364342338476
+      Medusa_special_33: -5903972720869893351
+      Medusa_special_34: -6847138735734914385
+      Medusa_special_35: -1249164176884909198
+      Medusa_special_36: 330897377890441447
+      Medusa_special_37: 5430875451250303389
+      Medusa_special_38: -114438472502616712
+      Medusa_special_39: -7686392176881844230
+      Medusa_special_4: -5948529351197754131
+      Medusa_special_40: 6292857017999360037
+      Medusa_special_41: -3807102685654302547
+      Medusa_special_42: 5900347919494088309
+      Medusa_special_43: -5031717721743473010
+      Medusa_special_44: 3431545114300779808
+      Medusa_special_45: -4875741648367034683
+      Medusa_special_46: -7002873397487371567
+      Medusa_special_47: 88759043678156315
+      Medusa_special_48: 1959318591902091829
+      Medusa_special_49: -6526337668241946557
+      Medusa_special_5: 6316801955611396623
+      Medusa_special_50: -6528596365667132958
+      Medusa_special_51: 6406228344287957295
+      Medusa_special_52: 1192960721060045713
+      Medusa_special_53: -8302068845067537513
+      Medusa_special_54: -551448205731006058
+      Medusa_special_55: 1410376672198503700
+      Medusa_special_56: 1312813110777584359
+      Medusa_special_57: -7881165020747470078
+      Medusa_special_58: -2865669906203638321
+      Medusa_special_59: -8731422386057837549
+      Medusa_special_6: 9027083526334664899
+      Medusa_special_60: 6193296950128877193
+      Medusa_special_61: -1919619752013215230
+      Medusa_special_62: -5861497143775260457
+      Medusa_special_63: -2955388416416927296
+      Medusa_special_64: 8555343886556543632
+      Medusa_special_65: -8868898822681570303
+      Medusa_special_66: -6288276657159734820
+      Medusa_special_67: -4543576653308746069
+      Medusa_special_68: 3843532750820776507
+      Medusa_special_69: 546248440124533884
+      Medusa_special_7: 4425760816201690274
+      Medusa_special_70: -689141959562529652
+      Medusa_special_71: 3067039847374869344
+      Medusa_special_72: -5981602681322547117
+      Medusa_special_73: -988878873326593115
+      Medusa_special_74: 1151224183376887709
+      Medusa_special_75: -3755838212603008023
+      Medusa_special_76: -1488809404135891082
+      Medusa_special_77: -2161668725604392939
+      Medusa_special_78: -6764591379866073132
+      Medusa_special_79: -4069776734753425446
+      Medusa_special_8: 7227269570841289201
+      Medusa_special_80: 7848135075063378250
+      Medusa_special_81: 4597725453209278757
+      Medusa_special_82: 8124780411254221467
+      Medusa_special_83: 7527632371186399676
+      Medusa_special_84: -5596345855445962377
+      Medusa_special_85: 5313413295634028328
+      Medusa_special_86: -450180347954096059
+      Medusa_special_87: -1568091458240140847
+      Medusa_special_88: -832262810427854636
+      Medusa_special_89: -2488988686492353589
+      Medusa_special_9: 173305367126399711
+      Medusa_special_90: -1734382218392145096
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,4875 @@
+fileFormatVersion: 2
+guid: 7bd60e4c2512afa48942a1745f02efd5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3407042413518375783
+    second: Bomber_special_0
+  - first:
+      213: 4797603161484774143
+    second: Bomber_special_1
+  - first:
+      213: 5363412938397935475
+    second: Bomber_special_2
+  - first:
+      213: -8169249314618954995
+    second: Bomber_special_3
+  - first:
+      213: 3973759038151512262
+    second: Bomber_special_4
+  - first:
+      213: -7452709280024850723
+    second: Bomber_special_5
+  - first:
+      213: 8259982604543542905
+    second: Bomber_special_6
+  - first:
+      213: 5531739809450764242
+    second: Bomber_special_7
+  - first:
+      213: -1352154405308052711
+    second: Bomber_special_8
+  - first:
+      213: 6608944022777657162
+    second: Bomber_special_9
+  - first:
+      213: 6496364966250060161
+    second: Bomber_special_10
+  - first:
+      213: 2055578357476671334
+    second: Bomber_special_11
+  - first:
+      213: -5174352953827830116
+    second: Bomber_special_12
+  - first:
+      213: -6990395691401155409
+    second: Bomber_special_13
+  - first:
+      213: 7246934141516071402
+    second: Bomber_special_14
+  - first:
+      213: 2247695279625955575
+    second: Bomber_special_15
+  - first:
+      213: -3680129718414860049
+    second: Bomber_special_16
+  - first:
+      213: 4355613559758488530
+    second: Bomber_special_17
+  - first:
+      213: -1813452794611030792
+    second: Bomber_special_18
+  - first:
+      213: 1590596275666888130
+    second: Bomber_special_19
+  - first:
+      213: -198618721597143251
+    second: Bomber_special_20
+  - first:
+      213: -4007791891430939100
+    second: Bomber_special_21
+  - first:
+      213: 3960854593829892988
+    second: Bomber_special_22
+  - first:
+      213: 3221289967731716647
+    second: Bomber_special_23
+  - first:
+      213: -3948386578460473166
+    second: Bomber_special_24
+  - first:
+      213: 8862860601115157671
+    second: Bomber_special_25
+  - first:
+      213: 2133658439375410645
+    second: Bomber_special_26
+  - first:
+      213: 7884095120118113543
+    second: Bomber_special_27
+  - first:
+      213: 5112488374587889700
+    second: Bomber_special_28
+  - first:
+      213: -7318781509679932151
+    second: Bomber_special_29
+  - first:
+      213: 5658904058509703177
+    second: Bomber_special_30
+  - first:
+      213: -5878148493319185961
+    second: Bomber_special_31
+  - first:
+      213: 8184840396666676696
+    second: Bomber_special_32
+  - first:
+      213: 7867688203778164058
+    second: Bomber_special_33
+  - first:
+      213: -6071781945637585665
+    second: Bomber_special_34
+  - first:
+      213: -2181604763134280437
+    second: Bomber_special_35
+  - first:
+      213: -6449238625719472564
+    second: Bomber_special_36
+  - first:
+      213: -6726928684335052636
+    second: Bomber_special_37
+  - first:
+      213: -7270369595539956554
+    second: Bomber_special_38
+  - first:
+      213: 4400454453620645947
+    second: Bomber_special_39
+  - first:
+      213: 6268923204109683819
+    second: Bomber_special_40
+  - first:
+      213: 2051705343225506245
+    second: Bomber_special_41
+  - first:
+      213: 5052034930004233362
+    second: Bomber_special_42
+  - first:
+      213: -55373407575629982
+    second: Bomber_special_43
+  - first:
+      213: 8123445895598946087
+    second: Bomber_special_44
+  - first:
+      213: 6680792993383809643
+    second: Bomber_special_45
+  - first:
+      213: -8937652713505234742
+    second: Bomber_special_46
+  - first:
+      213: -3749084909692725683
+    second: Bomber_special_47
+  - first:
+      213: -2076770630505046236
+    second: Bomber_special_48
+  - first:
+      213: -8891419034593076377
+    second: Bomber_special_49
+  - first:
+      213: 6817433080033670438
+    second: Bomber_special_50
+  - first:
+      213: 3477674598818839532
+    second: Bomber_special_51
+  - first:
+      213: 6528478226624670426
+    second: Bomber_special_52
+  - first:
+      213: 3923610270920807067
+    second: Bomber_special_53
+  - first:
+      213: -2736890367264298498
+    second: Bomber_special_54
+  - first:
+      213: 3530263145538351669
+    second: Bomber_special_55
+  - first:
+      213: -7322716610017381392
+    second: Bomber_special_56
+  - first:
+      213: 6270159765698131022
+    second: Bomber_special_57
+  - first:
+      213: 1725617174481387620
+    second: Bomber_special_58
+  - first:
+      213: 6552640457729363468
+    second: Bomber_special_59
+  - first:
+      213: -4789823642096302377
+    second: Bomber_special_60
+  - first:
+      213: -3054785332781154913
+    second: Bomber_special_61
+  - first:
+      213: -3794993175771001223
+    second: Bomber_special_62
+  - first:
+      213: 4588613078046107514
+    second: Bomber_special_63
+  - first:
+      213: 8351307516888598040
+    second: Bomber_special_64
+  - first:
+      213: 3889595475368471901
+    second: Bomber_special_65
+  - first:
+      213: 1462215437331284964
+    second: Bomber_special_66
+  - first:
+      213: 6415654247216803406
+    second: Bomber_special_67
+  - first:
+      213: 4933485310713768619
+    second: Bomber_special_68
+  - first:
+      213: 2726883487098115478
+    second: Bomber_special_69
+  - first:
+      213: 2939083381591689522
+    second: Bomber_special_70
+  - first:
+      213: 8579398497403699841
+    second: Bomber_special_71
+  - first:
+      213: 8957953691181219776
+    second: Bomber_special_72
+  - first:
+      213: -183379743596507647
+    second: Bomber_special_73
+  - first:
+      213: -7492356837540707388
+    second: Bomber_special_74
+  - first:
+      213: 1004576294154067929
+    second: Bomber_special_75
+  - first:
+      213: 1674591973129897678
+    second: Bomber_special_76
+  - first:
+      213: 9172826789606145295
+    second: Bomber_special_77
+  - first:
+      213: 271809912852575204
+    second: Bomber_special_78
+  - first:
+      213: 7182808955971153189
+    second: Bomber_special_79
+  - first:
+      213: 1506591329568395415
+    second: Bomber_special_80
+  - first:
+      213: -2513087899220244338
+    second: Bomber_special_81
+  - first:
+      213: 2931640452807394014
+    second: Bomber_special_82
+  - first:
+      213: -4851293652145511352
+    second: Bomber_special_83
+  - first:
+      213: 6479788576666853370
+    second: Bomber_special_84
+  - first:
+      213: -1046235264342709852
+    second: Bomber_special_85
+  - first:
+      213: 6832450020456190980
+    second: Bomber_special_86
+  - first:
+      213: -4277367766679458548
+    second: Bomber_special_87
+  - first:
+      213: 2242151811518912721
+    second: Bomber_special_88
+  - first:
+      213: 7166883377388721681
+    second: Bomber_special_89
+  - first:
+      213: 8785173446974382484
+    second: Bomber_special_90
+  - first:
+      213: -7074255900246795784
+    second: Bomber_special_91
+  - first:
+      213: 4159370252577459595
+    second: Bomber_special_92
+  - first:
+      213: -8997213812488981111
+    second: Bomber_special_93
+  - first:
+      213: 6244861824027011252
+    second: Bomber_special_94
+  - first:
+      213: 5483210918574658011
+    second: Bomber_special_95
+  - first:
+      213: -3085268147179056294
+    second: Bomber_special_96
+  - first:
+      213: 7984131634197420967
+    second: Bomber_special_97
+  - first:
+      213: 7191331101682964546
+    second: Bomber_special_98
+  - first:
+      213: 9198101663664643355
+    second: Bomber_special_99
+  - first:
+      213: -7007967072931481587
+    second: Bomber_special_100
+  - first:
+      213: 6761226819467429743
+    second: Bomber_special_101
+  - first:
+      213: 2427059612345199172
+    second: Bomber_special_102
+  - first:
+      213: 5924954289462379105
+    second: Bomber_special_103
+  - first:
+      213: 4745694883349549111
+    second: Bomber_special_104
+  - first:
+      213: 4626553038179718448
+    second: Bomber_special_105
+  - first:
+      213: -4915465463891834749
+    second: Bomber_special_106
+  - first:
+      213: 166445865550022589
+    second: Bomber_special_107
+  - first:
+      213: 3633614276340457710
+    second: Bomber_special_108
+  - first:
+      213: -4990476682392095891
+    second: Bomber_special_109
+  - first:
+      213: -5274309834717145900
+    second: Bomber_special_110
+  - first:
+      213: -5277615485041153205
+    second: Bomber_special_111
+  - first:
+      213: -2376311549899925232
+    second: Bomber_special_112
+  - first:
+      213: 3756603061730916020
+    second: Bomber_special_113
+  - first:
+      213: -2151027835491925441
+    second: Bomber_special_114
+  - first:
+      213: 1127147790952939848
+    second: Bomber_special_115
+  - first:
+      213: -1319615002384146816
+    second: Bomber_special_116
+  - first:
+      213: 3297147332141624884
+    second: Bomber_special_117
+  - first:
+      213: -7174983138247719882
+    second: Bomber_special_118
+  - first:
+      213: -4589612067903871376
+    second: Bomber_special_119
+  - first:
+      213: 4587524906511252581
+    second: Bomber_special_120
+  - first:
+      213: 6339679408997052714
+    second: Bomber_special_121
+  - first:
+      213: -4400003276514734864
+    second: Bomber_special_122
+  - first:
+      213: -732374425506068003
+    second: Bomber_special_123
+  - first:
+      213: 5543953344523695673
+    second: Bomber_special_124
+  - first:
+      213: 7719128468753105800
+    second: Bomber_special_125
+  - first:
+      213: 7213097298608191027
+    second: Bomber_special_126
+  - first:
+      213: 4753408214464429315
+    second: Bomber_special_127
+  - first:
+      213: -2224401397017391039
+    second: Bomber_special_128
+  - first:
+      213: 1329776506393465406
+    second: Bomber_special_129
+  - first:
+      213: -340586421734400661
+    second: Bomber_special_130
+  - first:
+      213: -8921124752447154985
+    second: Bomber_special_131
+  - first:
+      213: -1952347187381389238
+    second: Bomber_special_132
+  - first:
+      213: 2501609289084776423
+    second: Bomber_special_133
+  - first:
+      213: -1572874566309004626
+    second: Bomber_special_134
+  - first:
+      213: 2790067352792904132
+    second: Bomber_special_135
+  - first:
+      213: -8114502806673334726
+    second: Bomber_special_136
+  - first:
+      213: 3357982153900919997
+    second: Bomber_special_137
+  - first:
+      213: 6316261908217197846
+    second: Bomber_special_138
+  - first:
+      213: 926318119846925587
+    second: Bomber_special_139
+  - first:
+      213: -8846998142938787464
+    second: Bomber_special_140
+  - first:
+      213: 4873325813238841779
+    second: Bomber_special_141
+  - first:
+      213: -8773827638181358575
+    second: Bomber_special_142
+  - first:
+      213: -5821292845253248476
+    second: Bomber_special_143
+  - first:
+      213: -6580625505583717336
+    second: Bomber_special_144
+  - first:
+      213: -6844251266284594709
+    second: Bomber_special_145
+  - first:
+      213: 3490298882067569895
+    second: Bomber_special_146
+  - first:
+      213: 1697478344367470708
+    second: Bomber_special_147
+  - first:
+      213: -7360096505686266059
+    second: Bomber_special_148
+  - first:
+      213: -4547756243647896076
+    second: Bomber_special_149
+  - first:
+      213: -4424496177663704551
+    second: Bomber_special_150
+  - first:
+      213: 2669468366093045054
+    second: Bomber_special_151
+  - first:
+      213: 6219219057326584291
+    second: Bomber_special_152
+  - first:
+      213: 620502120754538918
+    second: Bomber_special_153
+  - first:
+      213: 5003278427139756460
+    second: Bomber_special_154
+  - first:
+      213: 4787898806216024830
+    second: Bomber_special_155
+  - first:
+      213: 5422210643097597616
+    second: Bomber_special_156
+  - first:
+      213: 4599080473288907457
+    second: Bomber_special_157
+  - first:
+      213: 6994457301253298204
+    second: Bomber_special_158
+  - first:
+      213: 7072236510224336942
+    second: Bomber_special_159
+  - first:
+      213: -4094362851086056968
+    second: Bomber_special_160
+  - first:
+      213: -879952205050654017
+    second: Bomber_special_161
+  - first:
+      213: -1729040804923634723
+    second: Bomber_special_162
+  - first:
+      213: 7443205836555762486
+    second: Bomber_special_163
+  - first:
+      213: 9179462400255105370
+    second: Bomber_special_164
+  - first:
+      213: -6034692785892984396
+    second: Bomber_special_165
+  - first:
+      213: 3650053936967022432
+    second: Bomber_special_166
+  - first:
+      213: 366777211833038978
+    second: Bomber_special_167
+  - first:
+      213: 8080681714948888417
+    second: Bomber_special_168
+  - first:
+      213: 921078412825244603
+    second: Bomber_special_169
+  - first:
+      213: 1614609842581513448
+    second: Bomber_special_170
+  - first:
+      213: 398331907684687418
+    second: Bomber_special_171
+  - first:
+      213: -5970177665177336671
+    second: Bomber_special_172
+  - first:
+      213: -7523194095920478019
+    second: Bomber_special_173
+  - first:
+      213: 2611941632275699926
+    second: Bomber_special_174
+  - first:
+      213: 8988397100261598670
+    second: Bomber_special_175
+  - first:
+      213: -6562824586571441463
+    second: Bomber_special_176
+  - first:
+      213: 6528141634690495092
+    second: Bomber_special_177
+  - first:
+      213: 2845784485710543447
+    second: Bomber_special_178
+  - first:
+      213: 5779585244138549896
+    second: Bomber_special_179
+  - first:
+      213: -2144990808060860265
+    second: Bomber_special_180
+  - first:
+      213: 8065987165677343281
+    second: Bomber_special_181
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomber_special_0
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1691
+        width: 178
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bc378160f384f20800000000000000
+      internalID: 3407042413518375783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_1
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1847
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa479518a2849240800000000000000
+      internalID: 4797603161484774143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_2
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1854
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37761f0a6abae6a40800000000000000
+      internalID: 5363412938397935475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_3
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 1837
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ba888e70ff0ae80800000000000000
+      internalID: -8169249314618954995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_4
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1750
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0d4049ac0a52730800000000000000
+      internalID: 3973759038151512262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1750
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde8cdd5568a29890800000000000000
+      internalID: -7452709280024850723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_6
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1750
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97649b26a6a51a270800000000000000
+      internalID: 8259982604543542905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_7
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1750
+        width: 55
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7233c5c00b4cc40800000000000000
+      internalID: 5531739809450764242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_8
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1750
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b422e7bbe2c3de0800000000000000
+      internalID: -1352154405308052711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_9
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1725
+        width: 109
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a477a12b29fa7bb50800000000000000
+      internalID: 6608944022777657162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_10
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1715
+        width: 158
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18990a08489b72a50800000000000000
+      internalID: 6496364966250060161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_11
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1703
+        width: 200
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fb06d00a1e68c10800000000000000
+      internalID: 2055578357476671334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_12
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1817
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96599447610138b0800000000000000
+      internalID: -5174352953827830116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_13
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1777
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facec96c7202dfe90800000000000000
+      internalID: -6990395691401155409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_14
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1778
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae147bfa438429460800000000000000
+      internalID: 7246934141516071402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_15
+      rect:
+        serializedVersion: 2
+        x: 2315
+        y: 1790
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f86d61b2fa613f10800000000000000
+      internalID: 2247695279625955575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_16
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1765
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0268ee48d8decc0800000000000000
+      internalID: -3680129718414860049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_17
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1741
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d38740a47f327c30800000000000000
+      internalID: 4355613559758488530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_18
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1762
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f425489a4255d6e0800000000000000
+      internalID: -1813452794611030792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_19
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 1737
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c52f28a2eee21610800000000000000
+      internalID: 1590596275666888130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_20
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 1747
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27c575335d5e3df0800000000000000
+      internalID: -198618721597143251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_21
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1455
+        width: 178
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426619942867168c0800000000000000
+      internalID: -4007791891430939100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_22
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1612
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7374308448c7f630800000000000000
+      internalID: 3960854593829892988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_23
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1620
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722bd25982254bc20800000000000000
+      internalID: 3221289967731716647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_24
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1603
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b881fa83538439c0800000000000000
+      internalID: -3948386578460473166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_25
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1599
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4264f52c43ffa70800000000000000
+      internalID: 8862860601115157671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_26
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 1603
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d55cf6cb074c9d10800000000000000
+      internalID: 2133658439375410645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_27
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1509
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705e7027dbee96d60800000000000000
+      internalID: 7884095120118113543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1509
+        width: 63
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42810ade61533f640800000000000000
+      internalID: 5112488374587889700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_29
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1509
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d94d65ef67e6a90800000000000000
+      internalID: -7318781509679932151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_30
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 1488
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908bc715247788e40800000000000000
+      internalID: 5658904058509703177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_31
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1475
+        width: 158
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d956bec61f9c6ea0800000000000000
+      internalID: -5878148493319185961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_32
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1588
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5a592c9f4669170800000000000000
+      internalID: 8184840396666676696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_33
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1463
+        width: 200
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a558abd8cb4af2d60800000000000000
+      internalID: 7867688203778164058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_34
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1581
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc34a87d72bcbba0800000000000000
+      internalID: -6071781945637585665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_35
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1509
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0db41dc60269b1e0800000000000000
+      internalID: -2181604763134280437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_36
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1509
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e2342b3a3bf76a0800000000000000
+      internalID: -6449238625719472564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_37
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 1569
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8c2dc900625a2a0800000000000000
+      internalID: -6726928684335052636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_38
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 1548
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc5a087f557a1b90800000000000000
+      internalID: -7270369595539956554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_39
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 1542
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30285ec20e811d30800000000000000
+      internalID: 4400454453620645947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_40
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 1524
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c4921a070bff650800000000000000
+      internalID: 6268923204109683819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_41
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 1534
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c92ab6a32f197c10800000000000000
+      internalID: 2051705343225506245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_42
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 1520
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c84c3800f6c1640800000000000000
+      internalID: 5052034930004233362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_43
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1506
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f937fdd264b3ff0800000000000000
+      internalID: -55373407575629982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_44
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 1501
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727b74f80074cb070800000000000000
+      internalID: 8123445895598946087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_45
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1506
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b628f84c4d1f6bc50800000000000000
+      internalID: 6680792993383809643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_46
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1222
+        width: 174
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0e6b5f53417f380800000000000000
+      internalID: -8937652713505234742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_47
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 1369
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46dcfc532398fbc0800000000000000
+      internalID: -3749084909692725683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_48
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 1376
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f58c06d14dd23e0800000000000000
+      internalID: -2076770630505046236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_49
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1269
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bdeed2f755b9480800000000000000
+      internalID: -8891419034593076377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_50
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1269
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625776714436c9e50800000000000000
+      internalID: 6817433080033670438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_51
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1269
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebfef24f9e234030800000000000000
+      internalID: 3477674598818839532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_52
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1255
+        width: 112
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adae5d59b50d99a50800000000000000
+      internalID: 6528478226624670426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_53
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 1359
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b921f43d0c6737630800000000000000
+      internalID: 3923610270920807067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_54
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 1361
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9e50e26bc940ad0800000000000000
+      internalID: -2736890367264298498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_55
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 1354
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532777170a30ef030800000000000000
+      internalID: 3530263145538351669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_56
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 1360
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3bf056a0c706a90800000000000000
+      internalID: -7322716610017381392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_57
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 1354
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44326f0615140750800000000000000
+      internalID: 6270159765698131022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_58
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1269
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460c64f6daf92f710800000000000000
+      internalID: 1725617174481387620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_59
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1269
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ecfc767c7afea50800000000000000
+      internalID: 6552640457729363468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_60
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1235
+        width: 161
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6051c66c0278db0800000000000000
+      internalID: -4789823642096302377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_61
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1345
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d718ebce83b95d0800000000000000
+      internalID: -3054785332781154913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_62
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1223
+        width: 200
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e432930d9755bc0800000000000000
+      internalID: -3794993175771001223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_63
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1332
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7766a078470eaf30800000000000000
+      internalID: 4588613078046107514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_64
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 1339
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816c13280fdc5e370800000000000000
+      internalID: 8351307516888598040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_65
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1325
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ded451a7e9af530800000000000000
+      internalID: 3889595475368471901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_66
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1286
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3493f6135da4410800000000000000
+      internalID: 1462215437331284964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_67
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 1296
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e6517db8bf80950800000000000000
+      internalID: 6415654247216803406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_68
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 1299
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baaa3b950c2477440800000000000000
+      internalID: 4933485310713768619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_69
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 1274
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6959c587516d7d520800000000000000
+      internalID: 2726883487098115478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_70
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 1271
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239c60d73c8b9c820800000000000000
+      internalID: 2939083381591689522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_71
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 1283
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18284405a75201770800000000000000
+      internalID: 8579398497403699841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_72
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 1268
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf714dbb6b015c70800000000000000
+      internalID: 8957953691181219776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_73
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 985
+        width: 175
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e8de34811847df0800000000000000
+      internalID: -183379743596507647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_74
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 1121
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3cae7072dc50890800000000000000
+      internalID: -7492356837540707388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_75
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1128
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfd4da21d8f0fd00800000000000000
+      internalID: 1004576294154067929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_76
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 1122
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6c026f6885d3710800000000000000
+      internalID: 1674591973129897678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_77
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 1131
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d39ac8d5d6c4f70800000000000000
+      internalID: 9172826789606145295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_78
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1029
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3f106fca9a5c300800000000000000
+      internalID: 271809912852575204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_79
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1029
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52da72670b67ea360800000000000000
+      internalID: 7182808955971153189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_80
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1029
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7909b9cf4dc78e410800000000000000
+      internalID: 1506591329568395415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_81
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1029
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8805added7bf1dd0800000000000000
+      internalID: -2513087899220244338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_82
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1029
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed200c695774fa820800000000000000
+      internalID: 2931640452807394014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_83
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1019
+        width: 111
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84462ca602ebcacb0800000000000000
+      internalID: -4851293652145511352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_84
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1108
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff9cdb0165dce950800000000000000
+      internalID: 6479788576666853370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_85
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1118
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9ad5df1960b71f0800000000000000
+      internalID: -1046235264342709852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_86
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 983
+        width: 200
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404d6eef71db1de50800000000000000
+      internalID: 6832450020456190980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_87
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 995
+        width: 158
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d6d5dbdacb3a4c0800000000000000
+      internalID: -4277367766679458548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_88
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 1093
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d855127139bd1f10800000000000000
+      internalID: 2242151811518912721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_89
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 1097
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11618efb572e57360800000000000000
+      internalID: 7166883377388721681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_90
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 1083
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4912a1544b43be970800000000000000
+      internalID: 8785173446974382484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_91
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 1077
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9149f5db133dd90800000000000000
+      internalID: -7074255900246795784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_92
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 1062
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc43a153d09b930800000000000000
+      internalID: 4159370252577459595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_93
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 1057
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9853b52f4b9732380800000000000000
+      internalID: -8997213812488981111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_94
+      rect:
+        serializedVersion: 2
+        x: 2315
+        y: 1056
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b827840eb43aa650800000000000000
+      internalID: 6244861824027011252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_95
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1038
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd19f267747481c40800000000000000
+      internalID: 5483210918574658011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_96
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1034
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53909277fcee25d0800000000000000
+      internalID: -3085268147179056294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_97
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 1037
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abdb486b655dce60800000000000000
+      internalID: 7984131634197420967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_98
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1046
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2481802298dbcc360800000000000000
+      internalID: 7191331101682964546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_99
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 790
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d19aebab836af70800000000000000
+      internalID: 9198101663664643355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_100
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 790
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08f844b313bebe90800000000000000
+      internalID: -7007967072931481587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_101
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 780
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67433448f3b4dd50800000000000000
+      internalID: 6761226819467429743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_102
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 748
+        width: 179
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a688abbd5aea120800000000000000
+      internalID: 2427059612345199172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_103
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 755
+        width: 158
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16205d5d88aa93250800000000000000
+      internalID: 5924954289462379105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_104
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 880
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73050764a581cd140800000000000000
+      internalID: 4745694883349549111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_105
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 878
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035d437c971d43040800000000000000
+      internalID: 4626553038179718448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_106
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 743
+        width: 200
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388c60f2432c8cbb0800000000000000
+      internalID: -4915465463891834749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_107
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 879
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7017202a55f4200800000000000000
+      internalID: 166445865550022589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_108
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 790
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0af00cee03d6230800000000000000
+      internalID: 3633614276340457710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_109
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 790
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d633626e5e34ebab0800000000000000
+      internalID: -4990476682392095891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_110
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 790
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4d55a5623edc6b0800000000000000
+      internalID: -5274309834717145900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_111
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 851
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b6509ada422c6b0800000000000000
+      internalID: -5277615485041153205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_112
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 858
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0199e805c35a50fd0800000000000000
+      internalID: -2376311549899925232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_113
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 836
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6bd90d492222430800000000000000
+      internalID: 3756603061730916020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_114
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 815
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32c68b84930622e0800000000000000
+      internalID: -2151027835491925441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_115
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 835
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841cd19a1fe64af00800000000000000
+      internalID: 1127147790952939848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_116
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 821
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08edd9e9529cfade0800000000000000
+      internalID: -1319615002384146816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_117
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 806
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ead609702d1cd20800000000000000
+      internalID: 3297147332141624884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_118
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 796
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634c357b9d65d6c90800000000000000
+      internalID: -7174983138247719882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_119
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 549
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0766ebb142c6e40c0800000000000000
+      internalID: -4589612067903871376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_120
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 549
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c3cd2c8992aaf30800000000000000
+      internalID: 4587524906511252581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_121
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 549
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21b02b55d01bf750800000000000000
+      internalID: 6339679408997052714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_122
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 549
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcc8cc055c00f2c0800000000000000
+      internalID: -4400003276514734864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_123
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 549
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9412d175516d5f0800000000000000
+      internalID: -732374425506068003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_124
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 539
+        width: 111
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9367ca7913410fc40800000000000000
+      internalID: 5543953344523695673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_125
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 505
+        width: 178
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88342a3d17adf1b60800000000000000
+      internalID: 7719128468753105800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_126
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 515
+        width: 158
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336fed5c6c11a1460800000000000000
+      internalID: 7213097298608191027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_127
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 633
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d739f169f77f140800000000000000
+      internalID: 4753408214464429315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_128
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 625
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14055ecf6b65121e0800000000000000
+      internalID: -2224401397017391039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_129
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 503
+        width: 200
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e321e36efa0547210800000000000000
+      internalID: 1329776506393465406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_130
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 614
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d1335347ef54bf0800000000000000
+      internalID: -340586421734400661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_131
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 606
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d45175cd4cc13480800000000000000
+      internalID: -8921124752447154985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_132
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 595
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4836e9b39ed7e4e0800000000000000
+      internalID: -1952347187381389238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_133
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 591
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef27b2f46087b220800000000000000
+      internalID: 2501609289084776423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_134
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 584
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaab7e65ae60c2ae0800000000000000
+      internalID: -1572874566309004626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_135
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 572
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1b2a6997f48b620800000000000000
+      internalID: 2790067352792904132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_136
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 577
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e535790be736f80800000000000000
+      internalID: -8114502806673334726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_137
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 561
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc8d554af2f99e20800000000000000
+      internalID: 3357982153900919997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_138
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 560
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615fd939dbed7a750800000000000000
+      internalID: 6316261908217197846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_139
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 309
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315db721c61fadc00800000000000000
+      internalID: 926318119846925587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_140
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 309
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871d799ff06293580800000000000000
+      internalID: -8846998142938787464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_141
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 309
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1c7d4d10881a340800000000000000
+      internalID: 4873325813238841779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_142
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 309
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11412b1bf3a1d3680800000000000000
+      internalID: -8773827638181358575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_143
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 309
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a3821fffc963fa0800000000000000
+      internalID: -5821292845253248476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_144
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 293
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824aec3e7fbeca4a0800000000000000
+      internalID: -6580625505583717336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_145
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 258
+        width: 175
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9d6975cb55401a0800000000000000
+      internalID: -6844251266284594709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_146
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 275
+        width: 158
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec94914758007030800000000000000
+      internalID: 3490298882067569895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_147
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 382
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478f0f18f87ae8710800000000000000
+      internalID: 1697478344367470708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_148
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 263
+        width: 200
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fe9f9393fabd990800000000000000
+      internalID: -7360096505686266059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_149
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 364
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f56d4c9acf13e0c0800000000000000
+      internalID: -4547756243647896076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_150
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 354
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912084c1b280992c0800000000000000
+      internalID: -4424496177663704551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_151
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 361
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d4e14e55bdb0520800000000000000
+      internalID: 2669468366093045054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_152
+      rect:
+        serializedVersion: 2
+        x: 2279
+        y: 351
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e17a4428ca1f4650800000000000000
+      internalID: 6219219057326584291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_153
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 346
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a963f924677c9800800000000000000
+      internalID: 620502120754538918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_154
+      rect:
+        serializedVersion: 2
+        x: 2234
+        y: 326
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca15a0298373f6540800000000000000
+      internalID: 5003278427139756460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_155
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 315
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2e50dc898027240800000000000000
+      internalID: 4787898806216024830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_156
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 323
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6bc2f0adf8f3b40800000000000000
+      internalID: 5422210643097597616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_157
+      rect:
+        serializedVersion: 2
+        x: 2291
+        y: 329
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca12dfc25733df30800000000000000
+      internalID: 4599080473288907457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_158
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 306
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1817d57bdd411160800000000000000
+      internalID: 6994457301253298204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_159
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 69
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28487fb2a1a52260800000000000000
+      internalID: 7072236510224336942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_160
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 69
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1c5770ea6ed27c0800000000000000
+      internalID: -4094362851086056968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_161
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 69
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb252a6b128c9c3f0800000000000000
+      internalID: -879952205050654017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_162
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 69
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb0f5c7c863108e0800000000000000
+      internalID: -1729040804923634723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_163
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 69
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b3506c5449b4760800000000000000
+      internalID: 7443205836555762486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_164
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 47
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59924c0b60046f70800000000000000
+      internalID: 9179462400255105370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_165
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 11
+        width: 175
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b97c3862e6704ca0800000000000000
+      internalID: -6034692785892984396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_166
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 140
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0677fe387b897a230800000000000000
+      internalID: 3650053936967022432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_167
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 147
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288340f4eed071500800000000000000
+      internalID: 366777211833038978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_168
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 23
+        width: 200
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167d58ad439542070800000000000000
+      internalID: 8080681714948888417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_169
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 147
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3bab6bfe358cc00800000000000000
+      internalID: 921078412825244603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_170
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 35
+        width: 158
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4abe5e81f386610800000000000000
+      internalID: 1614609842581513448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_171
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 123
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3edf3472c8278500800000000000000
+      internalID: 398331907684687418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_172
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 104
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4422d7b0ba52da0800000000000000
+      internalID: -5970177665177336671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_173
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 108
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8085054de389790800000000000000
+      internalID: -7523194095920478019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_174
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 96
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8d8dd631b7f3420800000000000000
+      internalID: 2611941632275699926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_175
+      rect:
+        serializedVersion: 2
+        x: 2229
+        y: 90
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec56e354a833dbc70800000000000000
+      internalID: 8988397100261598670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_176
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 81
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca95325fc92ce4a0800000000000000
+      internalID: -6562824586571441463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_177
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 77
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4723a2baa3e989a50800000000000000
+      internalID: 6528141634690495092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_178
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 93
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a381289e14e7720800000000000000
+      internalID: 2845784485710543447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_179
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 72
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882b7f17826353050800000000000000
+      internalID: 5779585244138549896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_180
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 61
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798ed0789367b32e0800000000000000
+      internalID: -2144990808060860265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_special_181
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 60
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132de0d779420ff60800000000000000
+      internalID: 8065987165677343281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomber_special_0: 3407042413518375783
+      Bomber_special_1: 4797603161484774143
+      Bomber_special_10: 6496364966250060161
+      Bomber_special_100: -7007967072931481587
+      Bomber_special_101: 6761226819467429743
+      Bomber_special_102: 2427059612345199172
+      Bomber_special_103: 5924954289462379105
+      Bomber_special_104: 4745694883349549111
+      Bomber_special_105: 4626553038179718448
+      Bomber_special_106: -4915465463891834749
+      Bomber_special_107: 166445865550022589
+      Bomber_special_108: 3633614276340457710
+      Bomber_special_109: -4990476682392095891
+      Bomber_special_11: 2055578357476671334
+      Bomber_special_110: -5274309834717145900
+      Bomber_special_111: -5277615485041153205
+      Bomber_special_112: -2376311549899925232
+      Bomber_special_113: 3756603061730916020
+      Bomber_special_114: -2151027835491925441
+      Bomber_special_115: 1127147790952939848
+      Bomber_special_116: -1319615002384146816
+      Bomber_special_117: 3297147332141624884
+      Bomber_special_118: -7174983138247719882
+      Bomber_special_119: -4589612067903871376
+      Bomber_special_12: -5174352953827830116
+      Bomber_special_120: 4587524906511252581
+      Bomber_special_121: 6339679408997052714
+      Bomber_special_122: -4400003276514734864
+      Bomber_special_123: -732374425506068003
+      Bomber_special_124: 5543953344523695673
+      Bomber_special_125: 7719128468753105800
+      Bomber_special_126: 7213097298608191027
+      Bomber_special_127: 4753408214464429315
+      Bomber_special_128: -2224401397017391039
+      Bomber_special_129: 1329776506393465406
+      Bomber_special_13: -6990395691401155409
+      Bomber_special_130: -340586421734400661
+      Bomber_special_131: -8921124752447154985
+      Bomber_special_132: -1952347187381389238
+      Bomber_special_133: 2501609289084776423
+      Bomber_special_134: -1572874566309004626
+      Bomber_special_135: 2790067352792904132
+      Bomber_special_136: -8114502806673334726
+      Bomber_special_137: 3357982153900919997
+      Bomber_special_138: 6316261908217197846
+      Bomber_special_139: 926318119846925587
+      Bomber_special_14: 7246934141516071402
+      Bomber_special_140: -8846998142938787464
+      Bomber_special_141: 4873325813238841779
+      Bomber_special_142: -8773827638181358575
+      Bomber_special_143: -5821292845253248476
+      Bomber_special_144: -6580625505583717336
+      Bomber_special_145: -6844251266284594709
+      Bomber_special_146: 3490298882067569895
+      Bomber_special_147: 1697478344367470708
+      Bomber_special_148: -7360096505686266059
+      Bomber_special_149: -4547756243647896076
+      Bomber_special_15: 2247695279625955575
+      Bomber_special_150: -4424496177663704551
+      Bomber_special_151: 2669468366093045054
+      Bomber_special_152: 6219219057326584291
+      Bomber_special_153: 620502120754538918
+      Bomber_special_154: 5003278427139756460
+      Bomber_special_155: 4787898806216024830
+      Bomber_special_156: 5422210643097597616
+      Bomber_special_157: 4599080473288907457
+      Bomber_special_158: 6994457301253298204
+      Bomber_special_159: 7072236510224336942
+      Bomber_special_16: -3680129718414860049
+      Bomber_special_160: -4094362851086056968
+      Bomber_special_161: -879952205050654017
+      Bomber_special_162: -1729040804923634723
+      Bomber_special_163: 7443205836555762486
+      Bomber_special_164: 9179462400255105370
+      Bomber_special_165: -6034692785892984396
+      Bomber_special_166: 3650053936967022432
+      Bomber_special_167: 366777211833038978
+      Bomber_special_168: 8080681714948888417
+      Bomber_special_169: 921078412825244603
+      Bomber_special_17: 4355613559758488530
+      Bomber_special_170: 1614609842581513448
+      Bomber_special_171: 398331907684687418
+      Bomber_special_172: -5970177665177336671
+      Bomber_special_173: -7523194095920478019
+      Bomber_special_174: 2611941632275699926
+      Bomber_special_175: 8988397100261598670
+      Bomber_special_176: -6562824586571441463
+      Bomber_special_177: 6528141634690495092
+      Bomber_special_178: 2845784485710543447
+      Bomber_special_179: 5779585244138549896
+      Bomber_special_18: -1813452794611030792
+      Bomber_special_180: -2144990808060860265
+      Bomber_special_181: 8065987165677343281
+      Bomber_special_19: 1590596275666888130
+      Bomber_special_2: 5363412938397935475
+      Bomber_special_20: -198618721597143251
+      Bomber_special_21: -4007791891430939100
+      Bomber_special_22: 3960854593829892988
+      Bomber_special_23: 3221289967731716647
+      Bomber_special_24: -3948386578460473166
+      Bomber_special_25: 8862860601115157671
+      Bomber_special_26: 2133658439375410645
+      Bomber_special_27: 7884095120118113543
+      Bomber_special_28: 5112488374587889700
+      Bomber_special_29: -7318781509679932151
+      Bomber_special_3: -8169249314618954995
+      Bomber_special_30: 5658904058509703177
+      Bomber_special_31: -5878148493319185961
+      Bomber_special_32: 8184840396666676696
+      Bomber_special_33: 7867688203778164058
+      Bomber_special_34: -6071781945637585665
+      Bomber_special_35: -2181604763134280437
+      Bomber_special_36: -6449238625719472564
+      Bomber_special_37: -6726928684335052636
+      Bomber_special_38: -7270369595539956554
+      Bomber_special_39: 4400454453620645947
+      Bomber_special_4: 3973759038151512262
+      Bomber_special_40: 6268923204109683819
+      Bomber_special_41: 2051705343225506245
+      Bomber_special_42: 5052034930004233362
+      Bomber_special_43: -55373407575629982
+      Bomber_special_44: 8123445895598946087
+      Bomber_special_45: 6680792993383809643
+      Bomber_special_46: -8937652713505234742
+      Bomber_special_47: -3749084909692725683
+      Bomber_special_48: -2076770630505046236
+      Bomber_special_49: -8891419034593076377
+      Bomber_special_5: -7452709280024850723
+      Bomber_special_50: 6817433080033670438
+      Bomber_special_51: 3477674598818839532
+      Bomber_special_52: 6528478226624670426
+      Bomber_special_53: 3923610270920807067
+      Bomber_special_54: -2736890367264298498
+      Bomber_special_55: 3530263145538351669
+      Bomber_special_56: -7322716610017381392
+      Bomber_special_57: 6270159765698131022
+      Bomber_special_58: 1725617174481387620
+      Bomber_special_59: 6552640457729363468
+      Bomber_special_6: 8259982604543542905
+      Bomber_special_60: -4789823642096302377
+      Bomber_special_61: -3054785332781154913
+      Bomber_special_62: -3794993175771001223
+      Bomber_special_63: 4588613078046107514
+      Bomber_special_64: 8351307516888598040
+      Bomber_special_65: 3889595475368471901
+      Bomber_special_66: 1462215437331284964
+      Bomber_special_67: 6415654247216803406
+      Bomber_special_68: 4933485310713768619
+      Bomber_special_69: 2726883487098115478
+      Bomber_special_7: 5531739809450764242
+      Bomber_special_70: 2939083381591689522
+      Bomber_special_71: 8579398497403699841
+      Bomber_special_72: 8957953691181219776
+      Bomber_special_73: -183379743596507647
+      Bomber_special_74: -7492356837540707388
+      Bomber_special_75: 1004576294154067929
+      Bomber_special_76: 1674591973129897678
+      Bomber_special_77: 9172826789606145295
+      Bomber_special_78: 271809912852575204
+      Bomber_special_79: 7182808955971153189
+      Bomber_special_8: -1352154405308052711
+      Bomber_special_80: 1506591329568395415
+      Bomber_special_81: -2513087899220244338
+      Bomber_special_82: 2931640452807394014
+      Bomber_special_83: -4851293652145511352
+      Bomber_special_84: 6479788576666853370
+      Bomber_special_85: -1046235264342709852
+      Bomber_special_86: 6832450020456190980
+      Bomber_special_87: -4277367766679458548
+      Bomber_special_88: 2242151811518912721
+      Bomber_special_89: 7166883377388721681
+      Bomber_special_9: 6608944022777657162
+      Bomber_special_90: 8785173446974382484
+      Bomber_special_91: -7074255900246795784
+      Bomber_special_92: 4159370252577459595
+      Bomber_special_93: -8997213812488981111
+      Bomber_special_94: 6244861824027011252
+      Bomber_special_95: 5483210918574658011
+      Bomber_special_96: -3085268147179056294
+      Bomber_special_97: 7984131634197420967
+      Bomber_special_98: 7191331101682964546
+      Bomber_special_99: 9198101663664643355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

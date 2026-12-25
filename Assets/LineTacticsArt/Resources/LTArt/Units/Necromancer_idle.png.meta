@@ -1,0 +1,2067 @@
+fileFormatVersion: 2
+guid: 84a74394cc6c8584fb8b05d23115bb9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4799406397574476577
+    second: Necromancer_idle_0
+  - first:
+      213: 2888215870487556740
+    second: Necromancer_idle_1
+  - first:
+      213: -1796277256084976714
+    second: Necromancer_idle_2
+  - first:
+      213: 6829444822890309410
+    second: Necromancer_idle_3
+  - first:
+      213: 1570271726751749193
+    second: Necromancer_idle_4
+  - first:
+      213: -5450387032795795515
+    second: Necromancer_idle_5
+  - first:
+      213: -1855110382961108306
+    second: Necromancer_idle_6
+  - first:
+      213: 3537351451661031461
+    second: Necromancer_idle_7
+  - first:
+      213: -4008885047037978231
+    second: Necromancer_idle_8
+  - first:
+      213: 631196389502765991
+    second: Necromancer_idle_9
+  - first:
+      213: 7788818570080090351
+    second: Necromancer_idle_10
+  - first:
+      213: 3517315914790777748
+    second: Necromancer_idle_11
+  - first:
+      213: 4887535708832597867
+    second: Necromancer_idle_12
+  - first:
+      213: 4379649627445568547
+    second: Necromancer_idle_13
+  - first:
+      213: 8049918815386770314
+    second: Necromancer_idle_14
+  - first:
+      213: 4589316244186594149
+    second: Necromancer_idle_15
+  - first:
+      213: 4073398482594724218
+    second: Necromancer_idle_16
+  - first:
+      213: 4534195521718092043
+    second: Necromancer_idle_17
+  - first:
+      213: 551242252684972958
+    second: Necromancer_idle_18
+  - first:
+      213: -34729714788417375
+    second: Necromancer_idle_19
+  - first:
+      213: -8152842408447429285
+    second: Necromancer_idle_20
+  - first:
+      213: -4236116202407333608
+    second: Necromancer_idle_21
+  - first:
+      213: 4291887765275130349
+    second: Necromancer_idle_22
+  - first:
+      213: 2368385646641484852
+    second: Necromancer_idle_23
+  - first:
+      213: -4447669080732116851
+    second: Necromancer_idle_24
+  - first:
+      213: 2185487510451000531
+    second: Necromancer_idle_25
+  - first:
+      213: 2664115568954544780
+    second: Necromancer_idle_26
+  - first:
+      213: -4913097776920977977
+    second: Necromancer_idle_27
+  - first:
+      213: 7674197017509702321
+    second: Necromancer_idle_28
+  - first:
+      213: -7337072023839572767
+    second: Necromancer_idle_29
+  - first:
+      213: 6644118603669270649
+    second: Necromancer_idle_30
+  - first:
+      213: -8152710145563959863
+    second: Necromancer_idle_31
+  - first:
+      213: -8776794380833273464
+    second: Necromancer_idle_32
+  - first:
+      213: -1794150726143005868
+    second: Necromancer_idle_33
+  - first:
+      213: 310155620212981580
+    second: Necromancer_idle_34
+  - first:
+      213: 2707698875814802848
+    second: Necromancer_idle_35
+  - first:
+      213: 4461994489722685371
+    second: Necromancer_idle_36
+  - first:
+      213: 4215503794894772641
+    second: Necromancer_idle_37
+  - first:
+      213: 4138310820471800781
+    second: Necromancer_idle_38
+  - first:
+      213: 8835802599826455149
+    second: Necromancer_idle_39
+  - first:
+      213: 2328407098809672800
+    second: Necromancer_idle_40
+  - first:
+      213: -8793282052099268017
+    second: Necromancer_idle_41
+  - first:
+      213: 6217766104291197326
+    second: Necromancer_idle_42
+  - first:
+      213: -8360730733750410097
+    second: Necromancer_idle_43
+  - first:
+      213: -1670106967456841534
+    second: Necromancer_idle_44
+  - first:
+      213: -8625866530101412859
+    second: Necromancer_idle_45
+  - first:
+      213: 3293025743842164352
+    second: Necromancer_idle_46
+  - first:
+      213: -302910064957586211
+    second: Necromancer_idle_47
+  - first:
+      213: -5120641307824390512
+    second: Necromancer_idle_48
+  - first:
+      213: 4793893946722625026
+    second: Necromancer_idle_49
+  - first:
+      213: -5896906745337843632
+    second: Necromancer_idle_50
+  - first:
+      213: 4544365153077217566
+    second: Necromancer_idle_51
+  - first:
+      213: 4245407786964556516
+    second: Necromancer_idle_52
+  - first:
+      213: 3938084694305677105
+    second: Necromancer_idle_53
+  - first:
+      213: 2012670638778714475
+    second: Necromancer_idle_54
+  - first:
+      213: -7295586500900293367
+    second: Necromancer_idle_55
+  - first:
+      213: 2433120118371414098
+    second: Necromancer_idle_56
+  - first:
+      213: -6068725706728199729
+    second: Necromancer_idle_57
+  - first:
+      213: -3030319381380926149
+    second: Necromancer_idle_58
+  - first:
+      213: 8195046579731393684
+    second: Necromancer_idle_59
+  - first:
+      213: 8678677074516208308
+    second: Necromancer_idle_60
+  - first:
+      213: 622836339566531047
+    second: Necromancer_idle_61
+  - first:
+      213: -8858778616565336308
+    second: Necromancer_idle_62
+  - first:
+      213: -2675628321647175706
+    second: Necromancer_idle_63
+  - first:
+      213: 1770227261129880115
+    second: Necromancer_idle_64
+  - first:
+      213: -8451080152514842375
+    second: Necromancer_idle_65
+  - first:
+      213: 5122324327895044463
+    second: Necromancer_idle_66
+  - first:
+      213: -6562919410860270264
+    second: Necromancer_idle_67
+  - first:
+      213: -1682367623042748035
+    second: Necromancer_idle_68
+  - first:
+      213: -4785756002683628853
+    second: Necromancer_idle_69
+  - first:
+      213: -7301892132171734575
+    second: Necromancer_idle_70
+  - first:
+      213: -2993362558964923265
+    second: Necromancer_idle_71
+  - first:
+      213: 243970646325475794
+    second: Necromancer_idle_72
+  - first:
+      213: -6914111023691752126
+    second: Necromancer_idle_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Necromancer_idle_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1469
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc06db4f45156db0800000000000000
+      internalID: -4799406397574476577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1446
+        width: 55
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4827e032801051820800000000000000
+      internalID: 2888215870487556740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1446
+        width: 59
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb01f84a575217e0800000000000000
+      internalID: -1796277256084976714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_3
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1446
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e189e1ef07ce50800000000000000
+      internalID: 6829444822890309410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_4
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1446
+        width: 63
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94490e9d0d9bac510800000000000000
+      internalID: 1570271726751749193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_5
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1446
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfafcdfed55c54b0800000000000000
+      internalID: -5450387032795795515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 1445
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaad67c7fe25146e0800000000000000
+      internalID: -1855110382961108306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1445
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528d7f15762371130800000000000000
+      internalID: 3537351451661031461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_8
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1445
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9891de92a449d58c0800000000000000
+      internalID: -4008885047037978231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_9
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1246
+        width: 74
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab42d3a5c572c800800000000000000
+      internalID: 631196389502765991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_10
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1246
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8f699f831771c60800000000000000
+      internalID: 7788818570080090351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_11
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1246
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493beef503400d030800000000000000
+      internalID: 3517315914790777748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_12
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1246
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b670108f4d304d340800000000000000
+      internalID: 4887535708832597867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_13
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1246
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324a09cb124a7cc30800000000000000
+      internalID: 4379649627445568547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 1245
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b9cd5238e07bf60800000000000000
+      internalID: 8049918815386770314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 1245
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bfba01fc680bf30800000000000000
+      internalID: 4589316244186594149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_16
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1262
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a797caf865e978830800000000000000
+      internalID: 4073398482594724218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_17
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1245
+        width: 74
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b018c26cdc2bcee30800000000000000
+      internalID: 4534195521718092043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_18
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1046
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93597088e766a700800000000000000
+      internalID: 551242252684972958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_19
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1046
+        width: 82
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0c2e6228d948ff0800000000000000
+      internalID: -34729714788417375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_20
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1046
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5530ce66094bde80800000000000000
+      internalID: -8152842408447429285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_21
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1046
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811fb3002ca4635c0800000000000000
+      internalID: -4236116202407333608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_22
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1046
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9b111ee29df8b30800000000000000
+      internalID: 4291887765275130349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1045
+        width: 82
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434133782323ed020800000000000000
+      internalID: 2368385646641484852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_24
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1045
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88597c2984b642c0800000000000000
+      internalID: -4447669080732116851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_25
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1045
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d41c71cf49645e10800000000000000
+      internalID: 2185487510451000531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_26
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 846
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c829f10bef6d8f420800000000000000
+      internalID: 2664115568954544780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_27
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 846
+        width: 60
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd1dd34a9b21dbb0800000000000000
+      internalID: -4913097776920977977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_28
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 876
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba270d1789308a60800000000000000
+      internalID: 7674197017509702321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_29
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 846
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecf5972edb7d2a90800000000000000
+      internalID: -7337072023839572767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_30
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 846
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97075410ba6a43c50800000000000000
+      internalID: 6644118603669270649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_31
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 846
+        width: 65
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cddfe84151cbde80800000000000000
+      internalID: -8152710145563959863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_32
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 845
+        width: 67
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889c9c71300923680800000000000000
+      internalID: -8776794380833273464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_33
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 845
+        width: 58
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bacbe9b65e917e0800000000000000
+      internalID: -1794150726143005868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_34
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 843
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fb2efa4e4ed4400800000000000000
+      internalID: 310155620212981580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_35
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 646
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a57aa318cda39520800000000000000
+      internalID: 2707698875814802848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_36
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 646
+        width: 59
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7cba509503ced30800000000000000
+      internalID: 4461994489722685371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_37
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 671
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a99304ed5a708a30800000000000000
+      internalID: 4215503794894772641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_38
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 646
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc38068f3cb3e6930800000000000000
+      internalID: 4138310820471800781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_39
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 646
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6af02486a31f9a70800000000000000
+      internalID: 8835802599826455149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_40
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 669
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0646c018be9205020800000000000000
+      internalID: 2328407098809672800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_41
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 646
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f422ecaff8cf7f580800000000000000
+      internalID: -8793282052099268017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_42
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 645
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81cdb62451f94650800000000000000
+      internalID: 6217766104291197326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_43
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 645
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84ad18d1b7b8fb80800000000000000
+      internalID: -8360730733750410097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 659
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c084dbcf8692d8e0800000000000000
+      internalID: -1670106967456841534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 645
+        width: 62
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cbf59b714ca4880800000000000000
+      internalID: -8625866530101412859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_46
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 446
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ebde1877d23bd20800000000000000
+      internalID: 3293025743842164352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_47
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 446
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4005b96e8dbcbf0800000000000000
+      internalID: -302910064957586211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_48
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 446
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e7fe06cd3dfe8b0800000000000000
+      internalID: -5120641307824390512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_49
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 446
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2062c493525578240800000000000000
+      internalID: 4793893946722625026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_50
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 446
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050788aee8af92ea0800000000000000
+      internalID: -5896906745337843632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_51
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 445
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19c4d69704d01f30800000000000000
+      internalID: 4544365153077217566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 458
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea13bc93e7baea30800000000000000
+      internalID: 4245407786964556516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 445
+        width: 76
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f1e732a23e6a630800000000000000
+      internalID: 3938084694305677105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 445
+        width: 74
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69834a48417eeb10800000000000000
+      internalID: 2012670638778714475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 462
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905f3b92bbed0ca90800000000000000
+      internalID: -7295586500900293367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_56
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 245
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250726f3bdd24c120800000000000000
+      internalID: 2433120118371414098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_57
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 246
+        width: 82
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc92f2b8f1e87cba0800000000000000
+      internalID: -6068725706728199729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_58
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 246
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35fec4f39422f5d0800000000000000
+      internalID: -3030319381380926149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_59
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 246
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c6baee177aab170800000000000000
+      internalID: 8195046579731393684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_60
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 245
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba6dd251dad07870800000000000000
+      internalID: 8678677074516208308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 245
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e15115d952c4a800800000000000000
+      internalID: 622836339566531047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 245
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07fbc7b8cb4f0580800000000000000
+      internalID: -8858778616565336308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 245
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7de31b7324edad0800000000000000
+      internalID: -2675628321647175706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_64
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 46
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332fb5f905c119810800000000000000
+      internalID: 1770227261129880115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_65
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 45
+        width: 69
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0bff4806bb7ba80800000000000000
+      internalID: -8451080152514842375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_66
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 46
+        width: 63
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61968446d6261740800000000000000
+      internalID: 5122324327895044463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 43
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d58225193dbe4a0800000000000000
+      internalID: -6562919410860270264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_68
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 70
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d713be67f8707a8e0800000000000000
+      internalID: -1682367623042748035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_69
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 46
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc259568544959db0800000000000000
+      internalID: -4785756002683628853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_70
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 45
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d12fa9fac77aaa90800000000000000
+      internalID: -7301892132171734575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_71
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 76
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7401f4bc907576d0800000000000000
+      internalID: -2993362558964923265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_72
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 45
+        width: 59
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d93add9202c26300800000000000000
+      internalID: 243970646325475794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_idle_73
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 45
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d9d3f08a42c00a0800000000000000
+      internalID: -6914111023691752126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Necromancer_idle_0: -4799406397574476577
+      Necromancer_idle_1: 2888215870487556740
+      Necromancer_idle_10: 7788818570080090351
+      Necromancer_idle_11: 3517315914790777748
+      Necromancer_idle_12: 4887535708832597867
+      Necromancer_idle_13: 4379649627445568547
+      Necromancer_idle_14: 8049918815386770314
+      Necromancer_idle_15: 4589316244186594149
+      Necromancer_idle_16: 4073398482594724218
+      Necromancer_idle_17: 4534195521718092043
+      Necromancer_idle_18: 551242252684972958
+      Necromancer_idle_19: -34729714788417375
+      Necromancer_idle_2: -1796277256084976714
+      Necromancer_idle_20: -8152842408447429285
+      Necromancer_idle_21: -4236116202407333608
+      Necromancer_idle_22: 4291887765275130349
+      Necromancer_idle_23: 2368385646641484852
+      Necromancer_idle_24: -4447669080732116851
+      Necromancer_idle_25: 2185487510451000531
+      Necromancer_idle_26: 2664115568954544780
+      Necromancer_idle_27: -4913097776920977977
+      Necromancer_idle_28: 7674197017509702321
+      Necromancer_idle_29: -7337072023839572767
+      Necromancer_idle_3: 6829444822890309410
+      Necromancer_idle_30: 6644118603669270649
+      Necromancer_idle_31: -8152710145563959863
+      Necromancer_idle_32: -8776794380833273464
+      Necromancer_idle_33: -1794150726143005868
+      Necromancer_idle_34: 310155620212981580
+      Necromancer_idle_35: 2707698875814802848
+      Necromancer_idle_36: 4461994489722685371
+      Necromancer_idle_37: 4215503794894772641
+      Necromancer_idle_38: 4138310820471800781
+      Necromancer_idle_39: 8835802599826455149
+      Necromancer_idle_4: 1570271726751749193
+      Necromancer_idle_40: 2328407098809672800
+      Necromancer_idle_41: -8793282052099268017
+      Necromancer_idle_42: 6217766104291197326
+      Necromancer_idle_43: -8360730733750410097
+      Necromancer_idle_44: -1670106967456841534
+      Necromancer_idle_45: -8625866530101412859
+      Necromancer_idle_46: 3293025743842164352
+      Necromancer_idle_47: -302910064957586211
+      Necromancer_idle_48: -5120641307824390512
+      Necromancer_idle_49: 4793893946722625026
+      Necromancer_idle_5: -5450387032795795515
+      Necromancer_idle_50: -5896906745337843632
+      Necromancer_idle_51: 4544365153077217566
+      Necromancer_idle_52: 4245407786964556516
+      Necromancer_idle_53: 3938084694305677105
+      Necromancer_idle_54: 2012670638778714475
+      Necromancer_idle_55: -7295586500900293367
+      Necromancer_idle_56: 2433120118371414098
+      Necromancer_idle_57: -6068725706728199729
+      Necromancer_idle_58: -3030319381380926149
+      Necromancer_idle_59: 8195046579731393684
+      Necromancer_idle_6: -1855110382961108306
+      Necromancer_idle_60: 8678677074516208308
+      Necromancer_idle_61: 622836339566531047
+      Necromancer_idle_62: -8858778616565336308
+      Necromancer_idle_63: -2675628321647175706
+      Necromancer_idle_64: 1770227261129880115
+      Necromancer_idle_65: -8451080152514842375
+      Necromancer_idle_66: 5122324327895044463
+      Necromancer_idle_67: -6562919410860270264
+      Necromancer_idle_68: -1682367623042748035
+      Necromancer_idle_69: -4785756002683628853
+      Necromancer_idle_7: 3537351451661031461
+      Necromancer_idle_70: -7301892132171734575
+      Necromancer_idle_71: -2993362558964923265
+      Necromancer_idle_72: 243970646325475794
+      Necromancer_idle_73: -6914111023691752126
+      Necromancer_idle_8: -4008885047037978231
+      Necromancer_idle_9: 631196389502765991
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

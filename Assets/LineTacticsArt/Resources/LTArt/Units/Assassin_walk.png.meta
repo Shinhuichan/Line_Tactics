@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 3d7488ccddb72b648b7c8568f828e2eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 785971328981940553
+    second: Assassin_walk_0
+  - first:
+      213: 8690356415159949121
+    second: Assassin_walk_1
+  - first:
+      213: 3693537452237642422
+    second: Assassin_walk_2
+  - first:
+      213: -5669922939214880012
+    second: Assassin_walk_3
+  - first:
+      213: 605154114147792099
+    second: Assassin_walk_4
+  - first:
+      213: -4768940691770991154
+    second: Assassin_walk_5
+  - first:
+      213: 806082776882712986
+    second: Assassin_walk_6
+  - first:
+      213: 5968378045669414900
+    second: Assassin_walk_7
+  - first:
+      213: 1721406966372587680
+    second: Assassin_walk_8
+  - first:
+      213: -5987222020404864492
+    second: Assassin_walk_9
+  - first:
+      213: -6450343068372087297
+    second: Assassin_walk_10
+  - first:
+      213: 561533044521158531
+    second: Assassin_walk_11
+  - first:
+      213: -3316108526330529435
+    second: Assassin_walk_12
+  - first:
+      213: 4021645800255710706
+    second: Assassin_walk_13
+  - first:
+      213: -7559400998808674804
+    second: Assassin_walk_14
+  - first:
+      213: 4811367379050491612
+    second: Assassin_walk_15
+  - first:
+      213: -1221711238824369155
+    second: Assassin_walk_16
+  - first:
+      213: 5939365654441181366
+    second: Assassin_walk_17
+  - first:
+      213: -1687327092466817587
+    second: Assassin_walk_18
+  - first:
+      213: -8562482547248899333
+    second: Assassin_walk_19
+  - first:
+      213: -3191953238674822926
+    second: Assassin_walk_20
+  - first:
+      213: 1396411798672711037
+    second: Assassin_walk_21
+  - first:
+      213: -11690000956600203
+    second: Assassin_walk_22
+  - first:
+      213: -4331159701053120013
+    second: Assassin_walk_23
+  - first:
+      213: -8800990086363622152
+    second: Assassin_walk_24
+  - first:
+      213: -1533285326763584439
+    second: Assassin_walk_25
+  - first:
+      213: -3904209810829192867
+    second: Assassin_walk_26
+  - first:
+      213: -3841982694009341888
+    second: Assassin_walk_27
+  - first:
+      213: -1145634000029669969
+    second: Assassin_walk_28
+  - first:
+      213: -2942532367221329313
+    second: Assassin_walk_29
+  - first:
+      213: 3818810901011951348
+    second: Assassin_walk_30
+  - first:
+      213: -5925891092459496689
+    second: Assassin_walk_31
+  - first:
+      213: 1918029033127675332
+    second: Assassin_walk_32
+  - first:
+      213: 660093362055396460
+    second: Assassin_walk_33
+  - first:
+      213: -4570067042326735936
+    second: Assassin_walk_34
+  - first:
+      213: 8509121300548228016
+    second: Assassin_walk_35
+  - first:
+      213: 8219590864492245070
+    second: Assassin_walk_36
+  - first:
+      213: -1270664770193905054
+    second: Assassin_walk_37
+  - first:
+      213: -8818926606216473758
+    second: Assassin_walk_38
+  - first:
+      213: -3908413704372528649
+    second: Assassin_walk_39
+  - first:
+      213: -7696917162263767124
+    second: Assassin_walk_40
+  - first:
+      213: 1554085488157298826
+    second: Assassin_walk_41
+  - first:
+      213: -7653205093996622516
+    second: Assassin_walk_42
+  - first:
+      213: -7524137430160098678
+    second: Assassin_walk_43
+  - first:
+      213: -6044392470452329716
+    second: Assassin_walk_44
+  - first:
+      213: 1880056906694072930
+    second: Assassin_walk_45
+  - first:
+      213: -7828954558914229736
+    second: Assassin_walk_46
+  - first:
+      213: -1029164551374159906
+    second: Assassin_walk_47
+  - first:
+      213: -2361355905067495163
+    second: Assassin_walk_48
+  - first:
+      213: 3255296397767786574
+    second: Assassin_walk_49
+  - first:
+      213: -6070158132475682614
+    second: Assassin_walk_50
+  - first:
+      213: -2057158787250362388
+    second: Assassin_walk_51
+  - first:
+      213: -3159682837235146972
+    second: Assassin_walk_52
+  - first:
+      213: 7141059079527924090
+    second: Assassin_walk_53
+  - first:
+      213: -7459225500728940221
+    second: Assassin_walk_54
+  - first:
+      213: -5651557895552698993
+    second: Assassin_walk_55
+  - first:
+      213: 1325687492158609316
+    second: Assassin_walk_56
+  - first:
+      213: 8684378678629802033
+    second: Assassin_walk_57
+  - first:
+      213: -6708053592557449034
+    second: Assassin_walk_58
+  - first:
+      213: 2429385912330879204
+    second: Assassin_walk_59
+  - first:
+      213: 753668589983674194
+    second: Assassin_walk_60
+  - first:
+      213: -3701460210492579058
+    second: Assassin_walk_61
+  - first:
+      213: -7395653821545000155
+    second: Assassin_walk_62
+  - first:
+      213: 3388291775029404281
+    second: Assassin_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Assassin_walk_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1147
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9493c9b62c458ea00800000000000000
+      internalID: 785971328981940553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1150
+        width: 52
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1475529bd195a9870800000000000000
+      internalID: 8690356415159949121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1152
+        width: 51
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bad93d5eb4124330800000000000000
+      internalID: 3693537452237642422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_3
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1152
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2224890236051b0800000000000000
+      internalID: -5669922939214880012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_4
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1147
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e43528e570f56800800000000000000
+      internalID: 605154114147792099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1150
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd951035b151ddb0800000000000000
+      internalID: -4768940691770991154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1152
+        width: 51
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9197a7c308cf2b00800000000000000
+      internalID: 806082776882712986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1152
+        width: 52
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f79d51f530f3d250800000000000000
+      internalID: 5968378045669414900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 991
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a85588f38aa3e710800000000000000
+      internalID: 1721406966372587680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_9
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 991
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a1f5a4b4d19eca0800000000000000
+      internalID: -5987222020404864492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_10
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 991
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd474a9727cb76a0800000000000000
+      internalID: -6450343068372087297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 991
+        width: 86
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387c3503457fac700800000000000000
+      internalID: 561533044521158531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_12
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 988
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569bc636dd0daf1d0800000000000000
+      internalID: -3316108526330529435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_13
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 990
+        width: 86
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5eea83c81cfc730800000000000000
+      internalID: 4021645800255710706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_14
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 991
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e964fc7dc971790800000000000000
+      internalID: -7559400998808674804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 991
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdee438b32965c240800000000000000
+      internalID: 4811367379050491612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_16
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 831
+        width: 91
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df365c7e91c9b0fe0800000000000000
+      internalID: -1221711238824369155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_17
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 831
+        width: 89
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b04f18389ddc6250800000000000000
+      internalID: 5939365654441181366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_18
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 831
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc56f9103f86598e0800000000000000
+      internalID: -1687327092466817587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_19
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 831
+        width: 89
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa5fbf3d73fb2980800000000000000
+      internalID: -8562482547248899333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_20
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 831
+        width: 91
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8212de077e3b3d0800000000000000
+      internalID: -3191953238674822926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_21
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 831
+        width: 89
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d1d04e12d016310800000000000000
+      internalID: 1396411798672711037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 831
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570de8d810876dff0800000000000000
+      internalID: -11690000956600203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 831
+        width: 89
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1ed390331a4e3c0800000000000000
+      internalID: -4331159701053120013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_24
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 671
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4df86652a9cd580800000000000000
+      internalID: -8800990086363622152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_25
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 671
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94410f67e1da8bae0800000000000000
+      internalID: -1533285326763584439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_26
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 671
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d515ee8ccd571d9c0800000000000000
+      internalID: -3904209810829192867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_27
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 671
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048ff5278198eaac0800000000000000
+      internalID: -3841982694009341888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_28
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 671
+        width: 85
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa52f9162f3e910f0800000000000000
+      internalID: -1145634000029669969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_29
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 671
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52fea7f6660a27d0800000000000000
+      internalID: -2942532367221329313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_30
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 671
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fee43318442ff430800000000000000
+      internalID: 3818810901011951348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 671
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bdc48b27103cda0800000000000000
+      internalID: -5925891092459496689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_32
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 510
+        width: 53
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c506745e353e9a10800000000000000
+      internalID: 1918029033127675332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_33
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 512
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cb7eb5a6f192900800000000000000
+      internalID: 660093362055396460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_34
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 512
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3156efc3cd390c0800000000000000
+      internalID: -4570067042326735936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_35
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 512
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b313e55db8761670800000000000000
+      internalID: 8509121300548228016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_36
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 510
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e403b1d875ad11270800000000000000
+      internalID: 8219590864492245070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_37
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 512
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a2dffaf11bd5ee0800000000000000
+      internalID: -1270664770193905054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 512
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263d930f9f0ec9580800000000000000
+      internalID: -8818926606216473758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 512
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f95b9b817682c9c0800000000000000
+      internalID: -3908413704372528649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_40
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 351
+        width: 85
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca719a5fe9e0f2590800000000000000
+      internalID: -7696917162263767124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_41
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 351
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8094308488319510800000000000000
+      internalID: 1554085488157298826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_42
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 351
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d0f13f38a5ac590800000000000000
+      internalID: -7653205093996622516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_43
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 351
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a36123fd4e49790800000000000000
+      internalID: -7524137430160098678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_44
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 350
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03a4ab92110e1ca0800000000000000
+      internalID: -6044392470452329716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_45
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 351
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a1501bbcd471a10800000000000000
+      internalID: 1880056906694072930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 351
+        width: 85
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a0e39ee47f95390800000000000000
+      internalID: -7828954558914229736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 351
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf3be31b4ca7b1f0800000000000000
+      internalID: -1029164551374159906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_48
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 191
+        width: 91
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5015e2ab057ca3fd0800000000000000
+      internalID: -2361355905067495163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_49
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 191
+        width: 89
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40ce8393d22d2d20800000000000000
+      internalID: 3255296397767786574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_50
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 191
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0a65fe65772cba0800000000000000
+      internalID: -6070158132475682614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_51
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 191
+        width: 89
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce76e577bf08373e0800000000000000
+      internalID: -2057158787250362388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_52
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 191
+        width: 91
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f53b3433d8624d0800000000000000
+      internalID: -3159682837235146972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_53
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 191
+        width: 89
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71075bd5632a1360800000000000000
+      internalID: 7141059079527924090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_54
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 191
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34924818de18b7890800000000000000
+      internalID: -7459225500728940221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 191
+        width: 89
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85f6088902a191b0800000000000000
+      internalID: -5651557895552698993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 28
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7da4510c9c56210800000000000000
+      internalID: 1325687492158609316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_57
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 30
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130a4ba756c158870800000000000000
+      internalID: 8684378678629802033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_58
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 31
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b094516cc438e2a0800000000000000
+      internalID: -6708053592557449034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_59
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 31
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e002d6ad99e6b120800000000000000
+      internalID: 2429385912330879204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_60
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 31
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fa858e691957a00800000000000000
+      internalID: 753668589983674194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_61
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 31
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03e85bbc85c1acc0800000000000000
+      internalID: -3701460210492579058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 31
+        width: 85
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523dc0d780c5d5990800000000000000
+      internalID: -7395653821545000155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 31
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972610eda61a50f20800000000000000
+      internalID: 3388291775029404281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Assassin_walk_0: 785971328981940553
+      Assassin_walk_1: 8690356415159949121
+      Assassin_walk_10: -6450343068372087297
+      Assassin_walk_11: 561533044521158531
+      Assassin_walk_12: -3316108526330529435
+      Assassin_walk_13: 4021645800255710706
+      Assassin_walk_14: -7559400998808674804
+      Assassin_walk_15: 4811367379050491612
+      Assassin_walk_16: -1221711238824369155
+      Assassin_walk_17: 5939365654441181366
+      Assassin_walk_18: -1687327092466817587
+      Assassin_walk_19: -8562482547248899333
+      Assassin_walk_2: 3693537452237642422
+      Assassin_walk_20: -3191953238674822926
+      Assassin_walk_21: 1396411798672711037
+      Assassin_walk_22: -11690000956600203
+      Assassin_walk_23: -4331159701053120013
+      Assassin_walk_24: -8800990086363622152
+      Assassin_walk_25: -1533285326763584439
+      Assassin_walk_26: -3904209810829192867
+      Assassin_walk_27: -3841982694009341888
+      Assassin_walk_28: -1145634000029669969
+      Assassin_walk_29: -2942532367221329313
+      Assassin_walk_3: -5669922939214880012
+      Assassin_walk_30: 3818810901011951348
+      Assassin_walk_31: -5925891092459496689
+      Assassin_walk_32: 1918029033127675332
+      Assassin_walk_33: 660093362055396460
+      Assassin_walk_34: -4570067042326735936
+      Assassin_walk_35: 8509121300548228016
+      Assassin_walk_36: 8219590864492245070
+      Assassin_walk_37: -1270664770193905054
+      Assassin_walk_38: -8818926606216473758
+      Assassin_walk_39: -3908413704372528649
+      Assassin_walk_4: 605154114147792099
+      Assassin_walk_40: -7696917162263767124
+      Assassin_walk_41: 1554085488157298826
+      Assassin_walk_42: -7653205093996622516
+      Assassin_walk_43: -7524137430160098678
+      Assassin_walk_44: -6044392470452329716
+      Assassin_walk_45: 1880056906694072930
+      Assassin_walk_46: -7828954558914229736
+      Assassin_walk_47: -1029164551374159906
+      Assassin_walk_48: -2361355905067495163
+      Assassin_walk_49: 3255296397767786574
+      Assassin_walk_5: -4768940691770991154
+      Assassin_walk_50: -6070158132475682614
+      Assassin_walk_51: -2057158787250362388
+      Assassin_walk_52: -3159682837235146972
+      Assassin_walk_53: 7141059079527924090
+      Assassin_walk_54: -7459225500728940221
+      Assassin_walk_55: -5651557895552698993
+      Assassin_walk_56: 1325687492158609316
+      Assassin_walk_57: 8684378678629802033
+      Assassin_walk_58: -6708053592557449034
+      Assassin_walk_59: 2429385912330879204
+      Assassin_walk_6: 806082776882712986
+      Assassin_walk_60: 753668589983674194
+      Assassin_walk_61: -3701460210492579058
+      Assassin_walk_62: -7395653821545000155
+      Assassin_walk_63: 3388291775029404281
+      Assassin_walk_7: 5968378045669414900
+      Assassin_walk_8: 1721406966372587680
+      Assassin_walk_9: -5987222020404864492
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

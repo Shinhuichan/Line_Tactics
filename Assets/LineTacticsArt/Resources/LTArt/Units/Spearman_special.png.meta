@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: fdc306dc15f7c754b99d19e3a33d2f2f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6342234449935509507
+    second: Spearman_special_0
+  - first:
+      213: 1186036413390906871
+    second: Spearman_special_1
+  - first:
+      213: -1274653316268850063
+    second: Spearman_special_2
+  - first:
+      213: 6593268885822204540
+    second: Spearman_special_3
+  - first:
+      213: 2115731125795463991
+    second: Spearman_special_4
+  - first:
+      213: -1560406915580836437
+    second: Spearman_special_5
+  - first:
+      213: -4980626729714334299
+    second: Spearman_special_6
+  - first:
+      213: -1597305285251310502
+    second: Spearman_special_7
+  - first:
+      213: 4935066607681681070
+    second: Spearman_special_8
+  - first:
+      213: 1611586506110672552
+    second: Spearman_special_9
+  - first:
+      213: 3665897850256723867
+    second: Spearman_special_10
+  - first:
+      213: 1993021364536853706
+    second: Spearman_special_11
+  - first:
+      213: -3413487252144966122
+    second: Spearman_special_12
+  - first:
+      213: 3084333000237151841
+    second: Spearman_special_13
+  - first:
+      213: -8167272707093440698
+    second: Spearman_special_14
+  - first:
+      213: 9094496744633403565
+    second: Spearman_special_15
+  - first:
+      213: 4751166283155647437
+    second: Spearman_special_16
+  - first:
+      213: -7064099716537162308
+    second: Spearman_special_17
+  - first:
+      213: 2465641387949466197
+    second: Spearman_special_18
+  - first:
+      213: 6467976011685616423
+    second: Spearman_special_19
+  - first:
+      213: 7985570934065809125
+    second: Spearman_special_20
+  - first:
+      213: -3412966877085696070
+    second: Spearman_special_21
+  - first:
+      213: -3448190678391481496
+    second: Spearman_special_22
+  - first:
+      213: 284927312077321980
+    second: Spearman_special_23
+  - first:
+      213: -3326269576362269530
+    second: Spearman_special_24
+  - first:
+      213: 2110718217437539066
+    second: Spearman_special_25
+  - first:
+      213: 2756950365967260599
+    second: Spearman_special_26
+  - first:
+      213: 7684622723245846645
+    second: Spearman_special_27
+  - first:
+      213: -6080297081335493560
+    second: Spearman_special_28
+  - first:
+      213: 3578395080517235673
+    second: Spearman_special_29
+  - first:
+      213: -58357963972320825
+    second: Spearman_special_30
+  - first:
+      213: -1295995269042438823
+    second: Spearman_special_31
+  - first:
+      213: -7223128647924413673
+    second: Spearman_special_32
+  - first:
+      213: 1252402043573549351
+    second: Spearman_special_33
+  - first:
+      213: 233978663759387806
+    second: Spearman_special_34
+  - first:
+      213: -3830472505596941434
+    second: Spearman_special_35
+  - first:
+      213: 6594710530104879773
+    second: Spearman_special_36
+  - first:
+      213: 1702994142133537859
+    second: Spearman_special_37
+  - first:
+      213: 9103977590969917725
+    second: Spearman_special_38
+  - first:
+      213: 641236578663691235
+    second: Spearman_special_39
+  - first:
+      213: 9188831950278882432
+    second: Spearman_special_40
+  - first:
+      213: -5492607836360155159
+    second: Spearman_special_41
+  - first:
+      213: -8427012303396246167
+    second: Spearman_special_42
+  - first:
+      213: -3748304492197004806
+    second: Spearman_special_43
+  - first:
+      213: -1445534427755006616
+    second: Spearman_special_44
+  - first:
+      213: 1509293781710381510
+    second: Spearman_special_45
+  - first:
+      213: -155387457967104508
+    second: Spearman_special_46
+  - first:
+      213: 8967037197745467187
+    second: Spearman_special_47
+  - first:
+      213: -4170306642873484655
+    second: Spearman_special_48
+  - first:
+      213: -5176787098178820672
+    second: Spearman_special_49
+  - first:
+      213: -4852685467903323684
+    second: Spearman_special_50
+  - first:
+      213: -2246343754508187703
+    second: Spearman_special_51
+  - first:
+      213: 7979893406674969338
+    second: Spearman_special_52
+  - first:
+      213: -5368129178162067937
+    second: Spearman_special_53
+  - first:
+      213: 5129264486711020610
+    second: Spearman_special_54
+  - first:
+      213: 5177221535084723314
+    second: Spearman_special_55
+  - first:
+      213: -7240339783294393175
+    second: Spearman_special_56
+  - first:
+      213: -2252244627073183761
+    second: Spearman_special_57
+  - first:
+      213: -2990165798624109077
+    second: Spearman_special_58
+  - first:
+      213: -7007925162326107048
+    second: Spearman_special_59
+  - first:
+      213: 7719807819641491054
+    second: Spearman_special_60
+  - first:
+      213: -7405392481357738699
+    second: Spearman_special_61
+  - first:
+      213: 2243560021817288194
+    second: Spearman_special_62
+  - first:
+      213: 1684480953996542474
+    second: Spearman_special_63
+  - first:
+      213: 6996934276818831708
+    second: Spearman_special_64
+  - first:
+      213: 677953877674410048
+    second: Spearman_special_65
+  - first:
+      213: 684770737659558535
+    second: Spearman_special_66
+  - first:
+      213: 5939486387832720695
+    second: Spearman_special_67
+  - first:
+      213: 1376910522411797141
+    second: Spearman_special_68
+  - first:
+      213: -3184613312296529412
+    second: Spearman_special_69
+  - first:
+      213: 381490197306323172
+    second: Spearman_special_70
+  - first:
+      213: 8020505969513662852
+    second: Spearman_special_71
+  - first:
+      213: 1039105285731010787
+    second: Spearman_special_72
+  - first:
+      213: -1385965180972202801
+    second: Spearman_special_73
+  - first:
+      213: -1689544359070624526
+    second: Spearman_special_74
+  - first:
+      213: -2232349528502074938
+    second: Spearman_special_75
+  - first:
+      213: -7266125490670430148
+    second: Spearman_special_76
+  - first:
+      213: -2678905808963543567
+    second: Spearman_special_77
+  - first:
+      213: 8339713055789076543
+    second: Spearman_special_78
+  - first:
+      213: 2600095548259656665
+    second: Spearman_special_79
+  - first:
+      213: -4063477136939636888
+    second: Spearman_special_80
+  - first:
+      213: 1284003966194190546
+    second: Spearman_special_81
+  - first:
+      213: -4914247731733661097
+    second: Spearman_special_82
+  - first:
+      213: 697855665459684295
+    second: Spearman_special_83
+  - first:
+      213: 1753213074746465713
+    second: Spearman_special_84
+  - first:
+      213: -819465209739072265
+    second: Spearman_special_85
+  - first:
+      213: 9076078758198395891
+    second: Spearman_special_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearman_special_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308a6ae21a4240850800000000000000
+      internalID: 6342234449935509507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_1
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1675
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5e7d685d5a57010800000000000000
+      internalID: 1186036413390906871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1672
+        width: 113
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1748500ff858f4ee0800000000000000
+      internalID: -1274653316268850063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_3
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1672
+        width: 108
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a61187e1fff7b50800000000000000
+      internalID: 6593268885822204540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_4
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1672
+        width: 109
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a641df369c5d10800000000000000
+      internalID: 2115731125795463991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_5
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1672
+        width: 102
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5cdbb7d22585ae0800000000000000
+      internalID: -1560406915580836437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_6
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 1666
+        width: 132
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5cf88b06241eab0800000000000000
+      internalID: -4980626729714334299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_7
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1656
+        width: 133
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cddb25e4b35d9e0800000000000000
+      internalID: -1597305285251310502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_8
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1673
+        width: 104
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea632cdbee0ec7440800000000000000
+      internalID: 4935066607681681070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_9
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 1648
+        width: 84
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae1a8583618d5610800000000000000
+      internalID: 1611586506110672552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_10
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f8b6b0ca2efd230800000000000000
+      internalID: 3665897850256723867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_11
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4cbfe1f52a8ab10800000000000000
+      internalID: 1993021364536853706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_12
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1445
+        width: 92
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616339afd6bd0a0d0800000000000000
+      internalID: -3413487252144966122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_13
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1445
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1667620b580cdca20800000000000000
+      internalID: 3084333000237151841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_14
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1445
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647d3f5beb408ae80800000000000000
+      internalID: -8167272707093440698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_15
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1445
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da802d2ca94263e70800000000000000
+      internalID: 9094496744633403565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_16
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1431
+        width: 78
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb2e40df888fe140800000000000000
+      internalID: 4751166283155647437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_17
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 1441
+        width: 121
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb56dd92cb647fd90800000000000000
+      internalID: -7064099716537162308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_18
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1434
+        width: 131
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552aa3067c7b73220800000000000000
+      internalID: 2465641387949466197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_19
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 1443
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bd440f9edd2c950800000000000000
+      internalID: 6467976011685616423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_20
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1428
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e64da5847272de60800000000000000
+      internalID: 7985570934065809125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_21
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abff12d35b4b2a0d0800000000000000
+      internalID: -3412966877085696070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_22
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b99a8e8d09520d0800000000000000
+      internalID: -3448190678391481496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_23
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1214
+        width: 89
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6fc2771e344f300800000000000000
+      internalID: 284927312077321980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_24
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1214
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4ecb19177b6d1d0800000000000000
+      internalID: -3326269576362269530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_25
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1214
+        width: 55
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa6f432907ca4d10800000000000000
+      internalID: 2110718217437539066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_26
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1214
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb9cda30c7a24620800000000000000
+      internalID: 2756950365967260599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_27
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1214
+        width: 98
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570b6f3e6a345aa60800000000000000
+      internalID: 7684622723245846645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_28
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1203
+        width: 96
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c4722f4027e9ba0800000000000000
+      internalID: -6080297081335493560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_29
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1203
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d33c38dd5309a130800000000000000
+      internalID: 3578395080517235673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_30
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 1225
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16d9fadbba03ff0800000000000000
+      internalID: -58357963972320825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_31
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 1214
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d73265b23b30ee0800000000000000
+      internalID: -1295995269042438823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_32
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 1225
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b8485b3ca42cb90800000000000000
+      internalID: -7223128647924413673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_33
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729bc2be50d616110800000000000000
+      internalID: 1252402043573549351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_34
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c1662ea524f3300800000000000000
+      internalID: 233978663759387806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_35
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 985
+        width: 60
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6ef50d8d67dac0800000000000000
+      internalID: -3830472505596941434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_36
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 985
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aed6f694e158b50800000000000000
+      internalID: 6594710530104879773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_37
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 985
+        width: 104
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cc070462042a710800000000000000
+      internalID: 1702994142133537859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_38
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 985
+        width: 101
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11e0e05263d75e70800000000000000
+      internalID: 9103977590969917725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_39
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 985
+        width: 118
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e37c38554126e800800000000000000
+      internalID: 641236578663691235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_40
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 985
+        width: 101
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084f12969f9458f70800000000000000
+      internalID: 9188831950278882432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_41
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 985
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efd93f164656c3b0800000000000000
+      internalID: -5492607836360155159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_42
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 985
+        width: 113
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d683255fc3d0b80800000000000000
+      internalID: -8427012303396246167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_43
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9b8987ce85bfbc0800000000000000
+      internalID: -3748304492197004806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865b013c81e60fbe0800000000000000
+      internalID: -1445534427755006616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_45
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 755
+        width: 56
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1ad88a2b612f410800000000000000
+      internalID: 1509293781710381510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_46
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 755
+        width: 113
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ed1552ee3f7ddf0800000000000000
+      internalID: -155387457967104508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_47
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 755
+        width: 108
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f255b62d0517c70800000000000000
+      internalID: 8967037197745467187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_48
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 755
+        width: 110
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af21b14381026c0800000000000000
+      internalID: -4170306642873484655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_49
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 755
+        width: 104
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5e93fdf8b5828b0800000000000000
+      internalID: -5176787098178820672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_50
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 755
+        width: 132
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd11cee074cc7acb0800000000000000
+      internalID: -4852685467903323684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_51
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 755
+        width: 132
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c74f15c14263d0e0800000000000000
+      internalID: -2246343754508187703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_52
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 755
+        width: 118
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2e75a26c64ebe60800000000000000
+      internalID: 7979893406674969338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_53
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168d3b34f29085b0800000000000000
+      internalID: -5368129178162067937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_54
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 525
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ccf69efdece2740800000000000000
+      internalID: 5129264486711020610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_55
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 525
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c3a3a5e8f29d740800000000000000
+      internalID: 5177221535084723314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_56
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 525
+        width: 84
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4eb9bf355258b90800000000000000
+      internalID: -7240339783294393175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_57
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 525
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef4500d17b6eb0e0800000000000000
+      internalID: -2252244627073183761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_58
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 525
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beddc797c0cc086d0800000000000000
+      internalID: -2990165798624109077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_59
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 525
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cd707c139debe90800000000000000
+      internalID: -7007925162326107048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_60
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 525
+        width: 121
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e83088f44422b60800000000000000
+      internalID: 7719807819641491054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_61
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 525
+        width: 132
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dc25e06c2ca3990800000000000000
+      internalID: -7405392481357738699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_62
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 525
+        width: 110
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206efa4f3f9b22f10800000000000000
+      internalID: 2243560021817288194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_63
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 525
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0200edb08a706710800000000000000
+      internalID: 1684480953996542474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_64
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 294
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c598a8647aa1a1160800000000000000
+      internalID: 6996934276818831708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_65
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 294
+        width: 88
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040c1e4b573986900800000000000000
+      internalID: 677953877674410048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_66
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 293
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ab7ca9b5bc08900800000000000000
+      internalID: 684770737659558535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_67
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 294
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d8907a66b4d6250800000000000000
+      internalID: 5939486387832720695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_68
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 294
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a4adf23d4cb1310800000000000000
+      internalID: 1376910522411797141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_69
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 294
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1d595b01bfdc3d0800000000000000
+      internalID: -3184613312296529412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_70
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 294
+        width: 96
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0bcbf20535b4500800000000000000
+      internalID: 381490197306323172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_71
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 305
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48903cf4faf8e4f60800000000000000
+      internalID: 8020505969513662852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_72
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 294
+        width: 55
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e84a3080c4ab6e00800000000000000
+      internalID: 1039105285731010787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_73
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 305
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc48715d20014cce0800000000000000
+      internalID: -1385965180972202801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_74
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 294
+        width: 77
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f494556b588d88e0800000000000000
+      internalID: -1689544359070624526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_75
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 294
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c18f1b6ee91501e0800000000000000
+      internalID: -2232349528502074938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_76
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c389d232d59892b90800000000000000
+      internalID: -7266125490670430148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_77
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 64
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd5ff53c5d92dad0800000000000000
+      internalID: -2678905808963543567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_78
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 62
+        width: 85
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30defaa6dc9cb370800000000000000
+      internalID: 8339713055789076543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_79
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 62
+        width: 104
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d367101025651420800000000000000
+      internalID: 2600095548259656665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_80
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 62
+        width: 101
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867aacbb211ab97c0800000000000000
+      internalID: -4063477136939636888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_81
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 62
+        width: 118
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d88237edc2b1d110800000000000000
+      internalID: 1284003966194190546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_82
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 61
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75afebb89b51dcbb0800000000000000
+      internalID: -4914247731733661097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_83
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 54
+        width: 101
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3e734c7084fa900800000000000000
+      internalID: 697855665459684295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_84
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 63
+        width: 113
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd55d7a00aa45810800000000000000
+      internalID: 1753213074746465713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_85
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 48
+        width: 70
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc26b3cbbca0a4f0800000000000000
+      internalID: -819465209739072265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_special_86
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f342ef1b85b4fd70800000000000000
+      internalID: 9076078758198395891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearman_special_0: 6342234449935509507
+      Spearman_special_1: 1186036413390906871
+      Spearman_special_10: 3665897850256723867
+      Spearman_special_11: 1993021364536853706
+      Spearman_special_12: -3413487252144966122
+      Spearman_special_13: 3084333000237151841
+      Spearman_special_14: -8167272707093440698
+      Spearman_special_15: 9094496744633403565
+      Spearman_special_16: 4751166283155647437
+      Spearman_special_17: -7064099716537162308
+      Spearman_special_18: 2465641387949466197
+      Spearman_special_19: 6467976011685616423
+      Spearman_special_2: -1274653316268850063
+      Spearman_special_20: 7985570934065809125
+      Spearman_special_21: -3412966877085696070
+      Spearman_special_22: -3448190678391481496
+      Spearman_special_23: 284927312077321980
+      Spearman_special_24: -3326269576362269530
+      Spearman_special_25: 2110718217437539066
+      Spearman_special_26: 2756950365967260599
+      Spearman_special_27: 7684622723245846645
+      Spearman_special_28: -6080297081335493560
+      Spearman_special_29: 3578395080517235673
+      Spearman_special_3: 6593268885822204540
+      Spearman_special_30: -58357963972320825
+      Spearman_special_31: -1295995269042438823
+      Spearman_special_32: -7223128647924413673
+      Spearman_special_33: 1252402043573549351
+      Spearman_special_34: 233978663759387806
+      Spearman_special_35: -3830472505596941434
+      Spearman_special_36: 6594710530104879773
+      Spearman_special_37: 1702994142133537859
+      Spearman_special_38: 9103977590969917725
+      Spearman_special_39: 641236578663691235
+      Spearman_special_4: 2115731125795463991
+      Spearman_special_40: 9188831950278882432
+      Spearman_special_41: -5492607836360155159
+      Spearman_special_42: -8427012303396246167
+      Spearman_special_43: -3748304492197004806
+      Spearman_special_44: -1445534427755006616
+      Spearman_special_45: 1509293781710381510
+      Spearman_special_46: -155387457967104508
+      Spearman_special_47: 8967037197745467187
+      Spearman_special_48: -4170306642873484655
+      Spearman_special_49: -5176787098178820672
+      Spearman_special_5: -1560406915580836437
+      Spearman_special_50: -4852685467903323684
+      Spearman_special_51: -2246343754508187703
+      Spearman_special_52: 7979893406674969338
+      Spearman_special_53: -5368129178162067937
+      Spearman_special_54: 5129264486711020610
+      Spearman_special_55: 5177221535084723314
+      Spearman_special_56: -7240339783294393175
+      Spearman_special_57: -2252244627073183761
+      Spearman_special_58: -2990165798624109077
+      Spearman_special_59: -7007925162326107048
+      Spearman_special_6: -4980626729714334299
+      Spearman_special_60: 7719807819641491054
+      Spearman_special_61: -7405392481357738699
+      Spearman_special_62: 2243560021817288194
+      Spearman_special_63: 1684480953996542474
+      Spearman_special_64: 6996934276818831708
+      Spearman_special_65: 677953877674410048
+      Spearman_special_66: 684770737659558535
+      Spearman_special_67: 5939486387832720695
+      Spearman_special_68: 1376910522411797141
+      Spearman_special_69: -3184613312296529412
+      Spearman_special_7: -1597305285251310502
+      Spearman_special_70: 381490197306323172
+      Spearman_special_71: 8020505969513662852
+      Spearman_special_72: 1039105285731010787
+      Spearman_special_73: -1385965180972202801
+      Spearman_special_74: -1689544359070624526
+      Spearman_special_75: -2232349528502074938
+      Spearman_special_76: -7266125490670430148
+      Spearman_special_77: -2678905808963543567
+      Spearman_special_78: 8339713055789076543
+      Spearman_special_79: 2600095548259656665
+      Spearman_special_8: 4935066607681681070
+      Spearman_special_80: -4063477136939636888
+      Spearman_special_81: 1284003966194190546
+      Spearman_special_82: -4914247731733661097
+      Spearman_special_83: 697855665459684295
+      Spearman_special_84: 1753213074746465713
+      Spearman_special_85: -819465209739072265
+      Spearman_special_86: 9076078758198395891
+      Spearman_special_9: 1611586506110672552
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

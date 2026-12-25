@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: c34773caa8357c44f9aadd034c376c71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -508692686230193122
+    second: Cavalry_walk_0
+  - first:
+      213: -9032988241698756788
+    second: Cavalry_walk_1
+  - first:
+      213: 3829132661810891879
+    second: Cavalry_walk_2
+  - first:
+      213: 1864190371490217611
+    second: Cavalry_walk_3
+  - first:
+      213: -472246022459144316
+    second: Cavalry_walk_4
+  - first:
+      213: -5045750240126592509
+    second: Cavalry_walk_5
+  - first:
+      213: -1458204510334590850
+    second: Cavalry_walk_6
+  - first:
+      213: -268170071654630492
+    second: Cavalry_walk_7
+  - first:
+      213: 3500436040451973881
+    second: Cavalry_walk_8
+  - first:
+      213: -5927746120664212937
+    second: Cavalry_walk_9
+  - first:
+      213: -2959489223326692154
+    second: Cavalry_walk_10
+  - first:
+      213: 1577073096307451125
+    second: Cavalry_walk_11
+  - first:
+      213: 6138122832080447656
+    second: Cavalry_walk_12
+  - first:
+      213: -7874089818341796641
+    second: Cavalry_walk_13
+  - first:
+      213: -6158784683547330892
+    second: Cavalry_walk_14
+  - first:
+      213: 2351670949429522401
+    second: Cavalry_walk_15
+  - first:
+      213: -7348899001580948758
+    second: Cavalry_walk_16
+  - first:
+      213: -7410560001038349376
+    second: Cavalry_walk_17
+  - first:
+      213: 8879127720136310006
+    second: Cavalry_walk_18
+  - first:
+      213: -1866870554870963390
+    second: Cavalry_walk_19
+  - first:
+      213: 5951187961601315577
+    second: Cavalry_walk_20
+  - first:
+      213: -4769740470273994829
+    second: Cavalry_walk_21
+  - first:
+      213: -8417416225081052912
+    second: Cavalry_walk_22
+  - first:
+      213: 3674363338070882650
+    second: Cavalry_walk_23
+  - first:
+      213: 1498054318337386788
+    second: Cavalry_walk_24
+  - first:
+      213: -1219242488460549406
+    second: Cavalry_walk_25
+  - first:
+      213: 565197188472671006
+    second: Cavalry_walk_26
+  - first:
+      213: -5721751414028560991
+    second: Cavalry_walk_27
+  - first:
+      213: 178699211960824790
+    second: Cavalry_walk_28
+  - first:
+      213: 6539684235943700779
+    second: Cavalry_walk_29
+  - first:
+      213: -5916110134413922119
+    second: Cavalry_walk_30
+  - first:
+      213: 8525867655098719949
+    second: Cavalry_walk_31
+  - first:
+      213: 5484724407102080627
+    second: Cavalry_walk_32
+  - first:
+      213: -6070197776117924305
+    second: Cavalry_walk_33
+  - first:
+      213: 4041707352390038010
+    second: Cavalry_walk_34
+  - first:
+      213: -1525357510753116315
+    second: Cavalry_walk_35
+  - first:
+      213: -1396980211196267351
+    second: Cavalry_walk_36
+  - first:
+      213: -7336933767021334902
+    second: Cavalry_walk_37
+  - first:
+      213: 5446872063825530380
+    second: Cavalry_walk_38
+  - first:
+      213: 6526965647695676632
+    second: Cavalry_walk_39
+  - first:
+      213: 2351035187441618226
+    second: Cavalry_walk_40
+  - first:
+      213: -920847066153199699
+    second: Cavalry_walk_41
+  - first:
+      213: -6269235288825398577
+    second: Cavalry_walk_42
+  - first:
+      213: 5599405078873707540
+    second: Cavalry_walk_43
+  - first:
+      213: 2741019173029898405
+    second: Cavalry_walk_44
+  - first:
+      213: 2329004571164098008
+    second: Cavalry_walk_45
+  - first:
+      213: 4355082956150362135
+    second: Cavalry_walk_46
+  - first:
+      213: 680828303053990926
+    second: Cavalry_walk_47
+  - first:
+      213: 5484682451346815494
+    second: Cavalry_walk_48
+  - first:
+      213: -7660182016926511809
+    second: Cavalry_walk_49
+  - first:
+      213: -8098794656299344480
+    second: Cavalry_walk_50
+  - first:
+      213: -18546419664525736
+    second: Cavalry_walk_51
+  - first:
+      213: -3074732532419497000
+    second: Cavalry_walk_52
+  - first:
+      213: 7314700771809040102
+    second: Cavalry_walk_53
+  - first:
+      213: -1730252630399539251
+    second: Cavalry_walk_54
+  - first:
+      213: 4992801260317929469
+    second: Cavalry_walk_55
+  - first:
+      213: -8490161288148428583
+    second: Cavalry_walk_56
+  - first:
+      213: 4421594483855448219
+    second: Cavalry_walk_57
+  - first:
+      213: -6710023007120790042
+    second: Cavalry_walk_58
+  - first:
+      213: 1981761656772682351
+    second: Cavalry_walk_59
+  - first:
+      213: 5419239708672254122
+    second: Cavalry_walk_60
+  - first:
+      213: 2714061313192960443
+    second: Cavalry_walk_61
+  - first:
+      213: -8743449723758107711
+    second: Cavalry_walk_62
+  - first:
+      213: 3202986442579779390
+    second: Cavalry_walk_63
+  - first:
+      213: 1097973545745836879
+    second: Cavalry_walk_64
+  - first:
+      213: -2947028803367463499
+    second: Cavalry_walk_65
+  - first:
+      213: 7941278978000215264
+    second: Cavalry_walk_66
+  - first:
+      213: 3105945203881721908
+    second: Cavalry_walk_67
+  - first:
+      213: -7857223097781460409
+    second: Cavalry_walk_68
+  - first:
+      213: -1943101403613195384
+    second: Cavalry_walk_69
+  - first:
+      213: 8065279163840736443
+    second: Cavalry_walk_70
+  - first:
+      213: 1889606875058828969
+    second: Cavalry_walk_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cavalry_walk_0
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1917
+        width: 54
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cf86172b2c0f8f0800000000000000
+      internalID: -508692686230193122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_1
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1917
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47e3419d0164a280800000000000000
+      internalID: -9032988241698756788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_2
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1917
+        width: 54
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c85194edfc32530800000000000000
+      internalID: 3829132661810891879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1917
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8eb066144feed910800000000000000
+      internalID: 1864190371490217611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1917
+        width: 54
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4874bb0aebe3279f0800000000000000
+      internalID: -472246022459144316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1917
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a99efd3e4e9f9b0800000000000000
+      internalID: -5045750240126592509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1917
+        width: 54
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7062a749ba63cbe0800000000000000
+      internalID: -1458204510334590850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 1917
+        width: 54
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab72ab9db4474cf0800000000000000
+      internalID: -268170071654630492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_8
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1657
+        width: 86
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f26d1e580c049030800000000000000
+      internalID: 3500436040451973881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1657
+        width: 90
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a1c1f4f4a6cbda0800000000000000
+      internalID: -5927746120664212937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_10
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1657
+        width: 92
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc040f3b38cde6d0800000000000000
+      internalID: -2959489223326692154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_11
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1707
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f42b3a10a3e2e510800000000000000
+      internalID: 1577073096307451125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_12
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1657
+        width: 83
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8aed1d13efe2550800000000000000
+      internalID: 6138122832080447656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1657
+        width: 86
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd49738670d99b290800000000000000
+      internalID: -7874089818341796641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1657
+        width: 90
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b67b0106f9978aa0800000000000000
+      internalID: -6158784683547330892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 1657
+        width: 92
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef2a51d440d2a020800000000000000
+      internalID: 2351670949429522401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_16
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1707
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae27b805b47730a90800000000000000
+      internalID: -7348899001580948758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_17
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 1657
+        width: 83
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb046f11f6682990800000000000000
+      internalID: -7410560001038349376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1398
+        width: 123
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc7c0a2e9ff83b70800000000000000
+      internalID: 8879127720136310006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_19
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1398
+        width: 123
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243a7471f1b8716e0800000000000000
+      internalID: -1866870554870963390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_20
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1398
+        width: 124
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2d3da9bedd69250800000000000000
+      internalID: 5951187961601315577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1416
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf838e305a7ecdb0800000000000000
+      internalID: -4769740470273994829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_22
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1398
+        width: 118
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0113f696a845f2b80800000000000000
+      internalID: -8417416225081052912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1398
+        width: 123
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59fe650df5fdf230800000000000000
+      internalID: 3674363338070882650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_24
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1398
+        width: 123
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4296dba27782ac410800000000000000
+      internalID: 1498054318337386788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_25
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 1398
+        width: 124
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2ee34aa61641fe0800000000000000
+      internalID: -1219242488460549406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_26
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 1416
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b86fe29dbf7d700800000000000000
+      internalID: 565197188472671006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_27
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1398
+        width: 118
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a51db177614890b0800000000000000
+      internalID: -5721751414028560991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_28
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1125
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3319a8cfdda7200800000000000000
+      internalID: 178699211960824790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_29
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1125
+        width: 97
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2965a2f920a1ca50800000000000000
+      internalID: 6539684235943700779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_30
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1124
+        width: 99
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b07b2a7d21c5eda0800000000000000
+      internalID: -5916110134413922119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_31
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1124
+        width: 99
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dced628d577f15670800000000000000
+      internalID: 8525867655098719949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_32
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1125
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3760c38f9c7ad1c40800000000000000
+      internalID: 5484724407102080627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_33
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 1125
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eff1ea84352cba0800000000000000
+      internalID: -6070197776117924305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_34
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1124
+        width: 95
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1fa415c67071830800000000000000
+      internalID: 4041707352390038010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_35
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 1124
+        width: 99
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f1618fc67d4dae0800000000000000
+      internalID: -1525357510753116315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_36
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 855
+        width: 54
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4756146edec9ce0800000000000000
+      internalID: -1396980211196267351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_37
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 855
+        width: 54
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eef149c99fd2a90800000000000000
+      internalID: -7336933767021334902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_38
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 854
+        width: 54
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ec155884d279b40800000000000000
+      internalID: 5446872063825530380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_39
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 854
+        width: 54
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4041cdca0749a50800000000000000
+      internalID: 6526965647695676632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_40
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 855
+        width: 54
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dc6e1fb0e80a020800000000000000
+      internalID: 2351035187441618226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_41
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 855
+        width: 54
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da75a71e87e7833f0800000000000000
+      internalID: -920847066153199699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_42
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 854
+        width: 54
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaf73c78b33ff8a0800000000000000
+      internalID: -6269235288825398577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_43
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 854
+        width: 54
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41419c7904515bd40800000000000000
+      internalID: 5599405078873707540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 599
+        width: 86
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a86bf25a6e0a0620800000000000000
+      internalID: 2741019173029898405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_45
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 601
+        width: 90
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd3f706159425020800000000000000
+      internalID: 2329004571164098008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_46
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 601
+        width: 91
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71053b8dfdc507c30800000000000000
+      internalID: 4355082956150362135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_47
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 601
+        width: 83
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ca0940cb9c27900800000000000000
+      internalID: 680828303053990926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_48
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 604
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a785261a18d1c40800000000000000
+      internalID: 5484682451346815494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_49
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 600
+        width: 86
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d824e7a0191b590800000000000000
+      internalID: -7660182016926511809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_50
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 601
+        width: 90
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad127a5b2d4b9f80800000000000000
+      internalID: -8098794656299344480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_51
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 601
+        width: 91
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8566a0c212c1ebff0800000000000000
+      internalID: -18546419664525736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 601
+        width: 83
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d37cc96d0b5455d0800000000000000
+      internalID: -3074732532419497000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_53
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 604
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e614f5d899038560800000000000000
+      internalID: 7314700771809040102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_54
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 342
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7a9516668ecf7e0800000000000000
+      internalID: -1730252630399539251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_55
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 342
+        width: 123
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff6f531b4ef94540800000000000000
+      internalID: 4992801260317929469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_56
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 342
+        width: 124
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8d32e8a43ec2a80800000000000000
+      internalID: -8490161288148428583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_57
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 342
+        width: 123
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98d707a1c8ac5d30800000000000000
+      internalID: 4421594483855448219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_58
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 368
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ededd150a531e2a0800000000000000
+      internalID: -6710023007120790042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 342
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62ec6d1ab1a08b10800000000000000
+      internalID: 1981761656772682351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 342
+        width: 123
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0e91c7dc1053b40800000000000000
+      internalID: 5419239708672254122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 342
+        width: 124
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb12f7772684aa520800000000000000
+      internalID: 2714061313192960443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 342
+        width: 123
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c329ef0dc609a680800000000000000
+      internalID: -8743449723758107711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_63
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 368
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f1c5a033b437c20800000000000000
+      internalID: 3202986442579779390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_64
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 73
+        width: 97
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4be4fe5f19cc3f00800000000000000
+      internalID: 1097973545745836879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_65
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 73
+        width: 97
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b51078daec0a17d0800000000000000
+      internalID: -2947028803367463499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_66
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 73
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecdaf1e727153e60800000000000000
+      internalID: 7941278978000215264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_67
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 73
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430c239f4b88a1b20800000000000000
+      internalID: 3105945203881721908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_68
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 73
+        width: 98
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742edbfc83985f290800000000000000
+      internalID: -7857223097781460409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_69
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 73
+        width: 96
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88392138197b805e0800000000000000
+      internalID: -1943101403613195384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_70
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 73
+        width: 95
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc2617faa0adef60800000000000000
+      internalID: 8065279163840736443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavalry_walk_71
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 73
+        width: 99
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a67409f07b393a10800000000000000
+      internalID: 1889606875058828969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cavalry_walk_0: -508692686230193122
+      Cavalry_walk_1: -9032988241698756788
+      Cavalry_walk_10: -2959489223326692154
+      Cavalry_walk_11: 1577073096307451125
+      Cavalry_walk_12: 6138122832080447656
+      Cavalry_walk_13: -7874089818341796641
+      Cavalry_walk_14: -6158784683547330892
+      Cavalry_walk_15: 2351670949429522401
+      Cavalry_walk_16: -7348899001580948758
+      Cavalry_walk_17: -7410560001038349376
+      Cavalry_walk_18: 8879127720136310006
+      Cavalry_walk_19: -1866870554870963390
+      Cavalry_walk_2: 3829132661810891879
+      Cavalry_walk_20: 5951187961601315577
+      Cavalry_walk_21: -4769740470273994829
+      Cavalry_walk_22: -8417416225081052912
+      Cavalry_walk_23: 3674363338070882650
+      Cavalry_walk_24: 1498054318337386788
+      Cavalry_walk_25: -1219242488460549406
+      Cavalry_walk_26: 565197188472671006
+      Cavalry_walk_27: -5721751414028560991
+      Cavalry_walk_28: 178699211960824790
+      Cavalry_walk_29: 6539684235943700779
+      Cavalry_walk_3: 1864190371490217611
+      Cavalry_walk_30: -5916110134413922119
+      Cavalry_walk_31: 8525867655098719949
+      Cavalry_walk_32: 5484724407102080627
+      Cavalry_walk_33: -6070197776117924305
+      Cavalry_walk_34: 4041707352390038010
+      Cavalry_walk_35: -1525357510753116315
+      Cavalry_walk_36: -1396980211196267351
+      Cavalry_walk_37: -7336933767021334902
+      Cavalry_walk_38: 5446872063825530380
+      Cavalry_walk_39: 6526965647695676632
+      Cavalry_walk_4: -472246022459144316
+      Cavalry_walk_40: 2351035187441618226
+      Cavalry_walk_41: -920847066153199699
+      Cavalry_walk_42: -6269235288825398577
+      Cavalry_walk_43: 5599405078873707540
+      Cavalry_walk_44: 2741019173029898405
+      Cavalry_walk_45: 2329004571164098008
+      Cavalry_walk_46: 4355082956150362135
+      Cavalry_walk_47: 680828303053990926
+      Cavalry_walk_48: 5484682451346815494
+      Cavalry_walk_49: -7660182016926511809
+      Cavalry_walk_5: -5045750240126592509
+      Cavalry_walk_50: -8098794656299344480
+      Cavalry_walk_51: -18546419664525736
+      Cavalry_walk_52: -3074732532419497000
+      Cavalry_walk_53: 7314700771809040102
+      Cavalry_walk_54: -1730252630399539251
+      Cavalry_walk_55: 4992801260317929469
+      Cavalry_walk_56: -8490161288148428583
+      Cavalry_walk_57: 4421594483855448219
+      Cavalry_walk_58: -6710023007120790042
+      Cavalry_walk_59: 1981761656772682351
+      Cavalry_walk_6: -1458204510334590850
+      Cavalry_walk_60: 5419239708672254122
+      Cavalry_walk_61: 2714061313192960443
+      Cavalry_walk_62: -8743449723758107711
+      Cavalry_walk_63: 3202986442579779390
+      Cavalry_walk_64: 1097973545745836879
+      Cavalry_walk_65: -2947028803367463499
+      Cavalry_walk_66: 7941278978000215264
+      Cavalry_walk_67: 3105945203881721908
+      Cavalry_walk_68: -7857223097781460409
+      Cavalry_walk_69: -1943101403613195384
+      Cavalry_walk_7: -268170071654630492
+      Cavalry_walk_70: 8065279163840736443
+      Cavalry_walk_71: 1889606875058828969
+      Cavalry_walk_8: 3500436040451973881
+      Cavalry_walk_9: -5927746120664212937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

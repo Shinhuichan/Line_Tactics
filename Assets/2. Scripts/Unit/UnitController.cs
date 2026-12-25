@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
@@ -40,15 +40,22 @@ public enum UnitType
     Gargoyle = 110,
     Giant = 111,
     BaseCorpse = 112,
+    // 엔젤릭 (그림 시트가 이름으로 연결된다)
+    AngelServant = 200, Warden, Radiant, Bulwark, Phantom, SkyBlade, Ark, Seraph, Choir, Guardian, Sentinel, ArkWing, Palisade, Turret, Shrine, Arbiter, Luminar,
+
     // ⛓️ [신규] 노예병 (데모닉 전용 일꾼)
     // WorkerAbility를 공유하지만, 독립적인 데이터와 풀링을 가집니다.
     Slave = 113
 }
 
-public class UnitController : MonoBehaviour
+public partial class UnitController : MonoBehaviour
 {
     // 📋 [신규] 맵에 존재하는 모든 유닛을 관리하는 정적 리스트 (최적화용)
     public static List<UnitController> activeUnits = new List<UnitController>();
+    public static event System.Action<UnitController> OnSpawned;
+    public static event System.Action<UnitController> OnDied;
+    private float abilityHpBonus = 0f;       // 폭식 성장처럼 능력이 더한 체력
+    private float abilityHpMultiplier = 1f;  // 열기구 연구처럼 능력이 곱한 체력
 
     [Header("현재 상태 (Read Only)")]
     [SerializeField] public UnitType unitType;
@@ -153,6 +160,7 @@ public class UnitController : MonoBehaviour
     public const float SHOCK_INTERVAL = 0.5f;
     [Header("보호막 (Shield)")]
     public float currentShield = 0f;
+    [System.NonSerialized] public bool sheltered; // 거점 안: 대상이 될 수 없고 피해와 상태 이상을 받지 않는다
     private GameObject shieldInstance; // 생성된 보호막 프리팹 인스턴스
     private GameObject racialShieldPrefab; // 🛡️ 데이터에서 받아올 프리팹 저장
 
@@ -186,6 +194,9 @@ public class UnitController : MonoBehaviour
     private float stunTimer = 0f;
     // 💤 [신규] 수면 상태
     public bool isSleeping = false;
+    public const float SLEEP_SECONDS = 3f; // 맞지 않아도 이만큼 지나면 깬다
+    private float sleepTimer;
+    private UnitController sleepSource;   // 재운 몽마병. 수확은 이 몽마병이 거둔다.
     // 🗿 [신규] 석화 상태 (행동 불가 + 사망 대기)
     public bool isPetrified = false;
     // 🐍 [신규] 회복 불가 상태 (치유 차단)
@@ -222,6 +233,11 @@ public class UnitController : MonoBehaviour
     [Header("물리 및 이동 설정 (Physics & Steering)")]
     private Rigidbody2D rb;
     private CircleCollider2D col;
+
+    // 풀에서 재사용할 때 되돌릴 프리팹 원본 값
+    private Vector3 defaultScale = Vector3.one;
+    private Color defaultColor = Color.white;
+    private RigidbodyType2D defaultBodyType;
 
     [Header("레이어 설정 (Ghost Mode)")]
     // GhostMode 관련 변수는 이제 불필요하므로 제거해도 되지만, 
@@ -265,6 +281,60 @@ public class UnitController : MonoBehaviour
         // isTrigger를 켜면 물리적인 밀어내기가 사라집니다.
         // 마우스 클릭 감지나 트리거 이벤트는 여전히 작동합니다.
         col.isTrigger = true; 
+
+        defaultScale = transform.localScale;
+        defaultBodyType = rb.bodyType;
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null) defaultColor = sr.color;
+    }
+
+    // ♻️ 풀에서 다시 꺼낸 유닛에 이전 생의 상태가 남지 않도록 초기화한다.
+    void ResetPooledState()
+    {
+        abilityHpBonus = 0f; abilityHpMultiplier = 1f;
+        // 상태 이상
+        isBurning = false; burnTimer = 0f; burnTickTimer = 0f; currentBurnDps = 0f;
+        isPoisoned = false; poisonTickTimer = 0f;
+        isShocked = false; shockTimer = 0f; shockTickTimer = 0f;
+        isSlowed = false; slowTimer = 0f; currentSlowIntensity = 0f;
+        isStunned = false; stunTimer = 0f;
+        isUnhealable = false; unhealableTimer = 0f;
+        isForcedMoving = false;
+        isSleeping = false;
+        isPetrified = false;
+        isStealthed = false;
+
+        // 버프
+        trumpeterBuffVal = 0f; trumpeterBuffTimer = 0f; isSlaughterBuffActive = false;
+        tempAttackSpeedBuffVal = 0f; tempAttackSpeedBuffTimer = 0f;
+        bonusDefenseBuff = 0f;
+        currentShield = 0f;
+        UpdateShieldVisual(false);
+        ResetDoctrine();
+
+        // 명령
+        isManualMove = false;
+        isAttackMoving = false;
+        assignedSquad = null;
+        squadSlot = -1;
+        holdBase = null;
+        holding = false;
+        botLane = -1;
+        botSquad = -1;
+        botTower = false;
+        scoutPoint = null;
+        aiThinkTimer = 0f;
+        currentBestBuffPos = transform.position;
+
+        // 석화, 은신, 추락 연출이 바꿔 놓은 외형과 물리
+        transform.localScale = defaultScale;
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null) sr.color = defaultColor;
+        Animator anim = GetComponentInChildren<Animator>();
+        if (anim != null) anim.speed = 1f;
+        rb.bodyType = Versus.Puppet ? RigidbodyType2D.Kinematic : defaultBodyType;
+        rb.linearVelocity = Vector2.zero;
+        col.enabled = true;
     }
 
     // 👻 GhostMode 함수: 이제 물리 충돌을 Trigger로 해결했으므로 기능이 필요 없습니다.
@@ -279,6 +349,10 @@ public class UnitController : MonoBehaviour
     void OnEnable()
     {
         activeUnits.Add(this);
+        sheltered = false; // 밖으로 나오면 다시 맞는다
+        if (currentHP <= 0f) recovering = false;
+        hasBarrierFrom = false;
+        if (UpgradeManager.I != null) UpgradeManager.I.OnUpgradeCompleted += OnUpgradeCompletedHandler;
         
         // (기존 OnEnable 내용이 있다면 여기에 유지, 현재 보내주신 파일엔 없어서 추가함)
         if (hpSlider != null) hpSlider.gameObject.SetActive(true);
@@ -288,6 +362,10 @@ public class UnitController : MonoBehaviour
     void OnDisable()
     {
         activeUnits.Remove(this);
+
+        // 비활성화되면 이동 코루틴이 끊기고, 기수병도 이 유닛의 방어 버프를 회수하지 못한다.
+        isForcedMoving = false;
+        bonusDefenseBuff = 0f;
 
         // ✅ [수정] 핸들러 함수 해제
         if (UpgradeManager.I != null)
@@ -306,6 +384,14 @@ public class UnitController : MonoBehaviour
 
     public void Initialize(UnitData data, string myTag)
     {
+        ResetPooledState();
+        ResetProtect();
+        castleHome = null;
+        leash = null;
+        mate = false;
+        ResetWork();
+        NewLife();
+
         // 🌟 [신규] 데이터 캐싱
         this._linkedData = data;
         this.unitType = data.type;
@@ -317,6 +403,7 @@ public class UnitController : MonoBehaviour
         this.baseAttackDamage = data.attackDamage;
         this.baseAttackCooldown = data.attackCooldown;
         this.isMechanical = data.isMechanical;
+        if (hpSlider != null) hpSlider.gameObject.SetActive(!UnitKinds.IsCastle(unitType));
         
         this.attackRange = data.attackRange;
         this.detectRange = data.detectRange;
@@ -343,10 +430,7 @@ public class UnitController : MonoBehaviour
             myTransform.rotation = Quaternion.Euler(0, 0, 180);
         }
 
-        if (unitRace == UnitRace.Angelic && racialShieldPrefab != null)
-        {
-            ApplyShield(maxHP * 0.2f, racialShieldPrefab);
-        }
+        ResetAngel(data);
 
         // 초기 승수 리셋
         multiplierAttack = 1.0f;
@@ -373,7 +457,9 @@ public class UnitController : MonoBehaviour
         
         // 초기화 시점에는 체력을 가득 채움 (RecalculateStats 이후에 설정)
         this.currentHP = this.maxHP;
+        currentShield = maxShield;
         if (hpSlider != null) hpSlider.value = currentHP;
+        OnSpawned?.Invoke(this);
     }
 
     // ⚔️ [신규] 공격 이동 명령 (EnemyTacticsManager에서 호출)
@@ -382,6 +468,12 @@ public class UnitController : MonoBehaviour
         isAttackMoving = true;
         attackMoveTarget = target;
         isManualMove = false; // 봇 제어이므로 수동 조작 해제
+    }
+
+    // 🏳️ 후퇴할 때 진행 중이던 공격 이동을 취소한다.
+    public void CancelAttackMove()
+    {
+        isAttackMoving = false;
     }
 
     // 🌟 [핵심 수정] 스탯 재계산 로직
@@ -458,7 +550,7 @@ public class UnitController : MonoBehaviour
         }
 
         // 3. 최종 스탯 계산
-        maxHP = (baseMaxHP + hpBonus) * giantGrowthMultiplier;
+        maxHP = ((baseMaxHP + hpBonus) * giantGrowthMultiplier + abilityHpBonus) * abilityHpMultiplier;
         defense = baseDefense + defBonus + bonusDefenseBuff; 
         
         float rangeBase = (_linkedData != null) ? _linkedData.attackRange : attackRange;
@@ -475,7 +567,11 @@ public class UnitController : MonoBehaviour
 
         float slaughterSpeedMult = (HasTrumpeterBuff && isSlaughterBuffActive) ? 1.1f : 1.0f;
         float totalCooldownMult = multiplierCooldown * skirmisherAtkSpdMult * (1.0f + tempAttackSpeedBuffVal);
-        attackCooldown = baseAttackCooldown / totalCooldownMult;
+        attackCooldown = baseAttackCooldown / (totalCooldownMult * slaughterSpeedMult);
+
+        ApplyRaceUpgrades();
+        maxHP *= protectPower;
+        attackDamage *= protectPower;
 
         // UI 갱신
         if (hpSlider != null) hpSlider.maxValue = maxHP;
@@ -487,6 +583,9 @@ public class UnitController : MonoBehaviour
         {
             currentHP = maxHP * hpRatio;
         }
+
+        // 최대치만 바꾸면 막대가 덜 찬 채로 남으므로 현재 값도 함께 넣는다.
+        if (hpSlider != null) hpSlider.value = currentHP;
 
         // 체력바 UI 색상 등 갱신
         UpdateHealthColor();
@@ -503,7 +602,9 @@ public class UnitController : MonoBehaviour
 
     void Update()
     {
-        if (isDead) return;
+        if (isDead || Versus.Puppet) return;
+        KeepOnRoad();
+        Barrier();
 
         // 1. 상태 이상 및 버프 관리
         HandleBurnStatus();
@@ -511,6 +612,7 @@ public class UnitController : MonoBehaviour
         HandleShockStatus();
         HandleSlowStatus();
         HandleStunStatus();
+        HandleSleepStatus();
         HandleUnhealableStatus();
         HandleTrumpeterBuff();
         HandleAttackSpeedBuff();
@@ -521,12 +623,24 @@ public class UnitController : MonoBehaviour
             StopMoving();
             return;
         }
+        KeepApart();
+
+        if (roadWork != null) { TickWork(); return; }
+
+        if (myAbility is BomberAbility bomb && bomb.CheckContact()) return; // 자폭병은 닿는 즉시 터진다
 
         // 2. 종족 특성
         HandleRaceTraits();
+        if (TickAngel()) return;
+        TickSecond();
+
+        if (monarch) { TickMonarch(); return; }
 
         // 3. 농성(Siege) 명령 최우선 처리
+        if (TickRecovery()) return;
         if (CheckAndProcessSiege()) return;
+        if (CheckLaneHold()) return;
+        if (BreakBarrier()) return;
 
         // 4. 스킬(Ability) 업데이트
         if (myAbility != null)
@@ -547,10 +661,12 @@ public class UnitController : MonoBehaviour
     // 🌟 [핵심] 행동 결정 메인 함수 (수정됨)
     void ProcessMainBehavior()
     {
+        if (MateBehave()) return;
+
         // A. 특수 유닛 이동 (전투 안 함)
-        if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter)
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Trumpeter || unitType == UnitType.Choir)
         {
-            if (!isManualMove) 
+            if (!isManualMove && !FollowFormation() && !StayAtTower()) 
             {
                 if (unitType == UnitType.FlagBearer) MoveToBestBuffPosition();
                 else MoveToAlly(); 
@@ -558,40 +674,77 @@ public class UnitController : MonoBehaviour
             return;
         }
 
+        // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
+        var command = royal ? null : Commander; // 호위대는 전체 명령을 듣지 않는다
+        if (isAttackMoving && command != null
+            && (command.currentState != TacticalState.Attack || command.watching || Rallying() || SquadOrder() != null))
+        {
+            CancelAttackMove();
+        }
+
         // B. 전투 로직
         bool isSiegeMode = false;
-        if (gameObject.CompareTag("Player") && TacticalCommandManager.I != null)
-             isSiegeMode = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+        if (command != null)
+             isSiegeMode = (command.currentState == TacticalState.Siege);
         else if (gameObject.CompareTag("Enemy"))
              isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
 
         // 치유병 로직
         if (unitType == UnitType.Healer)
         {
-            if (!isManualMove) ProcessHealerMove();
+            if (!isManualMove && !FollowFormation() && !StayAtTower()) ProcessHealerMove();
             return;
         }
 
         // 공격 가능 여부 체크
         bool canAttack = true;
-        if (isSiegeMode && !isRangedUnit && !IsStaticUnit) canAttack = false;
+        if (isSiegeMode && !isRangedUnit && !IsStaticUnit && !(FindNearestBase() is { Sallying: true })) canAttack = false;
+        if (!royal && (IsRetreating() || Obeying)) canAttack = false;
 
         GameObject validTarget = null;
         
         if (canAttack) validTarget = FindBestTarget(); 
+        // 암살자는 병력을 지나쳐 군주만 노린다.
+        if (protectRole == Protect.ASSASSIN && Protect.Active) validTarget = Protect.InReach(this);
+
+        // 사거리에는 건물뿐인데 근처에 적 유닛이 있으면 유닛부터 쫓아간다.
+        if (validTarget != null && !IsStaticUnit && !isManualMove && IsBuilding(validTarget))
+        {
+            var near = FindEnemyInDetectRange();
+            if (near != null && !IsBuilding(near) && !Walled(near.transform.position))
+            {
+                RotateTowards(near.transform.position);
+                MoveToPosition(near.transform.position);
+                return;
+            }
+        }
 
         // C. 최종 행동 실행 (공격 vs 이동)
         if (validTarget != null)
         {
             // 적이 있으면 공격 (Attack Move 중이라도 멈춰서 공격함)
             RotateTowards(validTarget.transform.position);
+            Aim(validTarget);
             AttemptAttack(validTarget);
             StopMoving(); 
         }
+        else if (protectRole >= 0 && Protect.Active)
+        {
+            MoveToPosition(Protect.EnemyGoal(this));
+        }
+        else if (!isManualMove && !IsStaticUnit && Escorting())
+        {
+            Escort(canAttack); // 명령이 없는 병력은 군주를 호위한다.
+        }
+        else if (!isManualMove && !IsStaticUnit && DriveBotSquad())
+        {
+            // 봇 분대의 명령을 따른다.
+        }
         else if (isAttackMoving) // 🌟 [추가] 공격 이동 상태 확인
         {
-            // 적이 없으면 목표 지점으로 이동
-            MoveToPosition(attackMoveTarget);
+            // 적이 없으면 목표 지점으로 이동. 봇의 공격은 정한 갈래를 먼저 지난다.
+            var lanePoint = StrategyDirector.Waypoint(this);
+            MoveToPosition(lanePoint ?? attackMoveTarget);
             
             // 목표 도달 시 Attack Move 해제 (선택 사항)
             if (Vector3.Distance(transform.position, attackMoveTarget) < 1.0f)
@@ -619,6 +772,17 @@ public class UnitController : MonoBehaviour
     {
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, attackRange);
         GameObject bestTarget = null;
+        GameObject building = null; // 사거리에 적 유닛이 없을 때만 친다
+        float buildingDistance = float.MaxValue;
+        foreach (Collider2D hit in hits)
+        {
+            GameObject obj = hit.gameObject;
+            if (obj == gameObject || !(obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag)) || !IsBuilding(obj)) continue;
+            var work = obj.GetComponent<UnitController>();
+            if (work != null && !CanHit(work)) continue;
+            float d = (obj.transform.position - transform.position).sqrMagnitude;
+            if (d < buildingDistance) { buildingDistance = d; building = obj; }
+        }
 
         if (unitType == UnitType.Assassin)
         {
@@ -627,7 +791,7 @@ public class UnitController : MonoBehaviour
 
             foreach (Collider2D hit in hits)
             {
-                if (hit.gameObject == gameObject) continue;
+                if (hit.gameObject == gameObject || IsBuilding(hit.gameObject)) continue;
                 GameObject obj = hit.gameObject;
 
                 if (obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag))
@@ -637,7 +801,7 @@ public class UnitController : MonoBehaviour
                     if (targetUnit != null && targetUnit.isStealthed) continue;
 
                     // ✈️ [핵심] 암살자도 근거리(isRangedUnit == false)라면 공중 공격 불가
-                    if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) continue;
+                    if (targetUnit != null && !CanHit(targetUnit)) continue;
 
                     if (targetUnit != null)
                     {
@@ -654,7 +818,8 @@ public class UnitController : MonoBehaviour
                 GameObject globalTarget = FindNearestTarget(enemyTag);
                 UnitController globalUnit = globalTarget != null ? globalTarget.GetComponent<UnitController>() : null;
                 
-                if (globalUnit != null && globalUnit.isRangedUnit) return null; 
+                // 먼 원거리 적을 먼저 노리되, 이미 몸이 맞닿은 근접 적은 때린다(안 그러면 겹친 채 제자리에서 떤다).
+                if (globalUnit != null && globalUnit.isRangedUnit && (meleeInReach.transform.position - transform.position).sqrMagnitude > 1f) return null;
                 
                 bestTarget = meleeInReach;
             }
@@ -665,7 +830,7 @@ public class UnitController : MonoBehaviour
 
             foreach (Collider2D hit in hits)
             {
-                if (hit.gameObject == gameObject) continue;
+                if (hit.gameObject == gameObject || IsBuilding(hit.gameObject)) continue;
                 GameObject target = hit.gameObject;
                 
                 if (target.CompareTag(enemyTag) || target.CompareTag(targetBaseTag))
@@ -675,12 +840,15 @@ public class UnitController : MonoBehaviour
                     if (targetUnit != null && targetUnit.isStealthed) continue;
 
                     // ✈️ [핵심] 근거리 유닛은 비행 유닛 완전 무시
-                    if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) 
+                    if (targetUnit != null && !CanHit(targetUnit)) 
                     {
                         continue; 
                     }
 
                     float distSqr = (target.transform.position - transform.position).sqrMagnitude;
+                    // 노포병은 사거리 안의 비행 유닛부터 쏜다.
+                    if (unitType == UnitType.Ballista && targetUnit != null && targetUnit.isFlyingUnit) distSqr *= 0.05f;
+                    if (targetUnit != null) distSqr = Priority(targetUnit, distSqr);
                     if (distSqr < closestDistSqr)
                     {
                         closestDistSqr = distSqr;
@@ -689,21 +857,55 @@ public class UnitController : MonoBehaviour
                 }
             }
         }
-        return bestTarget;
+        return bestTarget != null ? bestTarget : building;
+    }
+
+    // 낮을수록 먼저 친다. 사거리 안에서는 거의 쓰러진 적부터 마무리해 상대 화력을 빨리 줄이고,
+    // 돌이 되어 피해를 받지 않는 적은 다른 상대가 없을 때만 친다.
+    private float Priority(UnitController target, float distSqr)
+    {
+        if (target.isPetrified) return 100000f + distSqr;
+        float reach = attackRange + 0.6f;
+        if (distSqr > reach * reach || MyStance == Stance.Spread) return distSqr; // 분산: 가까운 적을 나눠 친다
+        if (IsFocus(target)) return -1f;
+        float left = (target.currentHP + target.currentShield) / Mathf.Max(1f, target.maxHP + target.maxShield);
+        return left * reach * reach * 0.999f;
+    }
+
+    // 본진, 거점, 길목 건물은 건물이다.
+    private static bool IsBuilding(GameObject target)
+    {
+        var unit = target.GetComponent<UnitController>();
+        return unit != null ? UnitKinds.IsWork(unit.unitType) : target.GetComponent<BaseController>() != null;
+    }
+
+    // 사이에 적 목책이 서 있어 걸어갈 수 없는가
+    private bool Walled(Vector3 target)
+    {
+        if (isFlyingUnit) return false;
+        foreach (var seg in RoadWorks.Segments)
+        {
+            if (!seg.Occupied || seg.work.unitType != UnitType.Palisade || seg.work.UnderConstruction || seg.work.CompareTag(tag)) continue;
+            Vector3 mine = transform.position - seg.at, theirs = target - seg.at;
+            float a = mine.x * seg.along.x + mine.y * seg.along.y, b = theirs.x * seg.along.x + theirs.y * seg.along.y;
+            if (a * b < 0f && Mathf.Abs(a) < 9f && Mathf.Abs(b) < 9f) return true;
+        }
+        return false;
     }
 
     // 🏰 [신규] 농성 상태 확인 및 처리 함수
     bool CheckAndProcessSiege()
     {
         // 건물형 유닛(BaseArcher 등)은 이동 불가하므로 농성 로직 제외
-        if (IsStaticUnit) return false;
+        if (IsStaticUnit || BotMate) return false;
 
         bool isSiege = false;
 
         // 플레이어 확인
-        if (CompareTag("Player") && TacticalCommandManager.I != null)
+        var command = royal ? null : Commander; // 호위대는 버티기 명령에도 건물에 숨지 않는다
+        if (command != null)
         {
-            isSiege = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+            isSiege = (command.currentState == TacticalState.Siege);
         }
         // 적군(AI) 확인
         else if (CompareTag("Enemy"))
@@ -718,6 +920,8 @@ public class UnitController : MonoBehaviour
         {
             // 1. 가장 가까운 아군 기지 찾기
             BaseController nearestBase = FindNearestBase();
+
+            if (nearestBase != null && nearestBase.Sallying) return false; // 이길 만하면 숨지 않는다
 
             if (nearestBase != null)
             {
@@ -766,29 +970,7 @@ public class UnitController : MonoBehaviour
                 break;
 
             case UnitRace.Angelic:
-                // 🛡️ 천상의 보호막 (Divine Barrier)
-                // 1. 마지막으로 맞은 지 5초가 지났는지 확인
-                if (Time.time - lastDamageTime >= OUT_OF_COMBAT_TIME)
-                {
-                    float maxShield = maxHP * 0.2f; // 최대 보호막 = 체력의 20%
-
-                    // 2. 보호막이 최대치보다 적으면 재생
-                    if (currentShield < maxShield)
-                    {
-                        // 초당 일정량 회복
-                        float regen = SHIELD_REGEN_RATE * Time.deltaTime;
-                        currentShield += regen;
-
-                        // 최대치 초과 방지
-                        if (currentShield > maxShield) currentShield = maxShield;
-
-                        // 3. 시각 효과 켜기 (재생 시작되면 다시 보여야 함)
-                        if (racialShieldPrefab != null)
-                        {
-                            UpdateShieldVisual(true, racialShieldPrefab);
-                        }
-                    }
-                }
+                RegenShield();
                 break;
         }
     }
@@ -807,8 +989,12 @@ public class UnitController : MonoBehaviour
     }
 
     // 🐍 [신규] 회복 불가 부여 (메두사 등에서 호출)
+    // 성채 유닛은 어떤 상태 이상에도 걸리지 않는다.
+    public bool Immune => UnitKinds.IsFixed(unitType) || monarch;
+
     public void ApplyUnhealable(float duration)
     {
+        if (Immune) return;
         // 기계 유닛도 회복 불가(수리 불가) 상태는 걸릴 수 있다고 가정 (필요 시 isMechanical 체크 추가)
         isUnhealable = true;
         unhealableTimer = duration;
@@ -882,6 +1068,8 @@ public class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyPetrify(float durationBeforeBreak = 1.5f)
     {
+        if (sheltered) return;
+        if (Immune) return;
         if (isDead || isPetrified) return; // 이미 죽었거나 돌이면 무시
 
         StartCoroutine(PetrifyRoutine(durationBeforeBreak));
@@ -922,14 +1110,18 @@ public class UnitController : MonoBehaviour
 
         // 6. 사망 처리 (부서짐)
         // FinishDeath를 호출하여 깔끔하게 제거
+        // Die()를 거치지 않으므로 일꾼은 기지 명부에서 직접 빼 준다.
+        if (myAbility is WorkerAbility) myAbility.OnDie();
         FinishDeath(); 
     }
 
     // =========================================================
     // 💤 수면 (Sleep) 시스템
     // =========================================================
-    public void ApplySleep()
+    public void ApplySleep(UnitController by = null)
     {
+        if (sheltered) return;
+        if (Immune) return;
         if (isDead) return;
 
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 수면 면역
@@ -938,10 +1130,38 @@ public class UnitController : MonoBehaviour
         if (!isSleeping)
         {
             isSleeping = true;
+            sleepTimer = SLEEP_SECONDS;
+            sleepSource = by;
             
             if (FloatingTextManager.I != null)
                 FloatingTextManager.I.ShowText(transform.position, "Zzz...", new Color(0.5f, 0.7f, 1f), 30);
         }
+    }
+
+    void HandleSleepStatus()
+    {
+        if (!isSleeping) return;
+        sleepTimer -= Time.deltaTime;
+        if (sleepTimer <= 0f) CureSleep();
+    }
+
+    // 수확: 재운 적이 깨어나는 순간 몽마병 공격력만큼 더 다치고, 그만큼 몽마병이 회복한다.
+    public const string HARVEST_KEY = "HARVEST";
+    public static int Harvests; // 모의 시험에서 센다
+
+    private void Harvested()
+    {
+        var caster = sleepSource;
+        sleepSource = null;
+        if (isDead || caster == null || caster.isDead || !caster.gameObject.activeInHierarchy || caster.CompareTag(tag)) return;
+        if (UpgradeManager.I == null || !UpgradeManager.I.IsAbilityActive(HARVEST_KEY, caster.tag)) return;
+        float before = currentHP + currentShield;
+        TakeDamage(caster.attackDamage);
+        float dealt = Mathf.Max(0f, before - Mathf.Max(0f, currentHP) - currentShield);
+        if (dealt > 0f) caster.Heal(dealt, true);
+        Harvests++;
+        if (FloatingTextManager.I != null)
+            FloatingTextManager.I.ShowText(transform.position, "Harvest!", new Color(1f, 0.4f, 0.7f), 30);
     }
 
     public void CureSleep()
@@ -950,6 +1170,8 @@ public class UnitController : MonoBehaviour
 
         isSleeping = false;
         // (선택) 수면 이펙트 제거
+        PassNightmare();
+        Harvested();
     }
 
     // =========================================================
@@ -957,6 +1179,8 @@ public class UnitController : MonoBehaviour
     // =========================================================
     public void ApplyStun(float duration)
     {
+        if (sheltered) return;
+        if (Immune) return;
         if (isDead) return;
 
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 기절 면역
@@ -1006,6 +1230,7 @@ public class UnitController : MonoBehaviour
     // 1. 넉백 (밀쳐내기)
     public void ApplyKnockback(Vector3 pushDirection, float distance, float duration = 0.2f)
     {
+        if (Immune) return;
         if (isDead) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
@@ -1015,6 +1240,7 @@ public class UnitController : MonoBehaviour
     // 2. 당기기 (Pull) - 작살병 전용
     public void ApplyPull(Vector3 pullSourcePos, float distance, float duration = 0.5f)
     {
+        if (Immune) return;
         if (isDead) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
@@ -1043,6 +1269,8 @@ public class UnitController : MonoBehaviour
     // 🐢 [신규] 둔화 적용 (강한 효과 우선 법칙)
     public void ApplySlow(float intensity)
     {
+        if (sheltered) return;
+        if (Immune) return;
         if (isDead) return;
 
         // 1. 처음 걸릴 때
@@ -1141,6 +1369,7 @@ public class UnitController : MonoBehaviour
     // ⚡ [신규] 감전 부여 (노포병 등에서 호출)
     public void ApplyShock(float duration)
     {
+        if (Immune) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 감전 면역
         if (isMechanical) return;
 
@@ -1215,10 +1444,8 @@ public class UnitController : MonoBehaviour
         {
             MoveToPosition(target.transform.position); // 🌟 변경
         }
-        else
-        {
-            StopMoving();
-        }
+        // 아군 곁에 닿으면 멈춘다. 다친 아군이 없다고 혼자 적 본진으로 걸어가지 않는다.
+        else StopMoving();
     }
 
     // 🚑 [신규] 감지 범위 내에서 "가장 체력 비율이 낮은" 아군 찾기
@@ -1292,6 +1519,8 @@ public class UnitController : MonoBehaviour
     // ☠️ 외부에서 독을 걸 때 호출
     public void ApplyPoison()
     {
+        if (sheltered) return;
+        if (Immune) return;
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 중독 면역
         if (isMechanical) return;
 
@@ -1341,6 +1570,8 @@ public class UnitController : MonoBehaviour
     // 🔥 [수정] 매개변수 제거 (상수 사용)
     public void ApplyBurn()
     {
+        if (sheltered) return;
+        if (Immune) return;
         isBurning = true;
         burnTimer = BURN_DURATION; // 상수값 3.0f 사용
         
@@ -1380,7 +1611,7 @@ public class UnitController : MonoBehaviour
             hpSlider.value = currentHP;
             if (hpFillImage == null && hpSlider.fillRect != null)
                 hpFillImage = hpSlider.fillRect.GetComponent<Image>();
-            hpSlider.gameObject.SetActive(true);
+            hpSlider.gameObject.SetActive(!UnitKinds.IsCastle(unitType)); // 수비병은 무적이라 막대를 두지 않는다
         }
     }
 
@@ -1390,21 +1621,28 @@ public class UnitController : MonoBehaviour
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, detectRange);
         GameObject nearest = null;
         float minDistanceSqr = Mathf.Infinity;
+        bool unitFound = false; // 유닛이 하나라도 있으면 건물보다 먼저다
 
         foreach (var col in colliders)
         {
             if (col.CompareTag(enemyTag) || col.CompareTag(targetBaseTag))
             {
+                if (!FogOfWar.Sees(tag, col.transform.position)) continue;
                 UnitController targetUnit = col.GetComponent<UnitController>();
                 if (targetUnit != null)
                 {
                     // 1. 은신 체크
                     if (targetUnit.isStealthed) continue;
                     // ✈️ [핵심] 근거리는 공중 유닛 무시
-                    if (!this.isRangedUnit && targetUnit.isFlyingUnit) continue;
+                    if (!CanHit(targetUnit)) continue;
                 }
 
                 float distSqr = (col.transform.position - transform.position).sqrMagnitude;
+                // 닫힌 연결 길 위의 적은 쫓아갈 수 없다. 사거리 밖이면 무시하고 하던 일을 한다.
+                if (!isFlyingUnit && RoadPath.Enabled && RoadPath.InCross(col.transform.position) && distSqr > attackRange * attackRange && !CrossOpen) continue;
+                bool isUnit = !IsBuilding(col.gameObject);
+                if (unitFound && !isUnit) continue;
+                if (isUnit && !unitFound) { unitFound = true; minDistanceSqr = Mathf.Infinity; }
                 if (distSqr < minDistanceSqr)
                 {
                     minDistanceSqr = distSqr;
@@ -1425,12 +1663,42 @@ public class UnitController : MonoBehaviour
         return FindEnemyInDetectRange() != null;
     }
 
+    [System.NonSerialized] public Vector3? leash;
+    private const float LEASH = 1.2f;
+
+    private CanvasGroup barFade;
+    private bool barFaded;
+
     void LateUpdate()
     {
+        if (!isDead && !Versus.Puppet) { KeepOnRoad(); Barrier(); }
+        // 연습용 표적은 놓인 자리 둘레에서만 싸운다.
+        if (leash.HasValue && !isDead)
+        {
+            Vector3 away = transform.position - leash.Value;
+            if (away.sqrMagnitude > LEASH * LEASH) transform.position = leash.Value + away.normalized * LEASH;
+        }
+        // 체력이 바뀌는 길이 여러 곳(재사용, 회복, 강화)이라, 막대의 길이와 색은 여기서 한 번에 맞춘다.
+        // 다시 꺼내 쓴 유닛이 가득 찬 체력인데도 빨간 막대로 남는 일이 있었다.
+        if (!isDead && hpSlider != null)
+        {
+            hpSlider.maxValue = maxHP;
+            hpSlider.value = currentHP;
+            UpdateHealthColor();
+            // F4: 다친 유닛만 막대를 보인다. 켜고 끄는 다른 규칙은 건드리지 않고 투명하게만 한다.
+            bool unhurt = GameSettings.HurtBarsOnly && currentHP >= maxHP - 0.5f;
+            if (unhurt != barFaded)
+            {
+                if (barFade == null) barFade = hpSlider.gameObject.GetComponent<CanvasGroup>();
+                if (barFade == null) barFade = hpSlider.gameObject.AddComponent<CanvasGroup>();
+                barFade.alpha = unhurt ? 0f : 1f;
+                barFaded = unhurt;
+            }
+        }
         // 체력바 회전 고정
         if (hpSlider != null)
         {
-            hpSlider.transform.rotation = Quaternion.identity;
+            hpSlider.transform.rotation = Camera.main != null ? Camera.main.transform.rotation : Quaternion.identity;
         }
     }
 
@@ -1445,8 +1713,9 @@ public class UnitController : MonoBehaviour
         // 2. 전술 상태 확인
         bool isSiege = false;
         
-        if (gameObject.CompareTag("Player") && TacticalCommandManager.I != null)
-             isSiege = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+        var command = Commander;
+        if (command != null)
+             isSiege = (command.currentState == TacticalState.Siege);
         else if (gameObject.CompareTag("Enemy"))
              isSiege = (EnemyBot.enemyState == TacticalState.Siege);
 
@@ -1459,11 +1728,13 @@ public class UnitController : MonoBehaviour
         // --------------------------------------------------------
         // 🤖 적군(AI) 로직 - 🌟 [핵심 수정: Player의 RallyPoint 시스템과 동일화]
         // --------------------------------------------------------
-        if (gameObject.CompareTag("Enemy"))
+        if (command == null && gameObject.CompareTag("Enemy"))
         {
             if (EnemyBot.enemyState == TacticalState.Attack) 
             {
-                MoveToEnemy();
+                var via = StrategyDirector.Waypoint(this);
+                if (via.HasValue) MoveToPosition(via.Value);
+                else MoveToEnemy();
             }
             else if (EnemyBot.enemyState == TacticalState.Siege) 
             {
@@ -1505,8 +1776,8 @@ public class UnitController : MonoBehaviour
         /// --------------------------------------------------------
         // 👤 아군(Player) 전술 로직
         // --------------------------------------------------------
-        if (TacticalCommandManager.I == null) { MoveToEnemy(); return; }
-        Transform rallyPoint = TacticalCommandManager.I.currentRallyPoint;
+        if (command == null) { MoveToEnemy(); return; }
+        Transform rallyPoint = command.currentRallyPoint;
         if (rallyPoint == null) return;
 
         // 1. 농성(Siege) 우선 처리 (기존 유지)
@@ -1526,16 +1797,25 @@ public class UnitController : MonoBehaviour
             }
         }
 
+        // 분대 명령이 있으면 전체 명령보다 먼저 따른다.
+        if (DriveSquad()) return;
+
+        if (command.watching && Soldier && CrossOpen) { MoveToTower(); return; }
+
         // 2. [추가] 공격(Attack) 상태일 때 전역 추적 로직 추가
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.
-        if (TacticalCommandManager.I.currentState == TacticalState.Attack)
+        if (command.currentState == TacticalState.Attack)
         {
-            MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
+            // 관전에서 아래쪽 봇도 위쪽 봇처럼 고른 갈래를 먼저 지난다.
+            var via = PlayerBot.AutoPlaying ? StrategyDirector.Waypoint(this) : null;
+            if (via.HasValue) MoveToPosition(via.Value);
+            else MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
             return;
         }
 
-        // 3. 방어(Defend) 상태일 때 감지 범위 내 교전 (기존 유지)
-        if (HasEnemyInDetectRange()) 
+        // 3. 감지 범위 안의 적과는 알아서 싸운다. 후퇴 중에는 지나친다. 돌아온 거점을 치는 적은 범위 밖이라도 상대한다.
+        if (!IsRetreating() && !Obeying && !HasEnemyInDetectRange() && DefendPost(rallyPoint.position)) return;
+        if (!IsRetreating() && !Obeying && HasEnemyInDetectRange())
         {
             GameObject target = FindEnemyInDetectRange();
             if (target != null) 
@@ -1546,14 +1826,17 @@ public class UnitController : MonoBehaviour
             return; 
         }
 
-        // 4. 일반 이동 (진형 유지) - Defend 상태일 때 적용됨 (기존 유지)
-        MoveToRallyPoint(rallyPoint);
+        // 4. 지금 정해진 거점 자리로 이동한다.
+        var enemyHere = rallyPoint.GetComponent<BaseController>();
+        if (enemyHere != null && !enemyHere.CompareTag(tag)) MoveToPost(rallyPoint.position);
+        else MoveToRallyPoint(rallyPoint);
     }
 
     // 🌟 [신규] 건물 진입 시도 함수
     // targetTransform이 있으면 BaseController를 찾아보고, 없으면 위치 기준으로 찾습니다.
-    bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null)
+    bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null, bool wounded = false)
     {
+        if (monarch || Protect.Active && Time.time < shelterBan) return false;
         float dist = Vector3.Distance(transform.position, targetPos);
         
         // 거리가 0.5 이내면 진입
@@ -1571,7 +1854,7 @@ public class UnitController : MonoBehaviour
                 if (col != null) baseCtrl = col.GetComponent<BaseController>();
             }
 
-            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag))
+            if (baseCtrl != null && baseCtrl.CompareTag(gameObject.tag) && (wounded || !baseCtrl.Sallying))
             {
                 baseCtrl.GarrisonUnit(this); // BaseController가 유닛 리스트에 넣고 SetActive(false) 함
                 return true; 
@@ -1580,27 +1863,25 @@ public class UnitController : MonoBehaviour
         return false; 
     }
 
+    // 거점(본진·초소)마다 같은 규칙: 건물 앞 테두리에서 유닛 데이터의 수비 거리만큼 앞에 선다.
+    // 방패병·검사는 앞줄, 궁수·투석기는 뒷줄이 된다.
+    public Vector3 DefendPosition(Transform target)
+    {
+        Vector3 edgePos = target.position;
+        Collider2D targetCol = target.GetComponent<Collider2D>();
+        bool player = gameObject.CompareTag("Player");
+        if (targetCol != null)
+            edgePos = new Vector3(targetCol.bounds.center.x, player ? targetCol.bounds.max.y : targetCol.bounds.min.y, 0);
+
+        Vector3 destPos = edgePos + (player ? Vector3.up : Vector3.down) * defendDistance;
+        destPos.x += randomOffsetX; // 좌우 랜덤 배치
+        return destPos;
+    }
+
     // 🚩 [핵심 수정] 테두리 기준 배치 로직
     void MoveToRallyPoint(Transform target)
     {
-        // 1. 목표 지점의 테두리(Edge) 찾기
-        Vector3 edgePos = target.position;
-        Collider2D targetCol = target.GetComponent<Collider2D>();
-
-        // Player는 위(+Y)로, Enemy는 아래(-Y)로
-        Vector3 forwardDir = (gameObject.CompareTag("Player")) ? Vector3.up : Vector3.down;
-
-        if (targetCol != null)
-        {
-            // Player면 건물의 위쪽 끝(Max Y), Enemy면 건물의 아래쪽 끝(Min Y)
-            float edgeY = (gameObject.CompareTag("Player")) ? targetCol.bounds.max.y : targetCol.bounds.min.y;
-            edgePos = new Vector3(targetCol.bounds.center.x, edgeY, 0);
-        }
-
-        // 2. 테두리로부터 Defend Distance만큼 떨어지기 + 랜덤 X 분산
-        // (단, 스팟이 비어있으면 그냥 중심에서 계산됨)
-        Vector3 destPos = edgePos + (forwardDir * defendDistance);
-        destPos.x += randomOffsetX; // 좌우 랜덤 배치
+        Vector3 destPos = DefendPosition(target);
 
         // 3. 도착 판정 (이제 기지 중심이 아니라, 기지 앞마당 좌표와 비교함)
         float dist = Vector3.Distance(transform.position, destPos);
@@ -1620,7 +1901,7 @@ public class UnitController : MonoBehaviour
     void MoveToHideInPoint(Vector3 targetPos)
     {
         RotateTowards(targetPos);
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+        transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
     }
 
     // 🚩 [핵심] 기수병 최적 위치 이동 로직
@@ -1640,7 +1921,7 @@ public class UnitController : MonoBehaviour
         if (dist > 0.5f)
         {
             RotateTowards(currentBestBuffPos);
-            transform.position = Vector3.MoveTowards(transform.position, currentBestBuffPos, moveSpeed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, Route(currentBestBuffPos), moveSpeed * Time.deltaTime);
         }
     }
 
@@ -1699,7 +1980,7 @@ public class UnitController : MonoBehaviour
         // 3. 만약 주변에 아무도 없다면(혹은 노동병만 있다면)? 기지 앞으로 이동
         if (maxScore <= 0)
         {
-            GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+            GameObject myBase = Protect.Home(myBaseTag);
             if (myBase != null)
             {
                 Vector3 forward = (myBaseTag == "Player") ? Vector3.up : Vector3.down;
@@ -1754,23 +2035,19 @@ public class UnitController : MonoBehaviour
     }
 
     // 🔍 [수정] 타겟팅 로직 (디버그 로그 포함)
+    // 전장 전체의 적을 쫓지 않는다. 범위 안에 적이 있으면 상대하고, 없으면 상대 본진 자리로 이동한다.
     void MoveToEnemy()
     {
-        GameObject target = FindNearestTarget(enemyTag);
-        if (target != null)
-        {
-            MoveToPosition(target.transform.position); // 🌟 변경
-        }
-        else
-        {
-            StopMoving();
-        }
+        if (EngageNearby()) return;
+        var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(enemyTag));
+        if (home != null) MoveToPosition(home.transform.position);
+        else StopMoving();
     }
 
     // 🛡️ [수정됨] 수비 로직: 기지 앞 거리 + 랜덤 X축
     void MoveToBase()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = Protect.Home(myBaseTag);
 
         if (myBase != null)
         {
@@ -1799,7 +2076,7 @@ public class UnitController : MonoBehaviour
             if (dist > 0.1f)
             {
                 RotateTowards(targetPos);
-                transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+                transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
             }
             else
             {
@@ -1812,7 +2089,7 @@ public class UnitController : MonoBehaviour
     // 🏰 [수정됨] 농성 로직: 기지 내부(Collider 안)로 숨기
     void MoveToSiege()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = Protect.Home(myBaseTag);
         if (myBase != null)
         {
             // 1. 기지의 정중앙 찾기
@@ -1834,7 +2111,7 @@ public class UnitController : MonoBehaviour
             if (dist > 0.2f)
             {
                 RotateTowards(targetPos);
-                transform.position = Vector3.MoveTowards(transform.position, targetPos, moveSpeed * Time.deltaTime);
+                transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), moveSpeed * Time.deltaTime);
             }
             else
             {
@@ -1940,13 +2217,13 @@ public class UnitController : MonoBehaviour
             if (allyUnit.IsStaticUnit) continue;
 
             // 기존 노동병 수동 이동 체크 로직 유지
-            if (allyUnit.unitType == UnitType.Worker && allyUnit.isManualMove) continue;
+            if (UnitKinds.IsWorker(allyUnit.unitType) && allyUnit.isManualMove) continue;
 
             // 🚫 [신규] 내가 나팔병(Trumpeter)이라면, 불필요한 대상을 따라가지 않음
-            if (this.unitType == UnitType.Trumpeter)
+            if (this.unitType == UnitType.Trumpeter || this.unitType == UnitType.Healer || this.unitType == UnitType.Choir)
             {
                 if (allyUnit.unitType == UnitType.Trumpeter) continue;
-                if (allyUnit.unitType == UnitType.Worker || allyUnit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(allyUnit.unitType)) continue;
                 if (allyUnit.unitType == UnitType.BaseCorpse) continue; // 🌟 추가됨
             }
 
@@ -2009,13 +2286,14 @@ public class UnitController : MonoBehaviour
 
         foreach (GameObject enemy in enemies)
         {
+            if (Unseen(enemy)) continue;
             UnitController targetUnit = enemy.GetComponent<UnitController>();
             if (targetUnit != null)
             {
                 // 1. 은신 체크
                 if (targetUnit.isStealthed) continue;
                 // ✈️ [핵심] 근거리는 공중 유닛 무시
-                if (!this.isRangedUnit && targetUnit.isFlyingUnit) continue;
+                if (!CanHit(targetUnit)) continue;
             }
 
             float distSqr = (enemy.transform.position - currentPos).sqrMagnitude;
@@ -2034,6 +2312,15 @@ public class UnitController : MonoBehaviour
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg - 90f;
         Quaternion targetRotation = Quaternion.AngleAxis(angle, Vector3.forward);
         transform.rotation = Quaternion.Lerp(transform.rotation, targetRotation, Time.deltaTime * 5f);
+    }
+
+    // 안개 속의 적은 고를 수 없다. 본진 자리와 한 번 본 거점은 알고 있다.
+    private bool Unseen(GameObject target)
+    {
+        if (!target.activeInHierarchy) return true; // 건물 안으로 숨은 적
+        if (!target.CompareTag(enemyTag)) return false;
+        var building = target.GetComponent<BaseController>();
+        return building != null ? !FogOfWar.Knows(FogOfWar.Team(tag), building) : !FogOfWar.Sees(tag, target.transform.position);
     }
 
     GameObject FindNearestTarget(string targetTag)
@@ -2056,37 +2343,48 @@ public class UnitController : MonoBehaviour
 
     void AttemptAttack(GameObject target)
     {
-        if (unitType == UnitType.FlagBearer) return; // 🛑 공격 불가
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir || unitType == UnitType.Ark) return; // 🛑 공격 불가
         if (unitType == UnitType.Shielder) return;
 
+        if (!target.activeInHierarchy) return;
         UnitController targetUnit = target.GetComponent<UnitController>();
-        if (!isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) return; 
+        if (targetUnit != null && !CanHit(targetUnit)) return; 
 
-        if (Time.time - lastAttackTime >= attackCooldown)
+        if (Time.time - lastAttackTime >= DoctrineCooldown())
         {
             lastAttackTime = Time.time;
+            strikes++;
+            Signals.Source = unitType;
+            Signals.Raise(isRangedUnit ? Signals.Kind.Shot : Signals.Kind.Swing, transform.position);
             bool abilityHandled = false;
             if (myAbility != null) abilityHandled = myAbility.OnAttack(target);
 
             if (!abilityHandled)
             {
                 UnitController enemyUnit = target.GetComponent<UnitController>();
-                if (enemyUnit != null) enemyUnit.TakeDamage(attackDamage, false);
+                if (enemyUnit != null) AngelStrike(enemyUnit);
                 else
                 {
                     BaseController enemyBase = target.GetComponent<BaseController>();
-                    if (enemyBase != null) enemyBase.TakeDamage(attackDamage);
+                    if (enemyBase != null)
+                    {
+                        enemyBase.TakeDamage(attackDamage * SiegeBonus);
+                        if (unitType == UnitType.Luminar && Has("RAMPART_CRACK")) enemyBase.Crack(5f);
+                    }
                 }
             }
+            AfterStrike(target);
         }
     }
 
     // -----------------------------------------------------------
     // 👇 [수정 1] TakeDamage 함수에서 방어력 변수 교체
     // -----------------------------------------------------------
+    public const float BIG_HIT = 35f; // 이만큼 넘게 깎이면 묵직한 타격으로 친다
+
     public void TakeDamage(float rawDamage, bool isTrueDamage = false)
     {
-        if (isDead) return;
+        if (isDead || sheltered || UnitKinds.IsCastle(unitType)) return; // 성채 유닛은 무적
 
         // 💤 수면 중이었다면? -> 즉시 기상!
         if (isSleeping)
@@ -2097,14 +2395,16 @@ public class UnitController : MonoBehaviour
         }
 
         lastDamageTime = Time.time;
+        Signals.Raise(Signals.Kind.Hit, transform.position);
 
         float finalDamage = rawDamage;
         if (myAbility != null) finalDamage = myAbility.OnTakeDamage(rawDamage, null);
+        if (Protect.Guarded(this)) finalDamage *= 0.8f; // 국왕 곁의 아군
 
         if (isPoisoned) finalDamage *= (1.0f + POISON_AMP_RATIO);
 
         // 🩸 [핵심 수정] 살육의 나팔 패널티: 받는 피해 5% 증가
-        if (HasTrumpeterBuff && isSlaughterBuffActive)
+        if (!Immune && HasTrumpeterBuff && isSlaughterBuffActive)
         {
             finalDamage *= 1.05f; 
         }
@@ -2115,6 +2415,13 @@ public class UnitController : MonoBehaviour
             float damageMultiplier = 50f / (50f + totalDefense);
             finalDamage *= damageMultiplier;
         }
+
+        finalDamage = AngelGuard(finalDamage);
+        finalDamage = DoctrineGuard(finalDamage);
+        finalDamage = SecondGuard(finalDamage);
+        if (finalDamage >= BIG_HIT) Signals.Raise(Signals.Kind.Smash, transform.position);
+
+        MatchStats.Damage(tag, Mathf.Min(finalDamage, currentHP + currentShield));
 
         // 🛡️ 보호막 흡수 로직
         if (currentShield > 0)
@@ -2153,7 +2460,7 @@ public class UnitController : MonoBehaviour
         if (hpSlider != null) hpSlider.value = currentHP;
         UpdateHealthColor();
 
-        if (currentHP <= 0) Die();
+        if (currentHP <= 0 && !TryRescue() && !TryCocoon()) Die();
     }
 
     void UpdateHealthColor()
@@ -2165,6 +2472,19 @@ public class UnitController : MonoBehaviour
         else if (ratio > 0.5f) hpFillImage.color = colorMedium;
         else if (ratio > 0.25f) hpFillImage.color = colorLow;
         else hpFillImage.color = colorCritical;
+    }
+
+    // 성채 유닛이 머무는 거점. 거점이 무너지면 함께 사라진다.
+    [System.NonSerialized] public BaseController castleHome;
+    public void Collapse() { if (!isDead) Die(); }
+
+    // 탈락한 편의 유닛은 죽는 효과 없이 전장에서 빠진다.
+    public void Retire()
+    {
+        if (isDead) return;
+        isDead = true;
+        if (PoolManager.I != null) PoolManager.I.Return(unitType, gameObject);
+        else Destroy(gameObject);
     }
 
     private void Die()
@@ -2192,6 +2512,10 @@ public class UnitController : MonoBehaviour
     // 🌟 [수정] 최종 사망 처리
     public void FinishDeath()
     {
+        if (gameObject.activeInHierarchy) { OnDied?.Invoke(this); OnFallen(); }
+        // 자폭이나 석화는 Die()를 거치지 않는다. 사망 표시가 없으면 같은 유닛이 풀에 두 번 반납될 수 있다.
+        isDead = true;
+
         if (FloatingTextManager.I != null)
             FloatingTextManager.I.ShowText(transform.position, "Dead", Color.gray, 20);
 
@@ -2218,7 +2542,7 @@ public class UnitController : MonoBehaviour
         // 1. 이동
         // (둔화, 버프 등이 반영된 moveSpeed 사용)
         float step = moveSpeed * Time.deltaTime;
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, step);
+        transform.position = Vector3.MoveTowards(transform.position, Route(targetPos), step);
 
         // 2. 회전 (목표 방향 바라보기)
         Vector3 dir = targetPos - transform.position;
@@ -2231,6 +2555,7 @@ public class UnitController : MonoBehaviour
 
     public void ApplyKnockback(Vector3 direction, float force)
     {
+        if (Immune) return;
         // 🛑 [버그 수정] 이미 죽었거나 비활성화된 상태면 넉백 코루틴 실행 불가
         if (isDead || !gameObject.activeInHierarchy) return;
 
@@ -2245,14 +2570,14 @@ public class UnitController : MonoBehaviour
 
         foreach (GameObject t in candidates)
         {
-            if (t == gameObject) continue;
+            if (t == gameObject || Unseen(t)) continue;
 
             UnitController targetUnit = t.GetComponent<UnitController>();
             
             if (targetUnit != null && targetUnit.isStealthed) continue;
 
             // 🛑 2. [신규] 근거리 유닛은 공중 유닛 공격 불가!
-            if (!this.isRangedUnit && targetUnit != null && targetUnit.isFlyingUnit) continue;
+            if (targetUnit != null && !CanHit(targetUnit)) continue;
 
             if (prioritizeRanged)
             {
@@ -2270,10 +2595,17 @@ public class UnitController : MonoBehaviour
     }
 
     // 🌟 [신규] 외부(Ability)에서 스탯을 강제로 수정할 때 사용
+    public void AddAbilityMaxHP(float amount)
+    {
+        abilityHpBonus += amount / abilityHpMultiplier;
+        maxHP += amount;
+    }
+
     public void ApplyStatMultiplier(float hpMultiplier)
     {
         float ratio = currentHP / maxHP; // 현재 체력 비율 유지
         
+        abilityHpMultiplier *= hpMultiplier;
         maxHP *= hpMultiplier;
         currentHP = maxHP * ratio; // 비율에 맞춰 현재 체력도 증가
         
@@ -2324,7 +2656,7 @@ public class UnitController : MonoBehaviour
     // 이동 로직에서 이들을 한 번에 걸러내기 위함입니다.
     public bool IsStaticUnit 
     {
-        get { return unitType == UnitType.BaseArcher || unitType == UnitType.BaseCorpse; }
+        get { return UnitKinds.IsFixed(unitType); }
     }
 
     // ==================================================================================
@@ -2336,17 +2668,22 @@ public class UnitController : MonoBehaviour
     // ==================================================================================
     // 🖱️ [수정] 유닛 호버 기능 구현 (실시간 데이터 표시로 변경)
     // ==================================================================================
+    public static UnitController Hovered; // 마우스가 가리키는 유닛
+
     private void OnMouseEnter()
     {
         // 죽은 유닛이나 UI가 없는 상태면 무시
         if (isDead || UnitInfoPanel.I == null || _linkedData == null) return;
+        if (FogView.Active && CompareTag("Enemy") && !FogOfWar.Sees(0, transform.position)) return;
 
+        Hovered = this;
         // 🌟 [변경] 기존 ShowUnitInfo 대신 실시간 정보를 보여주는 ShowDynamicUnitInfo 호출
         UnitInfoPanel.I.ShowDynamicUnitInfo(this);
     }
 
     private void OnMouseExit()
     {
+        if (Hovered == this) Hovered = null;
         // 정보창이 없다면 무시
         if (UnitInfoPanel.I == null) return;
 
@@ -2357,6 +2694,10 @@ public class UnitController : MonoBehaviour
     // 🌟 [신규] 통합 이동 함수 (모든 이동은 이 함수를 통함)
     public void MoveToPosition(Vector3 targetPos)
     {
+        if (IsStaticUnit) return;
+        // 다 온 자리에서는 멈춘다. 한 걸음보다 가까우면 지나쳤다 돌아오기를 되풀이한다.
+        if (((Vector2)(targetPos - transform.position)).sqrMagnitude < 0.04f) { StopMoving(); return; }
+        targetPos = Route(targetPos);
         Vector2 targetDir = (targetPos - transform.position).normalized;
         
         // 🚀 [수정] 겹침 허용 -> 분리(Separation) 벡터 계산 안 함 (항상 0)
@@ -2367,7 +2708,7 @@ public class UnitController : MonoBehaviour
 
         Vector2 finalDirection = (targetDir + (separation * separationWeight)).normalized;
 
-        rb.linearVelocity = finalDirection * moveSpeed;
+        rb.linearVelocity = finalDirection * moveSpeed * DoctrineSpeed();
         RotateTowards(targetPos);
     }
 

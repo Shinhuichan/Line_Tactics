@@ -53,7 +53,7 @@ public class TrumpeterAbility : UnitAbility
                 // 🚫 [수정] 나팔병 자신, 노동병, 노예병, 그리고 "성채 시체병"은 버프 대상에서 아예 제외
                 // (IsStaticUnit에 포함되어 있지만 이중 안전장치로 명시적 제외)
                 if (ally.unitType == UnitType.Trumpeter) continue;
-                if (ally.unitType == UnitType.Worker || ally.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(ally.unitType)) continue;
                 if (ally.unitType == UnitType.BaseCorpse) continue; // 🌟 추가됨
 
                 // 3. 점수 계산 (우선순위)

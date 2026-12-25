@@ -14,16 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_StatusCure
   upgradeName: "\uC0C1\uD0DC \uCE58\uC720"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: fe2469109c9eb114d85eac1da27dbef4, type: 3}
   description: "\uCE58\uC720\uBCD1\uC740 \uC774\uC81C \uC544\uAD70\uC758 \uC0C1\uD0DC
     \uC774\uC0C1\uAE4C\uC9C0 \uD68C\uBCF5\uD574\uC90D\uB2C8\uB2E4."
+  raceRequirement: 0
+  isCommonUpgrade: 0
   ironCost: 125
   oilCost: 25
   researchTime: 5
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 5
   effectType: 1
+  specialAbilityKey: STATUS_CURE
   statType: 0
   value: 0
-  specialAbilityKey: STATUS_CURE

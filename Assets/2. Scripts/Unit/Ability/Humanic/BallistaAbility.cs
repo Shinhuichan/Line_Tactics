@@ -31,7 +31,7 @@ public class BallistaAbility : UnitAbility
         // 2. 데미지 적용 및 감전 부여
         if (isBuilding)
         {
-            if (baseCtrl != null) baseCtrl.TakeDamage(finalDamage);
+            if (baseCtrl != null) baseCtrl.TakeDamage((finalDamage) * owner.BuildingBonus());
             
             if (FloatingTextManager.I != null)
                 FloatingTextManager.I.ShowText(target.transform.position, "Siege!!", Color.red, 40);

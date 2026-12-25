@@ -1,0 +1,4433 @@
+fileFormatVersion: 2
+guid: 9819ee00c100b904280c44fea5a94cf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8798253700922964792
+    second: Succubus_attack_0
+  - first:
+      213: 3979961497658860418
+    second: Succubus_attack_1
+  - first:
+      213: 3205688783531990890
+    second: Succubus_attack_2
+  - first:
+      213: -2062693054091160243
+    second: Succubus_attack_3
+  - first:
+      213: 5314078379809711909
+    second: Succubus_attack_4
+  - first:
+      213: -7757073261351054827
+    second: Succubus_attack_5
+  - first:
+      213: 4768326430633366493
+    second: Succubus_attack_6
+  - first:
+      213: 1335729618509518514
+    second: Succubus_attack_7
+  - first:
+      213: -8242505145989407310
+    second: Succubus_attack_8
+  - first:
+      213: -5231126764311658831
+    second: Succubus_attack_9
+  - first:
+      213: 7618485504656618918
+    second: Succubus_attack_10
+  - first:
+      213: -1764188983890951813
+    second: Succubus_attack_11
+  - first:
+      213: 7461309456742209323
+    second: Succubus_attack_12
+  - first:
+      213: -6083524321216783041
+    second: Succubus_attack_13
+  - first:
+      213: 464491768374371853
+    second: Succubus_attack_14
+  - first:
+      213: -6906711205514735655
+    second: Succubus_attack_15
+  - first:
+      213: -5244808650906186616
+    second: Succubus_attack_16
+  - first:
+      213: 2662518532952489874
+    second: Succubus_attack_17
+  - first:
+      213: 8196196127473373067
+    second: Succubus_attack_18
+  - first:
+      213: 1625309115347598318
+    second: Succubus_attack_19
+  - first:
+      213: 257731344705853304
+    second: Succubus_attack_20
+  - first:
+      213: 4796313398176518343
+    second: Succubus_attack_21
+  - first:
+      213: -596860348456968003
+    second: Succubus_attack_22
+  - first:
+      213: -6833060315336133655
+    second: Succubus_attack_23
+  - first:
+      213: -4496331883996711186
+    second: Succubus_attack_24
+  - first:
+      213: 3516862362411542168
+    second: Succubus_attack_25
+  - first:
+      213: -9089778372193429309
+    second: Succubus_attack_26
+  - first:
+      213: 3701460631224792204
+    second: Succubus_attack_27
+  - first:
+      213: 6730756603227391380
+    second: Succubus_attack_28
+  - first:
+      213: -6725978940330806900
+    second: Succubus_attack_29
+  - first:
+      213: 6072343499395306742
+    second: Succubus_attack_30
+  - first:
+      213: -8649444878164579462
+    second: Succubus_attack_31
+  - first:
+      213: -8349922485557860690
+    second: Succubus_attack_32
+  - first:
+      213: -5323782892129437228
+    second: Succubus_attack_33
+  - first:
+      213: -8082416373482026437
+    second: Succubus_attack_34
+  - first:
+      213: 1184388857247368629
+    second: Succubus_attack_35
+  - first:
+      213: -9060279109368258115
+    second: Succubus_attack_36
+  - first:
+      213: -2983915983808529037
+    second: Succubus_attack_37
+  - first:
+      213: 6802455672517756329
+    second: Succubus_attack_38
+  - first:
+      213: 9050929891349984354
+    second: Succubus_attack_39
+  - first:
+      213: 5308720049283978221
+    second: Succubus_attack_40
+  - first:
+      213: -2535211215658975839
+    second: Succubus_attack_41
+  - first:
+      213: 7497235670327029231
+    second: Succubus_attack_42
+  - first:
+      213: 6953616167436709795
+    second: Succubus_attack_43
+  - first:
+      213: 8941727850505870300
+    second: Succubus_attack_44
+  - first:
+      213: -7042607153099700888
+    second: Succubus_attack_45
+  - first:
+      213: 4096845746774711753
+    second: Succubus_attack_46
+  - first:
+      213: -1904986486430946584
+    second: Succubus_attack_47
+  - first:
+      213: -1633166467998164690
+    second: Succubus_attack_48
+  - first:
+      213: 988532341312022120
+    second: Succubus_attack_49
+  - first:
+      213: 2675207193501392920
+    second: Succubus_attack_50
+  - first:
+      213: -2645015648472910591
+    second: Succubus_attack_51
+  - first:
+      213: -4581578894791925258
+    second: Succubus_attack_52
+  - first:
+      213: 4186100276909997554
+    second: Succubus_attack_53
+  - first:
+      213: 1281847568908964770
+    second: Succubus_attack_54
+  - first:
+      213: -122379323880959104
+    second: Succubus_attack_55
+  - first:
+      213: 318664975059451429
+    second: Succubus_attack_56
+  - first:
+      213: -469394957215484736
+    second: Succubus_attack_57
+  - first:
+      213: 4337062073205544954
+    second: Succubus_attack_58
+  - first:
+      213: 852512188295342255
+    second: Succubus_attack_59
+  - first:
+      213: -8965632330263957776
+    second: Succubus_attack_60
+  - first:
+      213: -8758680553539478967
+    second: Succubus_attack_61
+  - first:
+      213: -8494615322228145519
+    second: Succubus_attack_62
+  - first:
+      213: 330287244008302535
+    second: Succubus_attack_63
+  - first:
+      213: -1276213768522782711
+    second: Succubus_attack_64
+  - first:
+      213: -8561108489535777317
+    second: Succubus_attack_65
+  - first:
+      213: 7645042878320743654
+    second: Succubus_attack_66
+  - first:
+      213: -1232791967568640161
+    second: Succubus_attack_67
+  - first:
+      213: 8621921810724865250
+    second: Succubus_attack_68
+  - first:
+      213: -2144589092856715810
+    second: Succubus_attack_69
+  - first:
+      213: -6647883176782878355
+    second: Succubus_attack_70
+  - first:
+      213: 771348223467649308
+    second: Succubus_attack_71
+  - first:
+      213: 2722742810636560903
+    second: Succubus_attack_72
+  - first:
+      213: -4856037529477643790
+    second: Succubus_attack_73
+  - first:
+      213: 7499888231822069666
+    second: Succubus_attack_74
+  - first:
+      213: 6833260012982957651
+    second: Succubus_attack_75
+  - first:
+      213: -6293226963596991666
+    second: Succubus_attack_76
+  - first:
+      213: -4807659826976975201
+    second: Succubus_attack_77
+  - first:
+      213: -6699095505805611158
+    second: Succubus_attack_78
+  - first:
+      213: 7812994622582746404
+    second: Succubus_attack_79
+  - first:
+      213: -6368329664118220099
+    second: Succubus_attack_80
+  - first:
+      213: -7800902009810932638
+    second: Succubus_attack_81
+  - first:
+      213: 4477603442362933151
+    second: Succubus_attack_82
+  - first:
+      213: 6894575012545813505
+    second: Succubus_attack_83
+  - first:
+      213: -2338517596030959195
+    second: Succubus_attack_84
+  - first:
+      213: -2867179748981265235
+    second: Succubus_attack_85
+  - first:
+      213: 5184612399839844505
+    second: Succubus_attack_86
+  - first:
+      213: -536219130827511922
+    second: Succubus_attack_87
+  - first:
+      213: -3147428289915532238
+    second: Succubus_attack_88
+  - first:
+      213: 574927427062462468
+    second: Succubus_attack_89
+  - first:
+      213: -5586770633939576792
+    second: Succubus_attack_90
+  - first:
+      213: 1397121326251503328
+    second: Succubus_attack_91
+  - first:
+      213: 2500651714674606925
+    second: Succubus_attack_92
+  - first:
+      213: 3881758301694169432
+    second: Succubus_attack_93
+  - first:
+      213: 2154675198724649423
+    second: Succubus_attack_94
+  - first:
+      213: -6302891515736972411
+    second: Succubus_attack_95
+  - first:
+      213: 1871912782324273108
+    second: Succubus_attack_96
+  - first:
+      213: 8656064676802352160
+    second: Succubus_attack_97
+  - first:
+      213: 9117067665573450924
+    second: Succubus_attack_98
+  - first:
+      213: 8641088612067648869
+    second: Succubus_attack_99
+  - first:
+      213: -7831905861221860346
+    second: Succubus_attack_100
+  - first:
+      213: 3180763393428219994
+    second: Succubus_attack_101
+  - first:
+      213: -9048549295999270907
+    second: Succubus_attack_102
+  - first:
+      213: -2295700829301890333
+    second: Succubus_attack_103
+  - first:
+      213: -8638742079079055705
+    second: Succubus_attack_104
+  - first:
+      213: -9050363294991325435
+    second: Succubus_attack_105
+  - first:
+      213: -837951350771488034
+    second: Succubus_attack_106
+  - first:
+      213: -535800126711645285
+    second: Succubus_attack_107
+  - first:
+      213: -962277516597052786
+    second: Succubus_attack_108
+  - first:
+      213: 7690130053496100459
+    second: Succubus_attack_109
+  - first:
+      213: -4771930046561986802
+    second: Succubus_attack_110
+  - first:
+      213: -8831262724535790502
+    second: Succubus_attack_111
+  - first:
+      213: 6757763317922553522
+    second: Succubus_attack_112
+  - first:
+      213: -8379671883165133380
+    second: Succubus_attack_113
+  - first:
+      213: -8808869962863990637
+    second: Succubus_attack_114
+  - first:
+      213: -3603989320096730400
+    second: Succubus_attack_115
+  - first:
+      213: 308269544597512811
+    second: Succubus_attack_116
+  - first:
+      213: 3456063335734245751
+    second: Succubus_attack_117
+  - first:
+      213: 6361650599616430471
+    second: Succubus_attack_118
+  - first:
+      213: 4501716072331989334
+    second: Succubus_attack_119
+  - first:
+      213: 2220723353185897804
+    second: Succubus_attack_120
+  - first:
+      213: 8597632797848152167
+    second: Succubus_attack_121
+  - first:
+      213: -6187340364493332586
+    second: Succubus_attack_122
+  - first:
+      213: -3542493599015911367
+    second: Succubus_attack_123
+  - first:
+      213: -9192758551523854627
+    second: Succubus_attack_124
+  - first:
+      213: -1827364480809218347
+    second: Succubus_attack_125
+  - first:
+      213: -1961356905464823288
+    second: Succubus_attack_126
+  - first:
+      213: -5448145562931397266
+    second: Succubus_attack_127
+  - first:
+      213: -9144107445089061194
+    second: Succubus_attack_128
+  - first:
+      213: -5054728893181380366
+    second: Succubus_attack_129
+  - first:
+      213: 6390017215990130692
+    second: Succubus_attack_130
+  - first:
+      213: -8283333099922327741
+    second: Succubus_attack_131
+  - first:
+      213: -1021310195174104367
+    second: Succubus_attack_132
+  - first:
+      213: 4914455329639892306
+    second: Succubus_attack_133
+  - first:
+      213: -7497756866773531260
+    second: Succubus_attack_134
+  - first:
+      213: 4736172840409856490
+    second: Succubus_attack_135
+  - first:
+      213: 7233978200794524272
+    second: Succubus_attack_136
+  - first:
+      213: 3426677830511698925
+    second: Succubus_attack_137
+  - first:
+      213: -3992895696263883022
+    second: Succubus_attack_138
+  - first:
+      213: -3045317097249578199
+    second: Succubus_attack_139
+  - first:
+      213: 3262039822263398134
+    second: Succubus_attack_140
+  - first:
+      213: -5061870257216089104
+    second: Succubus_attack_141
+  - first:
+      213: -3205665011069969537
+    second: Succubus_attack_142
+  - first:
+      213: -7998558615419116615
+    second: Succubus_attack_143
+  - first:
+      213: -4074205921414944789
+    second: Succubus_attack_144
+  - first:
+      213: 4539155162829463054
+    second: Succubus_attack_145
+  - first:
+      213: 6689044298889877669
+    second: Succubus_attack_146
+  - first:
+      213: -4985505337602371977
+    second: Succubus_attack_147
+  - first:
+      213: 754862276960545368
+    second: Succubus_attack_148
+  - first:
+      213: 8874109900378775610
+    second: Succubus_attack_149
+  - first:
+      213: 6928100610959888457
+    second: Succubus_attack_150
+  - first:
+      213: 5459388483394982744
+    second: Succubus_attack_151
+  - first:
+      213: 4745944658315550328
+    second: Succubus_attack_152
+  - first:
+      213: 4103206351117226026
+    second: Succubus_attack_153
+  - first:
+      213: 8818535828190864676
+    second: Succubus_attack_154
+  - first:
+      213: 4546243782451971500
+    second: Succubus_attack_155
+  - first:
+      213: -8842622890900259443
+    second: Succubus_attack_156
+  - first:
+      213: -4884574863122560905
+    second: Succubus_attack_157
+  - first:
+      213: 6245989749812032707
+    second: Succubus_attack_158
+  - first:
+      213: 8721672788693709567
+    second: Succubus_attack_159
+  - first:
+      213: -1619929636485730640
+    second: Succubus_attack_160
+  - first:
+      213: 4178209550377042215
+    second: Succubus_attack_161
+  - first:
+      213: 104231157608706368
+    second: Succubus_attack_162
+  - first:
+      213: 7304573018884450906
+    second: Succubus_attack_163
+  - first:
+      213: -2059063768887082466
+    second: Succubus_attack_164
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Succubus_attack_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1619
+        width: 112
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b7747302da91a70800000000000000
+      internalID: 8798253700922964792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_1
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1621
+        width: 96
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28320b735e9ab3730800000000000000
+      internalID: 3979961497658860418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_2
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1622
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fd0e2d6f4ec7c20800000000000000
+      internalID: 3205688783531990890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_3
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1621
+        width: 88
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d451b3e8897df53e0800000000000000
+      internalID: -2062693054091160243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_4
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 1619
+        width: 106
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527242991266fb940800000000000000
+      internalID: 5314078379809711909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1594
+        width: 116
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5125d70b7f6595490800000000000000
+      internalID: -7757073261351054827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1586
+        width: 114
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3120fff9f7c2240800000000000000
+      internalID: 4768326430633366493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1571
+        width: 112
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b65a33d207798210800000000000000
+      internalID: 1335729618509518514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1617
+        width: 116
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdd8f98d3dbc9d80800000000000000
+      internalID: -8242505145989407310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 1619
+        width: 112
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be3a2e6ced4767b0800000000000000
+      internalID: -5231126764311658831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53587b33c4ab960800000000000000
+      internalID: 7618485504656618918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71c58a57775487e0800000000000000
+      internalID: -1764188983890951813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_12
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27d1605b65eb8760800000000000000
+      internalID: 7461309456742209323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_13
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d9c6b9cdaf29ba0800000000000000
+      internalID: -6083524321216783041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_14
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d062c076dc4327600800000000000000
+      internalID: 464491768374371853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1576
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df851d70ce6620a0800000000000000
+      internalID: -6906711205514735655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_16
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 1573
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c47d7f152b637b0800000000000000
+      internalID: -5244808650906186616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_17
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1399
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ff684cf7a23f420800000000000000
+      internalID: 2662518532952489874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_18
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1401
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f8b7fd3fcbeb170800000000000000
+      internalID: 8196196127473373067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1402
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb7f7677024e8610800000000000000
+      internalID: 1625309115347598318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_20
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1401
+        width: 67
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8771da0ea45a39300800000000000000
+      internalID: 257731344705853304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_21
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1400
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c012c9af9def8240800000000000000
+      internalID: 4796313398176518343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1393
+        width: 103
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0e4b5eca687b7f0800000000000000
+      internalID: -596860348456968003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_23
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1396
+        width: 86
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e33297a8d71c21a0800000000000000
+      internalID: -6833060315336133655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_24
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 1381
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6fc1e59f1d991c0800000000000000
+      internalID: -4496331883996711186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1396
+        width: 85
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8962b7b7fa76ec030800000000000000
+      internalID: 3516862362411542168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1365
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8d16eeabe9ad180800000000000000
+      internalID: -9089778372193429309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1397
+        width: 88
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843f3a35da3e5330800000000000000
+      internalID: 3701460631224792204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1368
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495cbf43873786d50800000000000000
+      internalID: 6730756603227391380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_29
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1399
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81f2de1ac588a2a0800000000000000
+      internalID: -6725978940330806900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_30
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f41c937d3c454450800000000000000
+      internalID: 6072343499395306742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_31
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bada4c5bff6f780800000000000000
+      internalID: -8649444878164579462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_32
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6e64a3dbd1f1c80800000000000000
+      internalID: -8349922485557860690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_33
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9b25d8aaf1e16b0800000000000000
+      internalID: -5323782892129437228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_34
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a8dcb712d75df80800000000000000
+      internalID: -8082416373482026437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b50928f36bcf6010800000000000000
+      internalID: 1184388857247368629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db16638472c634280800000000000000
+      internalID: -9060279109368258115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d7b71e8300796d0800000000000000
+      internalID: -2983915983808529037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a503c8a46d276e50800000000000000
+      internalID: 6802455672517756329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26471e448cc5b9d70800000000000000
+      internalID: 9050929891349984354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1370
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3d09d02cc5ca940800000000000000
+      internalID: 5308720049283978221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1182
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad7f0cd4de11dcd0800000000000000
+      internalID: -2535211215658975839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_42
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1184
+        width: 58
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedea3fbe188b0860800000000000000
+      internalID: 7497235670327029231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_43
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1185
+        width: 61
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af6a7cff05308060800000000000000
+      internalID: 6953616167436709795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_44
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1185
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb9e9fca16671c70800000000000000
+      internalID: 8941727850505870300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_45
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1183
+        width: 83
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8650eda8b12a34e90800000000000000
+      internalID: -7042607153099700888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_46
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 1178
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd931c208bead830800000000000000
+      internalID: 4096845746774711753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_47
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1154
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2d5632e02095e0800000000000000
+      internalID: -1904986486430946584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_48
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1154
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29d3ef00c3d559e0800000000000000
+      internalID: -1633166467998164690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 1182
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86663ec4de8f7bd00800000000000000
+      internalID: 988532341312022120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1170
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106835c4ce302520800000000000000
+      internalID: 2675207193501392920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 1183
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1053c6718440b4bd0800000000000000
+      internalID: -2645015648472910591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_52
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 1182
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f12089f446fa60c0800000000000000
+      internalID: -4581578894791925258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_53
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 1188
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd726fd504081a30800000000000000
+      internalID: 4186100276909997554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_54
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3540982990ac110800000000000000
+      internalID: 1281847568908964770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_55
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083193047a83d4ef0800000000000000
+      internalID: -122379323880959104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_56
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ef6c04b102c6400800000000000000
+      internalID: 318664975059451429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_57
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4bfcbf5cf5c79f0800000000000000
+      internalID: -469394957215484736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_58
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af75c321af6503c30800000000000000
+      internalID: 4337062073205544954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8e806815bb4db00800000000000000
+      internalID: 852512188295342255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0feebd7c5eca39380800000000000000
+      internalID: -8965632330263957776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_61
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a5829217ae27680800000000000000
+      internalID: -8758680553539478967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_62
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 960
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192400fee501d1a80800000000000000
+      internalID: -8494615322228145519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_63
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 962
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c725fc9f7a659400800000000000000
+      internalID: 330287244008302535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_64
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 964
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908acb5d65af94ee0800000000000000
+      internalID: -1276213768522782711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_65
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 963
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd593adff25d03980800000000000000
+      internalID: -8561108489535777317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_66
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 961
+        width: 89
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e410fe1ef5a81a60800000000000000
+      internalID: 7645042878320743654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 958
+        width: 99
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57cd13bc3e34eee0800000000000000
+      internalID: -1232791967568640161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 948
+        width: 108
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4c279b43837a770800000000000000
+      internalID: 8621921810724865250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 946
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed529132593ec32e0800000000000000
+      internalID: -2144589092856715810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 997
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69af830979fdb3a0800000000000000
+      internalID: -6647883176782878355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 953
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19fae95f1164ba00800000000000000
+      internalID: 771348223467649308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 998
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70aadba192029c520800000000000000
+      internalID: 2722742810636560903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_73
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 960
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f105876893eb9cb0800000000000000
+      internalID: -4856037529477643790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_74
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 1005
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af03e85c94f41860800000000000000
+      internalID: 7499888231822069666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_75
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356fab317cd94de50800000000000000
+      internalID: 6833260012982957651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_76
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4324e76b67f9a8a0800000000000000
+      internalID: -6293226963596991666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_77
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f961f140cd2c74db0800000000000000
+      internalID: -4807659826976975201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_78
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f6a0c71280803a0800000000000000
+      internalID: -6699095505805611158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_79
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42de417d6355d6c60800000000000000
+      internalID: 7812994622582746404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba96ad49e52f97a0800000000000000
+      internalID: -6368329664118220099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ca699f3f0adb390800000000000000
+      internalID: -7800902009810932638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9fdb138b94a32e30800000000000000
+      internalID: 4477603442362933151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_83
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cd314e1737eaf50800000000000000
+      internalID: 6894575012545813505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1039be2aaeb8fd0800000000000000
+      internalID: -2338517596030959195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_85
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 737
+        width: 112
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac27c2953bb538d0800000000000000
+      internalID: -2867179748981265235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_86
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 740
+        width: 96
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9981a86228173f740800000000000000
+      internalID: 5184612399839844505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_87
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 741
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87e141aa87fe88f0800000000000000
+      internalID: -536219130827511922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_88
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 740
+        width: 87
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cc19765a61254d0800000000000000
+      internalID: -3147428289915532238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_89
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 738
+        width: 106
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408ffa5e27d8af700800000000000000
+      internalID: 574927427062462468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_90
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 734
+        width: 116
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828927a55bdc772b0800000000000000
+      internalID: -5586770633939576792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_91
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 714
+        width: 114
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eee757a172936310800000000000000
+      internalID: 1397121326251503328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_92
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 714
+        width: 112
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43c6284c7914b220800000000000000
+      internalID: 2500651714674606925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_93
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 714
+        width: 116
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8519764eb96ced530800000000000000
+      internalID: 3881758301694169432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_94
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 737
+        width: 112
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1b3526da1f6ed10800000000000000
+      internalID: 2154675198724649423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_95
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583aca28f81a788a0800000000000000
+      internalID: -6302891515736972411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_96
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df83f8f1ce5af910800000000000000
+      internalID: 1871912782324273108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_97
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0245c9536f4802870800000000000000
+      internalID: 8656064676802352160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_98
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca494bfccb4568e70800000000000000
+      internalID: 9117067665573450924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_99
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56527fa6f405be770800000000000000
+      internalID: 8641088612067648869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_100
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 714
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c329b4d1b7f4390800000000000000
+      internalID: -7831905861221860346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_101
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58ead33477542c20800000000000000
+      internalID: 3180763393428219994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_102
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 516
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5004a574b581d6280800000000000000
+      internalID: -9048549295999270907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_103
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 518
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e224e642480420e0800000000000000
+      internalID: -2295700829301890333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_104
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 520
+        width: 65
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aef54e59d50d1880800000000000000
+      internalID: -8638742079079055705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_105
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 519
+        width: 66
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507eec9b886a66280800000000000000
+      internalID: -9050363294991325435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_106
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 517
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edae436afaffe54f0800000000000000
+      internalID: -837951350771488034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_107
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 514
+        width: 103
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b3eb0af947098f0800000000000000
+      internalID: -535800126711645285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_108
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 494
+        width: 115
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a33ef62bd45a2f0800000000000000
+      internalID: -962277516597052786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_109
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 494
+        width: 120
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66d0332a84d8ba60800000000000000
+      internalID: 7690130053496100459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_110
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 562
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07d8a9c7e2b6cdb0800000000000000
+      internalID: -4771930046561986802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_111
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 513
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5455e1975d017580800000000000000
+      internalID: -8831262724535790502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_112
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 562
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be50f8fee568cd50800000000000000
+      internalID: 6757763317922553522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_113
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 516
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb51d95d1dc65bb80800000000000000
+      internalID: -8379671883165133380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_114
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39822eea07b90c580800000000000000
+      internalID: -8808869962863990637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_115
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e23551eece0cfdc0800000000000000
+      internalID: -3603989320096730400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_116
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b626ecc7481374400800000000000000
+      internalID: 308269544597512811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_117
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779f0b7fa4766ff20800000000000000
+      internalID: 3456063335734245751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_118
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781c94fc38f194850800000000000000
+      internalID: 6361650599616430471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_119
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651d30baaee497e30800000000000000
+      internalID: 4501716072331989334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_120
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d4f03bf1891de10800000000000000
+      internalID: 2220723353185897804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_121
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768acf83a7de05770800000000000000
+      internalID: 8597632797848152167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_122
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 296
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f50fd68b6222aa0800000000000000
+      internalID: -6187340364493332586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_123
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 298
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930cf8337d886dec0800000000000000
+      internalID: -3542493599015911367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_124
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 300
+        width: 60
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd67c7e7dc2cc6080800000000000000
+      internalID: -9192758551523854627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_125
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 299
+        width: 67
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de433ebfa5e3a6e0800000000000000
+      internalID: -1827364480809218347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_126
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 298
+        width: 83
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8028204494cd7c4e0800000000000000
+      internalID: -1961356905464823288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_127
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 294
+        width: 98
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d7adcd97c4464b0800000000000000
+      internalID: -5448145562931397266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_128
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 306
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6367be9ba991180800000000000000
+      internalID: -9144107445089061194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_129
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 274
+        width: 63
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8350e4adef9d9b0800000000000000
+      internalID: -5054728893181380366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_130
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 305
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408e8bb5dc6eda850800000000000000
+      internalID: 6390017215990130692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_131
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 274
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347f4eebe60bb0d80800000000000000
+      internalID: -8283333099922327741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_132
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 309
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2a923e9c393d1f0800000000000000
+      internalID: -1021310195174104367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_133
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 274
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25506bb9517a33440800000000000000
+      internalID: 4914455329639892306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_134
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 305
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485c7bfbadd92f790800000000000000
+      internalID: -7497756866773531260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_135
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 296
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae97b73ea144ab140800000000000000
+      internalID: 4736172840409856490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_136
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae64ba8d0446460800000000000000
+      internalID: 7233978200794524272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_137
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de32b5fd4510e8f20800000000000000
+      internalID: 3426677830511698925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_138
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6510ff4826698c0800000000000000
+      internalID: -3992895696263883022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_139
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923e30e1c3cdcb5d0800000000000000
+      internalID: -3045317097249578199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_140
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe20317fe7154d20800000000000000
+      internalID: 3262039822263398134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_141
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 274
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3158be1df90c9b0800000000000000
+      internalID: -5061870257216089104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_142
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b964228a03383d0800000000000000
+      internalID: -3205665011069969537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_143
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 78
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3adc441596ff090800000000000000
+      internalID: -7998558615419116615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_144
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 80
+        width: 72
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7e440fc438577c0800000000000000
+      internalID: -4074205921414944789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_145
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 81
+        width: 65
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e94d432915efe30800000000000000
+      internalID: 4539155162829463054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_146
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 81
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8de2a895244dc50800000000000000
+      internalID: 6689044298889877669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_147
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 79
+        width: 89
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e856e4f4defcab0800000000000000
+      internalID: -4985505337602371977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_148
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 71
+        width: 99
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a6390dd3fc97a00800000000000000
+      internalID: 754862276960545368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_149
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 54
+        width: 108
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30aad5ffeb272b70800000000000000
+      internalID: 8874109900378775610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_150
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 47
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9405e6c8cce852060800000000000000
+      internalID: 6928100610959888457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_151
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 74
+        width: 86
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853dd9b86e4a3cb40800000000000000
+      internalID: 5459388483394982744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_152
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 53
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e9f8a858bfcd140800000000000000
+      internalID: 4745944658315550328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_153
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 76
+        width: 88
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a201876cf6481f830800000000000000
+      internalID: 4103206351117226026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_154
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 78
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252f56fc9bb16a70800000000000000
+      internalID: 8818535828190864676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_155
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5c06312a0871f30800000000000000
+      internalID: 4546243782451971500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_156
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8df629b451b84580800000000000000
+      internalID: -8842622890900259443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_157
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77807c4aa01863cb0800000000000000
+      internalID: -4884574863122560905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_158
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4f644b5963ea650800000000000000
+      internalID: 6245989749812032707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_159
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff27741213b990970800000000000000
+      internalID: 8721672788693709567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_160
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bee320149ad489e0800000000000000
+      internalID: -1619929636485730640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_161
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 54
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7214e5fe27bfbf930800000000000000
+      internalID: 4178209550377042215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_162
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0417bc38fad427100800000000000000
+      internalID: 104231157608706368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_163
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 47
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5aa28a957e0f5560800000000000000
+      internalID: 7304573018884450906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_attack_164
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12cb9d596cbc63e0800000000000000
+      internalID: -2059063768887082466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Succubus_attack_0: 8798253700922964792
+      Succubus_attack_1: 3979961497658860418
+      Succubus_attack_10: 7618485504656618918
+      Succubus_attack_100: -7831905861221860346
+      Succubus_attack_101: 3180763393428219994
+      Succubus_attack_102: -9048549295999270907
+      Succubus_attack_103: -2295700829301890333
+      Succubus_attack_104: -8638742079079055705
+      Succubus_attack_105: -9050363294991325435
+      Succubus_attack_106: -837951350771488034
+      Succubus_attack_107: -535800126711645285
+      Succubus_attack_108: -962277516597052786
+      Succubus_attack_109: 7690130053496100459
+      Succubus_attack_11: -1764188983890951813
+      Succubus_attack_110: -4771930046561986802
+      Succubus_attack_111: -8831262724535790502
+      Succubus_attack_112: 6757763317922553522
+      Succubus_attack_113: -8379671883165133380
+      Succubus_attack_114: -8808869962863990637
+      Succubus_attack_115: -3603989320096730400
+      Succubus_attack_116: 308269544597512811
+      Succubus_attack_117: 3456063335734245751
+      Succubus_attack_118: 6361650599616430471
+      Succubus_attack_119: 4501716072331989334
+      Succubus_attack_12: 7461309456742209323
+      Succubus_attack_120: 2220723353185897804
+      Succubus_attack_121: 8597632797848152167
+      Succubus_attack_122: -6187340364493332586
+      Succubus_attack_123: -3542493599015911367
+      Succubus_attack_124: -9192758551523854627
+      Succubus_attack_125: -1827364480809218347
+      Succubus_attack_126: -1961356905464823288
+      Succubus_attack_127: -5448145562931397266
+      Succubus_attack_128: -9144107445089061194
+      Succubus_attack_129: -5054728893181380366
+      Succubus_attack_13: -6083524321216783041
+      Succubus_attack_130: 6390017215990130692
+      Succubus_attack_131: -8283333099922327741
+      Succubus_attack_132: -1021310195174104367
+      Succubus_attack_133: 4914455329639892306
+      Succubus_attack_134: -7497756866773531260
+      Succubus_attack_135: 4736172840409856490
+      Succubus_attack_136: 7233978200794524272
+      Succubus_attack_137: 3426677830511698925
+      Succubus_attack_138: -3992895696263883022
+      Succubus_attack_139: -3045317097249578199
+      Succubus_attack_14: 464491768374371853
+      Succubus_attack_140: 3262039822263398134
+      Succubus_attack_141: -5061870257216089104
+      Succubus_attack_142: -3205665011069969537
+      Succubus_attack_143: -7998558615419116615
+      Succubus_attack_144: -4074205921414944789
+      Succubus_attack_145: 4539155162829463054
+      Succubus_attack_146: 6689044298889877669
+      Succubus_attack_147: -4985505337602371977
+      Succubus_attack_148: 754862276960545368
+      Succubus_attack_149: 8874109900378775610
+      Succubus_attack_15: -6906711205514735655
+      Succubus_attack_150: 6928100610959888457
+      Succubus_attack_151: 5459388483394982744
+      Succubus_attack_152: 4745944658315550328
+      Succubus_attack_153: 4103206351117226026
+      Succubus_attack_154: 8818535828190864676
+      Succubus_attack_155: 4546243782451971500
+      Succubus_attack_156: -8842622890900259443
+      Succubus_attack_157: -4884574863122560905
+      Succubus_attack_158: 6245989749812032707
+      Succubus_attack_159: 8721672788693709567
+      Succubus_attack_16: -5244808650906186616
+      Succubus_attack_160: -1619929636485730640
+      Succubus_attack_161: 4178209550377042215
+      Succubus_attack_162: 104231157608706368
+      Succubus_attack_163: 7304573018884450906
+      Succubus_attack_164: -2059063768887082466
+      Succubus_attack_17: 2662518532952489874
+      Succubus_attack_18: 8196196127473373067
+      Succubus_attack_19: 1625309115347598318
+      Succubus_attack_2: 3205688783531990890
+      Succubus_attack_20: 257731344705853304
+      Succubus_attack_21: 4796313398176518343
+      Succubus_attack_22: -596860348456968003
+      Succubus_attack_23: -6833060315336133655
+      Succubus_attack_24: -4496331883996711186
+      Succubus_attack_25: 3516862362411542168
+      Succubus_attack_26: -9089778372193429309
+      Succubus_attack_27: 3701460631224792204
+      Succubus_attack_28: 6730756603227391380
+      Succubus_attack_29: -6725978940330806900
+      Succubus_attack_3: -2062693054091160243
+      Succubus_attack_30: 6072343499395306742
+      Succubus_attack_31: -8649444878164579462
+      Succubus_attack_32: -8349922485557860690
+      Succubus_attack_33: -5323782892129437228
+      Succubus_attack_34: -8082416373482026437
+      Succubus_attack_35: 1184388857247368629
+      Succubus_attack_36: -9060279109368258115
+      Succubus_attack_37: -2983915983808529037
+      Succubus_attack_38: 6802455672517756329
+      Succubus_attack_39: 9050929891349984354
+      Succubus_attack_4: 5314078379809711909
+      Succubus_attack_40: 5308720049283978221
+      Succubus_attack_41: -2535211215658975839
+      Succubus_attack_42: 7497235670327029231
+      Succubus_attack_43: 6953616167436709795
+      Succubus_attack_44: 8941727850505870300
+      Succubus_attack_45: -7042607153099700888
+      Succubus_attack_46: 4096845746774711753
+      Succubus_attack_47: -1904986486430946584
+      Succubus_attack_48: -1633166467998164690
+      Succubus_attack_49: 988532341312022120
+      Succubus_attack_5: -7757073261351054827
+      Succubus_attack_50: 2675207193501392920
+      Succubus_attack_51: -2645015648472910591
+      Succubus_attack_52: -4581578894791925258
+      Succubus_attack_53: 4186100276909997554
+      Succubus_attack_54: 1281847568908964770
+      Succubus_attack_55: -122379323880959104
+      Succubus_attack_56: 318664975059451429
+      Succubus_attack_57: -469394957215484736
+      Succubus_attack_58: 4337062073205544954
+      Succubus_attack_59: 852512188295342255
+      Succubus_attack_6: 4768326430633366493
+      Succubus_attack_60: -8965632330263957776
+      Succubus_attack_61: -8758680553539478967
+      Succubus_attack_62: -8494615322228145519
+      Succubus_attack_63: 330287244008302535
+      Succubus_attack_64: -1276213768522782711
+      Succubus_attack_65: -8561108489535777317
+      Succubus_attack_66: 7645042878320743654
+      Succubus_attack_67: -1232791967568640161
+      Succubus_attack_68: 8621921810724865250
+      Succubus_attack_69: -2144589092856715810
+      Succubus_attack_7: 1335729618509518514
+      Succubus_attack_70: -6647883176782878355
+      Succubus_attack_71: 771348223467649308
+      Succubus_attack_72: 2722742810636560903
+      Succubus_attack_73: -4856037529477643790
+      Succubus_attack_74: 7499888231822069666
+      Succubus_attack_75: 6833260012982957651
+      Succubus_attack_76: -6293226963596991666
+      Succubus_attack_77: -4807659826976975201
+      Succubus_attack_78: -6699095505805611158
+      Succubus_attack_79: 7812994622582746404
+      Succubus_attack_8: -8242505145989407310
+      Succubus_attack_80: -6368329664118220099
+      Succubus_attack_81: -7800902009810932638
+      Succubus_attack_82: 4477603442362933151
+      Succubus_attack_83: 6894575012545813505
+      Succubus_attack_84: -2338517596030959195
+      Succubus_attack_85: -2867179748981265235
+      Succubus_attack_86: 5184612399839844505
+      Succubus_attack_87: -536219130827511922
+      Succubus_attack_88: -3147428289915532238
+      Succubus_attack_89: 574927427062462468
+      Succubus_attack_9: -5231126764311658831
+      Succubus_attack_90: -5586770633939576792
+      Succubus_attack_91: 1397121326251503328
+      Succubus_attack_92: 2500651714674606925
+      Succubus_attack_93: 3881758301694169432
+      Succubus_attack_94: 2154675198724649423
+      Succubus_attack_95: -6302891515736972411
+      Succubus_attack_96: 1871912782324273108
+      Succubus_attack_97: 8656064676802352160
+      Succubus_attack_98: 9117067665573450924
+      Succubus_attack_99: 8641088612067648869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2535 @@
+fileFormatVersion: 2
+guid: 9d0a05d17b862724c8a965f9bc4ef742
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -548571421534421302
+    second: Archer_special_0
+  - first:
+      213: 149629866652710713
+    second: Archer_special_1
+  - first:
+      213: -8564602530573573133
+    second: Archer_special_2
+  - first:
+      213: -8123994379332043453
+    second: Archer_special_3
+  - first:
+      213: 5970316716297009945
+    second: Archer_special_4
+  - first:
+      213: 4125646843761960182
+    second: Archer_special_5
+  - first:
+      213: -1598264293021619577
+    second: Archer_special_6
+  - first:
+      213: -2400562331764723439
+    second: Archer_special_7
+  - first:
+      213: 6289873575693642237
+    second: Archer_special_8
+  - first:
+      213: -2843646742675509050
+    second: Archer_special_9
+  - first:
+      213: 7070389101180119813
+    second: Archer_special_10
+  - first:
+      213: 5169589128496436686
+    second: Archer_special_11
+  - first:
+      213: 4420803989156835215
+    second: Archer_special_12
+  - first:
+      213: -3842917746500089370
+    second: Archer_special_13
+  - first:
+      213: -2308612465955433851
+    second: Archer_special_14
+  - first:
+      213: 3040696826885398844
+    second: Archer_special_15
+  - first:
+      213: 8941809112531724409
+    second: Archer_special_16
+  - first:
+      213: 3859482910151851682
+    second: Archer_special_17
+  - first:
+      213: 6589106327160100362
+    second: Archer_special_18
+  - first:
+      213: -4918520681453434910
+    second: Archer_special_19
+  - first:
+      213: -3345143067036494979
+    second: Archer_special_20
+  - first:
+      213: 1996887634170202697
+    second: Archer_special_21
+  - first:
+      213: -2720456646409129165
+    second: Archer_special_22
+  - first:
+      213: -1688300559242926047
+    second: Archer_special_23
+  - first:
+      213: -3468521442292598946
+    second: Archer_special_24
+  - first:
+      213: -3968085213301825872
+    second: Archer_special_25
+  - first:
+      213: -686157081223143184
+    second: Archer_special_26
+  - first:
+      213: 1042132652108493009
+    second: Archer_special_27
+  - first:
+      213: -7615127140786083381
+    second: Archer_special_28
+  - first:
+      213: 4352239689311724209
+    second: Archer_special_29
+  - first:
+      213: -3531337481246269888
+    second: Archer_special_30
+  - first:
+      213: 1070916148788364715
+    second: Archer_special_31
+  - first:
+      213: -8243236959466486432
+    second: Archer_special_32
+  - first:
+      213: 5896801294791601388
+    second: Archer_special_33
+  - first:
+      213: 9039411407679370187
+    second: Archer_special_34
+  - first:
+      213: 5923687336059609548
+    second: Archer_special_35
+  - first:
+      213: 5827874895294856088
+    second: Archer_special_36
+  - first:
+      213: 2495669368822923862
+    second: Archer_special_37
+  - first:
+      213: -7960556301722069483
+    second: Archer_special_38
+  - first:
+      213: -4190554585507960033
+    second: Archer_special_39
+  - first:
+      213: 8439405062627234832
+    second: Archer_special_40
+  - first:
+      213: -4654601615755966328
+    second: Archer_special_41
+  - first:
+      213: -3131742173765345595
+    second: Archer_special_42
+  - first:
+      213: 3221746381800287564
+    second: Archer_special_43
+  - first:
+      213: -3079605854592493771
+    second: Archer_special_44
+  - first:
+      213: 6149087757290051720
+    second: Archer_special_45
+  - first:
+      213: 7584760364805275383
+    second: Archer_special_46
+  - first:
+      213: 7446239491304366624
+    second: Archer_special_47
+  - first:
+      213: 8139928114092591877
+    second: Archer_special_48
+  - first:
+      213: -182604490653501205
+    second: Archer_special_49
+  - first:
+      213: 8970829886332827435
+    second: Archer_special_50
+  - first:
+      213: 2150076430274699056
+    second: Archer_special_51
+  - first:
+      213: 1439231280634422839
+    second: Archer_special_52
+  - first:
+      213: 6887319284889864067
+    second: Archer_special_53
+  - first:
+      213: 6238617948123914006
+    second: Archer_special_54
+  - first:
+      213: -7231957726214026878
+    second: Archer_special_55
+  - first:
+      213: -8768205997497505403
+    second: Archer_special_56
+  - first:
+      213: -4308202390273704618
+    second: Archer_special_57
+  - first:
+      213: 6536200141612776895
+    second: Archer_special_58
+  - first:
+      213: -2463679981335266211
+    second: Archer_special_59
+  - first:
+      213: -1273731023060343362
+    second: Archer_special_60
+  - first:
+      213: -6407719048353743105
+    second: Archer_special_61
+  - first:
+      213: 6634942194085042899
+    second: Archer_special_62
+  - first:
+      213: -4653002285544992194
+    second: Archer_special_63
+  - first:
+      213: 6444014422079128882
+    second: Archer_special_64
+  - first:
+      213: -4653056788869114072
+    second: Archer_special_65
+  - first:
+      213: -2480089961278093151
+    second: Archer_special_66
+  - first:
+      213: -4372486987893146046
+    second: Archer_special_67
+  - first:
+      213: 1927705767046680273
+    second: Archer_special_68
+  - first:
+      213: 730642901867484761
+    second: Archer_special_69
+  - first:
+      213: 3646785566086143465
+    second: Archer_special_70
+  - first:
+      213: -3540719904339026829
+    second: Archer_special_71
+  - first:
+      213: -5725207809718784868
+    second: Archer_special_72
+  - first:
+      213: -3181429316292981432
+    second: Archer_special_73
+  - first:
+      213: -8260682698730364023
+    second: Archer_special_74
+  - first:
+      213: -420538571966104884
+    second: Archer_special_75
+  - first:
+      213: 4093650957075138242
+    second: Archer_special_76
+  - first:
+      213: 6429645146928302551
+    second: Archer_special_77
+  - first:
+      213: -8958362330219164434
+    second: Archer_special_78
+  - first:
+      213: 2583067686954246619
+    second: Archer_special_79
+  - first:
+      213: -3333934230821717274
+    second: Archer_special_80
+  - first:
+      213: 3255101039876759368
+    second: Archer_special_81
+  - first:
+      213: 5272344072608748940
+    second: Archer_special_82
+  - first:
+      213: -3886672829573105163
+    second: Archer_special_83
+  - first:
+      213: -8711598272417480232
+    second: Archer_special_84
+  - first:
+      213: -959599372331072259
+    second: Archer_special_85
+  - first:
+      213: 6334429245864313734
+    second: Archer_special_86
+  - first:
+      213: 3423687495298944323
+    second: Archer_special_87
+  - first:
+      213: -5295605202992698582
+    second: Archer_special_88
+  - first:
+      213: -388857033640488977
+    second: Archer_special_89
+  - first:
+      213: -1930249612943137905
+    second: Archer_special_90
+  - first:
+      213: -3546027476518737486
+    second: Archer_special_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_special_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1152
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace7285d2351368f0800000000000000
+      internalID: -548571421534421302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_1
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1152
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937bf992297931200800000000000000
+      internalID: 149629866652710713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_2
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1152
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f320ca206b642980800000000000000
+      internalID: -8564602530573573133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_3
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1153
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34db4ae9726c14f80800000000000000
+      internalID: -8123994379332043453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_4
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1154
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bb57fdb63dad250800000000000000
+      internalID: 5970316716297009945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_5
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1154
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4a42f12fd314930800000000000000
+      internalID: 4125646843761960182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_6
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1153
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a614de713d1d9e0800000000000000
+      internalID: -1598264293021619577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1152
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111faf9274d7faed0800000000000000
+      internalID: -2400562331764723439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_8
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1152
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9e55121be1a4750800000000000000
+      internalID: 6289873575693642237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_9
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 1152
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c031249a565988d0800000000000000
+      internalID: -2843646742675509050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_10
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 991
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b62af4d611f1260800000000000000
+      internalID: 7070389101180119813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 991
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec550c63ce11eb740800000000000000
+      internalID: 5169589128496436686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_12
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 992
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fa2534ec9d95d30800000000000000
+      internalID: 4420803989156835215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_13
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 992
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e941d29ba63baac0800000000000000
+      internalID: -3842917746500089370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1013
+        width: 60
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58210ba913926ffd0800000000000000
+      internalID: -2308612465955433851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_15
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 993
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31692c57a9b23a20800000000000000
+      internalID: 3040696826885398844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_16
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1013
+        width: 59
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978edc91300b71c70800000000000000
+      internalID: 8941809112531724409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_17
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 993
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aeba442243af8530800000000000000
+      internalID: 3859482910151851682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_18
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 992
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0618a14b45317b50800000000000000
+      internalID: 6589106327160100362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_19
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 991
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e74e89ef77edbbb0800000000000000
+      internalID: -4918520681453434910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_20
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 991
+        width: 58
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73dd669a1aa391d0800000000000000
+      internalID: -3345143067036494979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_21
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 991
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ac51b29be56bb10800000000000000
+      internalID: 1996887634170202697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_22
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333feebf71ffe3ad0800000000000000
+      internalID: -2720456646409129165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_23
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1286b3c1693f198e0800000000000000
+      internalID: -1688300559242926047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_24
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 831
+        width: 53
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57f25010265ddfc0800000000000000
+      internalID: -3468521442292598946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_25
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 832
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be1aa6b5878ee8c0800000000000000
+      internalID: -3968085213301825872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_26
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 855
+        width: 58
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0639125c74a76f0800000000000000
+      internalID: -686157081223143184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_27
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 833
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d033c92026667e00800000000000000
+      internalID: 1042132652108493009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_28
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 855
+        width: 58
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9620e4632a15690800000000000000
+      internalID: -7615127140786083381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_29
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 833
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b228c230f2466c30800000000000000
+      internalID: 4352239689311724209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_30
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 832
+        width: 53
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e1b48454b2efec0800000000000000
+      internalID: -3531337481246269888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_31
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 831
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba582c83098acde00800000000000000
+      internalID: 1070916148788364715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_32
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 831
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06501afe8a32a9d80800000000000000
+      internalID: -8243236959466486432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_33
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 831
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceced17f885a5d150800000000000000
+      internalID: 5896801294791601388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_34
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 671
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3b75d48c0727d70800000000000000
+      internalID: 9039411407679370187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_35
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 671
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc120524f3a253250800000000000000
+      internalID: 5923687336059609548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_36
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 672
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b77710755c0e050800000000000000
+      internalID: 5827874895294856088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_37
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 673
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652838d711662a220800000000000000
+      internalID: 2495669368822923862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_38
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 699
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516db5d683c668190800000000000000
+      internalID: -7960556301722069483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_39
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 698
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1be9e69ec828d5c0800000000000000
+      internalID: -4190554585507960033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_40
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 672
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0149789c03ace1570800000000000000
+      internalID: 8439405062627234832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_41
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 671
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88808e9dd78876fb0800000000000000
+      internalID: -4654601615755966328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_42
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 671
+        width: 54
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce5b9ce511d984d0800000000000000
+      internalID: -3131742173765345595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_43
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 671
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d2b93c341f5bc20800000000000000
+      internalID: 3221746381800287564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_44
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 673
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5371dccaaca0345d0800000000000000
+      internalID: -3079605854592493771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_45
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 673
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8881af96cb2f55550800000000000000
+      internalID: 6149087757290051720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_46
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 512
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe3ea2bd5b724960800000000000000
+      internalID: 7584760364805275383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_47
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 512
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022aeaf8d5b565760800000000000000
+      internalID: 7446239491304366624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_48
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 57
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b44b91e75d6f070800000000000000
+      internalID: 8139928114092591877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_49
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 513
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8f438ee22477df0800000000000000
+      internalID: -182604490653501205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_50
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 542
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27735b804ace7c70800000000000000
+      internalID: 8970829886332827435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_51
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 541
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f967a2f1b96dd10800000000000000
+      internalID: 2150076430274699056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_52
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 513
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73668df693d29f310800000000000000
+      internalID: 1439231280634422839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_53
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 512
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387ce86266ca49f50800000000000000
+      internalID: 6887319284889864067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_54
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 512
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f5d4f58f5049650800000000000000
+      internalID: 6238617948123914006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_55
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 512
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2890f5ab3cce2ab90800000000000000
+      internalID: -7231957726214026878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_56
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 514
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58926b9e913115680800000000000000
+      internalID: -8768205997497505403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_57
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 514
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d3f3b70c03634c0800000000000000
+      internalID: -4308202390273704618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_58
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 351
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdffa5066f35ba50800000000000000
+      internalID: 6536200141612776895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_59
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 351
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c35403c104fcdd0800000000000000
+      internalID: -2463679981335266211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_60
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 352
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5e71f026cc25ee0800000000000000
+      internalID: -1273731023060343362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_61
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 352
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffefe5e99753317a0800000000000000
+      internalID: -6407719048353743105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_62
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 382
+        width: 60
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da90b7a5cc041c50800000000000000
+      internalID: 6634942194085042899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_63
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 381
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32920fe2173d6fb0800000000000000
+      internalID: -4653002285544992194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_64
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 352
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235458b99fcbd6950800000000000000
+      internalID: 6444014422079128882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_65
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 351
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8279cb3e0850d6fb0800000000000000
+      internalID: -4653056788869114072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_66
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 351
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8c10ff153f49dd0800000000000000
+      internalID: -2480089961278093151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_67
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 351
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e7c9d304ec153c0800000000000000
+      internalID: -4372486987893146046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_68
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 353
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de0a448e2690ca10800000000000000
+      internalID: 1927705767046680273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_69
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 353
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956d87f19d3c32a00800000000000000
+      internalID: 730642901867484761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_70
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 191
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed169e962cfb9230800000000000000
+      internalID: 3646785566086143465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_71
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 191
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c97bca106dcdec0800000000000000
+      internalID: -3540719904339026829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_72
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 191
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c6b6c94d9fb80b0800000000000000
+      internalID: -5725207809718784868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_73
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 192
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dc75c84ea49d3d0800000000000000
+      internalID: -3181429316292981432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_74
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 215
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98326fb3ad82c5d80800000000000000
+      internalID: -8260682698730364023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_75
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 193
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca3c9b9562f92af0800000000000000
+      internalID: -420538571966104884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_76
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 213
+        width: 58
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6c6ea3bd19fc830800000000000000
+      internalID: 4093650957075138242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_77
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 193
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9c9760230ba3950800000000000000
+      internalID: 6429645146928302551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_78
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 192
+        width: 53
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeccb029ce08da380800000000000000
+      internalID: -8958362330219164434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_79
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 191
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1a2b72066e8d320800000000000000
+      internalID: 2583067686954246619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_80
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 191
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea3b532b7c7bb1d0800000000000000
+      internalID: -3333934230821717274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_81
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 191
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fdbd546217c2d20800000000000000
+      internalID: 3255101039876759368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_82
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 31
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c851b7dfff02b2940800000000000000
+      internalID: 5272344072608748940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_83
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 31
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9f12b67a3cf0ac0800000000000000
+      internalID: -3886672829573105163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_84
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 32
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d146aaf68f2a1780800000000000000
+      internalID: -8711598272417480232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_85
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 33
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4c48d7471dea2f0800000000000000
+      internalID: -959599372331072259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_86
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 33
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683869e76d968e750800000000000000
+      internalID: 6334429245864313734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_87
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 33
+        width: 59
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d8d3333a1638f20800000000000000
+      internalID: 3423687495298944323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_88
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 32
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2be8ec002b3286b0800000000000000
+      internalID: -5295605202992698582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_89
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 31
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef427196908a9af0800000000000000
+      internalID: -388857033640488977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_90
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 31
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8360b434306635e0800000000000000
+      internalID: -1930249612943137905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_special_91
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 31
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9635a3ccaf9cec0800000000000000
+      internalID: -3546027476518737486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_special_0: -548571421534421302
+      Archer_special_1: 149629866652710713
+      Archer_special_10: 7070389101180119813
+      Archer_special_11: 5169589128496436686
+      Archer_special_12: 4420803989156835215
+      Archer_special_13: -3842917746500089370
+      Archer_special_14: -2308612465955433851
+      Archer_special_15: 3040696826885398844
+      Archer_special_16: 8941809112531724409
+      Archer_special_17: 3859482910151851682
+      Archer_special_18: 6589106327160100362
+      Archer_special_19: -4918520681453434910
+      Archer_special_2: -8564602530573573133
+      Archer_special_20: -3345143067036494979
+      Archer_special_21: 1996887634170202697
+      Archer_special_22: -2720456646409129165
+      Archer_special_23: -1688300559242926047
+      Archer_special_24: -3468521442292598946
+      Archer_special_25: -3968085213301825872
+      Archer_special_26: -686157081223143184
+      Archer_special_27: 1042132652108493009
+      Archer_special_28: -7615127140786083381
+      Archer_special_29: 4352239689311724209
+      Archer_special_3: -8123994379332043453
+      Archer_special_30: -3531337481246269888
+      Archer_special_31: 1070916148788364715
+      Archer_special_32: -8243236959466486432
+      Archer_special_33: 5896801294791601388
+      Archer_special_34: 9039411407679370187
+      Archer_special_35: 5923687336059609548
+      Archer_special_36: 5827874895294856088
+      Archer_special_37: 2495669368822923862
+      Archer_special_38: -7960556301722069483
+      Archer_special_39: -4190554585507960033
+      Archer_special_4: 5970316716297009945
+      Archer_special_40: 8439405062627234832
+      Archer_special_41: -4654601615755966328
+      Archer_special_42: -3131742173765345595
+      Archer_special_43: 3221746381800287564
+      Archer_special_44: -3079605854592493771
+      Archer_special_45: 6149087757290051720
+      Archer_special_46: 7584760364805275383
+      Archer_special_47: 7446239491304366624
+      Archer_special_48: 8139928114092591877
+      Archer_special_49: -182604490653501205
+      Archer_special_5: 4125646843761960182
+      Archer_special_50: 8970829886332827435
+      Archer_special_51: 2150076430274699056
+      Archer_special_52: 1439231280634422839
+      Archer_special_53: 6887319284889864067
+      Archer_special_54: 6238617948123914006
+      Archer_special_55: -7231957726214026878
+      Archer_special_56: -8768205997497505403
+      Archer_special_57: -4308202390273704618
+      Archer_special_58: 6536200141612776895
+      Archer_special_59: -2463679981335266211
+      Archer_special_6: -1598264293021619577
+      Archer_special_60: -1273731023060343362
+      Archer_special_61: -6407719048353743105
+      Archer_special_62: 6634942194085042899
+      Archer_special_63: -4653002285544992194
+      Archer_special_64: 6444014422079128882
+      Archer_special_65: -4653056788869114072
+      Archer_special_66: -2480089961278093151
+      Archer_special_67: -4372486987893146046
+      Archer_special_68: 1927705767046680273
+      Archer_special_69: 730642901867484761
+      Archer_special_7: -2400562331764723439
+      Archer_special_70: 3646785566086143465
+      Archer_special_71: -3540719904339026829
+      Archer_special_72: -5725207809718784868
+      Archer_special_73: -3181429316292981432
+      Archer_special_74: -8260682698730364023
+      Archer_special_75: -420538571966104884
+      Archer_special_76: 4093650957075138242
+      Archer_special_77: 6429645146928302551
+      Archer_special_78: -8958362330219164434
+      Archer_special_79: 2583067686954246619
+      Archer_special_8: 6289873575693642237
+      Archer_special_80: -3333934230821717274
+      Archer_special_81: 3255101039876759368
+      Archer_special_82: 5272344072608748940
+      Archer_special_83: -3886672829573105163
+      Archer_special_84: -8711598272417480232
+      Archer_special_85: -959599372331072259
+      Archer_special_86: 6334429245864313734
+      Archer_special_87: 3423687495298944323
+      Archer_special_88: -5295605202992698582
+      Archer_special_89: -388857033640488977
+      Archer_special_9: -2843646742675509050
+      Archer_special_90: -1930249612943137905
+      Archer_special_91: -3546027476518737486
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

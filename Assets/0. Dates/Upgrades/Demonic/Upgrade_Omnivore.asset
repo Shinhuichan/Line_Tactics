@@ -14,19 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_Omnivore
   upgradeName: "\uC7A1\uC2DD"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 151dafb6053afe1449cd39dc2ba60460, type: 3}
   description: "\uD3ED\uC2DD\uBCD1\uC740 \uC774\uC81C \uC790\uC874\uC2EC\uC744 \uBC84\uB9AC\uACE0
     \uC801\uC744 \uC801\uADF9\uC801\uC73C\uB85C \uC539\uC5B4\uBA39\uAE30 \uC2DC\uC791\uD569\uB2C8\uB2E4.\n\uACF5\uACA9\uD560
     \uB54C\uB9C8\uB2E4 \uADF8\uB4E4\uC758 HP\uAC00 \uC7AC\uC0DD\uB429\uB2C8\uB2E4."
+  raceRequirement: 1
+  isCommonUpgrade: 0
   ironCost: 0
   oilCost: 55
   researchTime: 0
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 103
   effectType: 1
+  specialAbilityKey: OMNIVORE
   statType: 0
   value: 0
-  specialAbilityKey: OMNIVORE
-  isCommonUpgrade: 0
-  raceRequirement: 1

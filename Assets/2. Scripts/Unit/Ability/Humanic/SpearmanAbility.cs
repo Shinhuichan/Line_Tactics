@@ -73,7 +73,7 @@ public class SpearmanAbility : UnitAbility
         }
 
         // 2. 스킬 사용 조건: 쿨타임 끝남 && 적이 공격 사거리 내에 있음
-        if (cooldownTimer <= 0 && !isCasting)
+        if (cooldownTimer <= 0 && !isCasting && !owner.Obeying)
         {
             GameObject target = FindNearestEnemy();
             if (target != null)
@@ -91,6 +91,12 @@ public class SpearmanAbility : UnitAbility
         {
             ProcessKeepDistance();
         }
+    }
+
+    // 비활성화되면 코루틴이 끊기므로 시전 상태를 풀어 준다.
+    void OnDisable()
+    {
+        isCasting = false;
     }
 
     IEnumerator CastShockwave(Vector3 targetPos)
@@ -123,12 +129,13 @@ public class SpearmanAbility : UnitAbility
     void ProcessKeepDistance()
     {
         bool isSiegeMode = false;
-        if (owner.CompareTag("Player") && TacticalCommandManager.I != null)
-             isSiegeMode = (TacticalCommandManager.I.currentState == TacticalState.Siege);
+        var command = owner.CommandOf;
+        if (command != null)
+             isSiegeMode = (command.currentState == TacticalState.Siege);
         else if (owner.CompareTag("Enemy"))
              isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
 
-        if (isSiegeMode || owner.isManualMove) return;
+        if (isSiegeMode || owner.isManualMove || owner.Obeying) return;
 
         GameObject nearestEnemy = FindNearestEnemy();
         if (nearestEnemy != null)

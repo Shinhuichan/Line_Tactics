@@ -1,0 +1,2925 @@
+fileFormatVersion: 2
+guid: 9f5d68fad3d304f4da50e90c8c1bbca4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4042524324168757973
+    second: Gargoyle_walk_0
+  - first:
+      213: 8425486780776433623
+    second: Gargoyle_walk_1
+  - first:
+      213: -5304509661721767110
+    second: Gargoyle_walk_2
+  - first:
+      213: 7929296282161758473
+    second: Gargoyle_walk_3
+  - first:
+      213: 4839038857879735425
+    second: Gargoyle_walk_4
+  - first:
+      213: 5961192499465702834
+    second: Gargoyle_walk_5
+  - first:
+      213: 111688173664943008
+    second: Gargoyle_walk_6
+  - first:
+      213: 1218806134122244026
+    second: Gargoyle_walk_7
+  - first:
+      213: -4021524651376481899
+    second: Gargoyle_walk_8
+  - first:
+      213: -5971259725059758650
+    second: Gargoyle_walk_9
+  - first:
+      213: -8483066393106832624
+    second: Gargoyle_walk_10
+  - first:
+      213: 3315110049807098992
+    second: Gargoyle_walk_11
+  - first:
+      213: 8054636427039996096
+    second: Gargoyle_walk_12
+  - first:
+      213: 3429347247764834156
+    second: Gargoyle_walk_13
+  - first:
+      213: -3316913308390704741
+    second: Gargoyle_walk_14
+  - first:
+      213: -1479490462744661114
+    second: Gargoyle_walk_15
+  - first:
+      213: -6809948006306792286
+    second: Gargoyle_walk_16
+  - first:
+      213: -8257108991149928860
+    second: Gargoyle_walk_17
+  - first:
+      213: 5184467591098313241
+    second: Gargoyle_walk_18
+  - first:
+      213: 4172055647310310925
+    second: Gargoyle_walk_19
+  - first:
+      213: -7620234846696802042
+    second: Gargoyle_walk_20
+  - first:
+      213: 6546662916406865726
+    second: Gargoyle_walk_21
+  - first:
+      213: 7568124932295999937
+    second: Gargoyle_walk_22
+  - first:
+      213: 4213582580764694461
+    second: Gargoyle_walk_23
+  - first:
+      213: 8922029991663154828
+    second: Gargoyle_walk_24
+  - first:
+      213: 7620707448267043756
+    second: Gargoyle_walk_25
+  - first:
+      213: 109378625372695510
+    second: Gargoyle_walk_26
+  - first:
+      213: 6626728650607657221
+    second: Gargoyle_walk_27
+  - first:
+      213: -7001254897922248029
+    second: Gargoyle_walk_28
+  - first:
+      213: -7539536490936739895
+    second: Gargoyle_walk_29
+  - first:
+      213: 9218095664254106281
+    second: Gargoyle_walk_30
+  - first:
+      213: -5411604635659847940
+    second: Gargoyle_walk_31
+  - first:
+      213: -690082529373585188
+    second: Gargoyle_walk_32
+  - first:
+      213: 918360967278049242
+    second: Gargoyle_walk_33
+  - first:
+      213: -5396925652471707592
+    second: Gargoyle_walk_34
+  - first:
+      213: -2090556762009036605
+    second: Gargoyle_walk_35
+  - first:
+      213: 6799393606660278881
+    second: Gargoyle_walk_36
+  - first:
+      213: 5793494327112088034
+    second: Gargoyle_walk_37
+  - first:
+      213: -5187776877195588994
+    second: Gargoyle_walk_38
+  - first:
+      213: -2154467728638279626
+    second: Gargoyle_walk_39
+  - first:
+      213: 7559567987947784348
+    second: Gargoyle_walk_40
+  - first:
+      213: -4932809374317595607
+    second: Gargoyle_walk_41
+  - first:
+      213: 6887683463921990103
+    second: Gargoyle_walk_42
+  - first:
+      213: -8481004478147187048
+    second: Gargoyle_walk_43
+  - first:
+      213: 6884545091289343426
+    second: Gargoyle_walk_44
+  - first:
+      213: 879853278628896563
+    second: Gargoyle_walk_45
+  - first:
+      213: -4164513538000696677
+    second: Gargoyle_walk_46
+  - first:
+      213: 7319258697266567981
+    second: Gargoyle_walk_47
+  - first:
+      213: -3335576488624124755
+    second: Gargoyle_walk_48
+  - first:
+      213: 257436393750440993
+    second: Gargoyle_walk_49
+  - first:
+      213: 8752809279396163512
+    second: Gargoyle_walk_50
+  - first:
+      213: -418971137741171957
+    second: Gargoyle_walk_51
+  - first:
+      213: -6779477323616970170
+    second: Gargoyle_walk_52
+  - first:
+      213: -4769714704706421766
+    second: Gargoyle_walk_53
+  - first:
+      213: -1377572752314410409
+    second: Gargoyle_walk_54
+  - first:
+      213: -3452108530543455239
+    second: Gargoyle_walk_55
+  - first:
+      213: -4375840418577412657
+    second: Gargoyle_walk_56
+  - first:
+      213: 5006572801046843201
+    second: Gargoyle_walk_57
+  - first:
+      213: -5595806471517675905
+    second: Gargoyle_walk_58
+  - first:
+      213: -1202453908883009759
+    second: Gargoyle_walk_59
+  - first:
+      213: 1534068174699375282
+    second: Gargoyle_walk_60
+  - first:
+      213: 1763362905534410576
+    second: Gargoyle_walk_61
+  - first:
+      213: 7921961262555098293
+    second: Gargoyle_walk_62
+  - first:
+      213: 8873250473910432810
+    second: Gargoyle_walk_63
+  - first:
+      213: -1568920203559599937
+    second: Gargoyle_walk_64
+  - first:
+      213: -7289866688026409678
+    second: Gargoyle_walk_65
+  - first:
+      213: -3647367831054481969
+    second: Gargoyle_walk_66
+  - first:
+      213: 3304413432390449117
+    second: Gargoyle_walk_67
+  - first:
+      213: 4419156404448019623
+    second: Gargoyle_walk_68
+  - first:
+      213: -6040989384284131073
+    second: Gargoyle_walk_69
+  - first:
+      213: 7358950105707025410
+    second: Gargoyle_walk_70
+  - first:
+      213: 4419180927489057570
+    second: Gargoyle_walk_71
+  - first:
+      213: 6162995008932749660
+    second: Gargoyle_walk_72
+  - first:
+      213: -3066516155147079458
+    second: Gargoyle_walk_73
+  - first:
+      213: 42221339072861546
+    second: Gargoyle_walk_74
+  - first:
+      213: 4347795889161675221
+    second: Gargoyle_walk_75
+  - first:
+      213: 5383839324595285270
+    second: Gargoyle_walk_76
+  - first:
+      213: 8749815569880236875
+    second: Gargoyle_walk_77
+  - first:
+      213: 3384220280511932809
+    second: Gargoyle_walk_78
+  - first:
+      213: 4124128604861968510
+    second: Gargoyle_walk_79
+  - first:
+      213: 586929543315212005
+    second: Gargoyle_walk_80
+  - first:
+      213: 8800084484792579814
+    second: Gargoyle_walk_81
+  - first:
+      213: -4179525301945244336
+    second: Gargoyle_walk_82
+  - first:
+      213: 359428802376058526
+    second: Gargoyle_walk_83
+  - first:
+      213: -1459755112022696870
+    second: Gargoyle_walk_84
+  - first:
+      213: 7551836449696974567
+    second: Gargoyle_walk_85
+  - first:
+      213: 1098652223063563947
+    second: Gargoyle_walk_86
+  - first:
+      213: -8950327515996086965
+    second: Gargoyle_walk_87
+  - first:
+      213: 393404675875757474
+    second: Gargoyle_walk_88
+  - first:
+      213: 7033008452613809316
+    second: Gargoyle_walk_89
+  - first:
+      213: 1668192846588372582
+    second: Gargoyle_walk_90
+  - first:
+      213: 3548254902460676025
+    second: Gargoyle_walk_91
+  - first:
+      213: -2214409305442823822
+    second: Gargoyle_walk_92
+  - first:
+      213: 6260559893758806588
+    second: Gargoyle_walk_93
+  - first:
+      213: -7462643205913306997
+    second: Gargoyle_walk_94
+  - first:
+      213: 885013850487478459
+    second: Gargoyle_walk_95
+  - first:
+      213: 2084113983031134878
+    second: Gargoyle_walk_96
+  - first:
+      213: -9011297393968007667
+    second: Gargoyle_walk_97
+  - first:
+      213: 2661445023629074691
+    second: Gargoyle_walk_98
+  - first:
+      213: -43940702243795536
+    second: Gargoyle_walk_99
+  - first:
+      213: 6624082104739421916
+    second: Gargoyle_walk_100
+  - first:
+      213: -1409311131765729400
+    second: Gargoyle_walk_101
+  - first:
+      213: 5792463911405215830
+    second: Gargoyle_walk_102
+  - first:
+      213: 8375997102143736032
+    second: Gargoyle_walk_103
+  - first:
+      213: -2750183719917389513
+    second: Gargoyle_walk_104
+  - first:
+      213: -1817208043267300899
+    second: Gargoyle_walk_105
+  - first:
+      213: 3847342109814318100
+    second: Gargoyle_walk_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gargoyle_walk_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1774
+        width: 140
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d274f1647ee91830800000000000000
+      internalID: 4042524324168757973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1773
+        width: 112
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7cde346975de470800000000000000
+      internalID: 8425486780776433623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_2
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1771
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33527131989266b0800000000000000
+      internalID: -5304509661721767110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_3
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1767
+        width: 112
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901c31915f48a0e60800000000000000
+      internalID: 7929296282161758473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1765
+        width: 140
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ccb32f338b72340800000000000000
+      internalID: 4839038857879735425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1766
+        width: 134
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd40689ef86ab250800000000000000
+      internalID: 5961192499465702834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1770
+        width: 122
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab39ec5dcbcc8100800000000000000
+      internalID: 111688173664943008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1772
+        width: 134
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab76c62b8b11ae010800000000000000
+      internalID: 1218806134122244026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5996a33f2aca038c0800000000000000
+      internalID: -4021524651376481899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_9
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5673acae2d12da0800000000000000
+      internalID: -5971259725059758650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_10
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01320d88f08164a80800000000000000
+      internalID: -8483066393106832624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074641ea603a10e20800000000000000
+      internalID: 3315110049807098992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8f3a4b721d7cf60800000000000000
+      internalID: 8054636427039996096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c678c72072d779f20800000000000000
+      internalID: 3429347247764834156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b993b967be4f7f1d0800000000000000
+      internalID: -3316913308390704741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683b687434bc77be0800000000000000
+      internalID: -1479490462744661114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1531
+        width: 105
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac34317e543e71a0800000000000000
+      internalID: -6809948006306792286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_17
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1530
+        width: 85
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e03dede1bd86d80800000000000000
+      internalID: -8257108991149928860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_18
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1527
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa0fc3ecde2f740800000000000000
+      internalID: 5184467591098313241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_19
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1522
+        width: 85
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ee719b18e16e930800000000000000
+      internalID: 4172055647310310925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1522
+        width: 105
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6097599d7cc7f3690800000000000000
+      internalID: -7620234846696802042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1498
+        width: 101
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f67ac9c3b6ada50800000000000000
+      internalID: 6546662916406865726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1513
+        width: 92
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1c74d3781670960800000000000000
+      internalID: 7568124932295999937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1522
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7d04e5807a97a30800000000000000
+      internalID: 4213582580764694461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_24
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86b678a10b61db70800000000000000
+      internalID: 8922029991663154828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_25
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca371274c0132c960800000000000000
+      internalID: 7620707448267043756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_26
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db2c5fb747948100800000000000000
+      internalID: 109378625372695510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_27
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1498
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5018f5a099ed6fb50800000000000000
+      internalID: 6626728650607657221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2716bb3cb86de90800000000000000
+      internalID: -7001254897922248029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7de96f18f2e5790800000000000000
+      internalID: -7539536490936739895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa3f65ca214def70800000000000000
+      internalID: 9218095664254106281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_31
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1288
+        width: 82
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf633aa714e16e4b0800000000000000
+      internalID: -5411604635659847940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_32
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1287
+        width: 82
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd00cf288955c66f0800000000000000
+      internalID: -690082529373585188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_33
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1284
+        width: 82
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7313e1f6caebc00800000000000000
+      internalID: 918360967278049242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_34
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1258
+        width: 81
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8380b3596b44a15b0800000000000000
+      internalID: -5396925652471707592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_35
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1258
+        width: 81
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c819a183b9dcf2e0800000000000000
+      internalID: -2090556762009036605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1258
+        width: 81
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a4c05e57c4c5e50800000000000000
+      internalID: 6799393606660278881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1258
+        width: 81
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9b1cf2560a66050800000000000000
+      internalID: 5793494327112088034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 1258
+        width: 82
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a85cc8a605108b0800000000000000
+      internalID: -5187776877195588994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_39
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6300972040bc912e0800000000000000
+      internalID: -2154467728638279626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_40
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98ca01680bf8e860800000000000000
+      internalID: 7559567987947784348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_41
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1258
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924351b52042b8bb0800000000000000
+      internalID: -4932809374317595607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1048
+        width: 105
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9f6603e97f59f50800000000000000
+      internalID: 6887683463921990103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_43
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1047
+        width: 85
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e2a858c5b6d4a80800000000000000
+      internalID: -8481004478147187048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_44
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1042
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5e57ed841da8f50800000000000000
+      internalID: 6884545091289343426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_45
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1018
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f532f25edd53c00800000000000000
+      internalID: 879853278628896563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1018
+        width: 105
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ac921700da436c0800000000000000
+      internalID: -4164513538000696677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1018
+        width: 101
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b13cd810b339560800000000000000
+      internalID: 7319258697266567981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_48
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1018
+        width: 92
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac0a623bd6a5b1d0800000000000000
+      internalID: -3335576488624124755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_49
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1033
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ca0c14909929300800000000000000
+      internalID: 257436393750440993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_50
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfa62d4aa9387970800000000000000
+      internalID: 8752809279396163512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_51
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03dbc358f38f2af0800000000000000
+      internalID: -418971137741171957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_52
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1018
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a9efa1b457ae1a0800000000000000
+      internalID: -6779477323616970170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1018
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb34024fb19ecdb0800000000000000
+      internalID: -4769714704706421766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_54
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 809
+        width: 140
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ada0661e0e1ece0800000000000000
+      internalID: -1377572752314410409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_55
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 808
+        width: 112
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f39cded495a710d0800000000000000
+      internalID: -3452108530543455239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_56
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 804
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd85e0d254e543c0800000000000000
+      internalID: -4375840418577412657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_57
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 778
+        width: 112
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f8784cf6bea7540800000000000000
+      internalID: 5006572801046843201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_58
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 778
+        width: 140
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e5b5979a3b752b0800000000000000
+      internalID: -5595806471517675905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_59
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 778
+        width: 134
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f8f3e6a86005fe0800000000000000
+      internalID: -1202453908883009759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 804
+        width: 122
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba203680ea1a4510800000000000000
+      internalID: 1534068174699375282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 807
+        width: 134
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05faa7a4839b87810800000000000000
+      internalID: 1763362905534410576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_62
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc6003cbc570fd60800000000000000
+      internalID: 7921961262555098293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_63
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a247f742b4e142b70800000000000000
+      internalID: 8873250473910432810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_64
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb085e923631a3ae0800000000000000
+      internalID: -1568920203559599937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_65
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2358b30eed035da90800000000000000
+      internalID: -7289866688026409678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_66
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 778
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc58fc04842f16dc0800000000000000
+      internalID: -3647367831054481969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_67
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 566
+        width: 105
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd779ac5282abdd20800000000000000
+      internalID: 3304413432390449117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_68
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 565
+        width: 85
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4440e065ff35d30800000000000000
+      internalID: 4419156404448019623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_69
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 562
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0b6d959281a2ca0800000000000000
+      internalID: -6040989384284131073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_70
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 538
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2049d7ab12e302660800000000000000
+      internalID: 7358950105707025410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_71
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 538
+        width: 105
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223aa25c3a5145d30800000000000000
+      internalID: 4419180927489057570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_72
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 538
+        width: 101
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5121f3ce4b578550800000000000000
+      internalID: 6162995008932749660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_73
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 543
+        width: 91
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed03672ddcb8175d0800000000000000
+      internalID: -3066516155147079458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_74
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 553
+        width: 101
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65116d8510069000800000000000000
+      internalID: 42221339072861546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_75
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a2695359765c30800000000000000
+      internalID: 4347795889161675221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_76
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61de746475d37ba40800000000000000
+      internalID: 5383839324595285270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_77
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 538
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43c4ecf6e69d6970800000000000000
+      internalID: 8749815569880236875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_78
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 538
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989269d2a6a27fe20800000000000000
+      internalID: 3384220280511932809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_79
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 538
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7033d49d19db3930800000000000000
+      internalID: 4124128604861968510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_80
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 326
+        width: 82
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e64c795f41352800800000000000000
+      internalID: 586929543315212005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_81
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 326
+        width: 82
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6fc7dc63e202a70800000000000000
+      internalID: 8800084484792579814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_82
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 324
+        width: 81
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055ebc7c1e75ff5c0800000000000000
+      internalID: -4179525301945244336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_83
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 298
+        width: 82
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e964ba76792fcf400800000000000000
+      internalID: 359428802376058526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_84
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 298
+        width: 82
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c93d0b578edbbe0800000000000000
+      internalID: -1459755112022696870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_85
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 298
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6090a5d338dc860800000000000000
+      internalID: 7551836449696974567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_86
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 298
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae956f30623f3f00800000000000000
+      internalID: 1098652223063563947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_87
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 298
+        width: 81
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d16a98b8c0ac380800000000000000
+      internalID: -8950327515996086965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_88
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad5d86e777a57500800000000000000
+      internalID: 393404675875757474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_89
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4ad58dce34a9160800000000000000
+      internalID: 7033008452613809316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_90
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 298
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6666fb53e8c962710800000000000000
+      internalID: 1668192846588372582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_91
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 89
+        width: 105
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7f4b9c80fed3130800000000000000
+      internalID: 3548254902460676025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_92
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 89
+        width: 85
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271d2c91876d441e0800000000000000
+      internalID: -2214409305442823822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_93
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 87
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a0d82bd0af1e650800000000000000
+      internalID: 6260559893758806588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_94
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 84
+        width: 85
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b881e020b8d5f6890800000000000000
+      internalID: -7462643205913306997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_95
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 82
+        width: 105
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb85b937863384c00800000000000000
+      internalID: 885013850487478459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_96
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 76
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9acefd10a24cec10800000000000000
+      internalID: 2084113983031134878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_97
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 72
+        width: 92
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06322b93c071f280800000000000000
+      internalID: -9011297393968007667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_98
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 82
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30164a6e52a5fe420800000000000000
+      internalID: 2661445023629074691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_99
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdc3930a24e36ff0800000000000000
+      internalID: -43940702243795536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_100
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cded30014977deb50800000000000000
+      internalID: 6624082104739421916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_101
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88799151efe117ce0800000000000000
+      internalID: -1409311131765729400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_102
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650e395dc37f26050800000000000000
+      internalID: 5792463911405215830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_103
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 58
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e88af88cf48d3470800000000000000
+      internalID: 8375997102143736032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_104
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739f2435a7265d9d0800000000000000
+      internalID: -2750183719917389513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_105
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1e112a9eaf7c6e0800000000000000
+      internalID: -1817208043267300899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_walk_106
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41462e8c341846530800000000000000
+      internalID: 3847342109814318100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gargoyle_walk_0: 4042524324168757973
+      Gargoyle_walk_1: 8425486780776433623
+      Gargoyle_walk_10: -8483066393106832624
+      Gargoyle_walk_100: 6624082104739421916
+      Gargoyle_walk_101: -1409311131765729400
+      Gargoyle_walk_102: 5792463911405215830
+      Gargoyle_walk_103: 8375997102143736032
+      Gargoyle_walk_104: -2750183719917389513
+      Gargoyle_walk_105: -1817208043267300899
+      Gargoyle_walk_106: 3847342109814318100
+      Gargoyle_walk_11: 3315110049807098992
+      Gargoyle_walk_12: 8054636427039996096
+      Gargoyle_walk_13: 3429347247764834156
+      Gargoyle_walk_14: -3316913308390704741
+      Gargoyle_walk_15: -1479490462744661114
+      Gargoyle_walk_16: -6809948006306792286
+      Gargoyle_walk_17: -8257108991149928860
+      Gargoyle_walk_18: 5184467591098313241
+      Gargoyle_walk_19: 4172055647310310925
+      Gargoyle_walk_2: -5304509661721767110
+      Gargoyle_walk_20: -7620234846696802042
+      Gargoyle_walk_21: 6546662916406865726
+      Gargoyle_walk_22: 7568124932295999937
+      Gargoyle_walk_23: 4213582580764694461
+      Gargoyle_walk_24: 8922029991663154828
+      Gargoyle_walk_25: 7620707448267043756
+      Gargoyle_walk_26: 109378625372695510
+      Gargoyle_walk_27: 6626728650607657221
+      Gargoyle_walk_28: -7001254897922248029
+      Gargoyle_walk_29: -7539536490936739895
+      Gargoyle_walk_3: 7929296282161758473
+      Gargoyle_walk_30: 9218095664254106281
+      Gargoyle_walk_31: -5411604635659847940
+      Gargoyle_walk_32: -690082529373585188
+      Gargoyle_walk_33: 918360967278049242
+      Gargoyle_walk_34: -5396925652471707592
+      Gargoyle_walk_35: -2090556762009036605
+      Gargoyle_walk_36: 6799393606660278881
+      Gargoyle_walk_37: 5793494327112088034
+      Gargoyle_walk_38: -5187776877195588994
+      Gargoyle_walk_39: -2154467728638279626
+      Gargoyle_walk_4: 4839038857879735425
+      Gargoyle_walk_40: 7559567987947784348
+      Gargoyle_walk_41: -4932809374317595607
+      Gargoyle_walk_42: 6887683463921990103
+      Gargoyle_walk_43: -8481004478147187048
+      Gargoyle_walk_44: 6884545091289343426
+      Gargoyle_walk_45: 879853278628896563
+      Gargoyle_walk_46: -4164513538000696677
+      Gargoyle_walk_47: 7319258697266567981
+      Gargoyle_walk_48: -3335576488624124755
+      Gargoyle_walk_49: 257436393750440993
+      Gargoyle_walk_5: 5961192499465702834
+      Gargoyle_walk_50: 8752809279396163512
+      Gargoyle_walk_51: -418971137741171957
+      Gargoyle_walk_52: -6779477323616970170
+      Gargoyle_walk_53: -4769714704706421766
+      Gargoyle_walk_54: -1377572752314410409
+      Gargoyle_walk_55: -3452108530543455239
+      Gargoyle_walk_56: -4375840418577412657
+      Gargoyle_walk_57: 5006572801046843201
+      Gargoyle_walk_58: -5595806471517675905
+      Gargoyle_walk_59: -1202453908883009759
+      Gargoyle_walk_6: 111688173664943008
+      Gargoyle_walk_60: 1534068174699375282
+      Gargoyle_walk_61: 1763362905534410576
+      Gargoyle_walk_62: 7921961262555098293
+      Gargoyle_walk_63: 8873250473910432810
+      Gargoyle_walk_64: -1568920203559599937
+      Gargoyle_walk_65: -7289866688026409678
+      Gargoyle_walk_66: -3647367831054481969
+      Gargoyle_walk_67: 3304413432390449117
+      Gargoyle_walk_68: 4419156404448019623
+      Gargoyle_walk_69: -6040989384284131073
+      Gargoyle_walk_7: 1218806134122244026
+      Gargoyle_walk_70: 7358950105707025410
+      Gargoyle_walk_71: 4419180927489057570
+      Gargoyle_walk_72: 6162995008932749660
+      Gargoyle_walk_73: -3066516155147079458
+      Gargoyle_walk_74: 42221339072861546
+      Gargoyle_walk_75: 4347795889161675221
+      Gargoyle_walk_76: 5383839324595285270
+      Gargoyle_walk_77: 8749815569880236875
+      Gargoyle_walk_78: 3384220280511932809
+      Gargoyle_walk_79: 4124128604861968510
+      Gargoyle_walk_8: -4021524651376481899
+      Gargoyle_walk_80: 586929543315212005
+      Gargoyle_walk_81: 8800084484792579814
+      Gargoyle_walk_82: -4179525301945244336
+      Gargoyle_walk_83: 359428802376058526
+      Gargoyle_walk_84: -1459755112022696870
+      Gargoyle_walk_85: 7551836449696974567
+      Gargoyle_walk_86: 1098652223063563947
+      Gargoyle_walk_87: -8950327515996086965
+      Gargoyle_walk_88: 393404675875757474
+      Gargoyle_walk_89: 7033008452613809316
+      Gargoyle_walk_9: -5971259725059758650
+      Gargoyle_walk_90: 1668192846588372582
+      Gargoyle_walk_91: 3548254902460676025
+      Gargoyle_walk_92: -2214409305442823822
+      Gargoyle_walk_93: 6260559893758806588
+      Gargoyle_walk_94: -7462643205913306997
+      Gargoyle_walk_95: 885013850487478459
+      Gargoyle_walk_96: 2084113983031134878
+      Gargoyle_walk_97: -9011297393968007667
+      Gargoyle_walk_98: 2661445023629074691
+      Gargoyle_walk_99: -43940702243795536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

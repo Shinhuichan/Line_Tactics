@@ -1,0 +1,1989 @@
+fileFormatVersion: 2
+guid: a584ad01c0116f3429e11f763eefe299
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1283599275725991149
+    second: Slave_walk_0
+  - first:
+      213: 8264722981921103762
+    second: Slave_walk_1
+  - first:
+      213: 1850948414325954935
+    second: Slave_walk_2
+  - first:
+      213: 3949818121094509530
+    second: Slave_walk_3
+  - first:
+      213: 3935048443513764509
+    second: Slave_walk_4
+  - first:
+      213: -5063435169295206680
+    second: Slave_walk_5
+  - first:
+      213: -4079841794531600121
+    second: Slave_walk_6
+  - first:
+      213: 4329376312540578093
+    second: Slave_walk_7
+  - first:
+      213: -1178489233903843835
+    second: Slave_walk_8
+  - first:
+      213: -2478033221783318561
+    second: Slave_walk_9
+  - first:
+      213: -8312746856382564372
+    second: Slave_walk_10
+  - first:
+      213: -7441850149427429125
+    second: Slave_walk_11
+  - first:
+      213: -8000592181399481855
+    second: Slave_walk_12
+  - first:
+      213: -5621829181026842111
+    second: Slave_walk_13
+  - first:
+      213: -1096042118736726187
+    second: Slave_walk_14
+  - first:
+      213: -2444680348851096980
+    second: Slave_walk_15
+  - first:
+      213: 9178577116130609952
+    second: Slave_walk_16
+  - first:
+      213: 3036090738037441179
+    second: Slave_walk_17
+  - first:
+      213: -4107796473781666722
+    second: Slave_walk_18
+  - first:
+      213: -8604723987016527869
+    second: Slave_walk_19
+  - first:
+      213: 5086399692222441048
+    second: Slave_walk_20
+  - first:
+      213: 5738030605105265176
+    second: Slave_walk_21
+  - first:
+      213: 719574110634590479
+    second: Slave_walk_22
+  - first:
+      213: 6024166413352477885
+    second: Slave_walk_23
+  - first:
+      213: -5309574646709833253
+    second: Slave_walk_24
+  - first:
+      213: 7189694494961665467
+    second: Slave_walk_25
+  - first:
+      213: 8164272925051957455
+    second: Slave_walk_26
+  - first:
+      213: -2538696975754511303
+    second: Slave_walk_27
+  - first:
+      213: 392749420016659687
+    second: Slave_walk_28
+  - first:
+      213: -4872470706001472169
+    second: Slave_walk_29
+  - first:
+      213: 7277573545906035188
+    second: Slave_walk_30
+  - first:
+      213: 4562620364645892789
+    second: Slave_walk_31
+  - first:
+      213: 2487427568487558039
+    second: Slave_walk_32
+  - first:
+      213: -3430900518053553618
+    second: Slave_walk_33
+  - first:
+      213: 4478249595656881230
+    second: Slave_walk_34
+  - first:
+      213: -8422954848144281536
+    second: Slave_walk_35
+  - first:
+      213: 8193471919530516113
+    second: Slave_walk_36
+  - first:
+      213: 443688896017595837
+    second: Slave_walk_37
+  - first:
+      213: -8019752520742796863
+    second: Slave_walk_38
+  - first:
+      213: -8536241236974257303
+    second: Slave_walk_39
+  - first:
+      213: 5621808786378029244
+    second: Slave_walk_40
+  - first:
+      213: 5877621069730929553
+    second: Slave_walk_41
+  - first:
+      213: 7277146280176176631
+    second: Slave_walk_42
+  - first:
+      213: 5433513687547889674
+    second: Slave_walk_43
+  - first:
+      213: 4582644130993144618
+    second: Slave_walk_44
+  - first:
+      213: 2467055246034547336
+    second: Slave_walk_45
+  - first:
+      213: 6545071492683958051
+    second: Slave_walk_46
+  - first:
+      213: 4576535316031977948
+    second: Slave_walk_47
+  - first:
+      213: 8816056874971170128
+    second: Slave_walk_48
+  - first:
+      213: -4271828128188380928
+    second: Slave_walk_49
+  - first:
+      213: -4950571792886369434
+    second: Slave_walk_50
+  - first:
+      213: -6354684524412381668
+    second: Slave_walk_51
+  - first:
+      213: 6972344987507203002
+    second: Slave_walk_52
+  - first:
+      213: 4332563986564131195
+    second: Slave_walk_53
+  - first:
+      213: 5636822672817324156
+    second: Slave_walk_54
+  - first:
+      213: -2726975412889114266
+    second: Slave_walk_55
+  - first:
+      213: 3343218883015511794
+    second: Slave_walk_56
+  - first:
+      213: -1155777391565890455
+    second: Slave_walk_57
+  - first:
+      213: 4961089004954425485
+    second: Slave_walk_58
+  - first:
+      213: 4500316749476298010
+    second: Slave_walk_59
+  - first:
+      213: -1994673529266090484
+    second: Slave_walk_60
+  - first:
+      213: 5102624075761324437
+    second: Slave_walk_61
+  - first:
+      213: 6038516580189272907
+    second: Slave_walk_62
+  - first:
+      213: -5785906200601069719
+    second: Slave_walk_63
+  - first:
+      213: 4931625839293705413
+    second: Slave_walk_64
+  - first:
+      213: 3634764519878348596
+    second: Slave_walk_65
+  - first:
+      213: -994538660011091332
+    second: Slave_walk_66
+  - first:
+      213: 2882449705667961577
+    second: Slave_walk_67
+  - first:
+      213: 4545823974857597402
+    second: Slave_walk_68
+  - first:
+      213: -8111319587569846078
+    second: Slave_walk_69
+  - first:
+      213: 8409668374781835953
+    second: Slave_walk_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slave_walk_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1147
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3135760724dbf2ee0800000000000000
+      internalID: -1283599275725991149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1150
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f1a6083c132b270800000000000000
+      internalID: 8264722981921103762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1152
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779987da6c3efa910800000000000000
+      internalID: 1850948414325954935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1152
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad33d3377a290d630800000000000000
+      internalID: 3949818121094509530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_4
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1147
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a7799e5b91c9630800000000000000
+      internalID: 3935048443513764509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_5
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1150
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e670fe6a801bb9b0800000000000000
+      internalID: -5063435169295206680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_6
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1199
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709d629f08d7167c0800000000000000
+      internalID: -4079841794531600121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1152
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21c8f771d8051c30800000000000000
+      internalID: 4329376312540578093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_8
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1152
+        width: 62
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5060a81294a25afe0800000000000000
+      internalID: -1178489233903843835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_9
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 991
+        width: 65
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf0df9f9e14c9dd0800000000000000
+      internalID: -2478033221783318561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 991
+        width: 65
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce77295e6c033ac80800000000000000
+      internalID: -8312746856382564372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_11
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 991
+        width: 65
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0c0bbb7bc39b890800000000000000
+      internalID: -7441850149427429125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_12
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 991
+        width: 66
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1029aeacccf28f090800000000000000
+      internalID: -8000592181399481855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_13
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 988
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a48f445204bf1b0800000000000000
+      internalID: -5621829181026842111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_14
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 990
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557b4d500831ac0f0800000000000000
+      internalID: -1096042118736726187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 991
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c623a59dc20c21ed0800000000000000
+      internalID: -2444680348851096980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_16
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 991
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b8e76c14bd06f70800000000000000
+      internalID: 9178577116130609952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_17
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 831
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92439ab07c522a20800000000000000
+      internalID: 3036090738037441179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_18
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 831
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c34a20fdc2ef6c0800000000000000
+      internalID: -4107796473781666722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_19
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 831
+        width: 60
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d893af11e59880800000000000000
+      internalID: -8604723987016527869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_20
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 831
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85623983295869640800000000000000
+      internalID: 5086399692222441048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_21
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 831
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a7e971f6491af40800000000000000
+      internalID: 5738030605105265176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_22
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 831
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0141f557d07cf900800000000000000
+      internalID: 719574110634590479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 831
+        width: 64
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4a6bf7f632a9350800000000000000
+      internalID: 6024166413352477885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_24
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 831
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1b07a7df99056b0800000000000000
+      internalID: -5309574646709833253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 671
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb585cfec0de6c360800000000000000
+      internalID: 7189694494961665467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_26
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 671
+        width: 57
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0bf0b18f25d4170800000000000000
+      internalID: 8164272925051957455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_27
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 671
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c3bc71d8cb4ccd0800000000000000
+      internalID: -2538696975754511303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_28
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 671
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec65d14483537500800000000000000
+      internalID: 392749420016659687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_29
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 717
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755194655b1816cb0800000000000000
+      internalID: -4872470706001472169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_30
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 671
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9528ee4922ff460800000000000000
+      internalID: 7277573545906035188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_31
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 671
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b28eaf3c0fa15f30800000000000000
+      internalID: 4562620364645892789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_32
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 671
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79be630d13e158220800000000000000
+      internalID: 2487427568487558039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_33
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 671
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ad6b1182ef260d0800000000000000
+      internalID: -3430900518053553618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_34
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 510
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e444aacc740f52e30800000000000000
+      internalID: 4478249595656881230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_35
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040b43d3137ab1b80800000000000000
+      internalID: -8422954848144281536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_36
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 572
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e11c8cc4f05b170800000000000000
+      internalID: 8193471919530516113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_37
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 512
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdf9ed33bc482600800000000000000
+      internalID: 443688896017595837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_38
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 573
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c10596a29d14b090800000000000000
+      internalID: -8019752520742796863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_39
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 512
+        width: 58
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bbb1962dd298980800000000000000
+      internalID: -8536241236974257303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_40
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 573
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb87b3b3e4da40e40800000000000000
+      internalID: 5621808786378029244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_41
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 510
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bd9a1d831819150800000000000000
+      internalID: 5877621069730929553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_42
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 512
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdc4706cfd9df460800000000000000
+      internalID: 7277146280176176631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_43
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 575
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08c38c29e7b76b40800000000000000
+      internalID: 5433513687547889674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 512
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2300e7ae82d89f30800000000000000
+      internalID: 4582644130993144618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 573
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882372ddcadbc3220800000000000000
+      internalID: 2467055246034547336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 512
+        width: 59
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32786f668d3c4da50800000000000000
+      internalID: 6545071492683958051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_47
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 351
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9bd165f9e138f30800000000000000
+      internalID: 4576535316031977948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_48
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 351
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0550c40b40de85a70800000000000000
+      internalID: 8816056874971170128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_49
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 351
+        width: 65
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0094fc553fa67b4c0800000000000000
+      internalID: -4271828128188380928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_50
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 351
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66370f10f290c4bb0800000000000000
+      internalID: -4950571792886369434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_51
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 350
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c165ab6f710afc7a0800000000000000
+      internalID: -6354684524412381668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_52
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 351
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb97d733deb2c060800000000000000
+      internalID: 6972344987507203002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 351
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b792ec9adfb502c30800000000000000
+      internalID: 4332563986564131195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 351
+        width: 70
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7005231b540a3e40800000000000000
+      internalID: 5636822672817324156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_55
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 191
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66925836f46d72ad0800000000000000
+      internalID: -2726975412889114266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_56
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 191
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe84886cdf756e20800000000000000
+      internalID: 3343218883015511794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_57
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 191
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c9940069ad5ffe0800000000000000
+      internalID: -1155777391565890455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_58
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 191
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88976f3a2459d440800000000000000
+      internalID: 4961089004954425485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_59
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 191
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d764d6d36547e30800000000000000
+      internalID: 4500316749476298010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_60
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 191
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e483d4efe7154e0800000000000000
+      internalID: -1994673529266090484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 191
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5911c12ef8920d640800000000000000
+      internalID: 5102624075761324437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 191
+        width: 64
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bfc7416de1dc350800000000000000
+      internalID: 6038516580189272907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_63
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 28
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967717137f454bfa0800000000000000
+      internalID: -5785906200601069719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_64
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 30
+        width: 57
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc2d3c6297a07440800000000000000
+      internalID: 4931625839293705413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_65
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 31
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fca81b217417230800000000000000
+      internalID: 3634764519878348596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_66
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 31
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a55a6ab50b232f0800000000000000
+      internalID: -994538660011091332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_67
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 31
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2a4454cb4800820800000000000000
+      internalID: 2882449705667961577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_68
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 31
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad167d002d2061f30800000000000000
+      internalID: 4545823974857597402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_69
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 31
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c83b3b8fcdce6f80800000000000000
+      internalID: -8111319587569846078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_walk_70
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 31
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba35bd94d425b470800000000000000
+      internalID: 8409668374781835953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slave_walk_0: -1283599275725991149
+      Slave_walk_1: 8264722981921103762
+      Slave_walk_10: -8312746856382564372
+      Slave_walk_11: -7441850149427429125
+      Slave_walk_12: -8000592181399481855
+      Slave_walk_13: -5621829181026842111
+      Slave_walk_14: -1096042118736726187
+      Slave_walk_15: -2444680348851096980
+      Slave_walk_16: 9178577116130609952
+      Slave_walk_17: 3036090738037441179
+      Slave_walk_18: -4107796473781666722
+      Slave_walk_19: -8604723987016527869
+      Slave_walk_2: 1850948414325954935
+      Slave_walk_20: 5086399692222441048
+      Slave_walk_21: 5738030605105265176
+      Slave_walk_22: 719574110634590479
+      Slave_walk_23: 6024166413352477885
+      Slave_walk_24: -5309574646709833253
+      Slave_walk_25: 7189694494961665467
+      Slave_walk_26: 8164272925051957455
+      Slave_walk_27: -2538696975754511303
+      Slave_walk_28: 392749420016659687
+      Slave_walk_29: -4872470706001472169
+      Slave_walk_3: 3949818121094509530
+      Slave_walk_30: 7277573545906035188
+      Slave_walk_31: 4562620364645892789
+      Slave_walk_32: 2487427568487558039
+      Slave_walk_33: -3430900518053553618
+      Slave_walk_34: 4478249595656881230
+      Slave_walk_35: -8422954848144281536
+      Slave_walk_36: 8193471919530516113
+      Slave_walk_37: 443688896017595837
+      Slave_walk_38: -8019752520742796863
+      Slave_walk_39: -8536241236974257303
+      Slave_walk_4: 3935048443513764509
+      Slave_walk_40: 5621808786378029244
+      Slave_walk_41: 5877621069730929553
+      Slave_walk_42: 7277146280176176631
+      Slave_walk_43: 5433513687547889674
+      Slave_walk_44: 4582644130993144618
+      Slave_walk_45: 2467055246034547336
+      Slave_walk_46: 6545071492683958051
+      Slave_walk_47: 4576535316031977948
+      Slave_walk_48: 8816056874971170128
+      Slave_walk_49: -4271828128188380928
+      Slave_walk_5: -5063435169295206680
+      Slave_walk_50: -4950571792886369434
+      Slave_walk_51: -6354684524412381668
+      Slave_walk_52: 6972344987507203002
+      Slave_walk_53: 4332563986564131195
+      Slave_walk_54: 5636822672817324156
+      Slave_walk_55: -2726975412889114266
+      Slave_walk_56: 3343218883015511794
+      Slave_walk_57: -1155777391565890455
+      Slave_walk_58: 4961089004954425485
+      Slave_walk_59: 4500316749476298010
+      Slave_walk_6: -4079841794531600121
+      Slave_walk_60: -1994673529266090484
+      Slave_walk_61: 5102624075761324437
+      Slave_walk_62: 6038516580189272907
+      Slave_walk_63: -5785906200601069719
+      Slave_walk_64: 4931625839293705413
+      Slave_walk_65: 3634764519878348596
+      Slave_walk_66: -994538660011091332
+      Slave_walk_67: 2882449705667961577
+      Slave_walk_68: 4545823974857597402
+      Slave_walk_69: -8111319587569846078
+      Slave_walk_7: 4329376312540578093
+      Slave_walk_70: 8409668374781835953
+      Slave_walk_8: -1178489233903843835
+      Slave_walk_9: -2478033221783318561
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

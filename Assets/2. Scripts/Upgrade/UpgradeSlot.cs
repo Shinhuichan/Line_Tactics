@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
@@ -74,7 +74,7 @@ public class UpgradeSlot : MonoBehaviour
             if (completeCheck) completeCheck.SetActive(false);
             if (lockCover) lockCover.SetActive(false);
             if (researchingCover) researchingCover.SetActive(true);
-            if (costText) costText.text = "연구 중...";
+            if (costText) costText.text = $"연구 중 {Mathf.CeilToInt(UpgradeManager.I.ResearchRemaining(_data, myTag))}초";
             return;
         }
         
@@ -103,9 +103,9 @@ public class UpgradeSlot : MonoBehaviour
             
             // 기름이 필요 없는 경우 철만 표시
             if (_data.oilCost > 0)
-                costText.text = $"<color={ironColor}>{_data.ironCost}Fe</color> / <color={oilColor}>{_data.oilCost}Oil</color>";
+                costText.text = $"<color={ironColor}>철 {_data.ironCost}</color> / <color={oilColor}>기름 {_data.oilCost}</color>";
             else
-                costText.text = $"<color={ironColor}>{_data.ironCost}Fe</color>";
+                costText.text = $"<color={ironColor}>철 {_data.ironCost}</color>";
         }
         else
         {
@@ -113,7 +113,7 @@ public class UpgradeSlot : MonoBehaviour
             purchaseButton.interactable = false;
             if (completeCheck) completeCheck.SetActive(false);
             if (lockCover) lockCover.SetActive(true); // 어둡게 처리
-            if (costText) costText.text = "잠김";
+            if (costText) costText.text = UpgradeManager.I.LockReason(_data, myTag);
         }
     }
 

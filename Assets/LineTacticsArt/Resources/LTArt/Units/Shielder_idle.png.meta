@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 7ae74420f8fb06a49b010607fb5fb146
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7111243026039755758
+    second: Shielder_idle_0
+  - first:
+      213: -473694124442914699
+    second: Shielder_idle_1
+  - first:
+      213: 4858821319174322170
+    second: Shielder_idle_2
+  - first:
+      213: -4676112252164488315
+    second: Shielder_idle_3
+  - first:
+      213: 4694546220241834178
+    second: Shielder_idle_4
+  - first:
+      213: 2141695870743602525
+    second: Shielder_idle_5
+  - first:
+      213: -477382020728260869
+    second: Shielder_idle_6
+  - first:
+      213: 6858415566077081129
+    second: Shielder_idle_7
+  - first:
+      213: -5322810317551072814
+    second: Shielder_idle_8
+  - first:
+      213: -7295378625432418312
+    second: Shielder_idle_9
+  - first:
+      213: 6656684643252261913
+    second: Shielder_idle_10
+  - first:
+      213: -7897064456032399831
+    second: Shielder_idle_11
+  - first:
+      213: -313726341700935556
+    second: Shielder_idle_12
+  - first:
+      213: 7123134676068474267
+    second: Shielder_idle_13
+  - first:
+      213: 5989293475192012647
+    second: Shielder_idle_14
+  - first:
+      213: -962762011073198846
+    second: Shielder_idle_15
+  - first:
+      213: 2761675852763210167
+    second: Shielder_idle_16
+  - first:
+      213: 8316409984333248444
+    second: Shielder_idle_17
+  - first:
+      213: -1062006340580606542
+    second: Shielder_idle_18
+  - first:
+      213: -1268410437469860138
+    second: Shielder_idle_19
+  - first:
+      213: 8504699103813544426
+    second: Shielder_idle_20
+  - first:
+      213: -8619403731877328668
+    second: Shielder_idle_21
+  - first:
+      213: -1998320424974853332
+    second: Shielder_idle_22
+  - first:
+      213: 8844046153136965177
+    second: Shielder_idle_23
+  - first:
+      213: -3831485770087169300
+    second: Shielder_idle_24
+  - first:
+      213: 8070626032951852703
+    second: Shielder_idle_25
+  - first:
+      213: 5395066044871565315
+    second: Shielder_idle_26
+  - first:
+      213: -3604587652471977263
+    second: Shielder_idle_27
+  - first:
+      213: -7935627179017329847
+    second: Shielder_idle_28
+  - first:
+      213: 6936156788308007087
+    second: Shielder_idle_29
+  - first:
+      213: 2254255670590153512
+    second: Shielder_idle_30
+  - first:
+      213: -1818231488638537388
+    second: Shielder_idle_31
+  - first:
+      213: 7908695493734393096
+    second: Shielder_idle_32
+  - first:
+      213: 2637498488364702297
+    second: Shielder_idle_33
+  - first:
+      213: 7173424746587521129
+    second: Shielder_idle_34
+  - first:
+      213: 4993986765547406541
+    second: Shielder_idle_35
+  - first:
+      213: 2401994159661783058
+    second: Shielder_idle_36
+  - first:
+      213: 8693980255001868573
+    second: Shielder_idle_37
+  - first:
+      213: -5306157476201833570
+    second: Shielder_idle_38
+  - first:
+      213: 7255158321064369754
+    second: Shielder_idle_39
+  - first:
+      213: 3653341005361431624
+    second: Shielder_idle_40
+  - first:
+      213: -6987489277130342851
+    second: Shielder_idle_41
+  - first:
+      213: -1168319916351552781
+    second: Shielder_idle_42
+  - first:
+      213: 87406528072002155
+    second: Shielder_idle_43
+  - first:
+      213: 7853747201638535772
+    second: Shielder_idle_44
+  - first:
+      213: -6872315800786165301
+    second: Shielder_idle_45
+  - first:
+      213: -1880317805973198300
+    second: Shielder_idle_46
+  - first:
+      213: 3155169560935790684
+    second: Shielder_idle_47
+  - first:
+      213: 4186567637581654247
+    second: Shielder_idle_48
+  - first:
+      213: 5527871596711306944
+    second: Shielder_idle_49
+  - first:
+      213: 6744753272875329993
+    second: Shielder_idle_50
+  - first:
+      213: 1773139103059655122
+    second: Shielder_idle_51
+  - first:
+      213: 2982481721985786729
+    second: Shielder_idle_52
+  - first:
+      213: 1148383148941416932
+    second: Shielder_idle_53
+  - first:
+      213: 97331957439731326
+    second: Shielder_idle_54
+  - first:
+      213: -2080739364577130790
+    second: Shielder_idle_55
+  - first:
+      213: 6016597769291061878
+    second: Shielder_idle_56
+  - first:
+      213: 5870603892298851778
+    second: Shielder_idle_57
+  - first:
+      213: 1048728080540582575
+    second: Shielder_idle_58
+  - first:
+      213: 6692802736432222790
+    second: Shielder_idle_59
+  - first:
+      213: -2135702999676435776
+    second: Shielder_idle_60
+  - first:
+      213: -2986946901463767788
+    second: Shielder_idle_61
+  - first:
+      213: -152560649360204317
+    second: Shielder_idle_62
+  - first:
+      213: 1881159445089209487
+    second: Shielder_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shielder_idle_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1154
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3d29eead530b260800000000000000
+      internalID: 7111243026039755758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1154
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570f36c14b91d69f0800000000000000
+      internalID: -473694124442914699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1154
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7fa742f300e6340800000000000000
+      internalID: 4858821319174322170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58342e78eac1b1fb0800000000000000
+      internalID: -4676112252164488315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_4
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1154
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0da2f1ae0662140800000000000000
+      internalID: 4694546220241834178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_5
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1154
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55e7981c05d8bd10800000000000000
+      internalID: 2141695870743602525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1154
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf67558d49fff59f0800000000000000
+      internalID: -477382020728260869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1154
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926b802be9cfd2f50800000000000000
+      internalID: 6858415566077081129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_8
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d98597b7349126b0800000000000000
+      internalID: -5322810317551072814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_9
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f78f11facb91ca90800000000000000
+      internalID: -7295378625432418312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_10
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91459d61a6b416c50800000000000000
+      internalID: 6656684643252261913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_11
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e43d9b7bdf76290800000000000000
+      internalID: -7897064456032399831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_12
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 993
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70ab3eed8b65abf0800000000000000
+      internalID: -313726341700935556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_13
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 993
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d14567f357ad260800000000000000
+      internalID: 7123134676068474267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 993
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f726cdeae3e1350800000000000000
+      internalID: 5989293475192012647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 993
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205cdb64d0593a2f0800000000000000
+      internalID: -962762011073198846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1a9bc5e81735620800000000000000
+      internalID: 2761675852763210167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7f1ba81d2d96370800000000000000
+      internalID: 8316409984333248444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_18
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdfa782cdef241f0800000000000000
+      internalID: -1062006340580606542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_19
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de063d6d63b56ee0800000000000000
+      internalID: -1268410437469860138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_20
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 833
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9a36c66c2c60670800000000000000
+      internalID: 8504699103813544426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_21
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 833
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e886c139f9b16880800000000000000
+      internalID: -8619403731877328668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 833
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b57f9392a8444e0800000000000000
+      internalID: -1998320424974853332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 833
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93683e65e1d5cba70800000000000000
+      internalID: 8844046153136965177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_24
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 673
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce28dfffdf3d3dac0800000000000000
+      internalID: -3831485770087169300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_25
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 673
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e7d11fd9f900070800000000000000
+      internalID: 8070626032951852703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_26
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 673
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3006758cbff1fda40800000000000000
+      internalID: 5395066044871565315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_27
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 673
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da06a4c0aee9fdc0800000000000000
+      internalID: -3604587652471977263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_28
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 673
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943acbc102dfed190800000000000000
+      internalID: -7935627179017329847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_29
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 673
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8538189dd224060800000000000000
+      internalID: 6936156788308007087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 673
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823af6eb699b84f10800000000000000
+      internalID: 2254255670590153512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 673
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4513540381854c6e0800000000000000
+      internalID: -1818231488638537388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_32
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80565c446a451cd60800000000000000
+      internalID: 7908695493734393096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_33
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a9b9ea6e64a9420800000000000000
+      internalID: 2637498488364702297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_34
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9608853fccf1d8360800000000000000
+      internalID: 7173424746587521129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_35
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4847501843e4540800000000000000
+      internalID: 4993986765547406541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_36
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 514
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218143f36f8955120800000000000000
+      internalID: 2401994159661783058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_37
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 514
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1975afaaf837a870800000000000000
+      internalID: 8693980255001868573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 514
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bd4bc73edbc56b0800000000000000
+      internalID: -5306157476201833570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 514
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ed244bd008fa460800000000000000
+      internalID: 7255158321064369754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844cfe3c94643b230800000000000000
+      internalID: 3653341005361431624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_41
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e7bc41683770f90800000000000000
+      internalID: -6987489277130342851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_42
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f20ad1e93b49cfe0800000000000000
+      internalID: -1168319916351552781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_43
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a28c036c7863100800000000000000
+      internalID: 87406528072002155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_44
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 353
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52126d087d1efc60800000000000000
+      internalID: 7853747201638535772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_45
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 353
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc126d5b031a0a0a0800000000000000
+      internalID: -6872315800786165301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 353
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a2026fae4c7e5e0800000000000000
+      internalID: -1880317805973198300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 353
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58f3b5bff969cb20800000000000000
+      internalID: 3155169560935790684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_48
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e86332c51da91a30800000000000000
+      internalID: 4186567637581654247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6e2f5ede1f6bc40800000000000000
+      internalID: 5527871596711306944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_50
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9236fcd5d2a9d50800000000000000
+      internalID: 6744753272875329993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_51
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9b937ae947b9810800000000000000
+      internalID: 1773139103059655122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_52
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963ee040357e36920800000000000000
+      internalID: 2982481721985786729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_53
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e992bab360efef00800000000000000
+      internalID: 1148383148941416932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 193
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e761d7c46eac95100800000000000000
+      internalID: 97331957439731326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 193
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad64538729abf13e0800000000000000
+      internalID: -2080739364577130790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_56
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a500b3bcf3f7350800000000000000
+      internalID: 6016597769291061878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5af71e223987150800000000000000
+      internalID: 5870603892298851778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_58
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2499202a4dd8e00800000000000000
+      internalID: 1048728080540582575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_59
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6421ec8f0ac91ec50800000000000000
+      internalID: 6692802736432222790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_60
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 33
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2cc8eef657c52e0800000000000000
+      internalID: -2135702999676435776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_61
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 33
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4156c4f5e9b3c86d0800000000000000
+      internalID: -2986946901463767788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 33
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9e20d5eef1edf0800000000000000
+      internalID: -152560649360204317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 33
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cc96a6c883b1a10800000000000000
+      internalID: 1881159445089209487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shielder_idle_0: 7111243026039755758
+      Shielder_idle_1: -473694124442914699
+      Shielder_idle_10: 6656684643252261913
+      Shielder_idle_11: -7897064456032399831
+      Shielder_idle_12: -313726341700935556
+      Shielder_idle_13: 7123134676068474267
+      Shielder_idle_14: 5989293475192012647
+      Shielder_idle_15: -962762011073198846
+      Shielder_idle_16: 2761675852763210167
+      Shielder_idle_17: 8316409984333248444
+      Shielder_idle_18: -1062006340580606542
+      Shielder_idle_19: -1268410437469860138
+      Shielder_idle_2: 4858821319174322170
+      Shielder_idle_20: 8504699103813544426
+      Shielder_idle_21: -8619403731877328668
+      Shielder_idle_22: -1998320424974853332
+      Shielder_idle_23: 8844046153136965177
+      Shielder_idle_24: -3831485770087169300
+      Shielder_idle_25: 8070626032951852703
+      Shielder_idle_26: 5395066044871565315
+      Shielder_idle_27: -3604587652471977263
+      Shielder_idle_28: -7935627179017329847
+      Shielder_idle_29: 6936156788308007087
+      Shielder_idle_3: -4676112252164488315
+      Shielder_idle_30: 2254255670590153512
+      Shielder_idle_31: -1818231488638537388
+      Shielder_idle_32: 7908695493734393096
+      Shielder_idle_33: 2637498488364702297
+      Shielder_idle_34: 7173424746587521129
+      Shielder_idle_35: 4993986765547406541
+      Shielder_idle_36: 2401994159661783058
+      Shielder_idle_37: 8693980255001868573
+      Shielder_idle_38: -5306157476201833570
+      Shielder_idle_39: 7255158321064369754
+      Shielder_idle_4: 4694546220241834178
+      Shielder_idle_40: 3653341005361431624
+      Shielder_idle_41: -6987489277130342851
+      Shielder_idle_42: -1168319916351552781
+      Shielder_idle_43: 87406528072002155
+      Shielder_idle_44: 7853747201638535772
+      Shielder_idle_45: -6872315800786165301
+      Shielder_idle_46: -1880317805973198300
+      Shielder_idle_47: 3155169560935790684
+      Shielder_idle_48: 4186567637581654247
+      Shielder_idle_49: 5527871596711306944
+      Shielder_idle_5: 2141695870743602525
+      Shielder_idle_50: 6744753272875329993
+      Shielder_idle_51: 1773139103059655122
+      Shielder_idle_52: 2982481721985786729
+      Shielder_idle_53: 1148383148941416932
+      Shielder_idle_54: 97331957439731326
+      Shielder_idle_55: -2080739364577130790
+      Shielder_idle_56: 6016597769291061878
+      Shielder_idle_57: 5870603892298851778
+      Shielder_idle_58: 1048728080540582575
+      Shielder_idle_59: 6692802736432222790
+      Shielder_idle_6: -477382020728260869
+      Shielder_idle_60: -2135702999676435776
+      Shielder_idle_61: -2986946901463767788
+      Shielder_idle_62: -152560649360204317
+      Shielder_idle_63: 1881159445089209487
+      Shielder_idle_7: 6858415566077081129
+      Shielder_idle_8: -5322810317551072814
+      Shielder_idle_9: -7295378625432418312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

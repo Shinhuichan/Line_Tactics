@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -6,8 +6,15 @@ using System.Linq;
 public enum BotResponsiveness { Stubborn, Reactive }
 public enum ExpansionPolicy { ForwardBase, SafeExpand }
 
-public class EnemyBot : MonoBehaviour
+public class EnemyBot : MonoBehaviour, IStrategyBot
 {
+    public int Team => 1;
+    public TacticalState State => tactics.currentState;
+    public int Queued => production.GetQueueCount();
+    public void Enqueue(BuildStep step) => production.EnqueueStep(step);
+    public void Retreat() => tactics.Retreat();
+    public bool Advance() => tactics.TryTriggerWave(new AttackWave());
+
     [HideInInspector] public EnemyProductionManager production;
     [HideInInspector] public EnemyTacticsManager tactics;
     [HideInInspector] public EnemyScoutManager scout;
@@ -29,6 +36,8 @@ public class EnemyBot : MonoBehaviour
     public BotStrategyData forceSpecificStrategy;
 
     private Queue<BuildStep> executionQueue = new Queue<BuildStep>();
+    private bool isInitialized = false;
+    private StrategyDirector director;
     private bool isOpeningFinished = false;
     private bool hasLoadedOpening = false; 
     
@@ -41,11 +50,12 @@ public class EnemyBot : MonoBehaviour
 
     [HideInInspector] public int currentWaveIndex = 0;
     [HideInInspector] public float gameTime = 0f;
+    private float lastWaveTime = 0f;
 
     private static EnemyBot _instance;
 
     // 🌟 [수정] EnemyCommandManager를 통해 상태 반환
-    public static TacticalState enemyState => (_instance && _instance.tactics) ? _instance.tactics.currentState : TacticalState.Defend;
+    public static TacticalState enemyState => (_instance && _instance.tactics && !Versus.Puppet && !Versus.Human("Enemy")) ? _instance.tactics.currentState : TacticalState.Defend;
     
     // ⚔️ [수정] 전선 위치 뿐만 아니라, "현재 집결해야 할 기지 객체" 자체를 반환
     // 이것이 Player의 TacticalCommandManager.currentRallyPoint와 같은 역할을 합니다.
@@ -73,8 +83,10 @@ public class EnemyBot : MonoBehaviour
     }
 
     // (이하 Start, InitializeStrategy, Update 등 기존 로직 동일 유지)
-    void Start()
+    // 종족은 선택 화면에서 정해지므로, 게임이 시작된 뒤 첫 Update에서 초기화한다.
+    void InitializeBot()
     {
+        isInitialized = true;
         InitializeStrategy();
 
         production.Initialize(this);
@@ -98,7 +110,14 @@ public class EnemyBot : MonoBehaviour
 
         List<BotStrategyData> targetPool = (myRace == UnitRace.Demonic) ? demonicStrategyPool : humanicStrategyPool;
 
-        if (useDebugOverrides && forceSpecificStrategy != null)
+        if (!(useDebugOverrides && forceSpecificStrategy != null))
+        {
+            var holder = new GameObject("[EnemyStrategy]");
+            holder.transform.SetParent(transform);
+            director = holder.AddComponent<StrategyDirector>();
+            activeStrategy = director.Begin(this, myRace);
+        }
+        else if (useDebugOverrides && forceSpecificStrategy != null)
         {
             activeStrategy = forceSpecificStrategy;
             Debug.LogWarning($"🤖 [EnemyBot] Strategy Forced: {activeStrategy.name}");
@@ -134,7 +153,10 @@ public class EnemyBot : MonoBehaviour
 
     void Update()
     {
-        if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
+        if (!GameManager.I.isGameStarted || GameManager.I.IsGameOver || Versus.Puppet) return;
+        // 상대가 사람이면 자원이 바닥난 일꾼을 옮기는 편의만 남긴다(내 편도 똑같다).
+        if (Versus.Human(myTeamTag)) { ManageIdleWorkers(); return; }
+        if (!isInitialized) InitializeBot();
         
         gameTime += Time.deltaTime;
 
@@ -142,6 +164,7 @@ public class EnemyBot : MonoBehaviour
         tactics.OnUpdate();
         production.OnUpdate();
 
+        if (director != null) director.Tick(gameTime);
         CheckAttackWaves();
         FillProductionQueue();
         MonitorStrategyStatus();
@@ -157,9 +180,9 @@ public class EnemyBot : MonoBehaviour
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag)) continue;
+            if (unit == null || unit.isDead || !unit.CompareTag(myTeamTag) || unit.mate) continue;
             
-            if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave) continue;
+            if (!UnitKinds.IsWorker(unit.unitType)) continue;
 
             WorkerAbility worker = unit.GetComponent<WorkerAbility>();
             if (worker == null) continue;
@@ -226,7 +249,7 @@ public class EnemyBot : MonoBehaviour
         }
     }
 
-    void SwitchStrategy(BotStrategyData newStrategy, string reason)
+    public void SwitchStrategy(BotStrategyData newStrategy, string reason)
     {
         if (newStrategy == null) return;
         activeStrategy = newStrategy;
@@ -241,19 +264,37 @@ public class EnemyBot : MonoBehaviour
 
     void CheckAttackWaves()
     {
-        if (activeStrategy == null) return;
-        if (currentWaveIndex >= activeStrategy.attackWaves.Count) return;
+        if (activeStrategy == null || activeStrategy.attackWaves.Count == 0) return;
 
-        AttackWave nextWave = activeStrategy.attackWaves[currentWaveIndex];
+        AttackWave nextWave = GetNextWave();
+        bool isRepeating = currentWaveIndex >= activeStrategy.attackWaves.Count;
 
-        if (gameTime >= nextWave.timing)
+        if (isRepeating)
+        {
+            // 준비된 웨이브를 모두 쓴 뒤에는 마지막 웨이브를 일정 간격으로 반복한다.
+            if (activeStrategy.repeatWaveInterval <= 0f) return;
+            if (tactics.currentState == TacticalState.Attack) return;
+        }
+
+        float earliestTime = isRepeating ? lastWaveTime + activeStrategy.repeatWaveInterval * Difficulty.WaveTiming(1)
+                                         : nextWave.timing * Difficulty.WaveTiming(1);
+
+        if (gameTime >= earliestTime)
         {
             if (tactics.TryTriggerWave(nextWave))
             {
-                currentWaveIndex++;
+                if (!isRepeating) currentWaveIndex++;
+                lastWaveTime = gameTime;
                 InitializeRuntimeBuildList(); 
             }
         }
+    }
+
+    // 다음에 보낼 웨이브. 목록이 끝났으면 마지막 웨이브를 돌려준다.
+    AttackWave GetNextWave()
+    {
+        int index = Mathf.Min(currentWaveIndex, activeStrategy.attackWaves.Count - 1);
+        return activeStrategy.attackWaves[index];
     }
 
     void FillProductionQueue()
@@ -306,7 +347,9 @@ public class EnemyBot : MonoBehaviour
                     }
                     else
                     {
-                        tactics.TryTriggerWave(new AttackWave()); 
+                        // 매 프레임 다시 발동하면 기준 전력이 계속 초기화되므로, 공격 중이 아닐 때만 보낸다.
+                        if (tactics.currentState != TacticalState.Attack)
+                            tactics.TryTriggerWave(new AttackWave());
                     }
                     return; 
                 }
@@ -344,15 +387,15 @@ public class EnemyBot : MonoBehaviour
         float weight = activeStrategy.expansionBaseWeight;
         float scarcity = Mathf.Max(0, (outpostCost * 3) - (currentIron + remainingIron)); 
         weight += scarcity * activeStrategy.expansionSensitivity;
-        return Mathf.Max(1f, weight); 
+        return Mathf.Max(1f, weight * Difficulty.ExpansionWeight(1) * (ConstructionManager.I != null && ConstructionManager.I.WantsCenter("Enemy") ? 1.8f : 1f)); 
     }
 
     void UpdateWeightsForNextWave(BuildStep pickedStep)
     {
         if (pickedStep.stepType == BuildStepType.Expansion) return; 
 
-        if (currentWaveIndex >= activeStrategy.attackWaves.Count) return;
-        AttackWave nextWave = activeStrategy.attackWaves[currentWaveIndex];
+        if (activeStrategy.attackWaves.Count == 0) return;
+        AttackWave nextWave = GetNextWave();
         
         HashSet<UnitType> missingTypes = new HashSet<UnitType>();
         foreach(var req in nextWave.requiredUnits)
@@ -380,9 +423,10 @@ public class EnemyBot : MonoBehaviour
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit != null && !unit.isDead && unit.CompareTag(myTeamTag) && unit.unitType == type)
+            if (unit != null && !unit.isDead && !unit.mate && unit.CompareTag(myTeamTag) && unit.unitType == type)
                 count++;
         }
+        if (SpawnManager.I != null) count += SpawnManager.I.QueuedCount(myTeamTag, type); // 예약한 것도 센다
         return count;
     }
 

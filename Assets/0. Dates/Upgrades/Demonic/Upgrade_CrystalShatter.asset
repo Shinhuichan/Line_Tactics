@@ -14,21 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_CrystalShatter
   upgradeName: "\uC218\uC815 \uD30C\uC5F4"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 3c669b939b0da88498cde4e8e58f2c34, type: 3}
   description: "\uAC00\uACE0\uC77C\uC758 \uACF5\uACA9\uC73C\uB85C \uC8FD\uC740 \uC720\uB2DB\uC5D0\uAC8C
     \uD3ED\uBC1C\uC744 \uC77C\uC73C\uD0A4\uAC8C \uD569\uB2C8\uB2E4.\n\uAC00\uACE0\uC77C\uC758
     \uACF5\uACA9\uC5D0 \uD53C\uACA9\uB41C \uC720\uB2DB\uC774 \uC0AC\uB9DD\uD558\uBA74
     \uACF5\uACA9\uBC1B\uC740 \uD69F\uC218\uC5D0 \uBE44\uB840\uD558\uC5EC\n\uAD11\uC5ED
     \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+  raceRequirement: 1
+  isCommonUpgrade: 0
   ironCost: 150
   oilCost: 25
   researchTime: 0
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 110
   effectType: 1
+  specialAbilityKey: CRYSTAL_SHATTER
   statType: 0
   value: 0
-  specialAbilityKey: CRYSTAL_SHATTER
-  isCommonUpgrade: 0
-  raceRequirement: 1

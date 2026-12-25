@@ -1,0 +1,2795 @@
+fileFormatVersion: 2
+guid: f8123f00d4887094fad0354ce74e5b36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7518705467806901823
+    second: Mage_special_0
+  - first:
+      213: 1443718760086432246
+    second: Mage_special_1
+  - first:
+      213: 1257917621646048810
+    second: Mage_special_2
+  - first:
+      213: 5337279608661011895
+    second: Mage_special_3
+  - first:
+      213: -4811615952422737265
+    second: Mage_special_4
+  - first:
+      213: -162470408861069215
+    second: Mage_special_5
+  - first:
+      213: 8511396015458042042
+    second: Mage_special_6
+  - first:
+      213: -9146924096862161536
+    second: Mage_special_7
+  - first:
+      213: 3346811147259114471
+    second: Mage_special_8
+  - first:
+      213: -419929210787624983
+    second: Mage_special_9
+  - first:
+      213: -8339997130589764370
+    second: Mage_special_10
+  - first:
+      213: -1135766768426223531
+    second: Mage_special_11
+  - first:
+      213: 5701008288749315362
+    second: Mage_special_12
+  - first:
+      213: 6755072526056497361
+    second: Mage_special_13
+  - first:
+      213: 4927587063114386386
+    second: Mage_special_14
+  - first:
+      213: 8409242206759889272
+    second: Mage_special_15
+  - first:
+      213: 8966563828523175624
+    second: Mage_special_16
+  - first:
+      213: 2152092818963216575
+    second: Mage_special_17
+  - first:
+      213: 4812663058812296369
+    second: Mage_special_18
+  - first:
+      213: 3496813055489673152
+    second: Mage_special_19
+  - first:
+      213: -9114129603373850273
+    second: Mage_special_20
+  - first:
+      213: 8618326618718843710
+    second: Mage_special_21
+  - first:
+      213: -6346254166021027229
+    second: Mage_special_22
+  - first:
+      213: -3170566137049453799
+    second: Mage_special_23
+  - first:
+      213: -6724615235287281326
+    second: Mage_special_24
+  - first:
+      213: -6751006298690662644
+    second: Mage_special_25
+  - first:
+      213: -8522835409944403379
+    second: Mage_special_26
+  - first:
+      213: -3371685590153939376
+    second: Mage_special_27
+  - first:
+      213: -2716009513741311117
+    second: Mage_special_28
+  - first:
+      213: 8605805920681804018
+    second: Mage_special_29
+  - first:
+      213: 4356227383208937021
+    second: Mage_special_30
+  - first:
+      213: 3106540034075605422
+    second: Mage_special_31
+  - first:
+      213: -1926993280002976736
+    second: Mage_special_32
+  - first:
+      213: 4117977983858222778
+    second: Mage_special_33
+  - first:
+      213: -8071709668629060653
+    second: Mage_special_34
+  - first:
+      213: 4460631774996706402
+    second: Mage_special_35
+  - first:
+      213: 1447369456742275692
+    second: Mage_special_36
+  - first:
+      213: 2087181462950767253
+    second: Mage_special_37
+  - first:
+      213: 1462501628692583040
+    second: Mage_special_38
+  - first:
+      213: -5340783017703717444
+    second: Mage_special_39
+  - first:
+      213: 1932982369534202670
+    second: Mage_special_40
+  - first:
+      213: -6669342640789091259
+    second: Mage_special_41
+  - first:
+      213: -6101513704715900
+    second: Mage_special_42
+  - first:
+      213: 6493272137701331375
+    second: Mage_special_43
+  - first:
+      213: 1352550682951459037
+    second: Mage_special_44
+  - first:
+      213: -8085894617480057466
+    second: Mage_special_45
+  - first:
+      213: -6067043504435275736
+    second: Mage_special_46
+  - first:
+      213: -8271423212503031151
+    second: Mage_special_47
+  - first:
+      213: -6374158737421965688
+    second: Mage_special_48
+  - first:
+      213: -7881674336961645887
+    second: Mage_special_49
+  - first:
+      213: -3838938972992777558
+    second: Mage_special_50
+  - first:
+      213: -1334688209733615639
+    second: Mage_special_51
+  - first:
+      213: -3533875614113391022
+    second: Mage_special_52
+  - first:
+      213: 5483054751226061426
+    second: Mage_special_53
+  - first:
+      213: 3145604291536658255
+    second: Mage_special_54
+  - first:
+      213: 5842403105307921507
+    second: Mage_special_55
+  - first:
+      213: 8179986542470839596
+    second: Mage_special_56
+  - first:
+      213: -6485548065094417765
+    second: Mage_special_57
+  - first:
+      213: 3117337532935569527
+    second: Mage_special_58
+  - first:
+      213: 2524715794450486087
+    second: Mage_special_59
+  - first:
+      213: 4568849407073283853
+    second: Mage_special_60
+  - first:
+      213: 8567203986701664369
+    second: Mage_special_61
+  - first:
+      213: 3116620689996383894
+    second: Mage_special_62
+  - first:
+      213: 5338254043731310616
+    second: Mage_special_63
+  - first:
+      213: 239241328352615738
+    second: Mage_special_64
+  - first:
+      213: 2015166028531459983
+    second: Mage_special_65
+  - first:
+      213: -5777722039428360153
+    second: Mage_special_66
+  - first:
+      213: -2710727393270118459
+    second: Mage_special_67
+  - first:
+      213: -2861449295337330182
+    second: Mage_special_68
+  - first:
+      213: -2402798709824553106
+    second: Mage_special_69
+  - first:
+      213: 8196386601285806811
+    second: Mage_special_70
+  - first:
+      213: -467240369821628974
+    second: Mage_special_71
+  - first:
+      213: -33122052805002794
+    second: Mage_special_72
+  - first:
+      213: 2177562214406833445
+    second: Mage_special_73
+  - first:
+      213: -1979873957112823133
+    second: Mage_special_74
+  - first:
+      213: -2132962845875679825
+    second: Mage_special_75
+  - first:
+      213: 151101658866940206
+    second: Mage_special_76
+  - first:
+      213: -4644216735643472030
+    second: Mage_special_77
+  - first:
+      213: -4857729815115791603
+    second: Mage_special_78
+  - first:
+      213: -8768283504780857502
+    second: Mage_special_79
+  - first:
+      213: -2636705504268106049
+    second: Mage_special_80
+  - first:
+      213: -8756768175291969824
+    second: Mage_special_81
+  - first:
+      213: 1497022031461717063
+    second: Mage_special_82
+  - first:
+      213: 1655014638022317237
+    second: Mage_special_83
+  - first:
+      213: 6283180171875998903
+    second: Mage_special_84
+  - first:
+      213: 4809908057110841810
+    second: Mage_special_85
+  - first:
+      213: 6586191778654427761
+    second: Mage_special_86
+  - first:
+      213: 4607113897492522343
+    second: Mage_special_87
+  - first:
+      213: 666283918591693714
+    second: Mage_special_88
+  - first:
+      213: -775326663654278013
+    second: Mage_special_89
+  - first:
+      213: 1480092363731623388
+    second: Mage_special_90
+  - first:
+      213: 5918034346250250163
+    second: Mage_special_91
+  - first:
+      213: 7092012741780929061
+    second: Mage_special_92
+  - first:
+      213: 8707035087039563889
+    second: Mage_special_93
+  - first:
+      213: -2652629790408303898
+    second: Mage_special_94
+  - first:
+      213: -7491362852929107096
+    second: Mage_special_95
+  - first:
+      213: -5908259074339132029
+    second: Mage_special_96
+  - first:
+      213: 2680003499756984420
+    second: Mage_special_97
+  - first:
+      213: -690218706809273307
+    second: Mage_special_98
+  - first:
+      213: -751601794147805823
+    second: Mage_special_99
+  - first:
+      213: -7134833420307685032
+    second: Mage_special_100
+  - first:
+      213: 2160301455969399045
+    second: Mage_special_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mage_special_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1893
+        width: 65
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36ea6389cec75860800000000000000
+      internalID: 7518705467806901823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_1
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1893
+        width: 63
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9e48a209e190410800000000000000
+      internalID: 1443718760086432246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_2
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1893
+        width: 63
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ebae28965057110800000000000000
+      internalID: 1257917621646048810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_3
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1893
+        width: 61
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdec25a683d11a40800000000000000
+      internalID: 5337279608661011895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_4
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1876
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a6d38c8c4b93db0800000000000000
+      internalID: -4811615952422737265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_5
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1884
+        width: 64
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160d251260acebdf0800000000000000
+      internalID: -162470408861069215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_6
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 1840
+        width: 94
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab04d0ca49d8e1670800000000000000
+      internalID: 8511396015458042042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_7
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1840
+        width: 94
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085f1131ff89f0180800000000000000
+      internalID: -9146924096862161536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_8
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1840
+        width: 94
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e372ba9103427e20800000000000000
+      internalID: 3346811147259114471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_9
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 1840
+        width: 94
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e781309b9c1c2af0800000000000000
+      internalID: -419929210787624983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_10
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 1884
+        width: 65
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee48b630cc0624c80800000000000000
+      internalID: -8339997130589764370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_11
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1852
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558f2444422fc30f0800000000000000
+      internalID: -1135766768426223531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_12
+      rect:
+        serializedVersion: 2
+        x: 2438
+        y: 1853
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225e57855dc0e1f40800000000000000
+      internalID: 5701008288749315362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_13
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1633
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0299b2ca6debd50800000000000000
+      internalID: 6755072526056497361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_14
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1633
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db4eb0935e426440800000000000000
+      internalID: 4927587063114386386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_15
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1633
+        width: 62
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8792524ab31a3b470800000000000000
+      internalID: 8409242206759889272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_16
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1633
+        width: 63
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce8dfe8b42af6c70800000000000000
+      internalID: 8966563828523175624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_17
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1633
+        width: 65
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8b8fd3405cddd10800000000000000
+      internalID: 2152092818963216575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_18
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1601
+        width: 69
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcd62cad830ac240800000000000000
+      internalID: 4812663058812296369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_19
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 1637
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7096272fc278030800000000000000
+      internalID: 3496813055489673152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_20
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1592
+        width: 125
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51a70a1a6b148180800000000000000
+      internalID: -9114129603373850273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_21
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 1592
+        width: 125
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33b70bd5627a9770800000000000000
+      internalID: 8618326618718843710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_22
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 1592
+        width: 125
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a49fbb5739de7a0800000000000000
+      internalID: -6346254166021027229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_23
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 1592
+        width: 125
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91be84095e2eff3d0800000000000000
+      internalID: -3170566137049453799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_24
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1633
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2519581721e5da2a0800000000000000
+      internalID: -6724615235287281326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_25
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 1636
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f4e1a2a8b9f42a0800000000000000
+      internalID: -6751006298690662644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_26
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 1600
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42a42fb95ec8b980800000000000000
+      internalID: -8522835409944403379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_27
+      rect:
+        serializedVersion: 2
+        x: 2479
+        y: 1613
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0563298d1dd5531d0800000000000000
+      internalID: -3371685590153939376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1373
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3732edebcbbce4ad0800000000000000
+      internalID: -2716009513741311117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_29
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1373
+        width: 62
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0413ca3e6fd6770800000000000000
+      internalID: 8605805920681804018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_30
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1373
+        width: 65
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d368ff889bd647c30800000000000000
+      internalID: 4356227383208937021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_31
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1373
+        width: 73
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea93b9ba3b5ac1b20800000000000000
+      internalID: 3106540034075605422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_32
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1373
+        width: 76
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0249bdc42d1f145e0800000000000000
+      internalID: -1926993280002976736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_33
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1394
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6afb8882ff52930800000000000000
+      internalID: 4117977983858222778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_34
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1369
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3674772d68bff80800000000000000
+      internalID: -8071709668629060653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_35
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1359
+        width: 146
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264bf7647f857ed30800000000000000
+      internalID: 4460631774996706402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_36
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 1359
+        width: 146
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a9fd73ad6161410800000000000000
+      internalID: 1447369456742275692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_37
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1359
+        width: 146
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ae5f07b7827fc10800000000000000
+      internalID: 2087181462950767253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_38
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 1359
+        width: 143
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082d6ad8b79db4410800000000000000
+      internalID: 1462501628692583040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_39
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1373
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5c45f542ab1e5b0800000000000000
+      internalID: -5340783017703717444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_40
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 1393
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23dd25493553da10800000000000000
+      internalID: 1932982369534202670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_41
+      rect:
+        serializedVersion: 2
+        x: 2516
+        y: 1373
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c8662343cb173a0800000000000000
+      internalID: -6669342640789091259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_42
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 1369
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489c903a4b25aeff0800000000000000
+      internalID: -6101513704715900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_43
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1113
+        width: 66
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa111ad3b9cbc1a50800000000000000
+      internalID: 6493272137701331375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_44
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1113
+        width: 68
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0a8061ea935c210800000000000000
+      internalID: 1352550682951459037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_45
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1113
+        width: 66
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dabd1bfa129cf80800000000000000
+      internalID: -8085894617480057466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_46
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1113
+        width: 71
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8285b49c3188dcba0800000000000000
+      internalID: -6067043504435275736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_47
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1113
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19226df7960063d80800000000000000
+      internalID: -8271423212503031151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_48
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 1134
+        width: 57
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886e20a66607a87a0800000000000000
+      internalID: -6374158737421965688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_49
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1113
+        width: 126
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2b61e03faae9290800000000000000
+      internalID: -7881674336961645887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_50
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1113
+        width: 126
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2dc58f75959bac0800000000000000
+      internalID: -3838938972992777558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_51
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 1113
+        width: 126
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9effcec052c3a7de0800000000000000
+      internalID: -1334688209733615639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_52
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 1113
+        width: 125
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e1b5c2ad625fec0800000000000000
+      internalID: -3533875614113391022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_53
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1113
+        width: 66
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272e8daee39b71c40800000000000000
+      internalID: 5483054751226061426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_54
+      rect:
+        serializedVersion: 2
+        x: 2496
+        y: 1133
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f9cf0ef6e67ab20800000000000000
+      internalID: 3145604291536658255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_55
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 853
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c848e7ba2641150800000000000000
+      internalID: 5842403105307921507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_56
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 853
+        width: 63
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d3373cb66258170800000000000000
+      internalID: 8179986542470839596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_57
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 853
+        width: 63
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92435e8564bef5a0800000000000000
+      internalID: -6485548065094417765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_58
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 853
+        width: 61
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7700e9748f1034b20800000000000000
+      internalID: 3117337532935569527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_59
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 853
+        width: 66
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7431a0773a7990320800000000000000
+      internalID: 2524715794450486087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_60
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 853
+        width: 94
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f6bd43450d76f30800000000000000
+      internalID: 4568849407073283853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_61
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 853
+        width: 94
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170c9a982a2d4e670800000000000000
+      internalID: 8567203986701664369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_62
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 853
+        width: 94
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6960ed64106704b20800000000000000
+      internalID: 3116620689996383894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_63
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 853
+        width: 94
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818b56df4c9451a40800000000000000
+      internalID: 5338254043731310616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_64
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 853
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ddc0878b4f15300800000000000000
+      internalID: 239241328352615738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_65
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 593
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f876d0e73de47fb10800000000000000
+      internalID: 2015166028531459983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_66
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 593
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7285de4ba6861dfa0800000000000000
+      internalID: -5777722039428360153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_67
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 593
+        width: 61
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7c6314ccf816ad0800000000000000
+      internalID: -2710727393270118459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_68
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 593
+        width: 64
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af960a8c6071a48d0800000000000000
+      internalID: -2861449295337330182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_69
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 593
+        width: 109
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ff322dd4b87aed0800000000000000
+      internalID: -2402798709824553106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_70
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 593
+        width: 126
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda6963003a6fb170800000000000000
+      internalID: 8196386601285806811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_71
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 593
+        width: 126
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d54f04fb570489f0800000000000000
+      internalID: -467240369821628974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_72
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 593
+        width: 126
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d973502ba35a8ff0800000000000000
+      internalID: -33122052805002794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_73
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 593
+        width: 125
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525480afb41483e10800000000000000
+      internalID: 2177562214406833445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_74
+      rect:
+        serializedVersion: 2
+        x: 2395
+        y: 613
+        width: 50
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a24e3630231684e0800000000000000
+      internalID: -1979873957112823133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_75
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 593
+        width: 60
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad4974b7913662e0800000000000000
+      internalID: -2132962845875679825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_76
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 333
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e297cbd7822d81200800000000000000
+      internalID: 151101658866940206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_77
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 333
+        width: 62
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26feb0c2c7d6c8fb0800000000000000
+      internalID: -4644216735643472030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_78
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 333
+        width: 65
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0303337870e59cb0800000000000000
+      internalID: -4857729815115791603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_79
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 333
+        width: 73
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fae97db9cc05680800000000000000
+      internalID: -8768283504780857502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_80
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 333
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb648c0505a886bd0800000000000000
+      internalID: -2636705504268106049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_81
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 361
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eec64b6db5b97680800000000000000
+      internalID: -8756768175291969824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_82
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 333
+        width: 76
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74495362b9d76c410800000000000000
+      internalID: 1497022031461717063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_83
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 320
+        width: 146
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4546d6b0bc7f610800000000000000
+      internalID: 1655014638022317237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_84
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 320
+        width: 146
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc527c9317523750800000000000000
+      internalID: 6283180171875998903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_85
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 320
+        width: 146
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9816ad4e930c240800000000000000
+      internalID: 4809908057110841810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_86
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 320
+        width: 143
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a9b4d078ad66b50800000000000000
+      internalID: 6586191778654427761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_87
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 335
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765aec32ea1cfef30800000000000000
+      internalID: 4607113897492522343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_88
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 333
+        width: 59
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293963f91bd1f3900800000000000000
+      internalID: 666283918591693714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_89
+      rect:
+        serializedVersion: 2
+        x: 2428
+        y: 336
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c7ffbd18c7d35f0800000000000000
+      internalID: -775326663654278013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_90
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 73
+        width: 66
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddddf6b9285a8410800000000000000
+      internalID: 1480092363731623388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_91
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 73
+        width: 68
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7aec002e4112250800000000000000
+      internalID: 5918034346250250163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_92
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 73
+        width: 66
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a75687304eb6260800000000000000
+      internalID: 7092012741780929061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_93
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 73
+        width: 70
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1780bd1a74a95d870800000000000000
+      internalID: 8707035087039563889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_94
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 43
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea18168247ff2bd0800000000000000
+      internalID: -2652629790408303898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_95
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 63
+        width: 73
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b8a9b1d25590890800000000000000
+      internalID: -7491362852929107096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_96
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 32
+        width: 125
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38da909dca5a10ea0800000000000000
+      internalID: -5908259074339132029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_97
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 32
+        width: 125
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46891d7dbf8413520800000000000000
+      internalID: 2680003499756984420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_98
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 32
+        width: 125
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524cd4b3eb9db66f0800000000000000
+      internalID: -690218706809273307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_99
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 32
+        width: 125
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185164f7626c195f0800000000000000
+      internalID: -751601794147805823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_100
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 45
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851a9f26ecafbfc90800000000000000
+      internalID: -7134833420307685032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_special_101
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 64
+        width: 66
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501b0da7abeeafd10800000000000000
+      internalID: 2160301455969399045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mage_special_0: 7518705467806901823
+      Mage_special_1: 1443718760086432246
+      Mage_special_10: -8339997130589764370
+      Mage_special_100: -7134833420307685032
+      Mage_special_101: 2160301455969399045
+      Mage_special_11: -1135766768426223531
+      Mage_special_12: 5701008288749315362
+      Mage_special_13: 6755072526056497361
+      Mage_special_14: 4927587063114386386
+      Mage_special_15: 8409242206759889272
+      Mage_special_16: 8966563828523175624
+      Mage_special_17: 2152092818963216575
+      Mage_special_18: 4812663058812296369
+      Mage_special_19: 3496813055489673152
+      Mage_special_2: 1257917621646048810
+      Mage_special_20: -9114129603373850273
+      Mage_special_21: 8618326618718843710
+      Mage_special_22: -6346254166021027229
+      Mage_special_23: -3170566137049453799
+      Mage_special_24: -6724615235287281326
+      Mage_special_25: -6751006298690662644
+      Mage_special_26: -8522835409944403379
+      Mage_special_27: -3371685590153939376
+      Mage_special_28: -2716009513741311117
+      Mage_special_29: 8605805920681804018
+      Mage_special_3: 5337279608661011895
+      Mage_special_30: 4356227383208937021
+      Mage_special_31: 3106540034075605422
+      Mage_special_32: -1926993280002976736
+      Mage_special_33: 4117977983858222778
+      Mage_special_34: -8071709668629060653
+      Mage_special_35: 4460631774996706402
+      Mage_special_36: 1447369456742275692
+      Mage_special_37: 2087181462950767253
+      Mage_special_38: 1462501628692583040
+      Mage_special_39: -5340783017703717444
+      Mage_special_4: -4811615952422737265
+      Mage_special_40: 1932982369534202670
+      Mage_special_41: -6669342640789091259
+      Mage_special_42: -6101513704715900
+      Mage_special_43: 6493272137701331375
+      Mage_special_44: 1352550682951459037
+      Mage_special_45: -8085894617480057466
+      Mage_special_46: -6067043504435275736
+      Mage_special_47: -8271423212503031151
+      Mage_special_48: -6374158737421965688
+      Mage_special_49: -7881674336961645887
+      Mage_special_5: -162470408861069215
+      Mage_special_50: -3838938972992777558
+      Mage_special_51: -1334688209733615639
+      Mage_special_52: -3533875614113391022
+      Mage_special_53: 5483054751226061426
+      Mage_special_54: 3145604291536658255
+      Mage_special_55: 5842403105307921507
+      Mage_special_56: 8179986542470839596
+      Mage_special_57: -6485548065094417765
+      Mage_special_58: 3117337532935569527
+      Mage_special_59: 2524715794450486087
+      Mage_special_6: 8511396015458042042
+      Mage_special_60: 4568849407073283853
+      Mage_special_61: 8567203986701664369
+      Mage_special_62: 3116620689996383894
+      Mage_special_63: 5338254043731310616
+      Mage_special_64: 239241328352615738
+      Mage_special_65: 2015166028531459983
+      Mage_special_66: -5777722039428360153
+      Mage_special_67: -2710727393270118459
+      Mage_special_68: -2861449295337330182
+      Mage_special_69: -2402798709824553106
+      Mage_special_7: -9146924096862161536
+      Mage_special_70: 8196386601285806811
+      Mage_special_71: -467240369821628974
+      Mage_special_72: -33122052805002794
+      Mage_special_73: 2177562214406833445
+      Mage_special_74: -1979873957112823133
+      Mage_special_75: -2132962845875679825
+      Mage_special_76: 151101658866940206
+      Mage_special_77: -4644216735643472030
+      Mage_special_78: -4857729815115791603
+      Mage_special_79: -8768283504780857502
+      Mage_special_8: 3346811147259114471
+      Mage_special_80: -2636705504268106049
+      Mage_special_81: -8756768175291969824
+      Mage_special_82: 1497022031461717063
+      Mage_special_83: 1655014638022317237
+      Mage_special_84: 6283180171875998903
+      Mage_special_85: 4809908057110841810
+      Mage_special_86: 6586191778654427761
+      Mage_special_87: 4607113897492522343
+      Mage_special_88: 666283918591693714
+      Mage_special_89: -775326663654278013
+      Mage_special_9: -419929210787624983
+      Mage_special_90: 1480092363731623388
+      Mage_special_91: 5918034346250250163
+      Mage_special_92: 7092012741780929061
+      Mage_special_93: 8707035087039563889
+      Mage_special_94: -2652629790408303898
+      Mage_special_95: -7491362852929107096
+      Mage_special_96: -5908259074339132029
+      Mage_special_97: 2680003499756984420
+      Mage_special_98: -690218706809273307
+      Mage_special_99: -751601794147805823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

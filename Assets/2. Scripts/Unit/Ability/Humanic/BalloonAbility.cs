@@ -18,6 +18,8 @@ public class BalloonAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        isCrashUpgradeActive = false;
+        hasAppliedStatBonus = false;
     }
 
     public override void OnUpdate()

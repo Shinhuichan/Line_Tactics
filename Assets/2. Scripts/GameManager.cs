@@ -1,11 +1,14 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro; // 🌟 TMP 사용을 위해 추가
 
+// 씬이 다시 로드되면 다른 매니저보다 먼저 깨어나 재시작 상태를 정리한다.
+[DefaultExecutionOrder(-1000)]
 public class GameManager : SingletonBehaviour<GameManager>
 {
-    protected override bool IsDontDestroy() => true;
+    // 씬의 버튼과 타이머 텍스트가 이 오브젝트를 직접 참조하므로, 재시작 때 씬과 함께 새로 만들어져야 한다.
+    protected override bool IsDontDestroy() => false;
 
     [Header("Game State")]
     public UnitRace playerRace;
@@ -14,6 +17,7 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     // 🌟 [신규] 상태 확인용 (외부에서 읽기 가능)
     public bool IsGameOver => isGameOver;
+    public bool PlayerWon { get; private set; }
     private bool isGameOver = false;
 
     [Header("UI 연결")]
@@ -25,6 +29,7 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     protected override void Awake()
     {
+        SingletonReload.IsReloading = false;
         base.Awake();
         Time.timeScale = 0f; // 시작 전 정지
     }
@@ -32,7 +37,7 @@ public class GameManager : SingletonBehaviour<GameManager>
     private void Update()
     {
         // ⏱️ [신규] 게임이 시작되었고, 끝나지 않았을 때만 시간 흐름
-        if (isGameStarted && !isGameOver)
+        if (isGameStarted && !isGameOver && !Versus.Puppet)
         {
             // Time.deltaTime은 timeScale의 영향을 받으므로, 
             // 일시정지 시에는 자동으로 멈추고 배속 시에는 빨리 흐릅니다.
@@ -40,6 +45,14 @@ public class GameManager : SingletonBehaviour<GameManager>
             
             UpdateTimerUI();
         }
+
+        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) RestartGame();
+    }
+
+    public void RestartGame()
+    {
+        SingletonReload.IsReloading = true;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     // ⏱️ [신규] UI 갱신 로직 (00:00 포맷)
@@ -56,11 +69,14 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     public void SelectRaceAndStart(string raceName)
     {
+        Angelic.Install();
+        RoadWorks.Install();
+        Arena.Picked = raceName;
+
         // 1. 플레이어 종족
         if (raceName == "Random")
         {
-            int rnd = Random.Range(0, 2);
-            playerRace = (rnd == 0) ? UnitRace.Humanic : UnitRace.Demonic;
+            playerRace = (UnitRace)Random.Range(0, 3);
         }
         else
         {
@@ -70,10 +86,31 @@ public class GameManager : SingletonBehaviour<GameManager>
                 playerRace = UnitRace.Humanic;
         }
 
-        // 2. 적 종족 (반대 종족 or 랜덤)
-        enemyRace = (playerRace == UnitRace.Humanic) ? UnitRace.Demonic : UnitRace.Humanic;
+        if (Arena.Enabled && Arena.MyRace >= 0) playerRace = (UnitRace)Arena.MyRace; // 관전 설정의 내 편 종족
+
+        // 2. 적 종족: 로비에서 고른 종족, 고르지 않았으면 셋 중 무작위(같은 종족끼리의 미러전 포함)
+        int chosen = Arena.Enabled ? Arena.EnemyRace : Modes.Active ? Modes.EnemyRace : Challenge.EnemyRace >= 0 ? Challenge.EnemyRace : Arena.DirectEnemy;
+        enemyRace = chosen >= 0 ? (UnitRace)chosen : (UnitRace)Random.Range(0, 3);
 
         StartGame();
+    }
+
+    // 멀티 대전: 대기실에서 정해진 두 종족으로 시작한다.
+    public void StartVersus(UnitRace player, UnitRace enemy)
+    {
+        Angelic.Install();
+        RoadWorks.Install();
+        playerRace = player;
+        enemyRace = enemy;
+        var cards = FindFirstObjectByType<RaceSelectionUI>(); // 종족 카드는 대기실에서 이미 대신했다
+        if (cards != null && cards.panelRoot != null) cards.panelRoot.SetActive(false);
+        StartGame();
+    }
+
+    public void MirrorClock(float seconds)
+    {
+        playTimeTimer = seconds;
+        UpdateTimerUI();
     }
 
     void StartGame()
@@ -81,6 +118,7 @@ public class GameManager : SingletonBehaviour<GameManager>
         isGameStarted = true;
         playTimeTimer = 0f; 
         Time.timeScale = 1f;
+        VersusIntro.Show();
 
         Debug.Log($"🎮 Game Start! Player: {playerRace}");
 
@@ -105,16 +143,28 @@ public class GameManager : SingletonBehaviour<GameManager>
     {
         if (isGameOver) return;
         isGameOver = true;
-        // 게임 종료 시 시간은 멈추지 않음 (배경 등 연출을 위해). 
-        // 하지만 Update문 조건에 의해 타이머 UI 갱신은 여기서 멈춤.
-
-        string header = isPlayerWin ? "<color=#50bcdf>VICTORY!</color>" : "<color=#ff5050>DEFEAT...</color>";
-        string content = isPlayerWin 
-            ? "적 기지를 파괴했습니다.\n<b>'R' 키를 눌러 재시작</b>" 
-            : "아군 기지가 파괴되었습니다.\n<b>'R' 키를 눌러 재시작</b>";
-
-        if (TooltipManager.I != null) 
-            TooltipManager.I.Show(content, header, true);
+        PlayerWon = isPlayerWin;
+        if (Versus.Active) // 멀티 전적은 따로 남긴다. 봇 전적과 업적에는 섞지 않는다.
+        {
+            Achievements.Fresh.Clear();
+            Versus.Finished(isPlayerWin);
+            Time.timeScale = 0f;
+            return;
+        }
+        int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
+        if (!Challenge.Active && !Practice.Active && !Modes.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds, LaneMap.Team); // 도전 과제는 전적에 섞지 않는다.
+        // 봇 대 봇 관전과 규칙을 바꾼 도전 과제는 업적에 넣지 않는다.
+        if (Arena.Enabled) Achievements.Fresh.Clear();
+        else if (Challenge.Active || Practice.Active || Modes.Active) { } // 판 수치가 달라 일반 업적은 세지 않는다.
+        else if (LaneMap.Team) { Achievements.Fresh.Clear(); Achievements.EvaluateTeam(isPlayerWin, seconds); }
+        else Achievements.Evaluate(isPlayerWin, playerRace, seconds);
+        Records.Fresh = "";
+        if (!Arena.Enabled && !Challenge.Active && !Practice.Active && !Modes.Active && !LaneMap.Team)
+            Records.Evaluate(isPlayerWin, playerRace, seconds, MatchStats.Sides[0].kills);
+        Challenge.Finished(isPlayerWin);
+        Modes.Finished(isPlayerWin, seconds);
+        if (Challenge.Active && isPlayerWin) Achievements.Courses();
+        Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
         Debug.Log(isPlayerWin ? "승리!" : "패배...");
     }

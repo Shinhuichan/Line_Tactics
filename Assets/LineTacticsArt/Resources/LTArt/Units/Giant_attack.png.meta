@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: 091ff63eb1999464aae5691f138536b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8558029844899412440
+    second: Giant_attack_0
+  - first:
+      213: -7656631392993245290
+    second: Giant_attack_1
+  - first:
+      213: 1466204879861079045
+    second: Giant_attack_2
+  - first:
+      213: 4973048321055935232
+    second: Giant_attack_3
+  - first:
+      213: 5470873611917958641
+    second: Giant_attack_4
+  - first:
+      213: -7637044838826907160
+    second: Giant_attack_5
+  - first:
+      213: 1586248314811581090
+    second: Giant_attack_6
+  - first:
+      213: 1000790374445535250
+    second: Giant_attack_7
+  - first:
+      213: 2814417847701052693
+    second: Giant_attack_8
+  - first:
+      213: 5208317965460946390
+    second: Giant_attack_9
+  - first:
+      213: -2900474812328737507
+    second: Giant_attack_10
+  - first:
+      213: 6762305379609135659
+    second: Giant_attack_11
+  - first:
+      213: 7108493582189701784
+    second: Giant_attack_12
+  - first:
+      213: -6510884728015271130
+    second: Giant_attack_13
+  - first:
+      213: -1010126667568606250
+    second: Giant_attack_14
+  - first:
+      213: -4502034869728213513
+    second: Giant_attack_15
+  - first:
+      213: -5170299803118917401
+    second: Giant_attack_16
+  - first:
+      213: 2334066990534584345
+    second: Giant_attack_17
+  - first:
+      213: -2263575676951898992
+    second: Giant_attack_18
+  - first:
+      213: -7520311191668470355
+    second: Giant_attack_19
+  - first:
+      213: -8850590991039388547
+    second: Giant_attack_20
+  - first:
+      213: -598780469865433273
+    second: Giant_attack_21
+  - first:
+      213: 1560065940997513168
+    second: Giant_attack_22
+  - first:
+      213: -7854319553500528651
+    second: Giant_attack_23
+  - first:
+      213: 287559655309630529
+    second: Giant_attack_24
+  - first:
+      213: -3152619822662266290
+    second: Giant_attack_25
+  - first:
+      213: -4999391847442209685
+    second: Giant_attack_26
+  - first:
+      213: -7177954834425580110
+    second: Giant_attack_27
+  - first:
+      213: -4771581966514095415
+    second: Giant_attack_28
+  - first:
+      213: -3240605622753769073
+    second: Giant_attack_29
+  - first:
+      213: 3560303698939115395
+    second: Giant_attack_30
+  - first:
+      213: 1765615358574575713
+    second: Giant_attack_31
+  - first:
+      213: -3729478016615740921
+    second: Giant_attack_32
+  - first:
+      213: -7142612620162940157
+    second: Giant_attack_33
+  - first:
+      213: -5762713316798261225
+    second: Giant_attack_34
+  - first:
+      213: 5140836134865445781
+    second: Giant_attack_35
+  - first:
+      213: 85164568963151494
+    second: Giant_attack_36
+  - first:
+      213: 6409196088479150373
+    second: Giant_attack_37
+  - first:
+      213: 4810279924493767628
+    second: Giant_attack_38
+  - first:
+      213: 2051969599423975817
+    second: Giant_attack_39
+  - first:
+      213: -4269140252372741079
+    second: Giant_attack_40
+  - first:
+      213: 7481890885213874433
+    second: Giant_attack_41
+  - first:
+      213: -6309402319516155527
+    second: Giant_attack_42
+  - first:
+      213: -2031517769087490786
+    second: Giant_attack_43
+  - first:
+      213: 695637227194691206
+    second: Giant_attack_44
+  - first:
+      213: -6058045813454867922
+    second: Giant_attack_45
+  - first:
+      213: -5787458288384713936
+    second: Giant_attack_46
+  - first:
+      213: -8117683937193291637
+    second: Giant_attack_47
+  - first:
+      213: -3396890648080658296
+    second: Giant_attack_48
+  - first:
+      213: 6592517934527287093
+    second: Giant_attack_49
+  - first:
+      213: 3441071455523034188
+    second: Giant_attack_50
+  - first:
+      213: 7921754078579998906
+    second: Giant_attack_51
+  - first:
+      213: 5610766806708389845
+    second: Giant_attack_52
+  - first:
+      213: -5615563061823210490
+    second: Giant_attack_53
+  - first:
+      213: -5494707169516456225
+    second: Giant_attack_54
+  - first:
+      213: 7272019962146432207
+    second: Giant_attack_55
+  - first:
+      213: 8615026968359010571
+    second: Giant_attack_56
+  - first:
+      213: 5875953468579644754
+    second: Giant_attack_57
+  - first:
+      213: 3031890532314898969
+    second: Giant_attack_58
+  - first:
+      213: -5640649656867227886
+    second: Giant_attack_59
+  - first:
+      213: -886156426913676183
+    second: Giant_attack_60
+  - first:
+      213: -8107583447792027491
+    second: Giant_attack_61
+  - first:
+      213: -7766205905359222661
+    second: Giant_attack_62
+  - first:
+      213: 2980281666858591503
+    second: Giant_attack_63
+  - first:
+      213: -3584173965768994944
+    second: Giant_attack_64
+  - first:
+      213: -477887531738177120
+    second: Giant_attack_65
+  - first:
+      213: 2872475489321457612
+    second: Giant_attack_66
+  - first:
+      213: 8297647866918230612
+    second: Giant_attack_67
+  - first:
+      213: 6262030924309787524
+    second: Giant_attack_68
+  - first:
+      213: 6600366795434251899
+    second: Giant_attack_69
+  - first:
+      213: 5610146528564908317
+    second: Giant_attack_70
+  - first:
+      213: -1391015630089990111
+    second: Giant_attack_71
+  - first:
+      213: -4847111356944384252
+    second: Giant_attack_72
+  - first:
+      213: -3540815092200285877
+    second: Giant_attack_73
+  - first:
+      213: -8976341026584162594
+    second: Giant_attack_74
+  - first:
+      213: 4053370900333795461
+    second: Giant_attack_75
+  - first:
+      213: -9016243616228632621
+    second: Giant_attack_76
+  - first:
+      213: 1550194364922196863
+    second: Giant_attack_77
+  - first:
+      213: 3844998120184090993
+    second: Giant_attack_78
+  - first:
+      213: 3661369521777225487
+    second: Giant_attack_79
+  - first:
+      213: 654153951909336084
+    second: Giant_attack_80
+  - first:
+      213: -2213998203470025141
+    second: Giant_attack_81
+  - first:
+      213: -7583681864456080505
+    second: Giant_attack_82
+  - first:
+      213: 8971353572009126274
+    second: Giant_attack_83
+  - first:
+      213: -2093692960181169897
+    second: Giant_attack_84
+  - first:
+      213: 7765801120270263960
+    second: Giant_attack_85
+  - first:
+      213: 442271972087081416
+    second: Giant_attack_86
+  - first:
+      213: 6258797225223531279
+    second: Giant_attack_87
+  - first:
+      213: -7394402519493119150
+    second: Giant_attack_88
+  - first:
+      213: 8389102948987223934
+    second: Giant_attack_89
+  - first:
+      213: 2980765803906203134
+    second: Giant_attack_90
+  - first:
+      213: 7203024941000082535
+    second: Giant_attack_91
+  - first:
+      213: 7322490839955975917
+    second: Giant_attack_92
+  - first:
+      213: 3028764918882462557
+    second: Giant_attack_93
+  - first:
+      213: -7089588656997080171
+    second: Giant_attack_94
+  - first:
+      213: -4800367507155198021
+    second: Giant_attack_95
+  - first:
+      213: -1612107595542715904
+    second: Giant_attack_96
+  - first:
+      213: 5699212106989630990
+    second: Giant_attack_97
+  - first:
+      213: -6875233503473298782
+    second: Giant_attack_98
+  - first:
+      213: 1198837933166052793
+    second: Giant_attack_99
+  - first:
+      213: 4374683479012465108
+    second: Giant_attack_100
+  - first:
+      213: 2904934714684816346
+    second: Giant_attack_101
+  - first:
+      213: -7645871817577812422
+    second: Giant_attack_102
+  - first:
+      213: -5550676115996258942
+    second: Giant_attack_103
+  - first:
+      213: -4414167964615895626
+    second: Giant_attack_104
+  - first:
+      213: -8913556253105016246
+    second: Giant_attack_105
+  - first:
+      213: 5034920920163473573
+    second: Giant_attack_106
+  - first:
+      213: 1575342565586353574
+    second: Giant_attack_107
+  - first:
+      213: -1781528226805064250
+    second: Giant_attack_108
+  - first:
+      213: 8080711022743531972
+    second: Giant_attack_109
+  - first:
+      213: -8676503464902236491
+    second: Giant_attack_110
+  - first:
+      213: -2852820811566952617
+    second: Giant_attack_111
+  - first:
+      213: 1633731285686221621
+    second: Giant_attack_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant_attack_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2035
+        width: 95
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826449dc235cb3980800000000000000
+      internalID: -8558029844899412440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_1
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 2035
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697888c805e2eb590800000000000000
+      internalID: -7656631392993245290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_2
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 2035
+        width: 78
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c5018e191095410800000000000000
+      internalID: 1466204879861079045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_3
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 2035
+        width: 70
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b44638911d30540800000000000000
+      internalID: 4973048321055935232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 2035
+        width: 70
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd9d6960927ceb40800000000000000
+      internalID: 5470873611917958641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 2027
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9edff8e24c30690800000000000000
+      internalID: -7637044838826907160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1994
+        width: 70
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a208e1207c730610800000000000000
+      internalID: 1586248314811581090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_7
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 1993
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210d47b0b8583ed00800000000000000
+      internalID: 1000790374445535250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 2001
+        width: 79
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d9dbdfe12de0720800000000000000
+      internalID: 2814417847701052693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 1998
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddb5904899a74840800000000000000
+      internalID: 5208317965460946390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 2035
+        width: 95
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d158d2b86817fb7d0800000000000000
+      internalID: -2900474812328737507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_11
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 1995
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ac05e1ae888dd50800000000000000
+      internalID: 6762305379609135659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_12
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 2023
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89aaf86204176a260800000000000000
+      internalID: 7108493582189701784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_13
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 2009
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b422506d0b4a5a0800000000000000
+      internalID: -6510884728015271130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_14
+      rect:
+        serializedVersion: 2
+        x: 2651
+        y: 2003
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d39c61d52f4bf1f0800000000000000
+      internalID: -1010126667568606250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_15
+      rect:
+        serializedVersion: 2
+        x: 2674
+        y: 2010
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f58d67832f8581c0800000000000000
+      internalID: -4502034869728213513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_16
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1754
+        width: 75
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e823d4f8b76f38b0800000000000000
+      internalID: -5170299803118917401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_17
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1754
+        width: 71
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91867ccbf85446020800000000000000
+      internalID: 2334066990534584345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_18
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1754
+        width: 75
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094511d2ae92690e0800000000000000
+      internalID: -2263575676951898992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_19
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1754
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadc434c0dc72a790800000000000000
+      internalID: -7520311191668470355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1754
+        width: 82
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7423d6d2626c2580800000000000000
+      internalID: -8850590991039388547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_21
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 1754
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747ba3bc554b0b7f0800000000000000
+      internalID: -598780469865433273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_22
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 1725
+        width: 105
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df975f25b776a510800000000000000
+      internalID: 1560065940997513168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_23
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1722
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff3235eaf9dff290800000000000000
+      internalID: -7854319553500528651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_24
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1726
+        width: 105
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cd672abfd9df300800000000000000
+      internalID: 287559655309630529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_25
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 1731
+        width: 78
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e425c5e79f4af34d0800000000000000
+      internalID: -3152619822662266290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_26
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 1771
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6429384a979e9ab0800000000000000
+      internalID: -4999391847442209685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_27
+      rect:
+        serializedVersion: 2
+        x: 2717
+        y: 1765
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5f348cb18c26c90800000000000000
+      internalID: -7177954834425580110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2663
+        y: 1751
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca744d7b7fe7cdb0800000000000000
+      internalID: -4771581966514095415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_29
+      rect:
+        serializedVersion: 2
+        x: 2726
+        y: 1751
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89c0a60b5e0703d0800000000000000
+      internalID: -3240605622753769073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_30
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 1723
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38776c3d95db86130800000000000000
+      internalID: 3560303698939115395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_31
+      rect:
+        serializedVersion: 2
+        x: 2671
+        y: 1737
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160cfc160d9b08810800000000000000
+      internalID: 1765615358574575713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_32
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 1737
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a8df5e08b3e3cc0800000000000000
+      internalID: -3729478016615740921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1473
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30347f64aa750ec90800000000000000
+      internalID: -7142612620162940157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_34
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1473
+        width: 58
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71893d145cab600b0800000000000000
+      internalID: -5762713316798261225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_35
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1473
+        width: 65
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593a5233a3be75740800000000000000
+      internalID: 5140836134865445781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_36
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1473
+        width: 81
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6867f7869b09e2100800000000000000
+      internalID: 85164568963151494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1473
+        width: 84
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5217f9592e902f850800000000000000
+      internalID: 6409196088479150373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1473
+        width: 124
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3d4a9fa1c81c240800000000000000
+      internalID: 4810279924493767628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1472
+        width: 132
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98111979a7f0a7c10800000000000000
+      internalID: 2051969599423975817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 1467
+        width: 132
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92450013f87f0c4c0800000000000000
+      internalID: -4269140252372741079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_41
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 1471
+        width: 126
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109e76d8e1405d760800000000000000
+      internalID: 7481890885213874433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_42
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 1467
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971c630e4008078a0800000000000000
+      internalID: -6309402319516155527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 1473
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1565aa3a599ec3e0800000000000000
+      internalID: -2031517769087490786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_44
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 1510
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e2a7b5f5667a900800000000000000
+      internalID: 695637227194691206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_45
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 1481
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22faf7fd6f7deba0800000000000000
+      internalID: -6058045813454867922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_46
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 1475
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b50789951deafa0800000000000000
+      internalID: -5787458288384713936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1194
+        width: 90
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8013bce771385f80800000000000000
+      internalID: -8117683937193291637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_48
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1194
+        width: 74
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8805e4cf3f1dbd0d0800000000000000
+      internalID: -3396890648080658296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_49
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1194
+        width: 64
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f04eef1245d7b50800000000000000
+      internalID: 6592517934527287093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_50
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1194
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44df29d14421cf20800000000000000
+      internalID: 3441071455523034188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1194
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab043cbfc59bfed60800000000000000
+      internalID: 7921754078579998906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 1194
+        width: 110
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7086ffea27ddd40800000000000000
+      internalID: 5610766806708389845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 1194
+        width: 114
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cf836d5238112b0800000000000000
+      internalID: -5615563061823210490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_54
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1194
+        width: 114
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6fd2801f0eeb3b0800000000000000
+      internalID: -5494707169516456225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_55
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1194
+        width: 114
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4a94370a76be460800000000000000
+      internalID: 7272019962146432207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_56
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 1194
+        width: 90
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0103732269be8770800000000000000
+      internalID: 8615026968359010571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_57
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 1256
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2550a6b2c849b8150800000000000000
+      internalID: 5875953468579644754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_58
+      rect:
+        serializedVersion: 2
+        x: 2733
+        y: 1242
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912ef702060731a20800000000000000
+      internalID: 3031890532314898969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_59
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 1228
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217fff3c50368b1b0800000000000000
+      internalID: -5640649656867227886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_60
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 915
+        width: 95
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964816ebc6db3b3f0800000000000000
+      internalID: -886156426913676183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_61
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 915
+        width: 83
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98f48f5fc31c7f80800000000000000
+      internalID: -8107583447792027491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_62
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 915
+        width: 78
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78c58e40e4e83490800000000000000
+      internalID: -7766205905359222661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_63
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 915
+        width: 70
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0527b3c2661c5920800000000000000
+      internalID: 2980281666858591503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 915
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fc22594c4724ec0800000000000000
+      internalID: -3584173965768994944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 915
+        width: 70
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1682462d33e59f0800000000000000
+      internalID: -477887531738177120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 915
+        width: 70
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7950f0d351dd720800000000000000
+      internalID: 2872475489321457612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_67
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 915
+        width: 78
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a50faa5ca272370800000000000000
+      internalID: 8297647866918230612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_68
+      rect:
+        serializedVersion: 2
+        x: 2345
+        y: 915
+        width: 80
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483feffa2f337e650800000000000000
+      internalID: 6262030924309787524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 915
+        width: 95
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76542551a6399b50800000000000000
+      internalID: 6600366795434251899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_70
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 634
+        width: 75
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11900d3b8e3bdd40800000000000000
+      internalID: 5610146528564908317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_71
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 634
+        width: 71
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120587387ae12bce0800000000000000
+      internalID: -1391015630089990111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_72
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 634
+        width: 75
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f7196e6e99bbcb0800000000000000
+      internalID: -4847111356944384252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_73
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 634
+        width: 81
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b495f060f6f7cdec0800000000000000
+      internalID: -3540815092200285877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 634
+        width: 82
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede8faf1561ad6380800000000000000
+      internalID: -8976341026584162594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 634
+        width: 95
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881d41bb57704830800000000000000
+      internalID: 4053370900333795461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 634
+        width: 105
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d71f4e733edfd280800000000000000
+      internalID: -9016243616228632621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_77
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 634
+        width: 106
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73fff5cf85638510800000000000000
+      internalID: 1550194364922196863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_78
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 634
+        width: 94
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1711e9b2b6d2c5530800000000000000
+      internalID: 3844998120184090993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 700
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f29f86e2ccfc230800000000000000
+      internalID: 3661369521777225487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_80
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 634
+        width: 78
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41459fbad85041900800000000000000
+      internalID: 654153951909336084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_81
+      rect:
+        serializedVersion: 2
+        x: 2305
+        y: 660
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ee0dc3d5c4641e0800000000000000
+      internalID: -2213998203470025141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_82
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 672
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783f58b368951c690800000000000000
+      internalID: -7583681864456080505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_83
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 353
+        width: 66
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289290e9a86a08c70800000000000000
+      internalID: 8971353572009126274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_84
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 353
+        width: 58
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7115aa77855b1f2e0800000000000000
+      internalID: -2093692960181169897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_85
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 353
+        width: 65
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8962a0259faa5cb60800000000000000
+      internalID: 7765801120270263960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_86
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 353
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9ac5ee304432600800000000000000
+      internalID: 442271972087081416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 353
+        width: 84
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b26a27ae6bbd650800000000000000
+      internalID: 6258797225223531279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 353
+        width: 124
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253fb53f51ec16990800000000000000
+      internalID: -7394402519493119150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_89
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 353
+        width: 132
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fb09a4fa41c6470800000000000000
+      internalID: 8389102948987223934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_90
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 352
+        width: 132
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdf574b4becd5920800000000000000
+      internalID: 2980765803906203134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_91
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 353
+        width: 121
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764c694450946f360800000000000000
+      internalID: 7203024941000082535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_92
+      rect:
+        serializedVersion: 2
+        x: 2565
+        y: 363
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deea0aa6f96be9560800000000000000
+      internalID: 7322490839955975917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_93
+      rect:
+        serializedVersion: 2
+        x: 2620
+        y: 396
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b672a85a5580a20800000000000000
+      internalID: 3028764918882462557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_94
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 353
+        width: 66
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593ec00cda8bc9d90800000000000000
+      internalID: -7089588656997080171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_95
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 363
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfdfa88f2ba16db0800000000000000
+      internalID: -4800367507155198021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_96
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 353
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002a7f3eea4a0a9e0800000000000000
+      internalID: -1612107595542715904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_97
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 368
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06f8b0373ba71f40800000000000000
+      internalID: 5699212106989630990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_98
+      rect:
+        serializedVersion: 2
+        x: 2620
+        y: 368
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a21c9d1e834690a0800000000000000
+      internalID: -6875233503473298782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_99
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 74
+        width: 90
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b540ad9fb023a010800000000000000
+      internalID: 1198837933166052793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_100
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 74
+        width: 74
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9de43327ff5bc30800000000000000
+      internalID: 4374683479012465108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_101
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 74
+        width: 64
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb3d746bb6605820800000000000000
+      internalID: 2904934714684816346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_102
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 74
+        width: 68
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3eaa1b671864e590800000000000000
+      internalID: -7645871817577812422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_103
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 74
+        width: 66
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d4cc23b7908f2b0800000000000000
+      internalID: -5550676115996258942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_104
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 72
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5192a9f99bdb2c0800000000000000
+      internalID: -4414167964615895626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_105
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 52
+        width: 114
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42b63850dfac4480800000000000000
+      internalID: -8913556253105016246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_106
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 46
+        width: 114
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8d68696e1afd540800000000000000
+      internalID: 5034920920163473573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_107
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 48
+        width: 114
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adb35587bdbcd510800000000000000
+      internalID: 1575342565586353574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_108
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 90
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdd3f3448db647e0800000000000000
+      internalID: -1781528226805064250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_109
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 55
+        width: 90
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1363b9cd3742070800000000000000
+      internalID: 8080711022743531972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_110
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 75
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b66e0a911ed69780800000000000000
+      internalID: -8676503464902236491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_111
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 61
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fc5b6369eb868d0800000000000000
+      internalID: -2852820811566952617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_attack_112
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 61
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bf4cdc2fd2ca610800000000000000
+      internalID: 1633731285686221621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant_attack_0: -8558029844899412440
+      Giant_attack_1: -7656631392993245290
+      Giant_attack_10: -2900474812328737507
+      Giant_attack_100: 4374683479012465108
+      Giant_attack_101: 2904934714684816346
+      Giant_attack_102: -7645871817577812422
+      Giant_attack_103: -5550676115996258942
+      Giant_attack_104: -4414167964615895626
+      Giant_attack_105: -8913556253105016246
+      Giant_attack_106: 5034920920163473573
+      Giant_attack_107: 1575342565586353574
+      Giant_attack_108: -1781528226805064250
+      Giant_attack_109: 8080711022743531972
+      Giant_attack_11: 6762305379609135659
+      Giant_attack_110: -8676503464902236491
+      Giant_attack_111: -2852820811566952617
+      Giant_attack_112: 1633731285686221621
+      Giant_attack_12: 7108493582189701784
+      Giant_attack_13: -6510884728015271130
+      Giant_attack_14: -1010126667568606250
+      Giant_attack_15: -4502034869728213513
+      Giant_attack_16: -5170299803118917401
+      Giant_attack_17: 2334066990534584345
+      Giant_attack_18: -2263575676951898992
+      Giant_attack_19: -7520311191668470355
+      Giant_attack_2: 1466204879861079045
+      Giant_attack_20: -8850590991039388547
+      Giant_attack_21: -598780469865433273
+      Giant_attack_22: 1560065940997513168
+      Giant_attack_23: -7854319553500528651
+      Giant_attack_24: 287559655309630529
+      Giant_attack_25: -3152619822662266290
+      Giant_attack_26: -4999391847442209685
+      Giant_attack_27: -7177954834425580110
+      Giant_attack_28: -4771581966514095415
+      Giant_attack_29: -3240605622753769073
+      Giant_attack_3: 4973048321055935232
+      Giant_attack_30: 3560303698939115395
+      Giant_attack_31: 1765615358574575713
+      Giant_attack_32: -3729478016615740921
+      Giant_attack_33: -7142612620162940157
+      Giant_attack_34: -5762713316798261225
+      Giant_attack_35: 5140836134865445781
+      Giant_attack_36: 85164568963151494
+      Giant_attack_37: 6409196088479150373
+      Giant_attack_38: 4810279924493767628
+      Giant_attack_39: 2051969599423975817
+      Giant_attack_4: 5470873611917958641
+      Giant_attack_40: -4269140252372741079
+      Giant_attack_41: 7481890885213874433
+      Giant_attack_42: -6309402319516155527
+      Giant_attack_43: -2031517769087490786
+      Giant_attack_44: 695637227194691206
+      Giant_attack_45: -6058045813454867922
+      Giant_attack_46: -5787458288384713936
+      Giant_attack_47: -8117683937193291637
+      Giant_attack_48: -3396890648080658296
+      Giant_attack_49: 6592517934527287093
+      Giant_attack_5: -7637044838826907160
+      Giant_attack_50: 3441071455523034188
+      Giant_attack_51: 7921754078579998906
+      Giant_attack_52: 5610766806708389845
+      Giant_attack_53: -5615563061823210490
+      Giant_attack_54: -5494707169516456225
+      Giant_attack_55: 7272019962146432207
+      Giant_attack_56: 8615026968359010571
+      Giant_attack_57: 5875953468579644754
+      Giant_attack_58: 3031890532314898969
+      Giant_attack_59: -5640649656867227886
+      Giant_attack_6: 1586248314811581090
+      Giant_attack_60: -886156426913676183
+      Giant_attack_61: -8107583447792027491
+      Giant_attack_62: -7766205905359222661
+      Giant_attack_63: 2980281666858591503
+      Giant_attack_64: -3584173965768994944
+      Giant_attack_65: -477887531738177120
+      Giant_attack_66: 2872475489321457612
+      Giant_attack_67: 8297647866918230612
+      Giant_attack_68: 6262030924309787524
+      Giant_attack_69: 6600366795434251899
+      Giant_attack_7: 1000790374445535250
+      Giant_attack_70: 5610146528564908317
+      Giant_attack_71: -1391015630089990111
+      Giant_attack_72: -4847111356944384252
+      Giant_attack_73: -3540815092200285877
+      Giant_attack_74: -8976341026584162594
+      Giant_attack_75: 4053370900333795461
+      Giant_attack_76: -9016243616228632621
+      Giant_attack_77: 1550194364922196863
+      Giant_attack_78: 3844998120184090993
+      Giant_attack_79: 3661369521777225487
+      Giant_attack_8: 2814417847701052693
+      Giant_attack_80: 654153951909336084
+      Giant_attack_81: -2213998203470025141
+      Giant_attack_82: -7583681864456080505
+      Giant_attack_83: 8971353572009126274
+      Giant_attack_84: -2093692960181169897
+      Giant_attack_85: 7765801120270263960
+      Giant_attack_86: 442271972087081416
+      Giant_attack_87: 6258797225223531279
+      Giant_attack_88: -7394402519493119150
+      Giant_attack_89: 8389102948987223934
+      Giant_attack_9: 5208317965460946390
+      Giant_attack_90: 2980765803906203134
+      Giant_attack_91: 7203024941000082535
+      Giant_attack_92: 7322490839955975917
+      Giant_attack_93: 3028764918882462557
+      Giant_attack_94: -7089588656997080171
+      Giant_attack_95: -4800367507155198021
+      Giant_attack_96: -1612107595542715904
+      Giant_attack_97: 5699212106989630990
+      Giant_attack_98: -6875233503473298782
+      Giant_attack_99: 1198837933166052793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

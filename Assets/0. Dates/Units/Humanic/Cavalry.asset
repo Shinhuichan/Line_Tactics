@@ -21,13 +21,16 @@ MonoBehaviour:
     \uC5F0\uAD6C \uC2DC \uD0C0\uACA9 \uD6C4 \uC989\uC2DC \uC774\uD0C8\uD558\uB294
     \uC804\uC220\uB85C \uC801\uC758 \uC9C4\uD615\uC744 \uD6A8\uACFC\uC801\uC73C\uB85C
     \uBD95\uAD34\uC2DC\uD0B5\uB2C8\uB2E4."
-  icon: {fileID: -752331211, guid: 8e72892133560e74ca42951c47672f5e, type: 3}
+  icon: {fileID: 21300000, guid: eb609b9461e030a4e99ce57dc540a5ad, type: 3}
+  worldSprite: {fileID: 0}
   isRangedUnit: 0
   isFlyingUnit: 0
   isMechanical: 0
+  constructionTime: 10
   ironCost: 100
   oilCost: 15
   hp: 165
+  shield: 0
   defense: 5
   moveSpeed: 2.5
   attackRange: 0.5

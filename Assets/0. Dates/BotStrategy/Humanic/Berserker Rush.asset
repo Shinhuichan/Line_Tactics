@@ -32,7 +32,7 @@ MonoBehaviour:
     \uAC83\uC774 \uBAA9\uD45C\uC785\uB2C8\uB2E4."
   fallbackStrategy: {fileID: 11400000, guid: 2219e608fbf15e14b950383784b10999, type: 2}
   transitionTimeLimit: 0
-  switchOnAttackFailure: 0
+  switchOnAttackFailure: 1
   openingBuildOrder:
   - stepType: 0
     unitType: 4
@@ -80,6 +80,11 @@ MonoBehaviour:
     count: 1
     upgradeData: {fileID: 0}
     weight: 2.5
+  - stepType: 0
+    unitType: 10
+    count: 1
+    upgradeData: {fileID: 0}
+    weight: 5
   expansionBaseWeight: 1
   expansionSensitivity: 0.6
   attackWaves:

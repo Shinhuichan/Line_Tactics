@@ -29,6 +29,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
 
     void Update()
     {
+        if (Versus.Puppet) return;
         // 철제 자동 회복 로직
         if (currentIron < maxIron)
         {
@@ -40,8 +41,9 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                 // 🏰 [신규] 농성 모드 시 자원 수급량 5배 증가
                 int amountToAdd = ironRegenAmount;
                 
-                if (TacticalCommandManager.I != null && 
-                    TacticalCommandManager.I.currentState == TacticalState.Siege)
+                // 방향별 버티기는 양쪽을 다 걸었을 때만 (한쪽만 걸고 다른 쪽에서 싸우며 벌 수 없게)
+                if (LaneHold.Both("Player") || (TacticalCommandManager.I != null && 
+                    TacticalCommandManager.I.currentState == TacticalState.Siege))
                 {
                     amountToAdd *= 5;
                     
@@ -49,6 +51,7 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
                     // Debug.Log("농성 보너스: 자원 수급 5배!");
                 }
 
+                MatchStats.Gather("Player", amountToAdd, 0);
                 currentIron += amountToAdd;
                 if (currentIron > maxIron) currentIron = maxIron;
                 UpdateUI();
@@ -63,6 +66,17 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
     }
 
     // 💸 자원 소비
+    private int baseIron, baseOil;
+
+    // 보관량을 처음 크기의 bonus 비율만큼 늘린다.
+    public void Expand(float bonus)
+    {
+        if (baseIron == 0) { baseIron = maxIron; baseOil = maxOil; }
+        maxIron += Mathf.RoundToInt(baseIron * bonus);
+        maxOil += Mathf.RoundToInt(baseOil * bonus);
+        UpdateUI();
+    }
+
     public void SpendResource(int iron, int oil)
     {
         currentIron -= iron;
@@ -86,6 +100,14 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
         {
             // 화면 중앙 상단쯤에 텍스트 띄우기 등의 연출 가능
         }
+    }
+
+    // 상대 PC와 관전 화면: 호스트가 보낸 값
+    public void Mirror(int iron, int oil)
+    {
+        currentIron = iron;
+        currentOil = oil;
+        UpdateUI();
     }
 
     void UpdateUI()

@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 349b31a6bdf2e4d4e8a187b4b75255f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1615119207767598744
+    second: Healer_walk_0
+  - first:
+      213: 1068332234529040535
+    second: Healer_walk_1
+  - first:
+      213: -8383127217648525293
+    second: Healer_walk_2
+  - first:
+      213: 4424713892418723633
+    second: Healer_walk_3
+  - first:
+      213: 4428919503550121292
+    second: Healer_walk_4
+  - first:
+      213: 5630169057598145074
+    second: Healer_walk_5
+  - first:
+      213: 5217891828139414059
+    second: Healer_walk_6
+  - first:
+      213: 2782007665006714483
+    second: Healer_walk_7
+  - first:
+      213: -6655136183960636758
+    second: Healer_walk_8
+  - first:
+      213: -6936738389664397662
+    second: Healer_walk_9
+  - first:
+      213: 5531924771629517628
+    second: Healer_walk_10
+  - first:
+      213: -3550913822098580533
+    second: Healer_walk_11
+  - first:
+      213: -6486167478980054165
+    second: Healer_walk_12
+  - first:
+      213: 1026196259349718676
+    second: Healer_walk_13
+  - first:
+      213: -6352237878677384374
+    second: Healer_walk_14
+  - first:
+      213: 1917745964892900407
+    second: Healer_walk_15
+  - first:
+      213: 3156070763482146551
+    second: Healer_walk_16
+  - first:
+      213: 1443689336328657081
+    second: Healer_walk_17
+  - first:
+      213: -5314281986347833485
+    second: Healer_walk_18
+  - first:
+      213: 6007320816656713838
+    second: Healer_walk_19
+  - first:
+      213: 6060027179804018382
+    second: Healer_walk_20
+  - first:
+      213: 2584175652980507783
+    second: Healer_walk_21
+  - first:
+      213: 5480249646899109739
+    second: Healer_walk_22
+  - first:
+      213: -3375553906719773469
+    second: Healer_walk_23
+  - first:
+      213: -6820060696507698667
+    second: Healer_walk_24
+  - first:
+      213: 3601271309989725989
+    second: Healer_walk_25
+  - first:
+      213: -1547192706338929199
+    second: Healer_walk_26
+  - first:
+      213: -5484409939091330506
+    second: Healer_walk_27
+  - first:
+      213: -1962788210796372703
+    second: Healer_walk_28
+  - first:
+      213: -2905730638309496597
+    second: Healer_walk_29
+  - first:
+      213: -1375850893177583751
+    second: Healer_walk_30
+  - first:
+      213: 7607781638941502570
+    second: Healer_walk_31
+  - first:
+      213: -7991636378351847721
+    second: Healer_walk_32
+  - first:
+      213: -6640328184777527831
+    second: Healer_walk_33
+  - first:
+      213: -7019522544114273767
+    second: Healer_walk_34
+  - first:
+      213: 5548650182986090375
+    second: Healer_walk_35
+  - first:
+      213: 8093873446099514434
+    second: Healer_walk_36
+  - first:
+      213: 3801145310625634246
+    second: Healer_walk_37
+  - first:
+      213: -8021523684058352505
+    second: Healer_walk_38
+  - first:
+      213: 9130365463419146464
+    second: Healer_walk_39
+  - first:
+      213: 6842749821527629684
+    second: Healer_walk_40
+  - first:
+      213: -8653808684765375840
+    second: Healer_walk_41
+  - first:
+      213: -2577623751782364513
+    second: Healer_walk_42
+  - first:
+      213: 4688083860476367412
+    second: Healer_walk_43
+  - first:
+      213: 1947302178506211007
+    second: Healer_walk_44
+  - first:
+      213: 6374634808976067689
+    second: Healer_walk_45
+  - first:
+      213: -4703428084446849382
+    second: Healer_walk_46
+  - first:
+      213: -107713021323242603
+    second: Healer_walk_47
+  - first:
+      213: -7033124484182990369
+    second: Healer_walk_48
+  - first:
+      213: -6954121274348942940
+    second: Healer_walk_49
+  - first:
+      213: 7853537712124894939
+    second: Healer_walk_50
+  - first:
+      213: -1026253720918138165
+    second: Healer_walk_51
+  - first:
+      213: -2838640360008826069
+    second: Healer_walk_52
+  - first:
+      213: -109385680547553944
+    second: Healer_walk_53
+  - first:
+      213: -4772796762630117542
+    second: Healer_walk_54
+  - first:
+      213: -4277912304118906693
+    second: Healer_walk_55
+  - first:
+      213: -5919226253000332434
+    second: Healer_walk_56
+  - first:
+      213: 1699316103498783397
+    second: Healer_walk_57
+  - first:
+      213: 7233501327703814145
+    second: Healer_walk_58
+  - first:
+      213: 3683098221603265500
+    second: Healer_walk_59
+  - first:
+      213: 6368315631931443591
+    second: Healer_walk_60
+  - first:
+      213: -3031537761574564113
+    second: Healer_walk_61
+  - first:
+      213: 1493950555774987894
+    second: Healer_walk_62
+  - first:
+      213: -5416884903980436258
+    second: Healer_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healer_walk_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1150
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896e5e8bc5e0a6610800000000000000
+      internalID: 1615119207767598744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1152
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798e33dc18a73de00800000000000000
+      internalID: 1068332234529040535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1154
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310a625163629ab80800000000000000
+      internalID: -8383127217648525293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1154
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f9a5e87ddb76d30800000000000000
+      internalID: 4424713892418723633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_4
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1150
+        width: 59
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4587e3b2dea67d30800000000000000
+      internalID: 4428919503550121292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_5
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1152
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232888f8de0622e40800000000000000
+      internalID: 5630169057598145074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1154
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22d9acd8fca96840800000000000000
+      internalID: 5217891828139414059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1154
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e932b4b3dab9620800000000000000
+      internalID: 2782007665006714483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_8
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 993
+        width: 49
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa27d2fa6e434a3a0800000000000000
+      internalID: -6655136183960636758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_9
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 993
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a60d30ef21cbbf90800000000000000
+      internalID: -6936738389664397662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_10
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 993
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b4929354855cc40800000000000000
+      internalID: 5531924771629517628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_11
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 993
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb1acd31be98bec0800000000000000
+      internalID: -3550913822098580533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_12
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 991
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f3b50b018cf5a0800000000000000
+      internalID: -6486167478980054165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_13
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 992
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496ef549f08cd3e00800000000000000
+      internalID: 1026196259349718676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 993
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4357a01e4158d7a0800000000000000
+      internalID: -6352237878677384374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 993
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c41ee5bc33d9a10800000000000000
+      internalID: 1917745964892900407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_16
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 833
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6695743ad9ccb20800000000000000
+      internalID: 3156070763482146551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_17
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b893e96dc3090410800000000000000
+      internalID: 1443689336328657081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_18
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 833
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377ea7f80b0ef36b0800000000000000
+      internalID: -5314281986347833485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_19
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6802a0647a4e5350800000000000000
+      internalID: 6007320816656713838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_20
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 833
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec64e65dc9a891450800000000000000
+      internalID: 6060027179804018382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_21
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784cd199016dcd320800000000000000
+      internalID: 2584175652980507783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 833
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f91eba402cd0c40800000000000000
+      internalID: 5480249646899109739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec29c53b9f9721d0800000000000000
+      internalID: -3375553906719773469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_24
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 673
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5123e064ee64a51a0800000000000000
+      internalID: -6820060696507698667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_25
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 673
+        width: 63
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5274eb31d294af130800000000000000
+      internalID: 3601271309989725989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_26
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 673
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5c7935e64478ae0800000000000000
+      internalID: -1547192706338929199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_27
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 673
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ae6d1d73673e3b0800000000000000
+      internalID: -5484409939091330506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_28
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 673
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d58268586c2c4e0800000000000000
+      internalID: -1962788210796372703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_29
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 673
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8e7923165cca7d0800000000000000
+      internalID: -2905730638309496597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 673
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9770f38f6eef7ece0800000000000000
+      internalID: -1375850893177583751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 673
+        width: 63
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ce8d5c715449960800000000000000
+      internalID: 7607781638941502570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_32
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 512
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6bf3e2e01081190800000000000000
+      internalID: -7991636378351847721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_33
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 514
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed225aa2b0d8d3a0800000000000000
+      internalID: -6640328184777527831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_34
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 514
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912f839ef65a59e90800000000000000
+      internalID: -7019522544114273767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_35
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 514
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787cac381f3c00d40800000000000000
+      internalID: 5548650182986090375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_36
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 512
+        width: 59
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2447abb1407335070800000000000000
+      internalID: 8093873446099514434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_37
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 514
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c79b7b458160c430800000000000000
+      internalID: 3801145310625634246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 514
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784b15e85b2dda090800000000000000
+      internalID: -8021523684058352505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 514
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0d794a30395be70800000000000000
+      internalID: 9130365463419146464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_40
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 353
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f950f45b456fe50800000000000000
+      internalID: 6842749821527629684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_41
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a29e5ed9de77e780800000000000000
+      internalID: -8653808684765375840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_42
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a0766cad07a3cd0800000000000000
+      internalID: -2577623751782364513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_43
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4329fecbe6b6f0140800000000000000
+      internalID: 4688083860476367412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_44
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 353
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbef43c9305360b10800000000000000
+      internalID: 1947302178506211007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_45
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ccbd1a590477850800000000000000
+      internalID: 6374634808976067689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9613f7b3111abeb0800000000000000
+      internalID: -4703428084446849382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 353
+        width: 49
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593185ae393518ef0800000000000000
+      internalID: -107713021323242603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_48
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 193
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1ab237b82556e90800000000000000
+      internalID: -7033124484182990369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_49
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9c175ab8ffd7f90800000000000000
+      internalID: -6954121274348942940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_50
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 193
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde965970fe5dfc60800000000000000
+      internalID: 7853537712124894939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_51
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 193
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2604b9da302c1f0800000000000000
+      internalID: -1026253720918138165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_52
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 193
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b234690e1af1b98d0800000000000000
+      internalID: -2838640360008826069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_53
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 193
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dd2779d426b7ef0800000000000000
+      internalID: -109385680547553944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 193
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a572c4ab1ae93cdb0800000000000000
+      internalID: -4772796762630117542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 193
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb048bcbc6dc1a4c0800000000000000
+      internalID: -4277912304118906693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_56
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 31
+        width: 60
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bafb4951faadda0800000000000000
+      internalID: -5919226253000332434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_57
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 32
+        width: 63
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa55262efe259710800000000000000
+      internalID: 1699316103498783397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_58
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 33
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1003a10022f826460800000000000000
+      internalID: 7233501327703814145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_59
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 33
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb1983915efc1330800000000000000
+      internalID: 3683098221603265500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_60
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 33
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78947d2935dc06850800000000000000
+      internalID: 6368315631931443591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_61
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 33
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee4a26b770dde5d0800000000000000
+      internalID: -3031537761574564113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 33
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e27fc7d149bb410800000000000000
+      internalID: 1493950555774987894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 33
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4f11531eb53d4b0800000000000000
+      internalID: -5416884903980436258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healer_walk_0: 1615119207767598744
+      Healer_walk_1: 1068332234529040535
+      Healer_walk_10: 5531924771629517628
+      Healer_walk_11: -3550913822098580533
+      Healer_walk_12: -6486167478980054165
+      Healer_walk_13: 1026196259349718676
+      Healer_walk_14: -6352237878677384374
+      Healer_walk_15: 1917745964892900407
+      Healer_walk_16: 3156070763482146551
+      Healer_walk_17: 1443689336328657081
+      Healer_walk_18: -5314281986347833485
+      Healer_walk_19: 6007320816656713838
+      Healer_walk_2: -8383127217648525293
+      Healer_walk_20: 6060027179804018382
+      Healer_walk_21: 2584175652980507783
+      Healer_walk_22: 5480249646899109739
+      Healer_walk_23: -3375553906719773469
+      Healer_walk_24: -6820060696507698667
+      Healer_walk_25: 3601271309989725989
+      Healer_walk_26: -1547192706338929199
+      Healer_walk_27: -5484409939091330506
+      Healer_walk_28: -1962788210796372703
+      Healer_walk_29: -2905730638309496597
+      Healer_walk_3: 4424713892418723633
+      Healer_walk_30: -1375850893177583751
+      Healer_walk_31: 7607781638941502570
+      Healer_walk_32: -7991636378351847721
+      Healer_walk_33: -6640328184777527831
+      Healer_walk_34: -7019522544114273767
+      Healer_walk_35: 5548650182986090375
+      Healer_walk_36: 8093873446099514434
+      Healer_walk_37: 3801145310625634246
+      Healer_walk_38: -8021523684058352505
+      Healer_walk_39: 9130365463419146464
+      Healer_walk_4: 4428919503550121292
+      Healer_walk_40: 6842749821527629684
+      Healer_walk_41: -8653808684765375840
+      Healer_walk_42: -2577623751782364513
+      Healer_walk_43: 4688083860476367412
+      Healer_walk_44: 1947302178506211007
+      Healer_walk_45: 6374634808976067689
+      Healer_walk_46: -4703428084446849382
+      Healer_walk_47: -107713021323242603
+      Healer_walk_48: -7033124484182990369
+      Healer_walk_49: -6954121274348942940
+      Healer_walk_5: 5630169057598145074
+      Healer_walk_50: 7853537712124894939
+      Healer_walk_51: -1026253720918138165
+      Healer_walk_52: -2838640360008826069
+      Healer_walk_53: -109385680547553944
+      Healer_walk_54: -4772796762630117542
+      Healer_walk_55: -4277912304118906693
+      Healer_walk_56: -5919226253000332434
+      Healer_walk_57: 1699316103498783397
+      Healer_walk_58: 7233501327703814145
+      Healer_walk_59: 3683098221603265500
+      Healer_walk_6: 5217891828139414059
+      Healer_walk_60: 6368315631931443591
+      Healer_walk_61: -3031537761574564113
+      Healer_walk_62: 1493950555774987894
+      Healer_walk_63: -5416884903980436258
+      Healer_walk_7: 2782007665006714483
+      Healer_walk_8: -6655136183960636758
+      Healer_walk_9: -6936738389664397662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

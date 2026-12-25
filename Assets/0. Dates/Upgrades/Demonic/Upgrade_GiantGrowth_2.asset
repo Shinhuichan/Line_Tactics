@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_GiantGrowth_2
   upgradeName: "\uAC70\uB300\uD654 II"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: edc3ccf0ca90241468e6dffebf573dae, type: 3}
   description: "\uAC70\uC778\uBCD1\uC774 \uB354\uC6B1 \uAC70\uB300\uD574\uC9D1\uB2C8\uB2E4."
   raceRequirement: 1
   isCommonUpgrade: 0
@@ -23,6 +23,8 @@ MonoBehaviour:
   researchTime: 0
   preRequisites:
   - {fileID: 11400000, guid: 271161bb4e52ff34a9aa255f2b50781b, type: 2}
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 111
   effectType: 1

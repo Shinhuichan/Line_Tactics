@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public class EnemyTacticsManager : MonoBehaviour
@@ -65,6 +65,18 @@ public class EnemyTacticsManager : MonoBehaviour
     void UpdateFrontline()
     {
         // 1. 건설 중인 아군 기지가 있는지 먼저 확인 (최우선 순위)
+        if (currentState == TacticalState.Defend && Difficulty.Defends(1))
+        {
+            BaseController threatened = BotHelpers.FindThreatenedBase(brain.myTeamTag);
+            if (threatened != null)
+            {
+                currentFrontBase = threatened;
+                enemyFrontLinePos = threatened.transform.position;
+                RallyTroopsToFrontline();
+                return;
+            }
+        }
+
         BaseController constructionBase = null;
         foreach (var baseCtrl in BaseController.activeBases)
         {
@@ -129,17 +141,16 @@ public class EnemyTacticsManager : MonoBehaviour
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag)) continue;
+            if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag) || unit.mate) continue;
             
-            if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
-            if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse) continue;
+            if (UnitKinds.IsWorker(unit.unitType)) continue;
+            if (UnitKinds.IsFixed(unit.unitType)) continue;
 
             float distToFront = Vector3.Distance(unit.transform.position, enemyFrontLinePos);
             
             if (distToFront > 8.0f) 
             {
-                Vector3 rallyPoint = enemyFrontLinePos + (Vector3)Random.insideUnitCircle * 4.0f;
-                unit.SetStateToAttackMove(rallyPoint);
+                unit.SetStateToAttackMove(unit.DefendPosition(currentFrontBase.transform));
             }
         }
     }
@@ -153,6 +164,16 @@ public class EnemyTacticsManager : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (!Difficulty.Ready(1) || StrategyDirector.Regrouping(1)) return false;
+        if (wave.requiredArmy > 0)
+        {
+            int army = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.mate && !u.IsStaticUnit &&
+                    !UnitKinds.IsWorker(u.unitType)) army++;
+            if (army < Difficulty.AttackArmy(1, wave.requiredArmy)) return false;
+        }
+
         // 1. 유닛 수량 충족 여부 확인
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)
         {
@@ -181,7 +202,16 @@ public class EnemyTacticsManager : MonoBehaviour
         currentRetreatThreshold = wave.retreatThreshold;
 
         LaunchAllOutAttack();
+        Difficulty.Used(1);
         return true;
+    }
+
+    public void Retreat()
+    {
+        if (EnemyCommandManager.I != null) EnemyCommandManager.I.SetState(TacticalState.Defend);
+        // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && unit.CompareTag(brain.myTeamTag) && !unit.mate) unit.CancelAttackMove();
     }
 
     void LaunchAllOutAttack()
@@ -194,10 +224,10 @@ public class EnemyTacticsManager : MonoBehaviour
 
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
-                if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave && 
-                    unit.unitType != UnitType.BaseArcher && unit.unitType != UnitType.BaseCorpse)
+                if (!UnitKinds.IsWorker(unit.unitType) && 
+                    !UnitKinds.IsFixed(unit.unitType))
                 {
                     Vector3 target = brain.scout.primaryTargetPos;
                     unit.SetStateToAttackMove(target);
@@ -224,8 +254,15 @@ public class EnemyTacticsManager : MonoBehaviour
             {
                  Debug.Log($"🏳️ [EnemyBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
                  
+                 StrategyDirector.FellBack(1);
                  if (EnemyCommandManager.I != null)
                     EnemyCommandManager.I.SetState(TacticalState.Defend);
+
+                 // 적 기지로 향하던 공격 이동을 취소해야 실제로 돌아온다.
+                 foreach (var unit in UnitController.activeUnits)
+                 {
+                     if (unit != null && unit.CompareTag(brain.myTeamTag) && !unit.mate) unit.CancelAttackMove();
+                 }
             }
             return;
         }
@@ -277,9 +314,9 @@ public class EnemyTacticsManager : MonoBehaviour
         float total = 0f;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
             }
         }
@@ -288,7 +325,7 @@ public class EnemyTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
+        if (UnitKinds.IsFixed(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;
@@ -300,7 +337,7 @@ public class EnemyTacticsManager : MonoBehaviour
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead && unit.unitType == type)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead && unit.unitType == type)
             {
                 count++;
             }

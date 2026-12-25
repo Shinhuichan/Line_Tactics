@@ -86,7 +86,7 @@ public class PlayerScoutManager : MonoBehaviour
     // ⚡ [수정] 성채 유닛(장궁병, 시체병) 완전 제외
     float CalculateUnitPower(UnitController unit)
     {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
+        if (UnitKinds.IsFixed(unit.unitType))
         {
             return 0f; 
         }

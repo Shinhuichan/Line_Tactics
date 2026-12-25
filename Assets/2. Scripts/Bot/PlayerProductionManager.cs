@@ -9,17 +9,23 @@ public class PlayerProductionManager : MonoBehaviour
     private Queue<BuildStep> buildQueue = new Queue<BuildStep>();
     
     private float spawnTimer = 0f;
-    private const float SPAWN_INTERVAL = 2.0f; 
+    private const float SPAWN_INTERVAL = 1.0f; // 적 보통 난이도와 같은 행동 간격 
     private int myWorkerId = -1;
 
     private float economyTimer = 0f;
     private const float ECONOMY_CHECK_INTERVAL = 1.0f; 
+
+    private WorkerCare care;
+    private float workerTimer;
+    private bool savingForWorker, savingForBase, guarding;
+    public WorkerCare Workers => care;
 
     public void Initialize(PlayerBot bot)
     {
         this.brain = bot;
         buildQueue.Clear();
         IdentifyMyWorkerType();
+        care = null;
     }
 
     private void OnEnable()
@@ -35,7 +41,7 @@ public class PlayerProductionManager : MonoBehaviour
     // 🛑 [문제 해결] 건설 완료 이벤트 핸들러
     private void OnBaseBuiltHandler(BaseController builtBase)
     {
-        if (!builtBase.CompareTag(brain.myTeamTag)) return;
+        if (brain == null || !builtBase.CompareTag(brain.myTeamTag)) return; // 사람이 지휘하는 편은 봇을 켜지 않는다
 
         // 코루틴으로 한 박자 늦게 명령을 내려서, WorkerAbility의 Idle 전환을 덮어씀
         StartCoroutine(AssignWorkerToMineRoutine(builtBase));
@@ -84,31 +90,54 @@ public class PlayerProductionManager : MonoBehaviour
         Debug.Log("[PlayerProduction] 🧹 Build Queue Cleared! (Strategy Switch)");
     }
 
+    // 일꾼은 전략의 생산 순서와 따로, 병력보다 먼저 챙긴다.
+    private void CareForWorkers()
+    {
+        RoadWorks.BotTick(brain.myTeamTag);
+        WorkerBalance.Run(brain.myTeamTag); // 고갈에 맞춰 철재·기름 인원을 다시 나눈다
+        CareForWorkerCount();
+    }
+
+    private void CareForWorkerCount()
+    {
+        if (brain.Strategy == null) return;
+        if (care == null) care = new WorkerCare(brain.myTeamTag);
+        care.Manage(brain.Strategy.idealWorkerCount);
+        workerTimer += Time.deltaTime;
+        if (workerTimer < 0.5f) return;
+        workerTimer = 0f;
+        if (brain.autoPlay) CastleCare.Run(brain.myTeamTag);
+        if (brain.autoPlay) SurrenderCare.Run(brain.myTeamTag, care.Count);
+        if (brain.autoPlay && Difficulty.Researches(0)) RaceUpgrades.BotStorage(brain.myTeamTag);
+        savingForBase = brain.autoPlay && ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
+        bool mayHire = !savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag);
+        savingForWorker = care.Produce(brain.Strategy.idealWorkerCount, (UnitType)myWorkerId, mayHire, out bool bought) && !savingForBase;
+        if (bought) {  }
+        guarding = brain.autoPlay && BotHelpers.Threatened(brain.myTeamTag);
+        if (guarding) savingForWorker = savingForBase = false;
+    }
+
     public void OnUpdate()
     {
+        CareForWorkers();
         ProcessProductionQueue();
         ProcessEconomyBalancing();
     }
 
     void IdentifyMyWorkerType()
     {
-        myWorkerId = (int)UnitType.Worker;
-        if (brain.Strategy != null && brain.Strategy.openingBuildOrder.Count > 0)
-        {
-            if ((int)brain.Strategy.openingBuildOrder[0].unitType >= 100)
-                myWorkerId = (int)UnitType.Slave;
-        }
+        myWorkerId = (int)UnitKinds.Worker(GameManager.I != null ? GameManager.I.playerRace : UnitRace.Humanic);
     }
 
     public void EnqueueStep(BuildStep step)
     {
-        buildQueue.Enqueue(step);
+        buildQueue.Enqueue(BotHelpers.Useful(step, brain.myTeamTag));
     }
 
     private void ProcessProductionQueue()
     {
         spawnTimer += Time.deltaTime;
-        if (spawnTimer < SPAWN_INTERVAL) return;
+        if (spawnTimer < (brain.autoPlay ? Difficulty.Interval(0) : SPAWN_INTERVAL)) return;
 
         int reservedIron = 0;
         int reservedOil = 0;
@@ -120,11 +149,32 @@ public class PlayerProductionManager : MonoBehaviour
         if (buildQueue.Count > 0)
         {
             BuildStep nextStep = buildQueue.Peek();
+            // 막아야 하는데 다음 것을 당장 살 수 없으면 대기열은 두고 기름 안 드는 병력을 먼저 뽑는다.
+            if (guarding && !(nextStep.stepType == BuildStepType.Unit && CanAffordUnit((int)nextStep.unitType)))
+            {
+                var guard = BotHelpers.GuardUnit(brain.myTeamTag);
+                if (CanAffordUnit((int)guard) && !SpawnManager.I.IsPopulationFull(brain.myTeamTag, guard) && TryPurchaseUnit((int)guard)) spawnTimer = 0f;
+                return;
+            }
+            if ((savingForWorker || savingForBase) && nextStep.stepType != BuildStepType.Expansion) return;
             bool isSuccess = false;
             string teamTag = brain.myTeamTag; 
 
             if (nextStep.stepType == BuildStepType.Unit)
             {
+                // 인구가 가득 찼으면 건너뛴다. 그러지 않으면 뒤의 확장과 연구가 막힌다.
+                if (SpawnManager.I != null && SpawnManager.I.IsPopulationFull(teamTag, nextStep.unitType))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
+
+                if (BotHelpers.IsNeverAffordable(nextStep.unitType, teamTag))
+                {
+                    buildQueue.Dequeue();
+                    return;
+                }
+
                 if (CanAffordUnit((int)nextStep.unitType))
                 {
                     if (TryPurchaseUnit((int)nextStep.unitType)) isSuccess = true;
@@ -132,7 +182,7 @@ public class PlayerProductionManager : MonoBehaviour
             }
             else if (nextStep.stepType == BuildStepType.Upgrade)
             {
-                if (nextStep.upgradeData != null)
+                if (nextStep.upgradeData != null && (!brain.autoPlay || Difficulty.Researches(0)))
                 {
                     if (UpgradeManager.I.IsUnlocked(nextStep.upgradeData, teamTag) ||
                         UpgradeManager.I.IsResearching(nextStep.upgradeData, teamTag))
@@ -186,6 +236,15 @@ public class PlayerProductionManager : MonoBehaviour
                 }
             }
 
+            // 기름을 기다리는 동안 남는 철은 놀리지 않고 철만 드는 병력에 쓴다.
+            if (!isSuccess && nextStep.stepType != BuildStepType.Expansion &&
+                BotHelpers.SpareUnit(teamTag, reservedIron, reservedOil, out var spare) && TryPurchaseUnit((int)spare))
+            {
+                spawnTimer = 0f;
+                Difficulty.Used(0);
+                return;
+            }
+
             if (isSuccess)
             {
                 buildQueue.Dequeue();
@@ -194,31 +253,6 @@ public class PlayerProductionManager : MonoBehaviour
             }
         }
 
-        if (brain.IsOpeningFinished && NeedMoreWorkers())
-        {
-            UnitData workerData = SpawnManager.I.GetUnitDataByType((UnitType)myWorkerId);
-            if (workerData != null)
-            {
-                int workerIron = workerData.ironCost;
-                int workerOil = workerData.oilCost;
-
-                bool hasSafeResources = false;
-                if (ResourceManager.I != null)
-                {
-                    bool safeIron = ResourceManager.I.currentIron >= (workerIron + reservedIron);
-                    bool safeOil = ResourceManager.I.currentOil >= (workerOil + reservedOil);
-                    hasSafeResources = safeIron && safeOil;
-                }
-
-                if (hasSafeResources && buildQueue.Count < 3)
-                {
-                    if (TryPurchaseUnit(myWorkerId))
-                    {
-                        spawnTimer = 0f;
-                    }
-                }
-            }
-        }
     }
 
     void CalculateStepCost(BuildStep step, out int iron, out int oil)
@@ -346,21 +380,6 @@ public class PlayerProductionManager : MonoBehaviour
         UnitData data = SpawnManager.I.GetUnitDataByType((UnitType)unitId);
         if (data == null) return false;
         return ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
-    }
-
-    bool NeedMoreWorkers()
-    {
-        if (brain.Strategy == null) return false;
-        int currentWorkers = 0;
-        foreach (var unit in UnitController.activeUnits)
-        {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
-            {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave)
-                    currentWorkers++;
-            }
-        }
-        return currentWorkers < brain.Strategy.idealWorkerCount;
     }
 
     public bool TryPurchaseUnit(int unitId)

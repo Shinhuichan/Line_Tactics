@@ -1,0 +1,2483 @@
+fileFormatVersion: 2
+guid: 2228da8927f00a141a8d4c30a7e1e83e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3115447403043610974
+    second: Assassin_special_0
+  - first:
+      213: 6048701187778000967
+    second: Assassin_special_1
+  - first:
+      213: 8516776257771208995
+    second: Assassin_special_2
+  - first:
+      213: 1370614747313174944
+    second: Assassin_special_3
+  - first:
+      213: 7293188366350473629
+    second: Assassin_special_4
+  - first:
+      213: -1817801840195181369
+    second: Assassin_special_5
+  - first:
+      213: -132060349313161171
+    second: Assassin_special_6
+  - first:
+      213: -5983514010413984291
+    second: Assassin_special_7
+  - first:
+      213: 2187559445580730380
+    second: Assassin_special_8
+  - first:
+      213: 2518603171164804861
+    second: Assassin_special_9
+  - first:
+      213: 8752188443604700114
+    second: Assassin_special_10
+  - first:
+      213: -5882570810925214411
+    second: Assassin_special_11
+  - first:
+      213: 2834101669058148830
+    second: Assassin_special_12
+  - first:
+      213: -5586879636585165102
+    second: Assassin_special_13
+  - first:
+      213: 1346544448793110313
+    second: Assassin_special_14
+  - first:
+      213: -6998352658428182117
+    second: Assassin_special_15
+  - first:
+      213: 2396641506506746745
+    second: Assassin_special_16
+  - first:
+      213: -4924500036257385376
+    second: Assassin_special_17
+  - first:
+      213: -9106336039879993794
+    second: Assassin_special_18
+  - first:
+      213: -7894716628332745532
+    second: Assassin_special_19
+  - first:
+      213: -9092685698451811310
+    second: Assassin_special_20
+  - first:
+      213: -1679453145213964020
+    second: Assassin_special_21
+  - first:
+      213: -4118875113503316839
+    second: Assassin_special_22
+  - first:
+      213: 5827510509914661356
+    second: Assassin_special_23
+  - first:
+      213: -6532176507737032888
+    second: Assassin_special_24
+  - first:
+      213: -1861253614690329617
+    second: Assassin_special_25
+  - first:
+      213: 4917789317065270931
+    second: Assassin_special_26
+  - first:
+      213: -7224564319935214320
+    second: Assassin_special_27
+  - first:
+      213: 4323248272441758004
+    second: Assassin_special_28
+  - first:
+      213: 53346252216299374
+    second: Assassin_special_29
+  - first:
+      213: 6729369338705476533
+    second: Assassin_special_30
+  - first:
+      213: 3160692947132808788
+    second: Assassin_special_31
+  - first:
+      213: -5170582935151560105
+    second: Assassin_special_32
+  - first:
+      213: 5773540414588294354
+    second: Assassin_special_33
+  - first:
+      213: -420319453808401142
+    second: Assassin_special_34
+  - first:
+      213: -3771287256872512318
+    second: Assassin_special_35
+  - first:
+      213: -3285006140881127674
+    second: Assassin_special_36
+  - first:
+      213: 302863008839969305
+    second: Assassin_special_37
+  - first:
+      213: 4998543369488993625
+    second: Assassin_special_38
+  - first:
+      213: 4816316881878538178
+    second: Assassin_special_39
+  - first:
+      213: -1658361491022476890
+    second: Assassin_special_40
+  - first:
+      213: -3206756383766515355
+    second: Assassin_special_41
+  - first:
+      213: -8608960956659056115
+    second: Assassin_special_42
+  - first:
+      213: -8952281230939786306
+    second: Assassin_special_43
+  - first:
+      213: -2033964984613922001
+    second: Assassin_special_44
+  - first:
+      213: -3958889954052452501
+    second: Assassin_special_45
+  - first:
+      213: -2473059733466341646
+    second: Assassin_special_46
+  - first:
+      213: 4164913694400987787
+    second: Assassin_special_47
+  - first:
+      213: -4460552743730772556
+    second: Assassin_special_48
+  - first:
+      213: 122273686857487578
+    second: Assassin_special_49
+  - first:
+      213: -6327272781213355755
+    second: Assassin_special_50
+  - first:
+      213: -4619303816061337767
+    second: Assassin_special_51
+  - first:
+      213: 5909364409434827183
+    second: Assassin_special_52
+  - first:
+      213: 6432700428907227648
+    second: Assassin_special_53
+  - first:
+      213: 981387082206798747
+    second: Assassin_special_54
+  - first:
+      213: 8227989611429546965
+    second: Assassin_special_55
+  - first:
+      213: 676898466377560663
+    second: Assassin_special_56
+  - first:
+      213: 4147074432214765803
+    second: Assassin_special_57
+  - first:
+      213: 6799887947379585922
+    second: Assassin_special_58
+  - first:
+      213: 5142995151369268198
+    second: Assassin_special_59
+  - first:
+      213: 2446228205277849890
+    second: Assassin_special_60
+  - first:
+      213: -278954773119997282
+    second: Assassin_special_61
+  - first:
+      213: 5864874538251100920
+    second: Assassin_special_62
+  - first:
+      213: 7368956844495323510
+    second: Assassin_special_63
+  - first:
+      213: 3639603247574903102
+    second: Assassin_special_64
+  - first:
+      213: 3286221050539432555
+    second: Assassin_special_65
+  - first:
+      213: 40103721806164704
+    second: Assassin_special_66
+  - first:
+      213: 1044148372800204816
+    second: Assassin_special_67
+  - first:
+      213: 8001146244564778118
+    second: Assassin_special_68
+  - first:
+      213: 3885836755603418401
+    second: Assassin_special_69
+  - first:
+      213: -2426298313432555372
+    second: Assassin_special_70
+  - first:
+      213: -7675313660747169492
+    second: Assassin_special_71
+  - first:
+      213: 8562336514699650955
+    second: Assassin_special_72
+  - first:
+      213: 4592666158523954396
+    second: Assassin_special_73
+  - first:
+      213: 2301705396519566802
+    second: Assassin_special_74
+  - first:
+      213: -145500914886611836
+    second: Assassin_special_75
+  - first:
+      213: 7507176967690862815
+    second: Assassin_special_76
+  - first:
+      213: 6056759369775962594
+    second: Assassin_special_77
+  - first:
+      213: 8040905593684695419
+    second: Assassin_special_78
+  - first:
+      213: 2253520815515861594
+    second: Assassin_special_79
+  - first:
+      213: -5571509269226168572
+    second: Assassin_special_80
+  - first:
+      213: -6939322110965950794
+    second: Assassin_special_81
+  - first:
+      213: -4276895154689271506
+    second: Assassin_special_82
+  - first:
+      213: 7884461180018595064
+    second: Assassin_special_83
+  - first:
+      213: -3491367470451753077
+    second: Assassin_special_84
+  - first:
+      213: -3075880824212082730
+    second: Assassin_special_85
+  - first:
+      213: -2996380948903811858
+    second: Assassin_special_86
+  - first:
+      213: 8517013241415251217
+    second: Assassin_special_87
+  - first:
+      213: 3591201265573851451
+    second: Assassin_special_88
+  - first:
+      213: 7050396192088777576
+    second: Assassin_special_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Assassin_special_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1152
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51e3de18ea4c3b20800000000000000
+      internalID: 3115447403043610974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1152
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748bdf1dead41f350800000000000000
+      internalID: 6048701187778000967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_2
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1175
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3210fe3f1eaa13670800000000000000
+      internalID: 8516776257771208995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_3
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1174
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a97381d9d6650310800000000000000
+      internalID: 1370614747313174944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1149
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99d450ad2c963560800000000000000
+      internalID: 7293188366350473629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_5
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1154
+        width: 50
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c46d138bded5c6e0800000000000000
+      internalID: -1817801840195181369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_6
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1145
+        width: 73
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28664edfc3da2ef0800000000000000
+      internalID: -132060349313161171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_7
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1148
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd593b4a5b946fca0800000000000000
+      internalID: -5983514010413984291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_8
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1152
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00d3eeb9b5cb5e10800000000000000
+      internalID: 2187559445580730380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_9
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1152
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df653737d30e3f220800000000000000
+      internalID: 2518603171164804861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_10
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1151
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db4654b405067970800000000000000
+      internalID: 8752188443604700114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_11
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 991
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53598b0c309ec5ea0800000000000000
+      internalID: -5882570810925214411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_12
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 991
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed97d89c370c45720800000000000000
+      internalID: 2834101669058148830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_13
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1015
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de4a72329a6772b0800000000000000
+      internalID: -5586879636585165102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_14
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1014
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9276698ba03efa210800000000000000
+      internalID: 1346544448793110313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_15
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 992
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b914a75065bd0ee90800000000000000
+      internalID: -6998352658428182117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_16
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 980
+        width: 71
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97baa4190c4924120800000000000000
+      internalID: 2396641506506746745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_17
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 979
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064fa72ee49a8abb0800000000000000
+      internalID: -4924500036257385376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_18
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 991
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e369d918e9bcf9180800000000000000
+      internalID: -9106336039879993794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_19
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 991
+        width: 70
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc6bd5fd05507290800000000000000
+      internalID: -7894716628332745532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_20
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 991
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2145189488a40d180800000000000000
+      internalID: -9092685698451811310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_21
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 831
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01fb96334261b8e0800000000000000
+      internalID: -1679453145213964020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_22
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 831
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994207138e0d6d6c0800000000000000
+      internalID: -4118875113503316839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_23
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 855
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1a15ceee97fd050800000000000000
+      internalID: 5827510509914661356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_24
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 854
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847be2e331c0955a0800000000000000
+      internalID: -6532176507737032888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_25
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 831
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb9873e2bf7b26e0800000000000000
+      internalID: -1861253614690329617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_26
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 833
+        width: 86
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396e2eb045f7f3440800000000000000
+      internalID: 4917789317065270931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_27
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 824
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01dcc4547013dbb90800000000000000
+      internalID: -7224564319935214320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_28
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 831
+        width: 88
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43156b2f5634ffb30800000000000000
+      internalID: 4323248272441758004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_29
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 831
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f637d32268db000800000000000000
+      internalID: 53346252216299374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_30
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 858
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbf1f382c5836d50800000000000000
+      internalID: 6729369338705476533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_31
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 831
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45efee54d790ddb20800000000000000
+      internalID: 3160692947132808788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_32
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 823
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a389427366e38b0800000000000000
+      internalID: -5170582935151560105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_33
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 671
+        width: 64
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d495e3ea6cbf1050800000000000000
+      internalID: 5773540414588294354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_34
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 671
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0560970fa9ba2af0800000000000000
+      internalID: -420319453808401142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_35
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 695
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c418249832b9abc0800000000000000
+      internalID: -3771287256872512318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_36
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 694
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607bdcfc1505962d0800000000000000
+      internalID: -3285006140881127674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_37
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 672
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a23894d4cf33400800000000000000
+      internalID: 302863008839969305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_38
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 673
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d86cc06b46e5540800000000000000
+      internalID: 4998543369488993625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_39
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 682
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c75616afaef6d240800000000000000
+      internalID: 4816316881878538178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_40
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 672
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a90b62a2015cf8e0800000000000000
+      internalID: -1658361491022476890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_41
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 671
+        width: 79
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56171602f005f73d0800000000000000
+      internalID: -3206756383766515355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_42
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 671
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0241254f93d68880800000000000000
+      internalID: -8608960956659056115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_43
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 671
+        width: 64
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3ff64d6ab13c380800000000000000
+      internalID: -8952281230939786306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_44
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 512
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b11867f97e5c3e0800000000000000
+      internalID: -2033964984613922001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_45
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 512
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f47d7df823f09c0800000000000000
+      internalID: -3958889954052452501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_46
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 535
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe9a66764dedadd0800000000000000
+      internalID: -2473059733466341646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_47
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 534
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b824eea30febcc930800000000000000
+      internalID: 4164913694400987787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_48
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 512
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b58800a9eee812c0800000000000000
+      internalID: -4460552743730772556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_49
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 514
+        width: 50
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad49486354762b100800000000000000
+      internalID: 122273686857487578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_50
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 541
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511b7c6cde20138a0800000000000000
+      internalID: -6327272781213355755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_51
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 541
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fbe0647afe4efb0800000000000000
+      internalID: -4619303816061337767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_52
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 512
+        width: 72
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9e2b80f97420250800000000000000
+      internalID: 5909364409434827183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_53
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 48
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aa48b45fa854950800000000000000
+      internalID: 6432700428907227648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_54
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 512
+        width: 58
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93e7160a569e9d00800000000000000
+      internalID: 981387082206798747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_55
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 512
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbccd435f0bf2270800000000000000
+      internalID: 8227989611429546965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_56
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 351
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752f07d9193d46900800000000000000
+      internalID: 676898466377560663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_57
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 351
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be01445593e5d8930800000000000000
+      internalID: 4147074432214765803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_58
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 375
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28335009f0e0e5e50800000000000000
+      internalID: 6799887947379585922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_59
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 374
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebebe667d69f5740800000000000000
+      internalID: 5142995151369268198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_60
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 352
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229a02f879fb2f120800000000000000
+      internalID: 2446228205277849890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_61
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 353
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a68cf9c14f02cf0800000000000000
+      internalID: -278954773119997282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_62
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 352
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2a0b0b158346150800000000000000
+      internalID: 5864874538251100920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_63
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 351
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671c359253bc34660800000000000000
+      internalID: 7368956844495323510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_64
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 399
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e396f07ced7728230800000000000000
+      internalID: 3639603247574903102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_65
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 351
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a50d262a00b9d20800000000000000
+      internalID: 3286221050539432555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_66
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 351
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e27d6c5f1a7e8000800000000000000
+      internalID: 40103721806164704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_67
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 191
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010fe85b96f8d7e00800000000000000
+      internalID: 1044148372800204816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_68
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 191
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cfb371e18c90f60800000000000000
+      internalID: 8001146244564778118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_69
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 215
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12de5e0f0f34de530800000000000000
+      internalID: 3885836755603418401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_70
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 214
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49029bcf98e045ed0800000000000000
+      internalID: -2426298313432555372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_71
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 191
+        width: 73
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21467f14eecb7590800000000000000
+      internalID: -7675313660747169492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_72
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 193
+        width: 86
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b876706e1b783d670800000000000000
+      internalID: 8562336514699650955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_73
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 191
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd437c6c98d6cbf30800000000000000
+      internalID: 4592666158523954396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_74
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 191
+        width: 88
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddf529fcdc41ff10800000000000000
+      internalID: 2301705396519566802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_75
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 218
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c60b550b31bfdf0800000000000000
+      internalID: -145500914886611836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_76
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 221
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd045396da9de2860800000000000000
+      internalID: 7507176967690862815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_77
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 191
+        width: 78
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9d3858e8eed0450800000000000000
+      internalID: 6056759369775962594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_78
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 191
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b791700f809079f60800000000000000
+      internalID: 8040905593684695419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_79
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 31
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5285c6fd3d164f10800000000000000
+      internalID: 2253520815515861594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_80
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 31
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f5af8b6d50ea2b0800000000000000
+      internalID: -5571509269226168572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_81
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 55
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b65cd16e4392bf90800000000000000
+      internalID: -6939322110965950794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_82
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 54
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29182b448a65a4c0800000000000000
+      internalID: -4276895154689271506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_83
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 30
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f49d586bab3b6d60800000000000000
+      internalID: 7884461180018595064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_84
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 33
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f7e5f98cb2c8fc0800000000000000
+      internalID: -3491367470451753077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_85
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 29
+        width: 87
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df2765efa64055d0800000000000000
+      internalID: -3075880824212082730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_86
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 29
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee427d80767ba66d0800000000000000
+      internalID: -2996380948903811858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_87
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 31
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115bad10b62823670800000000000000
+      internalID: 8517013241415251217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_88
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 31
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b317677268286d130800000000000000
+      internalID: 3591201265573851451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_special_89
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 41
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863e73b6bf908d160800000000000000
+      internalID: 7050396192088777576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Assassin_special_0: 3115447403043610974
+      Assassin_special_1: 6048701187778000967
+      Assassin_special_10: 8752188443604700114
+      Assassin_special_11: -5882570810925214411
+      Assassin_special_12: 2834101669058148830
+      Assassin_special_13: -5586879636585165102
+      Assassin_special_14: 1346544448793110313
+      Assassin_special_15: -6998352658428182117
+      Assassin_special_16: 2396641506506746745
+      Assassin_special_17: -4924500036257385376
+      Assassin_special_18: -9106336039879993794
+      Assassin_special_19: -7894716628332745532
+      Assassin_special_2: 8516776257771208995
+      Assassin_special_20: -9092685698451811310
+      Assassin_special_21: -1679453145213964020
+      Assassin_special_22: -4118875113503316839
+      Assassin_special_23: 5827510509914661356
+      Assassin_special_24: -6532176507737032888
+      Assassin_special_25: -1861253614690329617
+      Assassin_special_26: 4917789317065270931
+      Assassin_special_27: -7224564319935214320
+      Assassin_special_28: 4323248272441758004
+      Assassin_special_29: 53346252216299374
+      Assassin_special_3: 1370614747313174944
+      Assassin_special_30: 6729369338705476533
+      Assassin_special_31: 3160692947132808788
+      Assassin_special_32: -5170582935151560105
+      Assassin_special_33: 5773540414588294354
+      Assassin_special_34: -420319453808401142
+      Assassin_special_35: -3771287256872512318
+      Assassin_special_36: -3285006140881127674
+      Assassin_special_37: 302863008839969305
+      Assassin_special_38: 4998543369488993625
+      Assassin_special_39: 4816316881878538178
+      Assassin_special_4: 7293188366350473629
+      Assassin_special_40: -1658361491022476890
+      Assassin_special_41: -3206756383766515355
+      Assassin_special_42: -8608960956659056115
+      Assassin_special_43: -8952281230939786306
+      Assassin_special_44: -2033964984613922001
+      Assassin_special_45: -3958889954052452501
+      Assassin_special_46: -2473059733466341646
+      Assassin_special_47: 4164913694400987787
+      Assassin_special_48: -4460552743730772556
+      Assassin_special_49: 122273686857487578
+      Assassin_special_5: -1817801840195181369
+      Assassin_special_50: -6327272781213355755
+      Assassin_special_51: -4619303816061337767
+      Assassin_special_52: 5909364409434827183
+      Assassin_special_53: 6432700428907227648
+      Assassin_special_54: 981387082206798747
+      Assassin_special_55: 8227989611429546965
+      Assassin_special_56: 676898466377560663
+      Assassin_special_57: 4147074432214765803
+      Assassin_special_58: 6799887947379585922
+      Assassin_special_59: 5142995151369268198
+      Assassin_special_6: -132060349313161171
+      Assassin_special_60: 2446228205277849890
+      Assassin_special_61: -278954773119997282
+      Assassin_special_62: 5864874538251100920
+      Assassin_special_63: 7368956844495323510
+      Assassin_special_64: 3639603247574903102
+      Assassin_special_65: 3286221050539432555
+      Assassin_special_66: 40103721806164704
+      Assassin_special_67: 1044148372800204816
+      Assassin_special_68: 8001146244564778118
+      Assassin_special_69: 3885836755603418401
+      Assassin_special_7: -5983514010413984291
+      Assassin_special_70: -2426298313432555372
+      Assassin_special_71: -7675313660747169492
+      Assassin_special_72: 8562336514699650955
+      Assassin_special_73: 4592666158523954396
+      Assassin_special_74: 2301705396519566802
+      Assassin_special_75: -145500914886611836
+      Assassin_special_76: 7507176967690862815
+      Assassin_special_77: 6056759369775962594
+      Assassin_special_78: 8040905593684695419
+      Assassin_special_79: 2253520815515861594
+      Assassin_special_8: 2187559445580730380
+      Assassin_special_80: -5571509269226168572
+      Assassin_special_81: -6939322110965950794
+      Assassin_special_82: -4276895154689271506
+      Assassin_special_83: 7884461180018595064
+      Assassin_special_84: -3491367470451753077
+      Assassin_special_85: -3075880824212082730
+      Assassin_special_86: -2996380948903811858
+      Assassin_special_87: 8517013241415251217
+      Assassin_special_88: 3591201265573851451
+      Assassin_special_89: 7050396192088777576
+      Assassin_special_9: 2518603171164804861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

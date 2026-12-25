@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 using System.Collections.Generic;
 using System.Linq;
@@ -65,17 +65,26 @@ public class BaseController : MonoBehaviour
 
     public Transform hitPoint;
 
+    private bool isDestroyed = false;
+    public bool IsDestroyed => isDestroyed;
+
     private float raceTraitTimer = 0f;
     private const float DEMONIC_REGEN_INTERVAL = 5.0f;
     private const float DEMONIC_REGEN_AMOUNT = 5.0f;
+
+    private float repairShown;
+    [System.NonSerialized] public float workerRepairAt = -10f; // 일꾼이 마지막으로 고친 때 (이름표 표시)
 
     public bool IsBeingRepaired
     {
         get
         {
-            foreach (var w in assignedWorkers)
+            // 다른 거점에서 온 일꾼이 고칠 수도 있다.
+            foreach (var u in UnitController.activeUnits)
             {
-                if (w.currentState == WorkerState.Repairing) return true;
+                if (u == null || u.isDead || !u.CompareTag(tag) || !UnitKinds.IsWorker(u.unitType)) continue;
+                var w = u.GetComponent<WorkerAbility>();
+                if (w != null && w.RepairSite == this) return true;
             }
             return false;
         }
@@ -183,6 +192,8 @@ public class BaseController : MonoBehaviour
 
         this.baseName = data.unitName;
         this.maxHP = data.hp;
+        baseShield = data.race == UnitRace.Angelic ? data.shield : 0f;
+        if (isConstructed) currentShield = MaxShield;
         this.constructionTime = data.constructionTime; 
         this.buildingRace = data.race;
         this.icon = data.icon; 
@@ -213,8 +224,10 @@ public class BaseController : MonoBehaviour
 
         if (string.IsNullOrEmpty(baseName))
         {
-            baseName = isOutpost ? "Outpost" : "Command Center";
+            baseName = isOutpost ? "거점" : "본진";
         }
+
+        if (Versus.Puppet) return; // 체력과 공사 상태는 호스트가 보낸 것을 쓴다
 
         if (isConstructed)
         {
@@ -239,10 +252,157 @@ public class BaseController : MonoBehaviour
 
     void Update()
     {
+        UpdateUI(); // 체력, 최대 체력이 바뀌어도 막대의 길이와 색이 늘 맞게
+        if (Versus.Puppet)
+        {
+            foreach (var u in garrisonedUnits) if (u != null) u.shelterTime += Time.deltaTime; // 상태가 풀리기까지 남은 시간 표시
+            return;
+        }
+        TickShield();
+        if (!isConstructed) CallBuilder();
         if (isConstructed)
         {
             HandleRaceTraits();
         }
+
+        sallyTimer -= Time.deltaTime;
+        if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
+        if (Sallying && garrisonedUnits.Count > 0)
+        {
+            bool all = Struck; // 본진이 맞는 중에는 회복하던 병력도 나온다
+            if (all) foreach (var u in garrisonedUnits) if (u != null && !UnitKinds.IsWorker(u.unitType)) u.EndRecovery();
+            ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType) && (all || !u.recovering));
+        }
+
+        if (garrisonedUnits.Count > 0) RecoverGarrison();
+
+        if (garrisonedUnits.Count > 0 && !IsTeamInSiege())
+        {
+            ReleaseUnheld();
+        }
+    }
+
+    // 안의 유닛은 체력과 보호막이 초당 5%씩 돌아오고, 3초를 버티면 상태 이상이 모두 풀린다.
+    public const float SHELTER_RECOVER = 3f;
+    public static int RecoverTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
+    public int Recoveries { get; private set; } // 모의 시험에서 센다: 상태가 풀리거나 가득 찬 횟수
+
+    private void RecoverGarrison()
+    {
+        if ((RecoverTeams & (CompareTag("Player") ? 1 : 2)) == 0) return;
+        bool any = false;
+        foreach (var unit in garrisonedUnits)
+        {
+            if (unit == null || unit.isDead) continue;
+            if (unit.RegenInShelter(Time.deltaTime)) { any = true; Recoveries++; }
+            if (unit.shelterTime < SHELTER_RECOVER)
+            {
+                unit.shelterTime += Time.deltaTime;
+                if (unit.shelterTime >= SHELTER_RECOVER && unit.CureAll()) { any = true; Recoveries++; }
+            }
+            if (unit.recovering && unit.RecoveryDone) unit.EndRecovery();
+        }
+        if (!any) return;
+        // 효과는 병력마다가 아니라 건물마다 한 번
+        LineTacticsArt.LTMotion.Recover(transform.position);
+        // 상대의 회복 소리는 관전할 때만 낸다.
+        if (CompareTag("Player") || Arena.Enabled) Signals.Raise(Signals.Kind.Recover, transform.position);
+        else Versus.Cue(tag, Signals.Kind.Recover, transform.position);
+    }
+
+    // 상태 이상이 남은 병력 가운데 가장 먼저 풀리기까지 남은 시간. 없으면 0
+    public float CureLeft
+    {
+        get
+        {
+            float left = 0f;
+            foreach (var u in garrisonedUnits)
+                if (u != null && u.shelterTime < SHELTER_RECOVER && u.HasAilment &&
+                    (left <= 0f || SHELTER_RECOVER - u.shelterTime < left)) left = SHELTER_RECOVER - u.shelterTime;
+            return left;
+        }
+    }
+
+    // 안의 병력이 모두 회복된 정도(0~1). 회복할 병력이 없으면 1
+    public float ShelterHealth
+    {
+        get
+        {
+            float now = 0f, full = 0f;
+            foreach (var u in garrisonedUnits)
+                if (u != null && !u.isDead) { now += u.currentHP + Mathf.Min(u.currentShield, u.maxShield); full += u.maxHP + u.maxShield; }
+            return full <= 0f ? 1f : Mathf.Clamp01(now / full);
+        }
+    }
+
+    // 버티기 중이라도 이길 만한 적이 오면 숨지 않고 나가서 싸운다.
+    public bool Sallying { get; private set; }
+    // 본진이 실제로 맞고 있는가. 그동안은 전력이 밀려도 숨지 않는다(본진을 잃으면 숨어 있어도 진다).
+    public bool Struck => !isOutpost && Time.time - struckAt < 3f;
+    private float struckAt = -10f;
+    private float sallyTimer;
+    private const float SALLY_RANGE = 10f, SALLY_CHASE = 13f;
+
+    public void JudgeSally()
+    {
+        float range = Sallying ? SALLY_CHASE : SALLY_RANGE; // 나간 뒤에는 조금 멀어져도 다시 숨지 않는다
+        float theirs = 0f, mine = 0f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) ||
+                (u.transform.position - transform.position).sqrMagnitude > range * range) continue;
+            if (!u.CompareTag(tag)) { if (!u.IsStaticUnit) theirs += u.currentHP * 0.1f + u.attackDamage; }
+            else mine += u.IsStaticUnit ? u.attackDamage : u.currentHP * 0.1f + u.attackDamage; // 성채 유닛은 화력만
+        }
+        foreach (var u in garrisonedUnits)
+            if (u != null && !u.isDead && !UnitKinds.IsWorker(u.unitType)) mine += u.currentHP * 0.1f + u.attackDamage;
+        // 비슷하거나 앞서면 나가고, 한번 나간 뒤에는 확실히 밀릴 때만 다시 들어간다.
+        Sallying = theirs > 0f && (Struck || mine >= theirs * (Sallying ? 0.8f : 1.05f));
+    }
+
+    public UnitController NearestInvader(UnitController hunter)
+    {
+        UnitController best = null;
+        float near = SALLY_CHASE * SALLY_CHASE;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || !hunter.CanHit(u) ||
+                (u.transform.position - transform.position).sqrMagnitude > SALLY_CHASE * SALLY_CHASE) continue;
+            float d = (u.transform.position - hunter.transform.position).sqrMagnitude;
+            if (best == null || d < near) { best = u; near = d; }
+        }
+        return best;
+    }
+
+    private float builderTimer;
+
+    // 짓던 일꾼이 죽거나 다른 일을 맡으면 다른 일꾼을 부른다. 그러지 않으면 공사가 영영 멈춘다.
+    private void CallBuilder()
+    {
+        builderTimer += Time.deltaTime;
+        if (builderTimer < 3f) return;
+        builderTimer = 0f;
+        WorkerAbility nearest = null;
+        float best = float.MaxValue;
+        foreach (var worker in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
+        {
+            if (!worker.CompareTag(tag) || LaneMap.Team && worker.IsMate != TeamMate.Owns(this)) continue;
+            if (worker.currentState == WorkerState.Building)
+            {
+                if (worker.targetConstructionSite == this) return;
+                continue;
+            }
+            float d = Vector3.Distance(worker.transform.position, transform.position);
+            if (d < best) { best = d; nearest = worker; }
+        }
+        if (nearest != null) nearest.SetStateToBuild(this);
+    }
+
+    bool IsTeamInSiege()
+    {
+        if (CompareTag("Enemy") && !Versus.Human("Enemy")) return EnemyBot.enemyState == TacticalState.Siege;
+        var command = TacticalCommandManager.Of(tag);
+        return command != null && command.currentState == TacticalState.Siege;
     }
 
     void HandleRaceTraits()
@@ -270,7 +430,45 @@ public class BaseController : MonoBehaviour
         if (!garrisonedUnits.Contains(unit))
         {
             garrisonedUnits.Add(unit);
+            unit.shelterTime = 0f;
+            unit.sheltered = true;
             unit.gameObject.SetActive(false);
+        }
+    }
+
+    // 버티기가 풀린 갈래의 병력만 내보낸다.
+    private void ReleaseUnheld()
+    {
+        for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
+        {
+            UnitController unit = garrisonedUnits[i];
+            if (unit != null && UnitKinds.IsWorker(unit.unitType)) continue; // 일꾼은 WorkerShelter가 내보낸다
+            bool stays = unit != null && (LaneHold.IsHeld(this) || unit.recovering);
+            if (unit != null && unit.HeldByOrder) stays = true;
+            if (stays) continue;
+            garrisonedUnits.RemoveAt(i);
+            if (unit != null) Release(unit);
+        }
+    }
+
+    private void Release(UnitController unit)
+    {
+        unit.holdBase = null;
+        unit.holding = false;
+        unit.gameObject.SetActive(true);
+        unit.MarkSortie();
+        unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
+        unit.RecalculateStats(); // 농성 중에 끝난 업그레이드 반영
+    }
+
+    public void ReleaseWhere(System.Predicate<UnitController> leaves)
+    {
+        for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
+        {
+            UnitController unit = garrisonedUnits[i];
+            if (unit == null || !leaves(unit)) continue;
+            garrisonedUnits.RemoveAt(i);
+            Release(unit);
         }
     }
 
@@ -279,11 +477,7 @@ public class BaseController : MonoBehaviour
         for (int i = garrisonedUnits.Count - 1; i >= 0; i--)
         {
             UnitController unit = garrisonedUnits[i];
-            if (unit != null)
-            {
-                unit.gameObject.SetActive(true);
-                unit.transform.position = transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 3.0f;
-            }
+            if (unit != null) Release(unit);
         }
         garrisonedUnits.Clear();
     }
@@ -293,6 +487,7 @@ public class BaseController : MonoBehaviour
         if (isConstructed) return;
 
         float progressIncrease = workAmount / constructionTime;
+        if (UnitController.Researched("FIELD_WORKS", tag)) progressIncrease *= 2f;
         currentProgress += progressIncrease;
 
         float hpIncrease = maxHP * progressIncrease;
@@ -311,6 +506,7 @@ public class BaseController : MonoBehaviour
 
     void OnConstructionComplete()
     {
+        Versus.Cue(tag, Signals.Kind.Build, transform.position);
         if (constructionSlider != null) constructionSlider.gameObject.SetActive(false);
         if (currentTask == BaseTask.Idle) currentTask = BaseTask.Iron;
 
@@ -323,24 +519,92 @@ public class BaseController : MonoBehaviour
         OnConstructionFinished?.Invoke(this);
     }
 
+    private float crackedUntil;
+    public bool Cracked => Time.time < crackedUntil; // 성벽 균열: 수리와 회복이 안 된다
+    public void Crack(float seconds) => crackedUntil = Time.time + seconds;
+
     public void Repair(float amount)
     {
-        if (currentHP >= maxHP) return;
+        if (currentHP >= maxHP || Cracked) return;
 
         currentHP += amount;
         if (currentHP > maxHP) currentHP = maxHP;
 
         UpdateUI();
 
-        if (FloatingTextManager.I != null)
-            FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(amount)}", Color.green, 25);
+        // 조금씩 고치는 동안 글자가 쏟아지지 않게 모아서 띄운다.
+        repairShown += amount;
+        if (FloatingTextManager.I != null && (amount >= 1f && amount <= DEMONIC_REGEN_AMOUNT ? repairShown >= 25f : repairShown >= 250f || currentHP >= maxHP))
+        {
+            FloatingTextManager.I.ShowText(transform.position, $"+{Mathf.RoundToInt(repairShown)}", Color.green, 25);
+            repairShown = 0f;
+        }
+    }
+
+    // 엔젤릭 건물 보호막: 맞지 않고 8초가 지나면 다시 찬다. 수리로는 차지 않는다.
+    private float baseShield;
+    [System.NonSerialized] public float currentShield;
+    private float shieldHit = -100f;
+    private bool shieldRaised, foundationRaised;
+
+    public float MaxShield
+    {
+        get
+        {
+            int level = UnitController.Researched("ANGEL_SHIELD_3", tag) ? 3 : UnitController.Researched("ANGEL_SHIELD_2", tag) ? 2 :
+                        UnitController.Researched("ANGEL_SHIELD_1", tag) ? 1 : 0;
+            return baseShield * (1f + 0.1f * level);
+        }
+    }
+
+    // 20분이 지난 본진의 보호막은 더는 다시 차지 않는다.
+    private bool Decaying() => !isOutpost && SpawnManager.I != null && GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds) > 1f;
+
+    private void TickShield()
+    {
+        if (baseShield <= 0f) return;
+        if (!isConstructed)
+        {
+            // 빛의 토대: 짓는 중에도 보호막 절반
+            if (!foundationRaised && UnitController.Researched("LIGHT_FOUNDATION", tag)) { foundationRaised = true; currentShield = 1000f; }
+            return;
+        }
+        if (!shieldRaised) { shieldRaised = true; currentShield = MaxShield; return; }
+        float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 6f : 8f;
+        if (Time.time - shieldHit < wait || Decaying()) return;
+        currentShield = Mathf.Min(MaxShield, currentShield + (isOutpost ? 20f : 40f) * Time.deltaTime);
+    }
+
+    private float Cover(float damage)
+    {
+        shieldHit = Time.time;
+        float absorbed = Mathf.Min(currentShield, damage);
+        currentShield -= absorbed;
+        return damage - absorbed;
     }
 
     public void TakeDamage(float damage)
     {
+        if (isDestroyed) return;
+
+
+        // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
+        if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
+        if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 60f;
+        damage = Cover(damage);
+        if (damage > 0f) struckAt = Time.time;
+        MatchStats.Damage(tag, Mathf.Min(damage, currentHP));
         currentHP -= damage;
         ShowDamageText(damage);
         UpdateUI();
+
+        // 뼈의 성벽: 왕성 체력이 처음 절반 아래로 떨어지면 해골병이 일어난다(움막은 파괴될 때).
+        if (!isOutpost && !boneRaised && currentHP > 0 && currentHP <= maxHP * 0.5f
+            && buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
+        {
+            boneRaised = true;
+            RaiseBoneWall();
+        }
 
         if (currentHP <= 0)
         {
@@ -348,8 +612,20 @@ public class BaseController : MonoBehaviour
         }
     }
 
+    private bool boneRaised;
+
+    private void RaiseBoneWall()
+    {
+        for (int i = 0; i < 6; i++)
+            UnitController.RaiseSkeleton(transform.position + (Vector3)UnityEngine.Random.insideUnitCircle * 2f, tag);
+    }
+
     void DestroyBase()
     {
+        isDestroyed = true;
+        Signals.Mine = CompareTag("Player");
+        Signals.Raise(Signals.Kind.BaseDown, transform.position);
+
         for (int i = assignedWorkers.Count - 1; i >= 0; i--)
         {
             if (assignedWorkers[i] != null)
@@ -360,9 +636,75 @@ public class BaseController : MonoBehaviour
         }
         assignedWorkers.Clear();
 
+        if (Protect.Active) Protect.Bury(this); // 건물이 부서지면 안의 병력도 잃는다
         ReleaseAllGarrisoned(); 
 
+        // 이 거점의 성채 유닛은 거점과 함께 무너진다(무적이라 다른 방법으로는 사라지지 않는다).
+        foreach (var u in UnitController.activeUnits.ToArray())
+            if (u != null && u.IsStaticUnit && u.castleHome == this) u.Collapse();
+
+        // 왕성이 무너지면 그대로 패배이므로 여기서는 움막만 해골병을 남긴다.
+        if (isOutpost && buildingRace == UnitRace.Demonic && UnitController.Researched("BONE_WALL", tag))
+            RaiseBoneWall();
+
         Debug.Log($"{gameObject.name} 파괴됨!");
+        if (isOutpost) MatchStats.OutpostLost(tag, transform.position);
+
+        // 본진이 파괴되면 게임 종료 (확장 기지는 해당 없음)
+        // 팀전은 두 자리가 모두 탈락해야 진다(TeamOut이 판정한다).
+        bool standing = LaneMap.Team && activeBases.Exists(b => b != null && b != this && !b.isDestroyed && b.CompareTag(tag) && !TeamMate.Owns(b));
+        if (standing && !isOutpost && CompareTag("Player") && !TeamMate.Owns(this) && UIManager.I != null)
+            UIManager.I.ShowToast("본진이 무너졌습니다. 건설 버튼으로 다시 지을 수 있습니다");
+        if (LaneMap.Team) TeamOut.Fallen(tag);
+        else if (!isOutpost && GameManager.I != null)
+        {
+            GameManager.I.OnGameEnd(CompareTag("Enemy"));
+        }
+
+        Destroy(gameObject);
+    }
+
+    // ───────── 상대 PC와 관전 화면: 호스트가 보낸 상태를 그대로 보여 준다 ─────────
+    public void Mirror(bool constructed, bool seen, float hp, float shield, float progress, BaseTask task, bool mended, bool sally)
+    {
+        isConstructed = constructed;
+        if (constructionSlider != null) constructionSlider.gameObject.SetActive(!constructed);
+        Sallying = sally;
+        if (!seen) return; // 안개에 가린 거점은 마지막으로 본 체력을 남긴다
+        if (mirrored && hp < currentHP - 0.5f) ShowDamageText(currentHP - hp);
+        mirrored = true;
+        currentHP = hp;
+        currentShield = shield;
+        currentProgress = progress;
+        currentTask = task;
+        if (mended) workerRepairAt = Time.time;
+        UpdateUI();
+    }
+
+    private bool mirrored;
+
+    public void MirrorLeave(UnitController unit)
+    {
+        garrisonedUnits.Remove(unit);
+        if (unit == null || unit.isDead) return;
+        unit.holdBase = null;
+        unit.holding = false;
+        unit.gameObject.SetActive(true);
+        unit.MarkSortie();
+    }
+
+    public void MirrorRaze()
+    {
+        if (isDestroyed) return;
+        isDestroyed = true;
+        currentHP = 0f;
+        Signals.Mine = CompareTag("Player");
+        Signals.Raise(Signals.Kind.BaseDown, transform.position);
+        foreach (var worker in assignedWorkers) if (worker != null && worker.assignedBase == this) worker.assignedBase = null;
+        assignedWorkers.Clear();
+        activeBases.Remove(this);
+        if (linkedSpot != null) linkedSpot.FreeSpot();
+        linkedSpot = null; // 같은 자리에 곧바로 다시 지을 수 있다
         Destroy(gameObject);
     }
 
@@ -445,6 +787,8 @@ public class BaseController : MonoBehaviour
 
     private void OnMouseEnter()
     {
+        // 적 거점의 체력, 주둔, 일꾼 수는 지금 보고 있을 때만 알려 준다.
+        if (FogView.Active && (!FogOfWar.Knows(0, this) || (CompareTag("Enemy") && !FogOfWar.Sees(0, transform.position)))) return;
         if (UnitInfoPanel.I != null && icon != null)
         {
             UnitInfoPanel.I.ShowBaseInfo(this);

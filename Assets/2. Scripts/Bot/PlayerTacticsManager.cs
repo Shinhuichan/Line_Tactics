@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
 public class PlayerTacticsManager : MonoBehaviour
@@ -50,6 +50,10 @@ public class PlayerTacticsManager : MonoBehaviour
 
         BaseController bestBase = null;
         float minDst = Mathf.Infinity;
+        // 공격 중이 아닐 때 기지가 습격받으면 그곳으로 병력을 돌린다.
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Defend && Difficulty.Defends(0))
+            bestBase = BotHelpers.FindThreatenedBase(brain.myTeamTag);
+        if (bestBase != null) minDst = -1f;
 
         foreach (var baseCtrl in BaseController.activeBases)
         {
@@ -104,18 +108,69 @@ public class PlayerTacticsManager : MonoBehaviour
 
         if (bestIndex != -1)
         {
-            TacticalCommandManager.I.SetRallyPointByIndex(bestIndex);
+            TacticalCommandManager.I.SetRallyPointAt(baseCtrl.transform.position);
+        }
+    }
+
+    private float manualOrderTimer = 0f;
+    // 직접 지휘 중에는 총공격 상태일 때만 새로 나온 병력에게도 공격 명령을 이어 준다.
+    public void OnManualUpdate()
+    {
+        manualOrderTimer += Time.deltaTime;
+        if (manualOrderTimer < 1f) return;
+        manualOrderTimer = 0f;
+        currentFrontBase = null; // 자동으로 되돌리면 집결지를 다시 맞춘다.
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Attack)
+            SendArmy();
+    }
+
+    public void OrderAllOutAttack()
+    {
+        if (TacticalCommandManager.I == null) return;
+        initialWavePower = CalculateMyCombatPower(); // 도중에 자동으로 바꿔도 후퇴 판단이 되도록 기록한다.
+        currentRetreatThreshold = 0.3f;
+        TacticalCommandManager.I.SetState(TacticalState.Attack);
+        SendArmy();
+    }
+
+    void SendArmy()
+    {
+        // 우리 본진에서 가장 가까운 적 기지부터 친다.
+        BaseController target = null;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.CompareTag(brain.myTeamTag)) continue;
+            if (target == null || b.transform.position.y < target.transform.position.y) target = b;
+        }
+        if (target == null) return;
+        foreach (var unit in UnitController.activeUnits)
+        {
+            if (unit.isDead || !unit.CompareTag(brain.myTeamTag) || unit.mate) continue;
+            if (UnitKinds.IsWorker(unit.unitType) ||
+                UnitKinds.IsFixed(unit.unitType)) continue;
+            unit.SetStateToAttackMove(target.transform.position);
         }
     }
 
     public void ForceUpdateFrontline()
     {
+        if (!brain.autoPlay) return;
         UpdateFrontline();
         Debug.Log("⚔️ [PlayerTactics] Frontline Synced via Construction Event.");
     }
 
     public bool TryTriggerWave(AttackWave wave)
     {
+        if (StrategyDirector.Regrouping(0)) return false;
+        if (wave.requiredArmy > 0)
+        {
+            int army = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag(brain.myTeamTag) && !u.mate && !u.IsStaticUnit &&
+                    !UnitKinds.IsWorker(u.unitType)) army++;
+            if (army < Difficulty.AttackArmy(0, wave.requiredArmy)) return false;
+        }
+
         if (wave.requiredUnits != null && wave.requiredUnits.Count > 0)
         {
             foreach (var pair in wave.requiredUnits)
@@ -159,11 +214,11 @@ public class PlayerTacticsManager : MonoBehaviour
         // [추가] 모든 전투 유닛에게 적 기지(Scout이 찾은 타겟)로 공격 이동 명령 하달
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
                 // 일꾼 및 고정형 유닛 제외
-                if (unit.unitType != UnitType.Worker && unit.unitType != UnitType.Slave && 
-                    unit.unitType != UnitType.BaseArcher && unit.unitType != UnitType.BaseCorpse)
+                if (!UnitKinds.IsWorker(unit.unitType) && 
+                    !UnitKinds.IsFixed(unit.unitType))
                 {
                     // Scout Manager가 분석한 적의 주요 위치(주로 적 기지)를 타겟으로 설정
                     Vector3 target = brain.scout.primaryTargetPos;
@@ -191,6 +246,7 @@ public class PlayerTacticsManager : MonoBehaviour
             if (currentPower <= 0 || powerRatio <= currentRetreatThreshold)
             {
                 Debug.Log($"🏳️ [PlayerBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
+                StrategyDirector.FellBack(0);
                 TacticalCommandManager.I.SetState(TacticalState.Defend);
             }
             return;
@@ -239,9 +295,9 @@ public class PlayerTacticsManager : MonoBehaviour
         float total = 0f;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
             {
-                if (unit.unitType == UnitType.Worker || unit.unitType == UnitType.Slave) continue;
+                if (UnitKinds.IsWorker(unit.unitType)) continue;
                 total += GetUnitPower(unit);
             }
         }
@@ -250,7 +306,7 @@ public class PlayerTacticsManager : MonoBehaviour
 
     float GetUnitPower(UnitController unit)
     {
-        if (unit.unitType == UnitType.BaseArcher || unit.unitType == UnitType.BaseCorpse)
+        if (UnitKinds.IsFixed(unit.unitType))
             return 0f;
 
         float power = unit.currentHP * 0.1f + unit.attackDamage;
@@ -262,7 +318,7 @@ public class PlayerTacticsManager : MonoBehaviour
         int count = 0;
         foreach (var unit in UnitController.activeUnits)
         {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.isDead && unit.unitType == type)
+            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead && unit.unitType == type)
             {
                 count++;
             }

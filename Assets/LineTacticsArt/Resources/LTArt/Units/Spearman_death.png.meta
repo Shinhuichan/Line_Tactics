@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 3a2779856e7d6754aaa7fb6f86a7e1b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -64063388658298055
+    second: Spearman_death_0
+  - first:
+      213: -8554952937557408522
+    second: Spearman_death_1
+  - first:
+      213: -415516398826561176
+    second: Spearman_death_2
+  - first:
+      213: 579356490265008487
+    second: Spearman_death_3
+  - first:
+      213: 5073764214852026430
+    second: Spearman_death_4
+  - first:
+      213: 517108857541994751
+    second: Spearman_death_5
+  - first:
+      213: -2972740933436376287
+    second: Spearman_death_6
+  - first:
+      213: 7736918902747990403
+    second: Spearman_death_7
+  - first:
+      213: 762981784736694512
+    second: Spearman_death_8
+  - first:
+      213: 8737276928651373135
+    second: Spearman_death_9
+  - first:
+      213: 266522811541070395
+    second: Spearman_death_10
+  - first:
+      213: 5206271287786820682
+    second: Spearman_death_11
+  - first:
+      213: -4370415258645764603
+    second: Spearman_death_12
+  - first:
+      213: -4705245127068010710
+    second: Spearman_death_13
+  - first:
+      213: 8074472132634649143
+    second: Spearman_death_14
+  - first:
+      213: 5434100808248440419
+    second: Spearman_death_15
+  - first:
+      213: -8009292940245454744
+    second: Spearman_death_16
+  - first:
+      213: 8930234414074654774
+    second: Spearman_death_17
+  - first:
+      213: 2856360473310200603
+    second: Spearman_death_18
+  - first:
+      213: 1737086141590479906
+    second: Spearman_death_19
+  - first:
+      213: 6138150788212577322
+    second: Spearman_death_20
+  - first:
+      213: -4659695573653719811
+    second: Spearman_death_21
+  - first:
+      213: 5928883382728816248
+    second: Spearman_death_22
+  - first:
+      213: 1708032540952481979
+    second: Spearman_death_23
+  - first:
+      213: -6778770903746304629
+    second: Spearman_death_24
+  - first:
+      213: -6641603236496377423
+    second: Spearman_death_25
+  - first:
+      213: -5548002311785214606
+    second: Spearman_death_26
+  - first:
+      213: 6282687909836289123
+    second: Spearman_death_27
+  - first:
+      213: -1234895657538153978
+    second: Spearman_death_28
+  - first:
+      213: 8532987614902167267
+    second: Spearman_death_29
+  - first:
+      213: -6033394042158041264
+    second: Spearman_death_30
+  - first:
+      213: -7297151386148420727
+    second: Spearman_death_31
+  - first:
+      213: 4845572607574802688
+    second: Spearman_death_32
+  - first:
+      213: -2249987890950515444
+    second: Spearman_death_33
+  - first:
+      213: -6107835802487926867
+    second: Spearman_death_34
+  - first:
+      213: 4209719426142158260
+    second: Spearman_death_35
+  - first:
+      213: 6596434997877017171
+    second: Spearman_death_36
+  - first:
+      213: -6609835697189091505
+    second: Spearman_death_37
+  - first:
+      213: 5771044404469653086
+    second: Spearman_death_38
+  - first:
+      213: -6150519890649176400
+    second: Spearman_death_39
+  - first:
+      213: 2811192076227881951
+    second: Spearman_death_40
+  - first:
+      213: 1451432185575078783
+    second: Spearman_death_41
+  - first:
+      213: 1027476564228423013
+    second: Spearman_death_42
+  - first:
+      213: 6316191605812222183
+    second: Spearman_death_43
+  - first:
+      213: -666456266930226203
+    second: Spearman_death_44
+  - first:
+      213: -7674077404528911703
+    second: Spearman_death_45
+  - first:
+      213: -8902550029305910077
+    second: Spearman_death_46
+  - first:
+      213: -7293139135337107184
+    second: Spearman_death_47
+  - first:
+      213: 7549072748363306673
+    second: Spearman_death_48
+  - first:
+      213: -3592359278919769200
+    second: Spearman_death_49
+  - first:
+      213: 5774935163539020652
+    second: Spearman_death_50
+  - first:
+      213: 5090865696905218953
+    second: Spearman_death_51
+  - first:
+      213: 4753340905717221354
+    second: Spearman_death_52
+  - first:
+      213: 8725263629239533612
+    second: Spearman_death_53
+  - first:
+      213: 1282188552893028594
+    second: Spearman_death_54
+  - first:
+      213: -1618945227156110780
+    second: Spearman_death_55
+  - first:
+      213: 2284943964534230838
+    second: Spearman_death_56
+  - first:
+      213: 6858573073091461080
+    second: Spearman_death_57
+  - first:
+      213: -9032382119830460226
+    second: Spearman_death_58
+  - first:
+      213: 458615115854892523
+    second: Spearman_death_59
+  - first:
+      213: 9096875724344805267
+    second: Spearman_death_60
+  - first:
+      213: -1015891246048152990
+    second: Spearman_death_61
+  - first:
+      213: 3654517441400414839
+    second: Spearman_death_62
+  - first:
+      213: 4242453493786270180
+    second: Spearman_death_63
+  - first:
+      213: 2852146405756627771
+    second: Spearman_death_64
+  - first:
+      213: 3234794993368826005
+    second: Spearman_death_65
+  - first:
+      213: 4870735025237773694
+    second: Spearman_death_66
+  - first:
+      213: 7473676862999272839
+    second: Spearman_death_67
+  - first:
+      213: 2227261185352057347
+    second: Spearman_death_68
+  - first:
+      213: -7909083483162725096
+    second: Spearman_death_69
+  - first:
+      213: -7241613815816275296
+    second: Spearman_death_70
+  - first:
+      213: -5443043195619300817
+    second: Spearman_death_71
+  - first:
+      213: 8690452555133864286
+    second: Spearman_death_72
+  - first:
+      213: -6121033760574921578
+    second: Spearman_death_73
+  - first:
+      213: -1230101638449354081
+    second: Spearman_death_74
+  - first:
+      213: -1096414878167570816
+    second: Spearman_death_75
+  - first:
+      213: 8003437791772375074
+    second: Spearman_death_76
+  - first:
+      213: 6484739884870513144
+    second: Spearman_death_77
+  - first:
+      213: 6259307767497925325
+    second: Spearman_death_78
+  - first:
+      213: -5760318544115455222
+    second: Spearman_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearman_death_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9331aebffa66c1ff0800000000000000
+      internalID: -64063388658298055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1675
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4c4be11a3b64980800000000000000
+      internalID: -8554952937557408522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1675
+        width: 91
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861e799690acb3af0800000000000000
+      internalID: -415516398826561176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1670
+        width: 120
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769109888a94a0800800000000000000
+      internalID: 579356490265008487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_4
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1667
+        width: 129
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e300854eba1a96640800000000000000
+      internalID: 5073764214852026430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_5
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1665
+        width: 130
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8aff324c32d2700800000000000000
+      internalID: 517108857541994751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_6
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1665
+        width: 130
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bf24d0fd3beb6d0800000000000000
+      internalID: -2972740933436376287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_7
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1664
+        width: 130
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3898c4600ce0f5b60800000000000000
+      internalID: 7736918902747990403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_8
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1664
+        width: 130
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0035904e7a69a00800000000000000
+      internalID: 762981784736694512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_9
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 1664
+        width: 130
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a2b74131b014970800000000000000
+      internalID: 8737276928651373135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1445
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32a172c511e2b300800000000000000
+      internalID: 266522811541070395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_11
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1445
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4459d8f624604840800000000000000
+      internalID: 5206271287786820682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_12
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1445
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506e87b4a7a2953c0800000000000000
+      internalID: -4370415258645764603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_13
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1442
+        width: 108
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2739f38c7c93beb0800000000000000
+      internalID: -4705245127068010710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_14
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1438
+        width: 119
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732aa7ecf994e0070800000000000000
+      internalID: 8074472132634649143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_15
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1427
+        width: 119
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366bf4dd4edc96b40800000000000000
+      internalID: 5434100808248440419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_16
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1430
+        width: 119
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86030a2818649d090800000000000000
+      internalID: -8009292940245454744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_17
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1424
+        width: 119
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63073eb92e09eeb70800000000000000
+      internalID: 8930234414074654774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_18
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 1424
+        width: 119
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b130f1287b4d3a720800000000000000
+      internalID: 2856360473310200603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_19
+      rect:
+        serializedVersion: 2
+        x: 2103
+        y: 1424
+        width: 119
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22421cd64ae5b1810800000000000000
+      internalID: 1737086141590479906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24d13dde971f2550800000000000000
+      internalID: 6138150788212577322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_21
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1214
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4f8ea509f655fb0800000000000000
+      internalID: -4659695573653719811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_22
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1214
+        width: 53
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87674462600a74250800000000000000
+      internalID: 5928883382728816248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_23
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 1214
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0d744eb8624b710800000000000000
+      internalID: 1708032540952481979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_24
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1185
+        width: 85
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85a27c47c7fce1a0800000000000000
+      internalID: -6778770903746304629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_25
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1173
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b97c8d8b0944d3a0800000000000000
+      internalID: -6641603236496377423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_26
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 1176
+        width: 86
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d0ff0ca498103b0800000000000000
+      internalID: -5548002311785214606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_27
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1170
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364fe6ced57903750800000000000000
+      internalID: 6282687909836289123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_28
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 1170
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60214c531f4ccdee0800000000000000
+      internalID: -1234895657538153978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_29
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 1170
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62d0ba6034b6670800000000000000
+      internalID: 8532987614902167267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_30
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057363fb514154ca0800000000000000
+      internalID: -6033394042158041264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_31
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 985
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983cf5ce97f4bba90800000000000000
+      internalID: -7297151386148420727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_32
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 985
+        width: 85
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0010cd71d9eee3340800000000000000
+      internalID: 4845572607574802688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_33
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 982
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05d6f22fef66c0e0800000000000000
+      internalID: -2249987890950515444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_34
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 962
+        width: 95
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf4b46c2bb9c3ba0800000000000000
+      internalID: -6107835802487926867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_35
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 952
+        width: 98
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdb347938deb6a30800000000000000
+      internalID: 4209719426142158260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_36
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 954
+        width: 98
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a0a606eae3b8b50800000000000000
+      internalID: 6596434997877017171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_37
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 949
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47095d24752544a0800000000000000
+      internalID: -6609835697189091505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_38
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 949
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e5b6f3f4ed61050800000000000000
+      internalID: 5771044404469653086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_39
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 949
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a1ed0fb6f4aaa0800000000000000
+      internalID: -6150519890649176400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_40
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdba4fa8c4c530720800000000000000
+      internalID: 2811192076227881951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_41
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 755
+        width: 61
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b75ccf1e5842410800000000000000
+      internalID: 1451432185575078783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_42
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 755
+        width: 91
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dbfd9cd74524e00800000000000000
+      internalID: 1027476564228423013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_43
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 750
+        width: 118
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8ddb50dce97a750800000000000000
+      internalID: 6316191605812222183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_44
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 747
+        width: 129
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb7a476e8540c6f0800000000000000
+      internalID: -666456266930226203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_45
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 741
+        width: 130
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aad3347243308590800000000000000
+      internalID: -7674077404528911703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_46
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 745
+        width: 130
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cce3148ae9c37480800000000000000
+      internalID: -8902550029305910077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_47
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 738
+        width: 130
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0117bbcd89099ca90800000000000000
+      internalID: -7293139135337107184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_48
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 738
+        width: 130
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6d6cdfaa1b3c860800000000000000
+      internalID: 7549072748363306673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_49
+      rect:
+        serializedVersion: 2
+        x: 2152
+        y: 738
+        width: 130
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093a86ad440652ec0800000000000000
+      internalID: -3592359278919769200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_50
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 525
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bd7af2fe0b42050800000000000000
+      internalID: 5774935163539020652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 525
+        width: 53
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bc147f06366a640800000000000000
+      internalID: 5090865696905218953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_52
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 525
+        width: 65
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7cb959e5247f140800000000000000
+      internalID: 4753340905717221354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_53
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 522
+        width: 108
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c204578da0d561970800000000000000
+      internalID: 8725263629239533612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_54
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 520
+        width: 119
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8d24e02bf3bc110800000000000000
+      internalID: 1282188552893028594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_55
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 515
+        width: 119
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442cb88b4e95889e0800000000000000
+      internalID: -1618945227156110780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_56
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 519
+        width: 119
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f4cb9fd60c5bf10800000000000000
+      internalID: 2284943964534230838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_57
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 512
+        width: 119
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dffca72fdb8e2f50800000000000000
+      internalID: 6858573073091461080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_58
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 512
+        width: 119
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb86aef415886a280800000000000000
+      internalID: -9032382119830460226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_59
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 512
+        width: 119
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedc72d94045d5600800000000000000
+      internalID: 458615115854892523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_60
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397427326489e3e70800000000000000
+      internalID: 9096875724344805267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_61
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 294
+        width: 58
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262fedc4b44d6e1f0800000000000000
+      internalID: -1015891246048152990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_62
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 294
+        width: 53
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7722420204477b230800000000000000
+      internalID: 3654517441400414839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_63
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 294
+        width: 70
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9de31a9f830ea30800000000000000
+      internalID: 4242453493786270180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_64
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 294
+        width: 86
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3be7827b0cd49720800000000000000
+      internalID: 2852146405756627771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_65
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 294
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59006f468ec44ec20800000000000000
+      internalID: 3234794993368826005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_66
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 294
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dc95ef2b3589340800000000000000
+      internalID: 4870735025237773694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_67
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 293
+        width: 88
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d90297285d7b760800000000000000
+      internalID: 7473676862999272839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_68
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 293
+        width: 88
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302ccee5f32d8ee10800000000000000
+      internalID: 2227261185352057347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_69
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 293
+        width: 88
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8153d27e97a4d3290800000000000000
+      internalID: -7909083483162725096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_70
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aab5bb2a9e908b90800000000000000
+      internalID: -7241613815816275296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_71
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 65
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a21045d0d6674b0800000000000000
+      internalID: -5443043195619300817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_72
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 65
+        width: 85
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59c32e0e80ba9870800000000000000
+      internalID: 8690452555133864286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_73
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 62
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69422c2b938bd0ba0800000000000000
+      internalID: -6121033760574921578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_74
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 60
+        width: 95
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aa992c31dcdeee0800000000000000
+      internalID: -1230101638449354081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_75
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 60
+        width: 98
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0866e543a70c8c0f0800000000000000
+      internalID: -1096414878167570816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_76
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 60
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2287780844ce11f60800000000000000
+      internalID: 8003437791772375074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_77
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 59
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1b382519c6ef950800000000000000
+      internalID: 6484739884870513144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_78
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 59
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2ae8550478dd650800000000000000
+      internalID: 6259307767497925325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_death_79
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 59
+        width: 98
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b27e8bdcc3f00b0800000000000000
+      internalID: -5760318544115455222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearman_death_0: -64063388658298055
+      Spearman_death_1: -8554952937557408522
+      Spearman_death_10: 266522811541070395
+      Spearman_death_11: 5206271287786820682
+      Spearman_death_12: -4370415258645764603
+      Spearman_death_13: -4705245127068010710
+      Spearman_death_14: 8074472132634649143
+      Spearman_death_15: 5434100808248440419
+      Spearman_death_16: -8009292940245454744
+      Spearman_death_17: 8930234414074654774
+      Spearman_death_18: 2856360473310200603
+      Spearman_death_19: 1737086141590479906
+      Spearman_death_2: -415516398826561176
+      Spearman_death_20: 6138150788212577322
+      Spearman_death_21: -4659695573653719811
+      Spearman_death_22: 5928883382728816248
+      Spearman_death_23: 1708032540952481979
+      Spearman_death_24: -6778770903746304629
+      Spearman_death_25: -6641603236496377423
+      Spearman_death_26: -5548002311785214606
+      Spearman_death_27: 6282687909836289123
+      Spearman_death_28: -1234895657538153978
+      Spearman_death_29: 8532987614902167267
+      Spearman_death_3: 579356490265008487
+      Spearman_death_30: -6033394042158041264
+      Spearman_death_31: -7297151386148420727
+      Spearman_death_32: 4845572607574802688
+      Spearman_death_33: -2249987890950515444
+      Spearman_death_34: -6107835802487926867
+      Spearman_death_35: 4209719426142158260
+      Spearman_death_36: 6596434997877017171
+      Spearman_death_37: -6609835697189091505
+      Spearman_death_38: 5771044404469653086
+      Spearman_death_39: -6150519890649176400
+      Spearman_death_4: 5073764214852026430
+      Spearman_death_40: 2811192076227881951
+      Spearman_death_41: 1451432185575078783
+      Spearman_death_42: 1027476564228423013
+      Spearman_death_43: 6316191605812222183
+      Spearman_death_44: -666456266930226203
+      Spearman_death_45: -7674077404528911703
+      Spearman_death_46: -8902550029305910077
+      Spearman_death_47: -7293139135337107184
+      Spearman_death_48: 7549072748363306673
+      Spearman_death_49: -3592359278919769200
+      Spearman_death_5: 517108857541994751
+      Spearman_death_50: 5774935163539020652
+      Spearman_death_51: 5090865696905218953
+      Spearman_death_52: 4753340905717221354
+      Spearman_death_53: 8725263629239533612
+      Spearman_death_54: 1282188552893028594
+      Spearman_death_55: -1618945227156110780
+      Spearman_death_56: 2284943964534230838
+      Spearman_death_57: 6858573073091461080
+      Spearman_death_58: -9032382119830460226
+      Spearman_death_59: 458615115854892523
+      Spearman_death_6: -2972740933436376287
+      Spearman_death_60: 9096875724344805267
+      Spearman_death_61: -1015891246048152990
+      Spearman_death_62: 3654517441400414839
+      Spearman_death_63: 4242453493786270180
+      Spearman_death_64: 2852146405756627771
+      Spearman_death_65: 3234794993368826005
+      Spearman_death_66: 4870735025237773694
+      Spearman_death_67: 7473676862999272839
+      Spearman_death_68: 2227261185352057347
+      Spearman_death_69: -7909083483162725096
+      Spearman_death_7: 7736918902747990403
+      Spearman_death_70: -7241613815816275296
+      Spearman_death_71: -5443043195619300817
+      Spearman_death_72: 8690452555133864286
+      Spearman_death_73: -6121033760574921578
+      Spearman_death_74: -1230101638449354081
+      Spearman_death_75: -1096414878167570816
+      Spearman_death_76: 8003437791772375074
+      Spearman_death_77: 6484739884870513144
+      Spearman_death_78: 6259307767497925325
+      Spearman_death_79: -5760318544115455222
+      Spearman_death_8: 762981784736694512
+      Spearman_death_9: 8737276928651373135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

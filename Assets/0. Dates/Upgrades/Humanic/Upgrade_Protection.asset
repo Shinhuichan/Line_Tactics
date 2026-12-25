@@ -14,16 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_Protection
   upgradeName: "\uC7A5\uB9C9"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: a6c5511c06f217a4882e6c2ac2562ad4, type: 3}
   description: "\uAE30\uC218\uBCD1\uC758 \uC624\uB77C\uAC00 \uC774\uC81C\uB294 \uBCF4\uD638\uB9C9\uAE4C\uC9C0
     \uBD80\uC5EC\uD574\uC90D\uB2C8\uB2E4."
+  raceRequirement: 0
+  isCommonUpgrade: 0
   ironCost: 150
   oilCost: 20
   researchTime: 0
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 10
   effectType: 1
+  specialAbilityKey: PROTECTION
   statType: 0
   value: 0
-  specialAbilityKey: PROTECTION

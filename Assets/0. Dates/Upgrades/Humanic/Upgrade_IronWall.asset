@@ -14,17 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   id: UP_IronWall
   upgradeName: "\uCCA0\uBCBD \uD0DC\uC138"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 3939cacc0f70be94ab6386d8a3700a64, type: 3}
   description: "\uBC29\uD328\uBCD1\uC758 \uC774\uB3D9\uC18D\uB3C4\uB97C \uB0B4\uD3ED
     \uB0AE\uCD94\uACE0 \uBC1B\uB294 \uD53C\uD574\uB97C 25% \uAC10\uC18C \uC2DC\uD0A4\uB294
     \uD0DC\uC138\uB85C \uC804\uD654\uD569\uB2C8\uB2E4."
+  raceRequirement: 0
+  isCommonUpgrade: 0
   ironCost: 125
   oilCost: 30
   researchTime: 5
   preRequisites: []
+  excludes: []
+  needsOutpost: 0
   targetType: 3
   specificUnit: 2
   effectType: 1
+  specialAbilityKey: IRON_WALL
   statType: 0
   value: 0
-  specialAbilityKey: IRON_WALL

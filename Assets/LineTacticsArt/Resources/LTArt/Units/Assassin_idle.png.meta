@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 82c18569345c72b4f901f1e01bc19cdd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3976717480435737864
+    second: Assassin_idle_0
+  - first:
+      213: 6445378834553202150
+    second: Assassin_idle_1
+  - first:
+      213: 2576331681061685896
+    second: Assassin_idle_2
+  - first:
+      213: -5492594588935058904
+    second: Assassin_idle_3
+  - first:
+      213: -485248441781090477
+    second: Assassin_idle_4
+  - first:
+      213: 3618049093007175322
+    second: Assassin_idle_5
+  - first:
+      213: 8274756489967245674
+    second: Assassin_idle_6
+  - first:
+      213: 1881704834565467719
+    second: Assassin_idle_7
+  - first:
+      213: -3710698837747306813
+    second: Assassin_idle_8
+  - first:
+      213: -7500564927272354226
+    second: Assassin_idle_9
+  - first:
+      213: 5535990445096640225
+    second: Assassin_idle_10
+  - first:
+      213: 1455982401371582774
+    second: Assassin_idle_11
+  - first:
+      213: 451946540353142437
+    second: Assassin_idle_12
+  - first:
+      213: 3975672422573762919
+    second: Assassin_idle_13
+  - first:
+      213: -8430787090581557359
+    second: Assassin_idle_14
+  - first:
+      213: 2692712974537810365
+    second: Assassin_idle_15
+  - first:
+      213: -7606681988271861687
+    second: Assassin_idle_16
+  - first:
+      213: 9157582370192814981
+    second: Assassin_idle_17
+  - first:
+      213: 4061568540724343702
+    second: Assassin_idle_18
+  - first:
+      213: 225731982518302707
+    second: Assassin_idle_19
+  - first:
+      213: -6535775400435225948
+    second: Assassin_idle_20
+  - first:
+      213: 3313426736628670935
+    second: Assassin_idle_21
+  - first:
+      213: 4888286867141090443
+    second: Assassin_idle_22
+  - first:
+      213: 670507347028514541
+    second: Assassin_idle_23
+  - first:
+      213: -5981134614427269691
+    second: Assassin_idle_24
+  - first:
+      213: 8289348989563781010
+    second: Assassin_idle_25
+  - first:
+      213: -4321194914838252113
+    second: Assassin_idle_26
+  - first:
+      213: 5795213889150625840
+    second: Assassin_idle_27
+  - first:
+      213: -7308075003197786035
+    second: Assassin_idle_28
+  - first:
+      213: 5866989076512548921
+    second: Assassin_idle_29
+  - first:
+      213: -7537388970502427905
+    second: Assassin_idle_30
+  - first:
+      213: -9214169216234473184
+    second: Assassin_idle_31
+  - first:
+      213: 5980978524634237571
+    second: Assassin_idle_32
+  - first:
+      213: -6891268849652656564
+    second: Assassin_idle_33
+  - first:
+      213: 6916834924206782681
+    second: Assassin_idle_34
+  - first:
+      213: 4318539269829124337
+    second: Assassin_idle_35
+  - first:
+      213: -3303575805515109092
+    second: Assassin_idle_36
+  - first:
+      213: 1409099898117418295
+    second: Assassin_idle_37
+  - first:
+      213: 7088515921415562319
+    second: Assassin_idle_38
+  - first:
+      213: 2691301216460396395
+    second: Assassin_idle_39
+  - first:
+      213: 3303606543207546579
+    second: Assassin_idle_40
+  - first:
+      213: 1319577721100330788
+    second: Assassin_idle_41
+  - first:
+      213: 7721881236477470894
+    second: Assassin_idle_42
+  - first:
+      213: -2894872887097471457
+    second: Assassin_idle_43
+  - first:
+      213: -259931293304354376
+    second: Assassin_idle_44
+  - first:
+      213: -4635779816729912137
+    second: Assassin_idle_45
+  - first:
+      213: 1062221288754788814
+    second: Assassin_idle_46
+  - first:
+      213: -6483633653023899242
+    second: Assassin_idle_47
+  - first:
+      213: -4517388330812640033
+    second: Assassin_idle_48
+  - first:
+      213: 5021966716863809791
+    second: Assassin_idle_49
+  - first:
+      213: 554658911721433349
+    second: Assassin_idle_50
+  - first:
+      213: 6466839286591401845
+    second: Assassin_idle_51
+  - first:
+      213: 3250251454694242541
+    second: Assassin_idle_52
+  - first:
+      213: 6798344807492804067
+    second: Assassin_idle_53
+  - first:
+      213: 655115120218305752
+    second: Assassin_idle_54
+  - first:
+      213: -1234826917551860607
+    second: Assassin_idle_55
+  - first:
+      213: 8785846583412831559
+    second: Assassin_idle_56
+  - first:
+      213: -2078579510617357826
+    second: Assassin_idle_57
+  - first:
+      213: 5547901964063187463
+    second: Assassin_idle_58
+  - first:
+      213: -8848417202145224004
+    second: Assassin_idle_59
+  - first:
+      213: 8768388077724490057
+    second: Assassin_idle_60
+  - first:
+      213: 5041820800749332098
+    second: Assassin_idle_61
+  - first:
+      213: 3866541882258865757
+    second: Assassin_idle_62
+  - first:
+      213: 5730941841516710932
+    second: Assassin_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Assassin_idle_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80565799a73203730800000000000000
+      internalID: 3976717480435737864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e56d54a6e5927950800000000000000
+      internalID: 6445378834553202150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a44419308f0c320800000000000000
+      internalID: 2576331681061685896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a0b47825266c3b0800000000000000
+      internalID: -5492594588935058904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35783d7fc1d0449f0800000000000000
+      internalID: -485248441781090477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_5
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1152
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eed981b74e53230800000000000000
+      internalID: 3618049093007175322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1152
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a691b53af27d5d270800000000000000
+      internalID: 8274756489967245674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1152
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ee86cc3982d1a10800000000000000
+      internalID: 1881704834565467719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 991
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ceed933113f08cc0800000000000000
+      internalID: -3710698837747306813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_9
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 991
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e7d2730f3a8e790800000000000000
+      internalID: -7500564927272354226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_10
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 991
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee11f79af9c3dc40800000000000000
+      internalID: 5535990445096640225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_11
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 991
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63139f8a740b43410800000000000000
+      internalID: 1455982401371582774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_12
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 991
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae3733ebf2a54600800000000000000
+      internalID: 451946540353142437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_13
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 991
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76963da110d6c2730800000000000000
+      internalID: 3975672422573762919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 991
+        width: 64
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fefe03fc3dffa80800000000000000
+      internalID: -8430787090581557359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 991
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db169690f207e5520800000000000000
+      internalID: 2692712974537810365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_16
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94091b99803af6690800000000000000
+      internalID: -7606681988271861687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_17
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583f8b095a4461f70800000000000000
+      internalID: 9157582370192814981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_18
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693b6c491179d5830800000000000000
+      internalID: 4061568540724343702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_19
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7b278ca06f12300800000000000000
+      internalID: 225731982518302707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_20
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa625db6e24c45a0800000000000000
+      internalID: -6535775400435225948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1a80acf08abfd20800000000000000
+      internalID: 3313426736628670935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 831
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cd624a10fa6d340800000000000000
+      internalID: 4888286867141090443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 831
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de69cee21ee1e4900800000000000000
+      internalID: 670507347028514541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 671
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c50541f1cdbefca0800000000000000
+      internalID: -5981134614427269691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_25
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 671
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f3136bcfea90370800000000000000
+      internalID: 8289348989563781010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_26
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 671
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa577df9e180804c0800000000000000
+      internalID: -4321194914838252113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_27
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 671
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038ab3ce35cbc6050800000000000000
+      internalID: 5795213889150625840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_28
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 671
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48fb722180849a90800000000000000
+      internalID: -7308075003197786035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_29
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 671
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938a0aefa7bbb6150800000000000000
+      internalID: 5866989076512548921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 671
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa61478aa0d56790800000000000000
+      internalID: -7537388970502427905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 671
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0293106aae1b02080800000000000000
+      internalID: -9214169216234473184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_32
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 512
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a40129744b00350800000000000000
+      internalID: 5980978524634237571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_33
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 512
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c461db42e7b4d50a0800000000000000
+      internalID: -6891268849652656564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_34
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 512
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d87c5377b88dff50800000000000000
+      internalID: 6916834924206782681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_35
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 512
+        width: 70
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f06db6d5988eeb30800000000000000
+      internalID: 4318539269829124337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_36
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 512
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d62b7de475722d0800000000000000
+      internalID: -3303575805515109092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_37
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 512
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73de35044e02e8310800000000000000
+      internalID: 1409099898117418295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 512
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44eca88ca77f5260800000000000000
+      internalID: 7088515921415562319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 512
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67d2be723c695520800000000000000
+      internalID: 2691301216460396395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 351
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3deba85d5a4c8dd20800000000000000
+      internalID: 3303606543207546579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_41
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 351
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42764b722f4105210800000000000000
+      internalID: 1319577721100330788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_42
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 351
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea86ef18212a92b60800000000000000
+      internalID: 7721881236477470894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_43
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 351
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e45a6627853d7d0800000000000000
+      internalID: -2894872887097471457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_44
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 351
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9069cadd9846cf0800000000000000
+      internalID: -259931293304354376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_45
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 351
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc53ee61d66aafb0800000000000000
+      internalID: -4635779816729912137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_46
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 351
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9361d52a4cdbe00800000000000000
+      internalID: 1062221288754788814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 351
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910eb95b818506a0800000000000000
+      internalID: -6483633653023899242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_48
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 190
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4fa6d4f330f41c0800000000000000
+      internalID: -4517388330812640033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_49
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 190
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff880881f1c91b540800000000000000
+      internalID: 5021966716863809791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_50
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 190
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50929ac675b82b700800000000000000
+      internalID: 554658911721433349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_51
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 190
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f22d08114deb950800000000000000
+      internalID: 6466839286591401845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_52
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 190
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de83fbb3a763b1d20800000000000000
+      internalID: 3250251454694242541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_53
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 189
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edda3f4592985e50800000000000000
+      internalID: 6798344807492804067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 189
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4799b1bbf671900800000000000000
+      internalID: 655115120218305752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 189
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1841b3cf5730ddee0800000000000000
+      internalID: -1234826917551860607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_56
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 27
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745b66f0be89de970800000000000000
+      internalID: 8785846583412831559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_57
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 28
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef14f38a2f66723e0800000000000000
+      internalID: -2078579510617357826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_58
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 28
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702ada8317b1efc40800000000000000
+      internalID: 5547901964063187463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_59
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 28
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba9da18f6b143580800000000000000
+      internalID: -8848417202145224004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_60
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 27
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949d981ff729fa970800000000000000
+      internalID: 8768388077724490057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_61
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 27
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286e6d93e4528f540800000000000000
+      internalID: 5041820800749332098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_62
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 28
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eb5392b57b8a530800000000000000
+      internalID: 3866541882258865757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 27
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cc604bd35688f40800000000000000
+      internalID: 5730941841516710932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Assassin_idle_0: 3976717480435737864
+      Assassin_idle_1: 6445378834553202150
+      Assassin_idle_10: 5535990445096640225
+      Assassin_idle_11: 1455982401371582774
+      Assassin_idle_12: 451946540353142437
+      Assassin_idle_13: 3975672422573762919
+      Assassin_idle_14: -8430787090581557359
+      Assassin_idle_15: 2692712974537810365
+      Assassin_idle_16: -7606681988271861687
+      Assassin_idle_17: 9157582370192814981
+      Assassin_idle_18: 4061568540724343702
+      Assassin_idle_19: 225731982518302707
+      Assassin_idle_2: 2576331681061685896
+      Assassin_idle_20: -6535775400435225948
+      Assassin_idle_21: 3313426736628670935
+      Assassin_idle_22: 4888286867141090443
+      Assassin_idle_23: 670507347028514541
+      Assassin_idle_24: -5981134614427269691
+      Assassin_idle_25: 8289348989563781010
+      Assassin_idle_26: -4321194914838252113
+      Assassin_idle_27: 5795213889150625840
+      Assassin_idle_28: -7308075003197786035
+      Assassin_idle_29: 5866989076512548921
+      Assassin_idle_3: -5492594588935058904
+      Assassin_idle_30: -7537388970502427905
+      Assassin_idle_31: -9214169216234473184
+      Assassin_idle_32: 5980978524634237571
+      Assassin_idle_33: -6891268849652656564
+      Assassin_idle_34: 6916834924206782681
+      Assassin_idle_35: 4318539269829124337
+      Assassin_idle_36: -3303575805515109092
+      Assassin_idle_37: 1409099898117418295
+      Assassin_idle_38: 7088515921415562319
+      Assassin_idle_39: 2691301216460396395
+      Assassin_idle_4: -485248441781090477
+      Assassin_idle_40: 3303606543207546579
+      Assassin_idle_41: 1319577721100330788
+      Assassin_idle_42: 7721881236477470894
+      Assassin_idle_43: -2894872887097471457
+      Assassin_idle_44: -259931293304354376
+      Assassin_idle_45: -4635779816729912137
+      Assassin_idle_46: 1062221288754788814
+      Assassin_idle_47: -6483633653023899242
+      Assassin_idle_48: -4517388330812640033
+      Assassin_idle_49: 5021966716863809791
+      Assassin_idle_5: 3618049093007175322
+      Assassin_idle_50: 554658911721433349
+      Assassin_idle_51: 6466839286591401845
+      Assassin_idle_52: 3250251454694242541
+      Assassin_idle_53: 6798344807492804067
+      Assassin_idle_54: 655115120218305752
+      Assassin_idle_55: -1234826917551860607
+      Assassin_idle_56: 8785846583412831559
+      Assassin_idle_57: -2078579510617357826
+      Assassin_idle_58: 5547901964063187463
+      Assassin_idle_59: -8848417202145224004
+      Assassin_idle_6: 8274756489967245674
+      Assassin_idle_60: 8768388077724490057
+      Assassin_idle_61: 5041820800749332098
+      Assassin_idle_62: 3866541882258865757
+      Assassin_idle_63: 5730941841516710932
+      Assassin_idle_7: 1881704834565467719
+      Assassin_idle_8: -3710698837747306813
+      Assassin_idle_9: -7500564927272354226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

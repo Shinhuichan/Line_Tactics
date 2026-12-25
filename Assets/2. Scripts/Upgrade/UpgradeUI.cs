@@ -53,6 +53,9 @@ public class UpgradeUI : SingletonBehaviour<UpgradeUI>
         if (uiPanel != null) uiPanel.SetActive(false);
     }
 
+    public static System.Func<UpgradeData, bool> Filter; // Game/UpgradeTabs.cs가 탭별로 거른다
+    public void Rebuild() => GenerateSlots();
+
     void GenerateSlots()
     {
         if (contentParent == null) return;
@@ -77,7 +80,7 @@ public class UpgradeUI : SingletonBehaviour<UpgradeUI>
             // 🧬 필터링: 공용이거나 OR 내 종족과 일치하는 것만
             bool isCompatible = data.isCommonUpgrade || (data.raceRequirement == myRace);
 
-            if (isCompatible)
+            if (isCompatible && (Filter == null || Filter(data)))
             {
                 if (upgradeSlotPrefab != null)
                 {

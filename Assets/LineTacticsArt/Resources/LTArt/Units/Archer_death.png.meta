@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: f4e63c86bfd69d94f9d1bc4d54c6752c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3872731597612549336
+    second: Archer_death_0
+  - first:
+      213: -7250934122812577405
+    second: Archer_death_1
+  - first:
+      213: -5402669123539868059
+    second: Archer_death_2
+  - first:
+      213: -2808408770460866301
+    second: Archer_death_3
+  - first:
+      213: 7068457259462695060
+    second: Archer_death_4
+  - first:
+      213: -1739031253367472981
+    second: Archer_death_5
+  - first:
+      213: -8943228841415381150
+    second: Archer_death_6
+  - first:
+      213: -7242122065792886244
+    second: Archer_death_7
+  - first:
+      213: 6114370506489133235
+    second: Archer_death_8
+  - first:
+      213: 4812261022760956457
+    second: Archer_death_9
+  - first:
+      213: 3682080065490368708
+    second: Archer_death_10
+  - first:
+      213: -3987328537284981266
+    second: Archer_death_11
+  - first:
+      213: 4611799502898115323
+    second: Archer_death_12
+  - first:
+      213: -810624370799733723
+    second: Archer_death_13
+  - first:
+      213: -8271110142864841612
+    second: Archer_death_14
+  - first:
+      213: 8945730830320638429
+    second: Archer_death_15
+  - first:
+      213: 3948964439839019895
+    second: Archer_death_16
+  - first:
+      213: -4576872038402171718
+    second: Archer_death_17
+  - first:
+      213: -4850892554381584803
+    second: Archer_death_18
+  - first:
+      213: -207965484585185166
+    second: Archer_death_19
+  - first:
+      213: -376473336602208558
+    second: Archer_death_20
+  - first:
+      213: -3537236837904955530
+    second: Archer_death_21
+  - first:
+      213: -439888805017044503
+    second: Archer_death_22
+  - first:
+      213: 7550687068656911670
+    second: Archer_death_23
+  - first:
+      213: -4654703868088929040
+    second: Archer_death_24
+  - first:
+      213: -7101912497132350426
+    second: Archer_death_25
+  - first:
+      213: -3972438341610734583
+    second: Archer_death_26
+  - first:
+      213: -9065170297555642044
+    second: Archer_death_27
+  - first:
+      213: -4811425293765190906
+    second: Archer_death_28
+  - first:
+      213: -6916890093849955787
+    second: Archer_death_29
+  - first:
+      213: -2812939338334664354
+    second: Archer_death_30
+  - first:
+      213: 415869766086733668
+    second: Archer_death_31
+  - first:
+      213: 3754513184878591789
+    second: Archer_death_32
+  - first:
+      213: -38154231744094736
+    second: Archer_death_33
+  - first:
+      213: 92478748013565851
+    second: Archer_death_34
+  - first:
+      213: 4161523471804681140
+    second: Archer_death_35
+  - first:
+      213: 1190017571704572893
+    second: Archer_death_36
+  - first:
+      213: 7628409108337119307
+    second: Archer_death_37
+  - first:
+      213: -956376475859881910
+    second: Archer_death_38
+  - first:
+      213: 8574642501659734199
+    second: Archer_death_39
+  - first:
+      213: -8205660718594711604
+    second: Archer_death_40
+  - first:
+      213: 3410270007964751189
+    second: Archer_death_41
+  - first:
+      213: 1678873036583066237
+    second: Archer_death_42
+  - first:
+      213: 4166617385664880399
+    second: Archer_death_43
+  - first:
+      213: 5845516024972315593
+    second: Archer_death_44
+  - first:
+      213: -8212314749144548548
+    second: Archer_death_45
+  - first:
+      213: -6465287293278399199
+    second: Archer_death_46
+  - first:
+      213: -7270178098359095256
+    second: Archer_death_47
+  - first:
+      213: -3255630919481956097
+    second: Archer_death_48
+  - first:
+      213: -4542063552506341473
+    second: Archer_death_49
+  - first:
+      213: -5055518750141243200
+    second: Archer_death_50
+  - first:
+      213: -5346089130572361731
+    second: Archer_death_51
+  - first:
+      213: 9110253441558899518
+    second: Archer_death_52
+  - first:
+      213: 4184833271424155916
+    second: Archer_death_53
+  - first:
+      213: -345506526081677111
+    second: Archer_death_54
+  - first:
+      213: 5526281855866424310
+    second: Archer_death_55
+  - first:
+      213: 3759167200174910929
+    second: Archer_death_56
+  - first:
+      213: 8777247892298890869
+    second: Archer_death_57
+  - first:
+      213: -1553676570942319531
+    second: Archer_death_58
+  - first:
+      213: -8335843579074980345
+    second: Archer_death_59
+  - first:
+      213: 8860354910369023666
+    second: Archer_death_60
+  - first:
+      213: 7251070451569725171
+    second: Archer_death_61
+  - first:
+      213: -8092031518766342133
+    second: Archer_death_62
+  - first:
+      213: 317968365680514722
+    second: Archer_death_63
+  - first:
+      213: 5720195880074309817
+    second: Archer_death_64
+  - first:
+      213: 9069350556175341531
+    second: Archer_death_65
+  - first:
+      213: -619356117779066258
+    second: Archer_death_66
+  - first:
+      213: -7899986856263202519
+    second: Archer_death_67
+  - first:
+      213: 5624750031854456685
+    second: Archer_death_68
+  - first:
+      213: -3534732090044738100
+    second: Archer_death_69
+  - first:
+      213: 8309168342272185411
+    second: Archer_death_70
+  - first:
+      213: 6792057133852734574
+    second: Archer_death_71
+  - first:
+      213: -7051262178248897115
+    second: Archer_death_72
+  - first:
+      213: 2636916228527020728
+    second: Archer_death_73
+  - first:
+      213: 9143991494274718832
+    second: Archer_death_74
+  - first:
+      213: 305852811394363042
+    second: Archer_death_75
+  - first:
+      213: 6005594743741337589
+    second: Archer_death_76
+  - first:
+      213: -183348729305101083
+    second: Archer_death_77
+  - first:
+      213: -672545165783049381
+    second: Archer_death_78
+  - first:
+      213: 6835540189006752100
+    second: Archer_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_death_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1152
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b7fdd612b414ac0800000000000000
+      internalID: -3872731597612549336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1152
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3896ff715d18f5b90800000000000000
+      internalID: -7250934122812577405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_2
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1152
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5666f648e0dd505b0800000000000000
+      internalID: -5402669123539868059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1147
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309a6945a178609d0800000000000000
+      internalID: -2808408770460866301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1143
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4981e4c5d64381260800000000000000
+      internalID: 7068457259462695060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_5
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1142
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacbab1f948bdd7e0800000000000000
+      internalID: -1739031253367472981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_6
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1142
+        width: 67
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f686280c443e380800000000000000
+      internalID: -8943228841415381150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_7
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1141
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a95600a50de7b90800000000000000
+      internalID: -7242122065792886244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_8
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1141
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8f860949b9ad450800000000000000
+      internalID: 6114370506489133235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_9
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 1141
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922ff1c57e598c240800000000000000
+      internalID: 4812261022760956457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 991
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8b912af40691330800000000000000
+      internalID: 3682080065490368708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_11
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 991
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedc95432d92aa8c0800000000000000
+      internalID: -3987328537284981266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_12
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 991
+        width: 63
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2b099a637600040800000000000000
+      internalID: 4611799502898115323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_13
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 989
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524153cfd6510c4f0800000000000000
+      internalID: -810624370799733723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_14
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 985
+        width: 77
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4742964b52d173d80800000000000000
+      internalID: -8271110142864841612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_15
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 983
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9958d2bce952c70800000000000000
+      internalID: 8945730830320638429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_16
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 983
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773114b4c3a8dc630800000000000000
+      internalID: 3948964439839019895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_17
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 983
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcde90612fab70c0800000000000000
+      internalID: -4576872038402171718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_18
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 983
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d569f744cea2eacb0800000000000000
+      internalID: -4850892554381584803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_19
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 983
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27012cd5e782d1df0800000000000000
+      internalID: -207965484585185166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 831
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d65b68be7f76caf0800000000000000
+      internalID: -376473336602208558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_21
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 831
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677cf3646d539eec0800000000000000
+      internalID: -3537236837904955530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_22
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 831
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9b944667335e9f0800000000000000
+      internalID: -439888805017044503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 831
+        width: 75
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6354e6932ed69c860800000000000000
+      internalID: 7550687068656911670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_24
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 831
+        width: 91
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f43cef5e7b276fb0800000000000000
+      internalID: -4654703868088929040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_25
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 831
+        width: 92
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624d48e1630f07d90800000000000000
+      internalID: -7101912497132350426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_26
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 831
+        width: 91
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c762c00601fd8c0800000000000000
+      internalID: -3972438341610734583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_27
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 830
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44916c9c4ab023280800000000000000
+      internalID: -9065170297555642044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_28
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 830
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bdbc5ff226a3db0800000000000000
+      internalID: -4811425293765190906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_29
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 830
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532b7ad5b154200a0800000000000000
+      internalID: -6916890093849955787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_30
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 671
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5907db439e66f8d0800000000000000
+      internalID: -2812939338334664354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_31
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 671
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fac60595775c500800000000000000
+      internalID: 415869766086733668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_32
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 671
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f753179d5ba1430800000000000000
+      internalID: 3754513184878591789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_33
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 669
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd173aade2787ff0800000000000000
+      internalID: -38154231744094736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_34
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 667
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b971f9c6eec884100800000000000000
+      internalID: 92478748013565851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_35
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 665
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb4e558c83b0c930800000000000000
+      internalID: 4161523471804681140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_36
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 666
+        width: 82
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb8ced2daac38010800000000000000
+      internalID: 1190017571704572893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_37
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 662
+        width: 84
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40d9cfbaad8dd960800000000000000
+      internalID: 7628409108337119307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_38
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 662
+        width: 84
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40f4dc89a44ab2f0800000000000000
+      internalID: -956376475859881910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_39
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 662
+        width: 84
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b03563ccef3ff670800000000000000
+      internalID: 8574642501659734199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_40
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf19c84d03af1e80800000000000000
+      internalID: -8205660718594711604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_41
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 512
+        width: 55
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55558ecf086b35f20800000000000000
+      internalID: 3410270007964751189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_42
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 512
+        width: 56
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ad388b12e8c4710800000000000000
+      internalID: 1678873036583066237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_43
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 507
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f9583cf6cc2d930800000000000000
+      internalID: 4166617385664880399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_44
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 503
+        width: 67
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb04559ad17f1150800000000000000
+      internalID: 5845516024972315593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_45
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 500
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bb9811f3ff70e80800000000000000
+      internalID: -8212314749144548548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_46
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 503
+        width: 67
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1255b49167fa646a0800000000000000
+      internalID: -6465287293278399199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_47
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 497
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8203b71e9832b1b90800000000000000
+      internalID: -7270178098359095256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_48
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 497
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8ef748deca1d2d0800000000000000
+      internalID: -3255630919481956097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_49
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 497
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f975c9d834957f0c0800000000000000
+      internalID: -4542063552506341473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_50
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 351
+        width: 54
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c021866b7037d9b0800000000000000
+      internalID: -5055518750141243200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_51
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 351
+        width: 58
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff48a2b240eec5b0800000000000000
+      internalID: -5346089130572361731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_52
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 351
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3be5e5ac3f1e6e70800000000000000
+      internalID: 9110253441558899518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_53
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 349
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01097b20b3831a30800000000000000
+      internalID: 4184833271424155916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_54
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 347
+        width: 77
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8825525a3843bf0800000000000000
+      internalID: -345506526081677111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_55
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 345
+        width: 79
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbca93811c41bc40800000000000000
+      internalID: 5526281855866424310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_56
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 346
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dda9b1d6ae3b2430800000000000000
+      internalID: 3759167200174910929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_57
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 342
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e7506447c0fc970800000000000000
+      internalID: 8777247892298890869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_58
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 342
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554d225f36b307ae0800000000000000
+      internalID: -1553676570942319531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_59
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 342
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706d3061e62215c80800000000000000
+      internalID: -8335843579074980345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_60
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 191
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b60f68c8dd46fa70800000000000000
+      internalID: 8860354910369023666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_61
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 191
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe052b682af0a460800000000000000
+      internalID: 7251070451569725171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_62
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 191
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00eaa4053453bf80800000000000000
+      internalID: -8092031518766342133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 191
+        width: 74
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6d23e3b86a96400800000000000000
+      internalID: 317968365680514722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_64
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 190
+        width: 91
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b07b7598d7326f40800000000000000
+      internalID: 5720195880074309817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_65
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 185
+        width: 92
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd79254874eccdd70800000000000000
+      internalID: 9069350556175341531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_66
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 186
+        width: 91
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62505274ea9767f0800000000000000
+      internalID: -619356117779066258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_67
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 183
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9294d266fcb9d5290800000000000000
+      internalID: -7899986856263202519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_68
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 183
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f4d0f4a502f0e40800000000000000
+      internalID: 5624750031854456685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_69
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 183
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc595b454eb12fec0800000000000000
+      internalID: -3534732090044738100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_70
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 31
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3441e0c5598105370800000000000000
+      internalID: 8309168342272185411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_71
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 31
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6433753afb324e50800000000000000
+      internalID: 6792057133852734574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_72
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 31
+        width: 55
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adc3577862e42e90800000000000000
+      internalID: -7051262178248897115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_73
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 29
+        width: 65
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bad0dfb655389420800000000000000
+      internalID: 2636916228527020728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_74
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 27
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c107d21dbf5ee70800000000000000
+      internalID: 9143991494274718832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_75
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 25
+        width: 84
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae27b0f28b9e3400800000000000000
+      internalID: 305852811394363042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_76
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 26
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffc7a5b998285350800000000000000
+      internalID: 6005594743741337589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_77
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 23
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec00c75d4d947df0800000000000000
+      internalID: -183348729305101083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_78
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 23
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b581a2cb3aaa6f0800000000000000
+      internalID: -672545165783049381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_death_79
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 23
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46967ade597bcde50800000000000000
+      internalID: 6835540189006752100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_death_0: -3872731597612549336
+      Archer_death_1: -7250934122812577405
+      Archer_death_10: 3682080065490368708
+      Archer_death_11: -3987328537284981266
+      Archer_death_12: 4611799502898115323
+      Archer_death_13: -810624370799733723
+      Archer_death_14: -8271110142864841612
+      Archer_death_15: 8945730830320638429
+      Archer_death_16: 3948964439839019895
+      Archer_death_17: -4576872038402171718
+      Archer_death_18: -4850892554381584803
+      Archer_death_19: -207965484585185166
+      Archer_death_2: -5402669123539868059
+      Archer_death_20: -376473336602208558
+      Archer_death_21: -3537236837904955530
+      Archer_death_22: -439888805017044503
+      Archer_death_23: 7550687068656911670
+      Archer_death_24: -4654703868088929040
+      Archer_death_25: -7101912497132350426
+      Archer_death_26: -3972438341610734583
+      Archer_death_27: -9065170297555642044
+      Archer_death_28: -4811425293765190906
+      Archer_death_29: -6916890093849955787
+      Archer_death_3: -2808408770460866301
+      Archer_death_30: -2812939338334664354
+      Archer_death_31: 415869766086733668
+      Archer_death_32: 3754513184878591789
+      Archer_death_33: -38154231744094736
+      Archer_death_34: 92478748013565851
+      Archer_death_35: 4161523471804681140
+      Archer_death_36: 1190017571704572893
+      Archer_death_37: 7628409108337119307
+      Archer_death_38: -956376475859881910
+      Archer_death_39: 8574642501659734199
+      Archer_death_4: 7068457259462695060
+      Archer_death_40: -8205660718594711604
+      Archer_death_41: 3410270007964751189
+      Archer_death_42: 1678873036583066237
+      Archer_death_43: 4166617385664880399
+      Archer_death_44: 5845516024972315593
+      Archer_death_45: -8212314749144548548
+      Archer_death_46: -6465287293278399199
+      Archer_death_47: -7270178098359095256
+      Archer_death_48: -3255630919481956097
+      Archer_death_49: -4542063552506341473
+      Archer_death_5: -1739031253367472981
+      Archer_death_50: -5055518750141243200
+      Archer_death_51: -5346089130572361731
+      Archer_death_52: 9110253441558899518
+      Archer_death_53: 4184833271424155916
+      Archer_death_54: -345506526081677111
+      Archer_death_55: 5526281855866424310
+      Archer_death_56: 3759167200174910929
+      Archer_death_57: 8777247892298890869
+      Archer_death_58: -1553676570942319531
+      Archer_death_59: -8335843579074980345
+      Archer_death_6: -8943228841415381150
+      Archer_death_60: 8860354910369023666
+      Archer_death_61: 7251070451569725171
+      Archer_death_62: -8092031518766342133
+      Archer_death_63: 317968365680514722
+      Archer_death_64: 5720195880074309817
+      Archer_death_65: 9069350556175341531
+      Archer_death_66: -619356117779066258
+      Archer_death_67: -7899986856263202519
+      Archer_death_68: 5624750031854456685
+      Archer_death_69: -3534732090044738100
+      Archer_death_7: -7242122065792886244
+      Archer_death_70: 8309168342272185411
+      Archer_death_71: 6792057133852734574
+      Archer_death_72: -7051262178248897115
+      Archer_death_73: 2636916228527020728
+      Archer_death_74: 9143991494274718832
+      Archer_death_75: 305852811394363042
+      Archer_death_76: 6005594743741337589
+      Archer_death_77: -183348729305101083
+      Archer_death_78: -672545165783049381
+      Archer_death_79: 6835540189006752100
+      Archer_death_8: 6114370506489133235
+      Archer_death_9: 4812261022760956457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

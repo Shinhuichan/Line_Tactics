@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: a24632c657ed803458d84c7855836b50
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1959631570176693905
+    second: Corpse_attack_0
+  - first:
+      213: -5528059147120819978
+    second: Corpse_attack_1
+  - first:
+      213: -9123717225413272598
+    second: Corpse_attack_2
+  - first:
+      213: -2503057764368895270
+    second: Corpse_attack_3
+  - first:
+      213: -7747440498914052180
+    second: Corpse_attack_4
+  - first:
+      213: -6049394735401336309
+    second: Corpse_attack_5
+  - first:
+      213: 8832335245770931564
+    second: Corpse_attack_6
+  - first:
+      213: -4625745846913562026
+    second: Corpse_attack_7
+  - first:
+      213: 5371279138829822722
+    second: Corpse_attack_8
+  - first:
+      213: 7314325885424151820
+    second: Corpse_attack_9
+  - first:
+      213: -8538770639808377816
+    second: Corpse_attack_10
+  - first:
+      213: -1804396780240074303
+    second: Corpse_attack_11
+  - first:
+      213: -2500535770347607757
+    second: Corpse_attack_12
+  - first:
+      213: 5016695042784474889
+    second: Corpse_attack_13
+  - first:
+      213: 3281845656063118014
+    second: Corpse_attack_14
+  - first:
+      213: -8758291483824794049
+    second: Corpse_attack_15
+  - first:
+      213: 8015923623850314772
+    second: Corpse_attack_16
+  - first:
+      213: -5359402722387332163
+    second: Corpse_attack_17
+  - first:
+      213: -3625087537288983769
+    second: Corpse_attack_18
+  - first:
+      213: 5485384916747825682
+    second: Corpse_attack_19
+  - first:
+      213: -6255492785010585324
+    second: Corpse_attack_20
+  - first:
+      213: -1810415342742204454
+    second: Corpse_attack_21
+  - first:
+      213: -3363919735456067494
+    second: Corpse_attack_22
+  - first:
+      213: -3934240916100218562
+    second: Corpse_attack_23
+  - first:
+      213: 687462137892540470
+    second: Corpse_attack_24
+  - first:
+      213: 5439226839826334184
+    second: Corpse_attack_25
+  - first:
+      213: 5291604481155568510
+    second: Corpse_attack_26
+  - first:
+      213: 7464696817439561352
+    second: Corpse_attack_27
+  - first:
+      213: -6257330649040702783
+    second: Corpse_attack_28
+  - first:
+      213: 6716997797984462381
+    second: Corpse_attack_29
+  - first:
+      213: 1320656325707517722
+    second: Corpse_attack_30
+  - first:
+      213: 531050477923506295
+    second: Corpse_attack_31
+  - first:
+      213: -3046965269383915590
+    second: Corpse_attack_32
+  - first:
+      213: -4889824662468200093
+    second: Corpse_attack_33
+  - first:
+      213: -993807590462393241
+    second: Corpse_attack_34
+  - first:
+      213: 3544508137944159318
+    second: Corpse_attack_35
+  - first:
+      213: -8268126576828799418
+    second: Corpse_attack_36
+  - first:
+      213: -8096186143333073138
+    second: Corpse_attack_37
+  - first:
+      213: 4146974296188337983
+    second: Corpse_attack_38
+  - first:
+      213: 2831705979648617569
+    second: Corpse_attack_39
+  - first:
+      213: -7046689758858852489
+    second: Corpse_attack_40
+  - first:
+      213: 5485084713315101912
+    second: Corpse_attack_41
+  - first:
+      213: -153631648927666905
+    second: Corpse_attack_42
+  - first:
+      213: -305693499855581945
+    second: Corpse_attack_43
+  - first:
+      213: 9177127097701172475
+    second: Corpse_attack_44
+  - first:
+      213: -5956817933293468655
+    second: Corpse_attack_45
+  - first:
+      213: -301564892611298760
+    second: Corpse_attack_46
+  - first:
+      213: 3067804867237250114
+    second: Corpse_attack_47
+  - first:
+      213: -8943448060270745683
+    second: Corpse_attack_48
+  - first:
+      213: -5212466088677382458
+    second: Corpse_attack_49
+  - first:
+      213: -2133518171033639394
+    second: Corpse_attack_50
+  - first:
+      213: 4385921259685157977
+    second: Corpse_attack_51
+  - first:
+      213: -7553643370321288732
+    second: Corpse_attack_52
+  - first:
+      213: 2318876812662258336
+    second: Corpse_attack_53
+  - first:
+      213: 3439601625284216826
+    second: Corpse_attack_54
+  - first:
+      213: -3304726467719186036
+    second: Corpse_attack_55
+  - first:
+      213: -6513572283115788684
+    second: Corpse_attack_56
+  - first:
+      213: 3028475546992943873
+    second: Corpse_attack_57
+  - first:
+      213: -4952556651105434943
+    second: Corpse_attack_58
+  - first:
+      213: 8026316124600193823
+    second: Corpse_attack_59
+  - first:
+      213: 8647118132583937578
+    second: Corpse_attack_60
+  - first:
+      213: -2788921146031572304
+    second: Corpse_attack_61
+  - first:
+      213: 6483029305366668674
+    second: Corpse_attack_62
+  - first:
+      213: -1631122678364005782
+    second: Corpse_attack_63
+  - first:
+      213: 4640617882865421396
+    second: Corpse_attack_64
+  - first:
+      213: 7435590277112724440
+    second: Corpse_attack_65
+  - first:
+      213: -7218199877946594932
+    second: Corpse_attack_66
+  - first:
+      213: -2880122397726573663
+    second: Corpse_attack_67
+  - first:
+      213: 305514248095393249
+    second: Corpse_attack_68
+  - first:
+      213: -7669021865231736249
+    second: Corpse_attack_69
+  - first:
+      213: -7907808823829829377
+    second: Corpse_attack_70
+  - first:
+      213: -4961208426870094532
+    second: Corpse_attack_71
+  - first:
+      213: -2265172847173509549
+    second: Corpse_attack_72
+  - first:
+      213: 5387485518221123305
+    second: Corpse_attack_73
+  - first:
+      213: 3797683260021212739
+    second: Corpse_attack_74
+  - first:
+      213: 7165782250432108740
+    second: Corpse_attack_75
+  - first:
+      213: 305453436761850897
+    second: Corpse_attack_76
+  - first:
+      213: -2350735680331950673
+    second: Corpse_attack_77
+  - first:
+      213: -7852327678018503018
+    second: Corpse_attack_78
+  - first:
+      213: -3315413959671115613
+    second: Corpse_attack_79
+  - first:
+      213: 6679390579624744534
+    second: Corpse_attack_80
+  - first:
+      213: 796948242131075448
+    second: Corpse_attack_81
+  - first:
+      213: -148819718318793585
+    second: Corpse_attack_82
+  - first:
+      213: -171745599372706570
+    second: Corpse_attack_83
+  - first:
+      213: 3585470771298310820
+    second: Corpse_attack_84
+  - first:
+      213: 6480931554857859911
+    second: Corpse_attack_85
+  - first:
+      213: -7718006521607520732
+    second: Corpse_attack_86
+  - first:
+      213: 8562326650480345409
+    second: Corpse_attack_87
+  - first:
+      213: 4075831725862855187
+    second: Corpse_attack_88
+  - first:
+      213: -2543641706098187595
+    second: Corpse_attack_89
+  - first:
+      213: -1743362954735986230
+    second: Corpse_attack_90
+  - first:
+      213: -5583323036967284744
+    second: Corpse_attack_91
+  - first:
+      213: -869825589850050447
+    second: Corpse_attack_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corpse_attack_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1751
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196d50fc782023b10800000000000000
+      internalID: 1959631570176693905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1751
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0c38e9e736843b0800000000000000
+      internalID: -5528059147120819978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_2
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1751
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb1124e58b026180800000000000000
+      internalID: -9123717225413272598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1751
+        width: 64
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2328e993a534dd0800000000000000
+      internalID: -2503057764368895270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1751
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7b0c7f9ef8b7490800000000000000
+      internalID: -7747440498914052180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1751
+        width: 70
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02094a0a8b3c0ca0800000000000000
+      internalID: -6049394735401336309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1731
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6db65d3c12c29a70800000000000000
+      internalID: 8832335245770931564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1700
+        width: 70
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a8a7519ac0ecfb0800000000000000
+      internalID: -4625745846913562026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 1706
+        width: 67
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bea632bed9a8a40800000000000000
+      internalID: 5371279138829822722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 1751
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0da62cc3a4b18560800000000000000
+      internalID: 7314325885424151820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1723
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ccfabe751308980800000000000000
+      internalID: -8538770639808377816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_11
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98eef30be75f6e0800000000000000
+      internalID: -1804396780240074303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_12
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1511
+        width: 54
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339e54c17ff4c4dd0800000000000000
+      internalID: -2500535770347607757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_13
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1511
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907b1a3df81ee9540800000000000000
+      internalID: 5016695042784474889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_14
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1511
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba0d497c357b8d20800000000000000
+      internalID: 3281845656063118014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1511
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f365b438c4c447680800000000000000
+      internalID: -8758291483824794049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1511
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c8242d0184e3f60800000000000000
+      internalID: 8015923623850314772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 1505
+        width: 94
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db377db8e939f95b0800000000000000
+      internalID: -5359402722387332163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1477
+        width: 109
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc134671a11bdc0800000000000000
+      internalID: -3625087537288983769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_19
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 1511
+        width: 61
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2123a0bd480002c40800000000000000
+      internalID: 5485384916747825682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_20
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1486
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411dc6e74760039a0800000000000000
+      internalID: -6255492785010585324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_21
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf0fe776dc10e6e0800000000000000
+      internalID: -1810415342742204454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_22
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 1497
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50173bc2d4f051d0800000000000000
+      internalID: -3363919735456067494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_23
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1270
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e310a073bb4c669c0800000000000000
+      internalID: -3934240916100218562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_24
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1270
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6309d9d0c2b5a8900800000000000000
+      internalID: 687462137892540470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_25
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1270
+        width: 48
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e18e981ef30c7b40800000000000000
+      internalID: 5439226839826334184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_26
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1270
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73942f4d3e8f6940800000000000000
+      internalID: 5291604481155568510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1270
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886597fa43ee79760800000000000000
+      internalID: 7464696817439561352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1270
+        width: 90
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2b3cd6dee7929a0800000000000000
+      internalID: -6257330649040702783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1270
+        width: 110
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26e1f9b8e1973d50800000000000000
+      internalID: 6716997797984462381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 1270
+        width: 130
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f4b2c5ee9e35210800000000000000
+      internalID: 1320656325707517722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_31
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1270
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7789e66989bae5700800000000000000
+      internalID: 531050477923506295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_32
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 1283
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab75b632b3107b5d0800000000000000
+      internalID: -3046965269383915590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_33
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 1270
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36973ab706ad32cb0800000000000000
+      internalID: -4889824662468200093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_34
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 1291
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764f66b03494532f0800000000000000
+      internalID: -993807590462393241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_35
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1031
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65494a13f5f903130800000000000000
+      internalID: 3544508137944159318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_36
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1031
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646272e4fa6b14d80800000000000000
+      internalID: -8268126576828799418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_37
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1031
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f313b199194af80800000000000000
+      internalID: -8096186143333073138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_38
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1031
+        width: 57
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f3bf896230d8930800000000000000
+      internalID: 4146974296188337983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1031
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c2e41e59d3c4720800000000000000
+      internalID: 2831705979648617569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1031
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777c5d0dff0253e90800000000000000
+      internalID: -7046689758858852489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 1031
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc621c4c7fee1c40800000000000000
+      internalID: 5485084713315101912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1031
+        width: 110
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72da86b44d03eddf0800000000000000
+      internalID: -153631648927666905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 1031
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d46faa165f1cbf0800000000000000
+      internalID: -305693499855581945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_44
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 1082
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4071d0974bb5f70800000000000000
+      internalID: 9177127097701172475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_45
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 1031
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114cd5676a1255da0800000000000000
+      internalID: -5956817933293468655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_46
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 1086
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83abc23f350a0dbf0800000000000000
+      internalID: -301564892611298760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_47
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 791
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24404e7d548039a20800000000000000
+      internalID: 3067804867237250114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_48
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 791
+        width: 61
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7e764af5d72e380800000000000000
+      internalID: -8943448060270745683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_49
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 791
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c66d9c85b999a7b0800000000000000
+      internalID: -5212466088677382458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_50
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 791
+        width: 64
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16e2bdf6883462e0800000000000000
+      internalID: -2133518171033639394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 791
+        width: 70
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c1e58e52ceddc30800000000000000
+      internalID: 4385921259685157977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 791
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1e30820611c2790800000000000000
+      internalID: -7553643370321288732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 791
+        width: 70
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aabf98dc2e4e2020800000000000000
+      internalID: 2318876812662258336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 791
+        width: 70
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af70ce3547bebbf20800000000000000
+      internalID: 3439601625284216826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_55
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 791
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8934cb69c04322d0800000000000000
+      internalID: -3304726467719186036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_56
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 791
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476ad06d4842b95a0800000000000000
+      internalID: -6513572283115788684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_57
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 551
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103a875e67e470a20800000000000000
+      internalID: 3028475546992943873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_58
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 551
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2ccd037fbf44bb0800000000000000
+      internalID: -4952556651105434943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_59
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 551
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13d8c57df3336f60800000000000000
+      internalID: 8026316124600193823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_60
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 551
+        width: 57
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26318f802cb00870800000000000000
+      internalID: 8647118132583937578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 551
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba76387ef2cb49d0800000000000000
+      internalID: -2788921146031572304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 551
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285e3defdc858f950800000000000000
+      internalID: 6483029305366668674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 551
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a970be0961d59e0800000000000000
+      internalID: -1631122678364005782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 551
+        width: 109
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cc48e9069c66040800000000000000
+      internalID: 4640617882865421396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 599
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbf6aa26f5803760800000000000000
+      internalID: 7435590277112724440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_66
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 551
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89a935647dc3db90800000000000000
+      internalID: -7218199877946594932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_67
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 607
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7cd550ffb708d0800000000000000
+      internalID: -2880122397726573663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_68
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 551
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5eb8707976d3400800000000000000
+      internalID: 305514248095393249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_69
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 310
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742a82cee39229590800000000000000
+      internalID: -7669021865231736249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_70
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 310
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff86ce7a5c1d14290800000000000000
+      internalID: -7907808823829829377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_71
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 310
+        width: 48
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35cbbba83f362bb0800000000000000
+      internalID: -4961208426870094532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_72
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 310
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35edc510c4d7090e0800000000000000
+      internalID: -2265172847173509549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 310
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee9122e88134ca40800000000000000
+      internalID: 5387485518221123305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 310
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3460303ddc414b430800000000000000
+      internalID: 3797683260021212739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 310
+        width: 110
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c81ec6adf8f17360800000000000000
+      internalID: 7165782250432108740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 310
+        width: 130
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114cc9948403d3400800000000000000
+      internalID: 305453436761850897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 318
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa55afc7a52806fd0800000000000000
+      internalID: -2350735680331950673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 310
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3dbb849de60390800000000000000
+      internalID: -7852327678018503018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 333
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a09e6ac1984df1d0800000000000000
+      internalID: -3315413959671115613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_80
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 310
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6569f9ed756f1bc50800000000000000
+      internalID: 6679390579624744534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_81
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 71
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871489c24345f0b00800000000000000
+      internalID: 796948242131075448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_82
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 71
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cd80231494fedf0800000000000000
+      internalID: -148819718318793585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_83
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 71
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc37ad8946dd9df0800000000000000
+      internalID: -171745599372706570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_84
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 70
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa18cb7ba622c130800000000000000
+      internalID: 3585470771298310820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 70
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b3ce469e4e0f950800000000000000
+      internalID: 6480931554857859911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 70
+        width: 79
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e7f69d5f124e490800000000000000
+      internalID: -7718006521607520732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 65
+        width: 94
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141cdb439be73d670800000000000000
+      internalID: 8562326650480345409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 37
+        width: 110
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312a2582c53409830800000000000000
+      internalID: 4075831725862855187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_89
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 39
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b22628585b23bcd0800000000000000
+      internalID: -2543641706098187595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_90
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 71
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d26021a45ec7e0800000000000000
+      internalID: -1743362954735986230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_91
+      rect:
+        serializedVersion: 2
+        x: 2210
+        y: 58
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff4f43974d0482b0800000000000000
+      internalID: -5583323036967284744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_attack_92
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 71
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170717c0c32cde3f0800000000000000
+      internalID: -869825589850050447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corpse_attack_0: 1959631570176693905
+      Corpse_attack_1: -5528059147120819978
+      Corpse_attack_10: -8538770639808377816
+      Corpse_attack_11: -1804396780240074303
+      Corpse_attack_12: -2500535770347607757
+      Corpse_attack_13: 5016695042784474889
+      Corpse_attack_14: 3281845656063118014
+      Corpse_attack_15: -8758291483824794049
+      Corpse_attack_16: 8015923623850314772
+      Corpse_attack_17: -5359402722387332163
+      Corpse_attack_18: -3625087537288983769
+      Corpse_attack_19: 5485384916747825682
+      Corpse_attack_2: -9123717225413272598
+      Corpse_attack_20: -6255492785010585324
+      Corpse_attack_21: -1810415342742204454
+      Corpse_attack_22: -3363919735456067494
+      Corpse_attack_23: -3934240916100218562
+      Corpse_attack_24: 687462137892540470
+      Corpse_attack_25: 5439226839826334184
+      Corpse_attack_26: 5291604481155568510
+      Corpse_attack_27: 7464696817439561352
+      Corpse_attack_28: -6257330649040702783
+      Corpse_attack_29: 6716997797984462381
+      Corpse_attack_3: -2503057764368895270
+      Corpse_attack_30: 1320656325707517722
+      Corpse_attack_31: 531050477923506295
+      Corpse_attack_32: -3046965269383915590
+      Corpse_attack_33: -4889824662468200093
+      Corpse_attack_34: -993807590462393241
+      Corpse_attack_35: 3544508137944159318
+      Corpse_attack_36: -8268126576828799418
+      Corpse_attack_37: -8096186143333073138
+      Corpse_attack_38: 4146974296188337983
+      Corpse_attack_39: 2831705979648617569
+      Corpse_attack_4: -7747440498914052180
+      Corpse_attack_40: -7046689758858852489
+      Corpse_attack_41: 5485084713315101912
+      Corpse_attack_42: -153631648927666905
+      Corpse_attack_43: -305693499855581945
+      Corpse_attack_44: 9177127097701172475
+      Corpse_attack_45: -5956817933293468655
+      Corpse_attack_46: -301564892611298760
+      Corpse_attack_47: 3067804867237250114
+      Corpse_attack_48: -8943448060270745683
+      Corpse_attack_49: -5212466088677382458
+      Corpse_attack_5: -6049394735401336309
+      Corpse_attack_50: -2133518171033639394
+      Corpse_attack_51: 4385921259685157977
+      Corpse_attack_52: -7553643370321288732
+      Corpse_attack_53: 2318876812662258336
+      Corpse_attack_54: 3439601625284216826
+      Corpse_attack_55: -3304726467719186036
+      Corpse_attack_56: -6513572283115788684
+      Corpse_attack_57: 3028475546992943873
+      Corpse_attack_58: -4952556651105434943
+      Corpse_attack_59: 8026316124600193823
+      Corpse_attack_6: 8832335245770931564
+      Corpse_attack_60: 8647118132583937578
+      Corpse_attack_61: -2788921146031572304
+      Corpse_attack_62: 6483029305366668674
+      Corpse_attack_63: -1631122678364005782
+      Corpse_attack_64: 4640617882865421396
+      Corpse_attack_65: 7435590277112724440
+      Corpse_attack_66: -7218199877946594932
+      Corpse_attack_67: -2880122397726573663
+      Corpse_attack_68: 305514248095393249
+      Corpse_attack_69: -7669021865231736249
+      Corpse_attack_7: -4625745846913562026
+      Corpse_attack_70: -7907808823829829377
+      Corpse_attack_71: -4961208426870094532
+      Corpse_attack_72: -2265172847173509549
+      Corpse_attack_73: 5387485518221123305
+      Corpse_attack_74: 3797683260021212739
+      Corpse_attack_75: 7165782250432108740
+      Corpse_attack_76: 305453436761850897
+      Corpse_attack_77: -2350735680331950673
+      Corpse_attack_78: -7852327678018503018
+      Corpse_attack_79: -3315413959671115613
+      Corpse_attack_8: 5371279138829822722
+      Corpse_attack_80: 6679390579624744534
+      Corpse_attack_81: 796948242131075448
+      Corpse_attack_82: -148819718318793585
+      Corpse_attack_83: -171745599372706570
+      Corpse_attack_84: 3585470771298310820
+      Corpse_attack_85: 6480931554857859911
+      Corpse_attack_86: -7718006521607520732
+      Corpse_attack_87: 8562326650480345409
+      Corpse_attack_88: 4075831725862855187
+      Corpse_attack_89: -2543641706098187595
+      Corpse_attack_9: 7314325885424151820
+      Corpse_attack_90: -1743362954735986230
+      Corpse_attack_91: -5583323036967284744
+      Corpse_attack_92: -869825589850050447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 4b33e11ef8dd89747bb3b5ddecf01a7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2658702415829847855
+    second: Trumpeter_walk_0
+  - first:
+      213: -3531711558563553515
+    second: Trumpeter_walk_1
+  - first:
+      213: -983565830919347742
+    second: Trumpeter_walk_2
+  - first:
+      213: 8328453196618928052
+    second: Trumpeter_walk_3
+  - first:
+      213: -7509256637146170360
+    second: Trumpeter_walk_4
+  - first:
+      213: -263865558397124247
+    second: Trumpeter_walk_5
+  - first:
+      213: 7688557137461333263
+    second: Trumpeter_walk_6
+  - first:
+      213: -6258009185825302871
+    second: Trumpeter_walk_7
+  - first:
+      213: 8326285473021011704
+    second: Trumpeter_walk_8
+  - first:
+      213: 7895786348165079536
+    second: Trumpeter_walk_9
+  - first:
+      213: 426903873878385663
+    second: Trumpeter_walk_10
+  - first:
+      213: 1836806005496131664
+    second: Trumpeter_walk_11
+  - first:
+      213: 6321564230464746479
+    second: Trumpeter_walk_12
+  - first:
+      213: 8534276007150054707
+    second: Trumpeter_walk_13
+  - first:
+      213: 2696885040539285369
+    second: Trumpeter_walk_14
+  - first:
+      213: -7295354849440956590
+    second: Trumpeter_walk_15
+  - first:
+      213: -2832889263349201090
+    second: Trumpeter_walk_16
+  - first:
+      213: 2280762956606722086
+    second: Trumpeter_walk_17
+  - first:
+      213: -2655187069452913419
+    second: Trumpeter_walk_18
+  - first:
+      213: -206654087376592315
+    second: Trumpeter_walk_19
+  - first:
+      213: -5984696464233467540
+    second: Trumpeter_walk_20
+  - first:
+      213: -5692534416094275553
+    second: Trumpeter_walk_21
+  - first:
+      213: 4451464975242071062
+    second: Trumpeter_walk_22
+  - first:
+      213: -6289736548447803827
+    second: Trumpeter_walk_23
+  - first:
+      213: 9175278084109225586
+    second: Trumpeter_walk_24
+  - first:
+      213: -5138465077243734123
+    second: Trumpeter_walk_25
+  - first:
+      213: -7017243094434295509
+    second: Trumpeter_walk_26
+  - first:
+      213: -6870388760454625465
+    second: Trumpeter_walk_27
+  - first:
+      213: 2284372194099180709
+    second: Trumpeter_walk_28
+  - first:
+      213: 7475957077803853543
+    second: Trumpeter_walk_29
+  - first:
+      213: 309190644244582244
+    second: Trumpeter_walk_30
+  - first:
+      213: 6477652021149557032
+    second: Trumpeter_walk_31
+  - first:
+      213: -1437192401657009315
+    second: Trumpeter_walk_32
+  - first:
+      213: -6680542938453373891
+    second: Trumpeter_walk_33
+  - first:
+      213: -3069480235075699549
+    second: Trumpeter_walk_34
+  - first:
+      213: -2281253496175219663
+    second: Trumpeter_walk_35
+  - first:
+      213: -7107153008057840565
+    second: Trumpeter_walk_36
+  - first:
+      213: 5655951117210430371
+    second: Trumpeter_walk_37
+  - first:
+      213: 6282584928786283175
+    second: Trumpeter_walk_38
+  - first:
+      213: 3924288384810509142
+    second: Trumpeter_walk_39
+  - first:
+      213: 5837967292240122102
+    second: Trumpeter_walk_40
+  - first:
+      213: -7042446224259068224
+    second: Trumpeter_walk_41
+  - first:
+      213: -3846999245757809864
+    second: Trumpeter_walk_42
+  - first:
+      213: 2566649381514607405
+    second: Trumpeter_walk_43
+  - first:
+      213: 176470319259741891
+    second: Trumpeter_walk_44
+  - first:
+      213: -6595554526252890059
+    second: Trumpeter_walk_45
+  - first:
+      213: -5202430756525606361
+    second: Trumpeter_walk_46
+  - first:
+      213: -7675052374814182642
+    second: Trumpeter_walk_47
+  - first:
+      213: 2634240001346905081
+    second: Trumpeter_walk_48
+  - first:
+      213: -7073556916097941847
+    second: Trumpeter_walk_49
+  - first:
+      213: 4883321343384293110
+    second: Trumpeter_walk_50
+  - first:
+      213: -4928195048087811800
+    second: Trumpeter_walk_51
+  - first:
+      213: 9078992530399794006
+    second: Trumpeter_walk_52
+  - first:
+      213: 321004886337759461
+    second: Trumpeter_walk_53
+  - first:
+      213: 6648805789022442560
+    second: Trumpeter_walk_54
+  - first:
+      213: -6556979754604680538
+    second: Trumpeter_walk_55
+  - first:
+      213: 7489710645134982647
+    second: Trumpeter_walk_56
+  - first:
+      213: 3951658874943501833
+    second: Trumpeter_walk_57
+  - first:
+      213: -1792410424703692441
+    second: Trumpeter_walk_58
+  - first:
+      213: -7887227011957237655
+    second: Trumpeter_walk_59
+  - first:
+      213: -1396688816389640381
+    second: Trumpeter_walk_60
+  - first:
+      213: 6874524562924592330
+    second: Trumpeter_walk_61
+  - first:
+      213: 998392857803493179
+    second: Trumpeter_walk_62
+  - first:
+      213: -2745633035743569952
+    second: Trumpeter_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Trumpeter_walk_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1447
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d03dfc3d346a1bd0800000000000000
+      internalID: -2658702415829847855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_1
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1450
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f9dae9c07dcfec0800000000000000
+      internalID: -3531711558563553515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_2
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1452
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e127d2861ca952f0800000000000000
+      internalID: -983565830919347742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_3
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1452
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf00f86e0c949370800000000000000
+      internalID: 8328453196618928052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_4
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1447
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c78afcfd2c9c790800000000000000
+      internalID: -7509256637146170360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1450
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96187433caf865cf0800000000000000
+      internalID: -263865558397124247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d4da51bfd33ba60800000000000000
+      internalID: 7688557137461333263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1452
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a650c54dc51729a0800000000000000
+      internalID: -6258009185825302871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_8
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1251
+        width: 57
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6a9ede588ec8370800000000000000
+      internalID: 8326285473021011704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_9
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1251
+        width: 47
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f122c899d7739d60800000000000000
+      internalID: 7895786348165079536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_10
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1251
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff362cbbfcaace500800000000000000
+      internalID: 426903873878385663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_11
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1251
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050b6e68455ad7910800000000000000
+      internalID: 1836806005496131664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_12
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1248
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3baadac25bab750800000000000000
+      internalID: 6321564230464746479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1250
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d615ddfc6df6670800000000000000
+      internalID: 8534276007150054707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1251
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977b869d7a24d6520800000000000000
+      internalID: 2696885040539285369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1251
+        width: 55
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ff5a8ba61b1ca90800000000000000
+      internalID: -7295354849440956590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_16
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1051
+        width: 78
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e378d0a693e8fa8d0800000000000000
+      internalID: -2832889263349201090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1051
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620d96533d5e6af10800000000000000
+      internalID: 2280762956606722086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_18
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1051
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f47c099d61e62bd0800000000000000
+      internalID: -2655187069452913419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_19
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1051
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5422982d331d12df0800000000000000
+      internalID: -206654087376592315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_20
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1051
+        width: 78
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61f3d8264612fca0800000000000000
+      internalID: -5984696464233467540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1051
+        width: 77
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18d301eb1e0001b0800000000000000
+      internalID: -5692534416094275553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1051
+        width: 76
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c85636fc7c6cd30800000000000000
+      internalID: 4451464975242071062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1051
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d462af20fed56b8a0800000000000000
+      internalID: -6289736548447803827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_24
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 850
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ec1c60ec2255f70800000000000000
+      internalID: 9175278084109225586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_25
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 851
+        width: 83
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597132cac3180b8b0800000000000000
+      internalID: -5138465077243734123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_26
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 851
+        width: 84
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b215ea5a59ebd9e90800000000000000
+      internalID: -7017243094434295509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_27
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 851
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7470440c2d977a0a0800000000000000
+      internalID: -6870388760454625465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_28
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 851
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4bf0c4868b3bf10800000000000000
+      internalID: 2284372194099180709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 851
+        width: 81
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6e09a5a5fefb760800000000000000
+      internalID: 7475957077803853543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 851
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f8216b0477a4400800000000000000
+      internalID: 309190644244582244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 851
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821e533713e35e950800000000000000
+      internalID: 6477652021149557032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_32
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 650
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5be75110211e0ce0800000000000000
+      internalID: -1437192401657009315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_33
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 652
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c0ebea791f943a0800000000000000
+      internalID: -6680542938453373891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_34
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 652
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acfa3f2df30765d0800000000000000
+      internalID: -3069480235075699549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_35
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 652
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cabd5280c5750e0800000000000000
+      internalID: -2281253496175219663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_36
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 650
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c0d569ef15e5d90800000000000000
+      internalID: -7107153008057840565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 652
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab2d481399fd7e40800000000000000
+      internalID: 5655951117210430371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 652
+        width: 68
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa7787c4b9303750800000000000000
+      internalID: 6282584928786283175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 652
+        width: 68
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65362d48e7fd57630800000000000000
+      internalID: 3924288384810509142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_40
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 451
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f052584250a40150800000000000000
+      internalID: 5837967292240122102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_41
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 451
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce4f35b874344e90800000000000000
+      internalID: -7042446224259068224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_42
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 451
+        width: 50
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bf8697196bc9ac0800000000000000
+      internalID: -3846999245757809864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_43
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 451
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b772883029e9320800000000000000
+      internalID: 2566649381514607405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_44
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 450
+        width: 59
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce60e402d2f27200800000000000000
+      internalID: 176470319259741891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 451
+        width: 51
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5380af56a12e774a0800000000000000
+      internalID: -6595554526252890059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 451
+        width: 50
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a79b46ac04dc7b0800000000000000
+      internalID: -5202430756525606361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 451
+        width: 55
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03beae778cbc7590800000000000000
+      internalID: -7675052374814182642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_48
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 251
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3286d0353be8420800000000000000
+      internalID: 2634240001346905081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_49
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 251
+        width: 81
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae797d467da5dd90800000000000000
+      internalID: -7073556916097941847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 251
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe018c83ea05c340800000000000000
+      internalID: 4883321343384293110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_51
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 251
+        width: 81
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82903e6e6b88b9bb0800000000000000
+      internalID: -4928195048087811800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_52
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 251
+        width: 78
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65397e49a9f0ffd70800000000000000
+      internalID: 9078992530399794006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 251
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8a35d4e30747400800000000000000
+      internalID: 321004886337759461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 251
+        width: 75
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0445e3363ad454c50800000000000000
+      internalID: 6648805789022442560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 251
+        width: 77
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa2c5f47ade005a0800000000000000
+      internalID: -6556979754604680538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_56
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 48
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd7bb9462cc0f760800000000000000
+      internalID: 7489710645134982647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_57
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 50
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906f68a5fcc17d630800000000000000
+      internalID: 3951658874943501833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_58
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 51
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76154df17341027e0800000000000000
+      internalID: -1792410424703692441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_59
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 51
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9685c6922d0fa8290800000000000000
+      internalID: -7887227011957237655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_60
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 51
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fa555ebe6fd9ce0800000000000000
+      internalID: -1396688816389640381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 51
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc51dccaa7376f50800000000000000
+      internalID: 6874524562924592330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 51
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f0aa3b3010bdd00800000000000000
+      internalID: 998392857803493179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trumpeter_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 51
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e75dec0d4d85e9d0800000000000000
+      internalID: -2745633035743569952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Trumpeter_walk_0: -2658702415829847855
+      Trumpeter_walk_1: -3531711558563553515
+      Trumpeter_walk_10: 426903873878385663
+      Trumpeter_walk_11: 1836806005496131664
+      Trumpeter_walk_12: 6321564230464746479
+      Trumpeter_walk_13: 8534276007150054707
+      Trumpeter_walk_14: 2696885040539285369
+      Trumpeter_walk_15: -7295354849440956590
+      Trumpeter_walk_16: -2832889263349201090
+      Trumpeter_walk_17: 2280762956606722086
+      Trumpeter_walk_18: -2655187069452913419
+      Trumpeter_walk_19: -206654087376592315
+      Trumpeter_walk_2: -983565830919347742
+      Trumpeter_walk_20: -5984696464233467540
+      Trumpeter_walk_21: -5692534416094275553
+      Trumpeter_walk_22: 4451464975242071062
+      Trumpeter_walk_23: -6289736548447803827
+      Trumpeter_walk_24: 9175278084109225586
+      Trumpeter_walk_25: -5138465077243734123
+      Trumpeter_walk_26: -7017243094434295509
+      Trumpeter_walk_27: -6870388760454625465
+      Trumpeter_walk_28: 2284372194099180709
+      Trumpeter_walk_29: 7475957077803853543
+      Trumpeter_walk_3: 8328453196618928052
+      Trumpeter_walk_30: 309190644244582244
+      Trumpeter_walk_31: 6477652021149557032
+      Trumpeter_walk_32: -1437192401657009315
+      Trumpeter_walk_33: -6680542938453373891
+      Trumpeter_walk_34: -3069480235075699549
+      Trumpeter_walk_35: -2281253496175219663
+      Trumpeter_walk_36: -7107153008057840565
+      Trumpeter_walk_37: 5655951117210430371
+      Trumpeter_walk_38: 6282584928786283175
+      Trumpeter_walk_39: 3924288384810509142
+      Trumpeter_walk_4: -7509256637146170360
+      Trumpeter_walk_40: 5837967292240122102
+      Trumpeter_walk_41: -7042446224259068224
+      Trumpeter_walk_42: -3846999245757809864
+      Trumpeter_walk_43: 2566649381514607405
+      Trumpeter_walk_44: 176470319259741891
+      Trumpeter_walk_45: -6595554526252890059
+      Trumpeter_walk_46: -5202430756525606361
+      Trumpeter_walk_47: -7675052374814182642
+      Trumpeter_walk_48: 2634240001346905081
+      Trumpeter_walk_49: -7073556916097941847
+      Trumpeter_walk_5: -263865558397124247
+      Trumpeter_walk_50: 4883321343384293110
+      Trumpeter_walk_51: -4928195048087811800
+      Trumpeter_walk_52: 9078992530399794006
+      Trumpeter_walk_53: 321004886337759461
+      Trumpeter_walk_54: 6648805789022442560
+      Trumpeter_walk_55: -6556979754604680538
+      Trumpeter_walk_56: 7489710645134982647
+      Trumpeter_walk_57: 3951658874943501833
+      Trumpeter_walk_58: -1792410424703692441
+      Trumpeter_walk_59: -7887227011957237655
+      Trumpeter_walk_6: 7688557137461333263
+      Trumpeter_walk_60: -1396688816389640381
+      Trumpeter_walk_61: 6874524562924592330
+      Trumpeter_walk_62: 998392857803493179
+      Trumpeter_walk_63: -2745633035743569952
+      Trumpeter_walk_7: -6258009185825302871
+      Trumpeter_walk_8: 8326285473021011704
+      Trumpeter_walk_9: 7895786348165079536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

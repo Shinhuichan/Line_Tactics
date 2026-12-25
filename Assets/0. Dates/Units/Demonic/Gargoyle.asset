@@ -21,7 +21,7 @@ MonoBehaviour:
     [\uC218\uC815 \uD30C\uC5F4] \uC5F0\uAD6C \uC2DC \uC801 \uCC98\uCE58 \uC2DC \uC751\uCD95\uB41C
     \uC5D0\uB108\uC9C0\uB97C \uD3ED\uBC1C\uC2DC\uCF1C \uC8FC\uBCC0\uC5D0 \uD53C\uD574\uB97C
     \uC785\uD799\uB2C8\uB2E4."
-  icon: {fileID: 1187822343, guid: e8f3f1a40b9f82343b3b3733dbef507a, type: 3}
+  icon: {fileID: 21300000, guid: 802dc3e9f7b3e214a93392f59a756dcd, type: 3}
   worldSprite: {fileID: 0}
   isRangedUnit: 1
   isFlyingUnit: 1
@@ -30,6 +30,7 @@ MonoBehaviour:
   ironCost: 75
   oilCost: 50
   hp: 65
+  shield: 0
   defense: 50
   moveSpeed: 2
   attackRange: 2.75

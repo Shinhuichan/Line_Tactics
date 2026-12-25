@@ -57,7 +57,7 @@ public class HarpoonerAbility : UnitAbility
                     // UnitType으로 하드코딩해서 판별 (여기선 UnitData의 isRangedUnit 활용 가정)
                     // 현재 UnitController에는 UnitData 참조가 없으므로 Type으로 판별하거나, 
                     // Init 때 저장해둔 데이터가 필요함. 일단 UnitType으로 예시 작성:
-                    bool isRanged = IsRangedType(enemy.unitType);
+                    bool isRanged = enemy.isRangedUnit && owner.CanHit(enemy); // 새 원거리 유닛도 빠지지 않게
 
                     if (isRanged)
                     {
@@ -86,18 +86,17 @@ public class HarpoonerAbility : UnitAbility
         }
     }
 
-    // 도우미 함수: 원거리 타입 판별
-    bool IsRangedType(UnitType type)
-    {
-        return type == UnitType.Archer || type == UnitType.Mage || 
-               type == UnitType.BaseArcher || type == UnitType.Ballista ||
-               type == UnitType.Harpooner || type == UnitType.Succubus ||
-               type == UnitType.Corpse || type == UnitType.Necromancer;
-    }
-
     // 🌟 [핵심] 공격 시 발동
     public override bool OnAttack(GameObject target)
     {
+        // 까다로운 원거리 유닛이 사거리 안에 있으면 그쪽을 먼저 끌어온다.
+        if (priorityTarget != null && priorityTarget != target && priorityTarget.activeInHierarchy &&
+            Vector3.Distance(transform.position, priorityTarget.transform.position) <= owner.attackRange)
+        {
+            var wanted = priorityTarget.GetComponent<UnitController>();
+            if (wanted != null && !wanted.isDead && !wanted.isStealthed && owner.CanHit(wanted)) target = priorityTarget;
+        }
+
         UnitController enemy = target.GetComponent<UnitController>();
         if (enemy != null)
         {

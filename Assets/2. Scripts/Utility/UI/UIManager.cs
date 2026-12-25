@@ -132,8 +132,11 @@ public class UIManager : SingletonBehaviour<UIManager>
     public bool TrySetInputOnEndEdit(string group, string name, UnityAction<string> action) { if (_groups.TryGetValue(group, out var g) && g.inputs.TryGetValue(name, out var ipt)) { ipt.onEndEdit.RemoveAllListeners(); if (action != null) ipt.onEndEdit.AddListener(action); return true; } return false; }
 
     // ✨ [신규] 토스트 메시지 출력 기능
+    public static event Action<string> OnToast;
+
     public void ShowToast(string message, float duration = 2.0f)
     {
+        OnToast?.Invoke(message);
         if (toastPrefab == null || toastParent == null) return;
 
         GameObject toast = Instantiate(toastPrefab, toastParent);

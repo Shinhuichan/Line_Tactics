@@ -1,0 +1,2353 @@
+fileFormatVersion: 2
+guid: 78509913348c162478443d43de5f00ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5751133571536485464
+    second: Shielder_special_0
+  - first:
+      213: -1056831575215679866
+    second: Shielder_special_1
+  - first:
+      213: 734346719967913409
+    second: Shielder_special_2
+  - first:
+      213: -1893740496842775311
+    second: Shielder_special_3
+  - first:
+      213: -7582445184375442660
+    second: Shielder_special_4
+  - first:
+      213: -6083646065651240842
+    second: Shielder_special_5
+  - first:
+      213: -2690347917062440717
+    second: Shielder_special_6
+  - first:
+      213: 5187271610438045785
+    second: Shielder_special_7
+  - first:
+      213: 7492171582225854024
+    second: Shielder_special_8
+  - first:
+      213: 842275278116407010
+    second: Shielder_special_9
+  - first:
+      213: 3311036225334346072
+    second: Shielder_special_10
+  - first:
+      213: -2216690082458700405
+    second: Shielder_special_11
+  - first:
+      213: 1520923980257016062
+    second: Shielder_special_12
+  - first:
+      213: 7384862973230777377
+    second: Shielder_special_13
+  - first:
+      213: -257985944620331355
+    second: Shielder_special_14
+  - first:
+      213: -7865432902507988491
+    second: Shielder_special_15
+  - first:
+      213: -2527156779611531032
+    second: Shielder_special_16
+  - first:
+      213: 4502107785877293254
+    second: Shielder_special_17
+  - first:
+      213: 7610037622404142369
+    second: Shielder_special_18
+  - first:
+      213: 6207381125402288554
+    second: Shielder_special_19
+  - first:
+      213: 8390721385949255452
+    second: Shielder_special_20
+  - first:
+      213: 4266989141363262266
+    second: Shielder_special_21
+  - first:
+      213: 2860301699826356993
+    second: Shielder_special_22
+  - first:
+      213: -7604325028931695045
+    second: Shielder_special_23
+  - first:
+      213: 1093453854456230667
+    second: Shielder_special_24
+  - first:
+      213: 5267647419578303292
+    second: Shielder_special_25
+  - first:
+      213: 1842157389685516152
+    second: Shielder_special_26
+  - first:
+      213: -3957437455159903105
+    second: Shielder_special_27
+  - first:
+      213: -1441359872808720522
+    second: Shielder_special_28
+  - first:
+      213: 7585140199915656469
+    second: Shielder_special_29
+  - first:
+      213: 3512629534657092993
+    second: Shielder_special_30
+  - first:
+      213: 6759906443857216456
+    second: Shielder_special_31
+  - first:
+      213: 8227631112840407824
+    second: Shielder_special_32
+  - first:
+      213: 8748361520177637661
+    second: Shielder_special_33
+  - first:
+      213: 5936034945221205107
+    second: Shielder_special_34
+  - first:
+      213: -9173147432800754683
+    second: Shielder_special_35
+  - first:
+      213: -4917502932919371779
+    second: Shielder_special_36
+  - first:
+      213: 1392769473894105194
+    second: Shielder_special_37
+  - first:
+      213: 9006513085719694011
+    second: Shielder_special_38
+  - first:
+      213: -5081195888146290806
+    second: Shielder_special_39
+  - first:
+      213: 8450051002972746399
+    second: Shielder_special_40
+  - first:
+      213: -3763859643456661502
+    second: Shielder_special_41
+  - first:
+      213: 2988815474841633866
+    second: Shielder_special_42
+  - first:
+      213: 8926892304334554329
+    second: Shielder_special_43
+  - first:
+      213: 2119952243401430794
+    second: Shielder_special_44
+  - first:
+      213: 3027308377112627945
+    second: Shielder_special_45
+  - first:
+      213: 7776705683198225269
+    second: Shielder_special_46
+  - first:
+      213: 7303794653863910670
+    second: Shielder_special_47
+  - first:
+      213: 3980729740380143480
+    second: Shielder_special_48
+  - first:
+      213: 3604420285581686713
+    second: Shielder_special_49
+  - first:
+      213: -2193106472883236758
+    second: Shielder_special_50
+  - first:
+      213: -4805107522579380554
+    second: Shielder_special_51
+  - first:
+      213: 4536359190341886764
+    second: Shielder_special_52
+  - first:
+      213: 811991070380013425
+    second: Shielder_special_53
+  - first:
+      213: -6003179014444574164
+    second: Shielder_special_54
+  - first:
+      213: -597103149626822092
+    second: Shielder_special_55
+  - first:
+      213: -5046383610705315529
+    second: Shielder_special_56
+  - first:
+      213: -5622943065070484326
+    second: Shielder_special_57
+  - first:
+      213: 3730121475207810111
+    second: Shielder_special_58
+  - first:
+      213: -1763874609851988310
+    second: Shielder_special_59
+  - first:
+      213: 8773712346599537526
+    second: Shielder_special_60
+  - first:
+      213: 3424993427447072645
+    second: Shielder_special_61
+  - first:
+      213: -8513520209027921075
+    second: Shielder_special_62
+  - first:
+      213: 2819942853972897250
+    second: Shielder_special_63
+  - first:
+      213: 7764726384289504116
+    second: Shielder_special_64
+  - first:
+      213: -1816102255335228600
+    second: Shielder_special_65
+  - first:
+      213: 623483411657785467
+    second: Shielder_special_66
+  - first:
+      213: -4819725922864890340
+    second: Shielder_special_67
+  - first:
+      213: 695088228699637105
+    second: Shielder_special_68
+  - first:
+      213: 8820415854079490828
+    second: Shielder_special_69
+  - first:
+      213: -3069341028112447915
+    second: Shielder_special_70
+  - first:
+      213: 3519184818710162795
+    second: Shielder_special_71
+  - first:
+      213: -4285482488954733127
+    second: Shielder_special_72
+  - first:
+      213: 2427712467745425866
+    second: Shielder_special_73
+  - first:
+      213: -4194683272767859721
+    second: Shielder_special_74
+  - first:
+      213: -5886669296151768733
+    second: Shielder_special_75
+  - first:
+      213: 8578291108392111208
+    second: Shielder_special_76
+  - first:
+      213: -8402046477678138304
+    second: Shielder_special_77
+  - first:
+      213: 7538391026538458706
+    second: Shielder_special_78
+  - first:
+      213: -428218686524007283
+    second: Shielder_special_79
+  - first:
+      213: 1611846156614104630
+    second: Shielder_special_80
+  - first:
+      213: -1538139948328857546
+    second: Shielder_special_81
+  - first:
+      213: 4228074211260837759
+    second: Shielder_special_82
+  - first:
+      213: 2979707989036104430
+    second: Shielder_special_83
+  - first:
+      213: 3704288495389445270
+    second: Shielder_special_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shielder_special_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1154
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a38ebccc7edf20b0800000000000000
+      internalID: -5751133571536485464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_1
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1153
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6865adb18416551f0800000000000000
+      internalID: -1056831575215679866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1146
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c529a9737ce03a00800000000000000
+      internalID: 734346719967913409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_3
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1141
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f42ae43d0518b5e0800000000000000
+      internalID: -1893740496842775311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1145
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c133e60474eb5c690800000000000000
+      internalID: -7582445184375442660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_5
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1144
+        width: 70
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670b7a5c22c829ba0800000000000000
+      internalID: -6083646065651240842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_6
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1142
+        width: 78
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8f741d2d6f9aad0800000000000000
+      internalID: -2690347917062440717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_7
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1140
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950d0addb04ecf740800000000000000
+      internalID: 5187271610438045785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_8
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 1146
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e29dadb5a89f760800000000000000
+      internalID: 7492171582225854024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_9
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1154
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6c83327ec50bb00800000000000000
+      internalID: 842275278116407010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 993
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851018187e923fd20800000000000000
+      internalID: 3311036225334346072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 993
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85fae15d1cbc31e0800000000000000
+      internalID: -2216690082458700405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_12
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 991
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8b7954d486b1510800000000000000
+      internalID: 1520923980257016062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_13
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 981
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1240b5a5fbd4c7660800000000000000
+      internalID: 7384862973230777377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_14
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 987
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae8cd576237b6cf0800000000000000
+      internalID: -257985944620331355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_15
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 984
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f97751b27e58d290800000000000000
+      internalID: -7865432902507988491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_16
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 982
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8d8836c4cbdecd0800000000000000
+      internalID: -2527156779611531032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_17
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 980
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c88cb59d23ba7e30800000000000000
+      internalID: 4502107785877293254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_18
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 986
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125d1cad5e84c9960800000000000000
+      internalID: 7610037622404142369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_19
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 993
+        width: 61
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa16115de3c052650800000000000000
+      internalID: 6207381125402288554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_20
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 833
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1757c205a4d17470800000000000000
+      internalID: 8390721385949255452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_21
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 833
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33086f3404673b30800000000000000
+      internalID: 4266989141363262266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_22
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 833
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1039890dd35d1b720800000000000000
+      internalID: 2860301699826356993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_23
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 821
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e0ae5fca2087690800000000000000
+      internalID: -7604325028931695045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_24
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 827
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03352dbc7abc2f00800000000000000
+      internalID: 1093453854456230667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_25
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 824
+        width: 70
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33c7fd3b617a1940800000000000000
+      internalID: 5267647419578303292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_26
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 877
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e090c268a09910800000000000000
+      internalID: 1842157389685516152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_27
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 822
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c3e581a9b5419c0800000000000000
+      internalID: -3957437455159903105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_28
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 879
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677ebb315d24ffbe0800000000000000
+      internalID: -1441359872808720522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_29
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 820
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5151283f2d4d34960800000000000000
+      internalID: 7585140199915656469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_30
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 826
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d18c873fd5fb030800000000000000
+      internalID: 3512629534657092993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_31
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 833
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3cbfc581300dd50800000000000000
+      internalID: 6759906443857216456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_32
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 863
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bedcfb7ea6e2270800000000000000
+      internalID: 8227631112840407824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_33
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 865
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1962e8a37c686970800000000000000
+      internalID: 8748361520177637661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_34
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 673
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c173c0558016250800000000000000
+      internalID: 5936034945221205107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_35
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 673
+        width: 49
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504ef93e20f62b080800000000000000
+      internalID: -9173147432800754683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_36
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 673
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df73665f22581cbb0800000000000000
+      internalID: -4917502932919371779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_37
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 661
+        width: 83
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a604771157c145310800000000000000
+      internalID: 1392769473894105194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_38
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 667
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaca33deef8dfc70800000000000000
+      internalID: 9006513085719694011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_39
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 664
+        width: 70
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a876dd4d247fb79b0800000000000000
+      internalID: -5081195888146290806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_40
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 662
+        width: 78
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92bf1eed9c944570800000000000000
+      internalID: 8450051002972746399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_41
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 660
+        width: 86
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2085657989514cbc0800000000000000
+      internalID: -3763859643456661502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_42
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 666
+        width: 67
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a444025c6d76a7920800000000000000
+      internalID: 2988815474841633866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_43
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 673
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4870c0141b2eb70800000000000000
+      internalID: 8926892304334554329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_44
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 514
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a071cb855559b6d10800000000000000
+      internalID: 2119952243401430794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_45
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 514
+        width: 53
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eacc5bfde8230a20800000000000000
+      internalID: 3027308377112627945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_46
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 514
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57baac9bd986ceb60800000000000000
+      internalID: 7776705683198225269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_47
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 501
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d94ff5a8a4c5560800000000000000
+      internalID: 7303794653863910670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_48
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 507
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ff03aab946e3730800000000000000
+      internalID: 3980729740380143480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_49
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 504
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7fe471729750230800000000000000
+      internalID: 3604420285581686713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_50
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 502
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a605f2158458091e0800000000000000
+      internalID: -2193106472883236758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_51
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 500
+        width: 86
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b64911ba24d05db0800000000000000
+      internalID: -4805107522579380554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_52
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 506
+        width: 66
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2328e126a264fe30800000000000000
+      internalID: 4536359190341886764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_53
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 514
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1773ace8395c44b00800000000000000
+      internalID: 811991070380013425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_54
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 353
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a93f81e7c60bca0800000000000000
+      internalID: -6003179014444574164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_55
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 353
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f93859d9a6b7f0800000000000000
+      internalID: -597103149626822092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_56
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 353
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7397e8bc7d4a7f9b0800000000000000
+      internalID: -5046383610705315529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_57
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 341
+        width: 83
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a944a3ee21b47f1b0800000000000000
+      internalID: -5622943065070484326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_58
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 347
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c41daf7bd04c330800000000000000
+      internalID: 3730121475207810111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_59
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 344
+        width: 74
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6017343657587e0800000000000000
+      internalID: -1763874609851988310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_60
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 342
+        width: 83
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b3684e4ec72c970800000000000000
+      internalID: 8773712346599537526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_61
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 340
+        width: 86
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587c7093065088f20800000000000000
+      internalID: 3424993427447072645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_62
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 346
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b08c8f976e9d980800000000000000
+      internalID: -8513520209027921075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_63
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 353
+        width: 61
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eda4f1c513722720800000000000000
+      internalID: 2819942853972897250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_64
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 193
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bdda9d189d1cb60800000000000000
+      internalID: 7764726384289504116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_65
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 193
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b35f2fe98ebc6e0800000000000000
+      internalID: -1816102255335228600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_66
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 193
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70063b0cde07a800800000000000000
+      internalID: 623483411657785467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_67
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 181
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e75e42fc4ec1db0800000000000000
+      internalID: -4819725922864890340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_68
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 187
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175823faf0375a900800000000000000
+      internalID: 695088228699637105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_69
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 184
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bb1a99c79686a70800000000000000
+      internalID: 8820415854079490828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_70
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 182
+        width: 85
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55643d4d8928765d0800000000000000
+      internalID: -3069341028112447915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_71
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 226
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6daa2a72f7a6d030800000000000000
+      internalID: 3519184818710162795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_72
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 180
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd32bab168e684c0800000000000000
+      internalID: -4285482488954733127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_73
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 186
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9c0c870a7f0b120800000000000000
+      internalID: 2427712467745425866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_74
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 193
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3166da9cd79c5c0800000000000000
+      internalID: -4194683272767859721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_75
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 33
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361dcacc6795e4ea0800000000000000
+      internalID: -5886669296151768733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_76
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 33
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c8a9730563c0770800000000000000
+      internalID: 8578291108392111208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_77
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 30
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c2ca79e3fe56b80800000000000000
+      internalID: -8402046477678138304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_78
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 21
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e21d2d2bebd9860800000000000000
+      internalID: 7538391026538458706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_79
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 27
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c5d879f59ae0af0800000000000000
+      internalID: -428218686524007283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_80
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 24
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636ff8d1a8d6e5610800000000000000
+      internalID: 1611846156614104630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_81
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 22
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630550dcddd67aae0800000000000000
+      internalID: -1538139948328857546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_82
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 20
+        width: 86
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f213608132daa30800000000000000
+      internalID: 4228074211260837759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_83
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 26
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaf3ecf0ac0a5920800000000000000
+      internalID: 2979707989036104430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shielder_special_84
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 33
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c0149a2c6486330800000000000000
+      internalID: 3704288495389445270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shielder_special_0: -5751133571536485464
+      Shielder_special_1: -1056831575215679866
+      Shielder_special_10: 3311036225334346072
+      Shielder_special_11: -2216690082458700405
+      Shielder_special_12: 1520923980257016062
+      Shielder_special_13: 7384862973230777377
+      Shielder_special_14: -257985944620331355
+      Shielder_special_15: -7865432902507988491
+      Shielder_special_16: -2527156779611531032
+      Shielder_special_17: 4502107785877293254
+      Shielder_special_18: 7610037622404142369
+      Shielder_special_19: 6207381125402288554
+      Shielder_special_2: 734346719967913409
+      Shielder_special_20: 8390721385949255452
+      Shielder_special_21: 4266989141363262266
+      Shielder_special_22: 2860301699826356993
+      Shielder_special_23: -7604325028931695045
+      Shielder_special_24: 1093453854456230667
+      Shielder_special_25: 5267647419578303292
+      Shielder_special_26: 1842157389685516152
+      Shielder_special_27: -3957437455159903105
+      Shielder_special_28: -1441359872808720522
+      Shielder_special_29: 7585140199915656469
+      Shielder_special_3: -1893740496842775311
+      Shielder_special_30: 3512629534657092993
+      Shielder_special_31: 6759906443857216456
+      Shielder_special_32: 8227631112840407824
+      Shielder_special_33: 8748361520177637661
+      Shielder_special_34: 5936034945221205107
+      Shielder_special_35: -9173147432800754683
+      Shielder_special_36: -4917502932919371779
+      Shielder_special_37: 1392769473894105194
+      Shielder_special_38: 9006513085719694011
+      Shielder_special_39: -5081195888146290806
+      Shielder_special_4: -7582445184375442660
+      Shielder_special_40: 8450051002972746399
+      Shielder_special_41: -3763859643456661502
+      Shielder_special_42: 2988815474841633866
+      Shielder_special_43: 8926892304334554329
+      Shielder_special_44: 2119952243401430794
+      Shielder_special_45: 3027308377112627945
+      Shielder_special_46: 7776705683198225269
+      Shielder_special_47: 7303794653863910670
+      Shielder_special_48: 3980729740380143480
+      Shielder_special_49: 3604420285581686713
+      Shielder_special_5: -6083646065651240842
+      Shielder_special_50: -2193106472883236758
+      Shielder_special_51: -4805107522579380554
+      Shielder_special_52: 4536359190341886764
+      Shielder_special_53: 811991070380013425
+      Shielder_special_54: -6003179014444574164
+      Shielder_special_55: -597103149626822092
+      Shielder_special_56: -5046383610705315529
+      Shielder_special_57: -5622943065070484326
+      Shielder_special_58: 3730121475207810111
+      Shielder_special_59: -1763874609851988310
+      Shielder_special_6: -2690347917062440717
+      Shielder_special_60: 8773712346599537526
+      Shielder_special_61: 3424993427447072645
+      Shielder_special_62: -8513520209027921075
+      Shielder_special_63: 2819942853972897250
+      Shielder_special_64: 7764726384289504116
+      Shielder_special_65: -1816102255335228600
+      Shielder_special_66: 623483411657785467
+      Shielder_special_67: -4819725922864890340
+      Shielder_special_68: 695088228699637105
+      Shielder_special_69: 8820415854079490828
+      Shielder_special_7: 5187271610438045785
+      Shielder_special_70: -3069341028112447915
+      Shielder_special_71: 3519184818710162795
+      Shielder_special_72: -4285482488954733127
+      Shielder_special_73: 2427712467745425866
+      Shielder_special_74: -4194683272767859721
+      Shielder_special_75: -5886669296151768733
+      Shielder_special_76: 8578291108392111208
+      Shielder_special_77: -8402046477678138304
+      Shielder_special_78: 7538391026538458706
+      Shielder_special_79: -428218686524007283
+      Shielder_special_8: 7492171582225854024
+      Shielder_special_80: 1611846156614104630
+      Shielder_special_81: -1538139948328857546
+      Shielder_special_82: 4228074211260837759
+      Shielder_special_83: 2979707989036104430
+      Shielder_special_84: 3704288495389445270
+      Shielder_special_9: 842275278116407010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

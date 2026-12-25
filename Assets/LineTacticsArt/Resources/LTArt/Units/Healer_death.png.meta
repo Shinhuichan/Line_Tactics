@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: 57e4f661349fdc346bdfaf00aa38df4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3937865947524761149
+    second: Healer_death_0
+  - first:
+      213: -69851960071772996
+    second: Healer_death_1
+  - first:
+      213: 3616281470611578229
+    second: Healer_death_2
+  - first:
+      213: -2544891537573020298
+    second: Healer_death_3
+  - first:
+      213: -4774036252959385272
+    second: Healer_death_4
+  - first:
+      213: 4125318726098654633
+    second: Healer_death_5
+  - first:
+      213: -5449584235570382786
+    second: Healer_death_6
+  - first:
+      213: 6826521185248929454
+    second: Healer_death_7
+  - first:
+      213: 2073601816939070951
+    second: Healer_death_8
+  - first:
+      213: -1543097456273603930
+    second: Healer_death_9
+  - first:
+      213: 4008714025248737485
+    second: Healer_death_10
+  - first:
+      213: -8506079293797520508
+    second: Healer_death_11
+  - first:
+      213: -4596001570846700348
+    second: Healer_death_12
+  - first:
+      213: 5157349471949113752
+    second: Healer_death_13
+  - first:
+      213: 8102965637754981534
+    second: Healer_death_14
+  - first:
+      213: 2434895358197651224
+    second: Healer_death_15
+  - first:
+      213: -4689046305367097778
+    second: Healer_death_16
+  - first:
+      213: 2800467650921435922
+    second: Healer_death_17
+  - first:
+      213: 7227907934070740063
+    second: Healer_death_18
+  - first:
+      213: 201707782742838101
+    second: Healer_death_19
+  - first:
+      213: -3869639403761714567
+    second: Healer_death_20
+  - first:
+      213: 4402963631746100558
+    second: Healer_death_21
+  - first:
+      213: -4277377680164509938
+    second: Healer_death_22
+  - first:
+      213: -3065384910363138409
+    second: Healer_death_23
+  - first:
+      213: 1950267302087503390
+    second: Healer_death_24
+  - first:
+      213: -2010206992308397894
+    second: Healer_death_25
+  - first:
+      213: 6752712790826182653
+    second: Healer_death_26
+  - first:
+      213: 4767834655788268367
+    second: Healer_death_27
+  - first:
+      213: -7391501882623101469
+    second: Healer_death_28
+  - first:
+      213: -3935185705183084149
+    second: Healer_death_29
+  - first:
+      213: -7586447227104558034
+    second: Healer_death_30
+  - first:
+      213: 2047510335500980986
+    second: Healer_death_31
+  - first:
+      213: -6362700898579030580
+    second: Healer_death_32
+  - first:
+      213: -437932388226794641
+    second: Healer_death_33
+  - first:
+      213: -6339363925797549369
+    second: Healer_death_34
+  - first:
+      213: -9015010141383335002
+    second: Healer_death_35
+  - first:
+      213: 7642575078679896742
+    second: Healer_death_36
+  - first:
+      213: -6279432483940760834
+    second: Healer_death_37
+  - first:
+      213: 6289066157587848215
+    second: Healer_death_38
+  - first:
+      213: 3667106375494308707
+    second: Healer_death_39
+  - first:
+      213: 5999729698482751262
+    second: Healer_death_40
+  - first:
+      213: -5682205606697561334
+    second: Healer_death_41
+  - first:
+      213: 5104209331033870251
+    second: Healer_death_42
+  - first:
+      213: 1756660443608337006
+    second: Healer_death_43
+  - first:
+      213: 3299270294346729334
+    second: Healer_death_44
+  - first:
+      213: -5887187338734871633
+    second: Healer_death_45
+  - first:
+      213: -4569276366023972509
+    second: Healer_death_46
+  - first:
+      213: 7657612063910810611
+    second: Healer_death_47
+  - first:
+      213: 2346896151524579981
+    second: Healer_death_48
+  - first:
+      213: 3572479588795243747
+    second: Healer_death_49
+  - first:
+      213: -1310975272760593008
+    second: Healer_death_50
+  - first:
+      213: 7225486220690542105
+    second: Healer_death_51
+  - first:
+      213: -1432361797450642435
+    second: Healer_death_52
+  - first:
+      213: 2187486810261826767
+    second: Healer_death_53
+  - first:
+      213: -553123489317168380
+    second: Healer_death_54
+  - first:
+      213: 6541944464074129489
+    second: Healer_death_55
+  - first:
+      213: 4863212621448518292
+    second: Healer_death_56
+  - first:
+      213: 3299462956818439464
+    second: Healer_death_57
+  - first:
+      213: -6047268065738316250
+    second: Healer_death_58
+  - first:
+      213: 2145716990987579698
+    second: Healer_death_59
+  - first:
+      213: 2609348784723273236
+    second: Healer_death_60
+  - first:
+      213: 6184011077023846092
+    second: Healer_death_61
+  - first:
+      213: -2962787288867054549
+    second: Healer_death_62
+  - first:
+      213: -859817355900553975
+    second: Healer_death_63
+  - first:
+      213: -6675584752102932316
+    second: Healer_death_64
+  - first:
+      213: 2672233552882420217
+    second: Healer_death_65
+  - first:
+      213: -5293731407555529686
+    second: Healer_death_66
+  - first:
+      213: -8164426415428779910
+    second: Healer_death_67
+  - first:
+      213: -3466280972443358689
+    second: Healer_death_68
+  - first:
+      213: 2710002080665551149
+    second: Healer_death_69
+  - first:
+      213: 4899906635140552747
+    second: Healer_death_70
+  - first:
+      213: -2905511533846000917
+    second: Healer_death_71
+  - first:
+      213: 2195897109493831863
+    second: Healer_death_72
+  - first:
+      213: -8183223758716353091
+    second: Healer_death_73
+  - first:
+      213: -5953115720301060202
+    second: Healer_death_74
+  - first:
+      213: 5421507715676425237
+    second: Healer_death_75
+  - first:
+      213: 2389117679246796733
+    second: Healer_death_76
+  - first:
+      213: 6222099362935751521
+    second: Healer_death_77
+  - first:
+      213: 3853647979700357629
+    second: Healer_death_78
+  - first:
+      213: -1577402213695027249
+    second: Healer_death_79
+  - first:
+      213: -5060419874307127974
+    second: Healer_death_80
+  - first:
+      213: -769840109708839909
+    second: Healer_death_81
+  - first:
+      213: 5324508461239721999
+    second: Healer_death_82
+  - first:
+      213: -3532844585333330185
+    second: Healer_death_83
+  - first:
+      213: -756298741453975479
+    second: Healer_death_84
+  - first:
+      213: -426336954861628581
+    second: Healer_death_85
+  - first:
+      213: -3383883436274106148
+    second: Healer_death_86
+  - first:
+      213: 5160557077576577508
+    second: Healer_death_87
+  - first:
+      213: 4410976080285933057
+    second: Healer_death_88
+  - first:
+      213: 7838674047503009089
+    second: Healer_death_89
+  - first:
+      213: 1783245439709245570
+    second: Healer_death_90
+  - first:
+      213: 3729609445238145697
+    second: Healer_death_91
+  - first:
+      213: -3483993303750349746
+    second: Healer_death_92
+  - first:
+      213: -9099069316118090170
+    second: Healer_death_93
+  - first:
+      213: -7134059980463757238
+    second: Healer_death_94
+  - first:
+      213: -8915264427636137108
+    second: Healer_death_95
+  - first:
+      213: 8541827533525932200
+    second: Healer_death_96
+  - first:
+      213: 209306566846741318
+    second: Healer_death_97
+  - first:
+      213: -2567873662377239612
+    second: Healer_death_98
+  - first:
+      213: 4878905490198489917
+    second: Healer_death_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healer_death_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1154
+        width: 70
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36025f273c16a630800000000000000
+      internalID: 3937865947524761149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_1
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1154
+        width: 67
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4ae0d2306d70ff0800000000000000
+      internalID: -69851960071772996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_2
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1154
+        width: 67
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d51af66dc9f2230800000000000000
+      internalID: 3616281470611578229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_3
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1163
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dff0741aabeacd0800000000000000
+      internalID: -2544891537573020298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_4
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1149
+        width: 60
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849d48562573fbdb0800000000000000
+      internalID: -4774036252959385272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_5
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1158
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a590664683104930800000000000000
+      internalID: 4125318726098654633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_6
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1144
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e383249c2003f54b0800000000000000
+      internalID: -5449584235570382786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_7
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1157
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6e07a79dcacbe50800000000000000
+      internalID: 6826521185248929454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_8
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1139
+        width: 66
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e50248bdd9e6cc10800000000000000
+      internalID: 2073601816939070951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_9
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1157
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2c0090a01d59ae0800000000000000
+      internalID: -1543097456273603930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_10
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1140
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8c319ba20d1a730800000000000000
+      internalID: 4008714025248737485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_11
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1138
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ba4ed03f554f980800000000000000
+      internalID: -8506079293797520508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_12
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 1138
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc8b860ce8b730c0800000000000000
+      internalID: -4596001570846700348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_13
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1138
+        width: 67
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899431a1506929740800000000000000
+      internalID: 5157349471949113752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 993
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c0591f054837070800000000000000
+      internalID: 8102965637754981534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_15
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 993
+        width: 49
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8175e9a7d6c7ac120800000000000000
+      internalID: 2434895358197651224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 993
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e7c399a392deeb0800000000000000
+      internalID: -4689046305367097778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 991
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2131522bd724dd620800000000000000
+      internalID: 2800467650921435922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_18
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 986
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54938f88ffae4460800000000000000
+      internalID: 7227907934070740063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_19
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 982
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b81d2e82c9cc200800000000000000
+      internalID: 201707782742838101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_20
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 983
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97abde9e6774c4ac0800000000000000
+      internalID: -3869639403761714567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_21
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 981
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da03d58187a1d30800000000000000
+      internalID: 4402963631746100558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_22
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 981
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e072c9399a3b3a4c0800000000000000
+      internalID: -4277377680164509938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_23
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 981
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79666f54aa09575d0800000000000000
+      internalID: -3065384910363138409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 833
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e2cfd37cdb01b10800000000000000
+      internalID: 1950267302087503390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_25
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 833
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8937a146f4a14e0800000000000000
+      internalID: -2010206992308397894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_26
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 833
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df76e6f718476bd50800000000000000
+      internalID: 6752712790826182653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_27
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 833
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b7e0ebb50ca2240800000000000000
+      internalID: 4767834655788268367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_28
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 833
+        width: 84
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57e99133c1c6990800000000000000
+      internalID: -7391501882623101469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_29
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 832
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b810e5d53796369c0800000000000000
+      internalID: -3935185705183084149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_30
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 832
+        width: 85
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e248f21117687b690800000000000000
+      internalID: -7586447227104558034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_31
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 832
+        width: 85
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af21a7d4dc73a6c10800000000000000
+      internalID: 2047510335500980986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_32
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 832
+        width: 85
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd53286e3523b7a0800000000000000
+      internalID: -6362700898579030580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_33
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 832
+        width: 85
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b7a1c20d62ce9f0800000000000000
+      internalID: -437932388226794641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_34
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 673
+        width: 64
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca49ecc81e0608a0800000000000000
+      internalID: -6339363925797549369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_35
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 673
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a36d4c3a0044e280800000000000000
+      internalID: -9015010141383335002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_36
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 673
+        width: 69
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2e7fdba81ef0a60800000000000000
+      internalID: 7642575078679896742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_37
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 671
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef289abfc69fad8a0800000000000000
+      internalID: -6279432483940760834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_38
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 669
+        width: 87
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c54f37950474750800000000000000
+      internalID: 6289066157587848215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_39
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 666
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36398e0c1dd24e230800000000000000
+      internalID: 3667106375494308707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_40
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 669
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e170d627f52534350800000000000000
+      internalID: 5999729698482751262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_41
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 663
+        width: 84
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a031f083b10c421b0800000000000000
+      internalID: -5682205606697561334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_42
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 663
+        width: 87
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf0283e75bc5d640800000000000000
+      internalID: 5104209331033870251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_43
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 663
+        width: 85
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a4144cd59e06810800000000000000
+      internalID: 1756660443608337006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_44
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 514
+        width: 70
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67709883adc59cd20800000000000000
+      internalID: 3299270294346729334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_45
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 513
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabd78c9e428c4ea0800000000000000
+      internalID: -5887187338734871633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_46
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 514
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369ad8aaa5ba690c0800000000000000
+      internalID: -4569276366023972509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_47
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 509
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f35621b99d454a60800000000000000
+      internalID: 7657612063910810611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_48
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 506
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a9a5c8d99d19020800000000000000
+      internalID: 2346896151524579981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_49
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 502
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec5979124ff39130800000000000000
+      internalID: 3572479588795243747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_50
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 550
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095b8cd6fea7ecde0800000000000000
+      internalID: -1310975272760593008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_51
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 505
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e4db97f65164460800000000000000
+      internalID: 7225486220690542105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_52
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 499
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb4d11c88a3f1ce0800000000000000
+      internalID: -1432361797450642435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_53
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 551
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc22840aa38b5e10800000000000000
+      internalID: 2187486810261826767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_54
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 499
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b5356fd19e258f0800000000000000
+      internalID: -553123489317168380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_55
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 499
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150c87154d7a9ca50800000000000000
+      internalID: 6541944464074129489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_56
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 550
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a92a0ec1a9d7340800000000000000
+      internalID: 4863212621448518292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_57
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 353
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d19b2f31c0acd20800000000000000
+      internalID: 3299462956818439464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_58
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 353
+        width: 49
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626aa18ebb9c31ca0800000000000000
+      internalID: -6047268065738316250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_59
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 353
+        width: 55
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231b55c1c3e17cd10800000000000000
+      internalID: 2145716990987579698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_60
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 351
+        width: 68
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416278015e4463420800000000000000
+      internalID: 2609348784723273236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_61
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 349
+        width: 76
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce461d6f4502d550800000000000000
+      internalID: 6184011077023846092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_62
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 397
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c590688a012e6d0800000000000000
+      internalID: -2962787288867054549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_63
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 346
+        width: 77
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905f4d99ba05114f0800000000000000
+      internalID: -859817355900553975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_64
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 397
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a004e6690f8b53a0800000000000000
+      internalID: -6675584752102932316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_65
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 349
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9cf6c124ea51520800000000000000
+      internalID: 2672233552882420217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_66
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 397
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24f25c0553e886b0800000000000000
+      internalID: -5293731407555529686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_67
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 343
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a704d81ae6122be80800000000000000
+      internalID: -8164426415428779910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_68
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 397
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a61d912db45efc0800000000000000
+      internalID: -3466280972443358689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_69
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 343
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21c3aeb88cdb9520800000000000000
+      internalID: 2710002080665551149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_70
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 395
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28d124bf17fff340800000000000000
+      internalID: 4899906635140552747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_71
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 343
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea0f4e67ac8da7d0800000000000000
+      internalID: -2905511533846000917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_72
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 397
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8dfa669c4697e10800000000000000
+      internalID: 2195897109493831863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_73
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 193
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5cc2819595f6e80800000000000000
+      internalID: -8183223758716353091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_74
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 193
+        width: 52
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f59a81bc8426da0800000000000000
+      internalID: -5953115720301060202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_75
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 193
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ccee30b801d3b40800000000000000
+      internalID: 5421507715676425237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_76
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 193
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db76c160fd9d72120800000000000000
+      internalID: 2389117679246796733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_77
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 193
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16348fc8766595650800000000000000
+      internalID: 6222099362935751521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_78
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 192
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df901778b68ea7530800000000000000
+      internalID: 3853647979700357629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_79
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 192
+        width: 85
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc70bc84b01fb1ae0800000000000000
+      internalID: -1577402213695027249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_80
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 192
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55c8918fe6c5c9b0800000000000000
+      internalID: -5060419874307127974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_81
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 192
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14f4febf7af055f0800000000000000
+      internalID: -769840109708839909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_82
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 192
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0061cb2c3474e940800000000000000
+      internalID: 5324508461239721999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_83
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 33
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe6b844190d8fec0800000000000000
+      internalID: -3532844585333330185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_84
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 33
+        width: 68
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9409f8b3d461185f0800000000000000
+      internalID: -756298741453975479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_85
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 33
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53d9d26cc8551af0800000000000000
+      internalID: -426336954861628581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_86
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 58
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0cd8b71f70a01d0800000000000000
+      internalID: -3383883436274106148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_87
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 31
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1741cf15bfd9740800000000000000
+      internalID: 5160557077576577508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_88
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 55
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e103aef5fe63d30800000000000000
+      internalID: 4410976080285933057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_89
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 26
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1458d7fd38098cc60800000000000000
+      internalID: 7838674047503009089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_90
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 54
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2807435874c5fb810800000000000000
+      internalID: 1783245439709245570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_91
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 22
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a28c56b70c32c330800000000000000
+      internalID: 3729609445238145697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_92
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 54
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cee1a9c8e56afc0800000000000000
+      internalID: -3483993303750349746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_93
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 23
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64eef1a7aac99b180800000000000000
+      internalID: -9099069316118090170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_94
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 55
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48a022ee3abefc90800000000000000
+      internalID: -7134059980463757238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_95
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 21
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c636218fc3e964480800000000000000
+      internalID: -8915264427636137108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_96
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 54
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8d67c92eaaa8670800000000000000
+      internalID: 8541827533525932200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_97
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 21
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b7e0ea63b97e200800000000000000
+      internalID: 209306566846741318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_98
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 55
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb5ced52841d5cd0800000000000000
+      internalID: -2567873662377239612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_death_99
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 21
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bebfb91ba55b340800000000000000
+      internalID: 4878905490198489917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healer_death_0: 3937865947524761149
+      Healer_death_1: -69851960071772996
+      Healer_death_10: 4008714025248737485
+      Healer_death_11: -8506079293797520508
+      Healer_death_12: -4596001570846700348
+      Healer_death_13: 5157349471949113752
+      Healer_death_14: 8102965637754981534
+      Healer_death_15: 2434895358197651224
+      Healer_death_16: -4689046305367097778
+      Healer_death_17: 2800467650921435922
+      Healer_death_18: 7227907934070740063
+      Healer_death_19: 201707782742838101
+      Healer_death_2: 3616281470611578229
+      Healer_death_20: -3869639403761714567
+      Healer_death_21: 4402963631746100558
+      Healer_death_22: -4277377680164509938
+      Healer_death_23: -3065384910363138409
+      Healer_death_24: 1950267302087503390
+      Healer_death_25: -2010206992308397894
+      Healer_death_26: 6752712790826182653
+      Healer_death_27: 4767834655788268367
+      Healer_death_28: -7391501882623101469
+      Healer_death_29: -3935185705183084149
+      Healer_death_3: -2544891537573020298
+      Healer_death_30: -7586447227104558034
+      Healer_death_31: 2047510335500980986
+      Healer_death_32: -6362700898579030580
+      Healer_death_33: -437932388226794641
+      Healer_death_34: -6339363925797549369
+      Healer_death_35: -9015010141383335002
+      Healer_death_36: 7642575078679896742
+      Healer_death_37: -6279432483940760834
+      Healer_death_38: 6289066157587848215
+      Healer_death_39: 3667106375494308707
+      Healer_death_4: -4774036252959385272
+      Healer_death_40: 5999729698482751262
+      Healer_death_41: -5682205606697561334
+      Healer_death_42: 5104209331033870251
+      Healer_death_43: 1756660443608337006
+      Healer_death_44: 3299270294346729334
+      Healer_death_45: -5887187338734871633
+      Healer_death_46: -4569276366023972509
+      Healer_death_47: 7657612063910810611
+      Healer_death_48: 2346896151524579981
+      Healer_death_49: 3572479588795243747
+      Healer_death_5: 4125318726098654633
+      Healer_death_50: -1310975272760593008
+      Healer_death_51: 7225486220690542105
+      Healer_death_52: -1432361797450642435
+      Healer_death_53: 2187486810261826767
+      Healer_death_54: -553123489317168380
+      Healer_death_55: 6541944464074129489
+      Healer_death_56: 4863212621448518292
+      Healer_death_57: 3299462956818439464
+      Healer_death_58: -6047268065738316250
+      Healer_death_59: 2145716990987579698
+      Healer_death_6: -5449584235570382786
+      Healer_death_60: 2609348784723273236
+      Healer_death_61: 6184011077023846092
+      Healer_death_62: -2962787288867054549
+      Healer_death_63: -859817355900553975
+      Healer_death_64: -6675584752102932316
+      Healer_death_65: 2672233552882420217
+      Healer_death_66: -5293731407555529686
+      Healer_death_67: -8164426415428779910
+      Healer_death_68: -3466280972443358689
+      Healer_death_69: 2710002080665551149
+      Healer_death_7: 6826521185248929454
+      Healer_death_70: 4899906635140552747
+      Healer_death_71: -2905511533846000917
+      Healer_death_72: 2195897109493831863
+      Healer_death_73: -8183223758716353091
+      Healer_death_74: -5953115720301060202
+      Healer_death_75: 5421507715676425237
+      Healer_death_76: 2389117679246796733
+      Healer_death_77: 6222099362935751521
+      Healer_death_78: 3853647979700357629
+      Healer_death_79: -1577402213695027249
+      Healer_death_8: 2073601816939070951
+      Healer_death_80: -5060419874307127974
+      Healer_death_81: -769840109708839909
+      Healer_death_82: 5324508461239721999
+      Healer_death_83: -3532844585333330185
+      Healer_death_84: -756298741453975479
+      Healer_death_85: -426336954861628581
+      Healer_death_86: -3383883436274106148
+      Healer_death_87: 5160557077576577508
+      Healer_death_88: 4410976080285933057
+      Healer_death_89: 7838674047503009089
+      Healer_death_9: -1543097456273603930
+      Healer_death_90: 1783245439709245570
+      Healer_death_91: 3729609445238145697
+      Healer_death_92: -3483993303750349746
+      Healer_death_93: -9099069316118090170
+      Healer_death_94: -7134059980463757238
+      Healer_death_95: -8915264427636137108
+      Healer_death_96: 8541827533525932200
+      Healer_death_97: 209306566846741318
+      Healer_death_98: -2567873662377239612
+      Healer_death_99: 4878905490198489917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

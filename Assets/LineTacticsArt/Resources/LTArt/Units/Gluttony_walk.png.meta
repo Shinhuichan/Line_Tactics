@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: da0938ac77311bf43b604e6a1ba36300
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2292567343914009879
+    second: Gluttony_walk_0
+  - first:
+      213: -5731367653659116306
+    second: Gluttony_walk_1
+  - first:
+      213: -3890740502051854270
+    second: Gluttony_walk_2
+  - first:
+      213: 1499068152205053698
+    second: Gluttony_walk_3
+  - first:
+      213: -6441714707324928368
+    second: Gluttony_walk_4
+  - first:
+      213: 5059765120426087028
+    second: Gluttony_walk_5
+  - first:
+      213: -5012328558226947368
+    second: Gluttony_walk_6
+  - first:
+      213: -1489827963883219881
+    second: Gluttony_walk_7
+  - first:
+      213: -4261258525591641315
+    second: Gluttony_walk_8
+  - first:
+      213: 7892802481497929091
+    second: Gluttony_walk_9
+  - first:
+      213: 6551886862346044566
+    second: Gluttony_walk_10
+  - first:
+      213: -3444055739949522784
+    second: Gluttony_walk_11
+  - first:
+      213: 6911398870631615298
+    second: Gluttony_walk_12
+  - first:
+      213: -7661809101079262832
+    second: Gluttony_walk_13
+  - first:
+      213: -4065994051426805731
+    second: Gluttony_walk_14
+  - first:
+      213: -3475914408187920834
+    second: Gluttony_walk_15
+  - first:
+      213: -7314136163195943121
+    second: Gluttony_walk_16
+  - first:
+      213: 402239319369048736
+    second: Gluttony_walk_17
+  - first:
+      213: -5237039334294263676
+    second: Gluttony_walk_18
+  - first:
+      213: -1026593960439117962
+    second: Gluttony_walk_19
+  - first:
+      213: -3567806018397904303
+    second: Gluttony_walk_20
+  - first:
+      213: 4491451898112553153
+    second: Gluttony_walk_21
+  - first:
+      213: -813584774903063652
+    second: Gluttony_walk_22
+  - first:
+      213: 1232196118921103005
+    second: Gluttony_walk_23
+  - first:
+      213: -397955465173976361
+    second: Gluttony_walk_24
+  - first:
+      213: -2343397933640319630
+    second: Gluttony_walk_25
+  - first:
+      213: 4376607084408914329
+    second: Gluttony_walk_26
+  - first:
+      213: 7387527723900475651
+    second: Gluttony_walk_27
+  - first:
+      213: -1629511763292559888
+    second: Gluttony_walk_28
+  - first:
+      213: -5365901066681883953
+    second: Gluttony_walk_29
+  - first:
+      213: 2449907860466593559
+    second: Gluttony_walk_30
+  - first:
+      213: 6118931287312830564
+    second: Gluttony_walk_31
+  - first:
+      213: 6660819089578680088
+    second: Gluttony_walk_32
+  - first:
+      213: -470995989697824155
+    second: Gluttony_walk_33
+  - first:
+      213: 2531694948649520958
+    second: Gluttony_walk_34
+  - first:
+      213: 7408539924187843290
+    second: Gluttony_walk_35
+  - first:
+      213: 7533872121320616428
+    second: Gluttony_walk_36
+  - first:
+      213: -3247322888102597536
+    second: Gluttony_walk_37
+  - first:
+      213: 2802078007252906307
+    second: Gluttony_walk_38
+  - first:
+      213: 1137044743179551758
+    second: Gluttony_walk_39
+  - first:
+      213: -5802277855514569251
+    second: Gluttony_walk_40
+  - first:
+      213: -3413272355056457770
+    second: Gluttony_walk_41
+  - first:
+      213: -4588260930986851256
+    second: Gluttony_walk_42
+  - first:
+      213: -7204573389419590040
+    second: Gluttony_walk_43
+  - first:
+      213: 7283583729334254152
+    second: Gluttony_walk_44
+  - first:
+      213: -7989040006719940584
+    second: Gluttony_walk_45
+  - first:
+      213: -1833852407473991792
+    second: Gluttony_walk_46
+  - first:
+      213: 4402030479339394967
+    second: Gluttony_walk_47
+  - first:
+      213: 7978756544515183245
+    second: Gluttony_walk_48
+  - first:
+      213: 8438440089786952488
+    second: Gluttony_walk_49
+  - first:
+      213: -5044309775430126063
+    second: Gluttony_walk_50
+  - first:
+      213: 2265485577484999501
+    second: Gluttony_walk_51
+  - first:
+      213: 4795581306368678724
+    second: Gluttony_walk_52
+  - first:
+      213: 4899967138800152280
+    second: Gluttony_walk_53
+  - first:
+      213: 3346866136721838378
+    second: Gluttony_walk_54
+  - first:
+      213: 5909502347542992865
+    second: Gluttony_walk_55
+  - first:
+      213: 5815651521394733013
+    second: Gluttony_walk_56
+  - first:
+      213: -1933663189766251811
+    second: Gluttony_walk_57
+  - first:
+      213: -5605567747398005960
+    second: Gluttony_walk_58
+  - first:
+      213: -6022852360391545927
+    second: Gluttony_walk_59
+  - first:
+      213: 2795819860554177337
+    second: Gluttony_walk_60
+  - first:
+      213: -6338494250417850453
+    second: Gluttony_walk_61
+  - first:
+      213: -3020216576177324722
+    second: Gluttony_walk_62
+  - first:
+      213: 1752529453339856281
+    second: Gluttony_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gluttony_walk_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1593
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715c7ad4ad5d0df10800000000000000
+      internalID: 2292567343914009879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1593
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecfb7e2c771670b0800000000000000
+      internalID: -5731367653659116306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_2
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1593
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24869fd9020510ac0800000000000000
+      internalID: -3890740502051854270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_3
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1593
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f8842ca82cdc410800000000000000
+      internalID: 1499068152205053698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_4
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1593
+        width: 84
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09efc757a9e6a96a0800000000000000
+      internalID: -6441714707324928368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1593
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47298e9b195e73640800000000000000
+      internalID: 5059765120426087028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1593
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d246559bb1a07ab0800000000000000
+      internalID: -5012328558226947368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 1593
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7541c4c3c51135be0800000000000000
+      internalID: -1489827963883219881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_8
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1372
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d136106b2f7fcd4c0800000000000000
+      internalID: -4261258525591641315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_9
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1372
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38571000a0ed88d60800000000000000
+      internalID: 7892802481497929091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_10
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1372
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6944fae436afcea50800000000000000
+      internalID: 6551886862346044566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_11
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1372
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0e9a94d814430d0800000000000000
+      internalID: -3444055739949522784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_12
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1372
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b880997a83aef50800000000000000
+      internalID: 6911398870631615298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1372
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099c0517739cba590800000000000000
+      internalID: -7661809101079262832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1372
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d189ad9e3ffa297c0800000000000000
+      internalID: -4065994051426805731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1372
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3efb4e034213cfc0800000000000000
+      internalID: -3475914408187920834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_16
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1151
+        width: 71
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f270ed959e7fe7a90800000000000000
+      internalID: -7314136163195943121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_17
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1151
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2efa1a78a059500800000000000000
+      internalID: 402239319369048736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_18
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48864a4f87c4257b0800000000000000
+      internalID: -5237039334294263676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_19
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1151
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677077b6b3ec0c1f0800000000000000
+      internalID: -1026593960439117962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_20
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1151
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15264ed445b9c7ec0800000000000000
+      internalID: -3567806018397904303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1151
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0b0c064b7d45e30800000000000000
+      internalID: 4491451898112553153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1151
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b9c3135f095b4f0800000000000000
+      internalID: -813584774903063652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 1151
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9648e977d3a91110800000000000000
+      internalID: 1232196118921103005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_24
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 932
+        width: 80
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da31e5ec9d2a7af0800000000000000
+      internalID: -397955465173976361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_25
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 932
+        width: 78
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dfbf5cef39a7fd0800000000000000
+      internalID: -2343397933640319630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_26
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 932
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991c6ab74f4dcbc30800000000000000
+      internalID: 4376607084408914329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_27
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 932
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3091077f255c58660800000000000000
+      internalID: 7387527723900475651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_28
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 932
+        width: 64
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f560af4fafc269e0800000000000000
+      internalID: -1629511763292559888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 932
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2698cd86d7885b0800000000000000
+      internalID: -5365901066681883953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 932
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f6c8b0832dff120800000000000000
+      internalID: 2449907860466593559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 932
+        width: 78
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4601e49169fcae450800000000000000
+      internalID: 6118931287312830564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_32
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 713
+        width: 84
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f5a73ebabff6c50800000000000000
+      internalID: 6660819089578680088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_33
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 713
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a7d6f84afa679f0800000000000000
+      internalID: -470995989697824155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_34
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 713
+        width: 82
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fc7ed6423622320800000000000000
+      internalID: 2531694948649520958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_35
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 713
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada04851fcb60d660800000000000000
+      internalID: 7408539924187843290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_36
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 713
+        width: 84
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1b88637c0bd8860800000000000000
+      internalID: 7533872121320616428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 713
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c26afc9013fe2d0800000000000000
+      internalID: -3247322888102597536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 713
+        width: 82
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3417e3ff91bf2e620800000000000000
+      internalID: 2802078007252906307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 713
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0441fa6b2897cf00800000000000000
+      internalID: 1137044743179551758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 492
+        width: 64
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd550fd380b2a7fa0800000000000000
+      internalID: -5802277855514569251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_41
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 492
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7e23b90ee91a0d0800000000000000
+      internalID: -3413272355056457770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_42
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 492
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844c9bf2ef83350c0800000000000000
+      internalID: -4588260930986851256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_43
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 492
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ec96d7ca6340c90800000000000000
+      internalID: -7204573389419590040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_44
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 492
+        width: 80
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a78cecfcc741560800000000000000
+      internalID: 7283583729334254152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 492
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818d21f017a312190800000000000000
+      internalID: -7989040006719940584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 492
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f840a93f8dc86e0800000000000000
+      internalID: -1833852407473991792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 492
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7979773e567271d30800000000000000
+      internalID: 4402030479339394967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_48
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 271
+        width: 71
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d829621ddcc3abe60800000000000000
+      internalID: 7978756544515183245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_49
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 271
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82baa2a8d8c5b1570800000000000000
+      internalID: 8438440089786952488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_50
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116f4723cf20ff9b0800000000000000
+      internalID: -5044309775430126063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_51
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 271
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b93c1312f907f10800000000000000
+      internalID: 2265485577484999501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_52
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 271
+        width: 71
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bdb914ac35d8240800000000000000
+      internalID: 4795581306368678724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 271
+        width: 72
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de254fc62e200440800000000000000
+      internalID: 4899967138800152280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 271
+        width: 72
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21d616d405727e20800000000000000
+      internalID: 3346866136721838378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 271
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e713a04315c20250800000000000000
+      internalID: 5909502347542992865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_56
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 52
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df613efe3855b050800000000000000
+      internalID: 5815651521394733013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_57
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 52
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddadbbae29f3a25e0800000000000000
+      internalID: -1933663189766251811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_58
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 52
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b84f355d50532b0800000000000000
+      internalID: -5605567747398005960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_59
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 52
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb2d3c40b78a6ca0800000000000000
+      internalID: -6022852360391545927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_60
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 52
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b505ca95fbcc620800000000000000
+      internalID: 2795819860554177337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 52
+        width: 67
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7fcf0ef052908a0800000000000000
+      internalID: -6338494250417850453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 52
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d343896090616d0800000000000000
+      internalID: -3020216576177324722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gluttony_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 52
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d4bb4a04c325810800000000000000
+      internalID: 1752529453339856281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gluttony_walk_0: 2292567343914009879
+      Gluttony_walk_1: -5731367653659116306
+      Gluttony_walk_10: 6551886862346044566
+      Gluttony_walk_11: -3444055739949522784
+      Gluttony_walk_12: 6911398870631615298
+      Gluttony_walk_13: -7661809101079262832
+      Gluttony_walk_14: -4065994051426805731
+      Gluttony_walk_15: -3475914408187920834
+      Gluttony_walk_16: -7314136163195943121
+      Gluttony_walk_17: 402239319369048736
+      Gluttony_walk_18: -5237039334294263676
+      Gluttony_walk_19: -1026593960439117962
+      Gluttony_walk_2: -3890740502051854270
+      Gluttony_walk_20: -3567806018397904303
+      Gluttony_walk_21: 4491451898112553153
+      Gluttony_walk_22: -813584774903063652
+      Gluttony_walk_23: 1232196118921103005
+      Gluttony_walk_24: -397955465173976361
+      Gluttony_walk_25: -2343397933640319630
+      Gluttony_walk_26: 4376607084408914329
+      Gluttony_walk_27: 7387527723900475651
+      Gluttony_walk_28: -1629511763292559888
+      Gluttony_walk_29: -5365901066681883953
+      Gluttony_walk_3: 1499068152205053698
+      Gluttony_walk_30: 2449907860466593559
+      Gluttony_walk_31: 6118931287312830564
+      Gluttony_walk_32: 6660819089578680088
+      Gluttony_walk_33: -470995989697824155
+      Gluttony_walk_34: 2531694948649520958
+      Gluttony_walk_35: 7408539924187843290
+      Gluttony_walk_36: 7533872121320616428
+      Gluttony_walk_37: -3247322888102597536
+      Gluttony_walk_38: 2802078007252906307
+      Gluttony_walk_39: 1137044743179551758
+      Gluttony_walk_4: -6441714707324928368
+      Gluttony_walk_40: -5802277855514569251
+      Gluttony_walk_41: -3413272355056457770
+      Gluttony_walk_42: -4588260930986851256
+      Gluttony_walk_43: -7204573389419590040
+      Gluttony_walk_44: 7283583729334254152
+      Gluttony_walk_45: -7989040006719940584
+      Gluttony_walk_46: -1833852407473991792
+      Gluttony_walk_47: 4402030479339394967
+      Gluttony_walk_48: 7978756544515183245
+      Gluttony_walk_49: 8438440089786952488
+      Gluttony_walk_5: 5059765120426087028
+      Gluttony_walk_50: -5044309775430126063
+      Gluttony_walk_51: 2265485577484999501
+      Gluttony_walk_52: 4795581306368678724
+      Gluttony_walk_53: 4899967138800152280
+      Gluttony_walk_54: 3346866136721838378
+      Gluttony_walk_55: 5909502347542992865
+      Gluttony_walk_56: 5815651521394733013
+      Gluttony_walk_57: -1933663189766251811
+      Gluttony_walk_58: -5605567747398005960
+      Gluttony_walk_59: -6022852360391545927
+      Gluttony_walk_6: -5012328558226947368
+      Gluttony_walk_60: 2795819860554177337
+      Gluttony_walk_61: -6338494250417850453
+      Gluttony_walk_62: -3020216576177324722
+      Gluttony_walk_63: 1752529453339856281
+      Gluttony_walk_7: -1489827963883219881
+      Gluttony_walk_8: -4261258525591641315
+      Gluttony_walk_9: 7892802481497929091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

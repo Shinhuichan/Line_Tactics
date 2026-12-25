@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 252b7317ec5e3724abe12e877301bb98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 482015813652497922
+    second: Giant_idle_0
+  - first:
+      213: -2382288445797520968
+    second: Giant_idle_1
+  - first:
+      213: 7618152079624929815
+    second: Giant_idle_2
+  - first:
+      213: 3622811442159399973
+    second: Giant_idle_3
+  - first:
+      213: -1939374828530139210
+    second: Giant_idle_4
+  - first:
+      213: 55545517883618524
+    second: Giant_idle_5
+  - first:
+      213: -6717983232545551720
+    second: Giant_idle_6
+  - first:
+      213: 6124096195267666195
+    second: Giant_idle_7
+  - first:
+      213: -4416301290648636116
+    second: Giant_idle_8
+  - first:
+      213: 4211006976324828420
+    second: Giant_idle_9
+  - first:
+      213: 731785013530478385
+    second: Giant_idle_10
+  - first:
+      213: 4413550168051344964
+    second: Giant_idle_11
+  - first:
+      213: 1517678217806716586
+    second: Giant_idle_12
+  - first:
+      213: -5983276906419114698
+    second: Giant_idle_13
+  - first:
+      213: 3630610248720420387
+    second: Giant_idle_14
+  - first:
+      213: 1977370881930379039
+    second: Giant_idle_15
+  - first:
+      213: -5799584458617360374
+    second: Giant_idle_16
+  - first:
+      213: 53950645847601613
+    second: Giant_idle_17
+  - first:
+      213: -5771376655591496626
+    second: Giant_idle_18
+  - first:
+      213: -6389014405549743574
+    second: Giant_idle_19
+  - first:
+      213: -3368726121428948805
+    second: Giant_idle_20
+  - first:
+      213: -5519677495968507047
+    second: Giant_idle_21
+  - first:
+      213: 2584825397269467634
+    second: Giant_idle_22
+  - first:
+      213: -4125152878510802161
+    second: Giant_idle_23
+  - first:
+      213: 5170044132139971156
+    second: Giant_idle_24
+  - first:
+      213: -2217218280841845049
+    second: Giant_idle_25
+  - first:
+      213: 7556555602462265395
+    second: Giant_idle_26
+  - first:
+      213: -7035206383529736658
+    second: Giant_idle_27
+  - first:
+      213: -6697129119885435920
+    second: Giant_idle_28
+  - first:
+      213: 7519579881939705004
+    second: Giant_idle_29
+  - first:
+      213: 8877868756256762160
+    second: Giant_idle_30
+  - first:
+      213: 1277747368091372804
+    second: Giant_idle_31
+  - first:
+      213: 5151942009705566834
+    second: Giant_idle_32
+  - first:
+      213: -8997238618175047556
+    second: Giant_idle_33
+  - first:
+      213: 8714871653066770274
+    second: Giant_idle_34
+  - first:
+      213: -3684161276829504420
+    second: Giant_idle_35
+  - first:
+      213: 58934166321795444
+    second: Giant_idle_36
+  - first:
+      213: 6811094387010049826
+    second: Giant_idle_37
+  - first:
+      213: 4366231437670477715
+    second: Giant_idle_38
+  - first:
+      213: 3160478700445214342
+    second: Giant_idle_39
+  - first:
+      213: -627781713351680982
+    second: Giant_idle_40
+  - first:
+      213: 7027634425022960077
+    second: Giant_idle_41
+  - first:
+      213: 2496969638980510439
+    second: Giant_idle_42
+  - first:
+      213: 4089882704993676303
+    second: Giant_idle_43
+  - first:
+      213: 747261339454684877
+    second: Giant_idle_44
+  - first:
+      213: -6437687596617428986
+    second: Giant_idle_45
+  - first:
+      213: 7323536969197343932
+    second: Giant_idle_46
+  - first:
+      213: 4662738919562426566
+    second: Giant_idle_47
+  - first:
+      213: -6074390105463400042
+    second: Giant_idle_48
+  - first:
+      213: 8086636824521266072
+    second: Giant_idle_49
+  - first:
+      213: -397383977942348903
+    second: Giant_idle_50
+  - first:
+      213: -2208409246402287746
+    second: Giant_idle_51
+  - first:
+      213: -6143728531525241450
+    second: Giant_idle_52
+  - first:
+      213: -1180206572490363689
+    second: Giant_idle_53
+  - first:
+      213: -1370432903111792610
+    second: Giant_idle_54
+  - first:
+      213: -5885956071566545087
+    second: Giant_idle_55
+  - first:
+      213: -3501511934767220292
+    second: Giant_idle_56
+  - first:
+      213: 3537180474659812629
+    second: Giant_idle_57
+  - first:
+      213: -2222589402169402915
+    second: Giant_idle_58
+  - first:
+      213: -7863926003519776233
+    second: Giant_idle_59
+  - first:
+      213: 2174207709849910949
+    second: Giant_idle_60
+  - first:
+      213: 6181433668301252793
+    second: Giant_idle_61
+  - first:
+      213: -8325068680003052548
+    second: Giant_idle_62
+  - first:
+      213: 2778389997298633336
+    second: Giant_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant_idle_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2035
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206c0e424d670b600800000000000000
+      internalID: 482015813652497922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2035
+        width: 113
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9a8bbc74960fed0800000000000000
+      internalID: -2382288445797520968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_2
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 2035
+        width: 113
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71282f624fc19b960800000000000000
+      internalID: 7618152079624929815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_3
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 2035
+        width: 113
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524b12aefcfc64230800000000000000
+      internalID: 3622811442159399973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 2035
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf70236ed4f515e0800000000000000
+      internalID: -1939374828530139210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2035
+        width: 111
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4715eaa5655c000800000000000000
+      internalID: 55545517883618524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 2035
+        width: 110
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a8719e7dde4c2a0800000000000000
+      internalID: -6717983232545551720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_7
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 2035
+        width: 111
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3112041fa092df450800000000000000
+      internalID: 6124096195267666195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1754
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25f9cdef5526b2c0800000000000000
+      internalID: -4416301290648636116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_9
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1754
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d788ab880807a30800000000000000
+      internalID: 4211006976324828420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_10
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1754
+        width: 83
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1374077b792d72a00800000000000000
+      internalID: 731785013530478385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1754
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446e01d6e74104d30800000000000000
+      internalID: 4413550168051344964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1754
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae97bf4c40ef0510800000000000000
+      internalID: 1517678217806716586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 1754
+        width: 81
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d2718ba5127fca0800000000000000
+      internalID: -5983276906419114698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1754
+        width: 81
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e8fd019c4826230800000000000000
+      internalID: 3630610248720420387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_15
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 1754
+        width: 81
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f39ae2758017b10800000000000000
+      internalID: 1977370881930379039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_16
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007c3399acb38fa0800000000000000
+      internalID: -5799584458617360374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_17
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1362993dbafb000800000000000000
+      internalID: 53950645847601613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_18
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44ac728283f7efa0800000000000000
+      internalID: -5771376655591496626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_19
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22aa54af39a557a0800000000000000
+      internalID: -6389014405549743574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1473
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8e5aad071ef31d0800000000000000
+      internalID: -3368726121428948805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1473
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b541adf8a2663b0800000000000000
+      internalID: -5519677495968507047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 1473
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f197aaf0052fd320800000000000000
+      internalID: 2584825397269467634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_23
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 1473
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bfe20205380c6c0800000000000000
+      internalID: -4125152878510802161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1194
+        width: 100
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452bb410fbfafb740800000000000000
+      internalID: 5170044132139971156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_25
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1194
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c66bec88bbda31e0800000000000000
+      internalID: -2217218280841845049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_26
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1194
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330504ab8474ed860800000000000000
+      internalID: 7556555602462265395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_27
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1194
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26462c711ded5e90800000000000000
+      internalID: -7035206383529736658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1194
+        width: 100
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbdd426c840f03a0800000000000000
+      internalID: -6697129119885435920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1194
+        width: 100
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac903bef0aea5860800000000000000
+      internalID: 7519579881939705004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1194
+        width: 98
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039293bc896843b70800000000000000
+      internalID: 8877868756256762160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_31
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 1194
+        width: 100
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dc6c326787bb110800000000000000
+      internalID: 1277747368091372804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 915
+        width: 112
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27299ef26ff5f7740800000000000000
+      internalID: 5151942009705566834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_33
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 915
+        width: 113
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78ff3c6523632380800000000000000
+      internalID: -8997238618175047556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_34
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 915
+        width: 113
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2678a28589171f870800000000000000
+      internalID: 8714871653066770274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_35
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 915
+        width: 113
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ce35796da3fdcc0800000000000000
+      internalID: -3684161276829504420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 915
+        width: 112
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4719eb0ef4061d000800000000000000
+      internalID: 58934166321795444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 915
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227146d124ed58e50800000000000000
+      internalID: 6811094387010049826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 915
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fed79fb58f79c30800000000000000
+      internalID: 4366231437670477715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_39
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 915
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686a93412a64cdb20800000000000000
+      internalID: 3160478700445214342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_40
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 634
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cdf2b9bdba947f0800000000000000
+      internalID: -627781713351680982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_41
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 634
+        width: 83
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1dcca864c278160800000000000000
+      internalID: 7027634425022960077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_42
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 634
+        width: 83
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e26e5a38a407a220800000000000000
+      internalID: 2496969638980510439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_43
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 634
+        width: 83
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c692ca6ae22c830800000000000000
+      internalID: 4089882704993676303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 634
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce3494aa3ece5a00800000000000000
+      internalID: 747261339454684877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 634
+        width: 81
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6001eac3d3db8a6a0800000000000000
+      internalID: -6437687596617428986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 634
+        width: 81
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4d27c521e62a560800000000000000
+      internalID: 7323536969197343932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_47
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 634
+        width: 81
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c838e4d75065b040800000000000000
+      internalID: 4662738919562426566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_48
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 353
+        width: 63
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699d4b0f16e63bba0800000000000000
+      internalID: -6074390105463400042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_49
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 353
+        width: 63
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893de29d851893070800000000000000
+      internalID: 8086636824521266072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_50
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 353
+        width: 63
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b8053a0653c7af0800000000000000
+      internalID: -397383977942348903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_51
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 353
+        width: 63
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77e085bd772a51e0800000000000000
+      internalID: -2208409246402287746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 353
+        width: 63
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695710293771dbaa0800000000000000
+      internalID: -6143728531525241450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 353
+        width: 63
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc612510601f9fe0800000000000000
+      internalID: -1180206572490363689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 353
+        width: 63
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18a385198e3bfce0800000000000000
+      internalID: -1370432903111792610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_55
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 353
+        width: 63
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fe8b65322e05ea0800000000000000
+      internalID: -5885956071566545087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_56
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 74
+        width: 101
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9b8677271286fc0800000000000000
+      internalID: -3501511934767220292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_57
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 74
+        width: 101
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515bb82a6e6961130800000000000000
+      internalID: 3537180474659812629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_58
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 74
+        width: 102
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9152ae6b6c721e0800000000000000
+      internalID: -2222589402169402915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_59
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 74
+        width: 101
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a1f34f6f8bdd290800000000000000
+      internalID: -7863926003519776233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 74
+        width: 101
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aef48584665c2e10800000000000000
+      internalID: 2174207709849910949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 74
+        width: 98
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b86cb1bb2dd8c550800000000000000
+      internalID: 6181433668301252793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 74
+        width: 98
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb10b5c42a677c80800000000000000
+      internalID: -8325068680003052548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_idle_63
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 74
+        width: 98
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87acb746bf2de8620800000000000000
+      internalID: 2778389997298633336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant_idle_0: 482015813652497922
+      Giant_idle_1: -2382288445797520968
+      Giant_idle_10: 731785013530478385
+      Giant_idle_11: 4413550168051344964
+      Giant_idle_12: 1517678217806716586
+      Giant_idle_13: -5983276906419114698
+      Giant_idle_14: 3630610248720420387
+      Giant_idle_15: 1977370881930379039
+      Giant_idle_16: -5799584458617360374
+      Giant_idle_17: 53950645847601613
+      Giant_idle_18: -5771376655591496626
+      Giant_idle_19: -6389014405549743574
+      Giant_idle_2: 7618152079624929815
+      Giant_idle_20: -3368726121428948805
+      Giant_idle_21: -5519677495968507047
+      Giant_idle_22: 2584825397269467634
+      Giant_idle_23: -4125152878510802161
+      Giant_idle_24: 5170044132139971156
+      Giant_idle_25: -2217218280841845049
+      Giant_idle_26: 7556555602462265395
+      Giant_idle_27: -7035206383529736658
+      Giant_idle_28: -6697129119885435920
+      Giant_idle_29: 7519579881939705004
+      Giant_idle_3: 3622811442159399973
+      Giant_idle_30: 8877868756256762160
+      Giant_idle_31: 1277747368091372804
+      Giant_idle_32: 5151942009705566834
+      Giant_idle_33: -8997238618175047556
+      Giant_idle_34: 8714871653066770274
+      Giant_idle_35: -3684161276829504420
+      Giant_idle_36: 58934166321795444
+      Giant_idle_37: 6811094387010049826
+      Giant_idle_38: 4366231437670477715
+      Giant_idle_39: 3160478700445214342
+      Giant_idle_4: -1939374828530139210
+      Giant_idle_40: -627781713351680982
+      Giant_idle_41: 7027634425022960077
+      Giant_idle_42: 2496969638980510439
+      Giant_idle_43: 4089882704993676303
+      Giant_idle_44: 747261339454684877
+      Giant_idle_45: -6437687596617428986
+      Giant_idle_46: 7323536969197343932
+      Giant_idle_47: 4662738919562426566
+      Giant_idle_48: -6074390105463400042
+      Giant_idle_49: 8086636824521266072
+      Giant_idle_5: 55545517883618524
+      Giant_idle_50: -397383977942348903
+      Giant_idle_51: -2208409246402287746
+      Giant_idle_52: -6143728531525241450
+      Giant_idle_53: -1180206572490363689
+      Giant_idle_54: -1370432903111792610
+      Giant_idle_55: -5885956071566545087
+      Giant_idle_56: -3501511934767220292
+      Giant_idle_57: 3537180474659812629
+      Giant_idle_58: -2222589402169402915
+      Giant_idle_59: -7863926003519776233
+      Giant_idle_6: -6717983232545551720
+      Giant_idle_60: 2174207709849910949
+      Giant_idle_61: 6181433668301252793
+      Giant_idle_62: -8325068680003052548
+      Giant_idle_63: 2778389997298633336
+      Giant_idle_7: 6124096195267666195
+      Giant_idle_8: -4416301290648636116
+      Giant_idle_9: 4211006976324828420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

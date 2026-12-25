@@ -31,7 +31,7 @@ MonoBehaviour:
     \uC5F4\uAE30\uAD6C\uB85C \uD14C\uB7EC\uD558\uC5EC \uACBD\uC81C\uB97C \uB9C8\uBE44\uC2DC\uD0B5\uB2C8\uB2E4.\r\n"
   fallbackStrategy: {fileID: 11400000, guid: c70b1cb31cb3e754ab7faddd4bcf7109, type: 2}
   transitionTimeLimit: 0
-  switchOnAttackFailure: 0
+  switchOnAttackFailure: 1
   openingBuildOrder:
   - stepType: 0
     unitType: 4

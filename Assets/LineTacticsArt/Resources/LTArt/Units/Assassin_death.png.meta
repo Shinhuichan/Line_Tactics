@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 5ffd5817c0057444c8bc1e33aa1231a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7758618057147535757
+    second: Assassin_death_0
+  - first:
+      213: 4946827527214618639
+    second: Assassin_death_1
+  - first:
+      213: 265308067681442320
+    second: Assassin_death_2
+  - first:
+      213: 3695473587550995439
+    second: Assassin_death_3
+  - first:
+      213: 998977803803241001
+    second: Assassin_death_4
+  - first:
+      213: 4618907524764362518
+    second: Assassin_death_5
+  - first:
+      213: -2919952727133626636
+    second: Assassin_death_6
+  - first:
+      213: 5337856245669456470
+    second: Assassin_death_7
+  - first:
+      213: -1255378841451627417
+    second: Assassin_death_8
+  - first:
+      213: 6814058038131095643
+    second: Assassin_death_9
+  - first:
+      213: 7757999153409786673
+    second: Assassin_death_10
+  - first:
+      213: -6606051272146222926
+    second: Assassin_death_11
+  - first:
+      213: 5833327695696201561
+    second: Assassin_death_12
+  - first:
+      213: 479300531937249618
+    second: Assassin_death_13
+  - first:
+      213: -4555680909211781956
+    second: Assassin_death_14
+  - first:
+      213: -5115494039356697756
+    second: Assassin_death_15
+  - first:
+      213: 1557632840443005980
+    second: Assassin_death_16
+  - first:
+      213: -6415561175009379809
+    second: Assassin_death_17
+  - first:
+      213: -3613921296206570681
+    second: Assassin_death_18
+  - first:
+      213: -7727972433386086666
+    second: Assassin_death_19
+  - first:
+      213: -4039222595561237879
+    second: Assassin_death_20
+  - first:
+      213: -5704817091475871502
+    second: Assassin_death_21
+  - first:
+      213: -4887741421286356070
+    second: Assassin_death_22
+  - first:
+      213: -6422507342458580859
+    second: Assassin_death_23
+  - first:
+      213: 8451964785920705237
+    second: Assassin_death_24
+  - first:
+      213: 1026993468501416230
+    second: Assassin_death_25
+  - first:
+      213: 1694622725143836498
+    second: Assassin_death_26
+  - first:
+      213: -7980559394907908145
+    second: Assassin_death_27
+  - first:
+      213: -2513195548561772504
+    second: Assassin_death_28
+  - first:
+      213: 7770563014780611912
+    second: Assassin_death_29
+  - first:
+      213: 1756609072456914846
+    second: Assassin_death_30
+  - first:
+      213: -7605982978472664276
+    second: Assassin_death_31
+  - first:
+      213: -5097791585456140347
+    second: Assassin_death_32
+  - first:
+      213: -6044610226528835169
+    second: Assassin_death_33
+  - first:
+      213: 1741170962024720182
+    second: Assassin_death_34
+  - first:
+      213: 869587278242524414
+    second: Assassin_death_35
+  - first:
+      213: 4001351066046509536
+    second: Assassin_death_36
+  - first:
+      213: 2898047871361806202
+    second: Assassin_death_37
+  - first:
+      213: 5904287266160587433
+    second: Assassin_death_38
+  - first:
+      213: 3301045118228245068
+    second: Assassin_death_39
+  - first:
+      213: -6248856075843169861
+    second: Assassin_death_40
+  - first:
+      213: 2541554069209394843
+    second: Assassin_death_41
+  - first:
+      213: 8958114512905554363
+    second: Assassin_death_42
+  - first:
+      213: 7206484907399352804
+    second: Assassin_death_43
+  - first:
+      213: 548705583722361707
+    second: Assassin_death_44
+  - first:
+      213: -6291875665194179485
+    second: Assassin_death_45
+  - first:
+      213: -4438543321574605481
+    second: Assassin_death_46
+  - first:
+      213: 8435611773902290211
+    second: Assassin_death_47
+  - first:
+      213: -3932404368063775416
+    second: Assassin_death_48
+  - first:
+      213: -1222249949974907362
+    second: Assassin_death_49
+  - first:
+      213: 2029038356077117316
+    second: Assassin_death_50
+  - first:
+      213: 279759173915687763
+    second: Assassin_death_51
+  - first:
+      213: -7077845836174999653
+    second: Assassin_death_52
+  - first:
+      213: 5044764962816910544
+    second: Assassin_death_53
+  - first:
+      213: 7654501954056571161
+    second: Assassin_death_54
+  - first:
+      213: 4308878940497394178
+    second: Assassin_death_55
+  - first:
+      213: -1441919212905732076
+    second: Assassin_death_56
+  - first:
+      213: 2254332993242160940
+    second: Assassin_death_57
+  - first:
+      213: 6877779758890559117
+    second: Assassin_death_58
+  - first:
+      213: -181730739852559818
+    second: Assassin_death_59
+  - first:
+      213: 5005135198161416054
+    second: Assassin_death_60
+  - first:
+      213: 2225142676518142910
+    second: Assassin_death_61
+  - first:
+      213: 127812444631189010
+    second: Assassin_death_62
+  - first:
+      213: -7330326077344562580
+    second: Assassin_death_63
+  - first:
+      213: -3583383864478032342
+    second: Assassin_death_64
+  - first:
+      213: 191198741277147380
+    second: Assassin_death_65
+  - first:
+      213: -7703451217216440060
+    second: Assassin_death_66
+  - first:
+      213: 5524210007393650796
+    second: Assassin_death_67
+  - first:
+      213: -5735048451026504987
+    second: Assassin_death_68
+  - first:
+      213: 8035974288181000532
+    second: Assassin_death_69
+  - first:
+      213: 7012728502819497135
+    second: Assassin_death_70
+  - first:
+      213: 1822654731044977095
+    second: Assassin_death_71
+  - first:
+      213: 5937283917207539150
+    second: Assassin_death_72
+  - first:
+      213: 4472302997253092925
+    second: Assassin_death_73
+  - first:
+      213: -7672268303811533198
+    second: Assassin_death_74
+  - first:
+      213: -8921787060815404768
+    second: Assassin_death_75
+  - first:
+      213: -1251412082386589842
+    second: Assassin_death_76
+  - first:
+      213: 4100893524431216980
+    second: Assassin_death_77
+  - first:
+      213: -1223390352261930595
+    second: Assassin_death_78
+  - first:
+      213: -884474452618670480
+    second: Assassin_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Assassin_death_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1152
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e2ac3ebf9d35490800000000000000
+      internalID: -7758618057147535757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1152
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0850c43d69a6a440800000000000000
+      internalID: 4946827527214618639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1152
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a923a28409ea300800000000000000
+      internalID: 265308067681442320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_3
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1147
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c0def5a5f84330800000000000000
+      internalID: 3695473587550995439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_4
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1143
+        width: 93
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a213e05051ddd00800000000000000
+      internalID: 998977803803241001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1142
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61765f7fbe7a91040800000000000000
+      internalID: 4618907524764362518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_6
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1142
+        width: 94
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe544a177e3a77d0800000000000000
+      internalID: -2919952727133626636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_7
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1141
+        width: 94
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6a3969ffd31a40800000000000000
+      internalID: 5337856245669456470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_8
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1141
+        width: 94
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cfbb0589ff39ee0800000000000000
+      internalID: -1255378841451627417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_9
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 1141
+        width: 93
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58f2b9eea5609e50800000000000000
+      internalID: 6814058038131095643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 991
+        width: 64
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13385ca5023f9ab60800000000000000
+      internalID: 7757999153409786673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_11
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 991
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b005bb4e579254a0800000000000000
+      internalID: -6606051272146222926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_12
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 991
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9578b6802a424f050800000000000000
+      internalID: 5833327695696201561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_13
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 989
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25986ca5b41d6a600800000000000000
+      internalID: 479300531937249618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_14
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 985
+        width: 87
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb43760a958f6c0c0800000000000000
+      internalID: -4555680909211781956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_15
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 983
+        width: 86
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4631485364d1209b0800000000000000
+      internalID: -5115494039356697756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_16
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 983
+        width: 86
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c8611d0d2dd9510800000000000000
+      internalID: 1557632840443005980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_17
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 983
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a37c83a1957f6a0800000000000000
+      internalID: -6415561175009379809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_18
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 983
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b536d7ab5c8ddc0800000000000000
+      internalID: -3613921296206570681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_19
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 983
+        width: 87
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fed202340ab0c490800000000000000
+      internalID: -7727972433386086666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 831
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98257d6337cc1f7c0800000000000000
+      internalID: -4039222595561237879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_21
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 831
+        width: 62
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8e00aa41b64d0b0800000000000000
+      internalID: -5704817091475871502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_22
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 831
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b834ed2114b2cb0800000000000000
+      internalID: -4887741421286356070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 831
+        width: 75
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5801b65999baed6a0800000000000000
+      internalID: -6422507342458580859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_24
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 831
+        width: 91
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d20aee31396b4570800000000000000
+      internalID: 8451964785920705237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_25
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 831
+        width: 93
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6295cac4e1d904e00800000000000000
+      internalID: 1026993468501416230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_26
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 831
+        width: 92
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257b088d362848710800000000000000
+      internalID: 1694622725143836498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_27
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 831
+        width: 93
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc79b9d538b5f3190800000000000000
+      internalID: -7980559394907908145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_28
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 831
+        width: 93
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820f1ecc6f55f1dd0800000000000000
+      internalID: -2513195548561772504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_29
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 831
+        width: 93
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d69c844e596db60800000000000000
+      internalID: 7770563014780611912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_30
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 671
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97d50df4aab06810800000000000000
+      internalID: 1756609072456914846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_31
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 671
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23287087ce127690800000000000000
+      internalID: -7605982978472664276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_32
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 671
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf49e1ff810149b0800000000000000
+      internalID: -5097791585456140347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_33
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 669
+        width: 80
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f992e02560b3d1ca0800000000000000
+      internalID: -6044610226528835169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_34
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 667
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63765bcc3c1e92810800000000000000
+      internalID: 1741170962024720182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_35
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 665
+        width: 79
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc28d4b505611c00800000000000000
+      internalID: 869587278242524414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_36
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 666
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e135513897a78730800000000000000
+      internalID: 4001351066046509536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_37
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 662
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fe89a3f2fe73820800000000000000
+      internalID: 2898047871361806202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_38
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 662
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a23d5f7cfd30f150800000000000000
+      internalID: 5904287266160587433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_39
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 662
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a288b9b0bafcd20800000000000000
+      internalID: 3301045118228245068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_40
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 512
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb193d2c18a9749a0800000000000000
+      internalID: -6248856075843169861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_41
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 512
+        width: 73
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9eaca0d5f9654320800000000000000
+      internalID: 2541554069209394843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_42
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 512
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9c107ffad915c70800000000000000
+      internalID: 8958114512905554363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_43
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 507
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e190c877d3920460800000000000000
+      internalID: 7206484907399352804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_44
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 503
+        width: 93
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b637b0c32d46d9700800000000000000
+      internalID: 548705583722361707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_45
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 500
+        width: 93
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3642d251b64cea8a0800000000000000
+      internalID: -6291875665194179485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_46
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 503
+        width: 93
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dfc5d8d502762c0800000000000000
+      internalID: -4438543321574605481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_47
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 497
+        width: 93
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7c8ee630511570800000000000000
+      internalID: 8435611773902290211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_48
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 497
+        width: 93
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d3d50ef0b4d69c0800000000000000
+      internalID: -3932404368063775416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_49
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 497
+        width: 93
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16b1017522b90fe0800000000000000
+      internalID: -1222249949974907362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_50
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 351
+        width: 64
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f7e9172a7982c10800000000000000
+      internalID: 2029038356077117316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_51
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 351
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bb6e78c77e1e300800000000000000
+      internalID: 279759173915687763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_52
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 351
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fbfc746b076cd90800000000000000
+      internalID: -7077845836174999653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_53
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 349
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4e900610b920640800000000000000
+      internalID: 5044764962816910544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_54
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 347
+        width: 86
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9194310d8f04a3a60800000000000000
+      internalID: 7654501954056571161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_55
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 345
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a328421963ccb30800000000000000
+      internalID: 4308878940497394178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_56
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 346
+        width: 86
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41861ff8d164dfbe0800000000000000
+      internalID: -1441919212905732076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_57
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 342
+        width: 87
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f54a3d9eff84f10800000000000000
+      internalID: 2254332993242160940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_58
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 342
+        width: 87
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d862b0c2048c27f50800000000000000
+      internalID: 6877779758890559117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_59
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 342
+        width: 87
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab15edadc5a7df0800000000000000
+      internalID: -181730739852559818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_60
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 190
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f2733c1ffc57540800000000000000
+      internalID: 5005135198161416054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 188
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb30d68997b41ee10800000000000000
+      internalID: 2225142676518142910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_62
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 191
+        width: 69
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216cd10cdb416c100800000000000000
+      internalID: 127812444631189010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 191
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6248183543754a90800000000000000
+      internalID: -7330326077344562580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_64
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 191
+        width: 91
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e9bef5c53454ec0800000000000000
+      internalID: -3583383864478032342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_65
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 191
+        width: 93
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0835ffd3647a200800000000000000
+      internalID: 191198741277147380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_66
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 191
+        width: 92
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409734dbee7d71590800000000000000
+      internalID: -7703451217216440060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_67
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 188
+        width: 93
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c684b53bbbfe9ac40800000000000000
+      internalID: 5524210007393650796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_68
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 190
+        width: 93
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e239e2c1d30960b0800000000000000
+      internalID: -5735048451026504987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_69
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 191
+        width: 93
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4597337e904858f60800000000000000
+      internalID: 8035974288181000532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_70
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 27
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa420d41b67325160800000000000000
+      internalID: 7012728502819497135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_71
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 27
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9fe1032de5b4910800000000000000
+      internalID: 1822654731044977095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_72
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 31
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd8bcff348756250800000000000000
+      internalID: 5937283917207539150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_73
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 29
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d367f2771efc01e30800000000000000
+      internalID: 4472302997253092925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_74
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 27
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27623d980a0a68590800000000000000
+      internalID: -7672268303811533198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_75
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 26
+        width: 79
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021eb6610f17f2480800000000000000
+      internalID: -8921787060815404768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_76
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 26
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6727b1675712aee0800000000000000
+      internalID: -1251412082386589842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_77
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 26
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4512c69deec49e830800000000000000
+      internalID: 4100893524431216980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_78
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 26
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91a9c7d4f4a50fe0800000000000000
+      internalID: -1223390352261930595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Assassin_death_79
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 26
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e81c6eb27b9b3f0800000000000000
+      internalID: -884474452618670480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Assassin_death_0: -7758618057147535757
+      Assassin_death_1: 4946827527214618639
+      Assassin_death_10: 7757999153409786673
+      Assassin_death_11: -6606051272146222926
+      Assassin_death_12: 5833327695696201561
+      Assassin_death_13: 479300531937249618
+      Assassin_death_14: -4555680909211781956
+      Assassin_death_15: -5115494039356697756
+      Assassin_death_16: 1557632840443005980
+      Assassin_death_17: -6415561175009379809
+      Assassin_death_18: -3613921296206570681
+      Assassin_death_19: -7727972433386086666
+      Assassin_death_2: 265308067681442320
+      Assassin_death_20: -4039222595561237879
+      Assassin_death_21: -5704817091475871502
+      Assassin_death_22: -4887741421286356070
+      Assassin_death_23: -6422507342458580859
+      Assassin_death_24: 8451964785920705237
+      Assassin_death_25: 1026993468501416230
+      Assassin_death_26: 1694622725143836498
+      Assassin_death_27: -7980559394907908145
+      Assassin_death_28: -2513195548561772504
+      Assassin_death_29: 7770563014780611912
+      Assassin_death_3: 3695473587550995439
+      Assassin_death_30: 1756609072456914846
+      Assassin_death_31: -7605982978472664276
+      Assassin_death_32: -5097791585456140347
+      Assassin_death_33: -6044610226528835169
+      Assassin_death_34: 1741170962024720182
+      Assassin_death_35: 869587278242524414
+      Assassin_death_36: 4001351066046509536
+      Assassin_death_37: 2898047871361806202
+      Assassin_death_38: 5904287266160587433
+      Assassin_death_39: 3301045118228245068
+      Assassin_death_4: 998977803803241001
+      Assassin_death_40: -6248856075843169861
+      Assassin_death_41: 2541554069209394843
+      Assassin_death_42: 8958114512905554363
+      Assassin_death_43: 7206484907399352804
+      Assassin_death_44: 548705583722361707
+      Assassin_death_45: -6291875665194179485
+      Assassin_death_46: -4438543321574605481
+      Assassin_death_47: 8435611773902290211
+      Assassin_death_48: -3932404368063775416
+      Assassin_death_49: -1222249949974907362
+      Assassin_death_5: 4618907524764362518
+      Assassin_death_50: 2029038356077117316
+      Assassin_death_51: 279759173915687763
+      Assassin_death_52: -7077845836174999653
+      Assassin_death_53: 5044764962816910544
+      Assassin_death_54: 7654501954056571161
+      Assassin_death_55: 4308878940497394178
+      Assassin_death_56: -1441919212905732076
+      Assassin_death_57: 2254332993242160940
+      Assassin_death_58: 6877779758890559117
+      Assassin_death_59: -181730739852559818
+      Assassin_death_6: -2919952727133626636
+      Assassin_death_60: 5005135198161416054
+      Assassin_death_61: 2225142676518142910
+      Assassin_death_62: 127812444631189010
+      Assassin_death_63: -7330326077344562580
+      Assassin_death_64: -3583383864478032342
+      Assassin_death_65: 191198741277147380
+      Assassin_death_66: -7703451217216440060
+      Assassin_death_67: 5524210007393650796
+      Assassin_death_68: -5735048451026504987
+      Assassin_death_69: 8035974288181000532
+      Assassin_death_7: 5337856245669456470
+      Assassin_death_70: 7012728502819497135
+      Assassin_death_71: 1822654731044977095
+      Assassin_death_72: 5937283917207539150
+      Assassin_death_73: 4472302997253092925
+      Assassin_death_74: -7672268303811533198
+      Assassin_death_75: -8921787060815404768
+      Assassin_death_76: -1251412082386589842
+      Assassin_death_77: 4100893524431216980
+      Assassin_death_78: -1223390352261930595
+      Assassin_death_79: -884474452618670480
+      Assassin_death_8: -1255378841451627417
+      Assassin_death_9: 6814058038131095643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 834178d4914a13a479c40d971a2d3623
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3047557954549398375
+    second: BaseCorpse_walk_0
+  - first:
+      213: -5349452276886628934
+    second: BaseCorpse_walk_1
+  - first:
+      213: -9183630930400722516
+    second: BaseCorpse_walk_2
+  - first:
+      213: -2154429502803919263
+    second: BaseCorpse_walk_3
+  - first:
+      213: -2705561202231256433
+    second: BaseCorpse_walk_4
+  - first:
+      213: -6812218652543127264
+    second: BaseCorpse_walk_5
+  - first:
+      213: 8621635463414077477
+    second: BaseCorpse_walk_6
+  - first:
+      213: -6724307472740792973
+    second: BaseCorpse_walk_7
+  - first:
+      213: 8224532843438406150
+    second: BaseCorpse_walk_8
+  - first:
+      213: 1400242711687096997
+    second: BaseCorpse_walk_9
+  - first:
+      213: 1261903779391297802
+    second: BaseCorpse_walk_10
+  - first:
+      213: 8254836450622780862
+    second: BaseCorpse_walk_11
+  - first:
+      213: 3116870066921634720
+    second: BaseCorpse_walk_12
+  - first:
+      213: -5656540524291910476
+    second: BaseCorpse_walk_13
+  - first:
+      213: 116927638065670443
+    second: BaseCorpse_walk_14
+  - first:
+      213: -5690352005899837214
+    second: BaseCorpse_walk_15
+  - first:
+      213: -6264935400863556478
+    second: BaseCorpse_walk_16
+  - first:
+      213: -219707151246694018
+    second: BaseCorpse_walk_17
+  - first:
+      213: 4149253710131871753
+    second: BaseCorpse_walk_18
+  - first:
+      213: -1966578364939732906
+    second: BaseCorpse_walk_19
+  - first:
+      213: 1004698250307309120
+    second: BaseCorpse_walk_20
+  - first:
+      213: -1629113713649374799
+    second: BaseCorpse_walk_21
+  - first:
+      213: 4118645740967392254
+    second: BaseCorpse_walk_22
+  - first:
+      213: 1855440833067979363
+    second: BaseCorpse_walk_23
+  - first:
+      213: 5030514853962664644
+    second: BaseCorpse_walk_24
+  - first:
+      213: 5822129509387048114
+    second: BaseCorpse_walk_25
+  - first:
+      213: 5067413259752763635
+    second: BaseCorpse_walk_26
+  - first:
+      213: -3188213788000874039
+    second: BaseCorpse_walk_27
+  - first:
+      213: 2350115483348414351
+    second: BaseCorpse_walk_28
+  - first:
+      213: 8303852897864333510
+    second: BaseCorpse_walk_29
+  - first:
+      213: -487093950199703797
+    second: BaseCorpse_walk_30
+  - first:
+      213: 120955602771198549
+    second: BaseCorpse_walk_31
+  - first:
+      213: -3403007579182748225
+    second: BaseCorpse_walk_32
+  - first:
+      213: -1057046879385260985
+    second: BaseCorpse_walk_33
+  - first:
+      213: 1989724813732483553
+    second: BaseCorpse_walk_34
+  - first:
+      213: 6704455738589244763
+    second: BaseCorpse_walk_35
+  - first:
+      213: 5824809609476182126
+    second: BaseCorpse_walk_36
+  - first:
+      213: 7156229429783908826
+    second: BaseCorpse_walk_37
+  - first:
+      213: 4768629694397473791
+    second: BaseCorpse_walk_38
+  - first:
+      213: -4253632826322008613
+    second: BaseCorpse_walk_39
+  - first:
+      213: 8810293994984144073
+    second: BaseCorpse_walk_40
+  - first:
+      213: 621470858425631229
+    second: BaseCorpse_walk_41
+  - first:
+      213: 4031320543779905122
+    second: BaseCorpse_walk_42
+  - first:
+      213: -6102715498980770360
+    second: BaseCorpse_walk_43
+  - first:
+      213: 1751839743067432904
+    second: BaseCorpse_walk_44
+  - first:
+      213: 471702094705128981
+    second: BaseCorpse_walk_45
+  - first:
+      213: 4988486594465737535
+    second: BaseCorpse_walk_46
+  - first:
+      213: 1256224770852754542
+    second: BaseCorpse_walk_47
+  - first:
+      213: -3917335544332835317
+    second: BaseCorpse_walk_48
+  - first:
+      213: -2431495576031209721
+    second: BaseCorpse_walk_49
+  - first:
+      213: -7759339333249808028
+    second: BaseCorpse_walk_50
+  - first:
+      213: 1481890049635209587
+    second: BaseCorpse_walk_51
+  - first:
+      213: 4819334139448772395
+    second: BaseCorpse_walk_52
+  - first:
+      213: 7701675068766257319
+    second: BaseCorpse_walk_53
+  - first:
+      213: -8188931551948354421
+    second: BaseCorpse_walk_54
+  - first:
+      213: 7498721478631244780
+    second: BaseCorpse_walk_55
+  - first:
+      213: 7033639166332992142
+    second: BaseCorpse_walk_56
+  - first:
+      213: 6578140831752942397
+    second: BaseCorpse_walk_57
+  - first:
+      213: -7727130517267277953
+    second: BaseCorpse_walk_58
+  - first:
+      213: 5909275790459039819
+    second: BaseCorpse_walk_59
+  - first:
+      213: 1935411836842563877
+    second: BaseCorpse_walk_60
+  - first:
+      213: 7870867475221843109
+    second: BaseCorpse_walk_61
+  - first:
+      213: -1779539607448276086
+    second: BaseCorpse_walk_62
+  - first:
+      213: 3504496563133400019
+    second: BaseCorpse_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseCorpse_walk_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1741
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994caaedf26e4b5d0800000000000000
+      internalID: -3047557954549398375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1741
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5944d2f7de2c5b0800000000000000
+      internalID: -5349452276886628934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1741
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1cc2563503d8080800000000000000
+      internalID: -9183630930400722516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_3
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1741
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e30c728cde912e0800000000000000
+      internalID: -2154429502803919263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1741
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a5de6db6ae37ad0800000000000000
+      internalID: -2705561202231256433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1741
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02170ea6a332671a0800000000000000
+      internalID: -6812218652543127264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 1741
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528d4bb46c336a770800000000000000
+      internalID: 8621635463414077477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1741
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375c7cefaf57ea2a0800000000000000
+      internalID: -6724307472740792973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1492
+        width: 96
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60afda0bb09632270800000000000000
+      internalID: 8224532843438406150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_9
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1492
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa6075d359ae6310800000000000000
+      internalID: 1400242711687096997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1492
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09575f2dce238110800000000000000
+      internalID: 1261903779391297802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_11
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1492
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5315e04021f8270800000000000000
+      internalID: 8254836450622780862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1492
+        width: 96
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab79eddfc8514b20800000000000000
+      internalID: 3116870066921634720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1492
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b49affdc5eef71b0800000000000000
+      internalID: -5656540524291910476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1492
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29645b31196f9100800000000000000
+      internalID: 116927638065670443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1492
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0a869dffec701b0800000000000000
+      internalID: -5690352005899837214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_16
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1256
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c12ca227a7e09a0800000000000000
+      internalID: -6264935400863556478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_17
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1256
+        width: 77
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79e35f828173fcf0800000000000000
+      internalID: -219707151246694018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_18
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1256
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900c163044c159930800000000000000
+      internalID: 4149253710131871753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_19
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1256
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6587cce756f45b4e0800000000000000
+      internalID: -1966578364939732906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1256
+        width: 77
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e060c4cb761fd00800000000000000
+      internalID: 1004698250307309120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1256
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9263775b93469e0800000000000000
+      internalID: -1629113713649374799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 1256
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3790ada7e582930800000000000000
+      internalID: 4118645740967392254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1256
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36295cc6b99dfb910800000000000000
+      internalID: 1855440833067979363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1011
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca45cb5b9affc540800000000000000
+      internalID: 5030514853962664644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_25
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4955b11fb5cc050800000000000000
+      internalID: 5822129509387048114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_26
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1011
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0faade281135640800000000000000
+      internalID: 5067413259752763635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_27
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c19432a37031c3d0800000000000000
+      internalID: -3188213788000874039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1011
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fa026a4994d9020800000000000000
+      internalID: 2350115483348414351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c83d4407363d3370800000000000000
+      internalID: 8303852897864333510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1011
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07da1e02ae7d39f0800000000000000
+      internalID: -487093950199703797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55245c8da78bda100800000000000000
+      internalID: 120955602771198549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_32
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 781
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbda9daf2a616c0d0800000000000000
+      internalID: -3403007579182748225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_33
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c6e43b67d9451f0800000000000000
+      internalID: -1057046879385260985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_34
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 781
+        width: 78
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e11e431d2cec9b10800000000000000
+      internalID: 1989724813732483553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_35
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5de0f6f8f20b0d50800000000000000
+      internalID: 6704455738589244763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 781
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e601c198a71e5d050800000000000000
+      internalID: 5824809609476182126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1577540c8005360800000000000000
+      internalID: 7156229429783908826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 781
+        width: 78
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3e0f711739d2240800000000000000
+      internalID: 4768629694397473791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5c22e2b7f08f4c0800000000000000
+      internalID: -4253632826322008613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_40
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 532
+        width: 96
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc79c1a5b3744a70800000000000000
+      internalID: 8810293994984144073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_41
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df187baf378ef9800800000000000000
+      internalID: 621470858425631229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_42
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 532
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e5cbbfca022f730800000000000000
+      internalID: 4031320543779905122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_43
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdfaf5569cce4ba0800000000000000
+      internalID: -6102715498980770360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 532
+        width: 96
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c722f4f6f8cf4810800000000000000
+      internalID: 1751839743067432904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516f4b25e82db8600800000000000000
+      internalID: 471702094705128981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 532
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bade5a02aaa3540800000000000000
+      internalID: 4988486594465737535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6499b8f5c10f6110800000000000000
+      internalID: 1256224770852754542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_48
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 296
+        width: 77
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06a70ec314d2a9c0800000000000000
+      internalID: -3917335544332835317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_49
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 296
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707d9bdf7a7914ed0800000000000000
+      internalID: -2431495576031209721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_50
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 296
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469cde5bcf9415490800000000000000
+      internalID: -7759339333249808028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_51
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 296
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37151b4162bb09410800000000000000
+      internalID: 1481890049635209587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 296
+        width: 77
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27c1cbadd6b1e240800000000000000
+      internalID: 4819334139448772395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 296
+        width: 77
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a08b497ba8d1ea60800000000000000
+      internalID: 7701675068766257319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 296
+        width: 77
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c412ce3221b5e80800000000000000
+      internalID: -8188931551948354421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 296
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce34863747fc01860800000000000000
+      internalID: 7498721478631244780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_56
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 51
+        width: 96
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a7d835e818c9160800000000000000
+      internalID: 7033639166332992142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_57
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 51
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d337027eb304a4b50800000000000000
+      internalID: 6578140831752942397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_58
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 51
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7714311cb7b3c490800000000000000
+      internalID: -7727130517267277953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_59
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 51
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b407022d507f10250800000000000000
+      internalID: 5909275790459039819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 51
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5295615bfc6fbda10800000000000000
+      internalID: 1935411836842563877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 51
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac06ce5440fa3d60800000000000000
+      internalID: 7870867475221843109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 51
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83be4ac72ecd47e0800000000000000
+      internalID: -1779539607448276086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 51
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3c42a7e0972a030800000000000000
+      internalID: 3504496563133400019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseCorpse_walk_0: -3047557954549398375
+      BaseCorpse_walk_1: -5349452276886628934
+      BaseCorpse_walk_10: 1261903779391297802
+      BaseCorpse_walk_11: 8254836450622780862
+      BaseCorpse_walk_12: 3116870066921634720
+      BaseCorpse_walk_13: -5656540524291910476
+      BaseCorpse_walk_14: 116927638065670443
+      BaseCorpse_walk_15: -5690352005899837214
+      BaseCorpse_walk_16: -6264935400863556478
+      BaseCorpse_walk_17: -219707151246694018
+      BaseCorpse_walk_18: 4149253710131871753
+      BaseCorpse_walk_19: -1966578364939732906
+      BaseCorpse_walk_2: -9183630930400722516
+      BaseCorpse_walk_20: 1004698250307309120
+      BaseCorpse_walk_21: -1629113713649374799
+      BaseCorpse_walk_22: 4118645740967392254
+      BaseCorpse_walk_23: 1855440833067979363
+      BaseCorpse_walk_24: 5030514853962664644
+      BaseCorpse_walk_25: 5822129509387048114
+      BaseCorpse_walk_26: 5067413259752763635
+      BaseCorpse_walk_27: -3188213788000874039
+      BaseCorpse_walk_28: 2350115483348414351
+      BaseCorpse_walk_29: 8303852897864333510
+      BaseCorpse_walk_3: -2154429502803919263
+      BaseCorpse_walk_30: -487093950199703797
+      BaseCorpse_walk_31: 120955602771198549
+      BaseCorpse_walk_32: -3403007579182748225
+      BaseCorpse_walk_33: -1057046879385260985
+      BaseCorpse_walk_34: 1989724813732483553
+      BaseCorpse_walk_35: 6704455738589244763
+      BaseCorpse_walk_36: 5824809609476182126
+      BaseCorpse_walk_37: 7156229429783908826
+      BaseCorpse_walk_38: 4768629694397473791
+      BaseCorpse_walk_39: -4253632826322008613
+      BaseCorpse_walk_4: -2705561202231256433
+      BaseCorpse_walk_40: 8810293994984144073
+      BaseCorpse_walk_41: 621470858425631229
+      BaseCorpse_walk_42: 4031320543779905122
+      BaseCorpse_walk_43: -6102715498980770360
+      BaseCorpse_walk_44: 1751839743067432904
+      BaseCorpse_walk_45: 471702094705128981
+      BaseCorpse_walk_46: 4988486594465737535
+      BaseCorpse_walk_47: 1256224770852754542
+      BaseCorpse_walk_48: -3917335544332835317
+      BaseCorpse_walk_49: -2431495576031209721
+      BaseCorpse_walk_5: -6812218652543127264
+      BaseCorpse_walk_50: -7759339333249808028
+      BaseCorpse_walk_51: 1481890049635209587
+      BaseCorpse_walk_52: 4819334139448772395
+      BaseCorpse_walk_53: 7701675068766257319
+      BaseCorpse_walk_54: -8188931551948354421
+      BaseCorpse_walk_55: 7498721478631244780
+      BaseCorpse_walk_56: 7033639166332992142
+      BaseCorpse_walk_57: 6578140831752942397
+      BaseCorpse_walk_58: -7727130517267277953
+      BaseCorpse_walk_59: 5909275790459039819
+      BaseCorpse_walk_6: 8621635463414077477
+      BaseCorpse_walk_60: 1935411836842563877
+      BaseCorpse_walk_61: 7870867475221843109
+      BaseCorpse_walk_62: -1779539607448276086
+      BaseCorpse_walk_63: 3504496563133400019
+      BaseCorpse_walk_7: -6724307472740792973
+      BaseCorpse_walk_8: 8224532843438406150
+      BaseCorpse_walk_9: 1400242711687096997
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

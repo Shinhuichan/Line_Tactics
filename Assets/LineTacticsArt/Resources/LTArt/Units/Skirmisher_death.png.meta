@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: d68fa382176eb3a43be5e08de754a0db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4910449840268834927
+    second: Skirmisher_death_0
+  - first:
+      213: 5660099436065095709
+    second: Skirmisher_death_1
+  - first:
+      213: -7614254901037012283
+    second: Skirmisher_death_2
+  - first:
+      213: 4644232089819016481
+    second: Skirmisher_death_3
+  - first:
+      213: 3102406060403148747
+    second: Skirmisher_death_4
+  - first:
+      213: -843010522986881284
+    second: Skirmisher_death_5
+  - first:
+      213: -5003783044247761391
+    second: Skirmisher_death_6
+  - first:
+      213: -2141970482776486421
+    second: Skirmisher_death_7
+  - first:
+      213: 1239223175228922099
+    second: Skirmisher_death_8
+  - first:
+      213: 5588464570260786696
+    second: Skirmisher_death_9
+  - first:
+      213: -3398191051482753479
+    second: Skirmisher_death_10
+  - first:
+      213: 5405715966107881882
+    second: Skirmisher_death_11
+  - first:
+      213: -2859055658111279089
+    second: Skirmisher_death_12
+  - first:
+      213: -5460040917048183964
+    second: Skirmisher_death_13
+  - first:
+      213: -7230481585227965781
+    second: Skirmisher_death_14
+  - first:
+      213: -8290734662657824439
+    second: Skirmisher_death_15
+  - first:
+      213: 2734093963820537361
+    second: Skirmisher_death_16
+  - first:
+      213: -6969569559874817579
+    second: Skirmisher_death_17
+  - first:
+      213: -3629623633121903541
+    second: Skirmisher_death_18
+  - first:
+      213: -7980441993593092586
+    second: Skirmisher_death_19
+  - first:
+      213: 1235317981507839724
+    second: Skirmisher_death_20
+  - first:
+      213: -4540895201346575179
+    second: Skirmisher_death_21
+  - first:
+      213: -6954468906408745353
+    second: Skirmisher_death_22
+  - first:
+      213: 8354423523672934803
+    second: Skirmisher_death_23
+  - first:
+      213: 4498969414904988299
+    second: Skirmisher_death_24
+  - first:
+      213: -1554464113360873282
+    second: Skirmisher_death_25
+  - first:
+      213: -5091833022230924953
+    second: Skirmisher_death_26
+  - first:
+      213: 1140144875783930642
+    second: Skirmisher_death_27
+  - first:
+      213: 2412723591203220911
+    second: Skirmisher_death_28
+  - first:
+      213: 726867679317180885
+    second: Skirmisher_death_29
+  - first:
+      213: -8012323303288536629
+    second: Skirmisher_death_30
+  - first:
+      213: 2819871515074456278
+    second: Skirmisher_death_31
+  - first:
+      213: -820842193505082993
+    second: Skirmisher_death_32
+  - first:
+      213: -8114553240796623685
+    second: Skirmisher_death_33
+  - first:
+      213: -81187881013534956
+    second: Skirmisher_death_34
+  - first:
+      213: -6635073329781759716
+    second: Skirmisher_death_35
+  - first:
+      213: 8309457675720839196
+    second: Skirmisher_death_36
+  - first:
+      213: 8313148913735668270
+    second: Skirmisher_death_37
+  - first:
+      213: -6660211845839232691
+    second: Skirmisher_death_38
+  - first:
+      213: 5110962790287988669
+    second: Skirmisher_death_39
+  - first:
+      213: -6006670546335117536
+    second: Skirmisher_death_40
+  - first:
+      213: -3117143896320954018
+    second: Skirmisher_death_41
+  - first:
+      213: 414939290540033893
+    second: Skirmisher_death_42
+  - first:
+      213: 5660533650766081668
+    second: Skirmisher_death_43
+  - first:
+      213: -1463189110692942676
+    second: Skirmisher_death_44
+  - first:
+      213: 9158234148830859611
+    second: Skirmisher_death_45
+  - first:
+      213: -6264655657663349151
+    second: Skirmisher_death_46
+  - first:
+      213: -7372725789690714919
+    second: Skirmisher_death_47
+  - first:
+      213: -6317432722497853859
+    second: Skirmisher_death_48
+  - first:
+      213: -3279723265160084167
+    second: Skirmisher_death_49
+  - first:
+      213: 106518441535773422
+    second: Skirmisher_death_50
+  - first:
+      213: 6308806245447352221
+    second: Skirmisher_death_51
+  - first:
+      213: -618157823776024253
+    second: Skirmisher_death_52
+  - first:
+      213: -7038799096170718638
+    second: Skirmisher_death_53
+  - first:
+      213: -5943260017265478121
+    second: Skirmisher_death_54
+  - first:
+      213: -6217801406563685602
+    second: Skirmisher_death_55
+  - first:
+      213: 8775994647013567369
+    second: Skirmisher_death_56
+  - first:
+      213: 248178943460195998
+    second: Skirmisher_death_57
+  - first:
+      213: 6501308620294288429
+    second: Skirmisher_death_58
+  - first:
+      213: 8971699121852028932
+    second: Skirmisher_death_59
+  - first:
+      213: -5548943977556779994
+    second: Skirmisher_death_60
+  - first:
+      213: -3699614290169680730
+    second: Skirmisher_death_61
+  - first:
+      213: 6869119817174893238
+    second: Skirmisher_death_62
+  - first:
+      213: -3949308436745379259
+    second: Skirmisher_death_63
+  - first:
+      213: -6202395832850236563
+    second: Skirmisher_death_64
+  - first:
+      213: 7064836476437301071
+    second: Skirmisher_death_65
+  - first:
+      213: 977646227023783538
+    second: Skirmisher_death_66
+  - first:
+      213: 889240956090442637
+    second: Skirmisher_death_67
+  - first:
+      213: -2298723400852118240
+    second: Skirmisher_death_68
+  - first:
+      213: -3058491316446459423
+    second: Skirmisher_death_69
+  - first:
+      213: -9129136254870900650
+    second: Skirmisher_death_70
+  - first:
+      213: -8796172421924176884
+    second: Skirmisher_death_71
+  - first:
+      213: 2064711278547334514
+    second: Skirmisher_death_72
+  - first:
+      213: 4015179282476135304
+    second: Skirmisher_death_73
+  - first:
+      213: -880066994635481736
+    second: Skirmisher_death_74
+  - first:
+      213: 6868031639168469479
+    second: Skirmisher_death_75
+  - first:
+      213: 8223041999381103676
+    second: Skirmisher_death_76
+  - first:
+      213: -7550915518152040292
+    second: Skirmisher_death_77
+  - first:
+      213: 1497491139249912084
+    second: Skirmisher_death_78
+  - first:
+      213: -3507941694076459665
+    second: Skirmisher_death_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skirmisher_death_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1156
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197076f03e39adbb0800000000000000
+      internalID: -4910449840268834927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1156
+        width: 62
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d108c08d276bc8e40800000000000000
+      internalID: 5660099436065095709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1155
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca6962728bb45690800000000000000
+      internalID: -7614254901037012283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_3
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1150
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12de120ca70a37040800000000000000
+      internalID: 4644232089819016481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_4
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1146
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7495befd5fd0b20800000000000000
+      internalID: 3102406060403148747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_5
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1145
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe537355660d44f0800000000000000
+      internalID: -843010522986881284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_6
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1146
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e4d7a15ddfe8ab0800000000000000
+      internalID: -5003783044247761391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_7
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1145
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4cbec1313642e0800000000000000
+      internalID: -2141970482776486421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_8
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1145
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f893f489ea923110800000000000000
+      internalID: 1239223175228922099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_9
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1145
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e004eeae63e8d40800000000000000
+      internalID: 5588464570260786696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 995
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93695793e3337d0d0800000000000000
+      internalID: -3398191051482753479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_11
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 995
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91948cc706f40b40800000000000000
+      internalID: 5405715966107881882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_12
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 995
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00e431e6089258d0800000000000000
+      internalID: -2859055658111279089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_13
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 992
+        width: 76
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463be38e6b90a34b0800000000000000
+      internalID: -5460040917048183964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_14
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 990
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baadb759e4b28ab90800000000000000
+      internalID: -7230481585227965781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_15
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 988
+        width: 85
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949234120c461fc80800000000000000
+      internalID: -8290734662657824439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_16
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 989
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116101869f371f520800000000000000
+      internalID: 2734093963820537361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_17
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 987
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d13942696d174f90800000000000000
+      internalID: -6969569559874817579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_18
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 987
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cf767498cf0adc0800000000000000
+      internalID: -3629623633121903541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_19
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 988
+        width: 85
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616064df946cf3190800000000000000
+      internalID: -7980441993593092586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_20
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 834
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce66d60c82bb42110800000000000000
+      internalID: 1235317981507839724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 834
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b426718fdf7bf0c0800000000000000
+      internalID: -4540895201346575179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_22
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 834
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776e1004063cc7f90800000000000000
+      internalID: -6954468906408745353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_23
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 834
+        width: 86
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39941bf5eefd0f370800000000000000
+      internalID: 8354423523672934803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_24
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 834
+        width: 100
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8242c6a8dc8f6e30800000000000000
+      internalID: 4498969414904988299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_25
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 828
+        width: 101
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb85803ff1f6d6ae0800000000000000
+      internalID: -1554464113360873282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_26
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 828
+        width: 101
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761725e08dc2659b0800000000000000
+      internalID: -5091833022230924953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_27
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 820
+        width: 101
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213459949bb92df00800000000000000
+      internalID: 1140144875783930642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_28
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 819
+        width: 101
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad6fd2b257bb7120800000000000000
+      internalID: 2412723591203220911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_29
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 821
+        width: 101
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1c960ad4a561a00800000000000000
+      internalID: 726867679317180885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_30
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 67
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc107e128628ec090800000000000000
+      internalID: -8012323303288536629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_31
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 675
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da6140e332322720800000000000000
+      internalID: 2819871515074456278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_32
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 675
+        width: 72
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f812a7fbf58cb94f0800000000000000
+      internalID: -820842193505082993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_33
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 672
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc825bf1d0536f80800000000000000
+      internalID: -8114553240796623685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_34
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 667
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f1f186d009fdef0800000000000000
+      internalID: -81187881013534956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_35
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 659
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11a0bfe5fb7be3a0800000000000000
+      internalID: -6635073329781759716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_36
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 659
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10db7d0bbf115370800000000000000
+      internalID: 8309457675720839196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_37
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 654
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22932064ec3e5370800000000000000
+      internalID: 8313148913735668270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_38
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 654
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4167ef0d9c2293a0800000000000000
+      internalID: -6660211845839232691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_39
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 655
+        width: 85
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7da572499cde640800000000000000
+      internalID: 5110962790287988669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_40
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 516
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fc4ea76f404aca0800000000000000
+      internalID: -6006670546335117536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_41
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 516
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e513302442eadb4d0800000000000000
+      internalID: -3117143896320954018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_42
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 515
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567cdf7161922c500800000000000000
+      internalID: 414939290540033893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_43
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 510
+        width: 75
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48eae055d514e8e40800000000000000
+      internalID: 5660533650766081668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_44
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 500
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac6de19145b1bbe0800000000000000
+      internalID: -1463189110692942676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_45
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 492
+        width: 80
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b515aea9f65981f70800000000000000
+      internalID: 9158234148830859611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_46
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 495
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eb5d4fed87f09a0800000000000000
+      internalID: -6264655657663349151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_47
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 489
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4af17e4f0dea990800000000000000
+      internalID: -7372725789690714919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_48
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 489
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56261bf868f358a0800000000000000
+      internalID: -6317432722497853859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_49
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 489
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358c8a21151c72d0800000000000000
+      internalID: -3279723265160084167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_50
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 355
+        width: 75
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea94cd45fd6a7100800000000000000
+      internalID: 106518441535773422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_51
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 355
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb7a0dad16d8750800000000000000
+      internalID: 6308806245447352221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_52
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 355
+        width: 73
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34993b20cbcdb67f0800000000000000
+      internalID: -618157823776024253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_53
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 352
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a5763e389215e90800000000000000
+      internalID: -7038799096170718638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_54
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 343
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716fb17c08c458da0800000000000000
+      internalID: -5943260017265478121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_55
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 337
+        width: 85
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1be8d5609ee5b9a0800000000000000
+      internalID: -6217801406563685602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_56
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 341
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b29fd52a89ac970800000000000000
+      internalID: 8775994647013567369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_57
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 336
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e3da52f65b17300800000000000000
+      internalID: 248178943460195998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_58
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 336
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2473d7aeb9493a50800000000000000
+      internalID: 6501308620294288429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_59
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 336
+        width: 85
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4089ca531d0e18c70800000000000000
+      internalID: 8971699121852028932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_60
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 194
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c5f2b1ad03ef2b0800000000000000
+      internalID: -5548943977556779994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_61
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 194
+        width: 70
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac2a7c876458acc0800000000000000
+      internalID: -3699614290169680730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_62
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 194
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b24e4e5414045f50800000000000000
+      internalID: 6869119817174893238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 194
+        width: 86
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542a65fa6ec3139c0800000000000000
+      internalID: -3949308436745379259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_64
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 193
+        width: 100
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b399a0ad9ace9a0800000000000000
+      internalID: -6202395832850236563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_65
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 185
+        width: 102
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47844e18575b0260800000000000000
+      internalID: 7064836476437301071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_66
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 191
+        width: 101
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276e0cd401c419d00800000000000000
+      internalID: 977646227023783538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_67
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 188
+        width: 101
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83ef7b20f7375c00800000000000000
+      internalID: 889240956090442637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_68
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 189
+        width: 101
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025e45ffe3b4910e0800000000000000
+      internalID: -2298723400852118240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_69
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 187
+        width: 101
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9879e2a5e0e85d0800000000000000
+      internalID: -3058491316446459423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 35
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650b746c1face4180800000000000000
+      internalID: -9129136254870900650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_71
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 35
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c3f1059c7bde580800000000000000
+      internalID: -8796172421924176884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_72
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 35
+        width: 73
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2757e81f7f357ac10800000000000000
+      internalID: 2064711278547334514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_73
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 32
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8837f79b848c8b730800000000000000
+      internalID: 4015179282476135304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_74
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 30
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dd43e2bbf59c3f0800000000000000
+      internalID: -880066994635481736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_75
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 29
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9c7ce2366205f50800000000000000
+      internalID: 6868031639168469479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_76
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 29
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c348a32812d1e1270800000000000000
+      internalID: 8223041999381103676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_77
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 29
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90209bb752c53790800000000000000
+      internalID: -7550915518152040292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_78
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 29
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4193941d14828c410800000000000000
+      internalID: 1497491139249912084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skirmisher_death_79
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 29
+        width: 85
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f656ac77d99415fc0800000000000000
+      internalID: -3507941694076459665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skirmisher_death_0: -4910449840268834927
+      Skirmisher_death_1: 5660099436065095709
+      Skirmisher_death_10: -3398191051482753479
+      Skirmisher_death_11: 5405715966107881882
+      Skirmisher_death_12: -2859055658111279089
+      Skirmisher_death_13: -5460040917048183964
+      Skirmisher_death_14: -7230481585227965781
+      Skirmisher_death_15: -8290734662657824439
+      Skirmisher_death_16: 2734093963820537361
+      Skirmisher_death_17: -6969569559874817579
+      Skirmisher_death_18: -3629623633121903541
+      Skirmisher_death_19: -7980441993593092586
+      Skirmisher_death_2: -7614254901037012283
+      Skirmisher_death_20: 1235317981507839724
+      Skirmisher_death_21: -4540895201346575179
+      Skirmisher_death_22: -6954468906408745353
+      Skirmisher_death_23: 8354423523672934803
+      Skirmisher_death_24: 4498969414904988299
+      Skirmisher_death_25: -1554464113360873282
+      Skirmisher_death_26: -5091833022230924953
+      Skirmisher_death_27: 1140144875783930642
+      Skirmisher_death_28: 2412723591203220911
+      Skirmisher_death_29: 726867679317180885
+      Skirmisher_death_3: 4644232089819016481
+      Skirmisher_death_30: -8012323303288536629
+      Skirmisher_death_31: 2819871515074456278
+      Skirmisher_death_32: -820842193505082993
+      Skirmisher_death_33: -8114553240796623685
+      Skirmisher_death_34: -81187881013534956
+      Skirmisher_death_35: -6635073329781759716
+      Skirmisher_death_36: 8309457675720839196
+      Skirmisher_death_37: 8313148913735668270
+      Skirmisher_death_38: -6660211845839232691
+      Skirmisher_death_39: 5110962790287988669
+      Skirmisher_death_4: 3102406060403148747
+      Skirmisher_death_40: -6006670546335117536
+      Skirmisher_death_41: -3117143896320954018
+      Skirmisher_death_42: 414939290540033893
+      Skirmisher_death_43: 5660533650766081668
+      Skirmisher_death_44: -1463189110692942676
+      Skirmisher_death_45: 9158234148830859611
+      Skirmisher_death_46: -6264655657663349151
+      Skirmisher_death_47: -7372725789690714919
+      Skirmisher_death_48: -6317432722497853859
+      Skirmisher_death_49: -3279723265160084167
+      Skirmisher_death_5: -843010522986881284
+      Skirmisher_death_50: 106518441535773422
+      Skirmisher_death_51: 6308806245447352221
+      Skirmisher_death_52: -618157823776024253
+      Skirmisher_death_53: -7038799096170718638
+      Skirmisher_death_54: -5943260017265478121
+      Skirmisher_death_55: -6217801406563685602
+      Skirmisher_death_56: 8775994647013567369
+      Skirmisher_death_57: 248178943460195998
+      Skirmisher_death_58: 6501308620294288429
+      Skirmisher_death_59: 8971699121852028932
+      Skirmisher_death_6: -5003783044247761391
+      Skirmisher_death_60: -5548943977556779994
+      Skirmisher_death_61: -3699614290169680730
+      Skirmisher_death_62: 6869119817174893238
+      Skirmisher_death_63: -3949308436745379259
+      Skirmisher_death_64: -6202395832850236563
+      Skirmisher_death_65: 7064836476437301071
+      Skirmisher_death_66: 977646227023783538
+      Skirmisher_death_67: 889240956090442637
+      Skirmisher_death_68: -2298723400852118240
+      Skirmisher_death_69: -3058491316446459423
+      Skirmisher_death_7: -2141970482776486421
+      Skirmisher_death_70: -9129136254870900650
+      Skirmisher_death_71: -8796172421924176884
+      Skirmisher_death_72: 2064711278547334514
+      Skirmisher_death_73: 4015179282476135304
+      Skirmisher_death_74: -880066994635481736
+      Skirmisher_death_75: 6868031639168469479
+      Skirmisher_death_76: 8223041999381103676
+      Skirmisher_death_77: -7550915518152040292
+      Skirmisher_death_78: 1497491139249912084
+      Skirmisher_death_79: -3507941694076459665
+      Skirmisher_death_8: 1239223175228922099
+      Skirmisher_death_9: 5588464570260786696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

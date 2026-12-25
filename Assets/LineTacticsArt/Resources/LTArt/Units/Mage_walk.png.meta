@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: a3019672807f1e2419531244e7eaacb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1491893360606988595
+    second: Mage_walk_0
+  - first:
+      213: -1169808726886675470
+    second: Mage_walk_1
+  - first:
+      213: 1396021519180964965
+    second: Mage_walk_2
+  - first:
+      213: 6719333680472084626
+    second: Mage_walk_3
+  - first:
+      213: 4078104744407908728
+    second: Mage_walk_4
+  - first:
+      213: 6653611757059383524
+    second: Mage_walk_5
+  - first:
+      213: 7407491403782646328
+    second: Mage_walk_6
+  - first:
+      213: 8541834727418532285
+    second: Mage_walk_7
+  - first:
+      213: -6206807658516527249
+    second: Mage_walk_8
+  - first:
+      213: -7367227756885422777
+    second: Mage_walk_9
+  - first:
+      213: 963369774719549431
+    second: Mage_walk_10
+  - first:
+      213: 6344658000301771901
+    second: Mage_walk_11
+  - first:
+      213: -8199577953371171385
+    second: Mage_walk_12
+  - first:
+      213: -6027138549269801372
+    second: Mage_walk_13
+  - first:
+      213: 718504416797650534
+    second: Mage_walk_14
+  - first:
+      213: 5548667988628998255
+    second: Mage_walk_15
+  - first:
+      213: -2656093470889347045
+    second: Mage_walk_16
+  - first:
+      213: 8238466345906709766
+    second: Mage_walk_17
+  - first:
+      213: 481654775696082626
+    second: Mage_walk_18
+  - first:
+      213: 5060808400409149160
+    second: Mage_walk_19
+  - first:
+      213: -6463546446202566682
+    second: Mage_walk_20
+  - first:
+      213: 2380045649387172087
+    second: Mage_walk_21
+  - first:
+      213: 4399605876093204043
+    second: Mage_walk_22
+  - first:
+      213: 6887694786145550953
+    second: Mage_walk_23
+  - first:
+      213: 1863582312519318338
+    second: Mage_walk_24
+  - first:
+      213: -5917056865293486788
+    second: Mage_walk_25
+  - first:
+      213: -2204062509150679935
+    second: Mage_walk_26
+  - first:
+      213: -2220737317727984519
+    second: Mage_walk_27
+  - first:
+      213: -4525289389602854049
+    second: Mage_walk_28
+  - first:
+      213: 7238525692055517063
+    second: Mage_walk_29
+  - first:
+      213: 4649485711070475445
+    second: Mage_walk_30
+  - first:
+      213: 3889256735332380388
+    second: Mage_walk_31
+  - first:
+      213: 4763328134492173590
+    second: Mage_walk_32
+  - first:
+      213: 4444962649112542954
+    second: Mage_walk_33
+  - first:
+      213: -7854023309011918438
+    second: Mage_walk_34
+  - first:
+      213: -8259074247155458537
+    second: Mage_walk_35
+  - first:
+      213: 8193453395511849846
+    second: Mage_walk_36
+  - first:
+      213: -2125944495528947360
+    second: Mage_walk_37
+  - first:
+      213: 2568724428118509133
+    second: Mage_walk_38
+  - first:
+      213: 2606412728555039505
+    second: Mage_walk_39
+  - first:
+      213: -434333734131774868
+    second: Mage_walk_40
+  - first:
+      213: -7826219994477022825
+    second: Mage_walk_41
+  - first:
+      213: -2540636425108117319
+    second: Mage_walk_42
+  - first:
+      213: -8036965251420167806
+    second: Mage_walk_43
+  - first:
+      213: -462184487941277901
+    second: Mage_walk_44
+  - first:
+      213: 4663340709799471220
+    second: Mage_walk_45
+  - first:
+      213: -7998304282913720688
+    second: Mage_walk_46
+  - first:
+      213: -3338109206681354548
+    second: Mage_walk_47
+  - first:
+      213: 8629765323813222241
+    second: Mage_walk_48
+  - first:
+      213: 6121454941694974001
+    second: Mage_walk_49
+  - first:
+      213: 8778558312245361155
+    second: Mage_walk_50
+  - first:
+      213: -3775095851285096835
+    second: Mage_walk_51
+  - first:
+      213: -8938388558866754212
+    second: Mage_walk_52
+  - first:
+      213: 2070622003218092917
+    second: Mage_walk_53
+  - first:
+      213: -7935652127015933825
+    second: Mage_walk_54
+  - first:
+      213: 8275598941375151790
+    second: Mage_walk_55
+  - first:
+      213: -2925348606407038723
+    second: Mage_walk_56
+  - first:
+      213: -330499114407308666
+    second: Mage_walk_57
+  - first:
+      213: -4840870268560832439
+    second: Mage_walk_58
+  - first:
+      213: 5565864514976782807
+    second: Mage_walk_59
+  - first:
+      213: 5471161783926434139
+    second: Mage_walk_60
+  - first:
+      213: 6470578059989173723
+    second: Mage_walk_61
+  - first:
+      213: -6179959763251773803
+    second: Mage_walk_62
+  - first:
+      213: 8834362573664961628
+    second: Mage_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mage_walk_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1890
+        width: 67
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3394eb96b1544b410800000000000000
+      internalID: 1491893360606988595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1892
+        width: 66
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb84ca292104cfe0800000000000000
+      internalID: -1169808726886675470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_2
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1893
+        width: 65
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564259ddc2aaf5310800000000000000
+      internalID: 1396021519180964965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_3
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1893
+        width: 65
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2905bdfb16edf3d50800000000000000
+      internalID: 6719333680472084626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1890
+        width: 65
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871c44788a6589830800000000000000
+      internalID: 4078104744407908728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1892
+        width: 65
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e023e404a0665c50800000000000000
+      internalID: 6653611757059383524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 1893
+        width: 65
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a69376f22bcc660800000000000000
+      internalID: 7407491403782646328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 1893
+        width: 66
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db190e19d61ba8670800000000000000
+      internalID: 8541834727418532285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1631
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67c2f4d15dfcd9a0800000000000000
+      internalID: -6206807658516527249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_9
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1633
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d427b636952c990800000000000000
+      internalID: -7367227756885422777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_10
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1633
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffb189b4b39e5d00800000000000000
+      internalID: 963369774719549431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_11
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1633
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cc359f5d0cc0850800000000000000
+      internalID: 6344658000301771901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1631
+        width: 63
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5df2d6b4f353e80800000000000000
+      internalID: -8199577953371171385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1633
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466d5be2c6d4b5ca0800000000000000
+      internalID: -6027138549269801372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 1633
+        width: 66
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ee5c4d5f3a8f900800000000000000
+      internalID: 718504416797650534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1633
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6800d63324d00d40800000000000000
+      internalID: 5548667988628998255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_16
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1371
+        width: 66
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18f7619f09a32bd0800000000000000
+      internalID: -2656093470889347045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_17
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1373
+        width: 66
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605a7c90e79e45270800000000000000
+      internalID: 8238466345906709766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_18
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1373
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c64cb1777e2fa600800000000000000
+      internalID: 481654775696082626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_19
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1372
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee33b64d6a9b3640800000000000000
+      internalID: 5060808400409149160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1371
+        width: 66
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e78bd4a0cedc46a0800000000000000
+      internalID: -6463546446202566682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 1372
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0bfe878ee970120800000000000000
+      internalID: 2380045649387172087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 1373
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46b144fb3a8e0d30800000000000000
+      internalID: 4399605876093204043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1373
+        width: 66
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96204895ae1069f50800000000000000
+      internalID: 6887694786145550953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1112
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b3a635d36ccd910800000000000000
+      internalID: 1863582312519318338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_25
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1113
+        width: 70
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c353564812462eda0800000000000000
+      internalID: -5917056865293486788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1113
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c415753d89961e0800000000000000
+      internalID: -2204062509150679935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_27
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1113
+        width: 70
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974ae5dec2b5e21e0800000000000000
+      internalID: -2220737317727984519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1111
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ba0e2b641f231c0800000000000000
+      internalID: -4525289389602854049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1113
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787f18cf3c8647460800000000000000
+      internalID: 7238525692055517063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 1113
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b43c94ce9a468040800000000000000
+      internalID: 4649485711070475445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1113
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee28c5056a69f530800000000000000
+      internalID: 3889256735332380388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 852
+        width: 67
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615b70d73bdba1240800000000000000
+      internalID: 4763328134492173590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_33
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 853
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee7b3c9afdafad30800000000000000
+      internalID: 4444962649112542954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_34
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 854
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91e4b0b967e00390800000000000000
+      internalID: -7854023309011918438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_35
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 853
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ed8bc0bbfd16d80800000000000000
+      internalID: -8259074247155458537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 852
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673b333d37ef4b170800000000000000
+      internalID: 8193453395511849846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 853
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061dccbbeb02f72e0800000000000000
+      internalID: -2125944495528947360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 854
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d464fd7f141f5a320800000000000000
+      internalID: 2568724428118509133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 853
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b64973196db2420800000000000000
+      internalID: 2606412728555039505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_40
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 592
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a4b1f15cfe8f9f0800000000000000
+      internalID: -434333734131774868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_41
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 593
+        width: 63
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791332f416ea36390800000000000000
+      internalID: -7826219994477022825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_42
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 593
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8230ad1a8ddbcd0800000000000000
+      internalID: -2540636425108117319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_43
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 593
+        width: 63
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28161fc7fa6f67090800000000000000
+      internalID: -8036965251420167806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 592
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337709f28adf599f0800000000000000
+      internalID: -462184487941277901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 593
+        width: 63
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478273a0ba387b040800000000000000
+      internalID: 4663340709799471220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 593
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096317ba1a0500190800000000000000
+      internalID: -7998304282913720688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 593
+        width: 63
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccefb42dc57aca1d0800000000000000
+      internalID: -3338109206681354548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_48
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 331
+        width: 66
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167fedce6d513c770800000000000000
+      internalID: 8629765323813222241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_49
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 332
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138d94c26d6c3f450800000000000000
+      internalID: 6121454941694974001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_50
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 333
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30aff613644b3d970800000000000000
+      internalID: 8778558312245361155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_51
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 332
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76d917135a2c9bc0800000000000000
+      internalID: -3775095851285096835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 331
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55d45c96f674f380800000000000000
+      internalID: -8938388558866754212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 332
+        width: 66
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5731ce5cdb35cbc10800000000000000
+      internalID: 2070622003218092917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 333
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7864247f66eed190800000000000000
+      internalID: -7935652127015933825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 332
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeb3442465d8d270800000000000000
+      internalID: 8275598941375151790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_56
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 71
+        width: 63
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8acee01f21767d0800000000000000
+      internalID: -2925348606407038723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_57
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 73
+        width: 70
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682db277ec4d96bf0800000000000000
+      internalID: -330499114407308666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_58
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 73
+        width: 70
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9488ea68326c1dcb0800000000000000
+      internalID: -4840870268560832439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_59
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 73
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d99423894ced3d40800000000000000
+      internalID: 5565864514976782807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 71
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59a0afa7a87deb40800000000000000
+      internalID: 5471161783926434139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 73
+        width: 63
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd54715867c1cc950800000000000000
+      internalID: 6470578059989173723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 73
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ebb21965f5c3aa0800000000000000
+      internalID: -6179959763251773803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 73
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c544e4c44f5f99a70800000000000000
+      internalID: 8834362573664961628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mage_walk_0: 1491893360606988595
+      Mage_walk_1: -1169808726886675470
+      Mage_walk_10: 963369774719549431
+      Mage_walk_11: 6344658000301771901
+      Mage_walk_12: -8199577953371171385
+      Mage_walk_13: -6027138549269801372
+      Mage_walk_14: 718504416797650534
+      Mage_walk_15: 5548667988628998255
+      Mage_walk_16: -2656093470889347045
+      Mage_walk_17: 8238466345906709766
+      Mage_walk_18: 481654775696082626
+      Mage_walk_19: 5060808400409149160
+      Mage_walk_2: 1396021519180964965
+      Mage_walk_20: -6463546446202566682
+      Mage_walk_21: 2380045649387172087
+      Mage_walk_22: 4399605876093204043
+      Mage_walk_23: 6887694786145550953
+      Mage_walk_24: 1863582312519318338
+      Mage_walk_25: -5917056865293486788
+      Mage_walk_26: -2204062509150679935
+      Mage_walk_27: -2220737317727984519
+      Mage_walk_28: -4525289389602854049
+      Mage_walk_29: 7238525692055517063
+      Mage_walk_3: 6719333680472084626
+      Mage_walk_30: 4649485711070475445
+      Mage_walk_31: 3889256735332380388
+      Mage_walk_32: 4763328134492173590
+      Mage_walk_33: 4444962649112542954
+      Mage_walk_34: -7854023309011918438
+      Mage_walk_35: -8259074247155458537
+      Mage_walk_36: 8193453395511849846
+      Mage_walk_37: -2125944495528947360
+      Mage_walk_38: 2568724428118509133
+      Mage_walk_39: 2606412728555039505
+      Mage_walk_4: 4078104744407908728
+      Mage_walk_40: -434333734131774868
+      Mage_walk_41: -7826219994477022825
+      Mage_walk_42: -2540636425108117319
+      Mage_walk_43: -8036965251420167806
+      Mage_walk_44: -462184487941277901
+      Mage_walk_45: 4663340709799471220
+      Mage_walk_46: -7998304282913720688
+      Mage_walk_47: -3338109206681354548
+      Mage_walk_48: 8629765323813222241
+      Mage_walk_49: 6121454941694974001
+      Mage_walk_5: 6653611757059383524
+      Mage_walk_50: 8778558312245361155
+      Mage_walk_51: -3775095851285096835
+      Mage_walk_52: -8938388558866754212
+      Mage_walk_53: 2070622003218092917
+      Mage_walk_54: -7935652127015933825
+      Mage_walk_55: 8275598941375151790
+      Mage_walk_56: -2925348606407038723
+      Mage_walk_57: -330499114407308666
+      Mage_walk_58: -4840870268560832439
+      Mage_walk_59: 5565864514976782807
+      Mage_walk_6: 7407491403782646328
+      Mage_walk_60: 5471161783926434139
+      Mage_walk_61: 6470578059989173723
+      Mage_walk_62: -6179959763251773803
+      Mage_walk_63: 8834362573664961628
+      Mage_walk_7: 8541834727418532285
+      Mage_walk_8: -6206807658516527249
+      Mage_walk_9: -7367227756885422777
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

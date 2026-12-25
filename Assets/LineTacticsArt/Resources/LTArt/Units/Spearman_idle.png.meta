@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: e0b007e78dd81d44abb0ef145ac55f76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 706609078061663569
+    second: Spearman_idle_0
+  - first:
+      213: -8633796630623515164
+    second: Spearman_idle_1
+  - first:
+      213: -3331258025542600666
+    second: Spearman_idle_2
+  - first:
+      213: 1383119454690558286
+    second: Spearman_idle_3
+  - first:
+      213: -1724785934445215585
+    second: Spearman_idle_4
+  - first:
+      213: 446846247638192544
+    second: Spearman_idle_5
+  - first:
+      213: 7779223920684408973
+    second: Spearman_idle_6
+  - first:
+      213: 7116132620966434614
+    second: Spearman_idle_7
+  - first:
+      213: 6209625541314003426
+    second: Spearman_idle_8
+  - first:
+      213: 1372457500406597226
+    second: Spearman_idle_9
+  - first:
+      213: -8553399533511942434
+    second: Spearman_idle_10
+  - first:
+      213: -7415024721681327087
+    second: Spearman_idle_11
+  - first:
+      213: 5035629287463368893
+    second: Spearman_idle_12
+  - first:
+      213: -5013860683172017080
+    second: Spearman_idle_13
+  - first:
+      213: 502127699315340704
+    second: Spearman_idle_14
+  - first:
+      213: 5015930844766139492
+    second: Spearman_idle_15
+  - first:
+      213: -336184420298809528
+    second: Spearman_idle_16
+  - first:
+      213: 2944828504552861070
+    second: Spearman_idle_17
+  - first:
+      213: -2109338364800358214
+    second: Spearman_idle_18
+  - first:
+      213: -4340153415296479121
+    second: Spearman_idle_19
+  - first:
+      213: -2656619029160871760
+    second: Spearman_idle_20
+  - first:
+      213: -2634479614049978976
+    second: Spearman_idle_21
+  - first:
+      213: 5826432144789548564
+    second: Spearman_idle_22
+  - first:
+      213: -8825732480513146899
+    second: Spearman_idle_23
+  - first:
+      213: -3554480947321862366
+    second: Spearman_idle_24
+  - first:
+      213: -2222711702345234360
+    second: Spearman_idle_25
+  - first:
+      213: 5873888696289590595
+    second: Spearman_idle_26
+  - first:
+      213: -1033499572439521078
+    second: Spearman_idle_27
+  - first:
+      213: 2688390191891054873
+    second: Spearman_idle_28
+  - first:
+      213: 8728203651388702259
+    second: Spearman_idle_29
+  - first:
+      213: -2973922264025660705
+    second: Spearman_idle_30
+  - first:
+      213: -8346923193709098260
+    second: Spearman_idle_31
+  - first:
+      213: -4074743410981729510
+    second: Spearman_idle_32
+  - first:
+      213: -621311722317382496
+    second: Spearman_idle_33
+  - first:
+      213: 6349922639894320063
+    second: Spearman_idle_34
+  - first:
+      213: 3415465771138031282
+    second: Spearman_idle_35
+  - first:
+      213: 7547663293407186413
+    second: Spearman_idle_36
+  - first:
+      213: -7882375051521516396
+    second: Spearman_idle_37
+  - first:
+      213: -519132066845939621
+    second: Spearman_idle_38
+  - first:
+      213: 6794353078104859751
+    second: Spearman_idle_39
+  - first:
+      213: 8996792134343384841
+    second: Spearman_idle_40
+  - first:
+      213: -3540982561845477671
+    second: Spearman_idle_41
+  - first:
+      213: 6540667101220808508
+    second: Spearman_idle_42
+  - first:
+      213: -3900772478296205073
+    second: Spearman_idle_43
+  - first:
+      213: 4313978763121535149
+    second: Spearman_idle_44
+  - first:
+      213: -6414380075103064887
+    second: Spearman_idle_45
+  - first:
+      213: -8344701039106505327
+    second: Spearman_idle_46
+  - first:
+      213: 5870495719824996721
+    second: Spearman_idle_47
+  - first:
+      213: 2518346388115223809
+    second: Spearman_idle_48
+  - first:
+      213: 6078720728122903439
+    second: Spearman_idle_49
+  - first:
+      213: -4651156899017911877
+    second: Spearman_idle_50
+  - first:
+      213: 7087146014052473509
+    second: Spearman_idle_51
+  - first:
+      213: 1792516487965961896
+    second: Spearman_idle_52
+  - first:
+      213: -6266854446158009799
+    second: Spearman_idle_53
+  - first:
+      213: 564770246951989790
+    second: Spearman_idle_54
+  - first:
+      213: -7676134883646840626
+    second: Spearman_idle_55
+  - first:
+      213: 2062504482021985966
+    second: Spearman_idle_56
+  - first:
+      213: -3203402519520786573
+    second: Spearman_idle_57
+  - first:
+      213: 7948122101699036150
+    second: Spearman_idle_58
+  - first:
+      213: -4157739810989898920
+    second: Spearman_idle_59
+  - first:
+      213: -7785958451802319301
+    second: Spearman_idle_60
+  - first:
+      213: 1008919235606500813
+    second: Spearman_idle_61
+  - first:
+      213: -111676100077637337
+    second: Spearman_idle_62
+  - first:
+      213: -5869112120273661693
+    second: Spearman_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spearman_idle_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1558ee476316ec900800000000000000
+      internalID: 706609078061663569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_1
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1675
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed88b055b79e2880800000000000000
+      internalID: -8633796630623515164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1675
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6283d5cb97ef4c1d0800000000000000
+      internalID: -3331258025542600666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_3
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1675
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4143c2e0d3d13310800000000000000
+      internalID: 1383119454690558286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908dc7b4545018e0800000000000000
+      internalID: -1724785934445215585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1d0b37b44833600800000000000000
+      internalID: 446846247638192544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 1675
+        width: 56
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80ad9490fa55fb60800000000000000
+      internalID: 7779223920684408973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1675
+        width: 56
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63716477ae491c260800000000000000
+      internalID: 7116132620966434614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1445
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1c632a7850d2650800000000000000
+      internalID: 6209625541314003426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_9
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1445
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a664e0533d2fb0310800000000000000
+      internalID: 1372457500406597226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_10
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1445
+        width: 56
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede570f21783c4980800000000000000
+      internalID: -8553399533511942434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_11
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1445
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cd1775d4a881990800000000000000
+      internalID: -7415024721681327087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1445
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8bec3382622e540800000000000000
+      internalID: 5035629287463368893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1445
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c0c32f5403b6ab0800000000000000
+      internalID: -5013860683172017080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1445
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5339d6b7ae7f600800000000000000
+      internalID: 502127699315340704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1445
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464f53c178a2c9540800000000000000
+      internalID: 5015930844766139492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_16
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f91190d02a55bf0800000000000000
+      internalID: -336184420298809528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1214
+        width: 55
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d615a2ce12ed820800000000000000
+      internalID: 2944828504552861070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_18
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8a8f6deef1ab2e0800000000000000
+      internalID: -2109338364800358214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_19
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1214
+        width: 55
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f601e82c67da4c3c0800000000000000
+      internalID: -4340153415296479121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8b25f711bc12bd0800000000000000
+      internalID: -2656619029160871760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5fa84cfb2707bd0800000000000000
+      internalID: -2634479614049978976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1214
+        width: 55
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e291a7a25abd050800000000000000
+      internalID: 5826432144789548564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 1214
+        width: 55
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deff268d113b48580800000000000000
+      internalID: -8825732480513146899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_24
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2278cfd2962fbaec0800000000000000
+      internalID: -3554480947321862366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848cb9fab775721e0800000000000000
+      internalID: -2222711702345234360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_26
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 985
+        width: 57
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34df588e5ae348150800000000000000
+      internalID: 5873888696289590595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_27
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac869355d9548a1f0800000000000000
+      internalID: -1033499572439521078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 985
+        width: 57
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9118f45c2a41f4520800000000000000
+      internalID: 2688390191891054873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 985
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e7a481afec02970800000000000000
+      internalID: 8728203651388702259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 985
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2002715718ab6d0800000000000000
+      internalID: -2973922264025660705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 985
+        width: 57
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea00874495c92c80800000000000000
+      internalID: -8346923193709098260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_32
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b0295e47a9377c0800000000000000
+      internalID: -4074743410981729510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_33
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 755
+        width: 56
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7c78c748a067f0800000000000000
+      internalID: -621311722317382496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_34
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 755
+        width: 56
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb39c166ff47f1850800000000000000
+      internalID: 6349922639894320063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_35
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 755
+        width: 56
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be103fd50c266f20800000000000000
+      internalID: 3415465771138031282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded4acfa6cfaeb860800000000000000
+      internalID: 7547663293407186413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c98ab37ad2c9290800000000000000
+      internalID: -7882375051521516396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58222cb22cabc8f0800000000000000
+      internalID: -519132066845939621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 755
+        width: 56
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764a50360246a4e50800000000000000
+      internalID: 6794353078104859751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_40
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 525
+        width: 56
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90fd09577c60bdc70800000000000000
+      internalID: 8996792134343384841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_41
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 525
+        width: 56
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9def855fe17ebdec0800000000000000
+      internalID: -3540982561845477671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_42
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 525
+        width: 56
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37a95a131e15ca50800000000000000
+      internalID: 6540667101220808508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_43
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 525
+        width: 56
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8d881291cadd9c0800000000000000
+      internalID: -3900772478296205073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 525
+        width: 56
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8207024d45edb30800000000000000
+      internalID: 4313978763121535149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 525
+        width: 56
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc63297e4b8bf6a0800000000000000
+      internalID: -6414380075103064887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 525
+        width: 56
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1954937fd9aa13c80800000000000000
+      internalID: -8344701039106505327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 525
+        width: 56
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179be9301c0387150800000000000000
+      internalID: 5870495719824996721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_48
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105fefc72b6f2f220800000000000000
+      internalID: 2518346388115223809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_49
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bc198bb44fb5450800000000000000
+      internalID: 6078720728122903439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_50
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb11e677175c37fb0800000000000000
+      internalID: -4651156899017911877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_51
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa5cee10c99a5260800000000000000
+      internalID: 7087146014052473509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 294
+        width: 55
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aeed37af3c40e810800000000000000
+      internalID: 1792516487965961896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 294
+        width: 55
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aacad9519a709a0800000000000000
+      internalID: -6266854446158009799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 294
+        width: 55
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12784d1c8776d700800000000000000
+      internalID: 564770246951989790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 294
+        width: 55
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0ee344ef3e87590800000000000000
+      internalID: -7676134883646840626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_56
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae429616ec7f9c10800000000000000
+      internalID: 2062504482021985966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_57
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 65
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3774f5f716a3b83d0800000000000000
+      internalID: -3203402519520786573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_58
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 65
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3c337c0f66d4e60800000000000000
+      internalID: 7948122101699036150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_59
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 65
+        width: 57
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8538279abadbc46c0800000000000000
+      internalID: -4157739810989898920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b365f543a08b2f390800000000000000
+      internalID: -7785958451802319301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5526503b6600e00800000000000000
+      internalID: 1008919235606500813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721b8fcbd2f337ef0800000000000000
+      internalID: -111676100077637337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spearman_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 65
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301162c5f99bc8ea0800000000000000
+      internalID: -5869112120273661693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spearman_idle_0: 706609078061663569
+      Spearman_idle_1: -8633796630623515164
+      Spearman_idle_10: -8553399533511942434
+      Spearman_idle_11: -7415024721681327087
+      Spearman_idle_12: 5035629287463368893
+      Spearman_idle_13: -5013860683172017080
+      Spearman_idle_14: 502127699315340704
+      Spearman_idle_15: 5015930844766139492
+      Spearman_idle_16: -336184420298809528
+      Spearman_idle_17: 2944828504552861070
+      Spearman_idle_18: -2109338364800358214
+      Spearman_idle_19: -4340153415296479121
+      Spearman_idle_2: -3331258025542600666
+      Spearman_idle_20: -2656619029160871760
+      Spearman_idle_21: -2634479614049978976
+      Spearman_idle_22: 5826432144789548564
+      Spearman_idle_23: -8825732480513146899
+      Spearman_idle_24: -3554480947321862366
+      Spearman_idle_25: -2222711702345234360
+      Spearman_idle_26: 5873888696289590595
+      Spearman_idle_27: -1033499572439521078
+      Spearman_idle_28: 2688390191891054873
+      Spearman_idle_29: 8728203651388702259
+      Spearman_idle_3: 1383119454690558286
+      Spearman_idle_30: -2973922264025660705
+      Spearman_idle_31: -8346923193709098260
+      Spearman_idle_32: -4074743410981729510
+      Spearman_idle_33: -621311722317382496
+      Spearman_idle_34: 6349922639894320063
+      Spearman_idle_35: 3415465771138031282
+      Spearman_idle_36: 7547663293407186413
+      Spearman_idle_37: -7882375051521516396
+      Spearman_idle_38: -519132066845939621
+      Spearman_idle_39: 6794353078104859751
+      Spearman_idle_4: -1724785934445215585
+      Spearman_idle_40: 8996792134343384841
+      Spearman_idle_41: -3540982561845477671
+      Spearman_idle_42: 6540667101220808508
+      Spearman_idle_43: -3900772478296205073
+      Spearman_idle_44: 4313978763121535149
+      Spearman_idle_45: -6414380075103064887
+      Spearman_idle_46: -8344701039106505327
+      Spearman_idle_47: 5870495719824996721
+      Spearman_idle_48: 2518346388115223809
+      Spearman_idle_49: 6078720728122903439
+      Spearman_idle_5: 446846247638192544
+      Spearman_idle_50: -4651156899017911877
+      Spearman_idle_51: 7087146014052473509
+      Spearman_idle_52: 1792516487965961896
+      Spearman_idle_53: -6266854446158009799
+      Spearman_idle_54: 564770246951989790
+      Spearman_idle_55: -7676134883646840626
+      Spearman_idle_56: 2062504482021985966
+      Spearman_idle_57: -3203402519520786573
+      Spearman_idle_58: 7948122101699036150
+      Spearman_idle_59: -4157739810989898920
+      Spearman_idle_6: 7779223920684408973
+      Spearman_idle_60: -7785958451802319301
+      Spearman_idle_61: 1008919235606500813
+      Spearman_idle_62: -111676100077637337
+      Spearman_idle_63: -5869112120273661693
+      Spearman_idle_7: 7116132620966434614
+      Spearman_idle_8: 6209625541314003426
+      Spearman_idle_9: 1372457500406597226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

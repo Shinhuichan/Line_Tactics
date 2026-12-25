@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 75fb4e574d0b93c41b031107f5c5aaaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7057950728570134822
+    second: Slave_idle_0
+  - first:
+      213: -5488945594765882910
+    second: Slave_idle_1
+  - first:
+      213: 6589530706902079814
+    second: Slave_idle_2
+  - first:
+      213: 7658382463916721333
+    second: Slave_idle_3
+  - first:
+      213: -4323837289958005328
+    second: Slave_idle_4
+  - first:
+      213: -5081566400472622482
+    second: Slave_idle_5
+  - first:
+      213: 1119327865488004321
+    second: Slave_idle_6
+  - first:
+      213: 1522365736648966424
+    second: Slave_idle_7
+  - first:
+      213: 3112343189364935975
+    second: Slave_idle_8
+  - first:
+      213: 979621177431812049
+    second: Slave_idle_9
+  - first:
+      213: -4499151767433811442
+    second: Slave_idle_10
+  - first:
+      213: 6272867162416953143
+    second: Slave_idle_11
+  - first:
+      213: -3272585403348818370
+    second: Slave_idle_12
+  - first:
+      213: 316990238857365018
+    second: Slave_idle_13
+  - first:
+      213: -4396447562500314676
+    second: Slave_idle_14
+  - first:
+      213: -9066524575692949869
+    second: Slave_idle_15
+  - first:
+      213: -1543093694027045319
+    second: Slave_idle_16
+  - first:
+      213: -522324386402668173
+    second: Slave_idle_17
+  - first:
+      213: 5296735786853931281
+    second: Slave_idle_18
+  - first:
+      213: 1590183516486704886
+    second: Slave_idle_19
+  - first:
+      213: -3344657034962011411
+    second: Slave_idle_20
+  - first:
+      213: -2056943239418471471
+    second: Slave_idle_21
+  - first:
+      213: 7031316849715652523
+    second: Slave_idle_22
+  - first:
+      213: 5915269477389872614
+    second: Slave_idle_23
+  - first:
+      213: 1282964798767917762
+    second: Slave_idle_24
+  - first:
+      213: 3092165216057786618
+    second: Slave_idle_25
+  - first:
+      213: 5281085074860290390
+    second: Slave_idle_26
+  - first:
+      213: 5763958067094702297
+    second: Slave_idle_27
+  - first:
+      213: 391604001324197668
+    second: Slave_idle_28
+  - first:
+      213: -4638066053111156977
+    second: Slave_idle_29
+  - first:
+      213: 4676388635595041681
+    second: Slave_idle_30
+  - first:
+      213: 7309456738111944419
+    second: Slave_idle_31
+  - first:
+      213: -76193250570786749
+    second: Slave_idle_32
+  - first:
+      213: -3008497729839550202
+    second: Slave_idle_33
+  - first:
+      213: -5368574445934919457
+    second: Slave_idle_34
+  - first:
+      213: -5256802579237274662
+    second: Slave_idle_35
+  - first:
+      213: 7762436461724849329
+    second: Slave_idle_36
+  - first:
+      213: 7449988174062055950
+    second: Slave_idle_37
+  - first:
+      213: 6266746926112726067
+    second: Slave_idle_38
+  - first:
+      213: -8992549562288115304
+    second: Slave_idle_39
+  - first:
+      213: -6939383414220239939
+    second: Slave_idle_40
+  - first:
+      213: -3701144046406196399
+    second: Slave_idle_41
+  - first:
+      213: -3782296096288034378
+    second: Slave_idle_42
+  - first:
+      213: -5828015972781563904
+    second: Slave_idle_43
+  - first:
+      213: 5442213960482754377
+    second: Slave_idle_44
+  - first:
+      213: -8263907931343353631
+    second: Slave_idle_45
+  - first:
+      213: -4158734920745972590
+    second: Slave_idle_46
+  - first:
+      213: -6135522134445431501
+    second: Slave_idle_47
+  - first:
+      213: -2508706480842896698
+    second: Slave_idle_48
+  - first:
+      213: 4986040279362750694
+    second: Slave_idle_49
+  - first:
+      213: 8517956330940899008
+    second: Slave_idle_50
+  - first:
+      213: 5852316838162909743
+    second: Slave_idle_51
+  - first:
+      213: -3394365777293160703
+    second: Slave_idle_52
+  - first:
+      213: -8910453889331474841
+    second: Slave_idle_53
+  - first:
+      213: 4122843780604665720
+    second: Slave_idle_54
+  - first:
+      213: 6599865641604899893
+    second: Slave_idle_55
+  - first:
+      213: 3032702071925508044
+    second: Slave_idle_56
+  - first:
+      213: -646136742907490673
+    second: Slave_idle_57
+  - first:
+      213: -582999506913873356
+    second: Slave_idle_58
+  - first:
+      213: -3023186954907340060
+    second: Slave_idle_59
+  - first:
+      213: -3196942722694872335
+    second: Slave_idle_60
+  - first:
+      213: 6198056805315419522
+    second: Slave_idle_61
+  - first:
+      213: -4584426791294234688
+    second: Slave_idle_62
+  - first:
+      213: 3227182686428400158
+    second: Slave_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slave_idle_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1152
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade1e5df43f1d0e90800000000000000
+      internalID: -7057950728570134822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1152
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9c880301953d3b0800000000000000
+      internalID: -5488945594765882910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_2
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1152
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6495d6dd347b27b50800000000000000
+      internalID: 6589530706902079814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_3
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1152
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b446db664a084a60800000000000000
+      internalID: 7658382463916721333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_4
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1152
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b52779b4e4aef3c0800000000000000
+      internalID: -4323837289958005328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_5
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1152
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ad4453846aa79b0800000000000000
+      internalID: -5081566400472622482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1152
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4db9163c6a88f00800000000000000
+      internalID: 1119327865488004321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1152
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81100375297802510800000000000000
+      internalID: 1522365736648966424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_8
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 991
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d043d04a3413b20800000000000000
+      internalID: 3112343189364935975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_9
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 991
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7e5474540589d00800000000000000
+      internalID: 979621177431812049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_10
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 991
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a69871e4dcf81c0800000000000000
+      internalID: -4499151767433811442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_11
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 991
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737331bf273bd0750800000000000000
+      internalID: 6272867162416953143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_12
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 991
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36e3402ae07592d0800000000000000
+      internalID: -3272585403348818370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_13
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 991
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a160c5851fc266400800000000000000
+      internalID: 316990238857365018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 991
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9698b3c3eacf2c0800000000000000
+      internalID: -4396447562500314676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 991
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396f8765feb3d2280800000000000000
+      internalID: -9066524575692949869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 831
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9366f500674d59ae0800000000000000
+      internalID: -1543093694027045319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 831
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371f1faecb450c8f0800000000000000
+      internalID: -522324386402668173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_18
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 831
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11917848229c18940800000000000000
+      internalID: 5296735786853931281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_19
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 831
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe1fdbab77711610800000000000000
+      internalID: 1590183516486704886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_20
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 831
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deaf39fb5246591d0800000000000000
+      internalID: -3344657034962011411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_21
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 831
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db125b95054473e0800000000000000
+      internalID: -2056943239418471471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 831
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7258adb61449160800000000000000
+      internalID: 7031316849715652523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 831
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eda88ecf32471250800000000000000
+      internalID: 5915269477389872614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_24
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 671
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca64e1efa10ec110800000000000000
+      internalID: 1282964798767917762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_25
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 671
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af081f981e399ea20800000000000000
+      internalID: 3092165216057786618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_26
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 671
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6513aab25ee2a4940800000000000000
+      internalID: 5281085074860290390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_27
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 671
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d84d61c251bdff40800000000000000
+      internalID: 5763958067094702297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_28
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 671
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427ec8fa3c14f6500800000000000000
+      internalID: 391604001324197668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_29
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 671
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fe28b8f7742afb0800000000000000
+      internalID: -4638066053111156977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 671
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19be05000bed5e040800000000000000
+      internalID: 4676388635595041681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 671
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e67f381d28607560800000000000000
+      internalID: 7309456738111944419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_32
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 512
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348227d64ae41fef0800000000000000
+      internalID: -76193250570786749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_33
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 512
+        width: 47
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6013851214baf36d0800000000000000
+      internalID: -3008497729839550202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_34
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 512
+        width: 47
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd04fcf3cfdfe75b0800000000000000
+      internalID: -5368574445934919457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_35
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 512
+        width: 47
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb743ae7e51c07b0800000000000000
+      internalID: -5256802579237274662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_36
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 512
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b456a4b5d6b9bb60800000000000000
+      internalID: 7762436461724849329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_37
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 512
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0274d7c5cca36760800000000000000
+      internalID: 7449988174062055950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 512
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c583c6025f7f650800000000000000
+      internalID: 6266746926112726067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 512
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891f8b251db043380800000000000000
+      internalID: -8992549562288115304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_40
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 351
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb4a2b1d8b52bf90800000000000000
+      internalID: -6939383414220239939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_41
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 351
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153286b6915e2acc0800000000000000
+      internalID: -3701144046406196399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_42
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 351
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1b7696db5928bc0800000000000000
+      internalID: -3782296096288034378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_43
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 351
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0006d05d95abe1fa0800000000000000
+      internalID: -5828015972781563904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_44
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 351
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f0f3253c0a68b40800000000000000
+      internalID: 5442213960482754377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_45
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 351
+        width: 44
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e80fbf3583b05d80800000000000000
+      internalID: -8263907931343353631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 351
+        width: 44
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c8ced9f943946c0800000000000000
+      internalID: -4158734920745972590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 351
+        width: 44
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33565d8402f3adaa0800000000000000
+      internalID: -6135522134445431501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_48
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 191
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca83a35fb84f2dd0800000000000000
+      internalID: -2508706480842896698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_49
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 191
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8c4378739f13540800000000000000
+      internalID: 4986040279362750694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_50
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 191
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce9506272cd53670800000000000000
+      internalID: 8517956330940899008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_51
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 191
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2accbb482b973150800000000000000
+      internalID: 5852316838162909743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_52
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 191
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fc2b64f4ac4e0d0800000000000000
+      internalID: -3394365777293160703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_53
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 191
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e46e2b565b75480800000000000000
+      internalID: -8910453889331474841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 191
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f9e5f1398473930800000000000000
+      internalID: 4122843780604665720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 191
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5346a2d55de679b50800000000000000
+      internalID: 6599865641604899893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_56
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 31
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc706ba6772561a20800000000000000
+      internalID: 3032702071925508044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 31
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ecba24e067807f0800000000000000
+      internalID: -646136742907490673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_58
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 31
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432bb2e8905c8e7f0800000000000000
+      internalID: -582999506913873356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_59
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 31
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e237276b7b7b06d0800000000000000
+      internalID: -3023186954907340060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_60
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 31
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f28086288d22a3d0800000000000000
+      internalID: -3196942722694872335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_61
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 31
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d948263dbe30650800000000000000
+      internalID: 6198056805315419522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 31
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf8f166f18d060c0800000000000000
+      internalID: -4584426791294234688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slave_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 31
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a0bd11e8149cc20800000000000000
+      internalID: 3227182686428400158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slave_idle_0: -7057950728570134822
+      Slave_idle_1: -5488945594765882910
+      Slave_idle_10: -4499151767433811442
+      Slave_idle_11: 6272867162416953143
+      Slave_idle_12: -3272585403348818370
+      Slave_idle_13: 316990238857365018
+      Slave_idle_14: -4396447562500314676
+      Slave_idle_15: -9066524575692949869
+      Slave_idle_16: -1543093694027045319
+      Slave_idle_17: -522324386402668173
+      Slave_idle_18: 5296735786853931281
+      Slave_idle_19: 1590183516486704886
+      Slave_idle_2: 6589530706902079814
+      Slave_idle_20: -3344657034962011411
+      Slave_idle_21: -2056943239418471471
+      Slave_idle_22: 7031316849715652523
+      Slave_idle_23: 5915269477389872614
+      Slave_idle_24: 1282964798767917762
+      Slave_idle_25: 3092165216057786618
+      Slave_idle_26: 5281085074860290390
+      Slave_idle_27: 5763958067094702297
+      Slave_idle_28: 391604001324197668
+      Slave_idle_29: -4638066053111156977
+      Slave_idle_3: 7658382463916721333
+      Slave_idle_30: 4676388635595041681
+      Slave_idle_31: 7309456738111944419
+      Slave_idle_32: -76193250570786749
+      Slave_idle_33: -3008497729839550202
+      Slave_idle_34: -5368574445934919457
+      Slave_idle_35: -5256802579237274662
+      Slave_idle_36: 7762436461724849329
+      Slave_idle_37: 7449988174062055950
+      Slave_idle_38: 6266746926112726067
+      Slave_idle_39: -8992549562288115304
+      Slave_idle_4: -4323837289958005328
+      Slave_idle_40: -6939383414220239939
+      Slave_idle_41: -3701144046406196399
+      Slave_idle_42: -3782296096288034378
+      Slave_idle_43: -5828015972781563904
+      Slave_idle_44: 5442213960482754377
+      Slave_idle_45: -8263907931343353631
+      Slave_idle_46: -4158734920745972590
+      Slave_idle_47: -6135522134445431501
+      Slave_idle_48: -2508706480842896698
+      Slave_idle_49: 4986040279362750694
+      Slave_idle_5: -5081566400472622482
+      Slave_idle_50: 8517956330940899008
+      Slave_idle_51: 5852316838162909743
+      Slave_idle_52: -3394365777293160703
+      Slave_idle_53: -8910453889331474841
+      Slave_idle_54: 4122843780604665720
+      Slave_idle_55: 6599865641604899893
+      Slave_idle_56: 3032702071925508044
+      Slave_idle_57: -646136742907490673
+      Slave_idle_58: -582999506913873356
+      Slave_idle_59: -3023186954907340060
+      Slave_idle_6: 1119327865488004321
+      Slave_idle_60: -3196942722694872335
+      Slave_idle_61: 6198056805315419522
+      Slave_idle_62: -4584426791294234688
+      Slave_idle_63: 3227182686428400158
+      Slave_idle_7: 1522365736648966424
+      Slave_idle_8: 3112343189364935975
+      Slave_idle_9: 979621177431812049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -49,6 +49,8 @@ public class UpgradeData : ScriptableObject
     public int oilCost;
     public float researchTime; 
     public List<UpgradeData> preRequisites; 
+    public List<UpgradeData> excludes;   // 둘 중 하나만 고르는 교리
+    public bool needsOutpost;            // 거점이 있어야 열린다
 
     [Header("효과 설정")]
     public UpgradeTargetType targetType;

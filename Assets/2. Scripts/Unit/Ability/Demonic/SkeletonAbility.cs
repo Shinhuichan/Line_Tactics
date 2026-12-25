@@ -13,6 +13,7 @@ public class SkeletonAbility : UnitAbility
     public bool isBuffed = false;           
 
     private bool isMasterDead = false;
+    [System.NonSerialized] public bool independent; // 교리와 뼈의 성벽으로 일어난 해골병
 
     public override void Initialize(UnitController unit)
     {
@@ -20,6 +21,7 @@ public class SkeletonAbility : UnitAbility
         isMasterDead = false;
         forcedTarget = null;
         isBuffed = false;
+        independent = false;
     }
 
     public void SetMaster(UnitController master)
@@ -30,6 +32,8 @@ public class SkeletonAbility : UnitAbility
 
     public override void OnUpdate()
     {
+        if (independent) return;
+
         // 마스터 사망 처리
         if (isMasterDead || masterUnit == null || masterUnit.isDead)
         {
@@ -39,7 +43,7 @@ public class SkeletonAbility : UnitAbility
         }
 
         // 1. 강제 타겟(적)이 있는 경우 - 공격 이동
-        if (forcedTarget != null && forcedTarget.activeInHierarchy)
+        if (forcedTarget != null && forcedTarget.activeInHierarchy && !masterUnit.Obeying) // 주인이 명령대로 가면 따라간다
         {
             // 🌟 [핵심 수정] 테두리 거리 계산 로직
             Vector3 targetPos = forcedTarget.transform.position;

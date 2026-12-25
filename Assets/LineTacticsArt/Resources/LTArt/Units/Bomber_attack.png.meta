@@ -1,0 +1,7943 @@
+fileFormatVersion: 2
+guid: 4a5303f61dcb1714485de7696cbf9c38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -675147562944657994
+    second: Bomber_attack_0
+  - first:
+      213: 5983460722606575777
+    second: Bomber_attack_1
+  - first:
+      213: -4748903157933541167
+    second: Bomber_attack_2
+  - first:
+      213: -8919039109086157158
+    second: Bomber_attack_3
+  - first:
+      213: -2687981208727310820
+    second: Bomber_attack_4
+  - first:
+      213: -3059493300011621470
+    second: Bomber_attack_5
+  - first:
+      213: -3649649392592027249
+    second: Bomber_attack_6
+  - first:
+      213: 7988643101307958064
+    second: Bomber_attack_7
+  - first:
+      213: -9166386289996380222
+    second: Bomber_attack_8
+  - first:
+      213: 6973806460257421168
+    second: Bomber_attack_9
+  - first:
+      213: -5737169074108981265
+    second: Bomber_attack_10
+  - first:
+      213: 6456022248266990308
+    second: Bomber_attack_11
+  - first:
+      213: 6616229107140152080
+    second: Bomber_attack_12
+  - first:
+      213: 3242034309253640659
+    second: Bomber_attack_13
+  - first:
+      213: 6727628891844184497
+    second: Bomber_attack_14
+  - first:
+      213: -1581731392076439032
+    second: Bomber_attack_15
+  - first:
+      213: 1996270392668979061
+    second: Bomber_attack_16
+  - first:
+      213: -3868567099221162424
+    second: Bomber_attack_17
+  - first:
+      213: 1490116052868564643
+    second: Bomber_attack_18
+  - first:
+      213: -6373950594819086806
+    second: Bomber_attack_19
+  - first:
+      213: -3680755428568115362
+    second: Bomber_attack_20
+  - first:
+      213: -8555628154110690166
+    second: Bomber_attack_21
+  - first:
+      213: 4542468970967870211
+    second: Bomber_attack_22
+  - first:
+      213: -7636161833064386617
+    second: Bomber_attack_23
+  - first:
+      213: 3725518215441316207
+    second: Bomber_attack_24
+  - first:
+      213: -344221272944653550
+    second: Bomber_attack_25
+  - first:
+      213: 8276165050748091917
+    second: Bomber_attack_26
+  - first:
+      213: -4365027823321399508
+    second: Bomber_attack_27
+  - first:
+      213: 3226120898902623025
+    second: Bomber_attack_28
+  - first:
+      213: -1832036889226654496
+    second: Bomber_attack_29
+  - first:
+      213: 5170965437693977199
+    second: Bomber_attack_30
+  - first:
+      213: 5043448091855410575
+    second: Bomber_attack_31
+  - first:
+      213: 149983429748483191
+    second: Bomber_attack_32
+  - first:
+      213: -5464417002424011560
+    second: Bomber_attack_33
+  - first:
+      213: 8190512003627353398
+    second: Bomber_attack_34
+  - first:
+      213: -5158414855695830065
+    second: Bomber_attack_35
+  - first:
+      213: -1038645547844351364
+    second: Bomber_attack_36
+  - first:
+      213: -5988053296421150589
+    second: Bomber_attack_37
+  - first:
+      213: 5090012352594904839
+    second: Bomber_attack_38
+  - first:
+      213: -5942551880304670441
+    second: Bomber_attack_39
+  - first:
+      213: 4485771324752584484
+    second: Bomber_attack_40
+  - first:
+      213: 5223391818910339978
+    second: Bomber_attack_41
+  - first:
+      213: -5984843950548459408
+    second: Bomber_attack_42
+  - first:
+      213: -6515840435681816414
+    second: Bomber_attack_43
+  - first:
+      213: -7991095474216593350
+    second: Bomber_attack_44
+  - first:
+      213: 8772427011787088241
+    second: Bomber_attack_45
+  - first:
+      213: 6422933847732458888
+    second: Bomber_attack_46
+  - first:
+      213: 3149502571833334776
+    second: Bomber_attack_47
+  - first:
+      213: 4817314191714035335
+    second: Bomber_attack_48
+  - first:
+      213: -1235926569620328067
+    second: Bomber_attack_49
+  - first:
+      213: 1098644948123716927
+    second: Bomber_attack_50
+  - first:
+      213: 6029529741341392192
+    second: Bomber_attack_51
+  - first:
+      213: 4832315125905697689
+    second: Bomber_attack_52
+  - first:
+      213: 9182865137720399779
+    second: Bomber_attack_53
+  - first:
+      213: -2226028175589715818
+    second: Bomber_attack_54
+  - first:
+      213: -7006349034732274792
+    second: Bomber_attack_55
+  - first:
+      213: -4617008051341137515
+    second: Bomber_attack_56
+  - first:
+      213: 3577646001212785757
+    second: Bomber_attack_57
+  - first:
+      213: -4909336646861537803
+    second: Bomber_attack_58
+  - first:
+      213: 1960370294105762447
+    second: Bomber_attack_59
+  - first:
+      213: -9095367086669060259
+    second: Bomber_attack_60
+  - first:
+      213: -179100595711276632
+    second: Bomber_attack_61
+  - first:
+      213: 2416729798637588545
+    second: Bomber_attack_62
+  - first:
+      213: 3960828354725769379
+    second: Bomber_attack_63
+  - first:
+      213: 2387534036592449040
+    second: Bomber_attack_64
+  - first:
+      213: -1288566681225803059
+    second: Bomber_attack_65
+  - first:
+      213: 6085256600402426700
+    second: Bomber_attack_66
+  - first:
+      213: -1220250529769185015
+    second: Bomber_attack_67
+  - first:
+      213: 1344748088674154086
+    second: Bomber_attack_68
+  - first:
+      213: -6481300465266199829
+    second: Bomber_attack_69
+  - first:
+      213: 7605243917271107205
+    second: Bomber_attack_70
+  - first:
+      213: -4032810845332142422
+    second: Bomber_attack_71
+  - first:
+      213: 4251703480347809455
+    second: Bomber_attack_72
+  - first:
+      213: 7825432928760583596
+    second: Bomber_attack_73
+  - first:
+      213: 2411441581570513181
+    second: Bomber_attack_74
+  - first:
+      213: -5346464569369055630
+    second: Bomber_attack_75
+  - first:
+      213: -9171538727962491140
+    second: Bomber_attack_76
+  - first:
+      213: 3253072741981612715
+    second: Bomber_attack_77
+  - first:
+      213: -7420266302730853497
+    second: Bomber_attack_78
+  - first:
+      213: -4103983981719597606
+    second: Bomber_attack_79
+  - first:
+      213: -2951146266410877006
+    second: Bomber_attack_80
+  - first:
+      213: 8035507262540055451
+    second: Bomber_attack_81
+  - first:
+      213: -6820765496944006777
+    second: Bomber_attack_82
+  - first:
+      213: 5672257702873244920
+    second: Bomber_attack_83
+  - first:
+      213: 7661699754615236358
+    second: Bomber_attack_84
+  - first:
+      213: -84700301048564774
+    second: Bomber_attack_85
+  - first:
+      213: 7329429953817738342
+    second: Bomber_attack_86
+  - first:
+      213: 2554380049944640698
+    second: Bomber_attack_87
+  - first:
+      213: -2671475199493226514
+    second: Bomber_attack_88
+  - first:
+      213: 3798882069614343305
+    second: Bomber_attack_89
+  - first:
+      213: 8933478787831320372
+    second: Bomber_attack_90
+  - first:
+      213: -8390759511770995102
+    second: Bomber_attack_91
+  - first:
+      213: 6206020853708550798
+    second: Bomber_attack_92
+  - first:
+      213: -2404815980598705320
+    second: Bomber_attack_93
+  - first:
+      213: 8704696997726283193
+    second: Bomber_attack_94
+  - first:
+      213: -1953063803828453723
+    second: Bomber_attack_95
+  - first:
+      213: 2883411249143032475
+    second: Bomber_attack_96
+  - first:
+      213: -5058952759009536236
+    second: Bomber_attack_97
+  - first:
+      213: 8261747862714887351
+    second: Bomber_attack_98
+  - first:
+      213: 2232080522915745811
+    second: Bomber_attack_99
+  - first:
+      213: 4403698199283213068
+    second: Bomber_attack_100
+  - first:
+      213: 991734296178863477
+    second: Bomber_attack_101
+  - first:
+      213: 152964459970150244
+    second: Bomber_attack_102
+  - first:
+      213: -5613499929866009064
+    second: Bomber_attack_103
+  - first:
+      213: 3695845523361679210
+    second: Bomber_attack_104
+  - first:
+      213: -4824194266657711041
+    second: Bomber_attack_105
+  - first:
+      213: 5878490555762833918
+    second: Bomber_attack_106
+  - first:
+      213: -2187725524401121506
+    second: Bomber_attack_107
+  - first:
+      213: -8969741958822551250
+    second: Bomber_attack_108
+  - first:
+      213: 9213375926217165247
+    second: Bomber_attack_109
+  - first:
+      213: -3138352050524295001
+    second: Bomber_attack_110
+  - first:
+      213: -7820094743009725178
+    second: Bomber_attack_111
+  - first:
+      213: 3699730973955239032
+    second: Bomber_attack_112
+  - first:
+      213: -8258213980832085643
+    second: Bomber_attack_113
+  - first:
+      213: 5904484170981242805
+    second: Bomber_attack_114
+  - first:
+      213: -5742796167719922003
+    second: Bomber_attack_115
+  - first:
+      213: 2146621815322279888
+    second: Bomber_attack_116
+  - first:
+      213: -598760666008688226
+    second: Bomber_attack_117
+  - first:
+      213: 8107848624924994392
+    second: Bomber_attack_118
+  - first:
+      213: -5740722822949194232
+    second: Bomber_attack_119
+  - first:
+      213: -3487125111478588201
+    second: Bomber_attack_120
+  - first:
+      213: -7619807022008031073
+    second: Bomber_attack_121
+  - first:
+      213: -4830693857146642612
+    second: Bomber_attack_122
+  - first:
+      213: 511741787948702704
+    second: Bomber_attack_123
+  - first:
+      213: -7073786150134433435
+    second: Bomber_attack_124
+  - first:
+      213: 1194423580283474380
+    second: Bomber_attack_125
+  - first:
+      213: -8386225845612604551
+    second: Bomber_attack_126
+  - first:
+      213: 6605220429660354363
+    second: Bomber_attack_127
+  - first:
+      213: 905914836001422208
+    second: Bomber_attack_128
+  - first:
+      213: -6611997544776355027
+    second: Bomber_attack_129
+  - first:
+      213: 3048583593489896070
+    second: Bomber_attack_130
+  - first:
+      213: -7806046160645467843
+    second: Bomber_attack_131
+  - first:
+      213: 5462799938632413936
+    second: Bomber_attack_132
+  - first:
+      213: -355277637543201255
+    second: Bomber_attack_133
+  - first:
+      213: 7680773892763929092
+    second: Bomber_attack_134
+  - first:
+      213: -6707244861173390232
+    second: Bomber_attack_135
+  - first:
+      213: -6828212907718335565
+    second: Bomber_attack_136
+  - first:
+      213: 1005337801131527527
+    second: Bomber_attack_137
+  - first:
+      213: 7428391056661425096
+    second: Bomber_attack_138
+  - first:
+      213: 957893187100878063
+    second: Bomber_attack_139
+  - first:
+      213: -4565039274570620728
+    second: Bomber_attack_140
+  - first:
+      213: 1139485137477037949
+    second: Bomber_attack_141
+  - first:
+      213: -47426215463444414
+    second: Bomber_attack_142
+  - first:
+      213: 9009500845281976239
+    second: Bomber_attack_143
+  - first:
+      213: -5842229666058881425
+    second: Bomber_attack_144
+  - first:
+      213: -1118246628221621330
+    second: Bomber_attack_145
+  - first:
+      213: -8318110015799456058
+    second: Bomber_attack_146
+  - first:
+      213: -7022904997453208154
+    second: Bomber_attack_147
+  - first:
+      213: 8502687866117959595
+    second: Bomber_attack_148
+  - first:
+      213: -3393227508897429603
+    second: Bomber_attack_149
+  - first:
+      213: -4354837941291209637
+    second: Bomber_attack_150
+  - first:
+      213: -6809283219133934746
+    second: Bomber_attack_151
+  - first:
+      213: 6151038842776523586
+    second: Bomber_attack_152
+  - first:
+      213: -2586893479522036306
+    second: Bomber_attack_153
+  - first:
+      213: 8636010467126527631
+    second: Bomber_attack_154
+  - first:
+      213: 5210522295583980114
+    second: Bomber_attack_155
+  - first:
+      213: -8008080823187459392
+    second: Bomber_attack_156
+  - first:
+      213: -951322450058215394
+    second: Bomber_attack_157
+  - first:
+      213: -7393457105865133138
+    second: Bomber_attack_158
+  - first:
+      213: 4583733775751422550
+    second: Bomber_attack_159
+  - first:
+      213: -8632403873781825616
+    second: Bomber_attack_160
+  - first:
+      213: 1377552229531410516
+    second: Bomber_attack_161
+  - first:
+      213: -1686496123204802658
+    second: Bomber_attack_162
+  - first:
+      213: -605320033444062475
+    second: Bomber_attack_163
+  - first:
+      213: 4538409166947170355
+    second: Bomber_attack_164
+  - first:
+      213: 6854775910473428732
+    second: Bomber_attack_165
+  - first:
+      213: -4932294720484154181
+    second: Bomber_attack_166
+  - first:
+      213: -8551692447192152477
+    second: Bomber_attack_167
+  - first:
+      213: 1990816455812590436
+    second: Bomber_attack_168
+  - first:
+      213: -887224002938527904
+    second: Bomber_attack_169
+  - first:
+      213: -7358088224564058728
+    second: Bomber_attack_170
+  - first:
+      213: -4903398439172846046
+    second: Bomber_attack_171
+  - first:
+      213: 7690158383754017415
+    second: Bomber_attack_172
+  - first:
+      213: 3718142824895554433
+    second: Bomber_attack_173
+  - first:
+      213: 5370446451241935407
+    second: Bomber_attack_174
+  - first:
+      213: 6824288266729354429
+    second: Bomber_attack_175
+  - first:
+      213: 9199942588288991477
+    second: Bomber_attack_176
+  - first:
+      213: -7382138773674138851
+    second: Bomber_attack_177
+  - first:
+      213: -5242780728454646616
+    second: Bomber_attack_178
+  - first:
+      213: 7742465322575132833
+    second: Bomber_attack_179
+  - first:
+      213: 4984334684014563425
+    second: Bomber_attack_180
+  - first:
+      213: 3434729240965586721
+    second: Bomber_attack_181
+  - first:
+      213: 4486819724958434150
+    second: Bomber_attack_182
+  - first:
+      213: 4864076245266073215
+    second: Bomber_attack_183
+  - first:
+      213: -4112183340415684033
+    second: Bomber_attack_184
+  - first:
+      213: -2227311869644264114
+    second: Bomber_attack_185
+  - first:
+      213: -5337160721460981630
+    second: Bomber_attack_186
+  - first:
+      213: -1689191891180295122
+    second: Bomber_attack_187
+  - first:
+      213: 3458864093316783429
+    second: Bomber_attack_188
+  - first:
+      213: 717725239220692418
+    second: Bomber_attack_189
+  - first:
+      213: -2572945159133416219
+    second: Bomber_attack_190
+  - first:
+      213: 2974056163756981961
+    second: Bomber_attack_191
+  - first:
+      213: 8348758776597118427
+    second: Bomber_attack_192
+  - first:
+      213: -2932659428465793580
+    second: Bomber_attack_193
+  - first:
+      213: -1059335761088133064
+    second: Bomber_attack_194
+  - first:
+      213: 5443485596742114427
+    second: Bomber_attack_195
+  - first:
+      213: -3177089311430606407
+    second: Bomber_attack_196
+  - first:
+      213: -2133196648428841392
+    second: Bomber_attack_197
+  - first:
+      213: -2090662212838241237
+    second: Bomber_attack_198
+  - first:
+      213: -2444893361171493424
+    second: Bomber_attack_199
+  - first:
+      213: -2499501528978838360
+    second: Bomber_attack_200
+  - first:
+      213: 7378221597233726529
+    second: Bomber_attack_201
+  - first:
+      213: -2770684562656192529
+    second: Bomber_attack_202
+  - first:
+      213: -8836105790373175672
+    second: Bomber_attack_203
+  - first:
+      213: 896265471468854589
+    second: Bomber_attack_204
+  - first:
+      213: -2246210286034393393
+    second: Bomber_attack_205
+  - first:
+      213: 3902202649788769968
+    second: Bomber_attack_206
+  - first:
+      213: -2429763171644549891
+    second: Bomber_attack_207
+  - first:
+      213: -3093923693071759035
+    second: Bomber_attack_208
+  - first:
+      213: 3349588855557617324
+    second: Bomber_attack_209
+  - first:
+      213: 6801796538736928531
+    second: Bomber_attack_210
+  - first:
+      213: 5042787190923570569
+    second: Bomber_attack_211
+  - first:
+      213: -2665362579193547695
+    second: Bomber_attack_212
+  - first:
+      213: 6088217058411636497
+    second: Bomber_attack_213
+  - first:
+      213: 2333010805889485731
+    second: Bomber_attack_214
+  - first:
+      213: 7411034791667336809
+    second: Bomber_attack_215
+  - first:
+      213: -5022501920146406692
+    second: Bomber_attack_216
+  - first:
+      213: -4207058471245394998
+    second: Bomber_attack_217
+  - first:
+      213: -6961359529274567774
+    second: Bomber_attack_218
+  - first:
+      213: -5823967108777828673
+    second: Bomber_attack_219
+  - first:
+      213: 5770351644738868477
+    second: Bomber_attack_220
+  - first:
+      213: -6803143561697775339
+    second: Bomber_attack_221
+  - first:
+      213: -4700092622876044904
+    second: Bomber_attack_222
+  - first:
+      213: 6106409259525978450
+    second: Bomber_attack_223
+  - first:
+      213: -6414701852422278894
+    second: Bomber_attack_224
+  - first:
+      213: 6569790176977065242
+    second: Bomber_attack_225
+  - first:
+      213: 2593257938657439263
+    second: Bomber_attack_226
+  - first:
+      213: 6244512658189631639
+    second: Bomber_attack_227
+  - first:
+      213: 4494217649301987307
+    second: Bomber_attack_228
+  - first:
+      213: -2909233103935459023
+    second: Bomber_attack_229
+  - first:
+      213: -8500422818758913186
+    second: Bomber_attack_230
+  - first:
+      213: 4354600809400204581
+    second: Bomber_attack_231
+  - first:
+      213: -2667518032676356118
+    second: Bomber_attack_232
+  - first:
+      213: 8718848165789179562
+    second: Bomber_attack_233
+  - first:
+      213: -4258838580200223428
+    second: Bomber_attack_234
+  - first:
+      213: 2542031565265414185
+    second: Bomber_attack_235
+  - first:
+      213: 4413055122007681891
+    second: Bomber_attack_236
+  - first:
+      213: 3256191945396860721
+    second: Bomber_attack_237
+  - first:
+      213: 5595556090805340668
+    second: Bomber_attack_238
+  - first:
+      213: -8555380621534352979
+    second: Bomber_attack_239
+  - first:
+      213: 1287210487795318602
+    second: Bomber_attack_240
+  - first:
+      213: -4397705140719169042
+    second: Bomber_attack_241
+  - first:
+      213: -1105920011219894396
+    second: Bomber_attack_242
+  - first:
+      213: 8563914653247128528
+    second: Bomber_attack_243
+  - first:
+      213: -4206058526688948436
+    second: Bomber_attack_244
+  - first:
+      213: -2350779819736334247
+    second: Bomber_attack_245
+  - first:
+      213: -8353233395224280581
+    second: Bomber_attack_246
+  - first:
+      213: -2498536580319626397
+    second: Bomber_attack_247
+  - first:
+      213: 4614886573643397346
+    second: Bomber_attack_248
+  - first:
+      213: -7161811928467443623
+    second: Bomber_attack_249
+  - first:
+      213: -7781186243470242006
+    second: Bomber_attack_250
+  - first:
+      213: 1347370373274909683
+    second: Bomber_attack_251
+  - first:
+      213: 9216988490567358089
+    second: Bomber_attack_252
+  - first:
+      213: -7174299652439762258
+    second: Bomber_attack_253
+  - first:
+      213: 7035606625300467816
+    second: Bomber_attack_254
+  - first:
+      213: -5250813508046106321
+    second: Bomber_attack_255
+  - first:
+      213: -3967529691776849931
+    second: Bomber_attack_256
+  - first:
+      213: 7344783713843270338
+    second: Bomber_attack_257
+  - first:
+      213: -3045138146241085342
+    second: Bomber_attack_258
+  - first:
+      213: 4359943914992878482
+    second: Bomber_attack_259
+  - first:
+      213: -6574690556389058406
+    second: Bomber_attack_260
+  - first:
+      213: 1372556453800434896
+    second: Bomber_attack_261
+  - first:
+      213: -885999279394548287
+    second: Bomber_attack_262
+  - first:
+      213: -1662245036214910512
+    second: Bomber_attack_263
+  - first:
+      213: 6203795901495255248
+    second: Bomber_attack_264
+  - first:
+      213: -8988635684123424071
+    second: Bomber_attack_265
+  - first:
+      213: -1922055144145521277
+    second: Bomber_attack_266
+  - first:
+      213: 155269921151161238
+    second: Bomber_attack_267
+  - first:
+      213: -2168166610045277434
+    second: Bomber_attack_268
+  - first:
+      213: 838071087112020853
+    second: Bomber_attack_269
+  - first:
+      213: 5036816379925954008
+    second: Bomber_attack_270
+  - first:
+      213: -7681907375870994019
+    second: Bomber_attack_271
+  - first:
+      213: -858202665024462100
+    second: Bomber_attack_272
+  - first:
+      213: -2792830391154980369
+    second: Bomber_attack_273
+  - first:
+      213: -4066926916274928502
+    second: Bomber_attack_274
+  - first:
+      213: 3948784800281309797
+    second: Bomber_attack_275
+  - first:
+      213: 2227489769149657472
+    second: Bomber_attack_276
+  - first:
+      213: 1299741710263870547
+    second: Bomber_attack_277
+  - first:
+      213: 6925176441907621036
+    second: Bomber_attack_278
+  - first:
+      213: 2841428855839329151
+    second: Bomber_attack_279
+  - first:
+      213: -3282354602051803108
+    second: Bomber_attack_280
+  - first:
+      213: 6768759758967808988
+    second: Bomber_attack_281
+  - first:
+      213: 8482408729881598559
+    second: Bomber_attack_282
+  - first:
+      213: -743115056220323606
+    second: Bomber_attack_283
+  - first:
+      213: 9058784747675767287
+    second: Bomber_attack_284
+  - first:
+      213: -2657932656945294620
+    second: Bomber_attack_285
+  - first:
+      213: -1786056428259761010
+    second: Bomber_attack_286
+  - first:
+      213: 3243244110310673993
+    second: Bomber_attack_287
+  - first:
+      213: 3604357126339287587
+    second: Bomber_attack_288
+  - first:
+      213: -8291863993491089018
+    second: Bomber_attack_289
+  - first:
+      213: 7884194047013793535
+    second: Bomber_attack_290
+  - first:
+      213: -8595787724729330365
+    second: Bomber_attack_291
+  - first:
+      213: 1679383190500827918
+    second: Bomber_attack_292
+  - first:
+      213: -8843498593053116262
+    second: Bomber_attack_293
+  - first:
+      213: 909215085621625297
+    second: Bomber_attack_294
+  - first:
+      213: 3549452935684926140
+    second: Bomber_attack_295
+  - first:
+      213: 1913233961152790181
+    second: Bomber_attack_296
+  - first:
+      213: 177359353040824435
+    second: Bomber_attack_297
+  - first:
+      213: -3586801410325854819
+    second: Bomber_attack_298
+  - first:
+      213: 8794776619271719984
+    second: Bomber_attack_299
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomber_attack_0
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1705
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b586bb5ed461a6f0800000000000000
+      internalID: -675147562944657994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_1
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1841
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0977253d5890350800000000000000
+      internalID: 5983460722606575777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_2
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 1845
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8f3a61db1881eb0800000000000000
+      internalID: -4748903157933541167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_3
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1750
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a966a157f25393480800000000000000
+      internalID: -8919039109086157158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 1733
+        width: 95
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e22ea055f52bad0800000000000000
+      internalID: -2687981208727310820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1829
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3ae14bd0f7a85d0800000000000000
+      internalID: -3059493300011621470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_6
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 1814
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8105dfc637d95dc0800000000000000
+      internalID: -3649649392592027249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_7
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1750
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033f5d2339c5dde60800000000000000
+      internalID: 7988643101307958064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_8
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1750
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c741ce1c347ac080800000000000000
+      internalID: -9166386289996380222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_9
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1750
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077c7fbd600f7c060800000000000000
+      internalID: 6973806460257421168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 1803
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef9069bf1b7160b0800000000000000
+      internalID: -5737169074108981265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_11
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 1750
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e209f18706689950800000000000000
+      internalID: 6456022248266990308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_12
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1813
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b40b3915191db50800000000000000
+      internalID: 6616229107140152080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_13
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 1797
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d131b8f6050efc20800000000000000
+      internalID: 3242034309253640659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_14
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 1808
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9070725d65d5d50800000000000000
+      internalID: 6727628891844184497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_15
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 1812
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8022335edaf8c0ae0800000000000000
+      internalID: -1581731392076439032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1759
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ff9ae685d24bb10800000000000000
+      internalID: 1996270392668979061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 1786
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c82548b6105ac0800000000000000
+      internalID: -3868567099221162424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1778
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a68655b7a4fda410800000000000000
+      internalID: 1490116052868564643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1795
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a262be364bd2b87a0800000000000000
+      internalID: -6373950594819086806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1795
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e575b1f60745becc0800000000000000
+      internalID: -3680755428568115362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_21
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 1757
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cb6e3068d444980800000000000000
+      internalID: -8555628154110690166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_22
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 1789
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b26c946771a0f30800000000000000
+      internalID: 4542468970967870211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_23
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 1766
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf2dcc5547e60690800000000000000
+      internalID: -7636161833064386617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_24
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 1771
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6970ab0413b3b330800000000000000
+      internalID: 3725518215441316207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_25
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 1766
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b40067394193bf0800000000000000
+      internalID: -344221272944653550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_26
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1743
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eb750c348dad270800000000000000
+      internalID: 8276165050748091917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_27
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1774
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f3b34525e4c63c0800000000000000
+      internalID: -4365027823321399508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 1766
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1330e856ddb75cc20800000000000000
+      internalID: 3226120898902623025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 1750
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eccb32e72c4396e0800000000000000
+      internalID: -1832036889226654496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1760
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62629b2ba5f2c740800000000000000
+      internalID: 5170965437693977199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_31
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 1752
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85d926715dedf540800000000000000
+      internalID: 5043448091855410575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_32
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 1748
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7746a5c7229d41200800000000000000
+      internalID: 149983429748483191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_33
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 1738
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d479e120bd7a24b0800000000000000
+      internalID: -5464417002424011560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_34
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 1734
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63508c8a54b8aa170800000000000000
+      internalID: 8190512003627353398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_35
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 1738
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3f62ae401a968b0800000000000000
+      internalID: -5158414855695830065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_36
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 1737
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a4231906df591f0800000000000000
+      internalID: -1038645547844351364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_37
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 1740
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380e5b2c04926eca0800000000000000
+      internalID: -5988053296421150589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 1469
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70705c2444b53a640800000000000000
+      internalID: 5090012352594904839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1605
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7194c13cc80d78da0800000000000000
+      internalID: -5942551880304670441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 1610
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fd283d049a04e30800000000000000
+      internalID: 4485771324752584484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_41
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1509
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8315d04f273d7840800000000000000
+      internalID: 5223391818910339978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 1593
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070e963d22091fca0800000000000000
+      internalID: -5984843950548459408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1594
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a01f0a65a51395a0800000000000000
+      internalID: -6515840435681816414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_44
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 1577
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38961d310de91190800000000000000
+      internalID: -7991095474216593350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_45
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1595
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1716c9f83ebedb970800000000000000
+      internalID: 8772427011787088241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_46
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1509
+        width: 63
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8851de9ed48d22950800000000000000
+      internalID: 6422933847732458888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_47
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1509
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb1e4df6e745bb20800000000000000
+      internalID: 3149502571833334776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_48
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1509
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7862090fbb98ad240800000000000000
+      internalID: 4817314191714035335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1494
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d713059455b19dee0800000000000000
+      internalID: -1235926569620328067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 1530
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d013b62cb2f3f00800000000000000
+      internalID: 1098644948123716927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1580
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d7e4b9a513da350800000000000000
+      internalID: 6029529741341392192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_52
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 1570
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b2b5a1105df0340800000000000000
+      internalID: 4832315125905697689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_53
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1576
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7942a9037107f70800000000000000
+      internalID: 9182865137720399779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1520
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690d6f51b2f8b11e0800000000000000
+      internalID: -2226028175589715818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_55
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1561
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bb1649ca274ce90800000000000000
+      internalID: -7006349034732274792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_56
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 1566
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59961b6a3a71defb0800000000000000
+      internalID: -4617008051341137515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_57
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 1553
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54826a351a56a130800000000000000
+      internalID: 3577646001212785757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_58
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1558
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdb20994588edbb0800000000000000
+      internalID: -4909336646861537803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_59
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1564
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ae6606562a43b10800000000000000
+      internalID: 1960370294105762447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1544
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57af41f2d3c6c180800000000000000
+      internalID: -9095367086669060259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1546
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9819505f4b38df0800000000000000
+      internalID: -179100595711276632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_62
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 1551
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14015ed82f2f98120800000000000000
+      internalID: 2416729798637588545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_63
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 1516
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a079bb3760b7f630800000000000000
+      internalID: 3960828354725769379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_64
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 1542
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0165f3c7e89322120800000000000000
+      internalID: 2387534036592449040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 1527
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcac1283e671e1ee0800000000000000
+      internalID: -1288566681225803059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1529
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b761213ac237450800000000000000
+      internalID: 6085256600402426700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_67
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1530
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901202cbb9cc01fe0800000000000000
+      internalID: -1220250529769185015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 1535
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666fec9034189a210800000000000000
+      internalID: 1344748088674154086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_69
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 1525
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2fb35f09bcd06a0800000000000000
+      internalID: -6481300465266199829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_70
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1531
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58605276c014b8960800000000000000
+      internalID: 7605243917271107205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_71
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 1520
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa682a527e39808c0800000000000000
+      internalID: -4032810845332142422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1513
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa65c64f9c5110b30800000000000000
+      internalID: 4251703480347809455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 1517
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca55b6ca9c5899c60800000000000000
+      internalID: 7825432928760583596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 1518
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19dd129759277120800000000000000
+      internalID: 2411441581570513181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 1514
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27eab8a0dca8dc5b0800000000000000
+      internalID: -5346464569369055630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_76
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 1508
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6ce0cae1628b080800000000000000
+      internalID: -9171538727962491140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_77
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 1507
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baae15e5c6c352d20800000000000000
+      internalID: 3253072741981612715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_78
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 1507
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7832de6ac1be50990800000000000000
+      internalID: -7420266302730853497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1504
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addc5bdff48bb07c0800000000000000
+      internalID: -4103983981719597606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 1497
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bffb564b1c6b07d0800000000000000
+      internalID: -2951146266410877006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 1506
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9385c5084bd38f60800000000000000
+      internalID: 8035507262540055451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_82
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 1504
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78969622be5c751a0800000000000000
+      internalID: -6820765496944006777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_83
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1497
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4ab3ee358e7be40800000000000000
+      internalID: 5672257702873244920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 1503
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607e9895553d35a60800000000000000
+      internalID: 7661699754615236358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 1236
+        width: 148
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3b1a3668513def0800000000000000
+      internalID: -84700301048564774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1356
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cf963c5bd57b560800000000000000
+      internalID: 7329429953817738342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 1364
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc7b4a2f1bf27320800000000000000
+      internalID: 2554380049944640698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 1356
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefb0fbc5730dead0800000000000000
+      internalID: -2671475199493226514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_89
+      rect:
+        serializedVersion: 2
+        x: 2036
+        y: 1367
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984b6fe6d1758b430800000000000000
+      internalID: 3798882069614343305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_90
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1269
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f4c2d30a71afb70800000000000000
+      internalID: 8933478787831320372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_91
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1269
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266e8212ea80e8b80800000000000000
+      internalID: -8390759511770995102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_92
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1269
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82f6f5e517302650800000000000000
+      internalID: 6206020853708550798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_93
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1269
+        width: 76
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8534b3e5b9060aed0800000000000000
+      internalID: -2404815980598705320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_94
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1262
+        width: 99
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b562eacccb4dc870800000000000000
+      internalID: 8704696997726283193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_95
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 1294
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aeb12571d255e4e0800000000000000
+      internalID: -1953063803828453723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_96
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 1352
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a298e014fe30820800000000000000
+      internalID: 2883411249143032475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_97
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1350
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41711c7e44dfac9b0800000000000000
+      internalID: -5058952759009536236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_98
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 1335
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bca6f498ef97a270800000000000000
+      internalID: 8261747862714887351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_99
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 1337
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3101676d861f9fe10800000000000000
+      internalID: 2232080522915745811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_100
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 1347
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03ad423e241d1d30800000000000000
+      internalID: 4403698199283213068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_101
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1340
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d2053861953cd00800000000000000
+      internalID: 991734296178863477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_102
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1335
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fb7cbad507f1200800000000000000
+      internalID: 152964459970150244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_103
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1279
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81608ad2e87d812b0800000000000000
+      internalID: -5613499929866009064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_104
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 1330
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67c0bc0ce74a4330800000000000000
+      internalID: 3695845523361679210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_105
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 1334
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c1468cfd40d0db0800000000000000
+      internalID: -4824194266657711041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_106
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1286
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef97bbfc308949150800000000000000
+      internalID: 5878490555762833918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_107
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1312
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1714040a33a3a1e0800000000000000
+      internalID: -2187725524401121506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_108
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 1321
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2127715633158380800000000000000
+      internalID: -8969741958822551250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_109
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 1307
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb94f40279c7cdf70800000000000000
+      internalID: 9213375926217165247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_110
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 1300
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0716010755274d0800000000000000
+      internalID: -3138352050524295001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_111
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 1297
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605710d8341797390800000000000000
+      internalID: -7820094743009725178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_112
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 1272
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cac1308b5185330800000000000000
+      internalID: 3699730973955239032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_113
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1301
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579c659632ee46d80800000000000000
+      internalID: -8258213980832085643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_114
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1290
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7f049f111f0f150800000000000000
+      internalID: 5904484170981242805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_115
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 1279
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da65495ef4d7d40b0800000000000000
+      internalID: -5742796167719922003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_116
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1288
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df7361fa255acd10800000000000000
+      internalID: 2146621815322279888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_117
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 1286
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99631db856c0b7f0800000000000000
+      internalID: -598760666008688226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_118
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 1282
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b2b4dfd5dd48070800000000000000
+      internalID: 8107848624924994392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_119
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 1292
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806b228120bd450b0800000000000000
+      internalID: -5740722822949194232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_120
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 1286
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc69facf2e3b9fc0800000000000000
+      internalID: -3487125111478588201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_121
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 1275
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f982f2c82e1014690800000000000000
+      internalID: -7619807022008031073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_122
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 1274
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fdc12f78de5fcb0800000000000000
+      internalID: -4830693857146642612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_123
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 1263
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbd76fd1721a1700800000000000000
+      internalID: 511741787948702704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_124
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1269
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569b82899fcd4dd90800000000000000
+      internalID: -7073786150134433435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_125
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1265
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1952efae1739010800000000000000
+      internalID: 1194423580283474380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_126
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1269
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739f0a86042e9b80800000000000000
+      internalID: -8386225845612604551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_127
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 1270
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37fe0d1cf47aab50800000000000000
+      internalID: 6605220429660354363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_128
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1029
+        width: 67
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bfe9c5eb4729c00800000000000000
+      internalID: 905914836001422208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_129
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1029
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23b9dfc3477d34a0800000000000000
+      internalID: -6611997544776355027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_130
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1029
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6829c0e40aebe4a20800000000000000
+      internalID: 3048583593489896070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_131
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1029
+        width: 70
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31dc66006a5ba390800000000000000
+      internalID: -7806046160645467843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_132
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1028
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2f53dd993cfcb40800000000000000
+      internalID: 5462799938632413936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_133
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1000
+        width: 151
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f899fedcc11bf0800000000000000
+      internalID: -355277637543201255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_134
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1118
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ac9463927979a60800000000000000
+      internalID: 7680773892763929092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_135
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 1122
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8642234d5541be2a0800000000000000
+      internalID: -6707244861173390232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_136
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 1116
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b326b0b9805d31a0800000000000000
+      internalID: -6828212907718335565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_137
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 1122
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d87b3576da3fd00800000000000000
+      internalID: 1005337801131527527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_138
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 1098
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb2ef80f42f61760800000000000000
+      internalID: 7428391056661425096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_139
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 1059
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe42aed47ce1b4d00800000000000000
+      internalID: 957893187100878063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_140
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1091
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0e28567f8b5a0c0800000000000000
+      internalID: -4565039274570620728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_141
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 1090
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fe72ef1b340df00800000000000000
+      internalID: 1139485137477037949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_142
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1087
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240a24abb12875ff0800000000000000
+      internalID: -47426215463444414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_143
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 1044
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf1d9ec84d280d70800000000000000
+      internalID: 9009500845281976239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_144
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1097
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66bf4a721b3ceea0800000000000000
+      internalID: -5842229666058881425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_145
+      rect:
+        serializedVersion: 2
+        x: 2254
+        y: 1090
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab6299cd903b70f0800000000000000
+      internalID: -1118246628221621330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_146
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 1092
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce87a90303209c80800000000000000
+      internalID: -8318110015799456058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_147
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1052
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a56c7f1d11a98e90800000000000000
+      internalID: -7022904997453208154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_148
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1075
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf2cf7a09d9ff570800000000000000
+      internalID: 8502687866117959595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_149
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 1078
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97c51a0f85d8e0d0800000000000000
+      internalID: -3393227508897429603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_150
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 1081
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ca1fe17f18093c0800000000000000
+      internalID: -4354837941291209637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_151
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1065
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6635e744df09081a0800000000000000
+      internalID: -6809283219133934746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_152
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1057
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2431357ec31ec5550800000000000000
+      internalID: 6151038842776523586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_153
+      rect:
+        serializedVersion: 2
+        x: 2274
+        y: 1058
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea590591612891cd0800000000000000
+      internalID: -2586893479522036306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_154
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 1038
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86c1a9a3c549d770800000000000000
+      internalID: 8636010467126527631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_155
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 1058
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a398adb6e7f4840800000000000000
+      internalID: 5210522295583980114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_156
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 1039
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c23b418be49dd090800000000000000
+      internalID: -8008080823187459392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_157
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 1031
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e100d61a5493cc2f0800000000000000
+      internalID: -951322450058215394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_158
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 1048
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea332d63fe9256990800000000000000
+      internalID: -7393457105865133138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_159
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 1048
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652af985591bc9f30800000000000000
+      internalID: 4583733775751422550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_160
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1045
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf3789c96a833880800000000000000
+      internalID: -8632403873781825616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_161
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1048
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45064c4447c0e1310800000000000000
+      internalID: 1377552229531410516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_162
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1036
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97ed4d16bc5898e0800000000000000
+      internalID: -1686496123204802658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_163
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1032
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa932ff2a87997f0800000000000000
+      internalID: -605320033444062475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_164
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 1035
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3383341871babfe30800000000000000
+      internalID: 4538409166947170355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_165
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 790
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe6ca65f5e012f50800000000000000
+      internalID: 6854775910473428732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_166
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 790
+        width: 66
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4e10a8518fc8bb0800000000000000
+      internalID: -4932294720484154181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_167
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 790
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36688b03709425980800000000000000
+      internalID: -8551692447192152477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_168
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 790
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b26bdc40dc0ab10800000000000000
+      internalID: 1990816455812590436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_169
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 788
+        width: 95
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f16a45872ffa3f0800000000000000
+      internalID: -887224002938527904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_170
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 762
+        width: 150
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895efdc9eb1d2e990800000000000000
+      internalID: -7358088224564058728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_171
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 876
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ec5e05911a3fbb0800000000000000
+      internalID: -4903398439172846046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_172
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 818
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a762a4e4ee8ba60800000000000000
+      internalID: 7690158383754017415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_173
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 870
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183211e133f799330800000000000000
+      internalID: 3718142824895554433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_174
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 873
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f226883f798a78a40800000000000000
+      internalID: 5370446451241935407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_175
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 859
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4f44f950eb4be50800000000000000
+      internalID: 6824288266729354429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_176
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 859
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f004f86a03ccaf70800000000000000
+      internalID: 9199942588288991477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_177
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 851
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13e388c5ef5d8990800000000000000
+      internalID: -7382138773674138851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_178
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 801
+        width: 63
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4723574b6ed37b0800000000000000
+      internalID: -5242780728454646616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_179
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 848
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8fed58033c27b60800000000000000
+      internalID: 7742465322575132833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_180
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 853
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160d85aacf9eb2540800000000000000
+      internalID: 4984334684014563425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_181
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 815
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f9663fb0c9aaf20800000000000000
+      internalID: 3434729240965586721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_182
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 837
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6630d5584c2644e30800000000000000
+      internalID: 4486819724958434150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_183
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 835
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f760087f29ba08340800000000000000
+      internalID: 4864076245266073215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_184
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 843
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f327e370a079ee6c0800000000000000
+      internalID: -4112183340415684033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_185
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 837
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4da7d5c7aff611e0800000000000000
+      internalID: -2227311869644264114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_186
+      rect:
+        serializedVersion: 2
+        x: 2301
+        y: 834
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2809620f9989ee5b0800000000000000
+      internalID: -5337160721460981630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_187
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 823
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c6ab8bce8ce88e0800000000000000
+      internalID: -1689191891180295122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_188
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 831
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d1088219a500030800000000000000
+      internalID: 3458864093316783429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_189
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 827
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5e41a6d4fd5f900800000000000000
+      internalID: 717725239220692418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_190
+      rect:
+        serializedVersion: 2
+        x: 2268
+        y: 818
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4ba4382001b4cd0800000000000000
+      internalID: -2572945159133416219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_191
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 808
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cebbced258f54920800000000000000
+      internalID: 2974056163756981961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_192
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 815
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddfe7aafdfbcd370800000000000000
+      internalID: 8348758776597118427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_193
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 804
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5a817a9c91d47d0800000000000000
+      internalID: -2932659428465793580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_194
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 811
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8384976ecbb7c41f0800000000000000
+      internalID: -1059335761088133064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_195
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 819
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cd4c53f452b8b40800000000000000
+      internalID: 5443485596742114427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_196
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 814
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b10d7caa16b8e3d0800000000000000
+      internalID: -3177089311430606407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_197
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 798
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056585e43fc5562e0800000000000000
+      internalID: -2133196648428841392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_198
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 810
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cc1725bc97cf2e0800000000000000
+      internalID: -2090662212838241237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_199
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 794
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd89ad017ef11ed0800000000000000
+      internalID: -2444893361171493424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_200
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 549
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acaba13a9cff4dd0800000000000000
+      internalID: -2499501528978838360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_201
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 549
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1444b318375b46660800000000000000
+      internalID: 7378221597233726529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_202
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 549
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7183ae11d8c89d0800000000000000
+      internalID: -2770684562656192529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_203
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 549
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ed80f6998df5580800000000000000
+      internalID: -8836105790373175672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_204
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 545
+        width: 98
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d595b92bc207c00800000000000000
+      internalID: 896265471468854589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_205
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 520
+        width: 148
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6671255abd3d0e0800000000000000
+      internalID: -2246210286034393393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_206
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 615
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b66f3e92a8672630800000000000000
+      internalID: 3902202649788769968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_207
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 570
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4dcc1d44fb74ed0800000000000000
+      internalID: -2429763171644549891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_208
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 625
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5490b402bcc2015d0800000000000000
+      internalID: -3093923693071759035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_209
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 569
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca67e1731512c7e20800000000000000
+      internalID: 3349588855557617324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_210
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 616
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31765ed1ae5d46e50800000000000000
+      internalID: 6801796538736928531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_211
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 572
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98da3e87b349bf540800000000000000
+      internalID: 5042787190923570569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_212
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 609
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154bc8d1bdab20bd0800000000000000
+      internalID: -2665362579193547695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_213
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 606
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117691a6821bd7450800000000000000
+      internalID: 6088217058411636497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_214
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 599
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abc03697f4806020800000000000000
+      internalID: 2333010805889485731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_215
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 609
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966846fa0e849d660800000000000000
+      internalID: 7411034791667336809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_216
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 601
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2c4fd2d1d7c4ab0800000000000000
+      internalID: -5022501920146406692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_217
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 594
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbce104c968d95c0800000000000000
+      internalID: -4207058471245394998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_218
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 586
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31fc71468446f90800000000000000
+      internalID: -6961359529274567774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_219
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 590
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe1db175cc1d2fa0800000000000000
+      internalID: -5823967108777828673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_220
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 580
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df450cd8f38641050800000000000000
+      internalID: 5770351644738868477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_221
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 591
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511b409a9f06691a0800000000000000
+      internalID: -6803143561697775339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_222
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 580
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8911a0269aae5ceb0800000000000000
+      internalID: -4700092622876044904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_223
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 583
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259b33f4ed25eb450800000000000000
+      internalID: 6106409259525978450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_224
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 582
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211745ad6a66af6a0800000000000000
+      internalID: -6414701852422278894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_225
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 564
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1591939b559c2b50800000000000000
+      internalID: 6569790176977065242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_226
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 568
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e63a40b5a1df320800000000000000
+      internalID: 2593257938657439263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_227
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 561
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790c2d28d27f8a650800000000000000
+      internalID: 6244512658189631639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_228
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 574
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef9fe1042bae5e30800000000000000
+      internalID: 4494217649301987307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_229
+      rect:
+        serializedVersion: 2
+        x: 2274
+        y: 561
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131be1fd7e350a7d0800000000000000
+      internalID: -2909233103935459023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_230
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 553
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e531047cb7e680a80800000000000000
+      internalID: -8500422818758913186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_231
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 560
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d7dee4d56ae6c30800000000000000
+      internalID: 4354600809400204581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_232
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 309
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef706e7b721bfad0800000000000000
+      internalID: -2667518032676356118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_233
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 309
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae1e6c56329ff870800000000000000
+      internalID: 8718848165789179562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_234
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 309
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dcf6720e095e4c0800000000000000
+      internalID: -4258838580200223428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_235
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 309
+        width: 75
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928a9778d3c174320800000000000000
+      internalID: 2542031565265414185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_236
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 326
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b6c7980425e3d30800000000000000
+      internalID: 4413055122007681891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_237
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 301
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1373ed18251503d20800000000000000
+      internalID: 3256191945396860721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_238
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 272
+        width: 148
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9c9393e9867ad40800000000000000
+      internalID: 5595556090805340668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_239
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 360
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da92f2f27ae254980800000000000000
+      internalID: -8555380621534352979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_240
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 330
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f72346e171dd110800000000000000
+      internalID: 1287210487795318602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_241
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 355
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1568c797638f2c0800000000000000
+      internalID: -4397705140719169042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_242
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 368
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ffd35fb9bf6a0f0800000000000000
+      internalID: -1105920011219894396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_243
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 328
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3ce89e00329d670800000000000000
+      internalID: 8563914653247128528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_244
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 358
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fc33cfd0411a5c0800000000000000
+      internalID: -4206058526688948436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_245
+      rect:
+        serializedVersion: 2
+        x: 2251
+        y: 356
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950857b753a506fd0800000000000000
+      internalID: -2350779819736334247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_246
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 351
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf10abffb7a531c80800000000000000
+      internalID: -8353233395224280581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_247
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 344
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bbabfc73a635dd0800000000000000
+      internalID: -2498536580319626397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_248
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 342
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8fbb453ee5b0040800000000000000
+      internalID: 4614886573643397346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_249
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 352
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950fa87fef12c9c90800000000000000
+      internalID: -7161811928467443623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_250
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 348
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fccca865ca30490800000000000000
+      internalID: -7781186243470242006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_251
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 349
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbbfef3732d2b210800000000000000
+      internalID: 1347370373274909683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_252
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 324
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986912fc23259ef70800000000000000
+      internalID: 9216988490567358089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_253
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 335
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa9e182a74cf6c90800000000000000
+      internalID: -7174299652439762258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_254
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 336
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8605b6013fe73a160800000000000000
+      internalID: 7035606625300467816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_255
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 315
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21d6173fec5127b0800000000000000
+      internalID: -5250813508046106321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_256
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 327
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f763d524c080f8c0800000000000000
+      internalID: -3967529691776849931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_257
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 322
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2d3b79fd9ede560800000000000000
+      internalID: 7344783713843270338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_258
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 328
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2600f456dfe7db5d0800000000000000
+      internalID: -3045138146241085342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_259
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 320
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293c6c504e1a18c30800000000000000
+      internalID: 4359943914992878482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_260
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 326
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98905ee5c102c4a0800000000000000
+      internalID: -6574690556389058406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_261
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 319
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcd1f692dc4c0310800000000000000
+      internalID: 1372556453800434896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_262
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 316
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c59f60895c44b3f0800000000000000
+      internalID: -885999279394548287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_263
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 306
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d101ce42f48ee8e0800000000000000
+      internalID: -1662245036214910512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_264
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 311
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d026a7d08f481650800000000000000
+      internalID: 6203795901495255248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_265
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 308
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba4c681873f14380800000000000000
+      internalID: -8988635684123424071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_266
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 69
+        width: 67
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3857e76a70d7355e0800000000000000
+      internalID: -1922055144145521277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_267
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 69
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693948eab21a72200800000000000000
+      internalID: 155269921151161238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_268
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 69
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b6362a4ff19e1e0800000000000000
+      internalID: -2168166610045277434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_269
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 69
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57366d3a63d61ab00800000000000000
+      internalID: 838071087112020853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_270
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 54
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddfa54bfcd56e540800000000000000
+      internalID: 5036816379925954008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_271
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 28
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9991cf21f1646590800000000000000
+      internalID: -7681907375870994019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_272
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 83
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce26ced193d0714f0800000000000000
+      internalID: -858202665024462100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_273
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 145
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9ca496e8fdd39d0800000000000000
+      internalID: -2792830391154980369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_274
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 127
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8445f3648f5f87c0800000000000000
+      internalID: -4066926916274928502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_275
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 144
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562ba33bad6ecc630800000000000000
+      internalID: 3948784800281309797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_276
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 128
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0817bfea422a9ee10800000000000000
+      internalID: 2227489769149657472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_277
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 82
+        width: 62
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354690cf23c990210800000000000000
+      internalID: 1299741710263870547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_278
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 132
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacaec2684b2b1060800000000000000
+      internalID: 6925176441907621036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_279
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 121
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b09d66d78ce6720800000000000000
+      internalID: 2841428855839329151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_280
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 80
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1865dd41ebb272d0800000000000000
+      internalID: -3282354602051803108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_281
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 112
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd32c3b63277fed50800000000000000
+      internalID: 6768759758967808988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_282
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 109
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ad3405cc197b570800000000000000
+      internalID: 8482408729881598559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_283
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae04eb62bccefa5f0800000000000000
+      internalID: -743115056220323606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_284
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 103
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1d0f58bb447bd70800000000000000
+      internalID: 9058784747675767287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_285
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 92
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e29dd1b4502d1bd0800000000000000
+      internalID: -2657932656945294620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_286
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 104
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8426c43427a637e0800000000000000
+      internalID: -1786056428259761010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_287
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 89
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e02fab551520d20800000000000000
+      internalID: 3243244110310673993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_288
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 90
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ad91fa5bf350230800000000000000
+      internalID: 3604357126339287587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_289
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 63
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6899c1e41a16dec80800000000000000
+      internalID: -8291863993491089018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_290
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 93
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffea188a6b84a6d60800000000000000
+      internalID: 7884194047013793535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_291
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 95
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34558d65b90a5b880800000000000000
+      internalID: -8595787724729330365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_292
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 72
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03609f2d1e5e4710800000000000000
+      internalID: 1679383190500827918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_293
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 71
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98f66d62e4954580800000000000000
+      internalID: -8843498593053116262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_294
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 81
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d147ea9d4e2e9c00800000000000000
+      internalID: 909215085621625297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_295
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 72
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa772a3a0324130800000000000000
+      internalID: 3549452935684926140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_296
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 58
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aeb9b2a62c2d8a10800000000000000
+      internalID: 1913233961152790181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_297
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 60
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3786793546b167200800000000000000
+      internalID: 177359353040824435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_298
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 61
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9548a9fe1f193ec0800000000000000
+      internalID: -3586801410325854819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomber_attack_299
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 63
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c0a9e0db25d0a70800000000000000
+      internalID: 8794776619271719984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomber_attack_0: -675147562944657994
+      Bomber_attack_1: 5983460722606575777
+      Bomber_attack_10: -5737169074108981265
+      Bomber_attack_100: 4403698199283213068
+      Bomber_attack_101: 991734296178863477
+      Bomber_attack_102: 152964459970150244
+      Bomber_attack_103: -5613499929866009064
+      Bomber_attack_104: 3695845523361679210
+      Bomber_attack_105: -4824194266657711041
+      Bomber_attack_106: 5878490555762833918
+      Bomber_attack_107: -2187725524401121506
+      Bomber_attack_108: -8969741958822551250
+      Bomber_attack_109: 9213375926217165247
+      Bomber_attack_11: 6456022248266990308
+      Bomber_attack_110: -3138352050524295001
+      Bomber_attack_111: -7820094743009725178
+      Bomber_attack_112: 3699730973955239032
+      Bomber_attack_113: -8258213980832085643
+      Bomber_attack_114: 5904484170981242805
+      Bomber_attack_115: -5742796167719922003
+      Bomber_attack_116: 2146621815322279888
+      Bomber_attack_117: -598760666008688226
+      Bomber_attack_118: 8107848624924994392
+      Bomber_attack_119: -5740722822949194232
+      Bomber_attack_12: 6616229107140152080
+      Bomber_attack_120: -3487125111478588201
+      Bomber_attack_121: -7619807022008031073
+      Bomber_attack_122: -4830693857146642612
+      Bomber_attack_123: 511741787948702704
+      Bomber_attack_124: -7073786150134433435
+      Bomber_attack_125: 1194423580283474380
+      Bomber_attack_126: -8386225845612604551
+      Bomber_attack_127: 6605220429660354363
+      Bomber_attack_128: 905914836001422208
+      Bomber_attack_129: -6611997544776355027
+      Bomber_attack_13: 3242034309253640659
+      Bomber_attack_130: 3048583593489896070
+      Bomber_attack_131: -7806046160645467843
+      Bomber_attack_132: 5462799938632413936
+      Bomber_attack_133: -355277637543201255
+      Bomber_attack_134: 7680773892763929092
+      Bomber_attack_135: -6707244861173390232
+      Bomber_attack_136: -6828212907718335565
+      Bomber_attack_137: 1005337801131527527
+      Bomber_attack_138: 7428391056661425096
+      Bomber_attack_139: 957893187100878063
+      Bomber_attack_14: 6727628891844184497
+      Bomber_attack_140: -4565039274570620728
+      Bomber_attack_141: 1139485137477037949
+      Bomber_attack_142: -47426215463444414
+      Bomber_attack_143: 9009500845281976239
+      Bomber_attack_144: -5842229666058881425
+      Bomber_attack_145: -1118246628221621330
+      Bomber_attack_146: -8318110015799456058
+      Bomber_attack_147: -7022904997453208154
+      Bomber_attack_148: 8502687866117959595
+      Bomber_attack_149: -3393227508897429603
+      Bomber_attack_15: -1581731392076439032
+      Bomber_attack_150: -4354837941291209637
+      Bomber_attack_151: -6809283219133934746
+      Bomber_attack_152: 6151038842776523586
+      Bomber_attack_153: -2586893479522036306
+      Bomber_attack_154: 8636010467126527631
+      Bomber_attack_155: 5210522295583980114
+      Bomber_attack_156: -8008080823187459392
+      Bomber_attack_157: -951322450058215394
+      Bomber_attack_158: -7393457105865133138
+      Bomber_attack_159: 4583733775751422550
+      Bomber_attack_16: 1996270392668979061
+      Bomber_attack_160: -8632403873781825616
+      Bomber_attack_161: 1377552229531410516
+      Bomber_attack_162: -1686496123204802658
+      Bomber_attack_163: -605320033444062475
+      Bomber_attack_164: 4538409166947170355
+      Bomber_attack_165: 6854775910473428732
+      Bomber_attack_166: -4932294720484154181
+      Bomber_attack_167: -8551692447192152477
+      Bomber_attack_168: 1990816455812590436
+      Bomber_attack_169: -887224002938527904
+      Bomber_attack_17: -3868567099221162424
+      Bomber_attack_170: -7358088224564058728
+      Bomber_attack_171: -4903398439172846046
+      Bomber_attack_172: 7690158383754017415
+      Bomber_attack_173: 3718142824895554433
+      Bomber_attack_174: 5370446451241935407
+      Bomber_attack_175: 6824288266729354429
+      Bomber_attack_176: 9199942588288991477
+      Bomber_attack_177: -7382138773674138851
+      Bomber_attack_178: -5242780728454646616
+      Bomber_attack_179: 7742465322575132833
+      Bomber_attack_18: 1490116052868564643
+      Bomber_attack_180: 4984334684014563425
+      Bomber_attack_181: 3434729240965586721
+      Bomber_attack_182: 4486819724958434150
+      Bomber_attack_183: 4864076245266073215
+      Bomber_attack_184: -4112183340415684033
+      Bomber_attack_185: -2227311869644264114
+      Bomber_attack_186: -5337160721460981630
+      Bomber_attack_187: -1689191891180295122
+      Bomber_attack_188: 3458864093316783429
+      Bomber_attack_189: 717725239220692418
+      Bomber_attack_19: -6373950594819086806
+      Bomber_attack_190: -2572945159133416219
+      Bomber_attack_191: 2974056163756981961
+      Bomber_attack_192: 8348758776597118427
+      Bomber_attack_193: -2932659428465793580
+      Bomber_attack_194: -1059335761088133064
+      Bomber_attack_195: 5443485596742114427
+      Bomber_attack_196: -3177089311430606407
+      Bomber_attack_197: -2133196648428841392
+      Bomber_attack_198: -2090662212838241237
+      Bomber_attack_199: -2444893361171493424
+      Bomber_attack_2: -4748903157933541167
+      Bomber_attack_20: -3680755428568115362
+      Bomber_attack_200: -2499501528978838360
+      Bomber_attack_201: 7378221597233726529
+      Bomber_attack_202: -2770684562656192529
+      Bomber_attack_203: -8836105790373175672
+      Bomber_attack_204: 896265471468854589
+      Bomber_attack_205: -2246210286034393393
+      Bomber_attack_206: 3902202649788769968
+      Bomber_attack_207: -2429763171644549891
+      Bomber_attack_208: -3093923693071759035
+      Bomber_attack_209: 3349588855557617324
+      Bomber_attack_21: -8555628154110690166
+      Bomber_attack_210: 6801796538736928531
+      Bomber_attack_211: 5042787190923570569
+      Bomber_attack_212: -2665362579193547695
+      Bomber_attack_213: 6088217058411636497
+      Bomber_attack_214: 2333010805889485731
+      Bomber_attack_215: 7411034791667336809
+      Bomber_attack_216: -5022501920146406692
+      Bomber_attack_217: -4207058471245394998
+      Bomber_attack_218: -6961359529274567774
+      Bomber_attack_219: -5823967108777828673
+      Bomber_attack_22: 4542468970967870211
+      Bomber_attack_220: 5770351644738868477
+      Bomber_attack_221: -6803143561697775339
+      Bomber_attack_222: -4700092622876044904
+      Bomber_attack_223: 6106409259525978450
+      Bomber_attack_224: -6414701852422278894
+      Bomber_attack_225: 6569790176977065242
+      Bomber_attack_226: 2593257938657439263
+      Bomber_attack_227: 6244512658189631639
+      Bomber_attack_228: 4494217649301987307
+      Bomber_attack_229: -2909233103935459023
+      Bomber_attack_23: -7636161833064386617
+      Bomber_attack_230: -8500422818758913186
+      Bomber_attack_231: 4354600809400204581
+      Bomber_attack_232: -2667518032676356118
+      Bomber_attack_233: 8718848165789179562
+      Bomber_attack_234: -4258838580200223428
+      Bomber_attack_235: 2542031565265414185
+      Bomber_attack_236: 4413055122007681891
+      Bomber_attack_237: 3256191945396860721
+      Bomber_attack_238: 5595556090805340668
+      Bomber_attack_239: -8555380621534352979
+      Bomber_attack_24: 3725518215441316207
+      Bomber_attack_240: 1287210487795318602
+      Bomber_attack_241: -4397705140719169042
+      Bomber_attack_242: -1105920011219894396
+      Bomber_attack_243: 8563914653247128528
+      Bomber_attack_244: -4206058526688948436
+      Bomber_attack_245: -2350779819736334247
+      Bomber_attack_246: -8353233395224280581
+      Bomber_attack_247: -2498536580319626397
+      Bomber_attack_248: 4614886573643397346
+      Bomber_attack_249: -7161811928467443623
+      Bomber_attack_25: -344221272944653550
+      Bomber_attack_250: -7781186243470242006
+      Bomber_attack_251: 1347370373274909683
+      Bomber_attack_252: 9216988490567358089
+      Bomber_attack_253: -7174299652439762258
+      Bomber_attack_254: 7035606625300467816
+      Bomber_attack_255: -5250813508046106321
+      Bomber_attack_256: -3967529691776849931
+      Bomber_attack_257: 7344783713843270338
+      Bomber_attack_258: -3045138146241085342
+      Bomber_attack_259: 4359943914992878482
+      Bomber_attack_26: 8276165050748091917
+      Bomber_attack_260: -6574690556389058406
+      Bomber_attack_261: 1372556453800434896
+      Bomber_attack_262: -885999279394548287
+      Bomber_attack_263: -1662245036214910512
+      Bomber_attack_264: 6203795901495255248
+      Bomber_attack_265: -8988635684123424071
+      Bomber_attack_266: -1922055144145521277
+      Bomber_attack_267: 155269921151161238
+      Bomber_attack_268: -2168166610045277434
+      Bomber_attack_269: 838071087112020853
+      Bomber_attack_27: -4365027823321399508
+      Bomber_attack_270: 5036816379925954008
+      Bomber_attack_271: -7681907375870994019
+      Bomber_attack_272: -858202665024462100
+      Bomber_attack_273: -2792830391154980369
+      Bomber_attack_274: -4066926916274928502
+      Bomber_attack_275: 3948784800281309797
+      Bomber_attack_276: 2227489769149657472
+      Bomber_attack_277: 1299741710263870547
+      Bomber_attack_278: 6925176441907621036
+      Bomber_attack_279: 2841428855839329151
+      Bomber_attack_28: 3226120898902623025
+      Bomber_attack_280: -3282354602051803108
+      Bomber_attack_281: 6768759758967808988
+      Bomber_attack_282: 8482408729881598559
+      Bomber_attack_283: -743115056220323606
+      Bomber_attack_284: 9058784747675767287
+      Bomber_attack_285: -2657932656945294620
+      Bomber_attack_286: -1786056428259761010
+      Bomber_attack_287: 3243244110310673993
+      Bomber_attack_288: 3604357126339287587
+      Bomber_attack_289: -8291863993491089018
+      Bomber_attack_29: -1832036889226654496
+      Bomber_attack_290: 7884194047013793535
+      Bomber_attack_291: -8595787724729330365
+      Bomber_attack_292: 1679383190500827918
+      Bomber_attack_293: -8843498593053116262
+      Bomber_attack_294: 909215085621625297
+      Bomber_attack_295: 3549452935684926140
+      Bomber_attack_296: 1913233961152790181
+      Bomber_attack_297: 177359353040824435
+      Bomber_attack_298: -3586801410325854819
+      Bomber_attack_299: 8794776619271719984
+      Bomber_attack_3: -8919039109086157158
+      Bomber_attack_30: 5170965437693977199
+      Bomber_attack_31: 5043448091855410575
+      Bomber_attack_32: 149983429748483191
+      Bomber_attack_33: -5464417002424011560
+      Bomber_attack_34: 8190512003627353398
+      Bomber_attack_35: -5158414855695830065
+      Bomber_attack_36: -1038645547844351364
+      Bomber_attack_37: -5988053296421150589
+      Bomber_attack_38: 5090012352594904839
+      Bomber_attack_39: -5942551880304670441
+      Bomber_attack_4: -2687981208727310820
+      Bomber_attack_40: 4485771324752584484
+      Bomber_attack_41: 5223391818910339978
+      Bomber_attack_42: -5984843950548459408
+      Bomber_attack_43: -6515840435681816414
+      Bomber_attack_44: -7991095474216593350
+      Bomber_attack_45: 8772427011787088241
+      Bomber_attack_46: 6422933847732458888
+      Bomber_attack_47: 3149502571833334776
+      Bomber_attack_48: 4817314191714035335
+      Bomber_attack_49: -1235926569620328067
+      Bomber_attack_5: -3059493300011621470
+      Bomber_attack_50: 1098644948123716927
+      Bomber_attack_51: 6029529741341392192
+      Bomber_attack_52: 4832315125905697689
+      Bomber_attack_53: 9182865137720399779
+      Bomber_attack_54: -2226028175589715818
+      Bomber_attack_55: -7006349034732274792
+      Bomber_attack_56: -4617008051341137515
+      Bomber_attack_57: 3577646001212785757
+      Bomber_attack_58: -4909336646861537803
+      Bomber_attack_59: 1960370294105762447
+      Bomber_attack_6: -3649649392592027249
+      Bomber_attack_60: -9095367086669060259
+      Bomber_attack_61: -179100595711276632
+      Bomber_attack_62: 2416729798637588545
+      Bomber_attack_63: 3960828354725769379
+      Bomber_attack_64: 2387534036592449040
+      Bomber_attack_65: -1288566681225803059
+      Bomber_attack_66: 6085256600402426700
+      Bomber_attack_67: -1220250529769185015
+      Bomber_attack_68: 1344748088674154086
+      Bomber_attack_69: -6481300465266199829
+      Bomber_attack_7: 7988643101307958064
+      Bomber_attack_70: 7605243917271107205
+      Bomber_attack_71: -4032810845332142422
+      Bomber_attack_72: 4251703480347809455
+      Bomber_attack_73: 7825432928760583596
+      Bomber_attack_74: 2411441581570513181
+      Bomber_attack_75: -5346464569369055630
+      Bomber_attack_76: -9171538727962491140
+      Bomber_attack_77: 3253072741981612715
+      Bomber_attack_78: -7420266302730853497
+      Bomber_attack_79: -4103983981719597606
+      Bomber_attack_8: -9166386289996380222
+      Bomber_attack_80: -2951146266410877006
+      Bomber_attack_81: 8035507262540055451
+      Bomber_attack_82: -6820765496944006777
+      Bomber_attack_83: 5672257702873244920
+      Bomber_attack_84: 7661699754615236358
+      Bomber_attack_85: -84700301048564774
+      Bomber_attack_86: 7329429953817738342
+      Bomber_attack_87: 2554380049944640698
+      Bomber_attack_88: -2671475199493226514
+      Bomber_attack_89: 3798882069614343305
+      Bomber_attack_9: 6973806460257421168
+      Bomber_attack_90: 8933478787831320372
+      Bomber_attack_91: -8390759511770995102
+      Bomber_attack_92: 6206020853708550798
+      Bomber_attack_93: -2404815980598705320
+      Bomber_attack_94: 8704696997726283193
+      Bomber_attack_95: -1953063803828453723
+      Bomber_attack_96: 2883411249143032475
+      Bomber_attack_97: -5058952759009536236
+      Bomber_attack_98: 8261747862714887351
+      Bomber_attack_99: 2232080522915745811
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

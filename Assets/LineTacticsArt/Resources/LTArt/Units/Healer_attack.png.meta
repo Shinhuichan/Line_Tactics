@@ -1,0 +1,2535 @@
+fileFormatVersion: 2
+guid: f3694c68b29c3e242a9d376277f00307
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4383951711789529256
+    second: Healer_attack_0
+  - first:
+      213: -6577552392143570168
+    second: Healer_attack_1
+  - first:
+      213: 6683774112804601922
+    second: Healer_attack_2
+  - first:
+      213: -9184944244909663678
+    second: Healer_attack_3
+  - first:
+      213: -3055488446135734786
+    second: Healer_attack_4
+  - first:
+      213: 5429489702085319253
+    second: Healer_attack_5
+  - first:
+      213: 7649761083039201138
+    second: Healer_attack_6
+  - first:
+      213: -3325682477419349509
+    second: Healer_attack_7
+  - first:
+      213: -7278866240329085104
+    second: Healer_attack_8
+  - first:
+      213: 6512069392894229853
+    second: Healer_attack_9
+  - first:
+      213: -7048129229457850741
+    second: Healer_attack_10
+  - first:
+      213: 773720602361836550
+    second: Healer_attack_11
+  - first:
+      213: -3508945860604202434
+    second: Healer_attack_12
+  - first:
+      213: 109264289561120166
+    second: Healer_attack_13
+  - first:
+      213: -5652931508190296140
+    second: Healer_attack_14
+  - first:
+      213: -1426249130406568415
+    second: Healer_attack_15
+  - first:
+      213: -8569945087260775217
+    second: Healer_attack_16
+  - first:
+      213: -6601781811764058463
+    second: Healer_attack_17
+  - first:
+      213: 1195382844939931873
+    second: Healer_attack_18
+  - first:
+      213: -641872748437860165
+    second: Healer_attack_19
+  - first:
+      213: -5234292881840630325
+    second: Healer_attack_20
+  - first:
+      213: -27761828681571040
+    second: Healer_attack_21
+  - first:
+      213: -843115199315504046
+    second: Healer_attack_22
+  - first:
+      213: 8217849185028994666
+    second: Healer_attack_23
+  - first:
+      213: -7350745169779609914
+    second: Healer_attack_24
+  - first:
+      213: 8902038939149233714
+    second: Healer_attack_25
+  - first:
+      213: -1904423542879732251
+    second: Healer_attack_26
+  - first:
+      213: -7300884585604747366
+    second: Healer_attack_27
+  - first:
+      213: -2590210382604204166
+    second: Healer_attack_28
+  - first:
+      213: -465056169168209301
+    second: Healer_attack_29
+  - first:
+      213: -5716209519970695740
+    second: Healer_attack_30
+  - first:
+      213: -3795272897702870348
+    second: Healer_attack_31
+  - first:
+      213: 7862826616439016011
+    second: Healer_attack_32
+  - first:
+      213: -4345358212729194676
+    second: Healer_attack_33
+  - first:
+      213: -7769841943029562072
+    second: Healer_attack_34
+  - first:
+      213: -665885300263994320
+    second: Healer_attack_35
+  - first:
+      213: -5268825857278240248
+    second: Healer_attack_36
+  - first:
+      213: 6729117501082626918
+    second: Healer_attack_37
+  - first:
+      213: 1566120102690917175
+    second: Healer_attack_38
+  - first:
+      213: -8896133232803934358
+    second: Healer_attack_39
+  - first:
+      213: 5684612880608786212
+    second: Healer_attack_40
+  - first:
+      213: -6951854713051416720
+    second: Healer_attack_41
+  - first:
+      213: -2131682250071059619
+    second: Healer_attack_42
+  - first:
+      213: 1917970206743831150
+    second: Healer_attack_43
+  - first:
+      213: 7078547462476398927
+    second: Healer_attack_44
+  - first:
+      213: 8080965582067628529
+    second: Healer_attack_45
+  - first:
+      213: -6898490743343450787
+    second: Healer_attack_46
+  - first:
+      213: 4199657070614185486
+    second: Healer_attack_47
+  - first:
+      213: -2906554083551418993
+    second: Healer_attack_48
+  - first:
+      213: 6496420641885713344
+    second: Healer_attack_49
+  - first:
+      213: -321629917479564515
+    second: Healer_attack_50
+  - first:
+      213: -3273724030081977186
+    second: Healer_attack_51
+  - first:
+      213: 3366811817648414506
+    second: Healer_attack_52
+  - first:
+      213: -3734604966766192703
+    second: Healer_attack_53
+  - first:
+      213: 6335697117108611237
+    second: Healer_attack_54
+  - first:
+      213: 3356677573926953206
+    second: Healer_attack_55
+  - first:
+      213: -6945951029214765247
+    second: Healer_attack_56
+  - first:
+      213: 1718231501616108916
+    second: Healer_attack_57
+  - first:
+      213: 912271217040828341
+    second: Healer_attack_58
+  - first:
+      213: -2484458380636443898
+    second: Healer_attack_59
+  - first:
+      213: 1564319795675291590
+    second: Healer_attack_60
+  - first:
+      213: 6691222352121087893
+    second: Healer_attack_61
+  - first:
+      213: 7820198364394110433
+    second: Healer_attack_62
+  - first:
+      213: 6982516525711361226
+    second: Healer_attack_63
+  - first:
+      213: 8762013818191559050
+    second: Healer_attack_64
+  - first:
+      213: 535192135668615958
+    second: Healer_attack_65
+  - first:
+      213: -7067825147079982304
+    second: Healer_attack_66
+  - first:
+      213: -5409986781933064606
+    second: Healer_attack_67
+  - first:
+      213: 1873687225739249862
+    second: Healer_attack_68
+  - first:
+      213: -7086383835601855488
+    second: Healer_attack_69
+  - first:
+      213: 653891325526108279
+    second: Healer_attack_70
+  - first:
+      213: 3407488083075210672
+    second: Healer_attack_71
+  - first:
+      213: 6072686705387144540
+    second: Healer_attack_72
+  - first:
+      213: -5522542129429128978
+    second: Healer_attack_73
+  - first:
+      213: -1743644217722642186
+    second: Healer_attack_74
+  - first:
+      213: -5408904350368835043
+    second: Healer_attack_75
+  - first:
+      213: 2898449605886789488
+    second: Healer_attack_76
+  - first:
+      213: -220512324243101002
+    second: Healer_attack_77
+  - first:
+      213: 4258486990106900675
+    second: Healer_attack_78
+  - first:
+      213: -4440171959141937703
+    second: Healer_attack_79
+  - first:
+      213: 4764578075524000419
+    second: Healer_attack_80
+  - first:
+      213: 8830414326428703888
+    second: Healer_attack_81
+  - first:
+      213: 3358170283633502221
+    second: Healer_attack_82
+  - first:
+      213: 2311721260805118559
+    second: Healer_attack_83
+  - first:
+      213: -4314249278723236389
+    second: Healer_attack_84
+  - first:
+      213: -4030188022057265029
+    second: Healer_attack_85
+  - first:
+      213: 7987488566616567837
+    second: Healer_attack_86
+  - first:
+      213: 9122796960446422922
+    second: Healer_attack_87
+  - first:
+      213: -3555373872392499889
+    second: Healer_attack_88
+  - first:
+      213: 1100316265453196528
+    second: Healer_attack_89
+  - first:
+      213: -443719526527257755
+    second: Healer_attack_90
+  - first:
+      213: 6717418741390211817
+    second: Healer_attack_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Healer_attack_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1154
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a83eadcadce6dc30800000000000000
+      internalID: 4383951711789529256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1154
+        width: 55
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bf2ced2f6d7b4a0800000000000000
+      internalID: -6577552392143570168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1154
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2408ba8b42981cc50800000000000000
+      internalID: 6683774112804601922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_3
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1154
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a14688fd5888080800000000000000
+      internalID: -9184944244909663678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_4
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1154
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efde4c86279b895d0800000000000000
+      internalID: -3055488446135734786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_5
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1150
+        width: 47
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55adf6c0e1c695b40800000000000000
+      internalID: 5429489702085319253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1154
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277b823cc29692a60800000000000000
+      internalID: 7649761083039201138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 1154
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9bda1386dc8d1d0800000000000000
+      internalID: -3325682477419349509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1154
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f0a9138b54cfa90800000000000000
+      internalID: -7278866240329085104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_9
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 1154
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d77244c948f5a50800000000000000
+      internalID: 6512069392894229853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 993
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8efd13fec3003e90800000000000000
+      internalID: -7048129229457850741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_11
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 993
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604bd2bd9ceccba00800000000000000
+      internalID: 773720602361836550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_12
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 993
+        width: 57
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32fb9ab458bd4fc0800000000000000
+      internalID: -3508945860604202434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_13
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 993
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad0dedda4f248100800000000000000
+      internalID: 109264289561120166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 993
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b744ba6eb0cc81b0800000000000000
+      internalID: -5652931508190296140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_15
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 993
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e18e4f8f1f43ce0800000000000000
+      internalID: -1426249130406568415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 993
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcca7314950711980800000000000000
+      internalID: -8569945087260775217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 993
+        width: 67
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a62b218b62c164a0800000000000000
+      internalID: -6601781811764058463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 993
+        width: 55
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09d333d5ad69010800000000000000
+      internalID: 1195382844939931873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1036
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb09b56d22c9717f0800000000000000
+      internalID: -641872748437860165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_20
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 993
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5988f3b5e0c57b0800000000000000
+      internalID: -5234292881840630325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_21
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 833
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025ae1f83ce5d9ff0800000000000000
+      internalID: -27761828681571040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_22
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 833
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25411187137ac44f0800000000000000
+      internalID: -843115199315504046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_23
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 833
+        width: 72
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66f2633b4aab0270800000000000000
+      internalID: 8217849185028994666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_24
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 833
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce2ed8c638ecf990800000000000000
+      internalID: -7350745169779609914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_25
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 833
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e6fa800456a8b70800000000000000
+      internalID: 8902038939149233714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_26
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 833
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed33c8b0e02295e0800000000000000
+      internalID: -1904423542879732251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 833
+        width: 74
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f67e0b62c0eaa90800000000000000
+      internalID: -7300884585604747366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 858
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77095b6169bd0cd0800000000000000
+      internalID: -2590210382604204166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 833
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aff1cc0e9cb89f0800000000000000
+      internalID: -465056169168209301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_30
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 833
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5c0743ab1fba0b0800000000000000
+      internalID: -5716209519970695740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_31
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 851
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2c0c2686b745bc0800000000000000
+      internalID: -3795272897702870348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_32
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 833
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a855b062f5e1d60800000000000000
+      internalID: 7862826616439016011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_33
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 673
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47337c6abf22b3c0800000000000000
+      internalID: -4345358212729194676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_34
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 673
+        width: 63
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825cac05be9fb2490800000000000000
+      internalID: -7769841943029562072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_35
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 673
+        width: 63
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c3c90f8dc42c6f0800000000000000
+      internalID: -665885300263994320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_36
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 673
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a99895cce51e6b0800000000000000
+      internalID: -5268825857278240248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_37
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 673
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66be4eff6b0a26d50800000000000000
+      internalID: 6729117501082626918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_38
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 673
+        width: 70
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b8d7c8fe9fbb510800000000000000
+      internalID: 1566120102690917175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 673
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f8c2065f59a8480800000000000000
+      internalID: -8896133232803934358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 673
+        width: 74
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427fb4aeb4dc3ee40800000000000000
+      internalID: 5684612880608786212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 673
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077f17298fc068f90800000000000000
+      internalID: -6951854713051416720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 734
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d535286a94eba62e0800000000000000
+      internalID: -2131682250071059619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 673
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62afbebdbffd9a10800000000000000
+      internalID: 1917970206743831150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 708
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4106a2d96d0c3260800000000000000
+      internalID: 7078547462476398927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_45
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 514
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f97c41d16b552070800000000000000
+      internalID: 8080965582067628529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 514
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5571bcf733a340a0800000000000000
+      internalID: -6898490743343450787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_47
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 514
+        width: 51
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e068a60eadd284a30800000000000000
+      internalID: 4199657070614185486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_48
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 514
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85e479e578d9a7d0800000000000000
+      internalID: -2906554083551418993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_49
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 514
+        width: 46
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3fc1f772ce72a50800000000000000
+      internalID: 6496420641885713344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_50
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 514
+        width: 47
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b0e7b4b47598bf0800000000000000
+      internalID: -321629917479564515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 514
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94bd4ee6556192d0800000000000000
+      internalID: -3273724030081977186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 514
+        width: 46
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f5580928159be20800000000000000
+      internalID: 3366811817648414506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_53
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 514
+        width: 51
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7dd7bc1940c2cc0800000000000000
+      internalID: -3734604966766192703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_54
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 514
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8a9b5c5faece750800000000000000
+      internalID: 6335697117108611237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_55
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 353
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0af631870559e20800000000000000
+      internalID: 3356677573926953206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_56
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 353
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f156417560b9f90800000000000000
+      internalID: -6945951029214765247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_57
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 353
+        width: 57
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475d6b7727268d710800000000000000
+      internalID: 1718231501616108916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_58
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 353
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b72886a6d909ac00800000000000000
+      internalID: 912271217040828341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_59
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 353
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b2cea144e658dd0800000000000000
+      internalID: -2484458380636443898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_60
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 353
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf5658e09495b510800000000000000
+      internalID: 1564319795675291590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_61
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 353
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597c453174ffbdc50800000000000000
+      internalID: 6691222352121087893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 353
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed3dceaafce68c60800000000000000
+      internalID: 7820198364394110433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 415
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4025109c1e6e060800000000000000
+      internalID: 6982516525711361226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 423
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a893f5ef42de89970800000000000000
+      internalID: 8762013818191559050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_65
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 353
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b4c1d69626d6700800000000000000
+      internalID: 535192135668615958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_66
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 353
+        width: 45
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02389b5c97a0aed90800000000000000
+      internalID: -7067825147079982304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_67
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 193
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e22576faddbe4b0800000000000000
+      internalID: -5409986781933064606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_68
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 193
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c80066ca9ca00a10800000000000000
+      internalID: 1873687225739249862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_69
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 193
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c91e0627b18ad90800000000000000
+      internalID: -7086383835601855488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_70
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 193
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77861b332b6131900800000000000000
+      internalID: 653891325526108279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_71
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 193
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd1310ab54d94f20800000000000000
+      internalID: 3407488083075210672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_72
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 193
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5586d25264864450800000000000000
+      internalID: 6072686705387144540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_73
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 193
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee85f36613dfb53b0800000000000000
+      internalID: -5522542129429128978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 193
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f06afb72d45dc7e0800000000000000
+      internalID: -1743644217722642186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 193
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a5334a626bfe4b0800000000000000
+      internalID: -5408904350368835043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 237
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077c0465f8c593820800000000000000
+      internalID: 2898449605886789488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 230
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bae4ec953590fcf0800000000000000
+      internalID: -220512324243101002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_78
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 193
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8b1f5ea5f291b30800000000000000
+      internalID: 4258486990106900675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_79
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 33
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddc1b1d0275162c0800000000000000
+      internalID: -4440171959141937703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_80
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 33
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aae830148e2f1240800000000000000
+      internalID: 4764578075524000419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_81
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 33
+        width: 63
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c9d4a5b0feb8a70800000000000000
+      internalID: 8830414326428703888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_82
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 33
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d086f33a41e9a9e20800000000000000
+      internalID: 3358170283633502221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_83
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 33
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ad10a1d32e41020800000000000000
+      internalID: 2311721260805118559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_84
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 33
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd573d8325b024c0800000000000000
+      internalID: -4314249278723236389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_85
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 33
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b781e37c855e118c0800000000000000
+      internalID: -4030188022057265029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 33
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10bca4288249de60800000000000000
+      internalID: 7987488566616567837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 62
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f1c69308faa9e70800000000000000
+      internalID: 9122796960446422922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 33
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d075cdc46c8aec0800000000000000
+      internalID: -3555373872392499889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_89
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 33
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f41cee40db154f00800000000000000
+      internalID: 1100316265453196528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_90
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 46
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5633079017797d9f0800000000000000
+      internalID: -443719526527257755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Healer_attack_91
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 51
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea7d1041c0193d50800000000000000
+      internalID: 6717418741390211817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Healer_attack_0: 4383951711789529256
+      Healer_attack_1: -6577552392143570168
+      Healer_attack_10: -7048129229457850741
+      Healer_attack_11: 773720602361836550
+      Healer_attack_12: -3508945860604202434
+      Healer_attack_13: 109264289561120166
+      Healer_attack_14: -5652931508190296140
+      Healer_attack_15: -1426249130406568415
+      Healer_attack_16: -8569945087260775217
+      Healer_attack_17: -6601781811764058463
+      Healer_attack_18: 1195382844939931873
+      Healer_attack_19: -641872748437860165
+      Healer_attack_2: 6683774112804601922
+      Healer_attack_20: -5234292881840630325
+      Healer_attack_21: -27761828681571040
+      Healer_attack_22: -843115199315504046
+      Healer_attack_23: 8217849185028994666
+      Healer_attack_24: -7350745169779609914
+      Healer_attack_25: 8902038939149233714
+      Healer_attack_26: -1904423542879732251
+      Healer_attack_27: -7300884585604747366
+      Healer_attack_28: -2590210382604204166
+      Healer_attack_29: -465056169168209301
+      Healer_attack_3: -9184944244909663678
+      Healer_attack_30: -5716209519970695740
+      Healer_attack_31: -3795272897702870348
+      Healer_attack_32: 7862826616439016011
+      Healer_attack_33: -4345358212729194676
+      Healer_attack_34: -7769841943029562072
+      Healer_attack_35: -665885300263994320
+      Healer_attack_36: -5268825857278240248
+      Healer_attack_37: 6729117501082626918
+      Healer_attack_38: 1566120102690917175
+      Healer_attack_39: -8896133232803934358
+      Healer_attack_4: -3055488446135734786
+      Healer_attack_40: 5684612880608786212
+      Healer_attack_41: -6951854713051416720
+      Healer_attack_42: -2131682250071059619
+      Healer_attack_43: 1917970206743831150
+      Healer_attack_44: 7078547462476398927
+      Healer_attack_45: 8080965582067628529
+      Healer_attack_46: -6898490743343450787
+      Healer_attack_47: 4199657070614185486
+      Healer_attack_48: -2906554083551418993
+      Healer_attack_49: 6496420641885713344
+      Healer_attack_5: 5429489702085319253
+      Healer_attack_50: -321629917479564515
+      Healer_attack_51: -3273724030081977186
+      Healer_attack_52: 3366811817648414506
+      Healer_attack_53: -3734604966766192703
+      Healer_attack_54: 6335697117108611237
+      Healer_attack_55: 3356677573926953206
+      Healer_attack_56: -6945951029214765247
+      Healer_attack_57: 1718231501616108916
+      Healer_attack_58: 912271217040828341
+      Healer_attack_59: -2484458380636443898
+      Healer_attack_6: 7649761083039201138
+      Healer_attack_60: 1564319795675291590
+      Healer_attack_61: 6691222352121087893
+      Healer_attack_62: 7820198364394110433
+      Healer_attack_63: 6982516525711361226
+      Healer_attack_64: 8762013818191559050
+      Healer_attack_65: 535192135668615958
+      Healer_attack_66: -7067825147079982304
+      Healer_attack_67: -5409986781933064606
+      Healer_attack_68: 1873687225739249862
+      Healer_attack_69: -7086383835601855488
+      Healer_attack_7: -3325682477419349509
+      Healer_attack_70: 653891325526108279
+      Healer_attack_71: 3407488083075210672
+      Healer_attack_72: 6072686705387144540
+      Healer_attack_73: -5522542129429128978
+      Healer_attack_74: -1743644217722642186
+      Healer_attack_75: -5408904350368835043
+      Healer_attack_76: 2898449605886789488
+      Healer_attack_77: -220512324243101002
+      Healer_attack_78: 4258486990106900675
+      Healer_attack_79: -4440171959141937703
+      Healer_attack_8: -7278866240329085104
+      Healer_attack_80: 4764578075524000419
+      Healer_attack_81: 8830414326428703888
+      Healer_attack_82: 3358170283633502221
+      Healer_attack_83: 2311721260805118559
+      Healer_attack_84: -4314249278723236389
+      Healer_attack_85: -4030188022057265029
+      Healer_attack_86: 7987488566616567837
+      Healer_attack_87: 9122796960446422922
+      Healer_attack_88: -3555373872392499889
+      Healer_attack_89: 1100316265453196528
+      Healer_attack_9: 6512069392894229853
+      Healer_attack_90: -443719526527257755
+      Healer_attack_91: 6717418741390211817
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

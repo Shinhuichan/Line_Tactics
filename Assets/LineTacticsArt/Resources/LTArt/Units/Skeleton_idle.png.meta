@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 9ea7b44e2c0e0e241b63bd581994db42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3694261078260737984
+    second: Skeleton_idle_0
+  - first:
+      213: -4336049383593728279
+    second: Skeleton_idle_1
+  - first:
+      213: -5222469903022579569
+    second: Skeleton_idle_2
+  - first:
+      213: -6539318202783547046
+    second: Skeleton_idle_3
+  - first:
+      213: 8723733514674337507
+    second: Skeleton_idle_4
+  - first:
+      213: 6549620603804905388
+    second: Skeleton_idle_5
+  - first:
+      213: -2244730691319236523
+    second: Skeleton_idle_6
+  - first:
+      213: 7316059739058888992
+    second: Skeleton_idle_7
+  - first:
+      213: -8849604790161351663
+    second: Skeleton_idle_8
+  - first:
+      213: 5192817345408550754
+    second: Skeleton_idle_9
+  - first:
+      213: 9053052907342030174
+    second: Skeleton_idle_10
+  - first:
+      213: 6797272910574518505
+    second: Skeleton_idle_11
+  - first:
+      213: -5521986318913021652
+    second: Skeleton_idle_12
+  - first:
+      213: -351706888156544644
+    second: Skeleton_idle_13
+  - first:
+      213: -2784205111441765347
+    second: Skeleton_idle_14
+  - first:
+      213: -8399981873211344276
+    second: Skeleton_idle_15
+  - first:
+      213: -7957841255796703805
+    second: Skeleton_idle_16
+  - first:
+      213: 4137389289424238586
+    second: Skeleton_idle_17
+  - first:
+      213: -3090436684025666814
+    second: Skeleton_idle_18
+  - first:
+      213: 2098956269193127631
+    second: Skeleton_idle_19
+  - first:
+      213: -7128513361659226168
+    second: Skeleton_idle_20
+  - first:
+      213: -5330495904640002512
+    second: Skeleton_idle_21
+  - first:
+      213: -2092454643769974615
+    second: Skeleton_idle_22
+  - first:
+      213: 3145803894931900206
+    second: Skeleton_idle_23
+  - first:
+      213: 1881966613479788831
+    second: Skeleton_idle_24
+  - first:
+      213: 5051549132655841888
+    second: Skeleton_idle_25
+  - first:
+      213: 3905036801272872344
+    second: Skeleton_idle_26
+  - first:
+      213: 193564397484844302
+    second: Skeleton_idle_27
+  - first:
+      213: -8772172882695570837
+    second: Skeleton_idle_28
+  - first:
+      213: -3442118149921840463
+    second: Skeleton_idle_29
+  - first:
+      213: 8269191856606585987
+    second: Skeleton_idle_30
+  - first:
+      213: 7407238256561530992
+    second: Skeleton_idle_31
+  - first:
+      213: -408904225490778730
+    second: Skeleton_idle_32
+  - first:
+      213: 9139597621480679280
+    second: Skeleton_idle_33
+  - first:
+      213: -3052121221415388722
+    second: Skeleton_idle_34
+  - first:
+      213: -9066037161505408595
+    second: Skeleton_idle_35
+  - first:
+      213: 7805884969769668133
+    second: Skeleton_idle_36
+  - first:
+      213: -3874179104531436694
+    second: Skeleton_idle_37
+  - first:
+      213: -2473389160998704535
+    second: Skeleton_idle_38
+  - first:
+      213: -9065275496870058895
+    second: Skeleton_idle_39
+  - first:
+      213: -8530538562360690527
+    second: Skeleton_idle_40
+  - first:
+      213: 7779658841323345997
+    second: Skeleton_idle_41
+  - first:
+      213: 9078810555609468640
+    second: Skeleton_idle_42
+  - first:
+      213: -6686563083499318700
+    second: Skeleton_idle_43
+  - first:
+      213: 5433098866120760342
+    second: Skeleton_idle_44
+  - first:
+      213: -6639196129351039634
+    second: Skeleton_idle_45
+  - first:
+      213: 4673193653864628920
+    second: Skeleton_idle_46
+  - first:
+      213: -5325453668761156759
+    second: Skeleton_idle_47
+  - first:
+      213: -1531954752608059609
+    second: Skeleton_idle_48
+  - first:
+      213: 2092986273786927386
+    second: Skeleton_idle_49
+  - first:
+      213: 4576829154991768860
+    second: Skeleton_idle_50
+  - first:
+      213: 582659231140876204
+    second: Skeleton_idle_51
+  - first:
+      213: -5248837766623950260
+    second: Skeleton_idle_52
+  - first:
+      213: 4309194378011473988
+    second: Skeleton_idle_53
+  - first:
+      213: -7384324021833332306
+    second: Skeleton_idle_54
+  - first:
+      213: 7958538693983379868
+    second: Skeleton_idle_55
+  - first:
+      213: 5467757883113191713
+    second: Skeleton_idle_56
+  - first:
+      213: 425395251886660905
+    second: Skeleton_idle_57
+  - first:
+      213: 3254532843277203645
+    second: Skeleton_idle_58
+  - first:
+      213: 5153016710371162044
+    second: Skeleton_idle_59
+  - first:
+      213: 8576998516960178042
+    second: Skeleton_idle_60
+  - first:
+      213: -9074117862733276273
+    second: Skeleton_idle_61
+  - first:
+      213: 6511716330461831454
+    second: Skeleton_idle_62
+  - first:
+      213: 964118988966781857
+    second: Skeleton_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton_idle_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1156
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7684da0e6a44330800000000000000
+      internalID: 3694261078260737984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1154
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6285a1f0243d3c0800000000000000
+      internalID: -4336049383593728279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_2
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1153
+        width: 72
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80ab240b4f0687b0800000000000000
+      internalID: -5222469903022579569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1154
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5147d9cdbcaf35a0800000000000000
+      internalID: -6539318202783547046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 1156
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e67559496de01970800000000000000
+      internalID: 8723733514674337507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1156
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafee5fdc3de4ea50800000000000000
+      internalID: 6549620603804905388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1156
+        width: 50
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ff7f445d19d0e0800000000000000
+      internalID: -2244730691319236523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1156
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021642e029dd78560800000000000000
+      internalID: 7316059739058888992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 996
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c56df9453ef2580800000000000000
+      internalID: -8849604790161351663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_9
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 994
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2674098ecd7901840800000000000000
+      internalID: 5192817345408550754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_10
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 993
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5560f277a7e2ad70800000000000000
+      internalID: 9053052907342030174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_11
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 994
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e00e2cd2b3c45e50800000000000000
+      internalID: 6797272910574518505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_12
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 996
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c295f9e13b6fd53b0800000000000000
+      internalID: -5521986318913021652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_13
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 999
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c710f5ad27c7e1bf0800000000000000
+      internalID: -351706888156544644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 999
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ccfa6d3348c59d0800000000000000
+      internalID: -2784205111441765347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 999
+        width: 68
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a7487cdf44d6b80800000000000000
+      internalID: -8399981873211344276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_16
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 836
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdf9415a81109190800000000000000
+      internalID: -7957841255796703805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_17
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 834
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af733ad43a5fa6930800000000000000
+      internalID: 4137389289424238586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_18
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 833
+        width: 89
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20360dfa5309c15d0800000000000000
+      internalID: -3090436684025666814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_19
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 834
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6e5582b9df02d10800000000000000
+      internalID: 2098956269193127631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_20
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 836
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c71da5bdde621d90800000000000000
+      internalID: -7128513361659226168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_21
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 839
+        width: 89
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036124787364606b0800000000000000
+      internalID: -5330495904640002512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_22
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 840
+        width: 89
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a06979769b16f2e0800000000000000
+      internalID: -2092454643769974615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 839
+        width: 89
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27c47aa9f328ab20800000000000000
+      internalID: 3145803894931900206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_24
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 676
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f119b93f9a61e1a10800000000000000
+      internalID: 1881966613479788831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_25
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 674
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06252610c25ba1640800000000000000
+      internalID: 5051549132655841888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 673
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d72bee74a713630800000000000000
+      internalID: 3905036801272872344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_27
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 674
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e052f314bcdafa200800000000000000
+      internalID: 193564397484844302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_28
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 676
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6abd9a7d3bf24680800000000000000
+      internalID: -8772172882695570837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_29
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 679
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2ebfe97c32b30d0800000000000000
+      internalID: -3442118149921840463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 679
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384a6987e2212c270800000000000000
+      internalID: 8269191856606585987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 679
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078a809f2fbcbc660800000000000000
+      internalID: 7407238256561530992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_32
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 516
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695477cf5c7435af0800000000000000
+      internalID: -408904225490778730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 514
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0776c52fc9f56de70800000000000000
+      internalID: 9139597621480679280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_34
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 513
+        width: 72
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9ba128befa4a5d0800000000000000
+      internalID: -3052121221415388722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_35
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 514
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9bafb4c37fe2280800000000000000
+      internalID: -9066037161505408595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_36
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 516
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e8eacc503145c60800000000000000
+      internalID: 7805884969769668133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_37
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 516
+        width: 52
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ba92671a62c3ac0800000000000000
+      internalID: -3874179104531436694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 516
+        width: 50
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96aee53a9a1ccadd0800000000000000
+      internalID: -2473389160998704535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 516
+        width: 52
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174e10a27fba13280800000000000000
+      internalID: -9065275496870058895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_40
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 356
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a838bfcf507d9980800000000000000
+      internalID: -8530538562360690527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_41
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 354
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d481ece6f76e6fb60800000000000000
+      internalID: 7779658841323345997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_42
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 353
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee4b26491a6efd70800000000000000
+      internalID: 9078810555609468640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_43
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 354
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45258cf6d4e8433a0800000000000000
+      internalID: -6686563083499318700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_44
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 356
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c94b802ae366b40800000000000000
+      internalID: 5433098866120760342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_45
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 359
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6502ebdb46dcd3a0800000000000000
+      internalID: -6639196129351039634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 359
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b206395ed48ad040800000000000000
+      internalID: 4673193653864628920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 359
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963c0bd8a103816b0800000000000000
+      internalID: -5325453668761156759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_48
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 196
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f33d6e4476dbae0800000000000000
+      internalID: -1531954752608059609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_49
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 194
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1996d84de7cb0d10800000000000000
+      internalID: 2092986273786927386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_50
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 193
+        width: 89
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c158fec0ed9248f30800000000000000
+      internalID: 4576829154991768860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_51
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 194
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf0141db75061800800000000000000
+      internalID: 582659231140876204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_52
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 196
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a89bc5cd16827b0800000000000000
+      internalID: -5248837766623950260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_53
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 199
+        width: 89
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448fb79a4755dcb30800000000000000
+      internalID: 4309194378011473988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_54
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 200
+        width: 89
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea98d3c0d6c958990800000000000000
+      internalID: -7384324021833332306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 199
+        width: 89
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91a41aa6c8627e60800000000000000
+      internalID: 7958538693983379868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_56
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 36
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129bdc443d061eb40800000000000000
+      internalID: 5467757883113191713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_57
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 34
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d97dd4abe47e500800000000000000
+      internalID: 425395251886660905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_58
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 33
+        width: 72
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db83161b06c6a2d20800000000000000
+      internalID: 3254532843277203645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_59
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 34
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7335f6561338740800000000000000
+      internalID: 5153016710371162044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_60
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 36
+        width: 64
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fa67255be970770800000000000000
+      internalID: 8576998516960178042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_61
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 39
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b91cd61e1421280800000000000000
+      internalID: -9074117862733276273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 39
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11a94380834e5a50800000000000000
+      internalID: 6511716330461831454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 39
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3e292cc1d316d00800000000000000
+      internalID: 964118988966781857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skeleton_idle_0: 3694261078260737984
+      Skeleton_idle_1: -4336049383593728279
+      Skeleton_idle_10: 9053052907342030174
+      Skeleton_idle_11: 6797272910574518505
+      Skeleton_idle_12: -5521986318913021652
+      Skeleton_idle_13: -351706888156544644
+      Skeleton_idle_14: -2784205111441765347
+      Skeleton_idle_15: -8399981873211344276
+      Skeleton_idle_16: -7957841255796703805
+      Skeleton_idle_17: 4137389289424238586
+      Skeleton_idle_18: -3090436684025666814
+      Skeleton_idle_19: 2098956269193127631
+      Skeleton_idle_2: -5222469903022579569
+      Skeleton_idle_20: -7128513361659226168
+      Skeleton_idle_21: -5330495904640002512
+      Skeleton_idle_22: -2092454643769974615
+      Skeleton_idle_23: 3145803894931900206
+      Skeleton_idle_24: 1881966613479788831
+      Skeleton_idle_25: 5051549132655841888
+      Skeleton_idle_26: 3905036801272872344
+      Skeleton_idle_27: 193564397484844302
+      Skeleton_idle_28: -8772172882695570837
+      Skeleton_idle_29: -3442118149921840463
+      Skeleton_idle_3: -6539318202783547046
+      Skeleton_idle_30: 8269191856606585987
+      Skeleton_idle_31: 7407238256561530992
+      Skeleton_idle_32: -408904225490778730
+      Skeleton_idle_33: 9139597621480679280
+      Skeleton_idle_34: -3052121221415388722
+      Skeleton_idle_35: -9066037161505408595
+      Skeleton_idle_36: 7805884969769668133
+      Skeleton_idle_37: -3874179104531436694
+      Skeleton_idle_38: -2473389160998704535
+      Skeleton_idle_39: -9065275496870058895
+      Skeleton_idle_4: 8723733514674337507
+      Skeleton_idle_40: -8530538562360690527
+      Skeleton_idle_41: 7779658841323345997
+      Skeleton_idle_42: 9078810555609468640
+      Skeleton_idle_43: -6686563083499318700
+      Skeleton_idle_44: 5433098866120760342
+      Skeleton_idle_45: -6639196129351039634
+      Skeleton_idle_46: 4673193653864628920
+      Skeleton_idle_47: -5325453668761156759
+      Skeleton_idle_48: -1531954752608059609
+      Skeleton_idle_49: 2092986273786927386
+      Skeleton_idle_5: 6549620603804905388
+      Skeleton_idle_50: 4576829154991768860
+      Skeleton_idle_51: 582659231140876204
+      Skeleton_idle_52: -5248837766623950260
+      Skeleton_idle_53: 4309194378011473988
+      Skeleton_idle_54: -7384324021833332306
+      Skeleton_idle_55: 7958538693983379868
+      Skeleton_idle_56: 5467757883113191713
+      Skeleton_idle_57: 425395251886660905
+      Skeleton_idle_58: 3254532843277203645
+      Skeleton_idle_59: 5153016710371162044
+      Skeleton_idle_6: -2244730691319236523
+      Skeleton_idle_60: 8576998516960178042
+      Skeleton_idle_61: -9074117862733276273
+      Skeleton_idle_62: 6511716330461831454
+      Skeleton_idle_63: 964118988966781857
+      Skeleton_idle_7: 7316059739058888992
+      Skeleton_idle_8: -8849604790161351663
+      Skeleton_idle_9: 5192817345408550754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

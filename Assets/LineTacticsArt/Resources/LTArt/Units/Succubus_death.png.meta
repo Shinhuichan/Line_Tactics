@@ -1,0 +1,2873 @@
+fileFormatVersion: 2
+guid: cca809fd9982bd14e9dc4cb960efe29e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -910977481182816649
+    second: Succubus_death_0
+  - first:
+      213: 8619688067562138339
+    second: Succubus_death_1
+  - first:
+      213: 7930477680732627233
+    second: Succubus_death_2
+  - first:
+      213: -5702075811436598289
+    second: Succubus_death_3
+  - first:
+      213: 2062572206271942527
+    second: Succubus_death_4
+  - first:
+      213: -9065865528237599899
+    second: Succubus_death_5
+  - first:
+      213: 3731803974274086211
+    second: Succubus_death_6
+  - first:
+      213: -5101594305135796883
+    second: Succubus_death_7
+  - first:
+      213: 4085549022608720826
+    second: Succubus_death_8
+  - first:
+      213: 1728094585665061914
+    second: Succubus_death_9
+  - first:
+      213: -3210501464392633205
+    second: Succubus_death_10
+  - first:
+      213: -1577222967753515217
+    second: Succubus_death_11
+  - first:
+      213: 3350962786452157038
+    second: Succubus_death_12
+  - first:
+      213: 599124999033091102
+    second: Succubus_death_13
+  - first:
+      213: -5316956836050088030
+    second: Succubus_death_14
+  - first:
+      213: -8071784765815570782
+    second: Succubus_death_15
+  - first:
+      213: -4614790546028902314
+    second: Succubus_death_16
+  - first:
+      213: -7921824751552783035
+    second: Succubus_death_17
+  - first:
+      213: -2850904980431828826
+    second: Succubus_death_18
+  - first:
+      213: -7137372723342409954
+    second: Succubus_death_19
+  - first:
+      213: -9090664636217878365
+    second: Succubus_death_20
+  - first:
+      213: 4484718064143716775
+    second: Succubus_death_21
+  - first:
+      213: 8761852557159717154
+    second: Succubus_death_22
+  - first:
+      213: 720734316894958762
+    second: Succubus_death_23
+  - first:
+      213: -5487191101692109244
+    second: Succubus_death_24
+  - first:
+      213: 8871587504775555418
+    second: Succubus_death_25
+  - first:
+      213: -2116732644434484295
+    second: Succubus_death_26
+  - first:
+      213: 8203077819120971542
+    second: Succubus_death_27
+  - first:
+      213: -2132587800138366324
+    second: Succubus_death_28
+  - first:
+      213: 1204754851712518271
+    second: Succubus_death_29
+  - first:
+      213: 32362905757125355
+    second: Succubus_death_30
+  - first:
+      213: 4554990057840575099
+    second: Succubus_death_31
+  - first:
+      213: 1157034567820057268
+    second: Succubus_death_32
+  - first:
+      213: 1913015775671834147
+    second: Succubus_death_33
+  - first:
+      213: 8290708691972584272
+    second: Succubus_death_34
+  - first:
+      213: 6490462669398108911
+    second: Succubus_death_35
+  - first:
+      213: 3544745397101778513
+    second: Succubus_death_36
+  - first:
+      213: -6693128101943167274
+    second: Succubus_death_37
+  - first:
+      213: -137886994576236382
+    second: Succubus_death_38
+  - first:
+      213: 962568055369382062
+    second: Succubus_death_39
+  - first:
+      213: 5370927133733953941
+    second: Succubus_death_40
+  - first:
+      213: -3419483431366080049
+    second: Succubus_death_41
+  - first:
+      213: 5898062722334396085
+    second: Succubus_death_42
+  - first:
+      213: 1859103609915650167
+    second: Succubus_death_43
+  - first:
+      213: 2829562506083010024
+    second: Succubus_death_44
+  - first:
+      213: 8129194467167028010
+    second: Succubus_death_45
+  - first:
+      213: -4721762173100006009
+    second: Succubus_death_46
+  - first:
+      213: 1448716082283460124
+    second: Succubus_death_47
+  - first:
+      213: -3860218781774359016
+    second: Succubus_death_48
+  - first:
+      213: -6285768394954478966
+    second: Succubus_death_49
+  - first:
+      213: 4872739766790305130
+    second: Succubus_death_50
+  - first:
+      213: -1115443833804047250
+    second: Succubus_death_51
+  - first:
+      213: 6175079026748982403
+    second: Succubus_death_52
+  - first:
+      213: -5276066797767550081
+    second: Succubus_death_53
+  - first:
+      213: -4535298992993805331
+    second: Succubus_death_54
+  - first:
+      213: -8867154045865218767
+    second: Succubus_death_55
+  - first:
+      213: -3887916501352720153
+    second: Succubus_death_56
+  - first:
+      213: 7957529943097934526
+    second: Succubus_death_57
+  - first:
+      213: -8552573227512750633
+    second: Succubus_death_58
+  - first:
+      213: -2578102488288079765
+    second: Succubus_death_59
+  - first:
+      213: 6741750328836906987
+    second: Succubus_death_60
+  - first:
+      213: -4612477623250111768
+    second: Succubus_death_61
+  - first:
+      213: 8777083371920900728
+    second: Succubus_death_62
+  - first:
+      213: 3796459558351143888
+    second: Succubus_death_63
+  - first:
+      213: -8692303785500909425
+    second: Succubus_death_64
+  - first:
+      213: -5598226851008370332
+    second: Succubus_death_65
+  - first:
+      213: -1426820142354049772
+    second: Succubus_death_66
+  - first:
+      213: 6465748610266088427
+    second: Succubus_death_67
+  - first:
+      213: -1192260647935334010
+    second: Succubus_death_68
+  - first:
+      213: -7596617102359195515
+    second: Succubus_death_69
+  - first:
+      213: -3682365453349665821
+    second: Succubus_death_70
+  - first:
+      213: 2467291210317956761
+    second: Succubus_death_71
+  - first:
+      213: 4502033194185270882
+    second: Succubus_death_72
+  - first:
+      213: 1000619471191607605
+    second: Succubus_death_73
+  - first:
+      213: 1267857597287521726
+    second: Succubus_death_74
+  - first:
+      213: 8132680278275508311
+    second: Succubus_death_75
+  - first:
+      213: 4874972056055636866
+    second: Succubus_death_76
+  - first:
+      213: -8387986443810881593
+    second: Succubus_death_77
+  - first:
+      213: 404620278247740701
+    second: Succubus_death_78
+  - first:
+      213: 3631608861872261947
+    second: Succubus_death_79
+  - first:
+      213: 3964466910512547368
+    second: Succubus_death_80
+  - first:
+      213: 3783043879556492476
+    second: Succubus_death_81
+  - first:
+      213: -4522363658531949651
+    second: Succubus_death_82
+  - first:
+      213: 5218535880056697429
+    second: Succubus_death_83
+  - first:
+      213: -3196210952338737414
+    second: Succubus_death_84
+  - first:
+      213: -8827688769714650674
+    second: Succubus_death_85
+  - first:
+      213: 7947165463140450805
+    second: Succubus_death_86
+  - first:
+      213: -7238126697963993083
+    second: Succubus_death_87
+  - first:
+      213: 2596021468671912399
+    second: Succubus_death_88
+  - first:
+      213: 1985390353936403040
+    second: Succubus_death_89
+  - first:
+      213: -4349112753225207029
+    second: Succubus_death_90
+  - first:
+      213: -6757460656315498778
+    second: Succubus_death_91
+  - first:
+      213: -2638313476998123824
+    second: Succubus_death_92
+  - first:
+      213: 7400568500917384188
+    second: Succubus_death_93
+  - first:
+      213: -6485279346299781478
+    second: Succubus_death_94
+  - first:
+      213: -8150935434067091004
+    second: Succubus_death_95
+  - first:
+      213: 9020265366047316380
+    second: Succubus_death_96
+  - first:
+      213: 8778913801831146334
+    second: Succubus_death_97
+  - first:
+      213: -5011714165349177583
+    second: Succubus_death_98
+  - first:
+      213: 4599611603208352905
+    second: Succubus_death_99
+  - first:
+      213: -2363385612117694784
+    second: Succubus_death_100
+  - first:
+      213: -2362065266614788836
+    second: Succubus_death_101
+  - first:
+      213: 5260962585310066853
+    second: Succubus_death_102
+  - first:
+      213: 2899697256367271498
+    second: Succubus_death_103
+  - first:
+      213: 1447822938692280880
+    second: Succubus_death_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Succubus_death_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1618
+        width: 110
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776d7b3bece8b53f0800000000000000
+      internalID: -910977481182816649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_1
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1619
+        width: 98
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eae6bdd0a84f9770800000000000000
+      internalID: 8619688067562138339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_2
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1620
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1216b33ee67be0e60800000000000000
+      internalID: 7930477680732627233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1594
+        width: 56
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb69f8a2482ed0b0800000000000000
+      internalID: -5702075811436598289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_4
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1594
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fce6e5e7abf9c10800000000000000
+      internalID: 2062572206271942527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_5
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1594
+        width: 113
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56350f7c5539f2280800000000000000
+      internalID: -9065865528237599899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_6
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1590
+        width: 84
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3457ff151f70ac330800000000000000
+      internalID: 3731803974274086211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_7
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1589
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d9936420f7339b0800000000000000
+      internalID: -5101594305135796883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_8
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1589
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3890d9039c2b830800000000000000
+      internalID: 4085549022608720826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_9
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 1588
+        width: 66
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1487dcaedc6bf710800000000000000
+      internalID: 1728094585665061914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8471089de10273d0800000000000000
+      internalID: -3210501464392633205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fd67b31149c1ae0800000000000000
+      internalID: -1577222967753515217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_12
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1594
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62b80e66e2018e20800000000000000
+      internalID: 3350962786452157038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1397
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e147c672305805800800000000000000
+      internalID: 599124999033091102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_14
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1399
+        width: 74
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af46259def5636b0800000000000000
+      internalID: -5316956836050088030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_15
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1400
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae372a85824bff80800000000000000
+      internalID: -8071784765815570782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_16
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1374
+        width: 55
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658cd17d278f4ffb0800000000000000
+      internalID: -4614790546028902314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_17
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 1374
+        width: 70
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d9cce2c56001290800000000000000
+      internalID: -7921824751552783035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1374
+        width: 86
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a808f8660d8f68d0800000000000000
+      internalID: -2850904980431828826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_19
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 1358
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ffc93d255f2fc90800000000000000
+      internalID: -7137372723342409954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_20
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1357
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a817028da877d180800000000000000
+      internalID: -9090664636217878365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_21
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1357
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1501b715bec3e30800000000000000
+      internalID: 4484718064143716775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_22
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 1357
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2295adb7a7a589970800000000000000
+      internalID: 8761852557159717154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_23
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa435f7ea00900a00800000000000000
+      internalID: 720734316894958762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_24
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e15f0f3c499d3b0800000000000000
+      internalID: -5487191101692109244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_25
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1374
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59e0f7f4d53e1b70800000000000000
+      internalID: 8871587504775555418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_26
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1180
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b36204ffdadf92e0800000000000000
+      internalID: -2116732644434484295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_27
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1182
+        width: 53
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f679190df27d170800000000000000
+      internalID: 8203077819120971542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_28
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1183
+        width: 52
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82cb68d1b68762e0800000000000000
+      internalID: -2132587800138366324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_29
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1177
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78c0c1972628b010800000000000000
+      internalID: 1204754851712518271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_30
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1154
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea8d8d24e9f27000800000000000000
+      internalID: 32362905757125355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_31
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1140
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7206010353963f30800000000000000
+      internalID: 4554990057840575099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_32
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 1119
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba13c72fcc9e0010800000000000000
+      internalID: 1157034567820057268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_33
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 1118
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32653ae56b56c8a10800000000000000
+      internalID: 1913015775671834147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_34
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1120
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053f44911a38e0370800000000000000
+      internalID: 8290708691972584272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_35
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 1120
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea686de861c21a50800000000000000
+      internalID: 6490462669398108911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_36
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156d3756827713130800000000000000
+      internalID: 3544745397101778513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_37
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d63e77f37b3d13a0800000000000000
+      internalID: -6693128101943167274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_38
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0232d4280261ef0800000000000000
+      internalID: -137886994576236382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_39
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1154
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea83e64eb8abb5d00800000000000000
+      internalID: 962568055369382062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_40
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 958
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59128b095cd598a40800000000000000
+      internalID: 5370927133733953941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_41
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 960
+        width: 74
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc94716bfed8b80d0800000000000000
+      internalID: -3419483431366080049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_42
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 962
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be07b3fbc02ad150800000000000000
+      internalID: 5898062722334396085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_43
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 934
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7703bad12ecdcc910800000000000000
+      internalID: 1859103609915650167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_44
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 934
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e587dc8b10a44720800000000000000
+      internalID: 2829562506083010024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_45
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 916
+        width: 86
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23cf8d2c43b0d070800000000000000
+      internalID: 8129194467167028010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_46
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 892
+        width: 72
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7856f7e025ee87eb0800000000000000
+      internalID: -4721762173100006009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_47
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 890
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16b6e8e99fda1410800000000000000
+      internalID: 1448716082283460124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_48
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 890
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8165c05687fbd6ac0800000000000000
+      internalID: -3860218781774359016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_49
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 890
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a6c5eb2f674c8a0800000000000000
+      internalID: -6285768394954478966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_50
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65b47240037f9340800000000000000
+      internalID: 4872739766790305130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_51
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cb5373eb52580f0800000000000000
+      internalID: -1115443833804047250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_52
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 934
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384865968a942b550800000000000000
+      internalID: 6175079026748982403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_53
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 734
+        width: 110
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b15d38335a7c6b0800000000000000
+      internalID: -5276066797767550081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_54
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 738
+        width: 98
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debda6c48916f01c0800000000000000
+      internalID: -4535298992993805331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_55
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 739
+        width: 62
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d298f106a81f480800000000000000
+      internalID: -8867154045865218767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_56
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 714
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8dd748a885b0ac0800000000000000
+      internalID: -3887916501352720153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_57
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 714
+        width: 90
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb203eb8253de6e60800000000000000
+      internalID: 7957529943097934526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_58
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 704
+        width: 113
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd169a86f72f4980800000000000000
+      internalID: -8552573227512750633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_59
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 682
+        width: 84
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60d90f327db83cd0800000000000000
+      internalID: -2578102488288079765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_60
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 676
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef52ba64328f8d50800000000000000
+      internalID: 6741750328836906987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_61
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 676
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e23db32a003dffb0800000000000000
+      internalID: -4612477623250111768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_62
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 676
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8724553e2d67ec970800000000000000
+      internalID: 8777083371920900728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_63
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 714
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d308a39adbbfa430800000000000000
+      internalID: 3796459558351143888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_64
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f806f69c2cbbe5780800000000000000
+      internalID: -8692303785500909425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_65
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 714
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a795f65a1f42b0800000000000000
+      internalID: -5598226851008370332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_66
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 514
+        width: 84
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4155d90e3aae23ce0800000000000000
+      internalID: -1426820142354049772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_67
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 516
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3c2e1aa14fab950800000000000000
+      internalID: 6465748610266088427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_68
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6892320f14d347fe0800000000000000
+      internalID: -1192260647935334010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_69
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 494
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58019377ef4639690800000000000000
+      internalID: -7596617102359195515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_70
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 517
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e34ce3512c95ecc0800000000000000
+      internalID: -3682365453349665821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_71
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 494
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996027498449d3220800000000000000
+      internalID: 2467291210317956761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_72
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 494
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2662e6a565f6a7e30800000000000000
+      internalID: 4502033194185270882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_73
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 476
+        width: 86
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53907b78b1ae2ed00800000000000000
+      internalID: 1000619471191607605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_74
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 452
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd5a1074c5589110800000000000000
+      internalID: 1267857597287521726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_75
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 450
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758cf62df951dd070800000000000000
+      internalID: 8132680278275508311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_76
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 450
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283e62b914167a340800000000000000
+      internalID: 4874972056055636866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_77
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 450
+        width: 63
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf3cd355c2e79b80800000000000000
+      internalID: -8387986443810881593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_78
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 494
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1550e1dfff7d9500800000000000000
+      internalID: 404620278247740701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_79
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 294
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b8e0fc401166230800000000000000
+      internalID: 3631608861872261947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_80
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 297
+        width: 52
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82604e486ad940730800000000000000
+      internalID: 3964466910512547368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_81
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 298
+        width: 52
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc2ea27d52108430800000000000000
+      internalID: 3783043879556492476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_82
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 274
+        width: 58
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3311c86365d31c0800000000000000
+      internalID: -4522363658531949651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_83
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 274
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552f862ebb6fb6840800000000000000
+      internalID: 5218535880056697429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_84
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 260
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6f2a6b217c4a3d0800000000000000
+      internalID: -3196210952338737414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_85
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 239
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec10475c5dfbd7580800000000000000
+      internalID: -8827688769714650674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_86
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 239
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f14db102e00a4e60800000000000000
+      internalID: 7947165463140450805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_87
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 239
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508c5901e120d8b90800000000000000
+      internalID: -7238126697963993083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_88
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 239
+        width: 68
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc92a7d75cbe60420800000000000000
+      internalID: 2596021468671912399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_89
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 274
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06acdd202068d8b10800000000000000
+      internalID: 1985390353936403040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_90
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03f3e75ef8d4a3c0800000000000000
+      internalID: -4349112753225207029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_91
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 274
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eef2ace55da832a0800000000000000
+      internalID: -6757460656315498778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_92
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 77
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dea66dfed3d26bd0800000000000000
+      internalID: -2638313476998123824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_93
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 78
+        width: 74
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3302977d914b660800000000000000
+      internalID: 7400568500917384188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_94
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 79
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ebf968bc8aff5a0800000000000000
+      internalID: -6485279346299781478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_95
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 54
+        width: 58
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c16941886f02ee80800000000000000
+      internalID: -8150935434067091004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_96
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 54
+        width: 73
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99520b1f8b6e2d70800000000000000
+      internalID: 9020265366047316380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_97
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 54
+        width: 86
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536bef0797f4d970800000000000000
+      internalID: 8778913801831146334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_98
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 38
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117a1921580d27ab0800000000000000
+      internalID: -5011714165349177583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_99
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 37
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984bff1226a15df30800000000000000
+      internalID: 4599611603208352905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_100
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 37
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6a47abe41933fd0800000000000000
+      internalID: -2363385612117694784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_101
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 37
+        width: 66
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d132f9722483fd0800000000000000
+      internalID: -2362065266614788836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_102
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8f60af891b20940800000000000000
+      internalID: 5260962585310066853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_103
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e22f99a4bcd3820800000000000000
+      internalID: 2899697256367271498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Succubus_death_104
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 54
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0326a66ba43b71410800000000000000
+      internalID: 1447822938692280880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Succubus_death_0: -910977481182816649
+      Succubus_death_1: 8619688067562138339
+      Succubus_death_10: -3210501464392633205
+      Succubus_death_100: -2363385612117694784
+      Succubus_death_101: -2362065266614788836
+      Succubus_death_102: 5260962585310066853
+      Succubus_death_103: 2899697256367271498
+      Succubus_death_104: 1447822938692280880
+      Succubus_death_11: -1577222967753515217
+      Succubus_death_12: 3350962786452157038
+      Succubus_death_13: 599124999033091102
+      Succubus_death_14: -5316956836050088030
+      Succubus_death_15: -8071784765815570782
+      Succubus_death_16: -4614790546028902314
+      Succubus_death_17: -7921824751552783035
+      Succubus_death_18: -2850904980431828826
+      Succubus_death_19: -7137372723342409954
+      Succubus_death_2: 7930477680732627233
+      Succubus_death_20: -9090664636217878365
+      Succubus_death_21: 4484718064143716775
+      Succubus_death_22: 8761852557159717154
+      Succubus_death_23: 720734316894958762
+      Succubus_death_24: -5487191101692109244
+      Succubus_death_25: 8871587504775555418
+      Succubus_death_26: -2116732644434484295
+      Succubus_death_27: 8203077819120971542
+      Succubus_death_28: -2132587800138366324
+      Succubus_death_29: 1204754851712518271
+      Succubus_death_3: -5702075811436598289
+      Succubus_death_30: 32362905757125355
+      Succubus_death_31: 4554990057840575099
+      Succubus_death_32: 1157034567820057268
+      Succubus_death_33: 1913015775671834147
+      Succubus_death_34: 8290708691972584272
+      Succubus_death_35: 6490462669398108911
+      Succubus_death_36: 3544745397101778513
+      Succubus_death_37: -6693128101943167274
+      Succubus_death_38: -137886994576236382
+      Succubus_death_39: 962568055369382062
+      Succubus_death_4: 2062572206271942527
+      Succubus_death_40: 5370927133733953941
+      Succubus_death_41: -3419483431366080049
+      Succubus_death_42: 5898062722334396085
+      Succubus_death_43: 1859103609915650167
+      Succubus_death_44: 2829562506083010024
+      Succubus_death_45: 8129194467167028010
+      Succubus_death_46: -4721762173100006009
+      Succubus_death_47: 1448716082283460124
+      Succubus_death_48: -3860218781774359016
+      Succubus_death_49: -6285768394954478966
+      Succubus_death_5: -9065865528237599899
+      Succubus_death_50: 4872739766790305130
+      Succubus_death_51: -1115443833804047250
+      Succubus_death_52: 6175079026748982403
+      Succubus_death_53: -5276066797767550081
+      Succubus_death_54: -4535298992993805331
+      Succubus_death_55: -8867154045865218767
+      Succubus_death_56: -3887916501352720153
+      Succubus_death_57: 7957529943097934526
+      Succubus_death_58: -8552573227512750633
+      Succubus_death_59: -2578102488288079765
+      Succubus_death_6: 3731803974274086211
+      Succubus_death_60: 6741750328836906987
+      Succubus_death_61: -4612477623250111768
+      Succubus_death_62: 8777083371920900728
+      Succubus_death_63: 3796459558351143888
+      Succubus_death_64: -8692303785500909425
+      Succubus_death_65: -5598226851008370332
+      Succubus_death_66: -1426820142354049772
+      Succubus_death_67: 6465748610266088427
+      Succubus_death_68: -1192260647935334010
+      Succubus_death_69: -7596617102359195515
+      Succubus_death_7: -5101594305135796883
+      Succubus_death_70: -3682365453349665821
+      Succubus_death_71: 2467291210317956761
+      Succubus_death_72: 4502033194185270882
+      Succubus_death_73: 1000619471191607605
+      Succubus_death_74: 1267857597287521726
+      Succubus_death_75: 8132680278275508311
+      Succubus_death_76: 4874972056055636866
+      Succubus_death_77: -8387986443810881593
+      Succubus_death_78: 404620278247740701
+      Succubus_death_79: 3631608861872261947
+      Succubus_death_8: 4085549022608720826
+      Succubus_death_80: 3964466910512547368
+      Succubus_death_81: 3783043879556492476
+      Succubus_death_82: -4522363658531949651
+      Succubus_death_83: 5218535880056697429
+      Succubus_death_84: -3196210952338737414
+      Succubus_death_85: -8827688769714650674
+      Succubus_death_86: 7947165463140450805
+      Succubus_death_87: -7238126697963993083
+      Succubus_death_88: 2596021468671912399
+      Succubus_death_89: 1985390353936403040
+      Succubus_death_9: 1728094585665061914
+      Succubus_death_90: -4349112753225207029
+      Succubus_death_91: -6757460656315498778
+      Succubus_death_92: -2638313476998123824
+      Succubus_death_93: 7400568500917384188
+      Succubus_death_94: -6485279346299781478
+      Succubus_death_95: -8150935434067091004
+      Succubus_death_96: 9020265366047316380
+      Succubus_death_97: 8778913801831146334
+      Succubus_death_98: -5011714165349177583
+      Succubus_death_99: 4599611603208352905
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

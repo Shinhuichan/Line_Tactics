@@ -1,7 +1,7 @@
-using UnityEngine;
+﻿using UnityEngine;
 using System.Collections.Generic;
 
-public class SpawnManager : SingletonBehaviour<SpawnManager>
+public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 {
     protected override bool IsDontDestroy() => false;
 
@@ -9,6 +9,10 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
     // 0:기본보병, 1:기본원거리, 2:탱커 ... 순서로 Inspector에서 할당해야 함
     public List<UnitData> humanicUnits; 
     public List<UnitData> demonicUnits;
+    [System.NonSerialized] public List<UnitData> angelicUnits = new List<UnitData>(); // Game/Angelic.cs가 채운다
+
+    public List<UnitData> UnitsOf(UnitRace race) =>
+        race == UnitRace.Demonic ? demonicUnits : race == UnitRace.Angelic ? angelicUnits : humanicUnits;
 
     [Header("방어 유닛 데이터 리스트")]
     // 0: Humanic (BaseArcher), 1: Demonic (BaseCorpse) 순서로 Inspector에서 넣어주세요.
@@ -44,6 +48,14 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
     private void Start()
     {
+        ArmySquads.Reset();
+        UnitController.ResetRising();
+        LaneHold.Reset();
+        ProductionRally.Reset();
+        UnitController.RivalStance = Stance.Auto;
+        WorkerShelter.Reset();
+        Difficulty.Reset();
+        StrategyDirector.ResetAll();
         FindSpawnPoints();
     }
 
@@ -96,19 +108,62 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         UnitRace race = (teamTag == "Player") ? GameManager.I.playerRace : GameManager.I.enemyRace;
 
-        // 리스트 순서: 0=Humanic, 1=Demonic
-        int index = (race == UnitRace.Humanic) ? 0 : 1;
-        
-        if (baseDefenseUnits != null && index < baseDefenseUnits.Count)
-        {
-            return baseDefenseUnits[index];
-        }
-        return null;
+        return baseDefenseUnits != null ? baseDefenseUnits.Find(u => u != null && u.race == race) : null;
     }
 
     // ⚔️ [수정] 방어 유닛 소환
-    public void TrySpawnBaseDefense(string teamTag)
+    // 플레이어는 버튼을 누른 뒤 본진이나 거점을 눌러 성채 유닛의 자리를 정한다.
+    public bool PlacingDefense { get; private set; }
+
+    public void BeginDefensePlacement()
     {
+        if (PlacingDefense) { PlacingDefense = false; return; } // 버튼을 다시 누르면 취소
+        CheckAndRefreshCosts();
+        if (GetBaseDefenseData("Player") == null) return;
+        if (!ResourceManager.I.CheckCost(playerDefIronCost, playerDefOilCost))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {playerDefIronCost}, 기름 {playerDefOilCost})");
+            return;
+        }
+        PlacingDefense = true;
+    }
+
+    public void CancelDefensePlacement() => PlacingDefense = false;
+    public string DefensePriceText => $"철 {playerDefIronCost} · 기름 {playerDefOilCost}";
+
+    public bool PlaceDefense(BaseController home, bool keep = false)
+    {
+        if (home == null || !home.isConstructed || !home.CompareTag("Player")) return false;
+        CheckAndRefreshCosts();
+        if (!ResourceManager.I.CheckCost(playerDefIronCost, playerDefOilCost))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast($"자원이 부족합니다 (철 {playerDefIronCost}, 기름 {playerDefOilCost})");
+            PlacingDefense = false;
+            return false;
+        }
+        PlacingDefense = keep;
+        if (Versus.Relay(NetCommand.Kind.Defense, NetPlace.Of(home.transform.position))) return true;
+        TrySpawnBaseDefense("Player", home);
+        return true;
+    }
+
+    // 자리를 정해 성채 유닛을 산다(어느 편이든).
+    public bool BuyDefense(string teamTag, BaseController home)
+    {
+        if (home == null || !home.isConstructed || !home.CompareTag(teamTag) || GetBaseDefenseData(teamTag) == null) return false;
+        if (LaneMap.MainCastleDown(teamTag)) return Refuse(teamTag, "본진이 없습니다. 먼저 다시 지으세요");
+        CheckAndRefreshCosts();
+        bool mine = teamTag == "Player";
+        int iron = mine ? playerDefIronCost : enemyDefIronCost, oil = mine ? playerDefOilCost : enemyDefOilCost;
+        if (!(mine ? ResourceManager.I.CheckCost(iron, oil) : EnemyResourceManager.I.CheckCost(iron, oil)))
+            return Refuse(teamTag, $"자원이 부족합니다 (철 {iron}, 기름 {oil})");
+        TrySpawnBaseDefense(teamTag, home);
+        return true;
+    }
+
+    public void TrySpawnBaseDefense(string teamTag, BaseController chosen = null)
+    {
+        if (LaneMap.MainCastleDown(teamTag)) return;
         // 🛠️ 소환 시도 전 비용 상태 점검 (Issue 2 해결)
         CheckAndRefreshCosts();
 
@@ -140,7 +195,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         if (canAfford)
         {
-            SpawnBaseDefenseUnit(data, teamTag);
+            SpawnBaseDefenseUnit(data, teamTag, chosen != null ? chosen : CastleHome(teamTag));
 
             if (isPlayer)
             {
@@ -159,7 +214,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         }
     }
 
-    void SpawnBaseDefenseUnit(UnitData data, string teamTag)
+    void SpawnBaseDefenseUnit(UnitData data, string teamTag, BaseController home)
     {
         Transform spawnPoint = (teamTag == "Player") ? playerSpawnPoint : enemySpawnPoint;
         
@@ -168,8 +223,8 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
             GameObject unitObj = PoolManager.I.Get(data.type);
             if (unitObj != null)
             {
-                // 🌟 [수정] 랜덤 위치 제거 -> 기지 정확한 위치(Center)에 소환
-                unitObj.transform.position = spawnPoint.position;
+                // 고른 거점(봇은 수비가 가장 적은 곳), 본진이면 본진 자리에 소환
+                unitObj.transform.position = home != null && home.isOutpost ? home.transform.position : spawnPoint.position;
                 
                 // 회전값 설정 (Player는 정면, Enemy는 반대)
                 unitObj.transform.rotation = (teamTag == "Player") ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
@@ -178,9 +233,42 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
                 if (ctrl != null)
                 {
                     ctrl.Initialize(data, teamTag);
+                    ctrl.castleHome = home;
+                    MatchStats.Of(teamTag).castles++;
+                    MatchStats.Note(teamTag == "Enemy" ? 1 : 0, "수비병 배치: " + data.unitName);
+                    if (FloatingTextManager.I != null && home != null && home.isOutpost && teamTag == "Player")
+                        FloatingTextManager.I.ShowText(home.transform.position, data.unitName + " 배치", Color.white, 32);
                 }
             }
         }
+    }
+
+    // 봇이 성채 유닛을 세울 거점: 성채 유닛이 가장 적은 곳(같으면 본진, 다음은 앞쪽).
+    public BaseController CastleHome(string teamTag)
+    {
+        BaseController main = null;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.isOutpost && b.CompareTag(teamTag)) main = b;
+
+        BaseController best = main;
+        int fewest = CastleCount(main);
+        float far = 0f;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isOutpost || !b.isConstructed || !b.CompareTag(teamTag)) continue;
+            int count = CastleCount(b);
+            float d = main != null ? Vector2.Distance(main.transform.position, b.transform.position) : 0f;
+            if (count < fewest || (count == fewest && best != main && d > far)) { best = b; fewest = count; far = d; }
+        }
+        return best;
+    }
+
+    public static int CastleCount(BaseController home)
+    {
+        int n = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.IsStaticUnit && u.castleHome == home) n++;
+        return n;
     }
 
     // ==================================================================================
@@ -194,7 +282,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         CheckAndRefreshCosts();
 
         UnitRace race = GameManager.I.playerRace;
-        List<UnitData> targetList = (race == UnitRace.Humanic) ? humanicUnits : demonicUnits;
+        List<UnitData> targetList = UnitsOf(race);
 
         if (targetList == null) return null;
 
@@ -206,7 +294,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 🌟 [수정] Issue 1 해결: 인덱스가 리스트 크기보다 '크거나 같으면' 무조건 방어 유닛 반환
         // 예: 유닛이 4개(0~3)일 때, 버튼 인덱스가 4, 5, 99 등등이면 방어 유닛으로 처리
-        if (listIndex >= targetList.Count)
+        if (listIndex >= targetList.Count && race != UnitRace.Angelic) // 엔젤릭은 남는 칸을 비워 둔다
         {
             return GetBaseDefenseData("Player"); 
         }
@@ -225,6 +313,9 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 2. 데모닉 리스트 검색
         data = demonicUnits.Find(u => u.type == type);
+        if (data != null) return data;
+
+        data = angelicUnits.Find(u => u.type == type);
         if (data != null) return data;
 
         // 3. 성채 리스트 검색 (🌟 수정: baseArcherData -> baseDefenseUnits)
@@ -271,11 +362,13 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         // 🌟 [핵심 수정] 만약 방어 유닛(BaseArcher/BaseCorpse)이라면 전용 함수 호출
         // (그래야 가격 1.5배 상승 로직이 적용됨)
-        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(data.type))
         {
-            TrySpawnBaseDefense("Player");
+            BeginDefensePlacement();
             return; // 여기서 종료
         }
+
+        if (Versus.Relay(NetCommand.Kind.Produce, (int)data.type)) return;
 
         // --- 이하 일반 유닛 소환 로직 (고정 가격) ---
         SpawnProcess(unitTypeIndex, playerSpawnPoint, "Player", ResourceManager.I);
@@ -294,40 +387,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         UnitData data = GetUnitData(index);
         if (data == null) return;
 
-        if (isEnemy)
-        {
-            if (EnemyResourceManager.I != null)
-            {
-                if (!EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost)) return;
-                EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-            }
-        }
-        else
-        {
-            if (playerRM != null)
-            {
-                if (!playerRM.CheckCost(data.ironCost, data.oilCost))
-                {
-                    if (FloatingTextManager.I != null) 
-                        FloatingTextManager.I.ShowText(spawnPos.position + Vector3.up, "자원 부족!", Color.red, 30);
-                    return;
-                }
-                playerRM.SpendResource(data.ironCost, data.oilCost);
-            }
-        }
-
-        if (PoolManager.I != null)
-        {
-            GameObject unitObj = PoolManager.I.Get(data.type);
-            if (unitObj != null)
-            {
-                unitObj.transform.position = spawnPos.position;
-                unitObj.transform.rotation = isEnemy ? Quaternion.Euler(0, 0, 180) : Quaternion.identity;
-
-                UnitController unit = unitObj.GetComponent<UnitController>();
-                if (unit != null) unit.Initialize(data, tag);
-            }
-        }
+        Reserve(data, tag); // 바로 나오지 않고 생산 시간이 지난 뒤에 나온다
     }
 
     public void SpawnUnitFree(int unitTypeIndex)
@@ -352,18 +412,41 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         }
     }
 
+    private void SwapDefense(string teamTag, ref int iron, ref int oil)
+    {
+        CheckAndRefreshCosts();
+        if (teamTag == "Enemy")
+        {
+            (enemyDefIronCost, iron) = (iron, enemyDefIronCost);
+            (enemyDefOilCost, oil) = (oil, enemyDefOilCost);
+            return;
+        }
+        (playerDefIronCost, iron) = (iron, playerDefIronCost);
+        (playerDefOilCost, oil) = (oil, playerDefOilCost);
+    }
+
+    public void RefreshSpawnPoints() => FindSpawnPoints();
+
     void FindSpawnPoints()
     {
-        GameObject pBase = GameObject.FindGameObjectWithTag("Player");
+        GameObject pBase = Protect.Home("Player");
         if (pBase != null) playerSpawnPoint = pBase.transform;
+        if (Protect.Entry != null) playerSpawnPoint = Protect.Entry;
 
         GameObject eBase = GameObject.FindGameObjectWithTag("Enemy");
         if (eBase != null) enemySpawnPoint = eBase.transform;
+        // 팀전에서 플레이어와 기존 BOT은 본진 갈래의 왕성에서 생산한다.
+        if (LaneMap.Team)
+        {
+            playerSpawnPoint = LaneMap.CastleOf("Player", LaneMap.PlayerMain);
+            enemySpawnPoint = LaneMap.CastleOf("Enemy", LaneMap.EnemyMain);
+        }
     }
 
     // 🏰 [수정] 특정 위치 성채 소환 (봇 전용 - baseDefenseUnits 사용)
     public bool TrySpawnBaseArcherAt(string teamTag, Vector3 spawnPos)
     {
+        if (LaneMap.MainCastleDown(teamTag)) return false;
         if (GameManager.I == null) return false;
         // 🛠️ 여기서도 비용 체크 전 초기화 확인
         CheckAndRefreshCosts();
@@ -425,28 +508,18 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
 
         UnitData data = GetUnitDataByType((UnitType)unitIdentity);
         if (data == null) return false; // GetUnitDataByType에서 이미 종족별 리스트를 다 뒤짐
-
         if (EnemyResourceManager.I == null) return false;
 
-        if (EnemyResourceManager.I.CheckCost(data.ironCost, data.oilCost))
+        // 성채 방어 유닛은 플레이어와 똑같이 살 때마다 비싸진다.
+        if (UnitKinds.IsCastle(data.type))
         {
-            EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-
-            if (PoolManager.I != null)
-            {
-                GameObject unitObj = PoolManager.I.Get(data.type);
-                if (unitObj != null)
-                {
-                    unitObj.transform.position = enemySpawnPoint.position;
-                    unitObj.transform.rotation = Quaternion.Euler(0, 0, 180);
-
-                    UnitController unit = unitObj.GetComponent<UnitController>();
-                    if (unit != null) unit.Initialize(data, "Enemy");
-                    return true;
-                }
-            }
+            CheckAndRefreshCosts();
+            if (!EnemyResourceManager.I.CheckCost(enemyDefIronCost, enemyDefOilCost)) return false;
+            TrySpawnBaseDefense("Enemy");
+            return true;
         }
-        return false;
+
+        return Reserve(data, "Enemy");
     }
 
     // 🤖 [신규] PlayerBot 전용 소환 함수 (UnitType으로 소환)
@@ -463,7 +536,7 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         if (ResourceManager.I == null) return false;
 
         // 3. 방어 타워 처리
-        if (data.type == UnitType.BaseArcher || data.type == UnitType.BaseCorpse)
+        if (UnitKinds.IsCastle(data.type))
         {
             // 방어 타워는 별도 로직(가격 상승 등)이 있으므로 TrySpawnBaseDefense 활용
             // 다만 TrySpawnBaseDefense는 void 반환이므로, 여기서 비용 체크를 미리 하고 호출
@@ -479,25 +552,6 @@ public class SpawnManager : SingletonBehaviour<SpawnManager>
         }
 
         // 4. 일반 유닛 처리
-        if (ResourceManager.I.CheckCost(data.ironCost, data.oilCost))
-        {
-            ResourceManager.I.SpendResource(data.ironCost, data.oilCost);
-
-            if (PoolManager.I != null)
-            {
-                GameObject unitObj = PoolManager.I.Get(data.type);
-                if (unitObj != null)
-                {
-                    unitObj.transform.position = playerSpawnPoint.position;
-                    // Player는 기본 회전 (Identity)
-                    unitObj.transform.rotation = Quaternion.identity;
-
-                    UnitController unit = unitObj.GetComponent<UnitController>();
-                    if (unit != null) unit.Initialize(data, "Player");
-                    return true;
-                }
-            }
-        }
-        return false;
+        return Reserve(data, "Player");
     }
 }

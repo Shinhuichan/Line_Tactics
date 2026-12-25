@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 02117872bdfa0ee49a7de3a3e845eba2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6692806691272793901
+    second: Corpse_idle_0
+  - first:
+      213: 7175484067912186335
+    second: Corpse_idle_1
+  - first:
+      213: -4988101152057044942
+    second: Corpse_idle_2
+  - first:
+      213: 1783730825296099269
+    second: Corpse_idle_3
+  - first:
+      213: -3176956479855241053
+    second: Corpse_idle_4
+  - first:
+      213: -5883655643162576604
+    second: Corpse_idle_5
+  - first:
+      213: -9027912504061049097
+    second: Corpse_idle_6
+  - first:
+      213: 9030546327159605384
+    second: Corpse_idle_7
+  - first:
+      213: 639741637483113326
+    second: Corpse_idle_8
+  - first:
+      213: 3589651812558996582
+    second: Corpse_idle_9
+  - first:
+      213: 3379707355364983139
+    second: Corpse_idle_10
+  - first:
+      213: -378286089056947330
+    second: Corpse_idle_11
+  - first:
+      213: -6180482269106329821
+    second: Corpse_idle_12
+  - first:
+      213: -50099996652191720
+    second: Corpse_idle_13
+  - first:
+      213: -664675665214923663
+    second: Corpse_idle_14
+  - first:
+      213: -1537159242965745198
+    second: Corpse_idle_15
+  - first:
+      213: 7730595652146536764
+    second: Corpse_idle_16
+  - first:
+      213: -6495949710068965802
+    second: Corpse_idle_17
+  - first:
+      213: -3086379524260729621
+    second: Corpse_idle_18
+  - first:
+      213: -3457474106177330489
+    second: Corpse_idle_19
+  - first:
+      213: -5244906901173575587
+    second: Corpse_idle_20
+  - first:
+      213: -4900878459694048806
+    second: Corpse_idle_21
+  - first:
+      213: 1051410327021876608
+    second: Corpse_idle_22
+  - first:
+      213: 7841093938884162975
+    second: Corpse_idle_23
+  - first:
+      213: -1163892586986205271
+    second: Corpse_idle_24
+  - first:
+      213: -3731991763654637575
+    second: Corpse_idle_25
+  - first:
+      213: 3634173908074865273
+    second: Corpse_idle_26
+  - first:
+      213: 6161777685638883732
+    second: Corpse_idle_27
+  - first:
+      213: 86999326179738345
+    second: Corpse_idle_28
+  - first:
+      213: -1442849020367047811
+    second: Corpse_idle_29
+  - first:
+      213: -7095686005681587591
+    second: Corpse_idle_30
+  - first:
+      213: -5703729259299034426
+    second: Corpse_idle_31
+  - first:
+      213: 2704572487441125533
+    second: Corpse_idle_32
+  - first:
+      213: -4303501058400967901
+    second: Corpse_idle_33
+  - first:
+      213: 1920674392359920155
+    second: Corpse_idle_34
+  - first:
+      213: -4973473552385064503
+    second: Corpse_idle_35
+  - first:
+      213: 2038384248043429013
+    second: Corpse_idle_36
+  - first:
+      213: 7723793572572698612
+    second: Corpse_idle_37
+  - first:
+      213: 5089273663177264002
+    second: Corpse_idle_38
+  - first:
+      213: -1424595105510744553
+    second: Corpse_idle_39
+  - first:
+      213: -5304972400515375785
+    second: Corpse_idle_40
+  - first:
+      213: -8016787144429703145
+    second: Corpse_idle_41
+  - first:
+      213: -5165558207549556165
+    second: Corpse_idle_42
+  - first:
+      213: 5353227029182524187
+    second: Corpse_idle_43
+  - first:
+      213: -5305081356686194996
+    second: Corpse_idle_44
+  - first:
+      213: 5227931828070356296
+    second: Corpse_idle_45
+  - first:
+      213: 3683957047157372739
+    second: Corpse_idle_46
+  - first:
+      213: 149830216951181341
+    second: Corpse_idle_47
+  - first:
+      213: -9173000018843151540
+    second: Corpse_idle_48
+  - first:
+      213: 3507358433738534264
+    second: Corpse_idle_49
+  - first:
+      213: 6669457134483558499
+    second: Corpse_idle_50
+  - first:
+      213: 4854815902418829330
+    second: Corpse_idle_51
+  - first:
+      213: -1142851292972633303
+    second: Corpse_idle_52
+  - first:
+      213: -818347875906480236
+    second: Corpse_idle_53
+  - first:
+      213: -687427420166275757
+    second: Corpse_idle_54
+  - first:
+      213: 6696075914505356387
+    second: Corpse_idle_55
+  - first:
+      213: 7253026309071102124
+    second: Corpse_idle_56
+  - first:
+      213: 613949045561729650
+    second: Corpse_idle_57
+  - first:
+      213: -4653889182242468246
+    second: Corpse_idle_58
+  - first:
+      213: -7359419299406697573
+    second: Corpse_idle_59
+  - first:
+      213: -1005450897569170373
+    second: Corpse_idle_60
+  - first:
+      213: -985569164923146506
+    second: Corpse_idle_61
+  - first:
+      213: -6038652890489201178
+    second: Corpse_idle_62
+  - first:
+      213: -499566942541416473
+    second: Corpse_idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corpse_idle_0
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0e35836cf5e13a0800000000000000
+      internalID: -6692806691272793901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9716f0eb0749360800000000000000
+      internalID: 7175484067912186335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_2
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1751
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2305ce72e64b6cab0800000000000000
+      internalID: -4988101152057044942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_3
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c730b82cb511c810800000000000000
+      internalID: 1783730825296099269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a85a5fe9ee29e3d0800000000000000
+      internalID: -3176956479855241053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42972909d5e095ea0800000000000000
+      internalID: -5883655643162576604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f64224d86966b280800000000000000
+      internalID: -9027912504061049097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 1751
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8888e06e902f25d70800000000000000
+      internalID: 9030546327159605384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1511
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b253a31a1d0e800800000000000000
+      internalID: 639741637483113326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_9
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6648ae20e4101d130800000000000000
+      internalID: 3589651812558996582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_10
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3610e49eee127ee20800000000000000
+      internalID: 3379707355364983139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_11
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1511
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73f9466ece00caf0800000000000000
+      internalID: -378286089056947330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_12
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1511
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32721513f148a3aa0800000000000000
+      internalID: -6180482269106329821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_13
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 1511
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8104c4881520e4ff0800000000000000
+      internalID: -50099996652191720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_14
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1511
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c940c010996c6f0800000000000000
+      internalID: -664675665214923663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_15
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1511
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d181df00d9eaaae0800000000000000
+      internalID: -1537159242965745198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1270
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31af5489c7984b60800000000000000
+      internalID: 7730595652146536764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_17
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1270
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e998cd720c9d5a0800000000000000
+      internalID: -6495949710068965802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1270
+        width: 59
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec666ecc2afa25d0800000000000000
+      internalID: -3086379524260729621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_19
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1270
+        width: 59
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c260317e959400d0800000000000000
+      internalID: -3457474106177330489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_20
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1270
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50ed8b46f85637b0800000000000000
+      internalID: -5244906901173575587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_21
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1270
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad99292c1059cfbb0800000000000000
+      internalID: -4900878459694048806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_22
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1270
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085f05f2f1c579e00800000000000000
+      internalID: 1051410327021876608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_23
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 1270
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95b8adb46921dc60800000000000000
+      internalID: 7841093938884162975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1031
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af0af3dbd509dfe0800000000000000
+      internalID: -1163892586986205271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_25
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1031
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f78eae834d453cc0800000000000000
+      internalID: -3731991763654637575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_26
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1031
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972abca2aed2f6230800000000000000
+      internalID: 3634173908074865273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_27
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1031
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4992f699828038550800000000000000
+      internalID: 6161777685638883732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_28
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1031
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e244ac1d65153100800000000000000
+      internalID: 86999326179738345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_29
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1031
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d737084e578f9fbe0800000000000000
+      internalID: -1442849020367047811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_30
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1031
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a73a12c2f078d90800000000000000
+      internalID: -7095686005681587591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_31
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1031
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6caaa74557848d0b0800000000000000
+      internalID: -5703729259299034426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_32
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 791
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90193f0952988520800000000000000
+      internalID: 2704572487441125533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_33
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 791
+        width: 62
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3232e7b9694e644c0800000000000000
+      internalID: -4303501058400967901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_34
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 791
+        width: 61
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b126dc50f2b97aa10800000000000000
+      internalID: 1920674392359920155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_35
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 791
+        width: 61
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1c94a972caafab0800000000000000
+      internalID: -4973473552385064503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_36
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 791
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c516c7cabc94c10800000000000000
+      internalID: 2038384248043429013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_37
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 791
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f714a3f45d603b60800000000000000
+      internalID: 7723793572572698612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_38
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 791
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b8e6abe6bb0a640800000000000000
+      internalID: 5089273663177264002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_39
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 791
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e9543ac42da3ce0800000000000000
+      internalID: -1424595105510744553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_40
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 551
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d970c65b3f066b0800000000000000
+      internalID: -5304972400515375785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_41
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 551
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71079502196aeb090800000000000000
+      internalID: -8016787144429703145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_42
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 551
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ab764bd204058b0800000000000000
+      internalID: -5165558207549556165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_43
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 551
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ba174de9b7a4a40800000000000000
+      internalID: 5353227029182524187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_44
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 551
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc60c261d909066b0800000000000000
+      internalID: -5305081356686194996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_45
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 551
+        width: 56
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84597128c485d8840800000000000000
+      internalID: 5227931828070356296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_46
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 551
+        width: 56
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347bc9b7a6b002330800000000000000
+      internalID: 3683957047157372739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_47
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 551
+        width: 56
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10bef9d9cd441200800000000000000
+      internalID: 149830216951181341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 310
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43d3306515f2b080800000000000000
+      internalID: -9173000018843151540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_49
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 310
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87da4f6a9e3aca030800000000000000
+      internalID: 3507358433738534264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_50
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 310
+        width: 59
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36056917debae8c50800000000000000
+      internalID: 6669457134483558499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_51
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 310
+        width: 59
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21087916755cf5340800000000000000
+      internalID: 4854815902418829330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_52
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 310
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923354bddc6c320f0800000000000000
+      internalID: -1142851292972633303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_53
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 310
+        width: 58
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49716e151f4a4a4f0800000000000000
+      internalID: -818347875906480236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_54
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 310
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d302c4764c576f0800000000000000
+      internalID: -687427420166275757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_55
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 310
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3640421219d3dec50800000000000000
+      internalID: 6696075914505356387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_56
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 71
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0eebafffce7a460800000000000000
+      internalID: 7253026309071102124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_57
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 71
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272a5e2776f258800800000000000000
+      internalID: 613949045561729650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_58
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 71
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e876432701a6fb0800000000000000
+      internalID: -4653889182242468246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_59
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 71
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ba5b993271ed990800000000000000
+      internalID: -7359419299406697573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_60
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 71
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cba4b5cbbeb02f0800000000000000
+      internalID: -1005450897569170373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_61
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 71
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe6d27f01e8252f0800000000000000
+      internalID: -985569164923146506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_62
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 71
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed5184b035623ca0800000000000000
+      internalID: -6038652890489201178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_idle_63
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 71
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e77a48338e2119f0800000000000000
+      internalID: -499566942541416473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corpse_idle_0: -6692806691272793901
+      Corpse_idle_1: 7175484067912186335
+      Corpse_idle_10: 3379707355364983139
+      Corpse_idle_11: -378286089056947330
+      Corpse_idle_12: -6180482269106329821
+      Corpse_idle_13: -50099996652191720
+      Corpse_idle_14: -664675665214923663
+      Corpse_idle_15: -1537159242965745198
+      Corpse_idle_16: 7730595652146536764
+      Corpse_idle_17: -6495949710068965802
+      Corpse_idle_18: -3086379524260729621
+      Corpse_idle_19: -3457474106177330489
+      Corpse_idle_2: -4988101152057044942
+      Corpse_idle_20: -5244906901173575587
+      Corpse_idle_21: -4900878459694048806
+      Corpse_idle_22: 1051410327021876608
+      Corpse_idle_23: 7841093938884162975
+      Corpse_idle_24: -1163892586986205271
+      Corpse_idle_25: -3731991763654637575
+      Corpse_idle_26: 3634173908074865273
+      Corpse_idle_27: 6161777685638883732
+      Corpse_idle_28: 86999326179738345
+      Corpse_idle_29: -1442849020367047811
+      Corpse_idle_3: 1783730825296099269
+      Corpse_idle_30: -7095686005681587591
+      Corpse_idle_31: -5703729259299034426
+      Corpse_idle_32: 2704572487441125533
+      Corpse_idle_33: -4303501058400967901
+      Corpse_idle_34: 1920674392359920155
+      Corpse_idle_35: -4973473552385064503
+      Corpse_idle_36: 2038384248043429013
+      Corpse_idle_37: 7723793572572698612
+      Corpse_idle_38: 5089273663177264002
+      Corpse_idle_39: -1424595105510744553
+      Corpse_idle_4: -3176956479855241053
+      Corpse_idle_40: -5304972400515375785
+      Corpse_idle_41: -8016787144429703145
+      Corpse_idle_42: -5165558207549556165
+      Corpse_idle_43: 5353227029182524187
+      Corpse_idle_44: -5305081356686194996
+      Corpse_idle_45: 5227931828070356296
+      Corpse_idle_46: 3683957047157372739
+      Corpse_idle_47: 149830216951181341
+      Corpse_idle_48: -9173000018843151540
+      Corpse_idle_49: 3507358433738534264
+      Corpse_idle_5: -5883655643162576604
+      Corpse_idle_50: 6669457134483558499
+      Corpse_idle_51: 4854815902418829330
+      Corpse_idle_52: -1142851292972633303
+      Corpse_idle_53: -818347875906480236
+      Corpse_idle_54: -687427420166275757
+      Corpse_idle_55: 6696075914505356387
+      Corpse_idle_56: 7253026309071102124
+      Corpse_idle_57: 613949045561729650
+      Corpse_idle_58: -4653889182242468246
+      Corpse_idle_59: -7359419299406697573
+      Corpse_idle_6: -9027912504061049097
+      Corpse_idle_60: -1005450897569170373
+      Corpse_idle_61: -985569164923146506
+      Corpse_idle_62: -6038652890489201178
+      Corpse_idle_63: -499566942541416473
+      Corpse_idle_7: 9030546327159605384
+      Corpse_idle_8: 639741637483113326
+      Corpse_idle_9: 3589651812558996582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

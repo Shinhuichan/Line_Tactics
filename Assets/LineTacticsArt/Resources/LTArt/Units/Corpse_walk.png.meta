@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: 33aaf221ffe004744b0cef61a27ee6c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8296469300757296220
+    second: Corpse_walk_0
+  - first:
+      213: 4294371845369865153
+    second: Corpse_walk_1
+  - first:
+      213: -8304787122845692614
+    second: Corpse_walk_2
+  - first:
+      213: -5917240543494619259
+    second: Corpse_walk_3
+  - first:
+      213: 1373337483595612828
+    second: Corpse_walk_4
+  - first:
+      213: -1266350256490818772
+    second: Corpse_walk_5
+  - first:
+      213: -6249000496363508051
+    second: Corpse_walk_6
+  - first:
+      213: 2450083630194799157
+    second: Corpse_walk_7
+  - first:
+      213: -2393515876072508439
+    second: Corpse_walk_8
+  - first:
+      213: 5070491506675272332
+    second: Corpse_walk_9
+  - first:
+      213: 4346341047537031625
+    second: Corpse_walk_10
+  - first:
+      213: 5046152331911342546
+    second: Corpse_walk_11
+  - first:
+      213: 5953299544780645001
+    second: Corpse_walk_12
+  - first:
+      213: 2262354389155584853
+    second: Corpse_walk_13
+  - first:
+      213: 2425376655379496249
+    second: Corpse_walk_14
+  - first:
+      213: -3992041982266168282
+    second: Corpse_walk_15
+  - first:
+      213: 8605660041391416879
+    second: Corpse_walk_16
+  - first:
+      213: 1287999789746131675
+    second: Corpse_walk_17
+  - first:
+      213: -7472973414474386845
+    second: Corpse_walk_18
+  - first:
+      213: -6084405509023750165
+    second: Corpse_walk_19
+  - first:
+      213: 8393716850913339715
+    second: Corpse_walk_20
+  - first:
+      213: -3342934232091990148
+    second: Corpse_walk_21
+  - first:
+      213: 5333167477335276320
+    second: Corpse_walk_22
+  - first:
+      213: 951481501377414249
+    second: Corpse_walk_23
+  - first:
+      213: 6916553121544284065
+    second: Corpse_walk_24
+  - first:
+      213: 1414797382250334644
+    second: Corpse_walk_25
+  - first:
+      213: -5192132918580439034
+    second: Corpse_walk_26
+  - first:
+      213: 2373828742496732946
+    second: Corpse_walk_27
+  - first:
+      213: -614920845675398656
+    second: Corpse_walk_28
+  - first:
+      213: 1012721579861214060
+    second: Corpse_walk_29
+  - first:
+      213: 1715749301753778819
+    second: Corpse_walk_30
+  - first:
+      213: 2800115804696807919
+    second: Corpse_walk_31
+  - first:
+      213: 6113058191550326730
+    second: Corpse_walk_32
+  - first:
+      213: -592825402689333471
+    second: Corpse_walk_33
+  - first:
+      213: -4496696001480841812
+    second: Corpse_walk_34
+  - first:
+      213: 2048822636170796285
+    second: Corpse_walk_35
+  - first:
+      213: 5773218777532146202
+    second: Corpse_walk_36
+  - first:
+      213: 1341072029631502247
+    second: Corpse_walk_37
+  - first:
+      213: -6280065188801309453
+    second: Corpse_walk_38
+  - first:
+      213: 1870192838503389027
+    second: Corpse_walk_39
+  - first:
+      213: 7585238784647499449
+    second: Corpse_walk_40
+  - first:
+      213: 7168846164000158080
+    second: Corpse_walk_41
+  - first:
+      213: 1285010854296871594
+    second: Corpse_walk_42
+  - first:
+      213: 8320169924429439948
+    second: Corpse_walk_43
+  - first:
+      213: 7632568835574248623
+    second: Corpse_walk_44
+  - first:
+      213: 4830067427222937566
+    second: Corpse_walk_45
+  - first:
+      213: 1742084493767268816
+    second: Corpse_walk_46
+  - first:
+      213: -5432753848595849370
+    second: Corpse_walk_47
+  - first:
+      213: -5461171291010375318
+    second: Corpse_walk_48
+  - first:
+      213: 2333620859282673160
+    second: Corpse_walk_49
+  - first:
+      213: 2806570744094599817
+    second: Corpse_walk_50
+  - first:
+      213: 8552294459638217265
+    second: Corpse_walk_51
+  - first:
+      213: -8524096898138037059
+    second: Corpse_walk_52
+  - first:
+      213: -8249062898723420048
+    second: Corpse_walk_53
+  - first:
+      213: 757991481481615626
+    second: Corpse_walk_54
+  - first:
+      213: 6791516551194358509
+    second: Corpse_walk_55
+  - first:
+      213: -1094174773002568293
+    second: Corpse_walk_56
+  - first:
+      213: 3620628835850852836
+    second: Corpse_walk_57
+  - first:
+      213: -8547364802756196716
+    second: Corpse_walk_58
+  - first:
+      213: 3038155498127667988
+    second: Corpse_walk_59
+  - first:
+      213: -2564021206436214876
+    second: Corpse_walk_60
+  - first:
+      213: 1280969149451446082
+    second: Corpse_walk_61
+  - first:
+      213: -7131379568622296004
+    second: Corpse_walk_62
+  - first:
+      213: 228726374570304785
+    second: Corpse_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corpse_walk_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1747
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5472995fdaf22370800000000000000
+      internalID: 8296469300757296220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_1
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1750
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3a5b8d07ca89b30800000000000000
+      internalID: 4294371845369865153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_2
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1751
+        width: 61
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d4b87cc187fbc80800000000000000
+      internalID: -8304787122845692614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_3
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1751
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fb67a931db1eda0800000000000000
+      internalID: -5917240543494619259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1751
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9202724a231f0310800000000000000
+      internalID: 1373337483595612828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1751
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23d3a0b6250d6ee0800000000000000
+      internalID: -1266350256490818772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 1751
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae630d38271749a0800000000000000
+      internalID: -6249000496363508051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1751
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532b2cf9412700220800000000000000
+      internalID: 2450083630194799157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1511
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3b07afdf588ced0800000000000000
+      internalID: -2393515876072508439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_9
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1511
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ac30429210e5640800000000000000
+      internalID: 5070491506675272332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_10
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1511
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9d423a72e415c30800000000000000
+      internalID: 4346341047537031625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_11
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1511
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9a51a6fc8870640800000000000000
+      internalID: 5046152331911342546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_12
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1511
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9822520e46e5e9250800000000000000
+      internalID: 5953299544780645001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 1511
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b1aa9945f756f10800000000000000
+      internalID: 2262354389155584853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1511
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d7b66c73ba8a120800000000000000
+      internalID: 2425376655379496249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1511
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c2496c7fa6998c0800000000000000
+      internalID: -3992041982266168282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1270
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26a8e086327d6770800000000000000
+      internalID: 8605660041391416879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_17
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1270
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd298921cf4efd110800000000000000
+      internalID: 1287999789746131675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1270
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362f056e54aaa4890800000000000000
+      internalID: -7472973414474386845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_19
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1270
+        width: 64
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7a5351d69df8ba0800000000000000
+      internalID: -6084405509023750165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_20
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1270
+        width: 66
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34966eb01097c7470800000000000000
+      internalID: 8393716850913339715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1270
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77e9ac07038b91d0800000000000000
+      internalID: -3342934232091990148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1270
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b3c367097330a40800000000000000
+      internalID: 5333167477335276320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 1270
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964c4f36267543d00800000000000000
+      internalID: 951481501377414249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_24
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1031
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a724c72b688cff50800000000000000
+      internalID: 6916553121544284065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_25
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1031
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b90f2629be52a310800000000000000
+      internalID: 1414797382250334644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_26
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1031
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6089661ae96d1f7b0800000000000000
+      internalID: -5192132918580439034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_27
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1031
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217412a0aa881f020800000000000000
+      internalID: 2373828742496732946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_28
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1031
+        width: 61
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00af884bfbc5777f0800000000000000
+      internalID: -614920845675398656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 1031
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63000849e8ed0e00800000000000000
+      internalID: 1012721579861214060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1031
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38298a646e09fc710800000000000000
+      internalID: 1715749301753778819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 1031
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe909ec1d720cd620800000000000000
+      internalID: 2800115804696807919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_32
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 791
+        width: 62
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac726ae6902f5d450800000000000000
+      internalID: 6113058191550326730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_33
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 791
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127dfdaef6cd5c7f0800000000000000
+      internalID: -592825402689333471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_34
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 791
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a0d8afc68891c0800000000000000
+      internalID: -4496696001480841812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_35
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 791
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc5dbc1551ee6c10800000000000000
+      internalID: 2048822636170796285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_36
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 790
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a122b6de3e79e1050800000000000000
+      internalID: 5773218777532146202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 791
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7d568d7e17c9210800000000000000
+      internalID: 1341072029631502247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 791
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f49337ebf9b8d8a0800000000000000
+      internalID: -6280065188801309453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 791
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36759785a7244f910800000000000000
+      internalID: 1870192838503389027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_40
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 551
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be0e6f7c7e244960800000000000000
+      internalID: 7585238784647499449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_41
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 551
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081b6ae9a9bdc7360800000000000000
+      internalID: 7168846164000158080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_42
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 551
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2e2ee409645d110800000000000000
+      internalID: 1285010854296871594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_43
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 551
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc36180d67e277370800000000000000
+      internalID: 8320169924429439948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_44
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 550
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4be18bae45ce960800000000000000
+      internalID: 7632568835574248623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 551
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfdec8fbb8d70340800000000000000
+      internalID: 4830067427222937566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 551
+        width: 59
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9d6bbfd902d2810800000000000000
+      internalID: 1742084493767268816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 551
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fde4e982bfa94b0800000000000000
+      internalID: -5432753848595849370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_48
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 310
+        width: 63
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61e3c535a50634b0800000000000000
+      internalID: -5461171291010375318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_49
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 310
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e4cf5becfa26020800000000000000
+      internalID: 2333620859282673160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_50
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 310
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a23cec831f2f620800000000000000
+      internalID: 2806570744094599817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_51
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 310
+        width: 64
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13af641cf7adfa670800000000000000
+      internalID: 8552294459638217265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_52
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 310
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db42973a80354b980800000000000000
+      internalID: -8524096898138037059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 310
+        width: 63
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0788cbfbff0758d80800000000000000
+      internalID: -8249062898723420048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 310
+        width: 63
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09db748c3de48a00800000000000000
+      internalID: 757991481481615626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 310
+        width: 64
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de230200250504e50800000000000000
+      internalID: 6791516551194358509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_56
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 68
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9dfcf457d5b0d0f0800000000000000
+      internalID: -1094174773002568293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_57
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 70
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e91d684ebe0f3230800000000000000
+      internalID: 3620628835850852836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_58
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 71
+        width: 60
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4964a0e6ff8a16980800000000000000
+      internalID: -8547364802756196716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_59
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 71
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413bc462452b92a20800000000000000
+      internalID: 3038155498127667988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_60
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 71
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a70dc92c44ca6cd0800000000000000
+      internalID: -2564021206436214876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 71
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247a94197aae6c110800000000000000
+      internalID: 1280969149451446082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 71
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c342ac5e010480d90800000000000000
+      internalID: -7131379568622296004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corpse_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 71
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115a6030d699c2300800000000000000
+      internalID: 228726374570304785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corpse_walk_0: 8296469300757296220
+      Corpse_walk_1: 4294371845369865153
+      Corpse_walk_10: 4346341047537031625
+      Corpse_walk_11: 5046152331911342546
+      Corpse_walk_12: 5953299544780645001
+      Corpse_walk_13: 2262354389155584853
+      Corpse_walk_14: 2425376655379496249
+      Corpse_walk_15: -3992041982266168282
+      Corpse_walk_16: 8605660041391416879
+      Corpse_walk_17: 1287999789746131675
+      Corpse_walk_18: -7472973414474386845
+      Corpse_walk_19: -6084405509023750165
+      Corpse_walk_2: -8304787122845692614
+      Corpse_walk_20: 8393716850913339715
+      Corpse_walk_21: -3342934232091990148
+      Corpse_walk_22: 5333167477335276320
+      Corpse_walk_23: 951481501377414249
+      Corpse_walk_24: 6916553121544284065
+      Corpse_walk_25: 1414797382250334644
+      Corpse_walk_26: -5192132918580439034
+      Corpse_walk_27: 2373828742496732946
+      Corpse_walk_28: -614920845675398656
+      Corpse_walk_29: 1012721579861214060
+      Corpse_walk_3: -5917240543494619259
+      Corpse_walk_30: 1715749301753778819
+      Corpse_walk_31: 2800115804696807919
+      Corpse_walk_32: 6113058191550326730
+      Corpse_walk_33: -592825402689333471
+      Corpse_walk_34: -4496696001480841812
+      Corpse_walk_35: 2048822636170796285
+      Corpse_walk_36: 5773218777532146202
+      Corpse_walk_37: 1341072029631502247
+      Corpse_walk_38: -6280065188801309453
+      Corpse_walk_39: 1870192838503389027
+      Corpse_walk_4: 1373337483595612828
+      Corpse_walk_40: 7585238784647499449
+      Corpse_walk_41: 7168846164000158080
+      Corpse_walk_42: 1285010854296871594
+      Corpse_walk_43: 8320169924429439948
+      Corpse_walk_44: 7632568835574248623
+      Corpse_walk_45: 4830067427222937566
+      Corpse_walk_46: 1742084493767268816
+      Corpse_walk_47: -5432753848595849370
+      Corpse_walk_48: -5461171291010375318
+      Corpse_walk_49: 2333620859282673160
+      Corpse_walk_5: -1266350256490818772
+      Corpse_walk_50: 2806570744094599817
+      Corpse_walk_51: 8552294459638217265
+      Corpse_walk_52: -8524096898138037059
+      Corpse_walk_53: -8249062898723420048
+      Corpse_walk_54: 757991481481615626
+      Corpse_walk_55: 6791516551194358509
+      Corpse_walk_56: -1094174773002568293
+      Corpse_walk_57: 3620628835850852836
+      Corpse_walk_58: -8547364802756196716
+      Corpse_walk_59: 3038155498127667988
+      Corpse_walk_6: -6249000496363508051
+      Corpse_walk_60: -2564021206436214876
+      Corpse_walk_61: 1280969149451446082
+      Corpse_walk_62: -7131379568622296004
+      Corpse_walk_63: 228726374570304785
+      Corpse_walk_7: 2450083630194799157
+      Corpse_walk_8: -2393515876072508439
+      Corpse_walk_9: 5070491506675272332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

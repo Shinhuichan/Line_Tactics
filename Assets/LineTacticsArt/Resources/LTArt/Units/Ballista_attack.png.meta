@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: e3d95dc4592b23148a06992cb5e36aa4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2697612426026476205
+    second: Ballista_attack_0
+  - first:
+      213: -226022809617693015
+    second: Ballista_attack_1
+  - first:
+      213: -8341414552220950661
+    second: Ballista_attack_2
+  - first:
+      213: 4854759480980988188
+    second: Ballista_attack_3
+  - first:
+      213: -2207373462349883315
+    second: Ballista_attack_4
+  - first:
+      213: -7817994235534803864
+    second: Ballista_attack_5
+  - first:
+      213: -1890492213013299362
+    second: Ballista_attack_6
+  - first:
+      213: -414756611773991011
+    second: Ballista_attack_7
+  - first:
+      213: -325195914646731795
+    second: Ballista_attack_8
+  - first:
+      213: 504314568716831855
+    second: Ballista_attack_9
+  - first:
+      213: -4992924198177087472
+    second: Ballista_attack_10
+  - first:
+      213: 7892157591475097224
+    second: Ballista_attack_11
+  - first:
+      213: -2508024858440548392
+    second: Ballista_attack_12
+  - first:
+      213: 1290037444663114773
+    second: Ballista_attack_13
+  - first:
+      213: -6311843618095205968
+    second: Ballista_attack_14
+  - first:
+      213: -8810291464427246151
+    second: Ballista_attack_15
+  - first:
+      213: -8342977432116199284
+    second: Ballista_attack_16
+  - first:
+      213: -2299269022996542188
+    second: Ballista_attack_17
+  - first:
+      213: -8193188270622456004
+    second: Ballista_attack_18
+  - first:
+      213: 4265092720460945425
+    second: Ballista_attack_19
+  - first:
+      213: -97726296222886630
+    second: Ballista_attack_20
+  - first:
+      213: -8898608188069444794
+    second: Ballista_attack_21
+  - first:
+      213: -8834783819479547872
+    second: Ballista_attack_22
+  - first:
+      213: 5286323297768250186
+    second: Ballista_attack_23
+  - first:
+      213: -7212242516443329769
+    second: Ballista_attack_24
+  - first:
+      213: 6851863233013565634
+    second: Ballista_attack_25
+  - first:
+      213: -5936126241319847190
+    second: Ballista_attack_26
+  - first:
+      213: 4643063941855771695
+    second: Ballista_attack_27
+  - first:
+      213: 8875386765531784353
+    second: Ballista_attack_28
+  - first:
+      213: -2522048860277345794
+    second: Ballista_attack_29
+  - first:
+      213: -2515098269494035487
+    second: Ballista_attack_30
+  - first:
+      213: 328809319977757774
+    second: Ballista_attack_31
+  - first:
+      213: -4099068812631250884
+    second: Ballista_attack_32
+  - first:
+      213: -2911879935424358597
+    second: Ballista_attack_33
+  - first:
+      213: 6860868022998175104
+    second: Ballista_attack_34
+  - first:
+      213: 4539828697022355728
+    second: Ballista_attack_35
+  - first:
+      213: 7464338348049766707
+    second: Ballista_attack_36
+  - first:
+      213: 6628830270170231469
+    second: Ballista_attack_37
+  - first:
+      213: -3713008346630372094
+    second: Ballista_attack_38
+  - first:
+      213: 4070836851291873340
+    second: Ballista_attack_39
+  - first:
+      213: 4461200930588423864
+    second: Ballista_attack_40
+  - first:
+      213: -6658752572464333694
+    second: Ballista_attack_41
+  - first:
+      213: -4317833119009190752
+    second: Ballista_attack_42
+  - first:
+      213: -1147990679632866779
+    second: Ballista_attack_43
+  - first:
+      213: 6661330066661484456
+    second: Ballista_attack_44
+  - first:
+      213: 7290692121485538093
+    second: Ballista_attack_45
+  - first:
+      213: 3465809906567523917
+    second: Ballista_attack_46
+  - first:
+      213: 7601214847670018435
+    second: Ballista_attack_47
+  - first:
+      213: -3045807722868667674
+    second: Ballista_attack_48
+  - first:
+      213: -3868566149874195547
+    second: Ballista_attack_49
+  - first:
+      213: 895697069664994259
+    second: Ballista_attack_50
+  - first:
+      213: 7035864084440486956
+    second: Ballista_attack_51
+  - first:
+      213: -1832383557386109760
+    second: Ballista_attack_52
+  - first:
+      213: 4047022927809691027
+    second: Ballista_attack_53
+  - first:
+      213: 7194085699521751788
+    second: Ballista_attack_54
+  - first:
+      213: 5097918072947464570
+    second: Ballista_attack_55
+  - first:
+      213: 1492729263536931857
+    second: Ballista_attack_56
+  - first:
+      213: -7859419803638996
+    second: Ballista_attack_57
+  - first:
+      213: 8073153727369314847
+    second: Ballista_attack_58
+  - first:
+      213: 1443051238585388243
+    second: Ballista_attack_59
+  - first:
+      213: -7136372103332038149
+    second: Ballista_attack_60
+  - first:
+      213: 5369992027954866367
+    second: Ballista_attack_61
+  - first:
+      213: 5868382603476808040
+    second: Ballista_attack_62
+  - first:
+      213: -3396456773260575342
+    second: Ballista_attack_63
+  - first:
+      213: -2315324813781153079
+    second: Ballista_attack_64
+  - first:
+      213: -6536953434417203201
+    second: Ballista_attack_65
+  - first:
+      213: 4502079506066032950
+    second: Ballista_attack_66
+  - first:
+      213: 7389524284393909212
+    second: Ballista_attack_67
+  - first:
+      213: -4506831465740637204
+    second: Ballista_attack_68
+  - first:
+      213: 989641116610498441
+    second: Ballista_attack_69
+  - first:
+      213: -5328998118260243363
+    second: Ballista_attack_70
+  - first:
+      213: -1550536034493650444
+    second: Ballista_attack_71
+  - first:
+      213: 4720574172071116079
+    second: Ballista_attack_72
+  - first:
+      213: -3502446647183152013
+    second: Ballista_attack_73
+  - first:
+      213: 6429774061449019491
+    second: Ballista_attack_74
+  - first:
+      213: -1497095284729490204
+    second: Ballista_attack_75
+  - first:
+      213: -580236629772493458
+    second: Ballista_attack_76
+  - first:
+      213: -8182062937011530938
+    second: Ballista_attack_77
+  - first:
+      213: -3715218094200627828
+    second: Ballista_attack_78
+  - first:
+      213: -6433280475998483157
+    second: Ballista_attack_79
+  - first:
+      213: -1505515509306464303
+    second: Ballista_attack_80
+  - first:
+      213: -5443952023565467473
+    second: Ballista_attack_81
+  - first:
+      213: 8443333732128106755
+    second: Ballista_attack_82
+  - first:
+      213: 3710895853868874009
+    second: Ballista_attack_83
+  - first:
+      213: 4220406450847569776
+    second: Ballista_attack_84
+  - first:
+      213: 4132245628145261133
+    second: Ballista_attack_85
+  - first:
+      213: 951036969717525839
+    second: Ballista_attack_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballista_attack_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d13058ac7209ad0800000000000000
+      internalID: -2697612426026476205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_1
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a60a91c3710ddcf0800000000000000
+      internalID: -226022809617693015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f9892d8a75d3c80800000000000000
+      internalID: -8341414552220950661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_3
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11e4ddb6029f5340800000000000000
+      internalID: 4854759480980988188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 2612
+        width: 84
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48d20af785dd51e0800000000000000
+      internalID: -2207373462349883315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c75ee0aa7e08390800000000000000
+      internalID: -7817994235534803864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_6
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f33b8395f93c5e0800000000000000
+      internalID: -1890492213013299362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_7
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9777fe1f0d7e3af0800000000000000
+      internalID: -414756611773991011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_8
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3c211e90cac7bf0800000000000000
+      internalID: -325195914646731795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_9
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 2626
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ccb63ad6faff600800000000000000
+      internalID: 504314568716831855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010e33935e195bab0800000000000000
+      internalID: -4992924198177087472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_11
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e8647d383968d60800000000000000
+      internalID: 7892157591475097224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_12
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df3dc8eda4b13dd0800000000000000
+      internalID: -2508024858440548392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_13
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cf814983227e110800000000000000
+      internalID: 1290037444663114773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_14
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 2270
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b17e91cba3d768a0800000000000000
+      internalID: -6311843618095205968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 2274
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd682f879e8bb580800000000000000
+      internalID: -8810291464427246151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 2270
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c800d9d7a3ac73c80800000000000000
+      internalID: -8342977432116199284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_17
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 2270
+        width: 93
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4b31710b5710e0800000000000000
+      internalID: -2299269022996542188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_18
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 2270
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37c6af5da2fb4e80800000000000000
+      internalID: -8193188270622456004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_19
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118dd295b37a03b30800000000000000
+      internalID: 4265092720460945425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_20
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a159b6c837ec4aef0800000000000000
+      internalID: -97726296222886630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6430db2fffac18480800000000000000
+      internalID: -8898608188069444794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_22
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0208d84ccea846580800000000000000
+      internalID: -8834783819479547872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_23
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b195bf70bcc5940800000000000000
+      internalID: 5286323297768250186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_24
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1914
+        width: 108
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b0d65b4a7f8eb90800000000000000
+      internalID: -7212242516443329769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_25
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1914
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c84555ce45b61f50800000000000000
+      internalID: 6851863233013565634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1963
+        width: 57
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea714c62a4ae9da0800000000000000
+      internalID: -5936126241319847190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cfcbb1e0a7f6040800000000000000
+      internalID: 4643063941855771695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_28
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1914
+        width: 118
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4a9bb4d35bb2b70800000000000000
+      internalID: 8875386765531784353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_29
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 1914
+        width: 102
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef17df88ce1effcd0800000000000000
+      internalID: -2522048860277345794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_30
+      rect:
+        serializedVersion: 2
+        x: 2992
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebbb9f0373981dd0800000000000000
+      internalID: -2515098269494035487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_31
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cac1c955a209400800000000000000
+      internalID: 328809319977757774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_32
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c386b39f1ae2d17c0800000000000000
+      internalID: -4099068812631250884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_33
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37917460ace697d0800000000000000
+      internalID: -2911879935424358597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_34
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1551
+        width: 89
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d84a1dd13b63f50800000000000000
+      internalID: 6860868022998175104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_35
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1551
+        width: 90
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019542b9526b00f30800000000000000
+      internalID: 4539828697022355728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_36
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1551
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33915d60e28a69760800000000000000
+      internalID: 7464338348049766707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_37
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1637
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da27ad972065efb50800000000000000
+      internalID: 6628830270170231469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1551
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2054903c49eb87cc0800000000000000
+      internalID: -3713008346630372094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_39
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 1551
+        width: 92
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3062db4c848e7830800000000000000
+      internalID: 4070836851291873340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_40
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 1551
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b67d532c9e59ed30800000000000000
+      internalID: 4461200930588423864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_41
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c7b0f90db5793a0800000000000000
+      internalID: -6658752572464333694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_42
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac4a06b7a9f314c0800000000000000
+      internalID: -4317833119009190752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_43
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1189
+        width: 84
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52216072f848110f0800000000000000
+      internalID: -1147990679632866779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_44
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 1291
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7acf2076cc17c50800000000000000
+      internalID: 6661330066661484456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_45
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 1189
+        width: 84
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2372e35bddbd2560800000000000000
+      internalID: 7290692121485538093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_46
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1189
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4eacf35fb7091030800000000000000
+      internalID: 3465809906567523917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_47
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1189
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381ebc881a0fc7960800000000000000
+      internalID: 7601214847670018435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_48
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1189
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea8540730e1bb5d0800000000000000
+      internalID: -3045807722868667674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_49
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1189
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3e5ae4597105ac0800000000000000
+      internalID: -3868566149874195547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1189
+        width: 84
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d38dbf3db72e6c00800000000000000
+      internalID: 895697069664994259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1189
+        width: 84
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2411017b1964a160800000000000000
+      internalID: 7035864084440486956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_52
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccfbb9ecd01296e0800000000000000
+      internalID: -1832383557386109760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_53
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 1189
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d35f929e9e92830800000000000000
+      internalID: 4047022927809691027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_54
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea26bbe3d686d360800000000000000
+      internalID: 7194085699521751788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_55
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79d3183a717fb640800000000000000
+      internalID: 5097918072947464570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_56
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 835
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11403fa3b5d37b410800000000000000
+      internalID: 1492729263536931857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_57
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 835
+        width: 90
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23a67a36e314eff0800000000000000
+      internalID: -7859419803638996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_58
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 921
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1208f8aa8a990070800000000000000
+      internalID: 8073153727369314847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 835
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcc194b47fb60410800000000000000
+      internalID: 1443051238585388243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 835
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9f2e3d16386fc90800000000000000
+      internalID: -7136372103332038149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_61
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 835
+        width: 93
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8ede84c4b068a40800000000000000
+      internalID: 5369992027954866367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_62
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 835
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8613156c2eea07150800000000000000
+      internalID: 5868382603476808040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_63
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d75d65f8c5dd0d0800000000000000
+      internalID: -3396456773260575342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_64
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca4de659505edfd0800000000000000
+      internalID: -2315324813781153079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_65
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7fa445c731845a0800000000000000
+      internalID: -6536953434417203201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_66
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639c1ad25799a7e30800000000000000
+      internalID: 4502079506066032950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_67
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbeb6e6f2ddc8660800000000000000
+      internalID: 7389524284393909212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_68
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 482
+        width: 108
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe9fdf8a48471c0800000000000000
+      internalID: -4506831465740637204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_69
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 531
+        width: 57
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f80ba2a59ebbd00800000000000000
+      internalID: 989641116610498441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_70
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 482
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d548f5812789b06b0800000000000000
+      internalID: -5328998118260243363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9209411b36b7ae0800000000000000
+      internalID: -1550536034493650444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_72
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 482
+        width: 118
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dbe26e239d28140800000000000000
+      internalID: 4720574172071116079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_73
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 482
+        width: 102
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ce3e5c45fc46fc0800000000000000
+      internalID: -3502446647183152013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_74
+      rect:
+        serializedVersion: 2
+        x: 3002
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36080b641752b3950800000000000000
+      internalID: 6429774061449019491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_75
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e459ce35cf393be0800000000000000
+      internalID: -1497095284729490204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_76
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d9db40cd592f7f0800000000000000
+      internalID: -580236629772493458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_77
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643d985fb19737e80800000000000000
+      internalID: -8182062937011530938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_78
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 122
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d5110d3d4e07cc0800000000000000
+      internalID: -3715218094200627828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_79
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d87a7fd7568b6a0800000000000000
+      internalID: -6433280475998483157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_80
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 126
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d762ffee955b1be0800000000000000
+      internalID: -1505515509306464303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_81
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 122
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa08c155a723374b0800000000000000
+      internalID: -5443952023565467473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_82
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 122
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309a19f6b4fbc2570800000000000000
+      internalID: 8443333732128106755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_83
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 122
+        width: 93
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919f2503e10cf7330800000000000000
+      internalID: 3710895853868874009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_84
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 122
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077598e6e45e19a30800000000000000
+      internalID: 4220406450847569776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_85
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a5246518fa85930800000000000000
+      internalID: 4132245628145261133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_attack_86
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4de64cc513c23d00800000000000000
+      internalID: 951036969717525839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballista_attack_0: -2697612426026476205
+      Ballista_attack_1: -226022809617693015
+      Ballista_attack_10: -4992924198177087472
+      Ballista_attack_11: 7892157591475097224
+      Ballista_attack_12: -2508024858440548392
+      Ballista_attack_13: 1290037444663114773
+      Ballista_attack_14: -6311843618095205968
+      Ballista_attack_15: -8810291464427246151
+      Ballista_attack_16: -8342977432116199284
+      Ballista_attack_17: -2299269022996542188
+      Ballista_attack_18: -8193188270622456004
+      Ballista_attack_19: 4265092720460945425
+      Ballista_attack_2: -8341414552220950661
+      Ballista_attack_20: -97726296222886630
+      Ballista_attack_21: -8898608188069444794
+      Ballista_attack_22: -8834783819479547872
+      Ballista_attack_23: 5286323297768250186
+      Ballista_attack_24: -7212242516443329769
+      Ballista_attack_25: 6851863233013565634
+      Ballista_attack_26: -5936126241319847190
+      Ballista_attack_27: 4643063941855771695
+      Ballista_attack_28: 8875386765531784353
+      Ballista_attack_29: -2522048860277345794
+      Ballista_attack_3: 4854759480980988188
+      Ballista_attack_30: -2515098269494035487
+      Ballista_attack_31: 328809319977757774
+      Ballista_attack_32: -4099068812631250884
+      Ballista_attack_33: -2911879935424358597
+      Ballista_attack_34: 6860868022998175104
+      Ballista_attack_35: 4539828697022355728
+      Ballista_attack_36: 7464338348049766707
+      Ballista_attack_37: 6628830270170231469
+      Ballista_attack_38: -3713008346630372094
+      Ballista_attack_39: 4070836851291873340
+      Ballista_attack_4: -2207373462349883315
+      Ballista_attack_40: 4461200930588423864
+      Ballista_attack_41: -6658752572464333694
+      Ballista_attack_42: -4317833119009190752
+      Ballista_attack_43: -1147990679632866779
+      Ballista_attack_44: 6661330066661484456
+      Ballista_attack_45: 7290692121485538093
+      Ballista_attack_46: 3465809906567523917
+      Ballista_attack_47: 7601214847670018435
+      Ballista_attack_48: -3045807722868667674
+      Ballista_attack_49: -3868566149874195547
+      Ballista_attack_5: -7817994235534803864
+      Ballista_attack_50: 895697069664994259
+      Ballista_attack_51: 7035864084440486956
+      Ballista_attack_52: -1832383557386109760
+      Ballista_attack_53: 4047022927809691027
+      Ballista_attack_54: 7194085699521751788
+      Ballista_attack_55: 5097918072947464570
+      Ballista_attack_56: 1492729263536931857
+      Ballista_attack_57: -7859419803638996
+      Ballista_attack_58: 8073153727369314847
+      Ballista_attack_59: 1443051238585388243
+      Ballista_attack_6: -1890492213013299362
+      Ballista_attack_60: -7136372103332038149
+      Ballista_attack_61: 5369992027954866367
+      Ballista_attack_62: 5868382603476808040
+      Ballista_attack_63: -3396456773260575342
+      Ballista_attack_64: -2315324813781153079
+      Ballista_attack_65: -6536953434417203201
+      Ballista_attack_66: 4502079506066032950
+      Ballista_attack_67: 7389524284393909212
+      Ballista_attack_68: -4506831465740637204
+      Ballista_attack_69: 989641116610498441
+      Ballista_attack_7: -414756611773991011
+      Ballista_attack_70: -5328998118260243363
+      Ballista_attack_71: -1550536034493650444
+      Ballista_attack_72: 4720574172071116079
+      Ballista_attack_73: -3502446647183152013
+      Ballista_attack_74: 6429774061449019491
+      Ballista_attack_75: -1497095284729490204
+      Ballista_attack_76: -580236629772493458
+      Ballista_attack_77: -8182062937011530938
+      Ballista_attack_78: -3715218094200627828
+      Ballista_attack_79: -6433280475998483157
+      Ballista_attack_8: -325195914646731795
+      Ballista_attack_80: -1505515509306464303
+      Ballista_attack_81: -5443952023565467473
+      Ballista_attack_82: 8443333732128106755
+      Ballista_attack_83: 3710895853868874009
+      Ballista_attack_84: 4220406450847569776
+      Ballista_attack_85: 4132245628145261133
+      Ballista_attack_86: 951036969717525839
+      Ballista_attack_9: 504314568716831855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

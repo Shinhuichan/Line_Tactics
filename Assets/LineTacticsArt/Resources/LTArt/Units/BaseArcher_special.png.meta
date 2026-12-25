@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: ffbbc72c1d4541342bd70022f145043e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8205478646056099792
+    second: BaseArcher_special_0
+  - first:
+      213: -2115778360931570199
+    second: BaseArcher_special_1
+  - first:
+      213: -9043248218677951503
+    second: BaseArcher_special_2
+  - first:
+      213: -7738635381182586949
+    second: BaseArcher_special_3
+  - first:
+      213: 2301444899565247800
+    second: BaseArcher_special_4
+  - first:
+      213: -1452062425285962431
+    second: BaseArcher_special_5
+  - first:
+      213: -4182078667566540934
+    second: BaseArcher_special_6
+  - first:
+      213: 1712482344906208509
+    second: BaseArcher_special_7
+  - first:
+      213: -7515514620664247956
+    second: BaseArcher_special_8
+  - first:
+      213: 8706358122099023178
+    second: BaseArcher_special_9
+  - first:
+      213: -6643250237569106231
+    second: BaseArcher_special_10
+  - first:
+      213: 5090289941584768277
+    second: BaseArcher_special_11
+  - first:
+      213: 3320596442242259778
+    second: BaseArcher_special_12
+  - first:
+      213: -7502791337113757840
+    second: BaseArcher_special_13
+  - first:
+      213: 4517905565093074895
+    second: BaseArcher_special_14
+  - first:
+      213: -8260755072217154158
+    second: BaseArcher_special_15
+  - first:
+      213: -5194769268912572533
+    second: BaseArcher_special_16
+  - first:
+      213: 7934748153167470033
+    second: BaseArcher_special_17
+  - first:
+      213: -3364966180323586977
+    second: BaseArcher_special_18
+  - first:
+      213: -8251641062936816330
+    second: BaseArcher_special_19
+  - first:
+      213: 5011223563289535984
+    second: BaseArcher_special_20
+  - first:
+      213: -2783983979626408435
+    second: BaseArcher_special_21
+  - first:
+      213: 1114489100497683083
+    second: BaseArcher_special_22
+  - first:
+      213: 6415959081666082422
+    second: BaseArcher_special_23
+  - first:
+      213: -994477784929246039
+    second: BaseArcher_special_24
+  - first:
+      213: 891451961870582184
+    second: BaseArcher_special_25
+  - first:
+      213: 15584520001369805
+    second: BaseArcher_special_26
+  - first:
+      213: 1813234608619462652
+    second: BaseArcher_special_27
+  - first:
+      213: 2603409906275653406
+    second: BaseArcher_special_28
+  - first:
+      213: -8467344101986712408
+    second: BaseArcher_special_29
+  - first:
+      213: 4931030845555112489
+    second: BaseArcher_special_30
+  - first:
+      213: 1434447758781934724
+    second: BaseArcher_special_31
+  - first:
+      213: 7710843366471386430
+    second: BaseArcher_special_32
+  - first:
+      213: 2132272178752735659
+    second: BaseArcher_special_33
+  - first:
+      213: 5564951880120034804
+    second: BaseArcher_special_34
+  - first:
+      213: 1957886923036541404
+    second: BaseArcher_special_35
+  - first:
+      213: 6809438967770860647
+    second: BaseArcher_special_36
+  - first:
+      213: 4911261376266828057
+    second: BaseArcher_special_37
+  - first:
+      213: 7675726515371947549
+    second: BaseArcher_special_38
+  - first:
+      213: -3608944041618526599
+    second: BaseArcher_special_39
+  - first:
+      213: 7365356110886150154
+    second: BaseArcher_special_40
+  - first:
+      213: 7161314596811372262
+    second: BaseArcher_special_41
+  - first:
+      213: 1769318496306760881
+    second: BaseArcher_special_42
+  - first:
+      213: 8498274643458281980
+    second: BaseArcher_special_43
+  - first:
+      213: -6412037838558528221
+    second: BaseArcher_special_44
+  - first:
+      213: -6013274698717092203
+    second: BaseArcher_special_45
+  - first:
+      213: 7511489007948753528
+    second: BaseArcher_special_46
+  - first:
+      213: -1383539924392087794
+    second: BaseArcher_special_47
+  - first:
+      213: 2010658115982557536
+    second: BaseArcher_special_48
+  - first:
+      213: -1776793667616684601
+    second: BaseArcher_special_49
+  - first:
+      213: -2420357742510547740
+    second: BaseArcher_special_50
+  - first:
+      213: 3448835366124433793
+    second: BaseArcher_special_51
+  - first:
+      213: -6477124422284107932
+    second: BaseArcher_special_52
+  - first:
+      213: 4140439626541920718
+    second: BaseArcher_special_53
+  - first:
+      213: -3379663595396320404
+    second: BaseArcher_special_54
+  - first:
+      213: 1206587044788142451
+    second: BaseArcher_special_55
+  - first:
+      213: -6166865915635907353
+    second: BaseArcher_special_56
+  - first:
+      213: -7029381702261782084
+    second: BaseArcher_special_57
+  - first:
+      213: -1181658054465420757
+    second: BaseArcher_special_58
+  - first:
+      213: 6065248387406817039
+    second: BaseArcher_special_59
+  - first:
+      213: -1234157950413639773
+    second: BaseArcher_special_60
+  - first:
+      213: 1086565753658258966
+    second: BaseArcher_special_61
+  - first:
+      213: -1276112657957839302
+    second: BaseArcher_special_62
+  - first:
+      213: -7863245895409209091
+    second: BaseArcher_special_63
+  - first:
+      213: 8124214138680916611
+    second: BaseArcher_special_64
+  - first:
+      213: -2798342012156267510
+    second: BaseArcher_special_65
+  - first:
+      213: -731844772832927430
+    second: BaseArcher_special_66
+  - first:
+      213: -2172732146859579569
+    second: BaseArcher_special_67
+  - first:
+      213: 4454010953193794287
+    second: BaseArcher_special_68
+  - first:
+      213: -8698605705967197420
+    second: BaseArcher_special_69
+  - first:
+      213: -4336545271666790832
+    second: BaseArcher_special_70
+  - first:
+      213: -5855785891541171970
+    second: BaseArcher_special_71
+  - first:
+      213: 8236750423561231188
+    second: BaseArcher_special_72
+  - first:
+      213: -6432256056246295240
+    second: BaseArcher_special_73
+  - first:
+      213: 4948234356909906997
+    second: BaseArcher_special_74
+  - first:
+      213: -6903550476032938625
+    second: BaseArcher_special_75
+  - first:
+      213: 4014569657642044714
+    second: BaseArcher_special_76
+  - first:
+      213: 804362498620063010
+    second: BaseArcher_special_77
+  - first:
+      213: 1963390668412316089
+    second: BaseArcher_special_78
+  - first:
+      213: -1887743182302354057
+    second: BaseArcher_special_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseArcher_special_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1148
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030e5c955a8402e80800000000000000
+      internalID: -8205478646056099792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1148
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed27356ace33a2e0800000000000000
+      internalID: -2115778360931570199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_2
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1148
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3440688adef7280800000000000000
+      internalID: -9043248218677951503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_3
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1148
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf97523f18da9490800000000000000
+      internalID: -7738635381182586949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_4
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1148
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d98bc41ff50ff10800000000000000
+      internalID: 2301444899565247800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_5
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1148
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1455325eaec39dbe0800000000000000
+      internalID: -1452062425285962431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_6
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1148
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7715f40c9546f5c0800000000000000
+      internalID: -4182078667566540934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_7
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1148
+        width: 68
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4334c9e95f3c710800000000000000
+      internalID: 1712482344906208509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_8
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 1148
+        width: 68
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c698d0b754783b790800000000000000
+      internalID: -7515514620664247956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_9
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 1148
+        width: 68
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d9c03759233d870800000000000000
+      internalID: 8706358122099023178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 980
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cef9ab3b1f6ec3a0800000000000000
+      internalID: -6643250237569106231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 980
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d67eb7bb754a640800000000000000
+      internalID: 5090289941584768277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_12
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b9646fed0251e20800000000000000
+      internalID: 3320596442242259778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_13
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077d477c70bb0e790800000000000000
+      internalID: -7502791337113757840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_14
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc71220bc23d2be30800000000000000
+      internalID: 4517905565093074895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_15
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d7df77707eb5d80800000000000000
+      internalID: -8260755072217154158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_16
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87b95c7fd878e7b0800000000000000
+      internalID: -5194769268912572533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_17
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 980
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dddbbbb763ed1e60800000000000000
+      internalID: 7934748153167470033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_18
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 980
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c0c9c561d3d41d0800000000000000
+      internalID: -3364966180323586977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_19
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 980
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635df9d1c284c7d80800000000000000
+      internalID: -8251641062936816330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_20
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5a0fbb7417b8540800000000000000
+      internalID: 5011223563289535984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_21
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d065df9125d4d59d0800000000000000
+      internalID: -2783983979626408435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_22
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82853d9ee5777f00800000000000000
+      internalID: 1114489100497683083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_23
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676f524aac01a0950800000000000000
+      internalID: 6415959081666082422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_24
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4664c39b7e232f0800000000000000
+      internalID: -994477784929246039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_25
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a10f9116d21f5c00800000000000000
+      internalID: 891451961870582184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_26
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc63da2d90e573000800000000000000
+      internalID: 15584520001369805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_27
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff15350547e92910800000000000000
+      internalID: 1813234608619462652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_28
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e171b4c248b212420800000000000000
+      internalID: 2603409906275653406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_29
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 824
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a44512b663fd7a80800000000000000
+      internalID: -8467344101986712408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_30
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 660
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a7ec5ad6a8e6440800000000000000
+      internalID: 4931030845555112489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c6d07f2ae28e310800000000000000
+      internalID: 1434447758781934724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_32
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e354431203b620b60800000000000000
+      internalID: 7710843366471386430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_33
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba94103df3a579d10800000000000000
+      internalID: 2132272178752735659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_34
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f562b6204eaa3d40800000000000000
+      internalID: 5564951880120034804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_35
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1c9fd78cfcb2b10800000000000000
+      internalID: 1957886923036541404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_36
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c4fa9c9acff7e50800000000000000
+      internalID: 6809438967770860647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_37
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919fa73633e482440800000000000000
+      internalID: 4911261376266828057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_38
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 660
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16bac51998a58a60800000000000000
+      internalID: 7675726515371947549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_39
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 660
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ea011e3847aedc0800000000000000
+      internalID: -3608944041618526599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_40
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 508
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a002f990c50073660800000000000000
+      internalID: 7365356110886150154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_41
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 508
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6f2cbfea9126360800000000000000
+      internalID: 7161314596811372262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_42
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 508
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc84e25cc1ed8810800000000000000
+      internalID: 1769318496306760881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_43
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 508
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf15a0f23cfefe570800000000000000
+      internalID: 8498274643458281980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_44
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 508
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dfa5aee8dd307a0800000000000000
+      internalID: -6412037838558528221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_45
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 508
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596af1e658e8c8ca0800000000000000
+      internalID: -6013274698717092203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_46
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 508
+        width: 68
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a6905847b2e3860800000000000000
+      internalID: 7511489007948753528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_47
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 508
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fe902e4cdaccce0800000000000000
+      internalID: -1383539924392087794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_48
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 508
+        width: 68
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06185ef47ea47eb10800000000000000
+      internalID: 2010658115982557536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_49
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 508
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c54b8ab29f8757e0800000000000000
+      internalID: -1776793667616684601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_50
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 340
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecda40f479296ed0800000000000000
+      internalID: -2420357742510547740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_51
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181b6a62e79bcdf20800000000000000
+      internalID: 3448835366124433793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 340
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f9fbbb7a1ac16a0800000000000000
+      internalID: -6477124422284107932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_53
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 340
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec17bf147ebc57930800000000000000
+      internalID: 4140439626541920718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_54
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 340
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c633510cdd50911d0800000000000000
+      internalID: -3379663595396320404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_55
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 340
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3718f234688aeb010800000000000000
+      internalID: 1206587044788142451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_56
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 340
+        width: 84
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4ce098f14ea6aa0800000000000000
+      internalID: -6166865915635907353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_57
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 340
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb94e06c59e927e90800000000000000
+      internalID: -7029381702261782084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_58
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 340
+        width: 84
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b220c999248e99fe0800000000000000
+      internalID: -1181658054465420757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_59
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 340
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07e4e5f5471c2450800000000000000
+      internalID: 6065248387406817039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_60
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 184
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afeed802e36fdee0800000000000000
+      internalID: -1234157950413639773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_61
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 184
+        width: 61
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616b7ebcbc1441f00800000000000000
+      internalID: 1086565753658258966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_62
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 184
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e1b097c465a4ee0800000000000000
+      internalID: -1276112657957839302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_63
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 184
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0f596f48320e290800000000000000
+      internalID: -7863245895409209091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_64
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 184
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a384717b10fb070800000000000000
+      internalID: 8124214138680916611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_65
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 184
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04bf5524ca4a29d0800000000000000
+      internalID: -2798342012156267510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_66
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 184
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31219c7e07f7d5f0800000000000000
+      internalID: -731844772832927430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_67
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 184
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47ec52cf97e8d1e0800000000000000
+      internalID: -2172732146859579569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_68
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 184
+        width: 61
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaa0d21d53dfcd30800000000000000
+      internalID: 4454010953193794287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_69
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 184
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413a3a69238584780800000000000000
+      internalID: -8698605705967197420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_70
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 20
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ea6e92d0f71d3c0800000000000000
+      internalID: -4336545271666790832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_71
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 20
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0c1f5c1c11cbea0800000000000000
+      internalID: -5855785891541171970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_72
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 20
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b5aebbed0de4270800000000000000
+      internalID: 8236750423561231188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_73
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 20
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835a51742390cb6a0800000000000000
+      internalID: -6432256056246295240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_74
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 20
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c9ff44ee8aba440800000000000000
+      internalID: 4948234356909906997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_75
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 20
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de31b2b69a130a0800000000000000
+      internalID: -6903550476032938625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_76
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 20
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dc0d165dd96b730800000000000000
+      internalID: 4014569657642044714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_77
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 20
+        width: 84
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22df4e84e6ba92b00800000000000000
+      internalID: 804362498620063010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_78
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 20
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b96802196d5f3b10800000000000000
+      internalID: 1963390668412316089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseArcher_special_79
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 20
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775e3bfc3936dc5e0800000000000000
+      internalID: -1887743182302354057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseArcher_special_0: -8205478646056099792
+      BaseArcher_special_1: -2115778360931570199
+      BaseArcher_special_10: -6643250237569106231
+      BaseArcher_special_11: 5090289941584768277
+      BaseArcher_special_12: 3320596442242259778
+      BaseArcher_special_13: -7502791337113757840
+      BaseArcher_special_14: 4517905565093074895
+      BaseArcher_special_15: -8260755072217154158
+      BaseArcher_special_16: -5194769268912572533
+      BaseArcher_special_17: 7934748153167470033
+      BaseArcher_special_18: -3364966180323586977
+      BaseArcher_special_19: -8251641062936816330
+      BaseArcher_special_2: -9043248218677951503
+      BaseArcher_special_20: 5011223563289535984
+      BaseArcher_special_21: -2783983979626408435
+      BaseArcher_special_22: 1114489100497683083
+      BaseArcher_special_23: 6415959081666082422
+      BaseArcher_special_24: -994477784929246039
+      BaseArcher_special_25: 891451961870582184
+      BaseArcher_special_26: 15584520001369805
+      BaseArcher_special_27: 1813234608619462652
+      BaseArcher_special_28: 2603409906275653406
+      BaseArcher_special_29: -8467344101986712408
+      BaseArcher_special_3: -7738635381182586949
+      BaseArcher_special_30: 4931030845555112489
+      BaseArcher_special_31: 1434447758781934724
+      BaseArcher_special_32: 7710843366471386430
+      BaseArcher_special_33: 2132272178752735659
+      BaseArcher_special_34: 5564951880120034804
+      BaseArcher_special_35: 1957886923036541404
+      BaseArcher_special_36: 6809438967770860647
+      BaseArcher_special_37: 4911261376266828057
+      BaseArcher_special_38: 7675726515371947549
+      BaseArcher_special_39: -3608944041618526599
+      BaseArcher_special_4: 2301444899565247800
+      BaseArcher_special_40: 7365356110886150154
+      BaseArcher_special_41: 7161314596811372262
+      BaseArcher_special_42: 1769318496306760881
+      BaseArcher_special_43: 8498274643458281980
+      BaseArcher_special_44: -6412037838558528221
+      BaseArcher_special_45: -6013274698717092203
+      BaseArcher_special_46: 7511489007948753528
+      BaseArcher_special_47: -1383539924392087794
+      BaseArcher_special_48: 2010658115982557536
+      BaseArcher_special_49: -1776793667616684601
+      BaseArcher_special_5: -1452062425285962431
+      BaseArcher_special_50: -2420357742510547740
+      BaseArcher_special_51: 3448835366124433793
+      BaseArcher_special_52: -6477124422284107932
+      BaseArcher_special_53: 4140439626541920718
+      BaseArcher_special_54: -3379663595396320404
+      BaseArcher_special_55: 1206587044788142451
+      BaseArcher_special_56: -6166865915635907353
+      BaseArcher_special_57: -7029381702261782084
+      BaseArcher_special_58: -1181658054465420757
+      BaseArcher_special_59: 6065248387406817039
+      BaseArcher_special_6: -4182078667566540934
+      BaseArcher_special_60: -1234157950413639773
+      BaseArcher_special_61: 1086565753658258966
+      BaseArcher_special_62: -1276112657957839302
+      BaseArcher_special_63: -7863245895409209091
+      BaseArcher_special_64: 8124214138680916611
+      BaseArcher_special_65: -2798342012156267510
+      BaseArcher_special_66: -731844772832927430
+      BaseArcher_special_67: -2172732146859579569
+      BaseArcher_special_68: 4454010953193794287
+      BaseArcher_special_69: -8698605705967197420
+      BaseArcher_special_7: 1712482344906208509
+      BaseArcher_special_70: -4336545271666790832
+      BaseArcher_special_71: -5855785891541171970
+      BaseArcher_special_72: 8236750423561231188
+      BaseArcher_special_73: -6432256056246295240
+      BaseArcher_special_74: 4948234356909906997
+      BaseArcher_special_75: -6903550476032938625
+      BaseArcher_special_76: 4014569657642044714
+      BaseArcher_special_77: 804362498620063010
+      BaseArcher_special_78: 1963390668412316089
+      BaseArcher_special_79: -1887743182302354057
+      BaseArcher_special_8: -7515514620664247956
+      BaseArcher_special_9: 8706358122099023178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: 35de8bba558921841b9e5e908d2caf59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7489360081673198694
+    second: Ballista_special_0
+  - first:
+      213: -7006304060362759723
+    second: Ballista_special_1
+  - first:
+      213: 8495894256280817898
+    second: Ballista_special_2
+  - first:
+      213: -3473492350609132247
+    second: Ballista_special_3
+  - first:
+      213: -1251057177776646573
+    second: Ballista_special_4
+  - first:
+      213: -2668370130642231221
+    second: Ballista_special_5
+  - first:
+      213: -39830208332311246
+    second: Ballista_special_6
+  - first:
+      213: -2806390408800759788
+    second: Ballista_special_7
+  - first:
+      213: 1522590385857165411
+    second: Ballista_special_8
+  - first:
+      213: 1526773925301629168
+    second: Ballista_special_9
+  - first:
+      213: 4356316177585391034
+    second: Ballista_special_10
+  - first:
+      213: -3688398139238119006
+    second: Ballista_special_11
+  - first:
+      213: 5205660241344466240
+    second: Ballista_special_12
+  - first:
+      213: -774972229957631073
+    second: Ballista_special_13
+  - first:
+      213: 5040723966298332045
+    second: Ballista_special_14
+  - first:
+      213: 4741799284417952667
+    second: Ballista_special_15
+  - first:
+      213: -8934442038489930340
+    second: Ballista_special_16
+  - first:
+      213: -209263876967108843
+    second: Ballista_special_17
+  - first:
+      213: -7321827546918906367
+    second: Ballista_special_18
+  - first:
+      213: 8152961038377327478
+    second: Ballista_special_19
+  - first:
+      213: -399501762422611604
+    second: Ballista_special_20
+  - first:
+      213: -8592406443906208642
+    second: Ballista_special_21
+  - first:
+      213: 9197840300317334315
+    second: Ballista_special_22
+  - first:
+      213: 32133853554497374
+    second: Ballista_special_23
+  - first:
+      213: 1809372263200496174
+    second: Ballista_special_24
+  - first:
+      213: 7262926515081775966
+    second: Ballista_special_25
+  - first:
+      213: -211652105186376389
+    second: Ballista_special_26
+  - first:
+      213: -3492653086071473345
+    second: Ballista_special_27
+  - first:
+      213: -722661856330631820
+    second: Ballista_special_28
+  - first:
+      213: 7446460768897635099
+    second: Ballista_special_29
+  - first:
+      213: 4700949040023623624
+    second: Ballista_special_30
+  - first:
+      213: 4847048260346632768
+    second: Ballista_special_31
+  - first:
+      213: -8471565866396511288
+    second: Ballista_special_32
+  - first:
+      213: 3051810110017061045
+    second: Ballista_special_33
+  - first:
+      213: -4045806831964120120
+    second: Ballista_special_34
+  - first:
+      213: -696793469528069567
+    second: Ballista_special_35
+  - first:
+      213: 7786562715992337274
+    second: Ballista_special_36
+  - first:
+      213: 8523893117621269851
+    second: Ballista_special_37
+  - first:
+      213: -8819969723956798140
+    second: Ballista_special_38
+  - first:
+      213: 1109463489364833172
+    second: Ballista_special_39
+  - first:
+      213: 6268865557032714691
+    second: Ballista_special_40
+  - first:
+      213: -4414249276406583848
+    second: Ballista_special_41
+  - first:
+      213: -5665973793029054666
+    second: Ballista_special_42
+  - first:
+      213: 7903216930444100203
+    second: Ballista_special_43
+  - first:
+      213: -7340916828822210935
+    second: Ballista_special_44
+  - first:
+      213: 452077170742112781
+    second: Ballista_special_45
+  - first:
+      213: -7496913790517012517
+    second: Ballista_special_46
+  - first:
+      213: -7041258129878880914
+    second: Ballista_special_47
+  - first:
+      213: -7956809777031886849
+    second: Ballista_special_48
+  - first:
+      213: 3038141075312075301
+    second: Ballista_special_49
+  - first:
+      213: -4079119144907900968
+    second: Ballista_special_50
+  - first:
+      213: -2589664773863836969
+    second: Ballista_special_51
+  - first:
+      213: -5752815346359914319
+    second: Ballista_special_52
+  - first:
+      213: -3928818811077920938
+    second: Ballista_special_53
+  - first:
+      213: -1361077132878250484
+    second: Ballista_special_54
+  - first:
+      213: -6761361758819937588
+    second: Ballista_special_55
+  - first:
+      213: -693294567772858616
+    second: Ballista_special_56
+  - first:
+      213: 4411728495407786954
+    second: Ballista_special_57
+  - first:
+      213: -5969666767613454870
+    second: Ballista_special_58
+  - first:
+      213: 1516008187941285366
+    second: Ballista_special_59
+  - first:
+      213: 4224280860311885901
+    second: Ballista_special_60
+  - first:
+      213: -788610184055037005
+    second: Ballista_special_61
+  - first:
+      213: -2474631341692077029
+    second: Ballista_special_62
+  - first:
+      213: 5699935073970092591
+    second: Ballista_special_63
+  - first:
+      213: 7455455841333571819
+    second: Ballista_special_64
+  - first:
+      213: 1672660845299095507
+    second: Ballista_special_65
+  - first:
+      213: 7198568923736950745
+    second: Ballista_special_66
+  - first:
+      213: 3252702751499356378
+    second: Ballista_special_67
+  - first:
+      213: 4273563680065191933
+    second: Ballista_special_68
+  - first:
+      213: 6536172915417647723
+    second: Ballista_special_69
+  - first:
+      213: 1771113448770957317
+    second: Ballista_special_70
+  - first:
+      213: 6727039419495049090
+    second: Ballista_special_71
+  - first:
+      213: 8269527967084264099
+    second: Ballista_special_72
+  - first:
+      213: -5316204786790952777
+    second: Ballista_special_73
+  - first:
+      213: -8210434094840713382
+    second: Ballista_special_74
+  - first:
+      213: 3126440454392917839
+    second: Ballista_special_75
+  - first:
+      213: 7932937202046394376
+    second: Ballista_special_76
+  - first:
+      213: 2854217424588048451
+    second: Ballista_special_77
+  - first:
+      213: 7409787945540429105
+    second: Ballista_special_78
+  - first:
+      213: -1133203697173931753
+    second: Ballista_special_79
+  - first:
+      213: -8536335259613935070
+    second: Ballista_special_80
+  - first:
+      213: -339341999090974033
+    second: Ballista_special_81
+  - first:
+      213: 7392336138128142978
+    second: Ballista_special_82
+  - first:
+      213: 4649244769362766048
+    second: Ballista_special_83
+  - first:
+      213: -2290388385882193828
+    second: Ballista_special_84
+  - first:
+      213: -6913706599387186948
+    second: Ballista_special_85
+  - first:
+      213: -4080989297862718030
+    second: Ballista_special_86
+  - first:
+      213: 1490800414630231377
+    second: Ballista_special_87
+  - first:
+      213: -3629458048356899242
+    second: Ballista_special_88
+  - first:
+      213: -5869635397473517758
+    second: Ballista_special_89
+  - first:
+      213: 6078738840628064895
+    second: Ballista_special_90
+  - first:
+      213: -9005221642164971974
+    second: Ballista_special_91
+  - first:
+      213: 1535615219380131943
+    second: Ballista_special_92
+  - first:
+      213: -372894148933519614
+    second: Ballista_special_93
+  - first:
+      213: 860773215480832190
+    second: Ballista_special_94
+  - first:
+      213: -6772817658843365375
+    second: Ballista_special_95
+  - first:
+      213: -6290185593885455381
+    second: Ballista_special_96
+  - first:
+      213: -2081579326973605623
+    second: Ballista_special_97
+  - first:
+      213: -7443639505107076316
+    second: Ballista_special_98
+  - first:
+      213: 8477694765880635514
+    second: Ballista_special_99
+  - first:
+      213: -2473757715060972620
+    second: Ballista_special_100
+  - first:
+      213: 6460114960835863137
+    second: Ballista_special_101
+  - first:
+      213: -5240595687292887702
+    second: Ballista_special_102
+  - first:
+      213: 27003718484620701
+    second: Ballista_special_103
+  - first:
+      213: 4528132705353003634
+    second: Ballista_special_104
+  - first:
+      213: -2582706808794960301
+    second: Ballista_special_105
+  - first:
+      213: -1082195898815060553
+    second: Ballista_special_106
+  - first:
+      213: -1645138974016247261
+    second: Ballista_special_107
+  - first:
+      213: -8256235845294087898
+    second: Ballista_special_108
+  - first:
+      213: 5068169527431524180
+    second: Ballista_special_109
+  - first:
+      213: -7456926292545394231
+    second: Ballista_special_110
+  - first:
+      213: 1212653211689939648
+    second: Ballista_special_111
+  - first:
+      213: 7233071317166201279
+    second: Ballista_special_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ballista_special_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93e0e0afa2701890800000000000000
+      internalID: -7489360081673198694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_1
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d163bdf39b94ce90800000000000000
+      internalID: -7006304060362759723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae056ea10da77e570800000000000000
+      internalID: 8495894256280817898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_3
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925f7e74c1dabcfc0800000000000000
+      internalID: -3473492350609132247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_4
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3569bec002a53aee0800000000000000
+      internalID: -1251057177776646573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_5
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2625
+        width: 84
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40aec9f08b08fad0800000000000000
+      internalID: -2668370130642231221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_6
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 2604
+        width: 84
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d505f2ae727ff0800000000000000
+      internalID: -39830208332311246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_7
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4101e56cac2bd09d0800000000000000
+      internalID: -2806390408800759788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_8
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368f07f83e3512510800000000000000
+      internalID: 1522590385857165411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_9
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 2627
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0beedbbc0303510800000000000000
+      internalID: 1526773925301629168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_10
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 2588
+        width: 54
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5c3469b7eb47c30800000000000000
+      internalID: 4356316177585391034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_11
+      rect:
+        serializedVersion: 2
+        x: 3028
+        y: 2565
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a900803f6d20dcc0800000000000000
+      internalID: -3688398139238119006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_12
+      rect:
+        serializedVersion: 2
+        x: 3374
+        y: 2551
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d06b2a8683e3840800000000000000
+      internalID: 5205660241344466240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_13
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f934592ecdebe35f0800000000000000
+      internalID: -774972229957631073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_14
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b920e8dbf34f540800000000000000
+      internalID: 5040723966298332045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_15
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 2270
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bfee773514ec140800000000000000
+      internalID: 4741799284417952667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_16
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2270
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95ad7d7d4c720480800000000000000
+      internalID: -8934442038489930340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_17
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 2270
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fed05dc9b881df0800000000000000
+      internalID: -209263876967108843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_18
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 2270
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1069a3783a4a36a90800000000000000
+      internalID: -7321827546918906367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_19
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b94104ed2252170800000000000000
+      internalID: 8152961038377327478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_20
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 2264
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6168a3834fa47af0800000000000000
+      internalID: -399501762422611604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_21
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 2270
+        width: 93
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c61312dd3a1c880800000000000000
+      internalID: -8592406443906208642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_22
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 2248
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bdf29550b45af70800000000000000
+      internalID: 9197840300317334315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_23
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57516ec199227000800000000000000
+      internalID: 32133853554497374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_24
+      rect:
+        serializedVersion: 2
+        x: 3146
+        y: 2235
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a9286ac7e2c1910800000000000000
+      internalID: 1809372263200496174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_25
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 2270
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b07315f291bc460800000000000000
+      internalID: 7262926515081775966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_26
+      rect:
+        serializedVersion: 2
+        x: 3524
+        y: 2226
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35076e188f001df0800000000000000
+      internalID: -211652105186376389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bb909e58a978fc0800000000000000
+      internalID: -3492653086071473345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_28
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47530b8ded698f5f0800000000000000
+      internalID: -722661856330631820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_29
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1914
+        width: 92
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b139604cd94275760800000000000000
+      internalID: 7446460768897635099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_30
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c752d5ce302d3140800000000000000
+      internalID: 4700949040023623624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_31
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ad22746bc244340800000000000000
+      internalID: 4847048260346632768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_32
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1914
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c39c129ab3fe6a80800000000000000
+      internalID: -8471565866396511288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_33
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1945
+        width: 58
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0438930253a5a20800000000000000
+      internalID: 3051810110017061045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_34
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1914
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb1ee63f186ad7c0800000000000000
+      internalID: -4045806831964120120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_35
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 1945
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14aa7fef70e7456f0800000000000000
+      internalID: -696793469528069567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_36
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 1914
+        width: 119
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b2604098d6f0c60800000000000000
+      internalID: 7786562715992337274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_37
+      rect:
+        serializedVersion: 2
+        x: 2803
+        y: 1942
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55763301a3fa4670800000000000000
+      internalID: 8523893117621269851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_38
+      rect:
+        serializedVersion: 2
+        x: 2992
+        y: 1914
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ddad9244c299580800000000000000
+      internalID: -8819969723956798140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_39
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1947
+        width: 17
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4933bd65a2b956f00800000000000000
+      internalID: 1109463489364833172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_40
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 1914
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1cd9f920c7ff650800000000000000
+      internalID: 6268865557032714691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_41
+      rect:
+        serializedVersion: 2
+        x: 2757
+        y: 1639
+        width: 47
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dda2c9bbaf6db2c0800000000000000
+      internalID: -4414249276406583848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_42
+      rect:
+        serializedVersion: 2
+        x: 3137
+        y: 1660
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f94d7dada6e51b0800000000000000
+      internalID: -5665973793029054666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_43
+      rect:
+        serializedVersion: 2
+        x: 3517
+        y: 1688
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6249f9dcedddad60800000000000000
+      internalID: 7903216930444100203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_44
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9867d5cb903df1a90800000000000000
+      internalID: -7340916828822210935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_45
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02b525aac9164600800000000000000
+      internalID: 452077170742112781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_46
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1551
+        width: 89
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7918cb0ac95f790800000000000000
+      internalID: -7496913790517012517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_47
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1551
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6decbc790d684e90800000000000000
+      internalID: -7041258129878880914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_48
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1551
+        width: 89
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7c8ae2aabb39190800000000000000
+      internalID: -7956809777031886849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_49
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1551
+        width: 88
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522ef731635a92a20800000000000000
+      internalID: 3038141075312075301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_50
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 1617
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7f443ffbe0467c0800000000000000
+      internalID: -4079119144907900968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_51
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 1551
+        width: 90
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2f08adb99af0cd0800000000000000
+      internalID: -2589664773863836969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_52
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 1630
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b03dc51ce4e920b0800000000000000
+      internalID: -5752815346359914319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_53
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 1551
+        width: 93
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657f3da6b180a79c0800000000000000
+      internalID: -3928818811077920938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_54
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1551
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e72e61f8b7c1de0800000000000000
+      internalID: -1361077132878250484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_55
+      rect:
+        serializedVersion: 2
+        x: 3358
+        y: 1551
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc290a7bd41da22a0800000000000000
+      internalID: -6761361758819937588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_56
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 1308
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807d03b834ce066f0800000000000000
+      internalID: -693294567772858616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_57
+      rect:
+        serializedVersion: 2
+        x: 3016
+        y: 1332
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbef3631bb993d30800000000000000
+      internalID: 4411728495407786954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_58
+      rect:
+        serializedVersion: 2
+        x: 3374
+        y: 1362
+        width: 54
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae512f814bb772da0800000000000000
+      internalID: -5969666767613454870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_59
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 1189
+        width: 84
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fde2de2a61f90510800000000000000
+      internalID: 1516008187941285366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_60
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 1293
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d481f5eaf09af9a30800000000000000
+      internalID: 4224280860311885901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_61
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1189
+        width: 84
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3e421473b4e05f0800000000000000
+      internalID: -788610184055037005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_62
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c3568e7e758add0800000000000000
+      internalID: -2474631341692077029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_63
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2af6ce00cc3a1f40800000000000000
+      internalID: 5699935073970092591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_64
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1189
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be07c454699177760800000000000000
+      internalID: 7455455841333571819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_65
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1189
+        width: 84
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7d1c93d2c763710800000000000000
+      internalID: 1672660845299095507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_66
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1189
+        width: 84
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7c186eb4476e360800000000000000
+      internalID: 7198568923736950745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_67
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 1189
+        width: 84
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80e0f3bebe32d20800000000000000
+      internalID: 3252702751499356378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_68
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 1189
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfffb43568fbe4b30800000000000000
+      internalID: 4273563680065191933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_69
+      rect:
+        serializedVersion: 2
+        x: 3359
+        y: 1189
+        width: 84
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a8ffde2a625ba50800000000000000
+      internalID: 6536172915417647723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_70
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 921
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500f8e24c42449810800000000000000
+      internalID: 1771113448770957317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_71
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 930
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2876d0de5be3b5d50800000000000000
+      internalID: 6727039419495049090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_72
+      rect:
+        serializedVersion: 2
+        x: 2909
+        y: 946
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa373a4fd343c270800000000000000
+      internalID: 8269527967084264099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_73
+      rect:
+        serializedVersion: 2
+        x: 3242
+        y: 962
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b01812b9eb0936b0800000000000000
+      internalID: -5316204786790952777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_74
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f634501bdae0e80800000000000000
+      internalID: -8210434094840713382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_75
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f20875709536b20800000000000000
+      internalID: 3126440454392917839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_76
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 835
+        width: 89
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800e471da54771e60800000000000000
+      internalID: 7932937202046394376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_77
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 835
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3480d4810a73c9720800000000000000
+      internalID: 2854217424588048451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_78
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 835
+        width: 89
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135a8e2b0ead4d660800000000000000
+      internalID: 7409787945540429105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_79
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 901
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719d9cbcd3d0640f0800000000000000
+      internalID: -1133203697173931753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_80
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 835
+        width: 88
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ac11f0f48d88980800000000000000
+      internalID: -8536335259613935070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_81
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 835
+        width: 90
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2cfceef3a6a4bf0800000000000000
+      internalID: -339341999090974033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_82
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 835
+        width: 93
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28239652d8ad69660800000000000000
+      internalID: 7392336138128142978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_83
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8e5b72c7f658040800000000000000
+      internalID: 4649244769362766048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_84
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 835
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50cfc5e5e7e630e0800000000000000
+      internalID: -2290388385882193828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_85
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8b04e6a749d00a0800000000000000
+      internalID: -6913706599387186948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_86
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdc8b80bd96d57c0800000000000000
+      internalID: -4080989297862718030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_87
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d3a09141360b410800000000000000
+      internalID: 1490800414630231377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_88
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656218c722391adc0800000000000000
+      internalID: -3629458048356899242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_89
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 482
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f388464bdda8ea0800000000000000
+      internalID: -5869635397473517758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_90
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 509
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72710ed4c40c5450800000000000000
+      internalID: 6078738840628064895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_91
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 482
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36d81fc0a6070380800000000000000
+      internalID: -9005221642164971974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_92
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 524
+        width: 57
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76816dee7e99f4510800000000000000
+      internalID: 1535615219380131943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_93
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 482
+        width: 92
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207fef94fb633daf0800000000000000
+      internalID: -372894148933519614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_94
+      rect:
+        serializedVersion: 2
+        x: 2542
+        y: 513
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0e7eccda412fb00800000000000000
+      internalID: 860773215480832190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_95
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 482
+        width: 119
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1000624293e1202a0800000000000000
+      internalID: -6772817658843365375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_96
+      rect:
+        serializedVersion: 2
+        x: 2869
+        y: 518
+        width: 18
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb8d297785c4b8a0800000000000000
+      internalID: -6290185593885455381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_97
+      rect:
+        serializedVersion: 2
+        x: 2997
+        y: 482
+        width: 97
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90901fb71aebc13e0800000000000000
+      internalID: -2081579326973605623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_98
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 482
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b3706ee41e2b890800000000000000
+      internalID: -7443639505107076316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_99
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70f08a0972d6a570800000000000000
+      internalID: 8477694765880635514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_100
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3a865f6727badd0800000000000000
+      internalID: -2473757715060972620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_101
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 122
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162eec86450f6a950800000000000000
+      internalID: 6460114960835863137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_102
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 122
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d967ffcf9a547b0800000000000000
+      internalID: -5240595687292887702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_103
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 122
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95f3e72dbfef5000800000000000000
+      internalID: 27003718484620701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_104
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 122
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272f46654b827de30800000000000000
+      internalID: 4528132705353003634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_105
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 121
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e2bc657d1682cd0800000000000000
+      internalID: -2582706808794960301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_106
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b56eb150944bf0f0800000000000000
+      internalID: -1082195898815060553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_107
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 102
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a6c97c1da4b29e0800000000000000
+      internalID: -1645138974016247261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_108
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 122
+        width: 93
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621266bfd35fb6d80800000000000000
+      internalID: -8256235845294087898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_109
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 89
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fe3083551c55640800000000000000
+      internalID: 5068169527431524180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_110
+      rect:
+        serializedVersion: 2
+        x: 2996
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9af80ab0da38890800000000000000
+      internalID: -7456926292545394231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_111
+      rect:
+        serializedVersion: 2
+        x: 3354
+        y: 122
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2f38ecba534d010800000000000000
+      internalID: 1212653211689939648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ballista_special_112
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 75
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb912ce5a08016460800000000000000
+      internalID: 7233071317166201279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ballista_special_0: -7489360081673198694
+      Ballista_special_1: -7006304060362759723
+      Ballista_special_10: 4356316177585391034
+      Ballista_special_100: -2473757715060972620
+      Ballista_special_101: 6460114960835863137
+      Ballista_special_102: -5240595687292887702
+      Ballista_special_103: 27003718484620701
+      Ballista_special_104: 4528132705353003634
+      Ballista_special_105: -2582706808794960301
+      Ballista_special_106: -1082195898815060553
+      Ballista_special_107: -1645138974016247261
+      Ballista_special_108: -8256235845294087898
+      Ballista_special_109: 5068169527431524180
+      Ballista_special_11: -3688398139238119006
+      Ballista_special_110: -7456926292545394231
+      Ballista_special_111: 1212653211689939648
+      Ballista_special_112: 7233071317166201279
+      Ballista_special_12: 5205660241344466240
+      Ballista_special_13: -774972229957631073
+      Ballista_special_14: 5040723966298332045
+      Ballista_special_15: 4741799284417952667
+      Ballista_special_16: -8934442038489930340
+      Ballista_special_17: -209263876967108843
+      Ballista_special_18: -7321827546918906367
+      Ballista_special_19: 8152961038377327478
+      Ballista_special_2: 8495894256280817898
+      Ballista_special_20: -399501762422611604
+      Ballista_special_21: -8592406443906208642
+      Ballista_special_22: 9197840300317334315
+      Ballista_special_23: 32133853554497374
+      Ballista_special_24: 1809372263200496174
+      Ballista_special_25: 7262926515081775966
+      Ballista_special_26: -211652105186376389
+      Ballista_special_27: -3492653086071473345
+      Ballista_special_28: -722661856330631820
+      Ballista_special_29: 7446460768897635099
+      Ballista_special_3: -3473492350609132247
+      Ballista_special_30: 4700949040023623624
+      Ballista_special_31: 4847048260346632768
+      Ballista_special_32: -8471565866396511288
+      Ballista_special_33: 3051810110017061045
+      Ballista_special_34: -4045806831964120120
+      Ballista_special_35: -696793469528069567
+      Ballista_special_36: 7786562715992337274
+      Ballista_special_37: 8523893117621269851
+      Ballista_special_38: -8819969723956798140
+      Ballista_special_39: 1109463489364833172
+      Ballista_special_4: -1251057177776646573
+      Ballista_special_40: 6268865557032714691
+      Ballista_special_41: -4414249276406583848
+      Ballista_special_42: -5665973793029054666
+      Ballista_special_43: 7903216930444100203
+      Ballista_special_44: -7340916828822210935
+      Ballista_special_45: 452077170742112781
+      Ballista_special_46: -7496913790517012517
+      Ballista_special_47: -7041258129878880914
+      Ballista_special_48: -7956809777031886849
+      Ballista_special_49: 3038141075312075301
+      Ballista_special_5: -2668370130642231221
+      Ballista_special_50: -4079119144907900968
+      Ballista_special_51: -2589664773863836969
+      Ballista_special_52: -5752815346359914319
+      Ballista_special_53: -3928818811077920938
+      Ballista_special_54: -1361077132878250484
+      Ballista_special_55: -6761361758819937588
+      Ballista_special_56: -693294567772858616
+      Ballista_special_57: 4411728495407786954
+      Ballista_special_58: -5969666767613454870
+      Ballista_special_59: 1516008187941285366
+      Ballista_special_6: -39830208332311246
+      Ballista_special_60: 4224280860311885901
+      Ballista_special_61: -788610184055037005
+      Ballista_special_62: -2474631341692077029
+      Ballista_special_63: 5699935073970092591
+      Ballista_special_64: 7455455841333571819
+      Ballista_special_65: 1672660845299095507
+      Ballista_special_66: 7198568923736950745
+      Ballista_special_67: 3252702751499356378
+      Ballista_special_68: 4273563680065191933
+      Ballista_special_69: 6536172915417647723
+      Ballista_special_7: -2806390408800759788
+      Ballista_special_70: 1771113448770957317
+      Ballista_special_71: 6727039419495049090
+      Ballista_special_72: 8269527967084264099
+      Ballista_special_73: -5316204786790952777
+      Ballista_special_74: -8210434094840713382
+      Ballista_special_75: 3126440454392917839
+      Ballista_special_76: 7932937202046394376
+      Ballista_special_77: 2854217424588048451
+      Ballista_special_78: 7409787945540429105
+      Ballista_special_79: -1133203697173931753
+      Ballista_special_8: 1522590385857165411
+      Ballista_special_80: -8536335259613935070
+      Ballista_special_81: -339341999090974033
+      Ballista_special_82: 7392336138128142978
+      Ballista_special_83: 4649244769362766048
+      Ballista_special_84: -2290388385882193828
+      Ballista_special_85: -6913706599387186948
+      Ballista_special_86: -4080989297862718030
+      Ballista_special_87: 1490800414630231377
+      Ballista_special_88: -3629458048356899242
+      Ballista_special_89: -5869635397473517758
+      Ballista_special_9: 1526773925301629168
+      Ballista_special_90: 6078738840628064895
+      Ballista_special_91: -9005221642164971974
+      Ballista_special_92: 1535615219380131943
+      Ballista_special_93: -372894148933519614
+      Ballista_special_94: 860773215480832190
+      Ballista_special_95: -6772817658843365375
+      Ballista_special_96: -6290185593885455381
+      Ballista_special_97: -2081579326973605623
+      Ballista_special_98: -7443639505107076316
+      Ballista_special_99: 8477694765880635514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

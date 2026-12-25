@@ -1,0 +1,1807 @@
+fileFormatVersion: 2
+guid: c595514a7a86b6b468bcaa04a49c4c7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2165479140163251932
+    second: Swordman_walk_0
+  - first:
+      213: 5305596182118822546
+    second: Swordman_walk_1
+  - first:
+      213: 1560819992366599882
+    second: Swordman_walk_2
+  - first:
+      213: 5082863917068086887
+    second: Swordman_walk_3
+  - first:
+      213: -2126177943944162560
+    second: Swordman_walk_4
+  - first:
+      213: -9118858580123931729
+    second: Swordman_walk_5
+  - first:
+      213: -7223320575265704192
+    second: Swordman_walk_6
+  - first:
+      213: 7093544185904485603
+    second: Swordman_walk_7
+  - first:
+      213: 5830645647944523550
+    second: Swordman_walk_8
+  - first:
+      213: -2813991884094841682
+    second: Swordman_walk_9
+  - first:
+      213: -6491642702619318655
+    second: Swordman_walk_10
+  - first:
+      213: 1007584332286341258
+    second: Swordman_walk_11
+  - first:
+      213: 7480162227321251797
+    second: Swordman_walk_12
+  - first:
+      213: 2465488256330039993
+    second: Swordman_walk_13
+  - first:
+      213: 7383360407818079665
+    second: Swordman_walk_14
+  - first:
+      213: -5536044701016440731
+    second: Swordman_walk_15
+  - first:
+      213: -3962703488679683788
+    second: Swordman_walk_16
+  - first:
+      213: -4155804435767703739
+    second: Swordman_walk_17
+  - first:
+      213: -6533277481455395883
+    second: Swordman_walk_18
+  - first:
+      213: 844075054032899151
+    second: Swordman_walk_19
+  - first:
+      213: -5500103336618450300
+    second: Swordman_walk_20
+  - first:
+      213: -2362475931368923587
+    second: Swordman_walk_21
+  - first:
+      213: 7333433802487428741
+    second: Swordman_walk_22
+  - first:
+      213: -1837376843777407143
+    second: Swordman_walk_23
+  - first:
+      213: 328273785477879161
+    second: Swordman_walk_24
+  - first:
+      213: -5049837859311164002
+    second: Swordman_walk_25
+  - first:
+      213: 4058059463804619056
+    second: Swordman_walk_26
+  - first:
+      213: -4151292373295422455
+    second: Swordman_walk_27
+  - first:
+      213: -2994257612262497784
+    second: Swordman_walk_28
+  - first:
+      213: 4299178408496655394
+    second: Swordman_walk_29
+  - first:
+      213: 1088741899443151622
+    second: Swordman_walk_30
+  - first:
+      213: 375040517434137651
+    second: Swordman_walk_31
+  - first:
+      213: -5619346485774698831
+    second: Swordman_walk_32
+  - first:
+      213: 3741613838739000522
+    second: Swordman_walk_33
+  - first:
+      213: -5193880049982926787
+    second: Swordman_walk_34
+  - first:
+      213: -7877807881136765722
+    second: Swordman_walk_35
+  - first:
+      213: 211582499294786026
+    second: Swordman_walk_36
+  - first:
+      213: -6325838430100213499
+    second: Swordman_walk_37
+  - first:
+      213: 2280292088795321698
+    second: Swordman_walk_38
+  - first:
+      213: -705537731698797225
+    second: Swordman_walk_39
+  - first:
+      213: 2169981616190451942
+    second: Swordman_walk_40
+  - first:
+      213: -6706497164372112455
+    second: Swordman_walk_41
+  - first:
+      213: 6295400228814358544
+    second: Swordman_walk_42
+  - first:
+      213: -7651045341706615501
+    second: Swordman_walk_43
+  - first:
+      213: -1055578379006776966
+    second: Swordman_walk_44
+  - first:
+      213: 6524601792809369207
+    second: Swordman_walk_45
+  - first:
+      213: -1694261810061631254
+    second: Swordman_walk_46
+  - first:
+      213: 7191508111848193696
+    second: Swordman_walk_47
+  - first:
+      213: 588283824670968094
+    second: Swordman_walk_48
+  - first:
+      213: -2691683963372992475
+    second: Swordman_walk_49
+  - first:
+      213: 8829120385347898594
+    second: Swordman_walk_50
+  - first:
+      213: 4104670948732487254
+    second: Swordman_walk_51
+  - first:
+      213: -2680494689954772721
+    second: Swordman_walk_52
+  - first:
+      213: -5292707292882832921
+    second: Swordman_walk_53
+  - first:
+      213: 4261498014541957869
+    second: Swordman_walk_54
+  - first:
+      213: 6438597987717337430
+    second: Swordman_walk_55
+  - first:
+      213: 7275702750239733322
+    second: Swordman_walk_56
+  - first:
+      213: -3769286666173241209
+    second: Swordman_walk_57
+  - first:
+      213: 280080133242491228
+    second: Swordman_walk_58
+  - first:
+      213: -1447331342540121886
+    second: Swordman_walk_59
+  - first:
+      213: -8726833697988578915
+    second: Swordman_walk_60
+  - first:
+      213: -3583942426660644518
+    second: Swordman_walk_61
+  - first:
+      213: 2959191704835198056
+    second: Swordman_walk_62
+  - first:
+      213: -5537625265976105144
+    second: Swordman_walk_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Swordman_walk_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1448
+        width: 61
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdee2f50ec35d0e10800000000000000
+      internalID: 2165479140163251932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_1
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1450
+        width: 61
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2927cdc0e9341a940800000000000000
+      internalID: 5305596182118822546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_2
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1452
+        width: 62
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acec653738529a510800000000000000
+      internalID: 1560819992366599882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_3
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1452
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e6e7a6dc5f98640800000000000000
+      internalID: 5082863917068086887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1448
+        width: 62
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00310f9cc6c4e72e0800000000000000
+      internalID: -2126177943944162560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_5
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1450
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faba0b66f6e437180800000000000000
+      internalID: -9118858580123931729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_6
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1452
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0077484253c91cb90800000000000000
+      internalID: -7223320575265704192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1452
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4df579ad4517260800000000000000
+      internalID: 7093544185904485603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1252
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f19e0235d9ae050800000000000000
+      internalID: 5830645647944523550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_9
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1252
+        width: 81
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacd1b36a41b2f8d0800000000000000
+      internalID: -2813991884094841682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_10
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1252
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1866e9d2b5d09e5a0800000000000000
+      internalID: -6491642702619318655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_11
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1252
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a803d2f9c98abfd00800000000000000
+      internalID: 1007584332286341258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_12
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1249
+        width: 82
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d727c50aefdec760800000000000000
+      internalID: 7480162227321251797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_13
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1251
+        width: 82
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20374a18c273220800000000000000
+      internalID: 2465488256330039993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_14
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1252
+        width: 84
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd0ea41c27f67660800000000000000
+      internalID: 7383360407818079665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_15
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1252
+        width: 85
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5604b37fca40c23b0800000000000000
+      internalID: -5536044701016440731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_16
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1052
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439db0f1c26a109c0800000000000000
+      internalID: -3962703488679683788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_17
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1052
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547c21252ed9356c0800000000000000
+      internalID: -4155804435767703739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_18
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1052
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbdac2deb22555a0800000000000000
+      internalID: -6533277481455395883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_19
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1052
+        width: 71
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c466f1ac1c6bb00800000000000000
+      internalID: 844075054032899151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_20
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1052
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482aae8f725bba3b0800000000000000
+      internalID: -5500103336618450300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_21
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1052
+        width: 71
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e585848acc63fd0800000000000000
+      internalID: -2362475931368923587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_22
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1052
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586fa1d603795c560800000000000000
+      internalID: 7333433802487428741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_23
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 1052
+        width: 73
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9578e14de735086e0800000000000000
+      internalID: -1837376843777407143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 851
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9755b74c4434e8400800000000000000
+      internalID: 328273785477879161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 852
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95607ed83f5be9b0800000000000000
+      internalID: -5049837859311164002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_26
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 852
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0398c71f49f115830800000000000000
+      internalID: 4058059463804619056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_27
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 852
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90420fab495a366c0800000000000000
+      internalID: -4151292373295422455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_28
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 852
+        width: 56
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802a51fd0924276d0800000000000000
+      internalID: -2994257612262497784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_29
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 852
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ce8780cffb9ab30800000000000000
+      internalID: 4299178408496655394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_30
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 852
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603a4683dfcfb1f00800000000000000
+      internalID: 1088741899443151622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_31
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 852
+        width: 56
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c5a021d59643500800000000000000
+      internalID: 375040517434137651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 651
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b63f8dc4221402b0800000000000000
+      internalID: -5619346485774698831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_33
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 652
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc49b066f1ece330800000000000000
+      internalID: 3741613838739000522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_34
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 652
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3097c6ec91abe7b0800000000000000
+      internalID: -5193880049982926787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_35
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 652
+        width: 63
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4021478776ca290800000000000000
+      internalID: -7877807881136765722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_36
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 651
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1b72f7921bfe200800000000000000
+      internalID: 211582499294786026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_37
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 652
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501bc5ba67b1638a0800000000000000
+      internalID: -6325838430100213499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_38
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 652
+        width: 62
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26557c0c29935af10800000000000000
+      internalID: 2280292088795321698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_39
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 652
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755557ecb2d6536f0800000000000000
+      internalID: -705537731698797225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_40
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 452
+        width: 83
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0f82a68c25d1e10800000000000000
+      internalID: 2169981616190451942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_41
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 452
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb8f6e8c5cbde2a0800000000000000
+      internalID: -6706497164372112455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_42
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 452
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01884655721cd5750800000000000000
+      internalID: 6295400228814358544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_43
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 452
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3358b277cc602d590800000000000000
+      internalID: -7651045341706615501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_44
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 451
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79e7b69e05d951f0800000000000000
+      internalID: -1055578379006776966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_45
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 452
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e774103ca0c8a50800000000000000
+      internalID: 6524601792809369207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_46
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 452
+        width: 84
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae024ce3cd5cc78e0800000000000000
+      internalID: -1694261810061631254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_47
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 452
+        width: 84
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae3d06868e5dc360800000000000000
+      internalID: 7191508111848193696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_48
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 252
+        width: 71
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e190f9c85010a2800800000000000000
+      internalID: 588283824670968094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_49
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 252
+        width: 69
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528898b42b735aad0800000000000000
+      internalID: -2691683963372992475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_50
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 252
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec42d73636578a70800000000000000
+      internalID: 8829120385347898594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_51
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 252
+        width: 71
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656c01bfa78b6f830800000000000000
+      internalID: 4104670948732487254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_52
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 252
+        width: 71
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09cce60848fccad0800000000000000
+      internalID: -2680494689954772721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_53
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 252
+        width: 71
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1799352c68c86b0800000000000000
+      internalID: -5292707292882832921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_54
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 252
+        width: 73
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea4ec7add1e32b30800000000000000
+      internalID: 4261498014541957869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_55
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 252
+        width: 74
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651df65b1ce7a5950800000000000000
+      internalID: 6438597987717337430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_56
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 49
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a463f5f5a1d78f460800000000000000
+      internalID: 7275702750239733322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_57
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 51
+        width: 54
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788a0266fbdc0bbc0800000000000000
+      internalID: -3769286666173241209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_58
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 52
+        width: 58
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c511092b56b03e300800000000000000
+      internalID: 280080133242491228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_59
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 52
+        width: 59
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e85b9fefcb0aebe0800000000000000
+      internalID: -1447331342540121886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_60
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 52
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d917b790dfe04e680800000000000000
+      internalID: -8726833697988578915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_61
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 52
+        width: 56
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59d07bf957434ec0800000000000000
+      internalID: -3583942426660644518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_62
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 52
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c0cf45d29211920800000000000000
+      internalID: 2959191704835198056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordman_walk_63
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 52
+        width: 56
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847244209276623b0800000000000000
+      internalID: -5537625265976105144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Swordman_walk_0: 2165479140163251932
+      Swordman_walk_1: 5305596182118822546
+      Swordman_walk_10: -6491642702619318655
+      Swordman_walk_11: 1007584332286341258
+      Swordman_walk_12: 7480162227321251797
+      Swordman_walk_13: 2465488256330039993
+      Swordman_walk_14: 7383360407818079665
+      Swordman_walk_15: -5536044701016440731
+      Swordman_walk_16: -3962703488679683788
+      Swordman_walk_17: -4155804435767703739
+      Swordman_walk_18: -6533277481455395883
+      Swordman_walk_19: 844075054032899151
+      Swordman_walk_2: 1560819992366599882
+      Swordman_walk_20: -5500103336618450300
+      Swordman_walk_21: -2362475931368923587
+      Swordman_walk_22: 7333433802487428741
+      Swordman_walk_23: -1837376843777407143
+      Swordman_walk_24: 328273785477879161
+      Swordman_walk_25: -5049837859311164002
+      Swordman_walk_26: 4058059463804619056
+      Swordman_walk_27: -4151292373295422455
+      Swordman_walk_28: -2994257612262497784
+      Swordman_walk_29: 4299178408496655394
+      Swordman_walk_3: 5082863917068086887
+      Swordman_walk_30: 1088741899443151622
+      Swordman_walk_31: 375040517434137651
+      Swordman_walk_32: -5619346485774698831
+      Swordman_walk_33: 3741613838739000522
+      Swordman_walk_34: -5193880049982926787
+      Swordman_walk_35: -7877807881136765722
+      Swordman_walk_36: 211582499294786026
+      Swordman_walk_37: -6325838430100213499
+      Swordman_walk_38: 2280292088795321698
+      Swordman_walk_39: -705537731698797225
+      Swordman_walk_4: -2126177943944162560
+      Swordman_walk_40: 2169981616190451942
+      Swordman_walk_41: -6706497164372112455
+      Swordman_walk_42: 6295400228814358544
+      Swordman_walk_43: -7651045341706615501
+      Swordman_walk_44: -1055578379006776966
+      Swordman_walk_45: 6524601792809369207
+      Swordman_walk_46: -1694261810061631254
+      Swordman_walk_47: 7191508111848193696
+      Swordman_walk_48: 588283824670968094
+      Swordman_walk_49: -2691683963372992475
+      Swordman_walk_5: -9118858580123931729
+      Swordman_walk_50: 8829120385347898594
+      Swordman_walk_51: 4104670948732487254
+      Swordman_walk_52: -2680494689954772721
+      Swordman_walk_53: -5292707292882832921
+      Swordman_walk_54: 4261498014541957869
+      Swordman_walk_55: 6438597987717337430
+      Swordman_walk_56: 7275702750239733322
+      Swordman_walk_57: -3769286666173241209
+      Swordman_walk_58: 280080133242491228
+      Swordman_walk_59: -1447331342540121886
+      Swordman_walk_6: -7223320575265704192
+      Swordman_walk_60: -8726833697988578915
+      Swordman_walk_61: -3583942426660644518
+      Swordman_walk_62: 2959191704835198056
+      Swordman_walk_63: -5537625265976105144
+      Swordman_walk_7: 7093544185904485603
+      Swordman_walk_8: 5830645647944523550
+      Swordman_walk_9: -2813991884094841682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

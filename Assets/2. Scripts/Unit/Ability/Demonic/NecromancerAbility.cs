@@ -21,6 +21,7 @@ public class NecromancerAbility : UnitAbility
     [Header("상태 (Read Only)")]
     public List<SkeletonAbility> mySkeletons = new List<SkeletonAbility>();
     private float cooldownTimer = 0f;
+    public const float SUMMON_PACE = 0.8f; // 소환 간격을 공격 간격보다 짧게
 
     public override void Initialize(UnitController unit)
     {
@@ -59,7 +60,7 @@ public class NecromancerAbility : UnitAbility
         if (mySkeletons.Count >= currentLimit || cooldownTimer > 0) return;
 
         SummonProcess();
-        cooldownTimer = owner.attackCooldown; 
+        cooldownTimer = owner.attackCooldown * SUMMON_PACE; 
     }
 
     void SummonProcess()
@@ -90,6 +91,7 @@ public class NecromancerAbility : UnitAbility
                     
                     ability.SetMaster(owner); 
                     mySkeletons.Add(ability);
+                    if (UnitController.Researched("SKELETON_ARCHER", owner.tag) && mySkeletons.Count % 2 == 0) ctrl.BecomeArcher();
 
                     if (FloatingTextManager.I != null)
                         FloatingTextManager.I.ShowText(spawnPos, "Rise!", Color.gray, 20);
@@ -118,6 +120,7 @@ public class NecromancerAbility : UnitAbility
 
     void HandleNecromancerMovement(GameObject enemy)
     {
+        if (owner.Obeying) enemy = null; // 이동 명령이 거리 조절보다 먼저다
         if (enemy != null)
         {
             owner.isManualMove = true; 

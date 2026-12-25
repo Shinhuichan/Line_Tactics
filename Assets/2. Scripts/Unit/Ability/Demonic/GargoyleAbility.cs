@@ -23,6 +23,9 @@ public class GargoyleAbility : UnitAbility
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
+        currentTarget = null;
+        targetUnit = null;
+        currentStack = 0;
     }
 
     public override void OnUpdate()

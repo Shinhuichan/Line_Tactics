@@ -1,0 +1,3705 @@
+fileFormatVersion: 2
+guid: 728f7e1a7c94a1a4da09e4c4df0a403b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6046318965324974231
+    second: Gargoyle_death_0
+  - first:
+      213: 8833433949427220955
+    second: Gargoyle_death_1
+  - first:
+      213: -5968268346376794266
+    second: Gargoyle_death_2
+  - first:
+      213: 8582934465396459220
+    second: Gargoyle_death_3
+  - first:
+      213: 1688969406923074360
+    second: Gargoyle_death_4
+  - first:
+      213: -7104281863031679865
+    second: Gargoyle_death_5
+  - first:
+      213: -8607104626204115266
+    second: Gargoyle_death_6
+  - first:
+      213: 1734241182776037673
+    second: Gargoyle_death_7
+  - first:
+      213: 2319751447943688751
+    second: Gargoyle_death_8
+  - first:
+      213: 5350704807536912836
+    second: Gargoyle_death_9
+  - first:
+      213: -4044299610353838781
+    second: Gargoyle_death_10
+  - first:
+      213: 6861534458452955023
+    second: Gargoyle_death_11
+  - first:
+      213: 5837150390407003644
+    second: Gargoyle_death_12
+  - first:
+      213: -7964820775497539350
+    second: Gargoyle_death_13
+  - first:
+      213: 2197832106212862899
+    second: Gargoyle_death_14
+  - first:
+      213: 5498145317260502608
+    second: Gargoyle_death_15
+  - first:
+      213: 3317915786657253047
+    second: Gargoyle_death_16
+  - first:
+      213: -6093920966649425275
+    second: Gargoyle_death_17
+  - first:
+      213: 3538890928293425711
+    second: Gargoyle_death_18
+  - first:
+      213: -7803069528178350480
+    second: Gargoyle_death_19
+  - first:
+      213: -2292247865231025512
+    second: Gargoyle_death_20
+  - first:
+      213: 379808359983389821
+    second: Gargoyle_death_21
+  - first:
+      213: 7123130011758445729
+    second: Gargoyle_death_22
+  - first:
+      213: -7241903980895015210
+    second: Gargoyle_death_23
+  - first:
+      213: 7837707564758062381
+    second: Gargoyle_death_24
+  - first:
+      213: -7998405180610933598
+    second: Gargoyle_death_25
+  - first:
+      213: -1553501327580451579
+    second: Gargoyle_death_26
+  - first:
+      213: -9132507425861368708
+    second: Gargoyle_death_27
+  - first:
+      213: -2240845444160917678
+    second: Gargoyle_death_28
+  - first:
+      213: -53684251999109113
+    second: Gargoyle_death_29
+  - first:
+      213: 2301290147168037533
+    second: Gargoyle_death_30
+  - first:
+      213: 2314586580202109893
+    second: Gargoyle_death_31
+  - first:
+      213: 1102549981891058594
+    second: Gargoyle_death_32
+  - first:
+      213: -6049765742145693412
+    second: Gargoyle_death_33
+  - first:
+      213: 3923887213183087036
+    second: Gargoyle_death_34
+  - first:
+      213: -5954870780272912276
+    second: Gargoyle_death_35
+  - first:
+      213: 7640850165730293151
+    second: Gargoyle_death_36
+  - first:
+      213: -508271146129654961
+    second: Gargoyle_death_37
+  - first:
+      213: -7912128601801969904
+    second: Gargoyle_death_38
+  - first:
+      213: 3851659749668340956
+    second: Gargoyle_death_39
+  - first:
+      213: -5239647569404199198
+    second: Gargoyle_death_40
+  - first:
+      213: 4185125125163305336
+    second: Gargoyle_death_41
+  - first:
+      213: -2506476163788691175
+    second: Gargoyle_death_42
+  - first:
+      213: 6051880716446048225
+    second: Gargoyle_death_43
+  - first:
+      213: -5292155875647187490
+    second: Gargoyle_death_44
+  - first:
+      213: 8945600615569771050
+    second: Gargoyle_death_45
+  - first:
+      213: 2193050700733141547
+    second: Gargoyle_death_46
+  - first:
+      213: 8480095426447104149
+    second: Gargoyle_death_47
+  - first:
+      213: -6053629513970297317
+    second: Gargoyle_death_48
+  - first:
+      213: -1722112240479355699
+    second: Gargoyle_death_49
+  - first:
+      213: 4454291170725966765
+    second: Gargoyle_death_50
+  - first:
+      213: -8031561465769297643
+    second: Gargoyle_death_51
+  - first:
+      213: -5458115510261377899
+    second: Gargoyle_death_52
+  - first:
+      213: -6002478830676662449
+    second: Gargoyle_death_53
+  - first:
+      213: -3320060651763597256
+    second: Gargoyle_death_54
+  - first:
+      213: -154593527213831671
+    second: Gargoyle_death_55
+  - first:
+      213: -6489343061354502108
+    second: Gargoyle_death_56
+  - first:
+      213: -262202274364239940
+    second: Gargoyle_death_57
+  - first:
+      213: 6930320815387471040
+    second: Gargoyle_death_58
+  - first:
+      213: 126760744862574387
+    second: Gargoyle_death_59
+  - first:
+      213: 7599801990588046972
+    second: Gargoyle_death_60
+  - first:
+      213: 6210960003552879923
+    second: Gargoyle_death_61
+  - first:
+      213: 6708913130516740348
+    second: Gargoyle_death_62
+  - first:
+      213: -2926106262912483576
+    second: Gargoyle_death_63
+  - first:
+      213: -1085304752626263921
+    second: Gargoyle_death_64
+  - first:
+      213: 1974754127395221195
+    second: Gargoyle_death_65
+  - first:
+      213: 6073910945433912759
+    second: Gargoyle_death_66
+  - first:
+      213: -3181850638596551581
+    second: Gargoyle_death_67
+  - first:
+      213: -2524936640679077178
+    second: Gargoyle_death_68
+  - first:
+      213: -5656253020616940263
+    second: Gargoyle_death_69
+  - first:
+      213: -3517728832169093818
+    second: Gargoyle_death_70
+  - first:
+      213: 5978562362052836110
+    second: Gargoyle_death_71
+  - first:
+      213: 4119173486089200383
+    second: Gargoyle_death_72
+  - first:
+      213: -8191568571380452598
+    second: Gargoyle_death_73
+  - first:
+      213: -1311883176966866685
+    second: Gargoyle_death_74
+  - first:
+      213: -621604752948253410
+    second: Gargoyle_death_75
+  - first:
+      213: 6822664181266633860
+    second: Gargoyle_death_76
+  - first:
+      213: 7447314743154549468
+    second: Gargoyle_death_77
+  - first:
+      213: -2705215261733635305
+    second: Gargoyle_death_78
+  - first:
+      213: 2745142209716828528
+    second: Gargoyle_death_79
+  - first:
+      213: 1636484540686242332
+    second: Gargoyle_death_80
+  - first:
+      213: 2852792624166806094
+    second: Gargoyle_death_81
+  - first:
+      213: 4761363266096606021
+    second: Gargoyle_death_82
+  - first:
+      213: 4689342513120901868
+    second: Gargoyle_death_83
+  - first:
+      213: 8278166357424634468
+    second: Gargoyle_death_84
+  - first:
+      213: 2848321122131033990
+    second: Gargoyle_death_85
+  - first:
+      213: 863615699933755753
+    second: Gargoyle_death_86
+  - first:
+      213: -5609476296160879498
+    second: Gargoyle_death_87
+  - first:
+      213: 4564305355649881122
+    second: Gargoyle_death_88
+  - first:
+      213: 1938317283177575094
+    second: Gargoyle_death_89
+  - first:
+      213: -6193569044301218450
+    second: Gargoyle_death_90
+  - first:
+      213: -5161457294735754765
+    second: Gargoyle_death_91
+  - first:
+      213: -5184212887317690214
+    second: Gargoyle_death_92
+  - first:
+      213: -6683240073261964805
+    second: Gargoyle_death_93
+  - first:
+      213: -2552594666472713746
+    second: Gargoyle_death_94
+  - first:
+      213: -6358765660793605076
+    second: Gargoyle_death_95
+  - first:
+      213: -7287159184621173481
+    second: Gargoyle_death_96
+  - first:
+      213: -8218402770640831333
+    second: Gargoyle_death_97
+  - first:
+      213: 3147040052158993106
+    second: Gargoyle_death_98
+  - first:
+      213: -2961871361300556284
+    second: Gargoyle_death_99
+  - first:
+      213: -3278718649319257983
+    second: Gargoyle_death_100
+  - first:
+      213: 2159520124169736226
+    second: Gargoyle_death_101
+  - first:
+      213: 829049951996847691
+    second: Gargoyle_death_102
+  - first:
+      213: 7841247654965969611
+    second: Gargoyle_death_103
+  - first:
+      213: -3698091520466476390
+    second: Gargoyle_death_104
+  - first:
+      213: -2802236583552767969
+    second: Gargoyle_death_105
+  - first:
+      213: -3939271731438343370
+    second: Gargoyle_death_106
+  - first:
+      213: 2923511576381650259
+    second: Gargoyle_death_107
+  - first:
+      213: 2625990860840364736
+    second: Gargoyle_death_108
+  - first:
+      213: 1808760004393854171
+    second: Gargoyle_death_109
+  - first:
+      213: -199692690686444825
+    second: Gargoyle_death_110
+  - first:
+      213: -913416889975160658
+    second: Gargoyle_death_111
+  - first:
+      213: 6691999884726220729
+    second: Gargoyle_death_112
+  - first:
+      213: 5424287381551024834
+    second: Gargoyle_death_113
+  - first:
+      213: -7214240909713771024
+    second: Gargoyle_death_114
+  - first:
+      213: -6708559298146076657
+    second: Gargoyle_death_115
+  - first:
+      213: -901332694440566410
+    second: Gargoyle_death_116
+  - first:
+      213: -4081685096324096557
+    second: Gargoyle_death_117
+  - first:
+      213: -704663361699645338
+    second: Gargoyle_death_118
+  - first:
+      213: 2408376246118545989
+    second: Gargoyle_death_119
+  - first:
+      213: -7172168796079072666
+    second: Gargoyle_death_120
+  - first:
+      213: -2511085866376416657
+    second: Gargoyle_death_121
+  - first:
+      213: -1521924514149131008
+    second: Gargoyle_death_122
+  - first:
+      213: -596548790419615269
+    second: Gargoyle_death_123
+  - first:
+      213: -481415159147793646
+    second: Gargoyle_death_124
+  - first:
+      213: 8547312565154480246
+    second: Gargoyle_death_125
+  - first:
+      213: -7307879780994624190
+    second: Gargoyle_death_126
+  - first:
+      213: 1599469539500780853
+    second: Gargoyle_death_127
+  - first:
+      213: 3628564040561960897
+    second: Gargoyle_death_128
+  - first:
+      213: -204410651926637008
+    second: Gargoyle_death_129
+  - first:
+      213: -6269484963847372695
+    second: Gargoyle_death_130
+  - first:
+      213: 3185711883141982345
+    second: Gargoyle_death_131
+  - first:
+      213: 7983258583902818417
+    second: Gargoyle_death_132
+  - first:
+      213: 1774392277595283494
+    second: Gargoyle_death_133
+  - first:
+      213: -3921567244506871888
+    second: Gargoyle_death_134
+  - first:
+      213: 6611219503754404119
+    second: Gargoyle_death_135
+  - first:
+      213: 5093134668000038242
+    second: Gargoyle_death_136
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gargoyle_death_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1767
+        width: 134
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79807ee6017d8e350800000000000000
+      internalID: 6046318965324974231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1767
+        width: 126
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd14c7e1069a69a70800000000000000
+      internalID: 8833433949427220955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1768
+        width: 102
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fc00a6f837c2da0800000000000000
+      internalID: -5968268346376794266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1767
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6c9640c65bc1770800000000000000
+      internalID: 8582934465396459220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_4
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1765
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83be6202abc607710800000000000000
+      internalID: 1688969406923074360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_5
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1738
+        width: 140
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7841fb12945886d90800000000000000
+      internalID: -7104281863031679865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_6
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 1738
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe7b72e1fb6d8880800000000000000
+      internalID: -8607104626204115266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_7
+      rect:
+        serializedVersion: 2
+        x: 2286
+        y: 1796
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9211836da23411810800000000000000
+      internalID: 1734241182776037673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_8
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1738
+        width: 122
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22b1edb6a9613020800000000000000
+      internalID: 2319751447943688751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_9
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1738
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c966375ca5814a40800000000000000
+      internalID: 5350704807536912836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_10
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 1766
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345db979ee2cfd7c0800000000000000
+      internalID: -4044299610353838781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_11
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1738
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fc03a6c31193f50800000000000000
+      internalID: 6861534458452955023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_12
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 1775
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdfdb08a59b10150800000000000000
+      internalID: 5837150390407003644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_13
+      rect:
+        serializedVersion: 2
+        x: 2299
+        y: 1780
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae061d044b5477190800000000000000
+      internalID: -7964820775497539350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb24cee7a4408e10800000000000000
+      internalID: 2197832106212862899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0562ace19065d4c40800000000000000
+      internalID: 5498145317260502608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_16
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6cd5234da9b0e20800000000000000
+      internalID: 3317915786657253047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_17
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5825e85fa2b0e6ba0800000000000000
+      internalID: -6093920966649425275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_18
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1738
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2238c7ac8aac1130800000000000000
+      internalID: 3538890928293425711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_19
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1525
+        width: 101
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07621474b9de5b390800000000000000
+      internalID: -7803069528178350480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_20
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1525
+        width: 95
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ad1cf16bc4030e0800000000000000
+      internalID: -2292247865231025512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_21
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1524
+        width: 79
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c988be0b9554500800000000000000
+      internalID: 379808359983389821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_22
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1522
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a449c771017ad260800000000000000
+      internalID: 7123130011758445729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_23
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1498
+        width: 73
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dee349d2b69f7b90800000000000000
+      internalID: -7241903980895015210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_24
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1498
+        width: 105
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25dbc2118125cc60800000000000000
+      internalID: 7837707564758062381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_25
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 1481
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac8a089dd4fff090800000000000000
+      internalID: -7998405180610933598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_26
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1498
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d287bf5cad07ae0800000000000000
+      internalID: -1553501327580451579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_27
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 1550
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c748aecd1e0d24180800000000000000
+      internalID: -9132507425861368708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_28
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 1557
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f6c38e0fae6e0e0800000000000000
+      internalID: -2240845444160917678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_29
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 1550
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7008f8d0576414ff0800000000000000
+      internalID: -53684251999109113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_30
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1498
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aae033233dfef10800000000000000
+      internalID: 2301290147168037533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_31
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 1524
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb35d24b301f1020800000000000000
+      internalID: 2314586580202109893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_32
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1498
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abdab1fd5b0d4f00800000000000000
+      internalID: 1102549981891058594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_33
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 1535
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19141d4c1aea0ca0800000000000000
+      internalID: -6049765742145693412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_34
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 1534
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1b97871a2747630800000000000000
+      internalID: 3923887213183087036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_35
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68da7a539c0c5da0800000000000000
+      internalID: -5954870780272912276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_36
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95b6562eb0c90a60800000000000000
+      internalID: 7640850165730293151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_37
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b7c55e51242f8f0800000000000000
+      internalID: -508271146129654961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_38
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1498
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fa268f4f8723290800000000000000
+      internalID: -7912128601801969904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_39
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1282
+        width: 70
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4c6a6a228d37530800000000000000
+      internalID: 3851659749668340956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_40
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1282
+        width: 71
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee7c65eb480947b0800000000000000
+      internalID: -5239647569404199198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_41
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1258
+        width: 74
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879cbe9a02d841a30800000000000000
+      internalID: 4185125125163305336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_42
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1258
+        width: 78
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919246b7535373dd0800000000000000
+      internalID: -2506476163788691175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_43
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1258
+        width: 81
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef9dc682799cf350800000000000000
+      internalID: 6051880716446048225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_44
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1258
+        width: 83
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed59d08254c7e86b0800000000000000
+      internalID: -5292155875647187490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_45
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1227
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a4d813d58252c70800000000000000
+      internalID: 8945600615569771050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_46
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1258
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22de973ef74f6e10800000000000000
+      internalID: 2193050700733141547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_47
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1258
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5985bc26cd95fa570800000000000000
+      internalID: 8480095426447104149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_48
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 1308
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16daf1d7003dfba0800000000000000
+      internalID: -6053629513970297317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_49
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 1313
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc30ea9a04d918e0800000000000000
+      internalID: -1722112240479355699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_50
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 1305
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3b74d4832d0dd30800000000000000
+      internalID: 4454291170725966765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_51
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1258
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519fa1166692a8090800000000000000
+      internalID: -8031561465769297643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_52
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 1293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59412db9cd0e044b0800000000000000
+      internalID: -5458115510261377899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_53
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 1290
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4727b55e49e2bca0800000000000000
+      internalID: -6002478830676662449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_54
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 1289
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83001ea7d66cce1d0800000000000000
+      internalID: -3320060651763597256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_55
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1258
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a48dd8106caddf0800000000000000
+      internalID: -154593527213831671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_56
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1258
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428a1522ed831f5a0800000000000000
+      internalID: -6489343061354502108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_57
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1042
+        width: 101
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf4831bb687c5cf0800000000000000
+      internalID: -262202274364239940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_58
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1042
+        width: 95
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc6aac20127d2060800000000000000
+      internalID: 6930320815387471040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_59
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1018
+        width: 79
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3376ff0d93852c100800000000000000
+      internalID: 126760744862574387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_60
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1018
+        width: 70
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e9e4c15abe77960800000000000000
+      internalID: 7599801990588046972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_61
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1018
+        width: 73
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335ade55733c13650800000000000000
+      internalID: 6210960003552879923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_62
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1018
+        width: 105
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8776562f8da1d50800000000000000
+      internalID: 6708913130516740348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_63
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 994
+        width: 92
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f3e086bd16467d0800000000000000
+      internalID: -2926106262912483576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_64
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 1018
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f881ba2e31930f0f0800000000000000
+      internalID: -1085304752626263921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_65
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 1018
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcee02a8a6cb76b10800000000000000
+      internalID: 1974754127395221195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_66
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 1055
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b502fbe2ddda4450800000000000000
+      internalID: 6073910945433912759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_67
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 1066
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c4a1ec3bbc7d3d0800000000000000
+      internalID: -3181850638596551581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_68
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 1068
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca94f3c08f95fcd0800000000000000
+      internalID: -2524936640679077178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_69
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 1060
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915a56a88d3f081b0800000000000000
+      internalID: -5656253020616940263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_70
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 1047
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645596ec3448e2fc0800000000000000
+      internalID: -3517728832169093818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_71
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1018
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bfda1eace18f250800000000000000
+      internalID: 5978562362052836110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_72
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 1045
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2ed86167e3a2930800000000000000
+      internalID: 4119173486089200383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_73
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1018
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a033d9df8c3b15e80800000000000000
+      internalID: -8191568571380452598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_74
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1018
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309341283314bcde0800000000000000
+      internalID: -1311883176966866685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_75
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 802
+        width: 134
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d23d545cd9f57f0800000000000000
+      internalID: -621604752948253410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_76
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 802
+        width: 126
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484dd22cce8feae50800000000000000
+      internalID: 6822664181266633860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_77
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 778
+        width: 102
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2a1442d4d2a5760800000000000000
+      internalID: 7447314743154549468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_78
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 778
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bb6636d05257ad0800000000000000
+      internalID: -2705215261733635305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_79
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 778
+        width: 80
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0793a1c9b44b81620800000000000000
+      internalID: 2745142209716828528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_80
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 778
+        width: 140
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c129500f406f5b610800000000000000
+      internalID: 1636484540686242332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_81
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 774
+        width: 122
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e422155e6c7279720800000000000000
+      internalID: 2852792624166806094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_82
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 778
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b284ae9a2c31240800000000000000
+      internalID: 4761363266096606021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_83
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 778
+        width: 47
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea75b4ab24e31140800000000000000
+      internalID: 4689342513120901868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_84
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 814
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a72e54174f1e270800000000000000
+      internalID: 8278166357424634468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_85
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 824
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fbcd238f4478720800000000000000
+      internalID: 2848321122131033990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_86
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 828
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969700947ed2cfb00800000000000000
+      internalID: 863615699933755753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_87
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 815
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c5b5767032722b0800000000000000
+      internalID: -5609476296160879498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_88
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 778
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2249ce9c98ba75f30800000000000000
+      internalID: 4564305355649881122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_89
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 778
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2bcc5ac4946ea10800000000000000
+      internalID: 1938317283177575094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_90
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 778
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6df196e4c50c0aa0800000000000000
+      internalID: -6193569044301218450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_91
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 538
+        width: 101
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f93defdfe1de58b0800000000000000
+      internalID: -5161457294735754765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_92
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 538
+        width: 95
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a984d6b98d9fd08b0800000000000000
+      internalID: -5184212887317690214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_93
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 538
+        width: 79
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1a09c009c5043a0800000000000000
+      internalID: -6683240073261964805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_94
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 538
+        width: 70
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee15651dcac539cd0800000000000000
+      internalID: -2552594666472713746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_95
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 538
+        width: 73
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24f17a525021c7a0800000000000000
+      internalID: -6358765660793605076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_96
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 538
+        width: 105
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7150ee2a45fceda90800000000000000
+      internalID: -7287159184621173481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_97
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 514
+        width: 93
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cfdda193e52fd80800000000000000
+      internalID: -8218402770640831333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_98
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 538
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d21dd2f0488cab20800000000000000
+      internalID: 3147040052158993106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_99
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 538
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406174780b155e6d0800000000000000
+      internalID: -2961871361300556284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_100
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 573
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18880e482c6af72d0800000000000000
+      internalID: -3278718649319257983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_101
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 587
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220d17e7c1828fd10800000000000000
+      internalID: 2159520124169736226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_102
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 583
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46a3d1f980618b00800000000000000
+      internalID: 829049951996847691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_103
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 538
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc28c1e8235b1dc60800000000000000
+      internalID: 7841247654965969611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_104
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 570
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9226bffa5dbdacc0800000000000000
+      internalID: -3698091520466476390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_105
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 298
+        width: 70
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18abb49ca47c19d0800000000000000
+      internalID: -2802236583552767969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_106
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 298
+        width: 71
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b21ed3b35e459c0800000000000000
+      internalID: -3939271731438343370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_107
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 298
+        width: 73
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35578fe0a46629820800000000000000
+      internalID: 2923511576381650259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_108
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 298
+        width: 78
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caefcb56c4617420800000000000000
+      internalID: 2625990860840364736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_109
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 298
+        width: 82
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd464d904a10a1910800000000000000
+      internalID: 1808760004393854171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_110
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 298
+        width: 84
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea746b4e8c8a3df0800000000000000
+      internalID: -199692690686444825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_111
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 268
+        width: 85
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea040359d24e253f0800000000000000
+      internalID: -913416889975160658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_112
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 298
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7bf0e7072cedc50800000000000000
+      internalID: 6691999884726220729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_113
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 298
+        width: 47
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca8bf862a0f64b40800000000000000
+      internalID: 5424287381551024834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_114
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 338
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f57b648d1ed1eb90800000000000000
+      internalID: -7214240909713771024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_115
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 343
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08fb5f9cd866e2a0800000000000000
+      internalID: -6708559298146076657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_116
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 337
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671ac6b90b2dd73f0800000000000000
+      internalID: -901332694440566410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_117
+      rect:
+        serializedVersion: 2
+        x: 2291
+        y: 325
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd9894d701fa57c0800000000000000
+      internalID: -4081685096324096557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_118
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 298
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668f8afe7688836f0800000000000000
+      internalID: -704663361699645338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_119
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 82
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a726b8f654c6120800000000000000
+      internalID: 2408376246118545989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_120
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 82
+        width: 95
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ad090da76577c90800000000000000
+      internalID: -7172168796079072666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_121
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 84
+        width: 79
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62312675b4d62dd0800000000000000
+      internalID: -2511085866376416657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_122
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 84
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d9e27c7b901eae0800000000000000
+      internalID: -1521924514149131008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_123
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 58
+        width: 73
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd199d72902a8b7f0800000000000000
+      internalID: -596548790419615269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_124
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 58
+        width: 105
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213f181a67ba159f0800000000000000
+      internalID: -481415159147793646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_125
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 41
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670044e0e772e9670800000000000000
+      internalID: 8547312565154480246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_126
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 58
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2455e88de02359a90800000000000000
+      internalID: -7307879780994624190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_127
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 58
+        width: 47
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d60036215723610800000000000000
+      internalID: 1599469539500780853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_128
+      rect:
+        serializedVersion: 2
+        x: 2252
+        y: 87
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7a37a15cf3b5230800000000000000
+      internalID: 3628564040561960897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_129
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 99
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0365b975899c92df0800000000000000
+      internalID: -204410651926637008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_130
+      rect:
+        serializedVersion: 2
+        x: 2285
+        y: 81
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960893d74a05ef8a0800000000000000
+      internalID: -6269484963847372695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_131
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 106
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9882b6f341ce53c20800000000000000
+      internalID: 3185711883141982345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_132
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 58
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1709d9b826b3ace60800000000000000
+      internalID: 7983258583902818417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_133
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 58
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62063461068ef9810800000000000000
+      internalID: 1774392277595283494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_134
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b74c545e5bc399c0800000000000000
+      internalID: -3921567244506871888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_135
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 58
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7116a656c15cfbb50800000000000000
+      internalID: 6611219503754404119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gargoyle_death_136
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 58
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d8e57fef27ea640800000000000000
+      internalID: 5093134668000038242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gargoyle_death_0: 6046318965324974231
+      Gargoyle_death_1: 8833433949427220955
+      Gargoyle_death_10: -4044299610353838781
+      Gargoyle_death_100: -3278718649319257983
+      Gargoyle_death_101: 2159520124169736226
+      Gargoyle_death_102: 829049951996847691
+      Gargoyle_death_103: 7841247654965969611
+      Gargoyle_death_104: -3698091520466476390
+      Gargoyle_death_105: -2802236583552767969
+      Gargoyle_death_106: -3939271731438343370
+      Gargoyle_death_107: 2923511576381650259
+      Gargoyle_death_108: 2625990860840364736
+      Gargoyle_death_109: 1808760004393854171
+      Gargoyle_death_11: 6861534458452955023
+      Gargoyle_death_110: -199692690686444825
+      Gargoyle_death_111: -913416889975160658
+      Gargoyle_death_112: 6691999884726220729
+      Gargoyle_death_113: 5424287381551024834
+      Gargoyle_death_114: -7214240909713771024
+      Gargoyle_death_115: -6708559298146076657
+      Gargoyle_death_116: -901332694440566410
+      Gargoyle_death_117: -4081685096324096557
+      Gargoyle_death_118: -704663361699645338
+      Gargoyle_death_119: 2408376246118545989
+      Gargoyle_death_12: 5837150390407003644
+      Gargoyle_death_120: -7172168796079072666
+      Gargoyle_death_121: -2511085866376416657
+      Gargoyle_death_122: -1521924514149131008
+      Gargoyle_death_123: -596548790419615269
+      Gargoyle_death_124: -481415159147793646
+      Gargoyle_death_125: 8547312565154480246
+      Gargoyle_death_126: -7307879780994624190
+      Gargoyle_death_127: 1599469539500780853
+      Gargoyle_death_128: 3628564040561960897
+      Gargoyle_death_129: -204410651926637008
+      Gargoyle_death_13: -7964820775497539350
+      Gargoyle_death_130: -6269484963847372695
+      Gargoyle_death_131: 3185711883141982345
+      Gargoyle_death_132: 7983258583902818417
+      Gargoyle_death_133: 1774392277595283494
+      Gargoyle_death_134: -3921567244506871888
+      Gargoyle_death_135: 6611219503754404119
+      Gargoyle_death_136: 5093134668000038242
+      Gargoyle_death_14: 2197832106212862899
+      Gargoyle_death_15: 5498145317260502608
+      Gargoyle_death_16: 3317915786657253047
+      Gargoyle_death_17: -6093920966649425275
+      Gargoyle_death_18: 3538890928293425711
+      Gargoyle_death_19: -7803069528178350480
+      Gargoyle_death_2: -5968268346376794266
+      Gargoyle_death_20: -2292247865231025512
+      Gargoyle_death_21: 379808359983389821
+      Gargoyle_death_22: 7123130011758445729
+      Gargoyle_death_23: -7241903980895015210
+      Gargoyle_death_24: 7837707564758062381
+      Gargoyle_death_25: -7998405180610933598
+      Gargoyle_death_26: -1553501327580451579
+      Gargoyle_death_27: -9132507425861368708
+      Gargoyle_death_28: -2240845444160917678
+      Gargoyle_death_29: -53684251999109113
+      Gargoyle_death_3: 8582934465396459220
+      Gargoyle_death_30: 2301290147168037533
+      Gargoyle_death_31: 2314586580202109893
+      Gargoyle_death_32: 1102549981891058594
+      Gargoyle_death_33: -6049765742145693412
+      Gargoyle_death_34: 3923887213183087036
+      Gargoyle_death_35: -5954870780272912276
+      Gargoyle_death_36: 7640850165730293151
+      Gargoyle_death_37: -508271146129654961
+      Gargoyle_death_38: -7912128601801969904
+      Gargoyle_death_39: 3851659749668340956
+      Gargoyle_death_4: 1688969406923074360
+      Gargoyle_death_40: -5239647569404199198
+      Gargoyle_death_41: 4185125125163305336
+      Gargoyle_death_42: -2506476163788691175
+      Gargoyle_death_43: 6051880716446048225
+      Gargoyle_death_44: -5292155875647187490
+      Gargoyle_death_45: 8945600615569771050
+      Gargoyle_death_46: 2193050700733141547
+      Gargoyle_death_47: 8480095426447104149
+      Gargoyle_death_48: -6053629513970297317
+      Gargoyle_death_49: -1722112240479355699
+      Gargoyle_death_5: -7104281863031679865
+      Gargoyle_death_50: 4454291170725966765
+      Gargoyle_death_51: -8031561465769297643
+      Gargoyle_death_52: -5458115510261377899
+      Gargoyle_death_53: -6002478830676662449
+      Gargoyle_death_54: -3320060651763597256
+      Gargoyle_death_55: -154593527213831671
+      Gargoyle_death_56: -6489343061354502108
+      Gargoyle_death_57: -262202274364239940
+      Gargoyle_death_58: 6930320815387471040
+      Gargoyle_death_59: 126760744862574387
+      Gargoyle_death_6: -8607104626204115266
+      Gargoyle_death_60: 7599801990588046972
+      Gargoyle_death_61: 6210960003552879923
+      Gargoyle_death_62: 6708913130516740348
+      Gargoyle_death_63: -2926106262912483576
+      Gargoyle_death_64: -1085304752626263921
+      Gargoyle_death_65: 1974754127395221195
+      Gargoyle_death_66: 6073910945433912759
+      Gargoyle_death_67: -3181850638596551581
+      Gargoyle_death_68: -2524936640679077178
+      Gargoyle_death_69: -5656253020616940263
+      Gargoyle_death_7: 1734241182776037673
+      Gargoyle_death_70: -3517728832169093818
+      Gargoyle_death_71: 5978562362052836110
+      Gargoyle_death_72: 4119173486089200383
+      Gargoyle_death_73: -8191568571380452598
+      Gargoyle_death_74: -1311883176966866685
+      Gargoyle_death_75: -621604752948253410
+      Gargoyle_death_76: 6822664181266633860
+      Gargoyle_death_77: 7447314743154549468
+      Gargoyle_death_78: -2705215261733635305
+      Gargoyle_death_79: 2745142209716828528
+      Gargoyle_death_8: 2319751447943688751
+      Gargoyle_death_80: 1636484540686242332
+      Gargoyle_death_81: 2852792624166806094
+      Gargoyle_death_82: 4761363266096606021
+      Gargoyle_death_83: 4689342513120901868
+      Gargoyle_death_84: 8278166357424634468
+      Gargoyle_death_85: 2848321122131033990
+      Gargoyle_death_86: 863615699933755753
+      Gargoyle_death_87: -5609476296160879498
+      Gargoyle_death_88: 4564305355649881122
+      Gargoyle_death_89: 1938317283177575094
+      Gargoyle_death_9: 5350704807536912836
+      Gargoyle_death_90: -6193569044301218450
+      Gargoyle_death_91: -5161457294735754765
+      Gargoyle_death_92: -5184212887317690214
+      Gargoyle_death_93: -6683240073261964805
+      Gargoyle_death_94: -2552594666472713746
+      Gargoyle_death_95: -6358765660793605076
+      Gargoyle_death_96: -7287159184621173481
+      Gargoyle_death_97: -8218402770640831333
+      Gargoyle_death_98: 3147040052158993106
+      Gargoyle_death_99: -2961871361300556284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

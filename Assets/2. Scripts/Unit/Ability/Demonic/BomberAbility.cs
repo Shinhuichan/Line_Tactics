@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class BomberAbility : UnitAbility
 {
@@ -36,18 +36,30 @@ public class BomberAbility : UnitAbility
         return true; 
     }
 
-    // 💥 충돌 시 = 자폭
-    private void OnCollisionEnter2D(Collision2D collision)
+    // 💥 부딪히면 자폭. 유닛 충돌체가 trigger라 OnCollisionEnter2D는 불리지 않으므로 매 프레임 닿은 것을 직접 본다.
+    // 버티기·후퇴 중에도 부딪히면 터지도록 UnitController.Update가 명령 처리보다 먼저 부른다. 터졌으면 true.
+    public bool CheckContact()
     {
-        if (isExploded || owner.isDead) return;
+        if (isExploded || owner.isDead) return false;
+        foreach (var hit in Physics2D.OverlapCircleAll(transform.position, TouchRange))
+            if (Touchable(hit))
+            {
+                Explode();
+                return true;
+            }
+        return false;
+    }
 
-        GameObject target = collision.gameObject;
-        // 적 유닛이나 적 기지와 부딪히면 즉시 폭발
-        if (target.CompareTag(owner.enemyTag) || target.CompareTag(owner.targetBaseTag))
-        {
-            Debug.Log($"{owner.name} collided with {target.name} -> BOOM!");
-            Explode();
-        }
+    // 몸끼리 닿는 거리
+    private float TouchRange => 0.55f * Mathf.Abs(transform.localScale.x);
+
+    private bool Touchable(Collider2D hit)
+    {
+        if (!hit.gameObject.activeInHierarchy) return false;
+        if (!hit.CompareTag(owner.enemyTag) && !hit.CompareTag(owner.targetBaseTag)) return false;
+        var unit = hit.GetComponent<UnitController>();
+        if (unit != null) return !unit.isDead && owner.CanHit(unit); // 머리 위의 비행 유닛에는 닿지 않는다
+        return hit.GetComponent<BaseController>() != null;
     }
 
     private void Explode()
@@ -71,7 +83,8 @@ public class BomberAbility : UnitAbility
             isKamikazeActive = UpgradeManager.I.IsAbilityActive(kamikazeKey, owner.tag);
         }
 
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, explosionRadius);
+        // 닿아서 터진 상대는 반드시 맞도록 폭발 범위가 닿는 거리보다 좁지 않게 한다.
+        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, Mathf.Max(explosionRadius, TouchRange + 0.05f));
         foreach (var hit in hits)
         {
             // 아군 오폭 방지
@@ -82,7 +95,7 @@ public class BomberAbility : UnitAbility
             UnitController targetUnit = hit.GetComponent<UnitController>();
             if (targetUnit != null)
             {
-                targetUnit.TakeDamage(explosionDamage);
+                targetUnit.TakeDamage(targetUnit.isMechanical ? explosionDamage * 2f : explosionDamage); // 기계는 2배(설명 그대로)
 
                 // ⚡ [복구] 업그레이드 시 상태이상 부여 (CC기)
                 if (isKamikazeActive)
@@ -103,7 +116,7 @@ public class BomberAbility : UnitAbility
             BaseController targetBase = hit.GetComponent<BaseController>();
             if (targetBase != null)
             {
-                targetBase.TakeDamage(explosionDamage);
+                targetBase.TakeDamage(explosionDamage * 2f); // 건물은 2배(설명 그대로)
             }
         }
     }

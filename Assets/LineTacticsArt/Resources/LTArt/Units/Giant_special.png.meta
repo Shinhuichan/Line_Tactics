@@ -1,0 +1,3367 @@
+fileFormatVersion: 2
+guid: 7a02180ab3c36604688bc724fc3484f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7366723217168908245
+    second: Giant_special_0
+  - first:
+      213: -781182843366492630
+    second: Giant_special_1
+  - first:
+      213: 8311557645976138498
+    second: Giant_special_2
+  - first:
+      213: 148698580987631308
+    second: Giant_special_3
+  - first:
+      213: -8928943377923459348
+    second: Giant_special_4
+  - first:
+      213: -2177935357269627600
+    second: Giant_special_5
+  - first:
+      213: -7850788249000907814
+    second: Giant_special_6
+  - first:
+      213: 1986642416594599392
+    second: Giant_special_7
+  - first:
+      213: 8986229029902153681
+    second: Giant_special_8
+  - first:
+      213: -6655524189171551497
+    second: Giant_special_9
+  - first:
+      213: -6770250000172650690
+    second: Giant_special_10
+  - first:
+      213: 223204717002752604
+    second: Giant_special_11
+  - first:
+      213: 3708295330756507429
+    second: Giant_special_12
+  - first:
+      213: -3920456780710726314
+    second: Giant_special_13
+  - first:
+      213: -8049621940091943579
+    second: Giant_special_14
+  - first:
+      213: 3159130649469307247
+    second: Giant_special_15
+  - first:
+      213: 3271135786111865765
+    second: Giant_special_16
+  - first:
+      213: -6105654422339028700
+    second: Giant_special_17
+  - first:
+      213: -3594102400528923113
+    second: Giant_special_18
+  - first:
+      213: -3941883940286735459
+    second: Giant_special_19
+  - first:
+      213: -2872807193026765738
+    second: Giant_special_20
+  - first:
+      213: -3539327023762722214
+    second: Giant_special_21
+  - first:
+      213: -6347438812444815992
+    second: Giant_special_22
+  - first:
+      213: 2573965439398157882
+    second: Giant_special_23
+  - first:
+      213: 3317145095842219061
+    second: Giant_special_24
+  - first:
+      213: 7437303430629707203
+    second: Giant_special_25
+  - first:
+      213: -656466062899050164
+    second: Giant_special_26
+  - first:
+      213: -4544804616056272125
+    second: Giant_special_27
+  - first:
+      213: 9021909133622389139
+    second: Giant_special_28
+  - first:
+      213: -584398676249740071
+    second: Giant_special_29
+  - first:
+      213: 7124462440308923280
+    second: Giant_special_30
+  - first:
+      213: 5916131467404815097
+    second: Giant_special_31
+  - first:
+      213: 1826808750928248593
+    second: Giant_special_32
+  - first:
+      213: -286692973062469186
+    second: Giant_special_33
+  - first:
+      213: 6179834330779476226
+    second: Giant_special_34
+  - first:
+      213: -8286649659225997226
+    second: Giant_special_35
+  - first:
+      213: 2185010955470455272
+    second: Giant_special_36
+  - first:
+      213: -4328541798044781407
+    second: Giant_special_37
+  - first:
+      213: -1055725671259299764
+    second: Giant_special_38
+  - first:
+      213: 1064704702908495468
+    second: Giant_special_39
+  - first:
+      213: -2694286016223920324
+    second: Giant_special_40
+  - first:
+      213: -5571587063644811085
+    second: Giant_special_41
+  - first:
+      213: 6364024056314554501
+    second: Giant_special_42
+  - first:
+      213: -4156357503583803430
+    second: Giant_special_43
+  - first:
+      213: -9004188693384259764
+    second: Giant_special_44
+  - first:
+      213: -5388252700564219926
+    second: Giant_special_45
+  - first:
+      213: -7432820524062347139
+    second: Giant_special_46
+  - first:
+      213: -480738100483398296
+    second: Giant_special_47
+  - first:
+      213: -1404347810315587924
+    second: Giant_special_48
+  - first:
+      213: 1262387931343046765
+    second: Giant_special_49
+  - first:
+      213: -1205315904742544914
+    second: Giant_special_50
+  - first:
+      213: -3695370954559387724
+    second: Giant_special_51
+  - first:
+      213: -6864965959120016670
+    second: Giant_special_52
+  - first:
+      213: 977544134640189075
+    second: Giant_special_53
+  - first:
+      213: 4054180847015827033
+    second: Giant_special_54
+  - first:
+      213: 2550655070629705206
+    second: Giant_special_55
+  - first:
+      213: 2866720793879111189
+    second: Giant_special_56
+  - first:
+      213: 5599276314627575752
+    second: Giant_special_57
+  - first:
+      213: 359209919903689717
+    second: Giant_special_58
+  - first:
+      213: 7744322074265752573
+    second: Giant_special_59
+  - first:
+      213: 4259549449402278469
+    second: Giant_special_60
+  - first:
+      213: 5037140229912902176
+    second: Giant_special_61
+  - first:
+      213: -2728262543776407246
+    second: Giant_special_62
+  - first:
+      213: -3205719435743267077
+    second: Giant_special_63
+  - first:
+      213: 1416480231065867847
+    second: Giant_special_64
+  - first:
+      213: 4155688704434627865
+    second: Giant_special_65
+  - first:
+      213: 6230193291143631859
+    second: Giant_special_66
+  - first:
+      213: 3855358310777185287
+    second: Giant_special_67
+  - first:
+      213: 4760588873905553553
+    second: Giant_special_68
+  - first:
+      213: -979472649146608569
+    second: Giant_special_69
+  - first:
+      213: -3992836086977949697
+    second: Giant_special_70
+  - first:
+      213: -5192483060306874047
+    second: Giant_special_71
+  - first:
+      213: 1035953982337246092
+    second: Giant_special_72
+  - first:
+      213: 2887903546174991427
+    second: Giant_special_73
+  - first:
+      213: 8135587502115427136
+    second: Giant_special_74
+  - first:
+      213: -7115256141786310697
+    second: Giant_special_75
+  - first:
+      213: -8221019868534360096
+    second: Giant_special_76
+  - first:
+      213: 8321548577440506418
+    second: Giant_special_77
+  - first:
+      213: 2688697929077721037
+    second: Giant_special_78
+  - first:
+      213: 8463472784797425532
+    second: Giant_special_79
+  - first:
+      213: -233698215174094145
+    second: Giant_special_80
+  - first:
+      213: -3818288686649219940
+    second: Giant_special_81
+  - first:
+      213: -8517007370579350939
+    second: Giant_special_82
+  - first:
+      213: 1847740850435787962
+    second: Giant_special_83
+  - first:
+      213: 3760647548914844248
+    second: Giant_special_84
+  - first:
+      213: -4393988391909075368
+    second: Giant_special_85
+  - first:
+      213: -3595401563940468683
+    second: Giant_special_86
+  - first:
+      213: -7693171387144575081
+    second: Giant_special_87
+  - first:
+      213: -71470708888364193
+    second: Giant_special_88
+  - first:
+      213: -4144935685381687268
+    second: Giant_special_89
+  - first:
+      213: -1867029566868982648
+    second: Giant_special_90
+  - first:
+      213: -8742638635627464247
+    second: Giant_special_91
+  - first:
+      213: 7250125549581640076
+    second: Giant_special_92
+  - first:
+      213: 4990037148806090618
+    second: Giant_special_93
+  - first:
+      213: 1671066509660622132
+    second: Giant_special_94
+  - first:
+      213: -8010450724471059388
+    second: Giant_special_95
+  - first:
+      213: -8880999312048986325
+    second: Giant_special_96
+  - first:
+      213: -1958256108855275357
+    second: Giant_special_97
+  - first:
+      213: 782547944760761636
+    second: Giant_special_98
+  - first:
+      213: -4447924218720908912
+    second: Giant_special_99
+  - first:
+      213: 2289182484263975215
+    second: Giant_special_100
+  - first:
+      213: -2472854315113586722
+    second: Giant_special_101
+  - first:
+      213: 6803745768713587248
+    second: Giant_special_102
+  - first:
+      213: 3530661625498293907
+    second: Giant_special_103
+  - first:
+      213: -5879089044474820583
+    second: Giant_special_104
+  - first:
+      213: 5054676901822443187
+    second: Giant_special_105
+  - first:
+      213: -1078928492858654498
+    second: Giant_special_106
+  - first:
+      213: 584750761759735613
+    second: Giant_special_107
+  - first:
+      213: -3571590133731005644
+    second: Giant_special_108
+  - first:
+      213: -2091731321004611461
+    second: Giant_special_109
+  - first:
+      213: 2848149122310395438
+    second: Giant_special_110
+  - first:
+      213: 7583465864957544211
+    second: Giant_special_111
+  - first:
+      213: -3533750912668313947
+    second: Giant_special_112
+  - first:
+      213: 2639139672964397717
+    second: Giant_special_113
+  - first:
+      213: -4254589630162255987
+    second: Giant_special_114
+  - first:
+      213: 2669723817816813884
+    second: Giant_special_115
+  - first:
+      213: -3070922916689069203
+    second: Giant_special_116
+  - first:
+      213: 8968998596342704711
+    second: Giant_special_117
+  - first:
+      213: 4444717905718558887
+    second: Giant_special_118
+  - first:
+      213: -9132123310946368451
+    second: Giant_special_119
+  - first:
+      213: 916826791763074254
+    second: Giant_special_120
+  - first:
+      213: 9117900182878065442
+    second: Giant_special_121
+  - first:
+      213: 5124840217786423825
+    second: Giant_special_122
+  - first:
+      213: 2427789592136831027
+    second: Giant_special_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Giant_special_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2035
+        width: 112
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20460ab34424c990800000000000000
+      internalID: -7366723217168908245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 2035
+        width: 109
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26b284c75ea825f0800000000000000
+      internalID: -781182843366492630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_2
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 2036
+        width: 105
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203f69a74a5985370800000000000000
+      internalID: 8311557645976138498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_3
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 2035
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc65f525298401200800000000000000
+      internalID: 148698580987631308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_4
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 2022
+        width: 162
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6bb4b2e45061480800000000000000
+      internalID: -8928943377923459348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_5
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 2020
+        width: 198
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d2e2ee45b66c1e0800000000000000
+      internalID: -2177935357269627600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_6
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 2021
+        width: 189
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb6d7bcea56c0390800000000000000
+      internalID: -7850788249000907814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_7
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 2021
+        width: 190
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed38d090c8f19b10800000000000000
+      internalID: 1986642416594599392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_8
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 2030
+        width: 192
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7fe9d01bf75bc70800000000000000
+      internalID: 8986229029902153681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_9
+      rect:
+        serializedVersion: 2
+        x: 2537
+        y: 2031
+        width: 192
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2f86e2304d2a3a0800000000000000
+      internalID: -6655524189171551497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_10
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 2021
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fee13ce7d3b02a0800000000000000
+      internalID: -6770250000172650690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_11
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1754
+        width: 85
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52042de18bf81300800000000000000
+      internalID: 223204717002752604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_12
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1755
+        width: 83
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5273bf7b4f2867330800000000000000
+      internalID: 3708295330756507429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_13
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1755
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553774545db799c0800000000000000
+      internalID: -3920456780710726314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_14
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1754
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56501a48e7ff94090800000000000000
+      internalID: -8049621940091943579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_15
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 1743
+        width: 122
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69caa0869c77db20800000000000000
+      internalID: 3159130649469307247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_16
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1740
+        width: 146
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3144f8aa8656d20800000000000000
+      internalID: 3271135786111865765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_17
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1741
+        width: 141
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429703be6ab544ba0800000000000000
+      internalID: -6105654422339028700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_18
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1741
+        width: 141
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716481ab8ee2f1ec0800000000000000
+      internalID: -3594102400528923113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_19
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 1775
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b5469f07d9b49c0800000000000000
+      internalID: -3941883940286735459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_20
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 1750
+        width: 142
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cd377241db128d0800000000000000
+      internalID: -2872807193026765738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_21
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 1778
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52bea4f2d8c1eec0800000000000000
+      internalID: -3539327023762722214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_22
+      rect:
+        serializedVersion: 2
+        x: 2578
+        y: 1750
+        width: 142
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d03beb70e59e7a0800000000000000
+      internalID: -6347438812444815992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_23
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 1741
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e957ffdef88b320800000000000000
+      internalID: 2573965439398157882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_24
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1473
+        width: 58
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534ca12c3edd80e20800000000000000
+      internalID: 3317145095842219061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_25
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1474
+        width: 58
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd4a7dc01c963760800000000000000
+      internalID: 7437303430629707203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_26
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1474
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c498dc90893c3e6f0800000000000000
+      internalID: -656466062899050164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_27
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1473
+        width: 61
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b0966f74c9de0c0800000000000000
+      internalID: -4544804616056272125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_28
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1462
+        width: 98
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3992a619e82443d70800000000000000
+      internalID: 9021909133622389139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_29
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1460
+        width: 114
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcfcee008cc3e7f0800000000000000
+      internalID: -584398676249740071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_30
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1461
+        width: 90
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd93aa7dc2fd260800000000000000
+      internalID: 7124462440308923280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_31
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 1518
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faac2f79325a1250800000000000000
+      internalID: 5916131467404815097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_32
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 1461
+        width: 83
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f37af41e02a5910800000000000000
+      internalID: 1826808750928248593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_33
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 1524
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9c20d8246750cf0800000000000000
+      internalID: -286692973062469186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_34
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 1470
+        width: 72
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201efd8e49e23c550800000000000000
+      internalID: 6179834330779476226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_35
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 1525
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65009bb1a08effc80800000000000000
+      internalID: -8286649659225997226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_36
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 1468
+        width: 72
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1472723e7b25e10800000000000000
+      internalID: 2185010955470455272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_37
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1491
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a43c141b2eede3c0800000000000000
+      internalID: -4328541798044781407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_38
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1491
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c402450781f4951f0800000000000000
+      internalID: -1055725671259299764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_39
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1494
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c667c87494796ce00800000000000000
+      internalID: 1064704702908495468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_40
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 1494
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fbba7a429fb9ad0800000000000000
+      internalID: -2694286016223920324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_41
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1498
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b01a4cc51fbda2b0800000000000000
+      internalID: -5571587063644811085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_42
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 1498
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5886ba2492e815850800000000000000
+      internalID: 6364024056314554501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_43
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 1471
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7ab5f2fd6a156c0800000000000000
+      internalID: -4156357503583803430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_44
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 1472
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c471e30f612ba0380800000000000000
+      internalID: -9004188693384259764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_45
+      rect:
+        serializedVersion: 2
+        x: 2370
+        y: 1461
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae794de87b41935b0800000000000000
+      internalID: -5388252700564219926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_46
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 1472
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70f7083d1159d890800000000000000
+      internalID: -7432820524062347139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1194
+        width: 96
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865e0b2ae331459f0800000000000000
+      internalID: -480738100483398296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_48
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1195
+        width: 94
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeaa096b11c28ce0800000000000000
+      internalID: -1404347810315587924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_49
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1195
+        width: 89
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6841789227e48110800000000000000
+      internalID: 1262387931343046765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_50
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1194
+        width: 97
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee921b7129bd54fe0800000000000000
+      internalID: -1205315904742544914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_51
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1183
+        width: 136
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7013c12b767bcc0800000000000000
+      internalID: -3695370954559387724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_52
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1180
+        width: 162
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaa08315ddbab0a0800000000000000
+      internalID: -6864965959120016670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_53
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1211
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ebe71163fe09d00800000000000000
+      internalID: 977544134640189075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_54
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 1181
+        width: 152
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95612991008534830800000000000000
+      internalID: 4054180847015827033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_55
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 1214
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5be65d54fb56320800000000000000
+      internalID: 2550655070629705206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_56
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1181
+        width: 153
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516e36d9f53a8c720800000000000000
+      internalID: 2866720793879111189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_57
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1218
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf82a45420a4bd40800000000000000
+      internalID: 5599276314627575752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_58
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1190
+        width: 154
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbe7abd48b2cf400800000000000000
+      internalID: 359209919903689717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_59
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 1190
+        width: 154
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df393d635eb597b60800000000000000
+      internalID: 7744322074265752573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_60
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 1181
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54265daf7a5fc1b30800000000000000
+      internalID: 4259549449402278469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_61
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 915
+        width: 112
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ab9c7e95487e540800000000000000
+      internalID: 5037140229912902176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_62
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 915
+        width: 110
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2312430eba3432ad0800000000000000
+      internalID: -2728262543776407246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_63
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 916
+        width: 105
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6f4f6682ff283d0800000000000000
+      internalID: -3205719435743267077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_64
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 915
+        width: 114
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7465b0ce34958a310800000000000000
+      internalID: 1416480231065867847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_65
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 902
+        width: 162
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915ede0ebd8fba930800000000000000
+      internalID: 4155688704434627865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_66
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 900
+        width: 198
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f353a01ac7167650800000000000000
+      internalID: 6230193291143631859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_67
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 901
+        width: 189
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70469b305fbf08530800000000000000
+      internalID: 3855358310777185287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_68
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 901
+        width: 190
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19041deab52011240800000000000000
+      internalID: 4760588873905553553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_69
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 910
+        width: 192
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744d768a0d63862f0800000000000000
+      internalID: -979472649146608569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_70
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 911
+        width: 192
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff815ddbb89698c0800000000000000
+      internalID: -3992836086977949697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_71
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 901
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141fc28ea2890f7b0800000000000000
+      internalID: -5192483060306874047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_72
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 634
+        width: 85
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83ecd088a2706e00800000000000000
+      internalID: 1035953982337246092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_73
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 635
+        width: 83
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ce95779f4e31820800000000000000
+      internalID: 2887903546174991427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_74
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 635
+        width: 82
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04392be9ab967e070800000000000000
+      internalID: 8135587502115427136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_75
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 634
+        width: 87
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d719eebc38814d90800000000000000
+      internalID: -7115256141786310697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_76
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 623
+        width: 121
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7b4948cf119ed80800000000000000
+      internalID: -8221019868534360096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_77
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 620
+        width: 146
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232af7b77541c7370800000000000000
+      internalID: 8321548577440506418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_78
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 621
+        width: 141
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7810b658c205520800000000000000
+      internalID: 2688697929077721037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_79
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 654
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f590808ab447570800000000000000
+      internalID: 8463472784797425532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_80
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 621
+        width: 141
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2c7e326bcb1ccf0800000000000000
+      internalID: -233698215174094145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_81
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 658
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94616e6ba6b20bc0800000000000000
+      internalID: -3818288686649219940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_82
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 630
+        width: 142
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56aeb37ebe28dc980800000000000000
+      internalID: -8517007370579350939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_83
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 630
+        width: 142
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc0433838e74a910800000000000000
+      internalID: 1847740850435787962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_84
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 621
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852438e5501803430800000000000000
+      internalID: 3760647548914844248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_85
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 353
+        width: 58
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856d11186da6503c0800000000000000
+      internalID: -4393988391909075368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_86
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 354
+        width: 58
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538c17ca3519a1ec0800000000000000
+      internalID: -3595401563940468683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_87
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 354
+        width: 60
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7976c01326d5c3590800000000000000
+      internalID: -7693171387144575081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_88
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 353
+        width: 61
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b1dd8d4c5120ff0800000000000000
+      internalID: -71470708888364193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_89
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 342
+        width: 98
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18fbf774fa3a76c0800000000000000
+      internalID: -4144935685381687268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_90
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 340
+        width: 114
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8847f99308af616e0800000000000000
+      internalID: -1867029566868982648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_91
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 341
+        width: 90
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9b1db3b78eba680800000000000000
+      internalID: -8742638635627464247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_92
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 398
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c812cc746ce9d9460800000000000000
+      internalID: 7250125549581640076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_93
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 341
+        width: 72
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f0796395c204540800000000000000
+      internalID: 4990037148806090618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_94
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 398
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d8f580322d03710800000000000000
+      internalID: 1671066509660622132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_95
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 404
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cc12dd18925d090800000000000000
+      internalID: -8010450724471059388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_96
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 350
+        width: 72
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27e4d2ed2a50c480800000000000000
+      internalID: -8880999312048986325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_97
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 405
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0517cb170e2d4e0800000000000000
+      internalID: -1958256108855275357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_98
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 348
+        width: 72
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d5d2ba53b2cda00800000000000000
+      internalID: 782547944760761636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_99
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 371
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099884b3d7cc542c0800000000000000
+      internalID: -4447924218720908912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_100
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 371
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29b990475fc4cf10800000000000000
+      internalID: 2289182484263975215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_101
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 374
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfdc562a18aeadd0800000000000000
+      internalID: -2472854315113586722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_102
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 374
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a8d369ab2cb6e50800000000000000
+      internalID: 6803745768713587248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_103
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 378
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396dde9ca0e6ff030800000000000000
+      internalID: 3530661625498293907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_104
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 378
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918003da9a7496ea0800000000000000
+      internalID: -5879089044474820583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_105
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3beaf738cd1d52640800000000000000
+      internalID: 5054676901822443187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_106
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0cc1d8040e601f0800000000000000
+      internalID: -1078928492858654498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_107
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 352
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ff3dc38b37d1800800000000000000
+      internalID: 584750761759735613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_108
+      rect:
+        serializedVersion: 2
+        x: 2370
+        y: 341
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b6cab42b92f6ec0800000000000000
+      internalID: -3571590133731005644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_109
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 352
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7826fd227da8f2e0800000000000000
+      internalID: -2091731321004611461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_110
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 74
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26d6ae5988a68720800000000000000
+      internalID: 2848149122310395438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_111
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 75
+        width: 94
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31748177602ed3960800000000000000
+      internalID: 7583465864957544211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_112
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 75
+        width: 89
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a651bd744895fec0800000000000000
+      internalID: -3533750912668313947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_113
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 74
+        width: 98
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59afeafbc8b10a420800000000000000
+      internalID: 2639139672964397717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_114
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 63
+        width: 136
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f3e1de549a4f4c0800000000000000
+      internalID: -4254589630162255987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_115
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 60
+        width: 162
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31fe51eaa3cc0520800000000000000
+      internalID: 2669723817816813884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_116
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 61
+        width: 152
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b3422b0e3e165d0800000000000000
+      internalID: -3070922916689069203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_117
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 91
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aebfd14b8487c70800000000000000
+      internalID: 8968998596342704711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_118
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 61
+        width: 153
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a04c29d26fcead30800000000000000
+      internalID: 4444717905718558887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_119
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 94
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d344af59b3e244180800000000000000
+      internalID: -9132123310946368451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_120
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 70
+        width: 154
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc599b0c1939bc00800000000000000
+      internalID: 916826791763074254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_121
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 98
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2239ae958e9498e70800000000000000
+      internalID: 9117900182878065442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_122
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 70
+        width: 154
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a9bc786071f1740800000000000000
+      internalID: 5124840217786423825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Giant_special_123
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 61
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330d4b465cd31b120800000000000000
+      internalID: 2427789592136831027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Giant_special_0: -7366723217168908245
+      Giant_special_1: -781182843366492630
+      Giant_special_10: -6770250000172650690
+      Giant_special_100: 2289182484263975215
+      Giant_special_101: -2472854315113586722
+      Giant_special_102: 6803745768713587248
+      Giant_special_103: 3530661625498293907
+      Giant_special_104: -5879089044474820583
+      Giant_special_105: 5054676901822443187
+      Giant_special_106: -1078928492858654498
+      Giant_special_107: 584750761759735613
+      Giant_special_108: -3571590133731005644
+      Giant_special_109: -2091731321004611461
+      Giant_special_11: 223204717002752604
+      Giant_special_110: 2848149122310395438
+      Giant_special_111: 7583465864957544211
+      Giant_special_112: -3533750912668313947
+      Giant_special_113: 2639139672964397717
+      Giant_special_114: -4254589630162255987
+      Giant_special_115: 2669723817816813884
+      Giant_special_116: -3070922916689069203
+      Giant_special_117: 8968998596342704711
+      Giant_special_118: 4444717905718558887
+      Giant_special_119: -9132123310946368451
+      Giant_special_12: 3708295330756507429
+      Giant_special_120: 916826791763074254
+      Giant_special_121: 9117900182878065442
+      Giant_special_122: 5124840217786423825
+      Giant_special_123: 2427789592136831027
+      Giant_special_13: -3920456780710726314
+      Giant_special_14: -8049621940091943579
+      Giant_special_15: 3159130649469307247
+      Giant_special_16: 3271135786111865765
+      Giant_special_17: -6105654422339028700
+      Giant_special_18: -3594102400528923113
+      Giant_special_19: -3941883940286735459
+      Giant_special_2: 8311557645976138498
+      Giant_special_20: -2872807193026765738
+      Giant_special_21: -3539327023762722214
+      Giant_special_22: -6347438812444815992
+      Giant_special_23: 2573965439398157882
+      Giant_special_24: 3317145095842219061
+      Giant_special_25: 7437303430629707203
+      Giant_special_26: -656466062899050164
+      Giant_special_27: -4544804616056272125
+      Giant_special_28: 9021909133622389139
+      Giant_special_29: -584398676249740071
+      Giant_special_3: 148698580987631308
+      Giant_special_30: 7124462440308923280
+      Giant_special_31: 5916131467404815097
+      Giant_special_32: 1826808750928248593
+      Giant_special_33: -286692973062469186
+      Giant_special_34: 6179834330779476226
+      Giant_special_35: -8286649659225997226
+      Giant_special_36: 2185010955470455272
+      Giant_special_37: -4328541798044781407
+      Giant_special_38: -1055725671259299764
+      Giant_special_39: 1064704702908495468
+      Giant_special_4: -8928943377923459348
+      Giant_special_40: -2694286016223920324
+      Giant_special_41: -5571587063644811085
+      Giant_special_42: 6364024056314554501
+      Giant_special_43: -4156357503583803430
+      Giant_special_44: -9004188693384259764
+      Giant_special_45: -5388252700564219926
+      Giant_special_46: -7432820524062347139
+      Giant_special_47: -480738100483398296
+      Giant_special_48: -1404347810315587924
+      Giant_special_49: 1262387931343046765
+      Giant_special_5: -2177935357269627600
+      Giant_special_50: -1205315904742544914
+      Giant_special_51: -3695370954559387724
+      Giant_special_52: -6864965959120016670
+      Giant_special_53: 977544134640189075
+      Giant_special_54: 4054180847015827033
+      Giant_special_55: 2550655070629705206
+      Giant_special_56: 2866720793879111189
+      Giant_special_57: 5599276314627575752
+      Giant_special_58: 359209919903689717
+      Giant_special_59: 7744322074265752573
+      Giant_special_6: -7850788249000907814
+      Giant_special_60: 4259549449402278469
+      Giant_special_61: 5037140229912902176
+      Giant_special_62: -2728262543776407246
+      Giant_special_63: -3205719435743267077
+      Giant_special_64: 1416480231065867847
+      Giant_special_65: 4155688704434627865
+      Giant_special_66: 6230193291143631859
+      Giant_special_67: 3855358310777185287
+      Giant_special_68: 4760588873905553553
+      Giant_special_69: -979472649146608569
+      Giant_special_7: 1986642416594599392
+      Giant_special_70: -3992836086977949697
+      Giant_special_71: -5192483060306874047
+      Giant_special_72: 1035953982337246092
+      Giant_special_73: 2887903546174991427
+      Giant_special_74: 8135587502115427136
+      Giant_special_75: -7115256141786310697
+      Giant_special_76: -8221019868534360096
+      Giant_special_77: 8321548577440506418
+      Giant_special_78: 2688697929077721037
+      Giant_special_79: 8463472784797425532
+      Giant_special_8: 8986229029902153681
+      Giant_special_80: -233698215174094145
+      Giant_special_81: -3818288686649219940
+      Giant_special_82: -8517007370579350939
+      Giant_special_83: 1847740850435787962
+      Giant_special_84: 3760647548914844248
+      Giant_special_85: -4393988391909075368
+      Giant_special_86: -3595401563940468683
+      Giant_special_87: -7693171387144575081
+      Giant_special_88: -71470708888364193
+      Giant_special_89: -4144935685381687268
+      Giant_special_9: -6655524189171551497
+      Giant_special_90: -1867029566868982648
+      Giant_special_91: -8742638635627464247
+      Giant_special_92: 7250125549581640076
+      Giant_special_93: 4990037148806090618
+      Giant_special_94: 1671066509660622132
+      Giant_special_95: -8010450724471059388
+      Giant_special_96: -8880999312048986325
+      Giant_special_97: -1958256108855275357
+      Giant_special_98: 782547944760761636
+      Giant_special_99: -4447924218720908912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

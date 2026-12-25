@@ -1,0 +1,2509 @@
+fileFormatVersion: 2
+guid: 10a17bf8f53d8c5448b7c9c2920b030d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5282780246803758671
+    second: BaseCorpse_attack_0
+  - first:
+      213: -2616742354465446176
+    second: BaseCorpse_attack_1
+  - first:
+      213: 4465794592954527441
+    second: BaseCorpse_attack_2
+  - first:
+      213: -2870725180099904828
+    second: BaseCorpse_attack_3
+  - first:
+      213: -2660235170998915136
+    second: BaseCorpse_attack_4
+  - first:
+      213: 2075878240853314251
+    second: BaseCorpse_attack_5
+  - first:
+      213: -3522377956754241484
+    second: BaseCorpse_attack_6
+  - first:
+      213: 4082499330062778883
+    second: BaseCorpse_attack_7
+  - first:
+      213: -961469872853066010
+    second: BaseCorpse_attack_8
+  - first:
+      213: 5949117141234694308
+    second: BaseCorpse_attack_9
+  - first:
+      213: -7066328333146165178
+    second: BaseCorpse_attack_10
+  - first:
+      213: -8598939189975158426
+    second: BaseCorpse_attack_11
+  - first:
+      213: 3087284294609112865
+    second: BaseCorpse_attack_12
+  - first:
+      213: -5101028096717807452
+    second: BaseCorpse_attack_13
+  - first:
+      213: -5279061921289650699
+    second: BaseCorpse_attack_14
+  - first:
+      213: -127369605247230808
+    second: BaseCorpse_attack_15
+  - first:
+      213: -2307317626919423904
+    second: BaseCorpse_attack_16
+  - first:
+      213: 6431581289321349417
+    second: BaseCorpse_attack_17
+  - first:
+      213: 6332381543708970497
+    second: BaseCorpse_attack_18
+  - first:
+      213: 6777323619139666167
+    second: BaseCorpse_attack_19
+  - first:
+      213: -4491878896452400775
+    second: BaseCorpse_attack_20
+  - first:
+      213: 4160957122281318426
+    second: BaseCorpse_attack_21
+  - first:
+      213: 4129145476683131871
+    second: BaseCorpse_attack_22
+  - first:
+      213: -8859736527920436207
+    second: BaseCorpse_attack_23
+  - first:
+      213: 2404031389065334709
+    second: BaseCorpse_attack_24
+  - first:
+      213: 5630980174641087438
+    second: BaseCorpse_attack_25
+  - first:
+      213: 278958093464402640
+    second: BaseCorpse_attack_26
+  - first:
+      213: 4578705740561038989
+    second: BaseCorpse_attack_27
+  - first:
+      213: -1095053970047414264
+    second: BaseCorpse_attack_28
+  - first:
+      213: 3595335025080350444
+    second: BaseCorpse_attack_29
+  - first:
+      213: -4899521965228614797
+    second: BaseCorpse_attack_30
+  - first:
+      213: 6503117547515261364
+    second: BaseCorpse_attack_31
+  - first:
+      213: -2892996104449465549
+    second: BaseCorpse_attack_32
+  - first:
+      213: 1277901206347516016
+    second: BaseCorpse_attack_33
+  - first:
+      213: 4314276345440766634
+    second: BaseCorpse_attack_34
+  - first:
+      213: -5825244466994490966
+    second: BaseCorpse_attack_35
+  - first:
+      213: -6759871277501810979
+    second: BaseCorpse_attack_36
+  - first:
+      213: -6735912911707832445
+    second: BaseCorpse_attack_37
+  - first:
+      213: -9172819605235972725
+    second: BaseCorpse_attack_38
+  - first:
+      213: 6509060332308582036
+    second: BaseCorpse_attack_39
+  - first:
+      213: 5575421525966923283
+    second: BaseCorpse_attack_40
+  - first:
+      213: -8018337267580792517
+    second: BaseCorpse_attack_41
+  - first:
+      213: 7995848661268477498
+    second: BaseCorpse_attack_42
+  - first:
+      213: -8384134872357770170
+    second: BaseCorpse_attack_43
+  - first:
+      213: 1773241010368310455
+    second: BaseCorpse_attack_44
+  - first:
+      213: 4494203844549639735
+    second: BaseCorpse_attack_45
+  - first:
+      213: 2391728558940026507
+    second: BaseCorpse_attack_46
+  - first:
+      213: -565938158812964576
+    second: BaseCorpse_attack_47
+  - first:
+      213: -4088050004268277971
+    second: BaseCorpse_attack_48
+  - first:
+      213: -3813925168728976513
+    second: BaseCorpse_attack_49
+  - first:
+      213: 8036874734379812512
+    second: BaseCorpse_attack_50
+  - first:
+      213: 1269920848401028047
+    second: BaseCorpse_attack_51
+  - first:
+      213: 1366967039186743928
+    second: BaseCorpse_attack_52
+  - first:
+      213: -8463039032127180001
+    second: BaseCorpse_attack_53
+  - first:
+      213: 5024759386207156270
+    second: BaseCorpse_attack_54
+  - first:
+      213: -7457544547450419198
+    second: BaseCorpse_attack_55
+  - first:
+      213: 5206109969949894155
+    second: BaseCorpse_attack_56
+  - first:
+      213: 2286802841321230307
+    second: BaseCorpse_attack_57
+  - first:
+      213: 4383665555531054940
+    second: BaseCorpse_attack_58
+  - first:
+      213: -6404614278298732136
+    second: BaseCorpse_attack_59
+  - first:
+      213: -3057550605386354642
+    second: BaseCorpse_attack_60
+  - first:
+      213: 1304174843836102291
+    second: BaseCorpse_attack_61
+  - first:
+      213: 1223166474967442658
+    second: BaseCorpse_attack_62
+  - first:
+      213: 881272043265782130
+    second: BaseCorpse_attack_63
+  - first:
+      213: 1165868257068996675
+    second: BaseCorpse_attack_64
+  - first:
+      213: 2121628834348449495
+    second: BaseCorpse_attack_65
+  - first:
+      213: -3056263632756233241
+    second: BaseCorpse_attack_66
+  - first:
+      213: 4560700573304118901
+    second: BaseCorpse_attack_67
+  - first:
+      213: -7648986478269792476
+    second: BaseCorpse_attack_68
+  - first:
+      213: 491308450022416958
+    second: BaseCorpse_attack_69
+  - first:
+      213: 5811589058476224574
+    second: BaseCorpse_attack_70
+  - first:
+      213: 5266531157201669250
+    second: BaseCorpse_attack_71
+  - first:
+      213: 7080207029429908360
+    second: BaseCorpse_attack_72
+  - first:
+      213: 7143110324579302358
+    second: BaseCorpse_attack_73
+  - first:
+      213: -7367160353822307535
+    second: BaseCorpse_attack_74
+  - first:
+      213: -5496204468622589651
+    second: BaseCorpse_attack_75
+  - first:
+      213: -2202908205788201901
+    second: BaseCorpse_attack_76
+  - first:
+      213: 5261599957764002201
+    second: BaseCorpse_attack_77
+  - first:
+      213: -3700486636020882182
+    second: BaseCorpse_attack_78
+  - first:
+      213: -8876050187967192457
+    second: BaseCorpse_attack_79
+  - first:
+      213: 322216565212135405
+    second: BaseCorpse_attack_80
+  - first:
+      213: -3399735697660912721
+    second: BaseCorpse_attack_81
+  - first:
+      213: 6189011577196285779
+    second: BaseCorpse_attack_82
+  - first:
+      213: -8864256488392946218
+    second: BaseCorpse_attack_83
+  - first:
+      213: 4936767957128171673
+    second: BaseCorpse_attack_84
+  - first:
+      213: -2468327504506348141
+    second: BaseCorpse_attack_85
+  - first:
+      213: -1151309478453932257
+    second: BaseCorpse_attack_86
+  - first:
+      213: 5198194569078150840
+    second: BaseCorpse_attack_87
+  - first:
+      213: 3126305798464069091
+    second: BaseCorpse_attack_88
+  - first:
+      213: 3914651533668153143
+    second: BaseCorpse_attack_89
+  - first:
+      213: 5954453304856200571
+    second: BaseCorpse_attack_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaseCorpse_attack_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1741
+        width: 78
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e303525a4305940800000000000000
+      internalID: 5282780246803758671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1741
+        width: 78
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e62e5551b67fabd0800000000000000
+      internalID: -2616742354465446176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1741
+        width: 78
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de2ae08580b9fd30800000000000000
+      internalID: 4465794592954527441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_3
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1741
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca306098a22928d0800000000000000
+      internalID: -2870725180099904828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1741
+        width: 78
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfeb9dd432f41bd0800000000000000
+      internalID: -2660235170998915136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_5
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1741
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca4607f2400fcc10800000000000000
+      internalID: 2075878240853314251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 1727
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4384ff229effd1fc0800000000000000
+      internalID: -3522377956754241484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 1697
+        width: 78
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302892cb283f7a830800000000000000
+      internalID: 4082499330062778883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_8
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 1704
+        width: 78
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee5a56ae3c28a2f0800000000000000
+      internalID: -961469872853066010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_9
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 1743
+        width: 78
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a83b7a25828f8250800000000000000
+      internalID: 5949117141234694308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_10
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 1719
+        width: 68
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6407b8ce1db5fed90800000000000000
+      internalID: -7066328333146165178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_11
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1492
+        width: 96
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6617858ad5e6aa880800000000000000
+      internalID: -8598939189975158426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_12
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1492
+        width: 96
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f81d475bc38da20800000000000000
+      internalID: 3087284294609112865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_13
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1492
+        width: 96
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a029d1f8f18539b0800000000000000
+      internalID: -5101028096717807452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_14
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1492
+        width: 96
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd3d3af6210db6b0800000000000000
+      internalID: -5279061921289650699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1492
+        width: 96
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac9e04d40e7b3ef0800000000000000
+      internalID: -127369605247230808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_16
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1492
+        width: 97
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060787fc7d2caffd0800000000000000
+      internalID: -2307317626919423904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_17
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1492
+        width: 112
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9214c0e4b11914950800000000000000
+      internalID: 6431581289321349417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_18
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1474
+        width: 126
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e430fa67321e750800000000000000
+      internalID: 6332381543708970497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_19
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1482
+        width: 128
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f04fae7ce3ed0e50800000000000000
+      internalID: 6777323619139666167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_20
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1492
+        width: 96
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97981e251f3a9a1c0800000000000000
+      internalID: -4491878896452400775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_21
+      rect:
+        serializedVersion: 2
+        x: 2321
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18a53ff470beb930800000000000000
+      internalID: 4160957122281318426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1256
+        width: 72
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbeb931febad4930800000000000000
+      internalID: 4129145476683131871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_23
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1256
+        width: 69
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cefb99194eb0580800000000000000
+      internalID: -8859736527920436207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_24
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1256
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfc02eafc5dc5120800000000000000
+      internalID: 2404031389065334709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_25
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1256
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3cfb672a2452e40800000000000000
+      internalID: 5630980174641087438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_26
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1256
+        width: 76
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da7a2478ee0fd300800000000000000
+      internalID: 278958093464402640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_27
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1256
+        width: 103
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ebe2dac94da8f30800000000000000
+      internalID: 4578705740561038989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_28
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 1256
+        width: 122
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800517157369dc0f0800000000000000
+      internalID: -1095053970047414264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_29
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1256
+        width: 142
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce63f6a082235e130800000000000000
+      internalID: 3595335025080350444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_30
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 1256
+        width: 80
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b135d3bb6610cb0800000000000000
+      internalID: -4899521965228614797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_31
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 1277
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1b14854f6bf3a50800000000000000
+      internalID: 6503117547515261364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_32
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 1256
+        width: 72
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33363b9ee530ad7d0800000000000000
+      internalID: -2892996104449465549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_33
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 1285
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078036660640cb110800000000000000
+      internalID: 1277901206347516016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_34
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa0ed86a736fdb30800000000000000
+      internalID: 4314276345440766634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_35
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1011
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1dbfe4503982fa0800000000000000
+      internalID: -5825244466994490966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_36
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1011
+        width: 96
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6732173ec1032a0800000000000000
+      internalID: -6759871277501810979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_37
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1011
+        width: 96
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fffab25ea3582a0800000000000000
+      internalID: -6735912911707832445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_38
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1011
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85cb213b2993b080800000000000000
+      internalID: -9172819605235972725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_39
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1011
+        width: 97
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ec6d0c2e3d45a50800000000000000
+      internalID: 6509060332308582036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_40
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1011
+        width: 111
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31623588650ef5d40800000000000000
+      internalID: 5575421525966923283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_41
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1011
+        width: 127
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b311294fcb429b090800000000000000
+      internalID: -8018337267580792517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_42
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1011
+        width: 125
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36b0bc5ef5f6fe60800000000000000
+      internalID: 7995848661268477498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_43
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 1011
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c662031c195ab80800000000000000
+      internalID: -8384134872357770170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_44
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 1079
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc682ccd41db9810800000000000000
+      internalID: 1773241010368310455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_45
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e7396d59e9e5e30800000000000000
+      internalID: 4494203844549639735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_46
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 781
+        width: 78
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86f6c2d370213120800000000000000
+      internalID: 2391728558940026507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_47
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 781
+        width: 78
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0295d173e326528f0800000000000000
+      internalID: -565938158812964576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_48
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 781
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f1e873e245447c0800000000000000
+      internalID: -4088050004268277971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_49
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 781
+        width: 78
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73dcfd1447321bc0800000000000000
+      internalID: -3813925168728976513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_50
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6450f5df6b88f60800000000000000
+      internalID: 8036874734379812512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_51
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc35ec5884aaf9110800000000000000
+      internalID: 1269920848401028047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_52
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872b466974178f210800000000000000
+      internalID: 1366967039186743928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_53
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 781
+        width: 78
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f133bc1e6de3d8a80800000000000000
+      internalID: -8463039032127180001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_54
+      rect:
+        serializedVersion: 2
+        x: 2241
+        y: 781
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28ffa81a088bb540800000000000000
+      internalID: 5024759386207156270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_55
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2080190feba718890800000000000000
+      internalID: -7457544547450419198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_56
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 532
+        width: 96
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06ab7c3f61df3840800000000000000
+      internalID: 5206109969949894155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_57
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 532
+        width: 96
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef4e44711b5cbf10800000000000000
+      internalID: 2286802841321230307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_58
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 532
+        width: 96
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f3b8bd898e5dc30800000000000000
+      internalID: 4383665555531054940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_59
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 532
+        width: 96
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899fb9a3f3d3e17a0800000000000000
+      internalID: -6404614278298732136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_60
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 532
+        width: 97
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e207a2b8ce56195d0800000000000000
+      internalID: -3057550605386354642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_61
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 532
+        width: 111
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396f9d35c1c591210800000000000000
+      internalID: 1304174843836102291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_62
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 532
+        width: 126
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4e999ad6f89f010800000000000000
+      internalID: 1223166474967442658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_63
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 592
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271f6511148ea3c00800000000000000
+      internalID: 881272043265782130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_64
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3485085b00ffd2010800000000000000
+      internalID: 1165868257068996675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_65
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 600
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7deb0981f2a817d10800000000000000
+      internalID: 2121628834348449495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_66
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 532
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebae953b68f595d0800000000000000
+      internalID: -3056263632756233241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_67
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 296
+        width: 72
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e56bef10dda4f30800000000000000
+      internalID: 4560700573304118901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_68
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 296
+        width: 69
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f76f6f25759d590800000000000000
+      internalID: -7648986478269792476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_69
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 296
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32ebb6ae6a71d600800000000000000
+      internalID: 491308450022416958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_70
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 296
+        width: 68
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30b5032579e6a050800000000000000
+      internalID: 5811589058476224574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_71
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 296
+        width: 76
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c48872f2a761940800000000000000
+      internalID: 5266531157201669250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_72
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 296
+        width: 103
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883b46dd7c2f14260800000000000000
+      internalID: 7080207029429908360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_73
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 296
+        width: 122
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db79ff8efc612360800000000000000
+      internalID: 7143110324579302358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_74
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 314
+        width: 60
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b841be0b692c990800000000000000
+      internalID: -7367160353822307535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_75
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 296
+        width: 85
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2106dae72f89b3b0800000000000000
+      internalID: -5496204468622589651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_76
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 313
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c733988a2bd61e0800000000000000
+      internalID: -2202908205788201901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_77
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 296
+        width: 80
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991dbb0d845f40940800000000000000
+      internalID: 5261599957764002201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_78
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 327
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af425e3b20b35acc0800000000000000
+      internalID: -3700486636020882182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_79
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 296
+        width: 72
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7722da1a16fe1d480800000000000000
+      internalID: -8876050187967192457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_80
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 51
+        width: 96
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def3736424eb87400800000000000000
+      internalID: 322216565212135405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_81
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 51
+        width: 96
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabd4b24566b1d0d0800000000000000
+      internalID: -3399735697660912721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_82
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 51
+        width: 96
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f80991d39c3e550800000000000000
+      internalID: 6189011577196285779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_83
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 51
+        width: 96
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd036b40b5dbf480800000000000000
+      internalID: -8864256488392946218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_84
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 51
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990d7270d4ce28440800000000000000
+      internalID: 4936767957128171673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_85
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 51
+        width: 97
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d9290663dbebdd0800000000000000
+      internalID: -2468327504506348141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_86
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 51
+        width: 112
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f8636112ab500f0800000000000000
+      internalID: -1151309478453932257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_87
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 34
+        width: 127
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6944b5b62b32840800000000000000
+      internalID: 5198194569078150840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_88
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 36
+        width: 125
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edd1b05f8ed26b20800000000000000
+      internalID: 3126305798464069091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_89
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 54
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7377ab344d2a35630800000000000000
+      internalID: 3914651533668153143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaseCorpse_attack_90
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 51
+        width: 96
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75ca939bb772a250800000000000000
+      internalID: 5954453304856200571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BaseCorpse_attack_0: 5282780246803758671
+      BaseCorpse_attack_1: -2616742354465446176
+      BaseCorpse_attack_10: -7066328333146165178
+      BaseCorpse_attack_11: -8598939189975158426
+      BaseCorpse_attack_12: 3087284294609112865
+      BaseCorpse_attack_13: -5101028096717807452
+      BaseCorpse_attack_14: -5279061921289650699
+      BaseCorpse_attack_15: -127369605247230808
+      BaseCorpse_attack_16: -2307317626919423904
+      BaseCorpse_attack_17: 6431581289321349417
+      BaseCorpse_attack_18: 6332381543708970497
+      BaseCorpse_attack_19: 6777323619139666167
+      BaseCorpse_attack_2: 4465794592954527441
+      BaseCorpse_attack_20: -4491878896452400775
+      BaseCorpse_attack_21: 4160957122281318426
+      BaseCorpse_attack_22: 4129145476683131871
+      BaseCorpse_attack_23: -8859736527920436207
+      BaseCorpse_attack_24: 2404031389065334709
+      BaseCorpse_attack_25: 5630980174641087438
+      BaseCorpse_attack_26: 278958093464402640
+      BaseCorpse_attack_27: 4578705740561038989
+      BaseCorpse_attack_28: -1095053970047414264
+      BaseCorpse_attack_29: 3595335025080350444
+      BaseCorpse_attack_3: -2870725180099904828
+      BaseCorpse_attack_30: -4899521965228614797
+      BaseCorpse_attack_31: 6503117547515261364
+      BaseCorpse_attack_32: -2892996104449465549
+      BaseCorpse_attack_33: 1277901206347516016
+      BaseCorpse_attack_34: 4314276345440766634
+      BaseCorpse_attack_35: -5825244466994490966
+      BaseCorpse_attack_36: -6759871277501810979
+      BaseCorpse_attack_37: -6735912911707832445
+      BaseCorpse_attack_38: -9172819605235972725
+      BaseCorpse_attack_39: 6509060332308582036
+      BaseCorpse_attack_4: -2660235170998915136
+      BaseCorpse_attack_40: 5575421525966923283
+      BaseCorpse_attack_41: -8018337267580792517
+      BaseCorpse_attack_42: 7995848661268477498
+      BaseCorpse_attack_43: -8384134872357770170
+      BaseCorpse_attack_44: 1773241010368310455
+      BaseCorpse_attack_45: 4494203844549639735
+      BaseCorpse_attack_46: 2391728558940026507
+      BaseCorpse_attack_47: -565938158812964576
+      BaseCorpse_attack_48: -4088050004268277971
+      BaseCorpse_attack_49: -3813925168728976513
+      BaseCorpse_attack_5: 2075878240853314251
+      BaseCorpse_attack_50: 8036874734379812512
+      BaseCorpse_attack_51: 1269920848401028047
+      BaseCorpse_attack_52: 1366967039186743928
+      BaseCorpse_attack_53: -8463039032127180001
+      BaseCorpse_attack_54: 5024759386207156270
+      BaseCorpse_attack_55: -7457544547450419198
+      BaseCorpse_attack_56: 5206109969949894155
+      BaseCorpse_attack_57: 2286802841321230307
+      BaseCorpse_attack_58: 4383665555531054940
+      BaseCorpse_attack_59: -6404614278298732136
+      BaseCorpse_attack_6: -3522377956754241484
+      BaseCorpse_attack_60: -3057550605386354642
+      BaseCorpse_attack_61: 1304174843836102291
+      BaseCorpse_attack_62: 1223166474967442658
+      BaseCorpse_attack_63: 881272043265782130
+      BaseCorpse_attack_64: 1165868257068996675
+      BaseCorpse_attack_65: 2121628834348449495
+      BaseCorpse_attack_66: -3056263632756233241
+      BaseCorpse_attack_67: 4560700573304118901
+      BaseCorpse_attack_68: -7648986478269792476
+      BaseCorpse_attack_69: 491308450022416958
+      BaseCorpse_attack_7: 4082499330062778883
+      BaseCorpse_attack_70: 5811589058476224574
+      BaseCorpse_attack_71: 5266531157201669250
+      BaseCorpse_attack_72: 7080207029429908360
+      BaseCorpse_attack_73: 7143110324579302358
+      BaseCorpse_attack_74: -7367160353822307535
+      BaseCorpse_attack_75: -5496204468622589651
+      BaseCorpse_attack_76: -2202908205788201901
+      BaseCorpse_attack_77: 5261599957764002201
+      BaseCorpse_attack_78: -3700486636020882182
+      BaseCorpse_attack_79: -8876050187967192457
+      BaseCorpse_attack_8: -961469872853066010
+      BaseCorpse_attack_80: 322216565212135405
+      BaseCorpse_attack_81: -3399735697660912721
+      BaseCorpse_attack_82: 6189011577196285779
+      BaseCorpse_attack_83: -8864256488392946218
+      BaseCorpse_attack_84: 4936767957128171673
+      BaseCorpse_attack_85: -2468327504506348141
+      BaseCorpse_attack_86: -1151309478453932257
+      BaseCorpse_attack_87: 5198194569078150840
+      BaseCorpse_attack_88: 3126305798464069091
+      BaseCorpse_attack_89: 3914651533668153143
+      BaseCorpse_attack_9: 5949117141234694308
+      BaseCorpse_attack_90: 5954453304856200571
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
