@@ -43,6 +43,8 @@ public class SquadPanel : MonoBehaviour
     private bool pickedAll;     // 고른 일꾼을 전부 옮기는가
     private BaseController from; // 거점 칸에서 끌어낸 일꾼이면 그 거점
     private int fromJob;
+    private int fromSquad = NONE; // 끌고 있는 유닛이 나온 곳: -1 대기 병력, 0부터 분대
+    private const int NONE = -2;
 
     public static bool HoldingWorker => current != null && current.picked.HasValue && UnitKinds.IsWorker(current.picked.Value);
     // 분대의 이동 목적지를 고르는 클릭은 버티기로 받지 않는다.
@@ -54,7 +56,8 @@ public class SquadPanel : MonoBehaviour
     {
         public SquadPanel panel;
         public Chip chip;
-        public void OnBeginDrag(PointerEventData e) => panel.BeginDrag(chip);
+        public int squad = -1; // 조각이 있는 곳: -1 대기 병력
+        public void OnBeginDrag(PointerEventData e) => panel.BeginDrag(chip, squad);
         public void OnDrag(PointerEventData e) => panel.Drag(e.position);
         public void OnEndDrag(PointerEventData e) => panel.DropOnMap(e);
     }
@@ -117,6 +120,10 @@ public class SquadPanel : MonoBehaviour
             for (int c = 0; c < CHIPS; c++)
             {
                 var chip = card.chips[c] = MakeChip(root, 6f + (c % 4) * 43f, 114f - (c / 4) * 43f, 41f);
+                var held = chip.root.AddComponent<Source>();
+                held.panel = this;
+                held.chip = chip;
+                held.squad = index;
                 chip.root.GetComponent<Button>().onClick.AddListener(() =>
                 {
                     if (picked.HasValue) Put(index); // 고른 것이 있으면 넣는 것이 먼저다
@@ -151,6 +158,7 @@ public class SquadPanel : MonoBehaviour
     // 일꾼은 한 번 누르면 한 명, 한 번 더 누르면 전부, 또 누르면 고르기를 푼다.
     private void Pick(UnitType type)
     {
+        fromSquad = NONE;
         if (picked != type) { picked = type; pickedAll = false; }
         else if (UnitKinds.IsWorker(type) && !pickedAll) pickedAll = true;
         else picked = null;
@@ -178,6 +186,8 @@ public class SquadPanel : MonoBehaviour
     {
         if (from != null) WorkerPost.Take(from, fromJob);
         from = null;
+        if (fromSquad >= 0 && picked.HasValue) ArmySquads.Move(fromSquad, -1, picked.Value, All);
+        fromSquad = NONE;
     }
 
     public static void DragOut(BaseController home, int job)
@@ -188,6 +198,7 @@ public class SquadPanel : MonoBehaviour
         if (worker == null) return;
         var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(worker.owner.unitType) : null;
         panel.from = home;
+        panel.fromSquad = NONE;
         panel.fromJob = job;
         panel.picked = worker.owner.unitType;
         panel.pickedAll = false;
@@ -198,7 +209,7 @@ public class SquadPanel : MonoBehaviour
     public static void DragDone(PointerEventData e) { if (current != null) current.DropOnMap(e); }
     public void BackToReserve()
     {
-        if (from == null) return;
+        if (from == null && fromSquad < 0) return;
         TakeOut();
         EndDrag();
         Refresh();
@@ -235,7 +246,10 @@ public class SquadPanel : MonoBehaviour
     private void Put(int index)
     {
         if (!picked.HasValue) return;
-        if (UnitKinds.IsWorker(picked.Value)) { TakeOut(); WorkerPost.Enlist(index, picked.Value, All); }
+        // 끌어 놓으면 한 명(Shift면 전부), 눌러 고른 뒤 누르면 병사는 전부.
+        if (fromSquad >= 0) ArmySquads.Move(fromSquad, index, picked.Value, All);
+        else if (UnitKinds.IsWorker(picked.Value)) { TakeOut(); WorkerPost.Enlist(index, picked.Value, All); }
+        else if (fromSquad == -1) ArmySquads.Move(-1, index, picked.Value, All);
         else ArmySquads.Assign(index, picked.Value);
         // 놓는 순간 끌던 조각이 사라지면 끝 신호(OnEndDrag)가 오지 않으므로 여기서 잔상을 지운다.
         EndDrag();
@@ -269,11 +283,12 @@ public class SquadPanel : MonoBehaviour
         if (n > 0 && view != null) view.JumpTo(across / n, sum / n);
     }
 
-    private void BeginDrag(Chip chip)
+    private void BeginDrag(Chip chip, int squad)
     {
-        if (picked != chip.type) pickedAll = false;
+        if (squad >= 0 || picked != chip.type) pickedAll = false;
         picked = chip.type;
         from = null;
+        fromSquad = squad;
         Ghost(chip.icon.sprite);
     }
 
@@ -299,6 +314,7 @@ public class SquadPanel : MonoBehaviour
         if (ghost != null) Destroy(ghost.gameObject);
         picked = null;
         from = null;
+        fromSquad = NONE;
     }
 
     private void Update()

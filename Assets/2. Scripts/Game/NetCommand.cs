@@ -13,7 +13,7 @@ public struct NetCommand
         Tower, Advance, Retreat, Lane, Siege, Expand, Demolish, Defense,
         SquadAssign, SquadRemove, SquadAll, SquadDisband, SquadOrder, SquadLane, Stance,
         RallyBase, RallyTower, Hold, HoldSet,
-        WorkerPlus, WorkerMinus, WorkerTask, Repair, WorkersAll, Pause, Ping, WorkerPost, SquadWorker, WorkerTake
+        WorkerPlus, WorkerMinus, WorkerTask, Repair, WorkersAll, Pause, Ping, WorkerPost, SquadWorker, WorkerTake, SquadMove
     }
 
     public Kind kind;
@@ -105,6 +105,10 @@ public struct NetCommand
             case Kind.WorkerPost: return global::WorkerPost.Assign(Mine(number, team), (UnitType)(extra / 8), extra % 2 == 1, team, extra / 2 % 4) > 0;
             case Kind.WorkerTake: return global::WorkerPost.Take(Mine(number, team), extra, team);
             case Kind.SquadWorker: if (!Squad(number)) return false; return global::WorkerPost.Enlist(number, (UnitType)(extra / 2), extra % 2 == 1, team) > 0;
+            case Kind.SquadMove:
+                if (number < 0 || number > ArmySquads.COUNT || extra < 0) return false;
+                int to = extra / 2 % 16 - 1;
+                return to < ArmySquads.COUNT && ArmySquads.Move(number - 1, to, (UnitType)(extra / 32), extra % 2 == 1, team) > 0;
             case Kind.SquadRemove: if (!Squad(number)) return false; ArmySquads.RemoveOne(number, (UnitType)extra, team); return true;
             case Kind.SquadAll: if (!Squad(number)) return false; ArmySquads.AssignAll(number, team); return true;
             case Kind.SquadDisband: if (!Squad(number)) return false; ArmySquads.Disband(number, team); return true;

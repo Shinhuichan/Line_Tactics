@@ -120,6 +120,31 @@ public static class ArmySquads
             }
     }
 
+    // 끌어 옮기기: 한 명(all이면 그 종류 전부)을 분대에서 분대로. -1은 대기 병력.
+    public static int Move(int from, int to, UnitType type, bool all, string team = "Player")
+    {
+        if (from == to) return 0;
+        if (team == "Player" && Versus.Relay(NetCommand.Kind.SquadMove, from + 1, (int)type * 32 + (to + 1) * 2 + (all ? 1 : 0))) return 0;
+        var picked = new List<UnitController>();
+        foreach (var u in All(team))
+            if (IsMember(u, team) && u.squadSlot == from && u.unitType == type &&
+                (from >= 0 || !IsHand(u, team) || WorkerPost.Waiting(u.GetComponent<WorkerAbility>())))
+            {
+                picked.Add(u);
+                if (!all) break;
+            }
+        foreach (var u in picked)
+        {
+            if (IsHand(u, team) && to < 0) { WorkerPost.Dismiss(u); continue; }
+            if (IsHand(u, team)) u.GetComponent<WorkerAbility>()?.StopRepair();
+            u.squadSlot = to;
+            // 옛 분대의 버티기로 거점에 들어가 있었으면 나와서 새 분대를 따른다.
+            foreach (var b in BaseController.activeBases)
+                if (b != null && b.CompareTag(team)) b.ReleaseWhere(x => x == u);
+        }
+        return picked.Count;
+    }
+
     // 분대를 풀어 모두 대기 병력으로 돌린다.
     public static void Disband(int index, string team = "Player")
     {
