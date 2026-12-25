@@ -328,6 +328,7 @@ public static partial class Versus
     private static void OpenMatch()
     {
         matchId++;
+        SurrenderVote.Reset();
         lanes[0] = lanes[1] = LaneMap.LEFT;
         if (Room.TeamGame)
         {
@@ -373,8 +374,30 @@ public static partial class Versus
     {
         if (Relay(NetCommand.Kind.Surrender)) return;
         if (TeamOut.Main("Player") && Seats.Human[2]) { Toast("Player", "탈락한 자리는 지켜보기만 합니다"); return; }
-        Ending = Cause.HostGaveUp;
-        GameManager.I.OnGameEnd(false);
+        GiveUp(0);
+    }
+
+    // 1대1은 바로 항복한다. 2대2는 투표다: 살아 있는 사람 동료가 있으면 그 표도 있어야 한다.
+    // BOT 동료는 늘 찬성하고, 탈락하거나 끊긴 동료의 표는 기다리지 않는다.
+    private static void GiveUp(int seat)
+    {
+        var game = GameManager.I;
+        if (game == null || !game.isGameStarted || game.IsGameOver) return;
+        string team = Seats.Team(seat);
+        if (LaneMap.Team)
+        {
+            int partner = Seats.Partner(seat);
+            bool needed = Seats.Human[partner] && (partner == 0 || Room != null && Room.Has(partner)) && !Seats.Out(partner);
+            if (!SurrenderVote.Cast(team, Seats.IsMate(seat), needed, Time.unscaledTime))
+            {
+                ToastSeat(seat, "항복 투표를 올렸습니다. 팀원이 찬성하면 항복합니다");
+                ToastSeat(partner, $"팀원이 항복 투표를 올렸습니다. {SurrenderVote.WINDOW:0}초 안에 항복 단추를 누르면 찬성합니다");
+                return;
+            }
+            MatchStats.Note(team == "Player" ? 0 : 1, "항복 (투표 2:0)");
+        }
+        Ending = team == "Player" ? Cause.HostGaveUp : Cause.GuestGaveUp;
+        game.OnGameEnd(team != "Player");
     }
 
     private static bool keptAwake;
@@ -480,12 +503,12 @@ public static partial class Versus
         if (tick % 50 == 0) Room.ToWatchers("STATS " + NetSnapshot.WriteStats()); // 5초마다 기록과 전투력 흐름
     }
 
-    // 그 자리의 사람이 보낸 명령을 그 자리에서 실행한다. 항복과 정지는 편의 대표만 한다.
+    // 그 자리의 사람이 보낸 명령을 그 자리에서 실행한다. 정지는 편의 대표만 하고, 2대2 항복은 두 자리가 투표한다.
     private static void Execute(int seat, NetCommand command)
     {
-        if (Seats.IsMate(seat) && (command.kind == NetCommand.Kind.Surrender || command.kind == NetCommand.Kind.Pause))
+        if (Seats.IsMate(seat) && command.kind == NetCommand.Kind.Pause)
         {
-            ToastSeat(seat, "항복과 일시정지는 편의 대표만 할 수 있습니다");
+            ToastSeat(seat, "일시정지는 편의 대표만 할 수 있습니다");
             return;
         }
         if (seat == 1 && !Seats.Human[1]) return;
@@ -495,7 +518,7 @@ public static partial class Versus
             ToastSeat(seat, "탈락한 자리는 지켜보기만 합니다");
             return;
         }
-        if (command.kind == NetCommand.Kind.Surrender) Ending = Cause.GuestGaveUp;
+        if (command.kind == NetCommand.Kind.Surrender) { GiveUp(seat); return; }
         Seats.Run(seat, () => command.Apply(Seats.Team(seat)));
     }
 
