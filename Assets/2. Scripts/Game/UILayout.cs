@@ -21,7 +21,8 @@ public class UILayout : MonoBehaviour
     private const float CELL = 100f, GAP = 5f;
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
-    private const float DASHBOARD_WIDTH = 560f, DASHBOARD_MIN_HEIGHT = 200f, DASHBOARD_ROW = 52f;
+    private const float DASHBOARD_WIDTH = 560f, DASHBOARD_MIN_HEIGHT = 200f;
+    private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
     private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
     private readonly List<SpawnSlot> slots = new List<SpawnSlot>();
@@ -96,6 +97,28 @@ public class UILayout : MonoBehaviour
 
     private void Start() => Apply();
 
+    private static readonly List<RectTransform> windows = new List<RectTransform>();
+    private static readonly Vector3[] corner = new Vector3[4];
+
+    // 화면 좌표의 사각형이 열려 있는 정보창·일꾼 창·지휘 창·분대 창과 겹치는가
+    public static bool OverWindow(Rect area)
+    {
+        foreach (var window in windows)
+        {
+            if (window == null || !window.gameObject.activeInHierarchy) continue;
+            bool seen = true;
+            for (var t = window.transform; seen && t != null; t = t.parent)
+            {
+                var group = t.GetComponent<CanvasGroup>();
+                if (group != null && group.alpha < 0.05f) seen = false;
+            }
+            if (!seen) continue;
+            window.GetWorldCorners(corner);
+            if (area.xMin < corner[2].x && area.xMax > corner[0].x && area.yMin < corner[2].y && area.yMax > corner[0].y) return true;
+        }
+        return false;
+    }
+
     public void Apply()
     {
         ScaleCanvases();
@@ -123,6 +146,11 @@ public class UILayout : MonoBehaviour
         LayoutResource();
         BuildQueueBar();
         BuildSquadPanel();
+        windows.Clear();
+        foreach (var name in new[] { "UnitInfoUI", "DashBoardUI", "TacticalUI" })
+            if (ui.TryGetValue(name, out var window)) windows.Add(window);
+        var squad = FindFirstObjectByType<SquadPanel>();
+        if (squad != null) windows.Add((RectTransform)squad.transform);
         OpenCamera();
         RefreshDynamic();
     }
@@ -324,10 +352,16 @@ public class UILayout : MonoBehaviour
         if (ui.TryGetValue("Btn_Horizontal", out var row))
         {
             var group = row.GetComponent<HorizontalLayoutGroup>();
-            if (group != null) group.padding = new RectOffset(0, 0, 0, 0);
+            if (group != null)
+            {
+                group.padding = new RectOffset(8, 8, 0, 0);
+                group.spacing = 6f;
+                group.childControlWidth = true; // 단추 폭(140×3)이 창(400)보다 넓어 양옆으로 넘쳤다
+                group.childForceExpandWidth = true;
+            }
 
-            Label("Btn_Retreat", $"전군 후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
-            Label("Btn_Advance", $"전군 전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
+            Label("Btn_Retreat", Cmd("전군 후퇴", Hotkeys.Act.Retreat));
+            Label("Btn_Advance", Cmd("전군 전진", Hotkeys.Act.Advance));
             // 전체 버티기 단추는 쓰지 않는다. 갈래는 위의 큰 두 칸에서 고르고, 버티기는 거점을 눌러서 한다.
             if (ui.TryGetValue("Btn_Siege", out var siege)) siege.gameObject.SetActive(false);
             if (panel.Find("LaneRow") == null) BuildLanes(panel, row);
@@ -356,7 +390,7 @@ public class UILayout : MonoBehaviour
                 area.anchorMax = Vector2.one;
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
-                label.text = $"전군 버티기{Hotkeys.Key(Hotkeys.Act.Hold)}";
+                label.text = Cmd("전군 버티기", Hotkeys.Act.Hold);
                 label.enableAutoSizing = true;
                 label.fontSizeMin = 14f;
                 label.fontSizeMax = 24f;
@@ -364,6 +398,14 @@ public class UILayout : MonoBehaviour
                 label.color = new Color32(36, 34, 44, 255);
                 label.raycastTarget = false;
                 BuildTower(panel, row);
+            }
+            foreach (Transform child in row)
+            {
+                var size = child.GetComponent<LayoutElement>();
+                if (size == null) size = child.gameObject.AddComponent<LayoutElement>();
+                size.minWidth = 0f;
+                size.preferredWidth = 1f; // 남는 폭을 똑같이 나눈다
+                size.flexibleWidth = 1f;
             }
         }
     }
@@ -530,6 +572,13 @@ public class UILayout : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
             if (ArmySquads.IsArmy(u) && ((Vector2)(u.transform.position - Watchtower.At(0))).sqrMagnitude < 25f) count++;
         return count;
+    }
+
+    // 좁은 단추에 한 줄로 쓰면 글자가 작아지므로 단축키는 아랫줄에 둔다.
+    private static string Cmd(string name, Hotkeys.Act act)
+    {
+        string key = Hotkeys.Key(act).Trim();
+        return key.Length > 0 ? $"{name}\n<size=75%>{key}</size>" : name;
     }
 
     private void Label(string button, string text)
@@ -846,7 +895,15 @@ public class UILayout : MonoBehaviour
             int rows = 0;
             for (int i = 0; i < workerRows.childCount; i++)
                 if (workerRows.GetChild(i).gameObject.activeSelf) rows++;
-            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, 60f + rows * DASHBOARD_ROW) : DASHBOARD_FOLDED);
+            // 줄이 창 아래로 흘러 대기 줄을 덮었다. 줄 높이를 정해 주고 창을 그만큼 키운다. 거점이 많으면 줄을 낮춘다.
+            float screen = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
+            float tall = Mathf.Clamp((screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE) / Mathf.Max(1, rows), 56f, 84f);
+            for (int i = 0; i < workerRows.childCount; i++)
+            {
+                var line = (RectTransform)workerRows.GetChild(i);
+                if (line.gameObject.activeSelf && Mathf.Abs(line.sizeDelta.y - tall) > 0.5f) line.sizeDelta = new Vector2(line.sizeDelta.x, tall);
+            }
+            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, DASHBOARD_EDGE + rows * tall) : DASHBOARD_FOLDED);
             var list = workerRows.GetComponent<CanvasGroup>();
             if (list == null) list = workerRows.gameObject.AddComponent<CanvasGroup>();
             list.alpha = workersOpen ? 1f : 0f;
@@ -888,10 +945,10 @@ public class UILayout : MonoBehaviour
     private void RefreshCommands()
     {
         if (TacticalCommandManager.I == null) return;
-        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"전군 버티기{Hotkeys.Key(Hotkeys.Act.Hold)}", $"버티는 중{Hotkeys.Key(Hotkeys.Act.Hold)}");
+        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), Cmd("전군 버티기", Hotkeys.Act.Hold), Cmd("버티는 중", Hotkeys.Act.Hold));
         // 설정에서 단축키를 바꾸면 단추의 글자도 바로 따라간다.
-        Label("Btn_Retreat", $"전군 후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
-        Label("Btn_Advance", $"전군 전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
+        Label("Btn_Retreat", Cmd("전군 후퇴", Hotkeys.Act.Retreat));
+        Label("Btn_Advance", Cmd("전군 전진", Hotkeys.Act.Advance));
         RefreshLanes();
         RefreshTower();
         RefreshTodo();

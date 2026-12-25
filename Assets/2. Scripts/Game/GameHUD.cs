@@ -1021,6 +1021,8 @@ public class GameHUD : MonoBehaviour
     {
         if (rect.y < 66f + guideHeight + 4f || rect.yMax > ScreenFit.Safe.height / scale - 4f) return true;
         if (MiniMap.Visible && rect.Overlaps(MiniMap.Area)) return true;
+        Vector2 low = ScreenFit.ToScreen(rect.x, rect.yMax), high = ScreenFit.ToScreen(rect.xMax, rect.y);
+        if (UILayout.OverWindow(Rect.MinMaxRect(low.x, low.y, high.x, high.y))) return true;
         var events = EventSystem.current;
         if (events == null) return false;
         var probe = new PointerEventData(events);
