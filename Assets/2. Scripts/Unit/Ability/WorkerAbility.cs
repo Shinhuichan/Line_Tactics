@@ -711,6 +711,8 @@ public class WorkerAbility : UnitAbility
     public void SetStateToMine(ResourceType type)
     {
         if (currentState == WorkerState.Building) return;
+        // BOT의 일꾼도 한 명씩 철·기름을 맡는다. 배달 뒤에 거점 명령으로 되돌아가지 않는다.
+        if (owner.mate || !WorkerPost.Manual(owner.tag)) job = type == ResourceType.Oil ? 2 : 1;
 
         owner.isManualMove = true;
 
