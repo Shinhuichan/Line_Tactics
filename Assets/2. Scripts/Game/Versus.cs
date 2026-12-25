@@ -76,6 +76,35 @@ public static partial class Versus
     private static string Num(float v) => v.ToString("0.##", CultureInfo.InvariantCulture);
     private static float Num(string s) => float.TryParse(s, NumberStyles.Float, CultureInfo.InvariantCulture, out float v) ? v : 0f;
 
+    // ───────── 핑 ─────────
+    // 이 화면의 사람이 앉은 자리
+    public static int OwnSeat => Me == Side.Guest ? mySeat : 0;
+
+    public static void SendPing(int kind, Vector2 at)
+    {
+        if (!Active || Watching || Over) return;
+        if (Relay(NetCommand.Kind.Ping, kind, Mathf.RoundToInt(at.x * 10f), Mathf.RoundToInt(at.y * 10f).ToString(CultureInfo.InvariantCulture))) return;
+        Ping(0, kind, at);
+    }
+
+    // 방장: 볼 사람에게만 나눠 준다. 탈락한 자리도 말은 할 수 있다. at은 방장 화면의 좌표
+    private static void Ping(int seat, int kind, Vector2 at)
+    {
+        if (kind < 0 || kind >= Pings.Words.Length || Mathf.Abs(at.x) > 100f || Mathf.Abs(at.y) > 100f) return;
+        if (!Pings.Allow(seat, Time.unscaledTime))
+        {
+            ToastSeat(seat, $"핑은 {Pings.WINDOW:0}초에 {Pings.PER_WINDOW}번까지입니다");
+            return;
+        }
+        for (int to = 0; to < Seats.COUNT; to++)
+        {
+            if (!Pings.Shown(kind, seat, to)) continue;
+            if (to == 0) Pings.Add(kind, seat, at);
+            else if (Room != null && Room.Has(to)) Room.ToSeat(to, $"PING {kind} {seat} {Num(at.x)} {Num(at.y * (to % 2 == 1 ? -1f : 1f))}", true);
+        }
+        if (Room != null) Room.ToWatchers($"PING {kind} {seat} {Num(at.x)} {Num(at.y)}");
+    }
+
     // ───────── 일시정지와 끊김 ─────────
     public const int PAUSES = 3;
     public const float PAUSE_LIMIT = 30f, WAIT_LIMIT = 30f, REDIAL = 2f;
@@ -285,6 +314,7 @@ public static partial class Versus
     private static void StartPending()
     {
         pending = false;
+        Pings.Reset();
         Me = pendingSide;
         mySeat = pendingSeat;
         Seats.Reset();
@@ -329,6 +359,7 @@ public static partial class Versus
     {
         matchId++;
         SurrenderVote.Reset();
+        Pings.Reset();
         lanes[0] = lanes[1] = LaneMap.LEFT;
         if (Room.TeamGame)
         {
@@ -506,6 +537,13 @@ public static partial class Versus
     // 그 자리의 사람이 보낸 명령을 그 자리에서 실행한다. 정지는 편의 대표만 하고, 2대2 항복은 두 자리가 투표한다.
     private static void Execute(int seat, NetCommand command)
     {
+        if (command.kind == NetCommand.Kind.Ping)
+        {
+            // 상대 PC의 화면은 위아래가 뒤집혀 있을 수 있다.
+            if ((seat != 1 || Seats.Human[1]) && int.TryParse(command.id, out int high))
+                Ping(seat, command.number, new Vector2(command.extra * 0.1f, high * 0.1f * (seat % 2 == 1 ? -1f : 1f)));
+            return;
+        }
         if (Seats.IsMate(seat) && command.kind == NetCommand.Kind.Pause)
         {
             ToastSeat(seat, "일시정지는 편의 대표만 할 수 있습니다");
@@ -578,6 +616,10 @@ public static partial class Versus
                     if (!Active || part.Length < 4 || !int.TryParse(part[1], out int kind)) break;
                     Vector3? from = part.Length >= 6 ? new Vector3(Num(part[4]), Num(part[5]), 0f) : (Vector3?)null;
                     Signals.Raise((Signals.Kind)kind, new Vector3(Num(part[2]), Num(part[3]), 0f), from);
+                    break;
+                case "PING":
+                    if (Active && part.Length == 5 && int.TryParse(part[1], out int ping) && int.TryParse(part[2], out int sender))
+                        Pings.Add(ping, sender, new Vector2(Num(part[3]), Num(part[4])));
                     break;
                 case "TOAST":
                     if (Active && part.Length == 2 && Text(part[1], out string words)) Toast("Player", words);

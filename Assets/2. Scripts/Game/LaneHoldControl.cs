@@ -70,7 +70,8 @@ public class LaneHoldControl : MonoBehaviour
     private void Update()
     {
         if (GameManager.I == null || GameManager.I.IsGameOver || GameSettings.MenuOpen) return;
-        if (!Spectator.Locked)
+        bool pinged = PingClick();
+        if (!Spectator.Locked && !pinged)
         {
             if (Hotkeys.Down(Hotkeys.Act.HoldTop)) Press(LaneHold.Front(LaneMap.LEFT));
             if (Hotkeys.Down(Hotkeys.Act.HoldBottom)) Press(LaneHold.Front(LaneMap.RIGHT));
@@ -84,6 +85,23 @@ public class LaneHoldControl : MonoBehaviour
         Tag();
         // 연결 길은 열리기 전에는 흐리게 보인다.
         if (link != null) link.color = Spectator.Active || RoadPath.CrossOpen("Player") ? Color.white : new Color(0.72f, 0.72f, 0.72f, 0.7f);
+    }
+
+    // 핑: "핑" 단추를 누른 뒤, 또는 Alt를 누른 채 전장을 누른다. 그 누름은 다른 조작에 쓰지 않는다.
+    private bool PingClick()
+    {
+        if (!Pings.Usable) return false;
+        bool left = TouchInput.Clicked, right = TouchInput.AltClicked;
+        if (!left && !right) return false;
+        bool alt = Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt);
+        bool busy = Pings.Armed || Pings.Choosing.HasValue;
+        if (!busy && !(alt && left)) return false;
+        // 단추와 작은 지도는 저마다 처리한다.
+        if (MiniMap.Blocks(Input.mousePosition) || HudBlock.Over(Input.mousePosition) || Camera.main == null) return true;
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return true;
+        if (right || Pings.Choosing.HasValue && !alt) Pings.Cancel();
+        else Pings.Open(Camera.main.ScreenToWorldPoint(Input.mousePosition));
+        return true;
     }
 
     // 왼쪽: 버티기, 오른쪽: 생산 집결지
