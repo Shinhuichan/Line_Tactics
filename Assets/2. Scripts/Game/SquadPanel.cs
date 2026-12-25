@@ -380,13 +380,13 @@ public class SquadPanel : MonoBehaviour
                           : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
                           : slot.order == ArmySquads.Order.Watch ? (AtTower(i) ? "감시탑 지킴" : "감시탑 가는 중")
-                          : total > 0 ? "전체 명령 따름" : "여기에 끌어 놓기";
+                          : total > 0 ? "전군 명령 따름" : "여기에 끌어 놓기";
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             int joining = UnitController.Joining(i);
             if (joining > 0) status += $" (합류 {joining})";
             if (fighting) card.title.text += " · 교전";
             // 공중을 칠 수 있는 인원. 상태 줄이 비어 있을 때만 적는다.
-            if (total > 0 && slot.order == ArmySquads.Order.None && held == 0 && joining == 0) status = antiAir > 0 ? $"대공 {antiAir} · 전체 명령" : "대공 0 · 전체 명령";
+            if (total > 0 && slot.order == ArmySquads.Order.None && held == 0 && joining == 0) status = antiAir > 0 ? $"대공 {antiAir} · 전군 명령" : "대공 0 · 전군 명령";
             card.status.text = status;
             card.tower.SetActive(open);
             card.status.rectTransform.sizeDelta = new Vector2(open ? CARD - 74f : CARD - 8f, 24f);

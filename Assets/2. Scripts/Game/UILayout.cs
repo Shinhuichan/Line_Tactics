@@ -326,8 +326,8 @@ public class UILayout : MonoBehaviour
             var group = row.GetComponent<HorizontalLayoutGroup>();
             if (group != null) group.padding = new RectOffset(0, 0, 0, 0);
 
-            Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
-            Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
+            Label("Btn_Retreat", $"전군 후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
+            Label("Btn_Advance", $"전군 전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
             // 전체 버티기 단추는 쓰지 않는다. 갈래는 위의 큰 두 칸에서 고르고, 버티기는 거점을 눌러서 한다.
             if (ui.TryGetValue("Btn_Siege", out var siege)) siege.gameObject.SetActive(false);
             if (panel.Find("LaneRow") == null) BuildLanes(panel, row);
@@ -356,7 +356,7 @@ public class UILayout : MonoBehaviour
                 area.anchorMax = Vector2.one;
                 area.offsetMin = area.offsetMax = Vector2.zero;
                 if (font != null) label.font = font;
-                label.text = $"버티기{Hotkeys.Key(Hotkeys.Act.Hold)}";
+                label.text = $"전군 버티기{Hotkeys.Key(Hotkeys.Act.Hold)}";
                 label.enableAutoSizing = true;
                 label.fontSizeMin = 14f;
                 label.fontSizeMax = 24f;
@@ -888,10 +888,10 @@ public class UILayout : MonoBehaviour
     private void RefreshCommands()
     {
         if (TacticalCommandManager.I == null) return;
-        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"버티기{Hotkeys.Key(Hotkeys.Act.Hold)}", $"버티는 중{Hotkeys.Key(Hotkeys.Act.Hold)}");
+        Command("Btn_Hold", LaneHold.IsHeld(TacticalCommandManager.I.currentLane), $"전군 버티기{Hotkeys.Key(Hotkeys.Act.Hold)}", $"버티는 중{Hotkeys.Key(Hotkeys.Act.Hold)}");
         // 설정에서 단축키를 바꾸면 단추의 글자도 바로 따라간다.
-        Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
-        Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
+        Label("Btn_Retreat", $"전군 후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
+        Label("Btn_Advance", $"전군 전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
         RefreshLanes();
         RefreshTower();
         RefreshTodo();
