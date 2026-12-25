@@ -196,9 +196,12 @@ public sealed class NetRoom : IDisposable
     }
 
     // ───────── 대기실 ─────────
+    public const int RANDOM_RACE = 3; // 무작위: 시작할 때 방장이 뽑는다. 그전에는 상대에게 알리지 않는다
+    private static readonly Random draw = new Random();
+    private static int Drawn(int race) => race == RANDOM_RACE ? draw.Next(3) : race;
     public void PickRace(int race)
     {
-        if (!Alive || Revealed || MyReady || Me == Role.Watcher || race < 0 || race > 2 || !Captain(Seat)) return;
+        if (!Alive || Revealed || MyReady || Me == Role.Watcher || race < 0 || race > RANDOM_RACE || !Captain(Seat)) return;
         MyRace = race;
         if (Me == Role.Guest) ToHost("RACE " + race);
         else Refresh();
@@ -285,8 +288,8 @@ public sealed class NetRoom : IDisposable
         Compact();
         var rival = At(1);
         if (rival != null && rival.race < 0) return;
-        HostRace = MyRace;
-        GuestRace = rival != null ? rival.race : BotRivalRace >= 0 ? BotRivalRace : new Random().Next(3);
+        HostRace = Drawn(MyRace);
+        GuestRace = rival != null ? Drawn(rival.race) : BotRivalRace >= 0 ? BotRivalRace : draw.Next(3);
         Refresh();
         Revealed = true;
         begun = false;
@@ -625,7 +628,7 @@ public sealed class NetRoom : IDisposable
         switch (part[0])
         {
             case "RACE":
-                if (Revealed || peer.ready || first < 0 || first > 2) break;
+                if (Revealed || peer.ready || first < 0 || first > RANDOM_RACE) break;
                 peer.race = first;
                 Refresh();
                 break;

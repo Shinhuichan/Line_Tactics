@@ -17,6 +17,7 @@ public class VersusIntro : MonoBehaviour
 
     private float time;
     private bool built;
+    private int waited;
     private RectTransform left, right, flash, bar, stage;
     private TextMeshProUGUI versus;
 
@@ -37,6 +38,8 @@ public class VersusIntro : MonoBehaviour
     {
         var game = GameManager.I;
         if (game == null || !game.isGameStarted || Ltk.Font == null) { Finish(); return; }
+        // 2대2는 팀원의 종족이 정해지도록 한 프레임 기다렸다가 만든다.
+        if (!built && LaneMap.Team && waited++ < 1) { Time.timeScale = 0f; return; }
         if (!built) Build();
         float before = time;
         time += Mathf.Min(Time.unscaledDeltaTime, 0.05f);

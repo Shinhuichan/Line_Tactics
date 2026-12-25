@@ -32,7 +32,8 @@ public class TeamMate : MonoBehaviour
     }
     public Vector3 Goal => goal;
     public bool Attacking => attacking;
-    public UnitRace Race => race;
+    // 상대 PC와 준비 전에는 편의 종족으로 본다.
+    public UnitRace Race => ready || GameManager.I == null ? race : team == "Player" ? GameManager.I.playerRace : GameManager.I.enemyRace;
     public string PlanName => plan != null ? plan.name : "";
     // 관전 정보판이 읽는 값
     public int Used { get; private set; }
