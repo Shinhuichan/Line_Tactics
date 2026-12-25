@@ -477,6 +477,8 @@ public class Protect : MonoBehaviour
         return found.Count == 0 ? null : found[random.Next(found.Count)];
     }
 
+    private static readonly string[] WaveNames = { "검은 행군", "붉은 나팔", "강철 파도", "불타는 밤", "마지막 새벽" };
+
     private void Boss()
     {
         var list = Roster(GameManager.I.enemyRace).FindAll(u => !u.isFlyingUnit);
@@ -487,6 +489,9 @@ public class Protect : MonoBehaviour
         unit.protectRole = BOSS;
         unit.Enlarge(1.7f);
         attackers.Add(unit);
+        // 큰 공세마다 이름과 뿔나팔
+        ModeStage.Announce($"제{bosses}공세 · {WaveNames[(bosses - 1) % WaveNames.Length]}", "대장이 앞장섰습니다. 쓰러뜨리면 지원을 받습니다");
+        Signals.Raise(Signals.Kind.Wave, unit.transform.position);
     }
 
     // ───────── 대장을 잡은 지원 ─────────

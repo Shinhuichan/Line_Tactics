@@ -113,6 +113,7 @@ public static class Modes
 
     // ── 경기 ─────────────────────────────
     private static int playingStep;
+    public static int Stage => playingStep; // 지금(방금) 치른 원정의 차례
 
     private static int protectRace, protectEnemy;
 

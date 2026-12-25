@@ -729,7 +729,18 @@ public class GameHUD : MonoBehaviour
         var places = BaseController.activeBases.FindAll(b => b != null && b.CompareTag("Enemy") && (!FogView.Active || FogOfWar.Knows(0, b)));
         bool air = Scouting.Seen.Exists(e => e.flying);
         float left = (width - W) * 0.5f, top = 130f;
-        float tall = 96f + Mathf.Max(1, rows) * ROW + (places.Count > 0 ? 34f : 0f) + (air ? 62f : 0f);
+        // 건물 단추는 이름 길이에 맞추고, 줄이 넘치면 다음 줄로 내린다.
+        places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost));
+        var spots = new List<Rect>(); // 창 왼쪽과 첫 건물 줄을 기준으로 한 자리
+        float px = 126f, py = 0f;
+        for (int i = 0; i < places.Count && i < 8; i++)
+        {
+            float w = Mathf.Min(W - 138f, Mathf.Max(100f, GUI.skin.button.CalcSize(new GUIContent(BaseNames.Of(places[i]))).x + 20f));
+            if (px + w > W - 12f) { px = 126f; py += 34f; }
+            spots.Add(new Rect(px, py, w, 30f));
+            px += w + 6f;
+        }
+        float tall = 96f + Mathf.Max(1, rows) * ROW + (spots.Count > 0 ? py + 34f : 0f) + (air ? 62f : 0f);
         var area = new Rect(left, top, W, tall);
         HudBlock.Add(area);
         GUI.Box(area, "");
@@ -756,11 +767,10 @@ public class GameHUD : MonoBehaviour
         if (places.Count > 0)
         {
             GUI.Label(new Rect(left + 16f, y + 2f, 110f, 30f), $"{Sides.Color(1)} 건물");
-            places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost));
-            for (int i = 0; i < places.Count && i < 5; i++)
-                if (HudBlock.Button(new Rect(left + 126f + i * 124f, y, 120f, 30f), BaseNames.Of(places[i])))
+            for (int i = 0; i < spots.Count; i++)
+                if (HudBlock.Button(new Rect(left + spots[i].x, y + spots[i].y, spots[i].width, spots[i].height), BaseNames.Of(places[i])))
                     LookAt(places[i].transform.position.y, places[i].transform.position.x);
-            y += 34f;
+            y += py + 34f;
         }
         if (air)
         {
@@ -993,7 +1003,8 @@ public class GameHUD : MonoBehaviour
         for (int i = 0; i < 8 && Covers(rect); i++) rect.y -= 46f;          // 다른 창과 겹치면 위로 비킨다
         Color old = GUI.color;
         GUI.color = new Color(1f, 0.45f, 0.4f);
-        if (HudBlock.Button(rect, $"{(left ? "◀" : "▶")} {BaseNames.Of(b)} 공격받음")) LookAt(b.transform.position.y, b.transform.position.x);
+        string warning = $"{(left ? "◀" : "▶")} {BaseNames.Of(b)} 공격받음";
+        if (HudBlock.Button(rect, warning, Fit(GUI.skin.button, warning, rect.width - 20f))) LookAt(b.transform.position.y, b.transform.position.x);
         GUI.color = old;
     }
 
@@ -1616,8 +1627,10 @@ public class GameHUD : MonoBehaviour
         float last = -100f;
         foreach (var m in list)
             if (m.text.Contains(" 교전, ") && Mathf.Abs(m.at - last) > 0.01f) { fights++; last = m.at; }
-        GUI.Label(new Rect(box.x, box.y + 124f, box.width, 30f),
-                  $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 {Spectator.SideName(0)}, 오른쪽 {Spectator.SideName(1)}" + (tape ? "   시각을 누르면 다시 보기" : "   ▶를 누르면 그 자리"), time);
+        // 양쪽 이름은 윗줄에 이미 있다. 오른쪽의 "연구 빼기" 단추를 비운 자리에 맞춰 적는다.
+        string summary = $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   " + (tape ? "시각을 누르면 다시 보기" : "▶를 누르면 그 자리");
+        var room = new Rect(box.x + 16f, box.y + 122f, box.width - 180f, 30f);
+        GUI.Label(room, summary, Fit(time, summary, room.width));
         // 교전은 끝난 뒤에 적히므로 시작 시각으로 다시 줄 세운다.
         if (timelineBrief) list.Sort((p, q) => p.at.CompareTo(q.at)); // 거른 목록은 복사본이라 매번 세운다
         else if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }

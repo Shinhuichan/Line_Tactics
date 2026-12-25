@@ -630,6 +630,7 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Recover: if (OnScreen(position)) PlayAt(recovered, 0.3f, position); break;
             case Signals.Kind.Joined: Play(joined, 0.5f); break;
             case Signals.Kind.Ping: Play(chime, 0.6f); break;
+            case Signals.Kind.Wave: Play(horn, 0.6f); break;
             case Signals.Kind.Retreat:
                 Play(retreat, 0.5f);
                 marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.55f, 0.8f, 1f)), life = 1.6f, bounce = true, at = position });
