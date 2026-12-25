@@ -106,7 +106,12 @@ public class NecromancerAbility : UnitAbility
         {
             foreach (var skel in mySkeletons)
             {
-                if (skel != null) skel.CommandAttack(enemy, useSpeedBuff, skeletonSpeedMultiplier);
+                if (skel == null) continue;
+                // 때릴 수 없는 적(공중)은 쫓지 않고 주인을 따른다.
+                var foe = enemy.GetComponent<UnitController>();
+                var body = skel.GetComponent<UnitController>();
+                if (foe != null && body != null && !body.CanHit(foe)) skel.forcedTarget = null;
+                else skel.CommandAttack(enemy, useSpeedBuff, skeletonSpeedMultiplier);
             }
         }
         else
@@ -124,6 +129,7 @@ public class NecromancerAbility : UnitAbility
         if (enemy != null)
         {
             owner.isManualMove = true; 
+            owner.StopMoving(); // 앞서 가던 속도가 남으면 물러나는 걸음과 맞서 제자리에서 떤다.
 
             // 테두리 거리 계산 로직 (기존 유지)
             Vector3 enemyPos = enemy.transform.position;
@@ -140,7 +146,7 @@ public class NecromancerAbility : UnitAbility
                 Vector3 dir = (transform.position - enemy.transform.position).normalized;
                 owner.MoveTo(transform.position + dir * 3.0f);
             }
-            else if (dist > owner.attackRange - 0.1f)
+            else if (dist > Mathf.Max(owner.attackRange - 0.1f, safeDistance + 0.5f))
             {
                 owner.MoveTo(enemyPos);
             }

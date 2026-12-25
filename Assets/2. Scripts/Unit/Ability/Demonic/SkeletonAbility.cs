@@ -42,6 +42,8 @@ public class SkeletonAbility : UnitAbility
             return;
         }
 
+        owner.StopMoving(); // 이동은 아래의 MoveTo만 한다.
+
         // 1. 강제 타겟(적)이 있는 경우 - 공격 이동
         if (forcedTarget != null && forcedTarget.activeInHierarchy && !masterUnit.Obeying) // 주인이 명령대로 가면 따라간다
         {

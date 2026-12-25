@@ -18,6 +18,22 @@ public partial class UnitController
             return;
         }
 
+        // 능력이 이동을 맡은 동안(주술병의 거리 조절, 주인을 따르는 해골병)에는 끼어들지 않는다. 같이 움직이면 제자리에서 떤다.
+        if (isManualMove)
+        {
+            StopMoving();
+            var near = FindBestTarget();
+            if (near != null)
+            {
+                RotateTowards(near.transform.position);
+                Aim(near);
+                AttemptAttack(near);
+            }
+            return;
+        }
+        // 방패병은 앞줄이고, 주술병은 해골병을 데리고 나간다.
+        if (unitType == UnitType.Shielder || unitType == UnitType.Necromancer) { LabAdvance(); return; }
+
         // 치유와 지원 유닛은 앞줄을 따라간다.
         if (unitType == UnitType.Healer || UnitKinds.CannotAttack(unitType))
         {
