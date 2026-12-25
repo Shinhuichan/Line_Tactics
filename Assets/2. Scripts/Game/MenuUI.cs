@@ -66,7 +66,7 @@ public class MenuUI : MonoBehaviour
         corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(1f, 1f);
         corner.anchoredPosition = new Vector2(-10f, -56f);
         corner.sizeDelta = new Vector2(306f, 40f);
-        Ltk.Button(corner, 0f, 0f, 160f, 40f, "백과사전 (I)", Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), 18f);
+        Ltk.Button(corner, 0f, 0f, 160f, 40f, "백과사전" + Hotkeys.Key("I"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), 18f);
         Ltk.Button(corner, 166f, 0f, 140f, 40f, "설정" + Hotkeys.Key("Esc"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), 18f);
     }
 
@@ -75,6 +75,8 @@ public class MenuUI : MonoBehaviour
     private void Update()
     {
         CaptureKey();
+        // 휴대폰에서 위쪽 단추가 커지면 그만큼 아래로 내려 겹치지 않게 한다.
+        if (cornerBar != null) cornerBar.anchoredPosition = new Vector2(-10f, -56f * ScreenFit.Boost);
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);

@@ -833,15 +833,16 @@ public class GameHUD : MonoBehaviour
     {
         if (GameManager.I == null || GameSettings.MenuOpen) return; // 창이 열려 있으면 그 위에 그리지 않는다
         // UILayout의 캔버스와 같은 비율을 써서 좁은 화면에서도 서로 어긋나지 않게 한다.
-        scale = Mathf.Min(Screen.width / UILayout.Reference.x, Screen.height / UILayout.Reference.y);
-        GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
+        // 카메라 구멍을 비운 안전 영역의 왼쪽 위를 (0, 0)으로 삼는다.
+        scale = ScreenFit.HudScale;
+        GUI.matrix = ScreenFit.HudMatrix;
         if (UILayout.HudFont != null) GUI.skin.font = UILayout.HudFont;
         GUI.skin.button.fontSize = 20;
         GUI.skin.label.fontSize = 20;
         GUI.skin.box.fontSize = 20;
         GUI.skin.label.wordWrap = false;
-        float width = Screen.width / scale;
-        HudBlock.Begin(scale);
+        float width = ScreenFit.Safe.width / scale;
+        HudBlock.Begin();
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
         if (!GameManager.I.isGameStarted) { if (LobbyUI.Current == LobbyUI.Screens.Solo) DrawDifficulty(width); return; }
 
@@ -917,8 +918,9 @@ public class GameHUD : MonoBehaviour
         var style = new GUIStyle(GUI.skin.box) { fontSize = 18, alignment = TextAnchor.UpperLeft, wordWrap = false, padding = new RectOffset(12, 12, 8, 8) };
         var content = new GUIContent(text.ToString());
         Vector2 size = style.CalcSize(content);
-        float tall = Screen.height / scale;
-        float x = mouse.x / scale + 24f, y = (Screen.height - mouse.y) / scale + 24f;
+        float tall = ScreenFit.Safe.height / scale;
+        var finger = ScreenFit.ToHud(mouse);
+        float x = finger.x + 24f, y = finger.y + 24f;
         if (x + size.x > width - 8f) x -= size.x + 48f;
         if (y + size.y > tall - 8f) y -= size.y + 48f;
         GUI.Box(new Rect(x, y, size.x, size.y), content, style);
@@ -946,7 +948,7 @@ public class GameHUD : MonoBehaviour
         {
             if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position);
-            var rect = new Rect(at.x / scale - 85f, (Screen.height - at.y) / scale - 20f, 170f, 40f);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 85f, ScreenFit.ToHud(at).y - 20f, 170f, 40f);
             int count = SpawnManager.CastleCount(b);
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
@@ -966,14 +968,14 @@ public class GameHUD : MonoBehaviour
             bool mine = seg.Occupied && seg.work.CompareTag("Player");
             if (!mine && !RoadWorks.CanBuild("Player", seg)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at);
-            var rect = new Rect(at.x / scale - 60f, (Screen.height - at.y) / scale - 20f, 120f, 40f);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 60f, ScreenFit.ToHud(at).y - 20f, 120f, 40f);
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
             GUI.Box(rect, mine ? "X 철거" : $"▼ {name}");
             GUI.color = old;
         }
         var data = RoadWorks.DataOf(GameManager.I.playerRace);
-        if (data != null) GUI.Box(new Rect((Screen.width / scale - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
+        if (data != null) GUI.Box(new Rect((width - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
     }
 
     // 하나라도 풀려 있으면 모두 버티고, 모두 버티는 중이면 모두 푼다.
@@ -994,7 +996,7 @@ public class GameHUD : MonoBehaviour
         Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position);
         if (at.x >= 0f && at.x <= Screen.width && at.y >= 0f && at.y <= Screen.height) return;
         bool left = at.x < Screen.width * 0.5f;
-        float y = Mathf.Clamp((Screen.height - at.y) / scale, 330f, 620f);
+        float y = Mathf.Clamp(ScreenFit.ToHud(at).y, 330f, 620f);
         var rect = new Rect(left ? 210f : width - 330f, y, 320f, 40f); // 왼쪽 끝은 건설 버튼 자리
         for (int i = 0; i < 8 && Covers(rect); i++) rect.y -= 46f;          // 다른 창과 겹치면 위로 비킨다
         Color old = GUI.color;
@@ -1008,7 +1010,7 @@ public class GameHUD : MonoBehaviour
 
     private bool Covers(Rect rect)
     {
-        if (rect.y < 66f + guideHeight + 4f || rect.yMax > Screen.height / scale - 4f) return true;
+        if (rect.y < 66f + guideHeight + 4f || rect.yMax > ScreenFit.Safe.height / scale - 4f) return true;
         if (MiniMap.Visible && rect.Overlaps(MiniMap.Area)) return true;
         var events = EventSystem.current;
         if (events == null) return false;
@@ -1017,7 +1019,7 @@ public class GameHUD : MonoBehaviour
         {
             float x = i == 4 ? rect.center.x : i % 2 == 0 ? rect.x : rect.xMax;
             float y = i == 4 ? rect.center.y : i < 2 ? rect.y : rect.yMax;
-            probe.position = new Vector2(x * scale, Screen.height - y * scale);
+            probe.position = ScreenFit.ToScreen(x, y);
             hits.Clear();
             events.RaycastAll(probe, hits);
             // 월드에 놓인 체력바 같은 것은 빼고 화면에 고정된 창만 따진다.
@@ -1043,7 +1045,7 @@ public class GameHUD : MonoBehaviour
             if (spot == null || spot.isOccupied || !spot.Allows("Player") || TeamMate.Owns(spot) || string.IsNullOrEmpty(spot.owner) && !ArmyAt(spot.transform.position)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(spot.transform.position);
             if (at.x < 0f || at.x > Screen.width) continue;
-            var rect = new Rect(at.x / scale - 120f, (Screen.height - at.y) / scale - 22f, 240f, 44f);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 120f, ScreenFit.ToHud(at).y - 22f, 240f, 44f);
             if (Covers(rect)) continue;
             bool afford = ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
             GUI.enabled = afford;
@@ -1066,7 +1068,7 @@ public class GameHUD : MonoBehaviour
             var work = seg.work;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at + Camera.main.transform.up * 2.4f);
             if (at.x < 0f || at.x > Screen.width) continue;
-            var rect = new Rect(at.x / scale - 90f, (Screen.height - at.y) / scale - 36f, 180f, 32f);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 90f, ScreenFit.ToHud(at).y - 36f, 180f, 32f);
             if (Covers(rect)) continue;
             string text = work.BeingBuilt ? $"짓는 중 {work.BuildPercent}%" : work.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림";
             GUI.Box(rect, text);
@@ -1092,11 +1094,11 @@ public class GameHUD : MonoBehaviour
             if (at.x < 0f || at.x > Screen.width) continue;
             bool on = LaneHold.IsHeld(b);
             float tall = TouchInput.Active ? 52f : 36f;
-            var rect = new Rect(at.x / scale - 80f, (Screen.height - at.y) / scale - tall * 0.5f, 160f, tall);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 80f, ScreenFit.ToHud(at).y - tall * 0.5f, 160f, tall);
             if (Covers(rect))
             {
                 Vector3 below = Camera.main.WorldToScreenPoint(b.transform.position - Camera.main.transform.up * (b.isOutpost ? 4.8f : 6.4f));
-                rect.y = (Screen.height - below.y) / scale - tall * 0.5f;
+                rect.y = ScreenFit.ToHud(below).y - tall * 0.5f;
                 if (Covers(rect)) continue;
             }
             Color old = GUI.color;
@@ -1183,7 +1185,7 @@ public class GameHUD : MonoBehaviour
         }
         if (watching) return;
         if (HudBlock.Button(new Rect(width - 386f, 10f, 130f, Bar), Versus.PausedBy == 0 ? "계속" : $"정지 ({Versus.PausesLeft[0]})")) TimeManager.I.TogglePause();
-        if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+        if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : TouchInput.Active ? "수첩" : "수첩 O")) notebook = !notebook;
     }
 
     // 다시 보기의 위쪽 단추와 지금 시각
@@ -1279,7 +1281,7 @@ public class GameHUD : MonoBehaviour
     {
         if (Versus.Active) { DrawVersusBar(width); return; }
         string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
-        if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 34f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
+        if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 34f, 10f, 92f, Bar), notebook ? "[수첩]" : TouchInput.Active ? "수첩" : "수첩 O")) notebook = !notebook;
         // 눈에 잘 띄는 항복 단추. 잘못 누르지 않게 두 번 눌러야 한다.
         if ((!Spectator.Active || TeamOut.Watching) && !Arena.Enabled && Playing) // 2대2에서 탈락해 지켜볼 때도 항복할 수 있다
         {
@@ -1353,7 +1355,7 @@ public class GameHUD : MonoBehaviour
             var alert = alerts[i];
             if (Time.unscaledTime - alert.time > 6f || older-- > 0) continue;
             // 글자가 잘리지 않게 길이에 맞춰 넓히고, 화면보다 길면 두 줄로 접는다.
-            float screen = Screen.width / scale;
+            float screen = ScreenFit.Safe.width / scale;
             var style = new GUIStyle(GUI.skin.button) { wordWrap = true };
             var content = new GUIContent(alert.text);
             float wide = new GUIStyle(style) { wordWrap = false }.CalcSize(content).x + 32f;
@@ -1406,7 +1408,7 @@ public class GameHUD : MonoBehaviour
             $"O 정찰 수첩   Shift+F5~F8 화면 저장, F5~F8 이동\nShift+분대 칸: 대기 병력 전부 편성   교전 방식 {Hotkeys.Name(Hotkeys.Act.Stance)}: 자동, 집중, 분산   병력이 가 있는 빈 자리에는 거점 짓기 단추가 뜸";
         var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
         float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
-        float top = Mathf.Max(8f, (Screen.height / scale - tall - 60f) * 0.5f);
+        float top = Mathf.Max(8f, (ScreenFit.Safe.height / scale - tall - 60f) * 0.5f);
         HudBlock.Add(new Rect((width - 720f) * 0.5f, top, 720f, tall));
         GUI.Box(new Rect((width - 720f) * 0.5f, top, 720f, tall), help, sheet);
         if (HudBlock.Button(new Rect((width - 320f) * 0.5f, top + tall + 8f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }

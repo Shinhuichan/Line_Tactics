@@ -8,6 +8,7 @@ using UnityEngine.SceneManagement;
 public class HorizontalView : MonoBehaviour
 {
     public const float ROLL = 90f, SIZE = 28f, SHIFT = 6f, HALF_LENGTH = 50f;
+    private const float PHONE_SIZE = 1.07f, PHONE_SHIFT = 7.5f;
 
     private readonly Dictionary<Transform, float> heights = new Dictionary<Transform, float>();
 
@@ -23,14 +24,15 @@ public class HorizontalView : MonoBehaviour
         var view = Camera.main;
         if (view == null || !view.orthographic) return;
         view.transform.rotation = Quaternion.Euler(0f, 0f, ROLL);
-        view.orthographicSize = SIZE;
+        // 휴대폰은 조작 창을 키우므로 지도를 조금 작게, 위로 올려 아래 갈래가 가리지 않게 한다.
+        view.orthographicSize = ScreenFit.Phone ? SIZE * PHONE_SIZE : SIZE;
         var at = view.transform.position;
         // 화면 아래 조작 창에 아래 갈래가 가리지 않게 카메라를 화면 아래쪽(+x)으로 내린다.
-        view.transform.position = new Vector3(SHIFT, 0f, at.z);
+        view.transform.position = new Vector3(ScreenFit.Phone ? PHONE_SHIFT : SHIFT, 0f, at.z);
         var scroller = view.GetComponent<VerticalScrollCamera>();
         if (scroller != null)
         {
-            float room = Mathf.Max(0f, HALF_LENGTH - SIZE * view.aspect);
+            float room = Mathf.Max(0f, HALF_LENGTH - view.orthographicSize * view.aspect);
             scroller.minY = -room;
             scroller.maxY = room;
         }

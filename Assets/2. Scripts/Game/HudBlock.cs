@@ -6,14 +6,12 @@ using UnityEngine;
 public static class HudBlock
 {
     private static readonly List<Rect> areas = new List<Rect>(); // HUD 좌표
-    private static float scale = 1f;
     private static int frame = -10;
 
-    public static void Begin(float hudScale)
+    public static void Begin()
     {
         if (Event.current.type != EventType.Repaint) return;
         areas.Clear();
-        scale = Mathf.Max(0.01f, hudScale);
         frame = Time.frameCount;
     }
 
@@ -30,7 +28,7 @@ public static class HudBlock
     public static bool Over(Vector3 mouse)
     {
         if (Time.frameCount - frame > 2) return false;
-        var at = new Vector2(mouse.x / scale, (Screen.height - mouse.y) / scale);
+        var at = ScreenFit.ToHud(mouse);
         foreach (var area in areas)
             if (area.Contains(at)) return true;
         return false;

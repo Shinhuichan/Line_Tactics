@@ -530,6 +530,8 @@ public class UILayout : MonoBehaviour
     {
         if (!ui.TryGetValue("ResourceUI", out var panel)) return;
         panel.anchoredPosition = new Vector2(MARGIN, -MARGIN);
+        resources = panel.GetComponent<CanvasGroup>();
+        if (resources == null) resources = panel.gameObject.AddComponent<CanvasGroup>();
         foreach (var name in new[] { "Area_Iron", "Area_Oil" })
         {
             var row = ui.TryGetValue(name, out var area) ? area.GetComponent<HorizontalLayoutGroup>() : null;
@@ -769,9 +771,13 @@ public class UILayout : MonoBehaviour
         RefreshDynamic();
     }
 
+    private CanvasGroup resources;
+
     private void RefreshDynamic()
     {
         bool started = GameManager.I != null && GameManager.I.isGameStarted;
+        // 관전·다시 보기에는 내 자원 창이 관전 정보판과 겹치므로 감춘다.
+        if (resources != null) resources.alpha = Spectator.Active ? 0f : 1f;
         foreach (var group in inGameOnly)
         {
             if (group == null) continue;

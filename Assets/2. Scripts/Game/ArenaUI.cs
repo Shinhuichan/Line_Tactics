@@ -29,7 +29,9 @@ public class ArenaUI : MonoBehaviour
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
         stats = gameObject.AddComponent<StatsUI>();
         LoadChoices();
-        lobby = Ltk.Area(canvas.transform, 682f, 100f, 556f, 800f);
+        lobby = Ltk.Area(canvas.transform, 0f, 0f, 556f, 800f);
+        lobby.anchorMin = lobby.anchorMax = lobby.pivot = new Vector2(0.5f, 1f); // 넓은 화면에서도 가운데
+        lobby.anchoredPosition = new Vector2(0f, -100f);
         instance = this;
         score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);

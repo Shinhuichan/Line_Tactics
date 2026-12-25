@@ -110,9 +110,10 @@ public class LobbyUI : MonoBehaviour
     {
         if (root != null) Destroy(root.gameObject);
         root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
-        root.anchorMin = Vector2.zero; root.anchorMax = Vector2.one;
-        root.pivot = new Vector2(0.5f, 0.5f);
-        root.anchoredPosition = root.sizeDelta = Vector2.zero;
+        // 1920x1080 배치를 화면 가운데에 둔다. 가로로 긴 휴대폰에서 왼쪽으로 쏠리지 않는다.
+        root.anchorMin = root.anchorMax = root.pivot = new Vector2(0.5f, 0.5f);
+        root.anchoredPosition = Vector2.zero;
+        root.sizeDelta = UILayout.Reference;
     }
 
     private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
@@ -144,9 +145,9 @@ public class LobbyUI : MonoBehaviour
         }
 
         var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.17f, 0.2f, 0.19f, 1f), false).rectTransform;
-        back.anchorMin = Vector2.zero; back.anchorMax = Vector2.one;
-        back.pivot = new Vector2(0.5f, 0.5f);
-        back.anchoredPosition = back.sizeDelta = Vector2.zero;
+        back.anchorMin = back.anchorMax = back.pivot = new Vector2(0.5f, 0.5f);
+        back.anchoredPosition = Vector2.zero;
+        back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
 
         if (Current == Screens.Watch)
         {
