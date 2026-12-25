@@ -55,7 +55,9 @@ public static class FogOfWar
         Refresh();
         int x = Mathf.Clamp(Mathf.FloorToInt(position.x - MIN_X), 0, WIDTH - 1);
         int y = Mathf.Clamp(Mathf.FloorToInt(position.y - MIN_Y), 0, HEIGHT - 1);
-        return seen[team][y * WIDTH + x];
+        // 관전의 "두 편 합침"(FogView.BOTH)으로 물으면 어느 한 편이라도 보면 보이는 것이다.
+        int cell = y * WIDTH + x;
+        return team == FogView.BOTH ? seen[0][cell] || seen[1][cell] : seen[team][cell];
     }
 
     public static bool Sees(string tag, Vector3 position) => Sees(Team(tag), position);
