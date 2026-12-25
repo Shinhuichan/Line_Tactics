@@ -14,6 +14,9 @@ public class Feedback : MonoBehaviour
     private AudioClip fire, hiss, moan, holy, rip, ring, growl, fade, horn;
     private AudioClip slash, gong, stomp, gallop, thrust, spit, flap;
     private AudioSource drums, nature;
+    private AudioClip smash, kill;
+    private static Feedback instance;
+    private float nextShake;
     // 싸움에서 자주 겹치는 소리: 간격을 두고, 높낮이를 흩뜨린다.
     private readonly HashSet<AudioClip> combat = new HashSet<AudioClip>();
     private readonly Dictionary<UnitType, UnitRace> races = new Dictionary<UnitType, UnitRace>();
@@ -107,7 +110,13 @@ public class Feedback : MonoBehaviour
         thrust = Tone("thrust", 0.09f, 500f, 1500f, 0.6f);                    // 창
         spit = Tone("spit", 0.1f, 700f, 220f, 0.75f);                         // 데모닉의 뱉기
         flap = Echo(Tone("flap", 0.09f, 230f, 130f, 0.9f), 0.07f, 0.6f);      // 날것
-        foreach (var family in new[] { shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade,
+        smash = Echo(Punch(Tone("smash", 0.18f, 150f, 42f, 0.7f), 1f), 0.06f, 0.35f); // 크게 깎이는 타격
+        kill = Punch(Tone("kill", 0.11f, 900f, 180f, 0.45f), 0.7f);                 // 적을 쓰러뜨림
+        // 때리는 소리 앞머리에 낮은 울림과 짧은 파열음을 얹어 손맛을 더한다.
+        clang = Punch(clang, 0.55f); slash = Punch(slash, 0.45f); ring = Punch(ring, 0.45f); thrust = Punch(thrust, 0.55f);
+        rip = Punch(rip, 0.6f); bash = Punch(bash, 0.9f); gong = Punch(gong, 0.75f); stomp = Punch(stomp, 1f);
+        hit = Punch(hit, 0.6f); cannon = Punch(cannon, 0.9f); boom = Punch(boom, 1f); crash = Punch(crash, 1f);
+        foreach (var family in new[] { smash, kill, shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade,
                                        slash, gong, stomp, gallop, thrust, spit, flap })
         {
             // 높이를 바꾼 것 넷과 먼 곳에서 울리는 것 하나
@@ -129,6 +138,7 @@ public class Feedback : MonoBehaviour
         flag = Draw(32, (x, y) => (x >= 6 && x <= 8) || (x > 8 && y >= 18 && x - 8 <= 20 - Mathf.Abs(y - 24) * 3), new Vector2(0.22f, 0f));
         chevron = Draw(32, (x, y) => Mathf.Abs(y - (24 - Mathf.Abs(x - 16))) <= 3, new Vector2(0.5f, 0.5f));
         Signals.Raised += OnSignal;
+        instance = this;
     }
 
     private void OnDestroy()
@@ -149,15 +159,17 @@ public class Feedback : MonoBehaviour
     private void OnFallen(UnitController unit)
     {
         if (unit == null || !OnScreen(unit.transform.position)) return;
-        if (UnitKinds.IsWork(unit.unitType)) PlayAt(crumble, 0.55f, unit.transform.position);
-        else if (unit.unitType == UnitType.Bomber) PlayAt(boom, 0.6f, unit.transform.position);
+        if (UnitKinds.IsWork(unit.unitType)) { PlayAt(crumble, 0.55f, unit.transform.position); Jolt(0.15f); }
+        else if (unit.unitType == UnitType.Bomber) { PlayAt(boom, 0.7f, unit.transform.position); Jolt(0.3f); }
         else
         {
             // 쓰러지는 소리는 종족마다 다르다. 적의 것은 작게 낸다.
             bool mine = unit.CompareTag("Player");
             var race = RaceOf(unit.unitType);
             var clip = Heavy(unit.unitType) ? groan : race == UnitRace.Demonic ? growl : race == UnitRace.Angelic ? fade : thud;
-            PlayAt(clip, mine ? 0.3f : 0.17f, unit.transform.position);
+            PlayAt(clip, mine ? 0.34f : 0.2f, unit.transform.position);
+            if (!mine) PlayAt(kill, 0.22f, unit.transform.position);
+            if (Heavy(unit.unitType) || unit.monarch) { PlayAt(smash, 0.4f, unit.transform.position); Jolt(0.2f); }
         }
     }
 
@@ -271,6 +283,49 @@ public class Feedback : MonoBehaviour
         var clip = AudioClip.Create(source.name, data.Length, 1, source.frequency, false);
         clip.SetData(data, 0);
         return clip;
+    }
+
+    // 소리 앞에 낮은 울림(가슴을 치는 소리)과 아주 짧은 잡음(부딪히는 순간)을 섞는다.
+    private static AudioClip Punch(AudioClip source, float weight)
+    {
+        var data = new float[Mathf.Max(source.samples, source.frequency / 12)];
+        var from = new float[source.samples];
+        source.GetData(from, 0);
+        var random = new System.Random(3);
+        int thump = source.frequency / 14, click = source.frequency / 180;
+        float phase = 0f;
+        for (int i = 0; i < data.Length; i++)
+        {
+            float v = i < from.Length ? from[i] * 0.85f : 0f;
+            if (i < thump)
+            {
+                float t = i / (float)thump;
+                phase += Mathf.Lerp(130f, 55f, t) / source.frequency;
+                v += Mathf.Sin(phase * 2f * Mathf.PI) * (1f - t) * (1f - t) * 0.75f * weight * Mathf.Min(1f, i / 30f);
+            }
+            if (i < click) v += (float)(random.NextDouble() * 2.0 - 1.0) * (1f - i / (float)click) * 0.5f * weight;
+            data[i] = Mathf.Clamp(v, -1f, 1f);
+        }
+        var clip = AudioClip.Create(source.name, data.Length, 1, source.frequency, false);
+        clip.SetData(data, 0);
+        return clip;
+    }
+
+    // 시작 연출에서 두 아이콘이 부딪히는 순간
+    public static void Clash()
+    {
+        if (instance == null) return;
+        instance.Play(instance.boom, 0.75f);
+        instance.Play(instance.gong, 0.6f);
+        instance.Play(instance.clang, 0.6f);
+    }
+
+    // 화면 흔들림. 큰 싸움에서 계속 떨리지 않게 간격을 둔다.
+    private void Jolt(float power)
+    {
+        if (!GameSettings.ScreenShake || Time.unscaledTime < nextShake) return;
+        nextShake = Time.unscaledTime + 0.45f;
+        shake = Mathf.Max(shake, power);
     }
 
     // 같은 소리의 높이를 살짝 바꾼 것
@@ -484,7 +539,7 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
             case Signals.Kind.Shot: Stir(position); if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
-            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(SwingOf(Signals.Source), Heavy(Signals.Source) ? 0.2f : 0.09f, position); break;
+            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(SwingOf(Signals.Source), Heavy(Signals.Source) ? 0.28f : 0.13f, position); if (Signals.Source == UnitType.Giant || Signals.Source == UnitType.Gluttony) Jolt(0.08f); break;
             case Signals.Kind.Heal: if (OnScreen(position)) PlayAt(chime, 0.12f, position); break;
             case Signals.Kind.Queue: Play(queued, 0.3f); break;
             case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
@@ -512,10 +567,11 @@ public class Feedback : MonoBehaviour
                 break;
             case Signals.Kind.Capture: Play(fanfare, 0.5f); break;
             case Signals.Kind.Build: Play(hammer, 0.5f); break;
+            case Signals.Kind.Smash: if (OnScreen(position)) PlayAt(smash, 0.26f, position); break;
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
                 nextHit = Time.unscaledTime + 0.12f;
-                PlayAt(hit, 0.18f, position);
+                PlayAt(hit, 0.22f, position);
                 break;
         }
     }

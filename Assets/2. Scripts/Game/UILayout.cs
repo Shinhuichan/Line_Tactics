@@ -658,6 +658,7 @@ public class UILayout : MonoBehaviour
                 tag.textWrappingMode = TextWrappingModes.NoWrap;
                 tag.GetComponent<MeshRenderer>().sortingOrder = 100;
             }
+            if (GameManager.I == null || !GameManager.I.isGameStarted) { tag.text = ""; continue; } // 시작 전에는 건물 이름표도 감춘다
             bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
             if (!b.isConstructed) tag.text += $" (건설 {Mathf.Clamp(Mathf.FloorToInt(b.currentProgress * 100f), 0, 99)}%)";
@@ -777,7 +778,7 @@ public class UILayout : MonoBehaviour
     {
         bool started = GameManager.I != null && GameManager.I.isGameStarted;
         // 관전·다시 보기에는 내 자원 창이 관전 정보판과 겹치므로 감춘다.
-        if (resources != null) resources.alpha = Spectator.Active ? 0f : 1f;
+        if (resources != null) resources.alpha = Spectator.Active || !started ? 0f : 1f; // 종족을 고르는 화면에는 남기지 않는다
         foreach (var group in inGameOnly)
         {
             if (group == null) continue;

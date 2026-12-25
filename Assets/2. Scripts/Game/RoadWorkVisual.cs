@@ -51,7 +51,7 @@ public class RoadWorkVisual : MonoBehaviour
         if (button == null) button = GameObject.Find("LtkRoadWork");
         if (button == null) return;
         // 관전 중이거나 U 키로 숨긴 동안에는 UILayout이 꺼 둔 상태를 덮어쓰지 않는다.
-        if (Spectator.Active || GameHUD.Clean) return;
+        if (Spectator.Active || GameHUD.Clean || GameManager.I == null || !GameManager.I.isGameStarted) return;
         // 버튼은 종족을 고르기 전에 만들어지므로 이름은 여기서 맞춘다.
         // 이름과 가격만 두 줄로 적는다. 길면 줄을 바꾸지 않고 글자를 줄인다.
         var label = button.GetComponentInChildren<TMPro.TMP_Text>();

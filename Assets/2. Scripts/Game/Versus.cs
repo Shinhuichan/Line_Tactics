@@ -76,6 +76,49 @@ public static partial class Versus
     private static string Num(float v) => v.ToString("0.##", CultureInfo.InvariantCulture);
     private static float Num(string s) => float.TryParse(s, NumberStyles.Float, CultureInfo.InvariantCulture, out float v) ? v : 0f;
 
+    // ───────── 모두 로딩 후 시작 ─────────
+    // 모든 선수가 전장을 다 열 때까지 true. 그동안 시간이 멈추고 명령을 받지 않는다.
+    public static bool Loading { get; private set; }
+    public static float LoadLimit = 20f;   // 이만큼 기다려도 안 되면 그대로 시작한다(초)
+    private static float loadingFor;
+    private static bool reportedLoaded;
+
+    // 방장: 끊겼다 돌아온 자리에 지금 경기를 다시 알린다.
+    private static void Restart(int seat)
+    {
+        Room.ToSeat(seat, StartLine(seat));
+        if (!Loading) Room.ToSeat(seat, "GO");
+    }
+
+    private static void TickLoading(float dt)
+    {
+        if (!Loading) return;
+        loadingFor += dt;
+        if (Hosting)
+        {
+            if (!Room.AllLoaded && loadingFor < LoadLimit) return;
+            Loading = false;
+            Room.ToPlayers("GO");
+            return;
+        }
+        if (!reportedLoaded) { reportedLoaded = true; Room.ToHost("LOADED"); }
+        if (loadingFor >= LoadLimit + 5f) Loading = false;
+    }
+
+    // ───────── 프로필 아이콘 ─────────
+    // 화면 기준의 편("Player"가 내 편)과 자리의 아이콘 id. 사람이 아니거나 모르면 null
+    public static string IconOf(string team, bool mate)
+    {
+        if (Room == null) return null;
+        // 관전과 방장 화면에서 "Player"는 방장 편, 상대 편 참가자의 화면에서는 자기 편이다.
+        int side = team == "Enemy" ? 1 : 0;
+        if (Flipped) side = 1 - side;
+        // 팀원 자리에 앉은 사람의 화면에서는 우리 편 두 자리가 바뀌어 있다.
+        if (Me == Side.Guest && Seats.IsMate(mySeat) && side == mySeat % 2) mate = !mate;
+        string id = Room.IconOf(side + (mate ? 2 : 0));
+        return id.Length > 0 ? id : null;
+    }
+
     // ───────── 핑 ─────────
     // 이 화면의 사람이 앉은 자리
     public static int OwnSeat => Me == Side.Guest ? mySeat : 0;
@@ -117,7 +160,7 @@ public static partial class Versus
     // 멈춘 사람만 푼다. 한 사람이 세 번, 한 번에 30초까지.
     public static bool TogglePause(string team)
     {
-        if (!Hosting || Over || Waiting) return false;
+        if (!Hosting || Over || Waiting || Loading) return false;
         int index = team == "Enemy" ? 1 : 0;
         if (PausedBy == index) { Resume(); return true; }
         if (PausedBy >= 0) { Toast(team, "상대가 멈춘 동안에는 풀 수 없습니다"); return false; }
@@ -180,6 +223,10 @@ public static partial class Versus
         Me = Side.None;
         Room = null;
         pending = reloading = false;
+        Loading = false;
+        // 대전 시작 연출: 사람 자리의 아이콘을 쓰고, 모두의 로딩이 끝날 때까지 화면을 붙잡는다.
+        VersusIntro.Icon = IconOf;
+        VersusIntro.Wait = () => Active && Loading;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -333,6 +380,9 @@ public static partial class Versus
         PauseTime = WaitTime = sendIn = 0f;
         tick = 0;
         Voided = Received = false;
+        Loading = Me != Side.Watcher;
+        loadingFor = 0f;
+        reportedLoaded = false;
         Ending = Cause.Razed;
         voidWords = "";
         lostFor = redialIn = 0f;
@@ -473,6 +523,7 @@ public static partial class Versus
             Room.BotRivalRace = NetBots.Race[1];
         }
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
+        Room.SetIcon(Profile.Current);
         Room.Tick();
         if (Hosting) TickHost(dt);
         else if (Room.Me == NetRoom.Role.Host)
@@ -499,9 +550,11 @@ public static partial class Versus
         if (Voided) { Time.timeScale = 0f; return; }
         if (!Over)
         {
+            TickLoading(dt);
             while (Room.Commands.Count > 0 && !Over)
             {
                 var (seat, line) = Room.Commands.Dequeue();
+                if (Loading) continue;
                 if (NetCommand.TryDecode(line, out var command)) Execute(seat, command);
             }
             if (Over) return;
@@ -513,10 +566,10 @@ public static partial class Versus
                 WaitTime -= dt;
                 if (WaitTime <= 0f) { WaitTime = 0f; Ending = Cause.GuestLost; GameManager.I.OnGameEnd(true); return; }
             }
-            else if (Waiting) { WaitTime = 0f; Room.ToSeat(1, StartLine(1)); }
+            else if (Waiting) { WaitTime = 0f; Restart(1); }
             else if (PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
 
-            Time.timeScale = PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
+            Time.timeScale = Loading || PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
             if (Time.timeScale > 0f && RivalHuman)
             {
                 ArmySquads.Tick("Enemy");
@@ -576,7 +629,7 @@ public static partial class Versus
             else
             {
                 Seats.Take(seat);
-                Room.ToSeat(seat, StartLine(seat));
+                Restart(seat);
             }
         }
     }
@@ -593,6 +646,7 @@ public static partial class Versus
     private static void TickClient(float dt)
     {
         if (!Room.Alive && Active && !Over && !Voided && !Redial(dt)) return;
+        if (Active && !pending && Room.Alive) TickLoading(dt);
         string last = null;
         while (Room.Match.Count > 0)
         {
@@ -617,6 +671,7 @@ public static partial class Versus
                     Vector3? from = part.Length >= 6 ? new Vector3(Num(part[4]), Num(part[5]), 0f) : (Vector3?)null;
                     Signals.Raise((Signals.Kind)kind, new Vector3(Num(part[2]), Num(part[3]), 0f), from);
                     break;
+                case "GO": Loading = false; break;
                 case "PING":
                     if (Active && part.Length == 5 && int.TryParse(part[1], out int ping) && int.TryParse(part[2], out int sender))
                         Pings.Add(ping, sender, new Vector2(Num(part[3]), Num(part[4])));
@@ -714,6 +769,7 @@ public static partial class Versus
         {
             if (!Active || Over) return null;
             if (Voided) return voidWords;
+            if (Loading) return "모두의 준비를 기다립니다";
             if (Redialing) return $"연결이 끊겨 다시 잇는 중입니다 ({Mathf.CeilToInt(RedialLeft)}초)";
             if (Puppet && !Received) return Watching && Room != null && Room.DelayWatchers ? "관전 화면은 30초 늦게 시작합니다" : "전장을 받는 중입니다";
             if (Waiting) return $"상대의 연결이 끊겼습니다. 기다리는 중 ({Mathf.CeilToInt(WaitTime)}초)";

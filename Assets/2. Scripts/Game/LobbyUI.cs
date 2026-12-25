@@ -163,7 +163,7 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(side, 20f, 70f, 380f, 130f, Summary(), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Button(side, 30f, 230f, 360f, 100f, "관전 시작", Ltk.Gold, Ltk.Ink, StartWatch, 36f);
             Ltk.Button(side, 30f, 350f, 360f, 64f, "양 편 설정 바꾸기", Ltk.Card, Ltk.Ink, SwapSides, 24f);
-            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족·전략 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
+            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
             Ltk.Button(side, 30f, 510f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
             Ltk.Button(root, 1330f, 180f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
             return;
@@ -370,7 +370,7 @@ public class LobbyUI : MonoBehaviour
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
         return room == null ? address + Versus.LastWords + Versus.Dialing :
-            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{BotKey(room)}{Mathf.CeilToInt((float)room.CountLeft)}";
+            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{BotKey(room)}{room.IconKey}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
     private void TickRoom()
@@ -385,6 +385,7 @@ public class LobbyUI : MonoBehaviour
             return;
         }
         hadGuest = wasRevealed = false;
+        LobbyIcons.Forget();
         if (address.Length == 0 && !edited) address = PlayerPrefs.GetString("lt.net.ip", "");
         // 휴대폰은 화면 글자판으로 받는다.
         if (keyboard != null)
@@ -492,21 +493,26 @@ public class LobbyUI : MonoBehaviour
             bool mine = !watcher && (seat == 0) == host;
             bool taken = seat == 0 || room.HasGuest;
             var card = Ltk.Box(panel, 40f + seat * 470f, 196f, 450f, 150f, mine ? Ltk.Gold : Ltk.Card).transform;
-            Ltk.Text(card, 10f, 10f, 430f, 36f, (seat == 0 ? "방장" : "참가") + (mine ? " (나)" : ""), 28f, Ltk.Ink, TextAlignmentOptions.Center);
+            LobbyIcons.Draw(card, 12f, 40f, 90f, "seat" + seat, taken, room.IconOf(seat));
+            string side = Sides.Color(SideOf(room, seat)) + " 팀 · ";
+            Ltk.Text(card, 10f, 8f, 430f, 30f, side + (seat == 0 ? "방장" : "참가") + (mine ? " (나)" : ""), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             string race, state;
             if (room.Revealed) { race = Modes.RaceName(seat == 0 ? room.HostRace : room.GuestRace); state = "준비 완료"; }
             else if (!taken) { race = "빈 자리"; state = "들어오기를 기다립니다"; }
             else if (mine) { race = room.MyRace < 0 ? "종족을 고르세요" : Modes.RaceName(room.MyRace); state = room.MyReady ? "준비 완료" : "준비 전"; }
             else if (watcher) { race = "?"; state = "시작할 때 공개됩니다"; }
             else { race = room.RivalPicked ? "종족 선택함" : "고르는 중"; state = room.RivalReady ? "준비 완료" : "준비 전"; }
-            Ltk.Text(card, 10f, 52f, 430f, 44f, race, 34f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 106f, 430f, 30f, state, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 110f, 52f, 330f, 44f, race, 30f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 110f, 106f, 330f, 30f, state, 22f, Ltk.Ink, TextAlignmentOptions.Center);
         }
 
         float lower = room.TeamGame ? 42f : 0f; // 자리 넷이 차지하는 만큼 내린다
-        Ltk.Text(panel, 30f, 362f + lower, 940f, 34f, $"관전 {room.Watchers}/{NetRoom.MAX_WATCHERS}" + (watcher ? " (나 포함)" : ""), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 60f, 378f + lower, 220f, 34f, $"관전석 {room.Watchers}/{NetRoom.MAX_WATCHERS}" + (watcher ? " (나 포함)" : ""), 22f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < NetRoom.MAX_WATCHERS; i++)
-            Ltk.Box(panel, 310f + i * 98f, 398f + lower, 86f, 24f, i < room.Watchers ? Ltk.Purple : Ltk.Shade);
+        {
+            bool there = i < room.WatcherIcons.Count;
+            LobbyIcons.Draw(panel, 310f + i * 98f, 360f + lower, 72f, "watch" + i, there, there ? room.WatcherIcons[i] : "");
+        }
         string delay = room.DelayWatchers ? "관전 30초 지연: 켬" : "관전 30초 지연: 끔";
         string mode = room.TeamGame ? "2대2" : "1대1";
         if (host)
@@ -547,14 +553,15 @@ public class LobbyUI : MonoBehaviour
             char state = room.Layout[seat];
             bool mine = !watcher && seat == room.Seat, captain = room.Captain(seat), person = state >= '2';
             var card = Ltk.Box(panel, 40f + seat % 2 * 470f, 126f + 70f + seat / 2 * 118f, 450f, 108f, mine ? Ltk.Gold : person ? Ltk.Card : Ltk.Shade).transform;
+            LobbyIcons.Draw(card, 8f, 24f, 76f, "seat" + seat, person, room.IconOf(seat), state == '0' ? "BOT" : "");
             // 경기에서는 내 편이 파랑으로 보인다. 관전자는 방장 편이 파랑이다.
-            string title = Sides.Color(seat % 2 == (watcher ? 0 : room.Seat % 2) ? 0 : 1) + " 팀" + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
-            Ltk.Text(card, 14f, 8f, 290f, 30f, title, 22f, Ltk.Ink);
+            string title = Sides.Color(SideOf(room, seat)) + " 팀" + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
+            Ltk.Text(card, 94f, 8f, 210f, 30f, title, 22f, Ltk.Ink);
             string body = state == '0' ? "BOT" : state == '1' ? "빈 자리" : !captain ? "팀원" :
                           room.Revealed ? Modes.RaceName(seat % 2 == 0 ? room.HostRace : room.GuestRace) :
                           mine ? (room.MyRace < 0 ? "종족을 고르세요" : Modes.RaceName(room.MyRace)) : state >= '3' ? "종족 선택함" : "고르는 중";
-            Ltk.Text(card, 14f, 40f, 290f, 36f, body, 28f, Ltk.Ink);
-            Ltk.Text(card, 14f, 76f, state == '0' ? 422f : 290f, 26f, state == '1' ? "들어오기를 기다립니다" : person ? state == '4' ? "준비 완료" : "준비 전" : host ? NetBots.Summary(seat) : "BOT이 지휘합니다", 19f, Ltk.Ink);
+            Ltk.Text(card, 94f, 40f, 210f, 36f, body, 26f, Ltk.Ink);
+            Ltk.Text(card, 94f, 76f, state == '0' ? 342f : 210f, 26f, state == '1' ? "들어오기를 기다립니다" : person ? state == '4' ? "준비 완료" : "준비 전" : host ? NetBots.Summary(seat) : "BOT이 지휘합니다", 19f, Ltk.Ink);
             if (room.Revealed || seat == 0) continue;
             if (host && state == '0')
                 Ltk.Button(card, 310f, 6f, 126f, 34f, "BOT 설정", Ltk.Gold, Ltk.Ink, () => ArenaUI.OpenNetSeat(seat), 19f);
@@ -564,6 +571,9 @@ public class LobbyUI : MonoBehaviour
                 Ltk.Button(card, 310f, 28f, 126f, 52f, "여기로", Ltk.Gold, Ltk.Ink, () => { Versus.Room?.Move(seat); edits++; }, 22f);
         }
     }
+
+    // 이 화면에서 그 자리의 편 색. 내 편이 파랑(0)이고, 관전자는 방장 편이 파랑이다.
+    private static int SideOf(NetRoom room, int seat) => seat % 2 == (room.Me == NetRoom.Role.Watcher ? 0 : room.Seat % 2) ? 0 : 1;
 
     // 방장 화면: BOT 설정이 바뀌면 다시 그린다.
     private static string BotKey(NetRoom room)
