@@ -1437,6 +1437,15 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect((width - 320f) * 0.5f, top + tall + 8f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
     }
 
+    // 글이 칸보다 길면 들어갈 때까지 글자를 줄인다.
+    private static GUIStyle Fit(GUIStyle style, string text, float width)
+    {
+        var fitted = new GUIStyle(style);
+        if (fitted.fontSize <= 0) fitted.fontSize = GUI.skin.label.fontSize;
+        while (fitted.fontSize > 14 && fitted.CalcSize(new GUIContent(text)).x > width) fitted.fontSize--;
+        return fitted;
+    }
+
     private void DrawResult(float width)
     {
         bool watched = Arena.Enabled || Versus.Watching;
@@ -1466,8 +1475,18 @@ public class GameHUD : MonoBehaviour
         if (Replay.Playing) headline = win ? $"다시 보기 끝: {Sides.Team(0)} 승리" : $"다시 보기 끝: {Sides.Team(1)} 승리";
         else if (Versus.Active) headline = Versus.Headline(win);
         else if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
-        GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
-        GUI.Label(new Rect(box.x, box.y + 52f, box.width, 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
+        // 누가 이겼는지만 크게 쓰고, 항복·연속 대전 점수·미러전은 아랫줄에 작게 적는다. 한 줄에 다 쓰면 양옆이 잘린다.
+        int cut = headline.IndexOf(" (");
+        string main = cut < 0 ? headline : headline.Substring(0, cut).TrimEnd();
+        string extra = ((cut < 0 ? "" : headline.Substring(cut).Trim()) + mirror).Trim();
+        float inner = box.width - 24f;
+        GUI.Label(new Rect(box.x + 12f, box.y + (extra.Length > 0 ? 6f : 10f), inner, 40f), main, Fit(title, main, inner));
+        if (extra.Length > 0)
+        {
+            var small = new GUIStyle(cell) { fontSize = 18 };
+            GUI.Label(new Rect(box.x + 12f, box.y + 40f, inner, 24f), extra, Fit(small, extra, inner));
+        }
+        GUI.Label(new Rect(box.x, box.y + (extra.Length > 0 ? 62f : 52f), box.width, extra.Length > 0 ? 26f : 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
 
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
         // 글자색은 스타일에서 정한다. 테마의 어두운 글자에 GUI.color를 곱하면 색이 보이지 않는다.
@@ -1493,7 +1512,7 @@ public class GameHUD : MonoBehaviour
             : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 연습: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 연습 과정)"
             : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
-        if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Tinted(cell, new Color(0.05f, 0.3f, 0.75f)));
+        if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Fit(Tinted(cell, new Color(0.05f, 0.3f, 0.75f)), note, box.width - 20f));
         if (resultView == 1) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }
         if (resultView == 2) { DrawTimeline(box); DrawResultButtons(box); return; }
         // 두 편 가운데 더 큰 수치는 주황색 굵은 글씨로 눈에 띄게 한다.
