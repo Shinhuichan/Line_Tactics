@@ -25,6 +25,8 @@ public class LobbyUI : MonoBehaviour
     {
         Current = Screens.Home;
         LaneMap.Team = false;
+        NextMatch.Race = null;
+        NextMatch.Covering = false;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
@@ -73,6 +75,8 @@ public class LobbyUI : MonoBehaviour
         if (canvas == null) canvas = Ltk.Canvas(transform, "LtkLobby", 390);
         // 연속 대전의 다음 판은 로비를 거치지 않는다. 판 사이에는 종족 선택 UI를 빼고 안내만 띄운다.
         bool between = Arena.HasNext && Arena.Played > 0;
+        if (NextMatch.Covering) Cover();
+        canvas.sortingOrder = between ? 30000 : 390; // 판 사이의 로딩 화면은 다른 모든 UI 위에
         canvas.gameObject.SetActive(!game.isGameStarted);
         if (guide != null) guide.gameObject.SetActive(!game.isGameStarted && !GameSettings.MenuOpen);
         if (game.isGameStarted) { ModeGuide.Close(); return; }
@@ -82,6 +86,7 @@ public class LobbyUI : MonoBehaviour
             if (++waited < 2) return;
             var next = NextMatch.Race;
             NextMatch.Race = null;
+            uncoverAt = Time.unscaledTime + 0.6f; // 전장의 UI가 자리를 잡은 뒤에 걷는다
             var cards = FindFirstObjectByType<RaceSelectionUI>();
             if (cards != null) cards.OnClickRace(next);
             else game.SelectRaceAndStart(next);
@@ -125,6 +130,34 @@ public class LobbyUI : MonoBehaviour
         if (mode < 0) return;
         Size(Ltk.Button(root, 30f, 30f, 190f, 58f, "모드 설명", Ltk.Gold, Ltk.Ink, () => ModeGuide.Ask(guide.transform, mode), 24f), 26f);
         ModeGuide.Offer(guide.transform, mode);
+    }
+
+    // 이어하기 로딩: 모든 UI 위에 그림과 한 줄만 덮는다. 누르기도 막는다.
+    private Canvas cover;
+    private float uncoverAt;
+
+    private void Cover()
+    {
+        if (cover == null)
+        {
+            cover = Ltk.Canvas(transform, "LtkCover", 30000);
+            var back = Ltk.Box(cover.transform, 0f, 0f, 0f, 0f, Ltk.Ink).rectTransform;
+            back.anchorMin = Vector2.zero;
+            back.anchorMax = Vector2.one;
+            back.offsetMin = back.offsetMax = Vector2.zero;
+            Canvas.ForceUpdateCanvases();
+            LobbyArt.Make(cover.transform, false);
+            var panel = Ltk.Box(cover.transform, 0f, 0f, 620f, 120f, Ltk.Paper);
+            Ltk.Text(panel.transform, 0f, 20f, 620f, 80f, Practice.Active ? "다음 장 준비 중" : "다음 판 준비 중", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+            var place = panel.rectTransform;
+            place.anchorMin = place.anchorMax = place.pivot = new Vector2(0.5f, 0.5f);
+            place.anchoredPosition = Vector2.zero;
+        }
+        if (NextMatch.Race == null && Time.unscaledTime >= uncoverAt)
+        {
+            NextMatch.Covering = false;
+            Destroy(cover.gameObject);
+        }
     }
 
     private void DrawBetween()

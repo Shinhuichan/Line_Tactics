@@ -44,6 +44,7 @@ public class BotStateVisualizer : MonoBehaviour
 
     private void OnGUI()
     {
+        if (NextMatch.Loading) return;
         if (!showDebugInfo) return;
 
         // 1. PlayerBot 정보 표시 (좌측 상단)

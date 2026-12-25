@@ -823,6 +823,7 @@ public class GameHUD : MonoBehaviour
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
     private void OnGUI()
     {
+        if (NextMatch.Loading) return; // 다음 장·판으로 넘어가는 로딩 그림만 보인다
         if (VersusIntro.Holding) return; // IMGUI는 시작 연출 위에 그려지므로 그동안 감춘다
         if (GameManager.I == null || GameSettings.MenuOpen) return; // 창이 열려 있으면 그 위에 그리지 않는다
         // UILayout의 캔버스와 같은 비율을 써서 좁은 화면에서도 서로 어긋나지 않게 한다.

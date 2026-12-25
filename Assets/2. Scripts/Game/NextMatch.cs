@@ -2,6 +2,9 @@
 public static class NextMatch
 {
     public static string Race; // 장면이 다시 열리면 로비가 이 종족으로 바로 시작한다
+    // 연속 대전의 판 사이 로딩 화면도 같다.
+    public static bool Loading => Covering || Arena.HasNext && Arena.Played > 0 && GameManager.I != null && !GameManager.I.isGameStarted;
+    public static bool Covering; // 넘어가는 동안: 로딩 그림만 보이고 다른 UI는 그리지 않는다
 
     public static bool Expedition => Modes.Active && Modes.Current == Modes.Kind.Expedition;
     public static bool Lesson => Practice.Active && Practice.Completed;
@@ -13,6 +16,7 @@ public static class NextMatch
         if (rule >= 0) Modes.Choose(Modes.Step, rule);
         if (!Modes.StartExpedition()) return;
         Race = ((UnitRace)Modes.MyRace).ToString();
+        Covering = true;
         GameManager.I.RestartGame();
     }
 
@@ -21,6 +25,7 @@ public static class NextMatch
         if (!HasLesson) return;
         Race = GameManager.I.playerRace.ToString();
         Practice.Current++;
+        Covering = true;
         GameManager.I.RestartGame();
     }
 
