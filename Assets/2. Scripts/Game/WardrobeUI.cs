@@ -13,6 +13,10 @@ public class WardrobeUI : MonoBehaviour
     private static Anim motion = Anim.Walk;
     private static int lordMotion = -1; // 군주 전용 동작. -1이면 위에서 고른 동작을 따른다
     private Image lord;
+    // 모형 1칸이 옷장에서 차지하는 길이. 그림 칸의 넓이가 유닛마다 달라, 칸에 맞춰 늘리면 크기가 제멋대로가 된다.
+    private const float UNIT_PIXELS = 50f, ROW = 258f, FEET = 186f;
+    private const float MONARCH_SCALE = 1.6f; // Protect 에서 군주를 키우는 배율
+    private readonly List<Vector2> feet = new List<Vector2>(); // units 와 같은 순서의 발 자리
 
     private static readonly (string name, Anim anim)[] LordMotions =
         { ("겁먹음", Anim.Scared), ("도주", Anim.Flee), ("심심함", Anim.Idle2), ("기술", Anim.Special) };
@@ -61,10 +65,11 @@ public class WardrobeUI : MonoBehaviour
         if (!drawn) Ltk.Text(panel, 60f, 390f, 840f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; drawn && i < roster.Count; i++)
         {
-            float x = 50f + i % perRow * cell, y = 175f + i / perRow * 250f;
-            // 그림 칸에는 여백이 많아서 자리보다 두 배 크게 놓는다(여백끼리만 겹친다).
-            view.units.Add((Picture(panel, x - cell * 0.5f, y - 20f, cell * 2f, 250f), roster[i].type));
-            Ltk.Text(panel, x, y + 204f, cell, 30f, roster[i].unitName, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            float x = 50f + i % perRow * cell, y = 175f + i / perRow * ROW;
+            // 크기와 위치는 그림이 정해진 뒤 Update 에서 실제 게임의 비율대로 맞춘다.
+            view.units.Add((Picture(panel, x, y, cell, ROW), roster[i].type));
+            view.feet.Add(new Vector2(x + cell * 0.5f, y + FEET));
+            Ltk.Text(panel, x, y + 212f, cell, 30f, roster[i].unitName, 20f, Ltk.Ink, TextAlignmentOptions.Center);
         }
 
         // 군주: 유닛 그림이 아직 없는 스킨도 군주는 볼 수 있다.
@@ -109,11 +114,21 @@ public class WardrobeUI : MonoBehaviour
         return image;
     }
 
+    // 게임 안과 같은 비율로 세우고 발을 같은 줄에 맞춘다.
+    private static void Stand(RectTransform rect, Sprite sprite, float world, Vector2 foot)
+    {
+        float size = UNIT_PIXELS * world * sprite.bounds.size.x;
+        rect.pivot = new Vector2(sprite.pivot.x / sprite.rect.width, sprite.pivot.y / sprite.rect.height);
+        rect.sizeDelta = new Vector2(size, size);
+        rect.anchoredPosition = new Vector2(foot.x, -foot.y);
+    }
+
     private void Update()
     {
         float time = Time.unscaledTime;
-        foreach (var (image, type) in units)
+        for (int i = 0; i < units.Count; i++)
         {
+            var (image, type) = units[i];
             if (image == null) continue;
             var anim = motion;
             int frame = (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim];
@@ -122,6 +137,7 @@ public class WardrobeUI : MonoBehaviour
             if (sprite == null) sprite = Skins.UnitSprite(type, look, Anim.Idle, 0, (int)(time * Library.Fps[0]) % Library.Frames[0]);
             image.sprite = sprite;
             image.enabled = sprite != null;
+            if (sprite != null) Stand(image.rectTransform, sprite, Table.Find(type, out UnitSheet sheet) ? sheet.worldScale : 1f, feet[i]);
         }
         if (lord != null)
         {
@@ -129,6 +145,7 @@ public class WardrobeUI : MonoBehaviour
             var sprite = Skins.MonarchSprite((UnitRace)race, look, anim, 0, (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim]);
             lord.sprite = sprite;
             lord.enabled = sprite != null;
+            if (sprite != null) Stand(lord.rectTransform, sprite, MONARCH_SCALE, new Vector2(1060f, 465f));
         }
         foreach (var (image, outpost) in buildings)
         {
