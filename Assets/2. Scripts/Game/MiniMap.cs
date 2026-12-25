@@ -126,6 +126,13 @@ public static class MiniMap
             Line(Place(x, LaneMap.BEND), Place(0f, LaneMap.END), road);
         }
 
+        if (Protect.Active)
+            for (int i = 0; i < ProtectMap.NewRoads.GetLength(0); i++)
+            {
+                Vector2 from = ProtectMap.Nodes[ProtectMap.NewRoads[i, 0]], to = ProtectMap.Nodes[ProtectMap.NewRoads[i, 1]];
+                Line(Place(from.x, from.y), Place(to.x, to.y), road);
+            }
+
         // 거점을 지을 수 있는 자리
         if (spots == null || Time.unscaledTime - spotsAt > 2f)
         {
@@ -185,6 +192,19 @@ public static class MiniMap
                 Frame(new Rect(p.x - 3f, p.y - 3f, 6f, 6f), 1.5f, color);
             }
             else Mark(unit.transform.position, UnitKinds.IsWorker(unit.unitType) ? 3f : 4.5f, color);
+        }
+
+        // 군주와 다음 행차지
+        var protect = Protect.Active ? Protect.I : null;
+        if (protect != null && protect.Monarch != null)
+        {
+            Mark(protect.Monarch.transform.position, 11f, new Color(1f, 0.82f, 0.2f));
+            if (protect.NextShown)
+            {
+                Vector2 next = ProtectMap.Nodes[protect.NextDestination];
+                var p = Place(next.x, next.y);
+                Frame(new Rect(p.x - 9f, p.y - 9f, 18f, 18f), 2f, new Color(1f, 0.82f, 0.2f));
+            }
         }
 
         DrawViewFrame();

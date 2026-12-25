@@ -79,7 +79,7 @@ public class MatchStats : MonoBehaviour
         if (mine == null || theirs == null) return "큰";
         float a = Vector2.Distance(at, mine.transform.position), c = Vector2.Distance(at, theirs.transform.position);
         float lean = a / Mathf.Max(0.01f, a + c);
-        return lean < 0.38f ? "내 진영" : lean > 0.62f ? "적 진영" : "가운데";
+        return lean < 0.38f ? global::Sides.Color(0) + " 진영" : lean > 0.62f ? global::Sides.Color(1) + " 진영" : "가운데";
     }
 
     public const float OUTPUT_WINDOW = 30f;

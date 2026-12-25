@@ -198,7 +198,7 @@ public class StatsUI : MonoBehaviour
     private static void Matches(Transform window, StatsDatabase.Data data)
     {
         float[] x = { 30f, 270f, 370f, 620f, 870f, 1000f, 1120f, 1240f };
-        string[] head = { "날짜", "난이도", "내 편", "적", "결과", "시간", "처치", "손실" };
+        string[] head = { "날짜", "난이도", "파랑", "빨강", "결과", "시간", "처치", "손실" };
         for (int i = 0; i < head.Length; i++) Ltk.Text(window, x[i], 90f, 230f, 30f, head[i], 24f, Ltk.Purple);
         if (data.matches.Count == 0) { Ltk.Text(window, 30f, 380f, 1340f, 40f, "아직 기록이 없습니다", 24f, Ltk.Ink, TextAlignmentOptions.Center); return; }
         int row = 0;

@@ -124,12 +124,12 @@ public static partial class Versus
     public static string Headline(bool playerWon)
     {
         bool hostSide = !Flipped;
-        string host = Watching ? "방장" : hostSide ? "내" : "상대", guest = Watching ? "참가자" : hostSide ? "상대" : "내";
-        string how = Ending == Cause.HostGaveUp ? host + "가 항복했습니다" : Ending == Cause.GuestGaveUp ? guest + "가 항복했습니다"
-                   : Ending == Cause.GuestLeft ? guest + "가 경기에서 나갔습니다" : Ending == Cause.GuestLost ? guest + "의 연결이 돌아오지 않았습니다"
-                   : Watching ? "본진을 무너뜨렸습니다" : playerWon ? "상대 본진을 파괴했습니다" : "내 본진이 파괴되었습니다";
-        how = how.Replace("방장가", "방장이");
-        return (Watching ? playerWon ? "방장 승리: " : "참가자 승리: " : playerWon ? "승리: " : "패배: ") + how;
+        // 화면의 파랑(0)은 보는 사람의 편이다. 관전에서는 방장이 파랑이다.
+        string host = Sides.Team(hostSide ? 0 : 1), guest = Sides.Team(hostSide ? 1 : 0);
+        string how = Ending == Cause.HostGaveUp ? Sides.Subject(host) + " 항복했습니다" : Ending == Cause.GuestGaveUp ? Sides.Subject(guest) + " 항복했습니다"
+                   : Ending == Cause.GuestLeft ? Sides.Subject(guest) + " 경기에서 나갔습니다" : Ending == Cause.GuestLost ? guest + "의 연결이 돌아오지 않았습니다"
+                   : $"{Sides.Team(playerWon ? 1 : 0)} 본진이 무너졌습니다";
+        return (Watching ? Sides.Team(playerWon ? 0 : 1) + " 승리: " : playerWon ? "승리: " : "패배: ") + how;
     }
     public static string LastWords = "";                // 로비로 돌아온 뒤 한 번 보여 줄 말
     public static bool Received { get; private set; }   // 상대·관전 화면: 첫 상태를 받았다

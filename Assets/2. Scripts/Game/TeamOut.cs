@@ -48,10 +48,11 @@ public class TeamOut : MonoBehaviour
     private static void Say(string tag, bool mateSeat)
     {
         if (UIManager.I == null) return;
-        if (tag == "Enemy") UIManager.I.ShowToast(Versus.Watching ? "참가자 편 한 명이 탈락했습니다" : "적 한 명이 탈락했습니다");
-        else if (Versus.Watching) UIManager.I.ShowToast("방장 편 한 명이 탈락했습니다");
-        else if (mateSeat) UIManager.I.ShowToast("아군이 탈락했습니다. 아군 왕성 자리에 거점을 지을 수 있습니다");
-        else UIManager.I.ShowToast("탈락했습니다. 아군의 경기를 관전합니다");
+        int team = tag == "Enemy" ? 1 : 0;
+        string out_ = Sides.Subject(Sides.Name(team, mateSeat)) + " 탈락했습니다";
+        if (team == 1 || Versus.Watching) UIManager.I.ShowToast(out_);
+        else if (mateSeat) UIManager.I.ShowToast(out_ + ". 그 왕성 자리에 거점을 지을 수 있습니다");
+        else UIManager.I.ShowToast($"{out_}. {Sides.Name(0, true)}의 경기를 관전합니다");
     }
 
     private static readonly List<(string tag, bool mate)> leaving = new List<(string, bool)>();

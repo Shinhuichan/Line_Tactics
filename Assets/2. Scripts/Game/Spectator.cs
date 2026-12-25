@@ -15,8 +15,8 @@ public class Spectator : MonoBehaviour
     // 봇 대 봇 경기 중에는 어느 편에도 명령할 수 없다. 정보 창으로 보기만 한다.
     public static bool Locked => (Arena.Enabled || Versus.Watching || TeamOut.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
 
-    // 두 편을 부르는 말. 멀티 대전 관전에서는 어느 편도 '내 편'이 아니다.
-    public static string SideName(int team) => Versus.Watching && !Replay.Playing ? team == 0 ? "방장" : "참가자" : team == 0 ? "내 편" : "적";
+    // 두 편을 부르는 말
+    public static string SideName(int team) => Sides.Team(team);
 
     private const float FULL_SIZE = 38f, MIN_SIZE = 6f, MAP_X = 26f, MAP_Y = 46f;
     private enum View { Free, Whole, Follow, MyMain, EnemyMain, Auto, Unit } // MyMain, EnemyMain: 한 편의 본대 따라보기
@@ -114,7 +114,7 @@ public class Spectator : MonoBehaviour
         for (int i = 0; i < 2; i++)
         {
             int team = i;
-            var button = Ltk.Button(box.transform, 272f + i * 122f, 6f, 116f, 40f, i == 0 ? "내 편" : "적", i == 0 ? Ltk.Blue : Ltk.Red, Ltk.Cream,
+            var button = Ltk.Button(box.transform, 272f + i * 122f, 6f, 116f, 40f, Sides.Team(i), i == 0 ? Ltk.Blue : Ltk.Red, Ltk.Cream,
                                     () => Forecast.Choose(team, SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f), 20f);
             forecastButtons[i] = button.gameObject;
         }
@@ -133,7 +133,7 @@ public class Spectator : MonoBehaviour
         foreach (var button in forecastButtons) button.SetActive(open);
         forecastLabel.rectTransform.sizeDelta = new Vector2(open ? 254f : 496f, 32f);
         forecastLabel.text = open ? $"누가 이길까요? {Mathf.CeilToInt(Forecast.WINDOW - seconds)}초"
-            : $"내 예상: {(Forecast.Pick == 0 ? "내 편" : "적")} 승리   (지금까지 {Forecast.Hits}/{Forecast.Tries} 적중)";
+            : $"내 예상: {Sides.Team(Forecast.Pick == 0 ? 0 : 1)} 승리   (지금까지 {Forecast.Hits}/{Forecast.Tries} 적중)";
     }
 
     private string fallenWhose = "거점 함락";
@@ -1341,7 +1341,7 @@ public class Spectator : MonoBehaviour
                 var squad = BotSquads.Get(team, i);
                 string task = squad.task == BotSquads.Task.Attack ? "공격" : squad.task == BotSquads.Task.Defend ? "구원" :
                               squad.task == BotSquads.Task.Retreat ? "후퇴" : squad.task == BotSquads.Task.Watch ? "감시탑" : "대기";
-                string where = squad.target != null ? BaseNames.Of(squad.target) : "";
+                string where = squad.target != null ? BaseNames.For(squad.target, team == 0 ? "Player" : "Enemy") : "";
                 DrawGroup(team, i, army.Where(u => u.botSquad == i && !u.botTower && !u.mate).ToList(), SquadName(team, i), $"{task} {where}");
                 if (ShownSquad(team) == i) squadBack[head].color = Ltk.Gold; // 따라보는 분대
                 continue;

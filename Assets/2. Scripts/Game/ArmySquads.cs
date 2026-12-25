@@ -20,7 +20,7 @@ public static class ArmySquads
     private static float Forward(string team) => team == "Enemy" ? -1f : 1f;
 
     public static string PointName(int lane, int step) =>
-        step <= 0 ? "본진" : step >= LAST_STEP ? "적 본진" : $"{LaneMap.Name(lane)} {(step == 1 ? "왼쪽" : step == 2 ? "중앙" : "오른쪽")}";
+        step <= 0 ? "본진" : step >= LAST_STEP ? Sides.Color(1) + " 본진" : $"{LaneMap.Name(lane)} {(step == 1 ? "왼쪽" : step == 2 ? "중앙" : "오른쪽")}";
 
     public class Slot
     {
@@ -56,7 +56,7 @@ public static class ArmySquads
 
     public static bool IsArmy(UnitController u, string team = "Player")
     {
-        return u != null && !u.isDead && !u.isDecoy && u.CompareTag(team) && !u.mate && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) &&
+        return u != null && !u.isDead && !u.isDecoy && u.CompareTag(team) && !u.mate && !u.monarch && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) &&
                !UnitKinds.IsWorker(u.unitType);
     }
 
