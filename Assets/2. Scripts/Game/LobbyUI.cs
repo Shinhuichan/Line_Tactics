@@ -282,7 +282,7 @@ public class LobbyUI : MonoBehaviour
             var card = Ltk.Button(panel, 50f + i * 330f, 390f, 300f, 160f, "", Protect.SkinEarned(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                   () => { Modes.StartProtect(race); StartMode(); }).transform;
             Ltk.Text(card, 10f, 10f, 280f, 46f, Modes.RaceName(i), 36f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 62f, 280f, 34f, "군주: " + Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 62f, 280f, 34f, Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(card, 10f, 104f, 280f, 34f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Ltk.Button(panel, 380f, 600f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
