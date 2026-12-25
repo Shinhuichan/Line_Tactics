@@ -69,7 +69,7 @@ public class WardrobeUI : MonoBehaviour
         // 군주: 유닛 그림이 아직 없는 스킨도 군주는 볼 수 있다.
         Ltk.Box(panel, 932f, 160f, 256f, 520f, Ltk.Shade);
         view.lord = Picture(panel, 932f, 200f, 256f, 300f);
-        Ltk.Text(panel, 932f, 510f, 256f, 40f, "군주 " + Protect.MonarchName(chosen), 24f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 932f, 510f, 256f, 40f, Protect.MonarchName(chosen), 24f, Ltk.Cream, TextAlignmentOptions.Center);
         Ltk.Button(panel, 952f, 590f, 216f, 64f, lordMotion < 0 ? "군주 동작 보기" : LordMotions[lordMotion].name, Ltk.Card, Ltk.Ink,
                    () => { lordMotion = lordMotion + 1 >= LordMotions.Length ? -1 : lordMotion + 1; Changed(); }, 24f);
 

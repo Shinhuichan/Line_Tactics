@@ -148,13 +148,15 @@ public class LobbyUI : MonoBehaviour
             return;
         }
 
-        // 첫 화면은 그림을 그대로 보이고, 방식 화면은 단추가 잘 읽히게 어둡게 덮는다.
-        bool art = (Current == Screens.Home || Current == Screens.Mode) && LayPicture();
-        float dim = !art ? 1f : Current == Screens.Home ? 0f : 0.72f;
-        var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.11f, 0.13f, 0.15f, dim), false).rectTransform;
-        back.anchorMin = back.anchorMax = back.pivot = new Vector2(0.5f, 0.5f);
-        back.anchoredPosition = Vector2.zero;
-        back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
+        // 첫 화면은 로비 그림을 그대로 보이고, 방식 고르기와 설정 화면에는 흐린 전장 그림을 깐다.
+        bool art = Current == Screens.Home && LayPicture();
+        if (Current != Screens.Home && !LayBackdrop() || Current == Screens.Home && !art)
+        {
+            var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.11f, 0.13f, 0.15f, 1f), false).rectTransform;
+            back.anchorMin = back.anchorMax = back.pivot = new Vector2(0.5f, 0.5f);
+            back.anchoredPosition = Vector2.zero;
+            back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
+        }
 
         if (Current == Screens.Watch)
         {
@@ -228,6 +230,22 @@ public class LobbyUI : MonoBehaviour
         Size(Ltk.Button(panel, 40f, 756f, 205f, 72f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 30f), 30f);
     }
 
+    // 흐린 배경이라 비율을 지키며 화면을 덮고 넘치는 쪽은 잘라도 된다.
+    private bool LayBackdrop()
+    {
+        var texture = Resources.Load<Texture2D>("LTArt/World/menu_bg");
+        if (texture == null) return false;
+        var image = new GameObject("MenuBackdrop", typeof(RectTransform)).AddComponent<RawImage>();
+        image.transform.SetParent(canvas.transform, false);
+        image.transform.SetAsFirstSibling();
+        image.texture = texture;
+        var fit = image.gameObject.AddComponent<AspectRatioFitter>();
+        fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        fit.aspectRatio = (float)texture.width / texture.height;
+        picture = image.gameObject;
+        return true;
+    }
+
     private bool LayPicture()
     {
         picture = LobbyArt.Make(canvas.transform, Current == Screens.Home);
@@ -264,7 +282,7 @@ public class LobbyUI : MonoBehaviour
             var card = Ltk.Button(panel, 50f + i * 330f, 390f, 300f, 160f, "", Protect.SkinEarned(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                   () => { Modes.StartProtect(race); StartMode(); }).transform;
             Ltk.Text(card, 10f, 10f, 280f, 46f, Modes.RaceName(i), 36f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 62f, 280f, 34f, "군주: " + Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 62f, 280f, 34f, Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(card, 10f, 104f, 280f, 34f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Ltk.Button(panel, 380f, 600f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);

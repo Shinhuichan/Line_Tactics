@@ -27,7 +27,7 @@ public static class ProfileUI
         Ltk.Text(panel, 40f, 520f, 360f, 40f, "지금 프로필", 28f, Ltk.Cream, TextAlignmentOptions.Center);
         Ltk.Text(panel, 60f, 570f, 320f, 90f, "옷장에서 스킨을 바꾸면\n그림도 바뀝니다", 22f, Ltk.Cream, TextAlignmentOptions.Center);
 
-        var entries = new List<(string id, string name)> { (Profile.Lord((UnitRace)race), "군주 " + Protect.MonarchName((UnitRace)race)) };
+        var entries = new List<(string id, string name)> { (Profile.Lord((UnitRace)race), Protect.MonarchName((UnitRace)race)) };
         if (SpawnManager.I != null)
             foreach (var u in SpawnManager.I.UnitsOf((UnitRace)race))
                 if (u != null && Table.Find(u.type, out var sheet)) entries.Add(("Unit_" + sheet.name, u.unitName));
