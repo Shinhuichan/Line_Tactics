@@ -70,7 +70,7 @@ public sealed class NetRoom : IDisposable
     private readonly bool[] left = new bool[SEATS];
     public bool DelayWatchers { get; private set; } = true;
     public bool TeamGame { get; private set; } // 2대2: 두 사람이 각각 아군 BOT과 한 편
-    private const string PROTOCOL = "+n4";      // 주고받는 글의 형식이 바뀌면 올린다
+    private const string PROTOCOL = "+n5";      // 주고받는 글의 형식이 바뀌면 올린다
     public string Token { get; private set; } = ""; // 끊긴 상대가 제자리로 돌아올 때 보이는 표
 
     // 둘 다 준비한 뒤 시작까지 남은 초. 세는 중이 아니면 0
@@ -355,7 +355,7 @@ public sealed class NetRoom : IDisposable
             var item = late.Dequeue();
             // 지연을 껐을 때 밀린 상태와 소리를 한꺼번에 쏟지 않는다.
             bool stale = Now() - item.at > WATCH_DELAY * 0.5 && !DelayWatchers;
-            if (stale && (item.line.StartsWith("CUE") || item.line.StartsWith("SNAP") && late.Count > 0 && late.Peek().line.StartsWith("SNAP"))) continue;
+            if (stale && (item.line.StartsWith("CUE") || item.line.StartsWith("PING") || item.line.StartsWith("SNAP") && late.Count > 0 && late.Peek().line.StartsWith("SNAP"))) continue;
             if (item.line.StartsWith("START")) running = item.line;
             else if (item.line == "LOBBY") running = null;
             foreach (var peer in peers)
@@ -514,7 +514,7 @@ public sealed class NetRoom : IDisposable
                 break;
             case "START": Playing = true; MyAgain = hostAgain = false; Match.Enqueue(line); break;
             case "OVER": Playing = false; Match.Enqueue(line); break;
-            case "SNAP": case "STATS": case "CUE": case "TOAST": Match.Enqueue(line); break;
+            case "SNAP": case "STATS": case "CUE": case "TOAST": case "PING": Match.Enqueue(line); break;
         }
         return true;
     }

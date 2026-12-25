@@ -235,6 +235,15 @@ public static class MiniMap
                 Frame(new Rect(p.x - 9f, p.y - 9f, 18f, 18f), 2f, Color.white);
             }
 
+        // 멀티 핑: 종류 색의 겹네모
+        foreach (var ping in Pings.Live)
+        {
+            var p = Place(ping.at.x, ping.at.y);
+            float grow = blink ? 12f : 9f;
+            Frame(new Rect(p.x - grow, p.y - grow, grow * 2f, grow * 2f), 3f, PingUI.Tint(ping.kind));
+            Box(new Rect(p.x - 3f, p.y - 3f, 6f, 6f), PingUI.Tint(ping.kind));
+        }
+
         // 지금 보고 있는 범위
         var view = Camera.main;
         Vector3 eye = view.transform.position;
