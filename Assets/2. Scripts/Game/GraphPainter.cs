@@ -47,6 +47,10 @@ public static class GraphPainter
             for (int x = 0; x < w; x++)
                 if (g == 0 || x / 6 % 2 == 0) Blend(px, w, h, x, y, GRID, 1f);
         }
+        // 세로 눈금: 시간을 네 칸으로
+        for (int g = 1; g < 4; g++)
+            for (int y = floor; y < ceil; y++)
+                if (y / 6 % 2 == 0) Blend(px, w, h, w * g / 4, y, GRID, 1f);
         for (int x = 0; x < w; x++) Blend(px, w, h, x, band / 2, EDGE, 1f); // 우열의 가운데 선
         if (count < 2) return;
 

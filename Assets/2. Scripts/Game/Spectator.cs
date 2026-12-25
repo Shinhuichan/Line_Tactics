@@ -320,14 +320,13 @@ public class Spectator : MonoBehaviour
     }
 
     // 전투력 그래프: 오른쪽 아래에 작게, G로 크게.
-    private PowerGraph smallGraph, bigGraph, outputGraph;
-    private RawImage outputImage;
-    private TextMeshProUGUI outputTitle, outputScale;
-    private RectTransform cursorLine2;
-    private GameObject smallBox, bigBox;
-    private RawImage smallImage, bigImage;
-    private TextMeshProUGUI smallTitle, bigTitle, bigScale, bigTime;
-    private bool bigOpen;
+    // 두 그래프는 따로 작게 보고, 따로 펼친다.
+    private readonly PowerGraph[] smallGraph = new PowerGraph[2];
+    private readonly GameObject[] smallBox = new GameObject[2];
+    private readonly RawImage[] smallImage = new RawImage[2];
+    private readonly TextMeshProUGUI[] smallTitle = new TextMeshProUGUI[2];
+    private readonly GraphPanel[] big = new GraphPanel[2];
+    private static Spectator current;
 
     private RawImage Picture(Transform parent, float x, float y, float width, float height)
     {
@@ -340,10 +339,6 @@ public class Spectator : MonoBehaviour
     private int leader;          // 1: 내 편, -1: 적, 0: 비슷함
     private float flippedUntil;
     private string flipped;
-    private RectTransform cursorLine;
-    private GameObject cursorBox;
-    private TextMeshProUGUI cursorText;
-
     // 뚜렷하게 앞서던 편이 뒤바뀌면 한 번 알린다(작은 병력끼리의 엎치락뒤치락은 빼고).
     private void WatchLead(float mine, float theirs)
     {
@@ -359,108 +354,72 @@ public class Spectator : MonoBehaviour
         leader = now;
     }
 
-    // 큰 그래프 위에 마우스를 올리면 그때의 전투력을 읽어 준다.
     private void ReadGraph()
     {
-        if (cursorBox == null) return;
-        bool on = bigOpen && canvas.enabled &&
-                  RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var at) &&
-                  at.x >= 0f && at.x <= 960f && at.y <= 0f && at.y >= -BOTH_HEIGHT;
-        cursorBox.SetActive(on);
-        if (!on) return;
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(bigImage.rectTransform, Input.mousePosition, null, out var point);
-        var left = MatchStats.Sides[0];
-        var right = MatchStats.Sides[1];
-        int count = Mathf.Min(left.power.Count, right.power.Count) + 1; // 맨 끝은 지금 값
-        int i = Mathf.Clamp(Mathf.RoundToInt(point.x / 960f * (count - 1)), 0, count - 1);
-        bool now = i >= count - 1;
-        float a = now ? left.powerNow : left.power[i], b = now ? right.powerNow : right.power[i];
-        float c = now || i >= left.output.Count ? left.outputNow : left.output[i];
-        float d = now || i >= right.output.Count ? right.outputNow : right.output[i];
-        float x = count > 1 ? 960f * i / (count - 1) : 0f;
-        cursorLine.anchoredPosition = new Vector2(20f + x - 1f, -POWER_TOP);
-        cursorLine2.anchoredPosition = new Vector2(20f + x - 1f, -OUTPUT_TOP);
-        cursorText.rectTransform.anchoredPosition = new Vector2(Mathf.Clamp(20f + x + 8f, 20f, 520f), -(POWER_TOP + 6f));
-        string when = now ? "지금" : $"{i * 5 / 60}:{i * 5 % 60:00}";
-        string blue = ColorUtility.ToHtmlStringRGB(PowerGraph.Mine), red = ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs);
-        cursorText.text = $"<b>{when}</b>  전투력 <color=#{blue}>{a:0}</color> : <color=#{red}>{b:0}</color>   생산력 <color=#{blue}>{c:0}</color> : <color=#{red}>{d:0}</color>";
+        foreach (var panel in big) panel?.Read(canvas.enabled);
     }
-
-    private const float POWER_TOP = 74f, POWER_HIGH = 250f, OUTPUT_TOP = 392f, OUTPUT_HIGH = 200f;
-    private const float BOTH_HEIGHT = OUTPUT_TOP + OUTPUT_HIGH - POWER_TOP;
 
     private void BuildGraph()
     {
-        var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 164f, new Color(0.12f, 0.12f, 0.19f, 0.96f));
-        var rect = (RectTransform)box.transform;
-        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(1f, 0f);
-        rect.anchoredPosition = new Vector2(-10f, 8f);
-        smallBox = box.gameObject;
-        smallTitle = Ltk.Text(box.transform, 8f, 4f, 314f, 26f, "", 18f, Ltk.Cream);
-        smallImage = Picture(box.transform, 8f, 30f, 314f, 128f);
-        Clickable(box, true); // 작은 그래프를 누르면 크게
-        smallGraph = new PowerGraph(314, 128);
+        current = this;
+        for (int k = 0; k < 2; k++)
+        {
+            var box = Ltk.Box(canvas.transform, 0f, 0f, 330f, 80f, new Color(0.12f, 0.12f, 0.19f, 0.96f));
+            var rect = (RectTransform)box.transform;
+            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(1f, 0f);
+            rect.anchoredPosition = new Vector2(-10f, k == 0 ? 92f : 8f); // 전투력이 위, 생산력이 아래
+            smallBox[k] = box.gameObject;
+            smallTitle[k] = Ltk.Text(box.transform, 8f, 3f, 108f, 74f, "", 18f, Ltk.Cream);
+            smallImage[k] = Picture(box.transform, 118f, 5f, 206f, 70f);
+            smallGraph[k] = new PowerGraph(206, 70, k == 1);
+            int which = k;
+            box.raycastTarget = true;
+            box.gameObject.AddComponent<Button>().onClick.AddListener(() => Expand(which, !big[which].Open));
+            big[k] = new GraphPanel(canvas.transform, k == 1, () => Expand(which, false));
+        }
+    }
 
-        var large = Ltk.Box(canvas.transform, 0f, 0f, 1000f, 636f, new Color(0.12f, 0.12f, 0.19f, 0.97f));
-        Clickable(large, false);
-        var middle = (RectTransform)large.transform;
-        middle.anchorMin = middle.anchorMax = middle.pivot = new Vector2(0.5f, 0.5f);
-        middle.anchoredPosition = new Vector2(0f, 20f);
-        bigBox = large.gameObject;
-        bigTitle = Ltk.Text(large.transform, 20f, 12f, 960f, 32f, "", 24f, Ltk.Cream);
-        bigScale = Ltk.Text(large.transform, 20f, 46f, 700f, 26f, "", 18f, Ltk.Cream);
-        bigImage = Picture(large.transform, 20f, POWER_TOP, 960f, POWER_HIGH);
-        outputTitle = Ltk.Text(large.transform, 20f, 332f, 960f, 30f, "", 22f, Ltk.Cream);
-        outputScale = Ltk.Text(large.transform, 20f, 362f, 960f, 26f, "", 18f, Ltk.Cream);
-        outputImage = Picture(large.transform, 20f, OUTPUT_TOP, 960f, OUTPUT_HIGH);
-        bigGraph = new PowerGraph(960, (int)POWER_HIGH);
-        outputGraph = new PowerGraph(960, (int)OUTPUT_HIGH, true);
-        bigTime = Ltk.Text(large.transform, 20f, 600f, 960f, 28f, "", 18f, Ltk.Cream);
-        var layer = Ltk.Area(large.transform, 0f, 0f, 1000f, 636f, "Cursor");
-        cursorBox = layer.gameObject;
-        var line = Ltk.Box(layer, 20f, POWER_TOP, 2f, POWER_HIGH, new Color(1f, 1f, 1f, 0.7f), false);
-        line.raycastTarget = false;
-        cursorLine = line.rectTransform;
-        var line2 = Ltk.Box(layer, 20f, OUTPUT_TOP, 2f, OUTPUT_HIGH, new Color(1f, 1f, 1f, 0.7f), false);
-        line2.raycastTarget = false;
-        cursorLine2 = line2.rectTransform;
-        cursorText = Ltk.Text(layer, 30f, 80f, 460f, 28f, "", 20f, Ltk.Cream);
-        cursorBox.SetActive(false);
-        bigBox.SetActive(false);
+    private void Expand(int which, bool open)
+    {
+        big[which].Show(open);
+        bool both = big[0].Open && big[1].Open;
+        big[0].Place(both ? 20f + GraphPanel.HEIGHT * 0.5f + 5f : 20f);
+        big[1].Place(both ? 20f - GraphPanel.HEIGHT * 0.5f - 5f : 20f);
+        DrawGraph();
+    }
+
+    // Esc: 펼친 그래프가 있으면 닫고 참을 돌려준다.
+    public static bool CloseGraphs()
+    {
+        if (!Active || current == null || current.big[0] == null || !(current.big[0].Open || current.big[1].Open)) return false;
+        current.Expand(0, false);
+        current.Expand(1, false);
+        return true;
+    }
+
+    private bool OverGraphs()
+    {
+        for (int k = 0; k < 2; k++)
+            if (Over(smallImage[k]) || big[k] != null && big[k].Under(Input.mousePosition)) return true;
+        return false;
     }
 
     private void DrawGraph()
     {
-        if (smallBox == null) return;
+        if (big[1] == null) return;
         var mine = MatchStats.Sides[0];
         var theirs = MatchStats.Sides[1];
         string blue = ColorUtility.ToHtmlStringRGB(PowerGraph.Mine), red = ColorUtility.ToHtmlStringRGB(PowerGraph.Theirs);
         WatchLead(mine.powerNow, theirs.powerNow);
-        float sum = mine.powerNow + theirs.powerNow;
-        int share = sum > 0f ? Mathf.RoundToInt(100f * mine.powerNow / sum) : 50;
-        smallTitle.text = $"<b>전투력</b>  <color=#{blue}>{mine.powerNow:0}</color> : <color=#{red}>{theirs.powerNow:0}</color> {(TouchInput.Active ? "  (눌러 크게)" : "   (G 크게)")}";
-        smallBox.SetActive(!bigOpen && panels);
-        bigBox.SetActive(bigOpen);
-        if (!bigOpen) { smallGraph.Refresh(); smallImage.texture = smallGraph.Picture; return; }
-        bigGraph.Refresh();
-        bigImage.texture = bigGraph.Picture;
-        outputGraph.Refresh();
-        outputImage.texture = outputGraph.Picture;
-        bigTitle.text = $"<b>전투력 흐름</b>    <color=#{blue}>● {SideName(0)} {mine.powerNow:0}</color>    <color=#{red}>● {SideName(1)} {theirs.powerNow:0}</color>    우세 {share} : {100 - share}";
-        bigScale.text = $"세로 맨 위 {bigGraph.Top:0}   최고 <color=#{blue}>{mine.peakPower:0}</color> / <color=#{red}>{theirs.peakPower:0}</color>   점선: 거점을 잃은 때";
-        float total = mine.outputNow + theirs.outputNow;
-        int part = total > 0f ? Mathf.RoundToInt(100f * mine.outputNow / total) : 50;
-        outputTitle.text = $"<b>생산력 흐름</b>    <color=#{blue}>● {SideName(0)} {mine.outputNow:0}</color>    <color=#{red}>● {SideName(1)} {theirs.outputNow:0}</color>    우세 {part} : {100 - part}";
-        outputScale.text = $"분당 캐낸 자원   세로 맨 위 {outputGraph.Top:0}   최고 <color=#{blue}>{mine.peakOutput:0}</color> / <color=#{red}>{theirs.peakOutput:0}</color>";
-        int seconds = mine.power.Count * 5;
-        bigTime.text = $"0분  →  지금 {seconds / 60}:{seconds % 60:00}      아래 띠: 위로 솟으면 {SideName(0)}, 아래로 뻗으면 {SideName(1)} 앞섬      {(TouchInput.Active ? "" : "G 또는 ")}누르기: 닫기";
-    }
-
-    private void Clickable(Image shape, bool open)
-    {
-        shape.raycastTarget = true;
-        var button = shape.gameObject.AddComponent<Button>();
-        button.onClick.AddListener(() => { bigOpen = open; DrawGraph(); });
+        for (int k = 0; k < 2; k++)
+        {
+            float a = k == 0 ? mine.powerNow : mine.outputNow, b = k == 0 ? theirs.powerNow : theirs.outputNow;
+            smallTitle[k].text = $"<b>{(k == 0 ? "전투력" : "생산력")}</b>\n<color=#{blue}>{a:0}</color> : <color=#{red}>{b:0}</color>\n{(big[k].Open ? "눌러 닫기" : "눌러 크게")}";
+            smallBox[k].SetActive(panels);
+            smallGraph[k].Refresh();
+            smallImage[k].texture = smallGraph[k].Picture;
+            big[k].Draw(SideName(0), SideName(1));
+        }
     }
 
     // 개발한 기술: 정보판 아래에 아이콘으로 늘어놓고, 올려놓으면 이름과 설명이 뜬다. 연구 중인 것은 흐리게, 남은 초를 적는다.
@@ -596,7 +555,12 @@ public class Spectator : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.F5)) mode = mode == View.Whole ? View.Free : View.Whole;
         if (Input.GetKeyDown(KeyCode.F6)) mode = mode == View.Follow ? View.Free : View.Follow;
-        if (Input.GetKeyDown(KeyCode.G)) { bigOpen = !bigOpen; DrawGraph(); }
+        if (Input.GetKeyDown(KeyCode.G))
+        {
+            bool open = !(big[0].Open || big[1].Open); // G: 둘 다 펼치기, 하나라도 열려 있으면 모두 닫기
+            Expand(0, open);
+            Expand(1, open);
+        }
         if (Input.GetKeyDown(KeyCode.F7)) { TogglePanels(); timer = 0f; }
         if (Input.GetKeyDown(KeyCode.Home)) mode = View.Whole; // 직접 할 때처럼 Home은 전체 보기
 
@@ -613,7 +577,7 @@ public class Spectator : MonoBehaviour
         }
 
         // 유닛을 누르면 그 유닛을 따라본다.
-        if (TouchInput.Clicked && !PanelClick() && (TouchInput.Active ? !Over(smallImage) && !Over(bigImage) && !Over(outputImage) : !OverScreen())) Remember(Pick);
+        if (TouchInput.Clicked && !PanelClick() && (TouchInput.Active ? !OverGraphs() : !OverScreen())) Remember(Pick);
         if (Input.GetKeyDown(KeyCode.Backspace)) Recall();
 
         float wheel = Input.mouseScrollDelta.y;

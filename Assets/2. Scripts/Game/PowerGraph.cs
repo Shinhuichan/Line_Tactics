@@ -25,6 +25,23 @@ public class PowerGraph
     public static Color32 Mine => new Color32(70, 150, 255, 255);
     public static Color32 Theirs => TeamColors.ColorBlind ? new Color32(255, 165, 50, 255) : new Color32(255, 95, 80, 255);
 
+    // 마지막으로 그린 값들. 맨 끝은 지금 값이다.
+    public int Count => a.Count;
+    public float Seconds => Mathf.Max(0, a.Count - 1) * 5f;
+    public static string Clock(float seconds) => $"{(int)seconds / 60}:{(int)seconds % 60:00}";
+    // 그림 아래쪽부터 잰 가로 눈금의 높이(0~4)
+    public static float TickHeight(int height, int tick)
+    {
+        int floor = GraphPainter.Band(height) + 6;
+        return floor + (height - 8 - floor) * tick / 4;
+    }
+    public string Read(int i)
+    {
+        i = Mathf.Clamp(i, 0, a.Count - 1);
+        string when = i >= a.Count - 1 ? "지금" : Clock(i * 5f);
+        return $"<b>{when}</b>   <color=#{ColorUtility.ToHtmlStringRGB(Mine)}>{Sides.Team(0)} {a[i]:0}</color>   <color=#{ColorUtility.ToHtmlStringRGB(Theirs)}>{Sides.Team(1)} {b[i]:0}</color>";
+    }
+
     public void Refresh()
     {
         var mine = MatchStats.Sides[0];

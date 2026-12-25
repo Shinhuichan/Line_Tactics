@@ -66,6 +66,7 @@ public class GameHUD : MonoBehaviour
         history.Clear();
         greeted = false;
         resultView = 0;
+        resultZoom = 0;
         resultFolded = false;
         lastAlertY = null;
         works.Clear();
@@ -182,6 +183,7 @@ public class GameHUD : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Escape) && (Pings.Armed || Pings.Choosing.HasValue)) Pings.Cancel();
         else if (Input.GetKeyDown(KeyCode.Escape) && RoadWorks.Placing) RoadWorks.CancelPlacing();
+        else if (Input.GetKeyDown(KeyCode.Escape) && Spectator.CloseGraphs()) { }
         else if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
             SpawnManager.I.CancelDefensePlacement();
         else if (Input.GetKeyDown(KeyCode.Escape))
@@ -1599,24 +1601,53 @@ public class GameHUD : MonoBehaviour
         return best;
     }
 
-    private PowerGraph resultGraph, resultOutput;
+    private readonly System.Collections.Generic.Dictionary<int, PowerGraph> resultGraphs = new System.Collections.Generic.Dictionary<int, PowerGraph>();
+    private int resultZoom; // 0 둘 다, 1 전투력만 크게, 2 생산력만 크게
 
-    // 시간에 따른 양쪽 전투력. 파랑이 내 편, 빨강(색약 표시는 주황)이 적이다.
+    // 시간에 따른 양쪽 전투력과 생산력. 파랑이 내 편, 빨강(색약 표시는 주황)이 적이다.
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
-        var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, 270f);
-        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"전투력 흐름 ({Sides.Team(0)} · {Sides.Team(1)}, 점선: 거점을 잃은 때)");
-        if (resultGraph == null) resultGraph = new PowerGraph(Mathf.RoundToInt(area.width), Mathf.RoundToInt(area.height - 34f));
-        resultGraph.Refresh();
-        GUI.DrawTexture(new Rect(area.x, area.y, area.width, area.height - 34f), resultGraph.Picture);
-        GUI.Label(new Rect(area.x, area.yMax - 30f, area.width, 28f),
-                  $"세로 맨 위 {resultGraph.Top:0}   최고 전투력 {a.peakPower:0} : {b.peakPower:0}   최다 병력 {a.peakArmy} : {b.peakArmy}");
-        var under = new Rect(area.x, area.yMax + 44f, area.width, 180f);
-        GUI.Label(new Rect(under.x, under.y - 34f, under.width, 30f), "생산력 흐름 (분당 캐낸 철재와 기름)");
-        if (resultOutput == null) resultOutput = new PowerGraph(Mathf.RoundToInt(under.width), Mathf.RoundToInt(under.height), true);
-        resultOutput.Refresh();
-        GUI.DrawTexture(under, resultOutput.Picture);
-        GUI.Label(new Rect(under.x, under.yMax + 2f, under.width, 28f), $"세로 맨 위 {resultOutput.Top:0}   최고 생산력 {a.peakOutput:0} : {b.peakOutput:0}");
+        if (resultZoom != 2)
+            DrawResultGraph(box, false, box.y + 130f, resultZoom == 1 ? 450f : 220f,
+                            $"전투력 흐름   최고 {a.peakPower:0} : {b.peakPower:0}   점선: 거점을 잃은 때");
+        if (resultZoom != 1)
+            DrawResultGraph(box, true, box.y + (resultZoom == 2 ? 130f : 424f), resultZoom == 2 ? 450f : 180f,
+                            $"생산력 흐름 (분당 캐낸 자원)   최고 {a.peakOutput:0} : {b.peakOutput:0}");
+        GUI.Label(new Rect(box.x + 40f, box.y + 670f, box.width - 80f, 28f),
+                  $"가로: 경기 시간(분:초)   {Sides.Team(0)} · {Sides.Team(1)}   그래프를 {(TouchInput.Active ? "누르면" : "가리키면")} 그때 값");
+    }
+
+    private void DrawResultGraph(Rect box, bool output, float top, float height, string title)
+    {
+        var heading = new Rect(box.x + 40f, top, box.width - 240f, 30f);
+        GUI.Label(heading, title, Fit(GUI.skin.label, title, heading.width));
+        int mode = output ? 2 : 1;
+        if (HudBlock.Button(new Rect(box.xMax - 180f, top - 2f, 150f, 32f), resultZoom == mode ? "접기" : "크게 보기")) resultZoom = resultZoom == mode ? 0 : mode;
+        var plot = new Rect(box.x + 90f, top + 36f, box.width - 120f, height);
+        int w = Mathf.RoundToInt(plot.width), h = Mathf.RoundToInt(plot.height);
+        int key = w * 4096 + h * 2 + (output ? 1 : 0);
+        if (!resultGraphs.TryGetValue(key, out var graph)) resultGraphs[key] = graph = new PowerGraph(w, h, output);
+        graph.Refresh();
+        GUI.DrawTexture(plot, graph.Picture);
+        var tick = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleRight, fontSize = 17 };
+        for (int i = 0; i <= 4; i++)
+            GUI.Label(new Rect(box.x + 6f, plot.yMax - PowerGraph.TickHeight(h, i) - 13f, 78f, 26f), $"{graph.Top * i / 4f:0}", tick);
+        for (int i = 0; i <= 4; i++)
+        {
+            tick.alignment = i == 0 ? TextAnchor.MiddleLeft : i == 4 ? TextAnchor.MiddleRight : TextAnchor.MiddleCenter;
+            float x = Mathf.Clamp(plot.x + plot.width * i / 4f - 40f, plot.x, plot.xMax - 80f);
+            GUI.Label(new Rect(x, plot.yMax + 2f, 80f, 24f), PowerGraph.Clock(graph.Seconds * i / 4f), tick);
+        }
+        var mouse = Event.current.mousePosition;
+        if (graph.Count < 2 || !plot.Contains(mouse)) return;
+        int at = Mathf.Clamp(Mathf.RoundToInt((mouse.x - plot.x) / plot.width * (graph.Count - 1)), 0, graph.Count - 1);
+        float line = plot.x + plot.width * at / (graph.Count - 1);
+        GUI.DrawTexture(new Rect(line - 1f, plot.y, 2f, plot.height), Texture2D.whiteTexture);
+        var note = new Rect(line + 440f > plot.xMax ? line - 438f : line + 8f, plot.y + 6f, 430f, 32f);
+        GUI.Box(note, GUIContent.none);
+        var words = new GUIStyle(GUI.skin.label) { richText = true, fontSize = 18, alignment = TextAnchor.MiddleLeft };
+        words.normal.textColor = Color.white;
+        GUI.Label(new Rect(note.x + 8f, note.y, note.width - 12f, note.height), graph.Read(at), words);
     }
 
     // 흐름이 갈린 일을 시간순으로. 왼쪽이 내 편, 오른쪽이 적이다.
