@@ -1,0 +1,120 @@
+using System.Collections.Generic;
+using LineTacticsArt;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+// 옷장: 종족마다 스킨을 착용하거나 벗고, 유닛과 건물의 움직임을 미리 본다. 잠긴 스킨도 볼 수 있고 착용만 막는다.
+public class WardrobeUI : MonoBehaviour
+{
+    public static int Stamp { get; private set; } // 고른 것이 바뀌면 로비가 다시 그린다
+    private static int race;
+    private static string look = Skins.Christmas; // 지금 미리 보는 것
+    private static Anim motion = Anim.Walk;
+
+    private readonly List<(Image image, UnitType type)> units = new List<(Image, UnitType)>();
+    private readonly List<(Image image, bool outpost)> buildings = new List<(Image, bool)>();
+
+    private static string SkinName(string skin) => skin == Skins.Christmas ? "크리스마스" : skin == Skins.NewYear ? "설날" : "기본";
+
+    private static bool Unlocked(int r, string skin) =>
+        skin == "" || (skin == Skins.Christmas ? Modes.Cleared(r) : Protect.SkinEarned(r));
+
+    private static string Condition(string skin) =>
+        skin == Skins.Christmas ? "이 종족으로 원정 완료" : "\"나를 지켜라!\"에서 이 종족으로 20분 버티기";
+
+    private static void Changed() => Stamp++;
+
+    public static void Draw(RectTransform panel, UnityEngine.Events.UnityAction back)
+    {
+        var view = panel.gameObject.AddComponent<WardrobeUI>();
+        Ltk.Text(panel, 30f, 18f, 1540f, 52f, "옷장", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+        for (int i = 0; i < 3; i++)
+        {
+            int r = i;
+            Ltk.Button(panel, 40f + i * 190f, 84f, 180f, 60f, Modes.RaceName(i), race == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { race = r; Changed(); }, 28f);
+        }
+        var chosen = (UnitRace)race;
+        string worn = Skins.On(chosen);
+        string[] skins = { "", Skins.Christmas, Skins.NewYear };
+        for (int i = 0; i < skins.Length; i++)
+        {
+            string skin = skins[i];
+            string state = worn == skin ? "착용 중" : !Unlocked(race, skin) ? "잠김" : skin != "" && !Skins.Has(skin, chosen) ? "준비 중" : "보유";
+            Ltk.Button(panel, 900f + i * 222f, 84f, 214f, 60f, $"{SkinName(skin)} · {state}", look == skin ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { look = skin; Changed(); }, 24f);
+        }
+
+        // 유닛: 그 종족 전원을 두 줄로 세운다.
+        bool drawn = look == "" || Skins.Has(look, chosen);
+        var roster = SpawnManager.I != null ? SpawnManager.I.UnitsOf(chosen).FindAll(u => u != null) : new List<UnitData>();
+        int perRow = Mathf.Max(7, (roster.Count + 1) / 2);
+        float cell = 1120f / perRow;
+        Ltk.Box(panel, 40f, 160f, 1140f, 520f, Ltk.Shade);
+        if (!drawn) Ltk.Text(panel, 60f, 390f, 1100f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Cream, TextAlignmentOptions.Center);
+        for (int i = 0; drawn && i < roster.Count; i++)
+        {
+            float x = 50f + i % perRow * cell, y = 175f + i / perRow * 250f;
+            view.units.Add((Picture(panel, x, y, cell, 200f), roster[i].type));
+            Ltk.Text(panel, x, y + 204f, cell, 30f, roster[i].unitName, 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        }
+
+        // 건물: 본진과 거점
+        Ltk.Box(panel, 1200f, 160f, 360f, 520f, Ltk.Shade);
+        if (drawn)
+        {
+            view.buildings.Add((Picture(panel, 1220f, 170f, 320f, 250f), false));
+            view.buildings.Add((Picture(panel, 1260f, 430f, 240f, 200f), true));
+            Ltk.Text(panel, 1200f, 636f, 360f, 30f, "본진과 거점", 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        }
+
+        (string name, Anim anim)[] motions = { ("대기", Anim.Idle), ("걷기", Anim.Walk), ("공격", Anim.Attack), ("쓰러짐", Anim.Death) };
+        for (int i = 0; i < motions.Length; i++)
+        {
+            var anim = motions[i].anim;
+            Ltk.Button(panel, 40f + i * 170f, 700f, 160f, 56f, motions[i].name, motion == anim ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { motion = anim; Changed(); }, 24f);
+        }
+
+        bool can = Unlocked(race, look) && drawn && worn != look;
+        string words = worn == look ? (look == "" ? "기본 모습 착용 중" : "착용 중 (기본을 고르면 벗습니다)")
+                     : !Unlocked(race, look) ? "잠김: " + Condition(look) : !drawn ? "그림 준비 중" : look == "" ? "스킨 벗기" : "착용하기";
+        var wear = look;
+        Ltk.Button(panel, 760f, 700f, 560f, 70f, words, can ? Ltk.Gold : Ltk.Shade, can ? Ltk.Ink : Ltk.Cream,
+                   can ? () => { Skins.Set((UnitRace)race, wear); Changed(); } : (UnityEngine.Events.UnityAction)null, 28f);
+        Ltk.Button(panel, 1340f, 700f, 220f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, back, 26f);
+        view.Update();
+    }
+
+    private static Image Picture(Transform panel, float x, float y, float width, float height)
+    {
+        var image = Ltk.Box(panel, x, y, width, height, Color.white, false);
+        image.preserveAspect = true;
+        image.raycastTarget = false;
+        return image;
+    }
+
+    private void Update()
+    {
+        float time = Time.unscaledTime;
+        foreach (var (image, type) in units)
+        {
+            if (image == null) continue;
+            var anim = motion;
+            int frame = (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim];
+            var sprite = Skins.UnitSprite(type, look, anim, 0, frame);
+            // 그 동작이 없는 유닛은 대기 모습으로 둔다.
+            if (sprite == null) sprite = Skins.UnitSprite(type, look, Anim.Idle, 0, (int)(time * Library.Fps[0]) % Library.Frames[0]);
+            image.sprite = sprite;
+            image.enabled = sprite != null;
+        }
+        foreach (var (image, outpost) in buildings)
+        {
+            if (image == null) continue;
+            var sprite = Skins.BuildingSprite((UnitRace)race, outpost, look, (int)(time * 8f) % 8);
+            image.sprite = sprite;
+            image.enabled = sprite != null;
+        }
+    }
+}
