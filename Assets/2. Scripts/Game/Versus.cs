@@ -223,6 +223,10 @@ public static partial class Versus
         Me = Side.None;
         Room = null;
         pending = reloading = false;
+        Loading = false;
+        // 대전 시작 연출: 사람 자리의 아이콘을 쓰고, 모두의 로딩이 끝날 때까지 화면을 붙잡는다.
+        VersusIntro.Icon = IconOf;
+        VersusIntro.Wait = () => Active && Loading;
         SceneManager.sceneLoaded -= OnLoaded;
         SceneManager.sceneLoaded += OnLoaded;
     }
