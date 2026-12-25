@@ -16,17 +16,33 @@ public static class BaseNames
         return b.isOutpost ? (angel ? "성소 초소" : b.buildingRace == UnitRace.Demonic ? "움막" : "초소") : angel ? "대성소" : b.buildingRace == UnitRace.Demonic ? "왕성" : "성채";
     }
 
-    public static string Of(BaseController b)
+    // 편 표시가 없는 이름(번호까지). 본진은 하나라 번호가 없다.
+    public static string Title(BaseController b)
     {
         if (b == null) return "";
         string name = Plain(b);
-        if (b.isOutpost) name += " " + Number(b, b.tag + name); // 본진은 하나라 번호가 없다
-        return (b.CompareTag("Player") ? "" : "적 ") + name;
+        if (b.isOutpost) name += " " + Number(b, b.tag + name);
+        return name;
     }
+
+    // 어느 자리의 건물인가: "파랑 휴머닉"
+    public static string Owner(Component b) => Sides.Name(b.CompareTag("Enemy") ? 1 : 0, TeamMate.Owns(b));
+
+    // 상대의 것과 관전에서는 편을 붙인다. 2대2의 본진은 어느 자리인지 알아야 해서 늘 붙인다.
+    public static string Of(BaseController b)
+    {
+        if (b == null) return "";
+        bool label = Spectator.Active || !b.CompareTag("Player") || LaneMap.Team && !b.isOutpost;
+        return (label ? Owner(b) + " " : "") + Title(b);
+    }
+
+    // 어느 편의 눈으로 부를 때: 그 편의 상대 건물에만 편을 붙인다(관전의 분대 칸).
+    public static string For(BaseController b, string viewerTag) =>
+        b == null ? "" : (b.CompareTag(viewerTag) ? "" : Owner(b) + " ") + Title(b);
 
     // 길목 건물
     public static string Of(UnitController work, string name) =>
-        (work.CompareTag("Player") ? "" : "적 ") + name + " " + Number(work, work.tag + name);
+        (Spectator.Active || !work.CompareTag("Player") ? Sides.Name(work.CompareTag("Enemy") ? 1 : 0, work.mate) + " " : "") + name + " " + Number(work, work.tag + name);
 
     // 처음 불릴 때(지은 차례) 번호를 받고 끝까지 유지한다.
     private static int Number(Component building, string kind)

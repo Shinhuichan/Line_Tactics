@@ -133,8 +133,8 @@ public class GameHUD : MonoBehaviour
             greeted = true;
             muted = GameSettings.Muted;
             if (Replay.Playing) AddAlert(TouchInput.Active ? "경기 다시 보기: 위의 단추로 정지, 배속, 30초 이동" : "경기 다시 보기: Space 정지, 1~4 배속, [ ] 30초 이동");
-            else if (Versus.Active) AddAlert(Versus.Watching ? $"방장 {RaceName(GameManager.I.playerRace)} 대 참가자 {RaceName(GameManager.I.enemyRace)}" : $"상대: {RaceName(GameManager.I.enemyRace)} · 멀티 대전");
-            else if (!Arena.Enabled) AddAlert($"상대: {RaceName(GameManager.I.enemyRace)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
+            else if (Versus.Active) AddAlert(Versus.Watching ? $"{Sides.Team(0)} 대 {Sides.Team(1)}" : $"상대: {Sides.Team(1)} · 멀티 대전");
+            else if (!Arena.Enabled) AddAlert($"상대: {Sides.Team(1)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
         }
         if (greeted && muted != GameSettings.Muted)
         {
@@ -324,7 +324,7 @@ public class GameHUD : MonoBehaviour
             if (flyer != null && FogView.Active)
             {
                 sawFlyer = true;
-                AddAlert($"정찰: 적 비행 병력({flyer.name}) 발견 (O: 수첩)", flyer.at.y, flyer.at.x);
+                AddAlert($"정찰: {Sides.Team(1)} 비행 병력({flyer.name}) 발견 (O: 수첩)", flyer.at.y, flyer.at.x);
             }
             ReportWorkers();
         }
@@ -361,7 +361,7 @@ public class GameHUD : MonoBehaviour
     private void NextWork()
     {
         var mine = RoadWorks.Segments.FindAll(s => s.Occupied && s.work.CompareTag("Player"));
-        if (mine.Count == 0) { AddAlert("아군 길목 건물이 없습니다"); return; }
+        if (mine.Count == 0) { AddAlert($"{Sides.Name(0)} 길목 건물이 없습니다"); return; }
         mine.Sort((p, q) => q.work.UnderConstruction.CompareTo(p.work.UnderConstruction));
         var seg = mine[workTurn++ % mine.Count];
         LookAt(seg.at.y, seg.at.x);
@@ -462,8 +462,13 @@ public class GameHUD : MonoBehaviour
         {
             var seen = watched[b];
             watched.Remove(b);
-            if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (수비병 {seen.castles}명 함께 잃음)" : "")}", seen.y, seen.at.x);
-            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"적 {seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
+            if (Spectator.Active)
+            {
+                if (seen.mine || !FogView.Active || FogOfWar.Sees(0, seen.at))
+                    AddAlert($"{seen.name}이(가) 부서졌습니다", seen.y, seen.at.x);
+            }
+            else if (seen.mine) AddAlert($"[!] {seen.name}을(를) 잃었습니다{(seen.castles > 0 ? $" (수비병 {seen.castles}명 함께 잃음)" : "")}", seen.y, seen.at.x);
+            else if (!FogView.Active || FogOfWar.Sees(0, seen.at)) AddAlert($"{seen.name}을(를) 부쉈습니다", seen.y, seen.at.x);
         }
         // 수리가 끝난 내 건물은 한 번 알려 준다.
         foreach (var b in BaseController.activeBases)
@@ -636,7 +641,7 @@ public class GameHUD : MonoBehaviour
         if (!baseWarned && myBaseMax > 0f && myBaseHp < myBaseMax * 0.35f)
         {
             baseWarned = true;
-            AddAlert("[!] 아군 본진 체력이 35% 아래입니다 (B로 이동)");
+            AddAlert($"[!] {Sides.Name(0)} 본진 체력이 35% 아래입니다 (B로 이동)");
         }
         oilCooldown -= 0.5f;
         if (oilCooldown <= 0f && ResourceManager.I != null && ResourceManager.I.maxOil > 0 && ResourceManager.I.currentOil >= ResourceManager.I.maxOil)
@@ -731,11 +736,11 @@ public class GameHUD : MonoBehaviour
         GUI.Label(new Rect(left + 16f, top + 8f, 500f, 30f), "정찰 수첩 · 직접 본 적만 적습니다");
         if (HudBlock.Button(new Rect(left + W - 110f, top + 8f, 96f, 34f), "닫기 O")) notebook = false;
         float y = top + 48f;
-        GUI.Label(new Rect(left + 16f, y, 220f, 30f), "적 병력");
+        GUI.Label(new Rect(left + 16f, y, 220f, 30f), $"{Sides.Color(1)} 병력");
         GUI.Label(new Rect(left + 250f, y, 200f, 30f), "가장 많이 본 수");
         GUI.Label(new Rect(left + 470f, y, 200f, 30f), "마지막으로 본 때");
         y += 34f;
-        if (rows == 0) { GUI.Label(new Rect(left + 16f, y, 500f, 30f), "아직 본 적 병력이 없습니다"); y += ROW; }
+        if (rows == 0) { GUI.Label(new Rect(left + 16f, y, 500f, 30f), $"아직 본 {Sides.Color(1)} 병력이 없습니다"); y += ROW; }
         var line = new GUIStyle(GUI.skin.button) { alignment = TextAnchor.MiddleLeft };
         var seen = new List<Scouting.Entry>(Scouting.Seen);
         seen.Sort((p, q) => q.last.CompareTo(p.last)); // 방금 본 것부터
@@ -749,7 +754,7 @@ public class GameHUD : MonoBehaviour
         }
         if (places.Count > 0)
         {
-            GUI.Label(new Rect(left + 16f, y + 2f, 110f, 30f), "적 건물");
+            GUI.Label(new Rect(left + 16f, y + 2f, 110f, 30f), $"{Sides.Color(1)} 건물");
             places.Sort((p, q) => p.isOutpost.CompareTo(q.isOutpost));
             for (int i = 0; i < places.Count && i < 5; i++)
                 if (HudBlock.Button(new Rect(left + 126f + i * 124f, y, 120f, 30f), BaseNames.Of(places[i])))
@@ -819,7 +824,7 @@ public class GameHUD : MonoBehaviour
         }
         // 상대 종족도 고른다. 봇 대 봇 관전은 왼쪽 판의 설정을 따른다.
         if (Arena.Enabled) return;
-        GUI.Label(new Rect(left + 14, 78, 100, 30), "상대 종족");
+        GUI.Label(new Rect(left + 14, 78, 100, 30), $"{Sides.Color(1)} 종족");
         for (int i = -1; i < 3; i++)
         {
             string label = (Arena.DirectEnemy == i ? "▶ " : "") + (i < 0 ? "무작위" : RaceName((UnitRace)i));
@@ -1432,15 +1437,15 @@ public class GameHUD : MonoBehaviour
         var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
         var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
         string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
-        string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
+        string headline = watched ? Sides.Team(win ? 0 : 1) + " 승리" : win ? $"승리: {Sides.Team(1)} 본진을 파괴했습니다" : $"패배: {Sides.Team(0)} 본진이 파괴되었습니다";
         if (SurrenderCare.Who != null && !Versus.Active)
-            headline = watched ? (win ? "내 편 승리 (적이 항복)" : "적 편 승리 (내 편이 항복)") : win ? "승리: 적이 항복했습니다"
+            headline = watched ? $"{Sides.Team(win ? 0 : 1)} 승리 ({Sides.Team(win ? 1 : 0)} 항복)" : win ? $"승리: {Sides.Subject(Sides.Team(1))} 항복했습니다"
                 : SurrenderCare.Voted ? "패배: 투표로 항복 (BOT 팀원 찬성)" : "패배: 항복했습니다";
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
         if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
         if (Modes.Active && Modes.Result.Length > 0) headline = Modes.Result;
-        if (Replay.Playing) headline = win ? "다시 보기 끝: 내 편 승리" : "다시 보기 끝: 적 편 승리";
+        if (Replay.Playing) headline = win ? $"다시 보기 끝: {Sides.Team(0)} 승리" : $"다시 보기 끝: {Sides.Team(1)} 승리";
         else if (Versus.Active) headline = Versus.Headline(win);
         else if (watched && Arena.Games > 1) headline += $"   (연속 대전 {Arena.MyWins} : {Arena.EnemyWins})";
         GUI.Label(new Rect(box.x, box.y + 10f, box.width, 40f), headline + mirror, title);
@@ -1448,8 +1453,8 @@ public class GameHUD : MonoBehaviour
 
         float labelX = box.x + 290f, leftX = box.x + 20f, rightX = box.x + 470f;
         // 글자색은 스타일에서 정한다. 테마의 어두운 글자에 GUI.color를 곱하면 색이 보이지 않는다.
-        GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), $"{Spectator.SideName(0)} · {RaceName(GameManager.I.playerRace)}", Tinted(head, new Color(0.05f, 0.3f, 0.75f)));
-        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), $"{(Versus.Active && !watched ? "상대" : Spectator.SideName(1))} · {RaceName(GameManager.I.enemyRace)}" + (watched || Versus.Active ? "" : $" · {Difficulty.Name(Difficulty.Of(1))}"), Tinted(head, TeamColors.ColorBlind ? new Color(0.72f, 0.36f, 0f) : new Color(0.75f, 0.1f, 0.08f)));
+        GUI.Label(new Rect(leftX, box.y + 88f, 270f, 32f), Sides.Team(0), Tinted(head, new Color(0.05f, 0.3f, 0.75f)));
+        GUI.Label(new Rect(rightX, box.y + 88f, 270f, 32f), Sides.Team(1) + (watched || Versus.Active ? "" : $" · {Difficulty.Name(Difficulty.Of(1))}"), Tinted(head, TeamColors.ColorBlind ? new Color(0.72f, 0.36f, 0f) : new Color(0.75f, 0.1f, 0.08f)));
         var best = Tinted(cell, new Color(0.8f, 0.36f, 0f));
         best.fontStyle = FontStyle.Bold;
 
@@ -1539,9 +1544,9 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(box.x + 390f, box.yMax - 56f, 260f, 46f), Time.unscaledTime - copiedAt < 2f ? "복사했습니다" : "결과 복사" + Hotkeys.Key("C")) || copyAsked)
         {
             GUIUtility.systemCopyBuffer = $"LINE TACTICS {headline}\n경기 시간 {Clock(playTime)} · {(Versus.Active ? "멀티 대전" : Difficulty.Label)}\n" +
-                $"{Spectator.SideName(0)} {RaceName(GameManager.I.playerRace)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
-                $"{Spectator.SideName(1)} {RaceName(GameManager.I.enemyRace)}: 병력 {b.army}, 처치 {b.kills}, 손실 {b.lostArmy}, 거점 {b.outpostsBuilt}\n" +
-                (Versus.Active ? "" : $"적 전략 {StrategyDirector.EnemyPlanName} · ") + $"감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초" +
+                $"{Sides.Team(0)}: 병력 {a.army}, 처치 {a.kills}, 손실 {a.lostArmy}, 거점 {a.outpostsBuilt}\n" +
+                $"{Sides.Team(1)}: 병력 {b.army}, 처치 {b.kills}, 손실 {b.lostArmy}, 거점 {b.outpostsBuilt}\n" +
+                (Versus.Active ? "" : $"{Sides.Team(1)} 전략 {StrategyDirector.EnemyPlanName} · ") + $"감시탑 {Mathf.RoundToInt(a.towerSeconds)}초 : {Mathf.RoundToInt(b.towerSeconds)}초 · 중앙 {Mathf.RoundToInt(a.centerSeconds)}초 : {Mathf.RoundToInt(b.centerSeconds)}초" +
                 $"\n주력 병과 {a.Favorite()} : {b.Favorite()} · 가장 많이 잃음 {Most(a.died)} : {Most(b.died)} · 캔 자원 {a.iron + a.oil} : {b.iron + b.oil}" +
                 Story();
             copiedAt = Time.unscaledTime;
@@ -1564,7 +1569,7 @@ public class GameHUD : MonoBehaviour
     private void DrawArmyGraph(Rect box, MatchStats.Side a, MatchStats.Side b)
     {
         var area = new Rect(box.x + 40f, box.y + 170f, box.width - 80f, 270f);
-        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"전투력 흐름 (파랑: {Spectator.SideName(0)}, {(TeamColors.ColorBlind ? "주황" : "빨강")}: {Spectator.SideName(1)}, 점선: 거점을 잃은 때)");
+        GUI.Label(new Rect(area.x, area.y - 40f, area.width, 30f), $"전투력 흐름 ({Sides.Team(0)} · {Sides.Team(1)}, 점선: 거점을 잃은 때)");
         if (resultGraph == null) resultGraph = new PowerGraph(Mathf.RoundToInt(area.width), Mathf.RoundToInt(area.height - 34f));
         resultGraph.Refresh();
         GUI.DrawTexture(new Rect(area.x, area.y, area.width, area.height - 34f), resultGraph.Picture);

@@ -7,7 +7,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect }
     public static Screens Current = Screens.Home;
     // 로비 그림은 로비(첫 화면, 방식 고르기)와 판 사이 로딩에서만 배경으로 깐다.
     public static bool Backdrop => Current == Screens.Home || Current == Screens.Mode || Arena.HasNext && Arena.Played > 0;
@@ -40,7 +40,7 @@ public class LobbyUI : MonoBehaviour
         Practice.Current = -1;
         Modes.Current = Modes.Kind.None;
         if (screen != Screens.Versus) CloseRoom();
-        if (screen == Screens.Daily || screen == Screens.Expedition) { Arena.Enabled = false; Arena.Running = false; }
+        if (screen == Screens.Daily || screen == Screens.Expedition || screen == Screens.Protect) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Expedition) Modes.SettleAbandoned();
         if (screen == Screens.Solo) { Arena.Enabled = false; Arena.Running = false; }
         if (screen == Screens.Watch) Arena.Enabled = true;
@@ -85,13 +85,14 @@ public class LobbyUI : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Alpha4)) Go(Screens.Versus);
             if (Input.GetKeyDown(KeyCode.Alpha5)) Go(Screens.Daily);
             if (Input.GetKeyDown(KeyCode.Alpha6)) Go(Screens.Expedition);
+            if (Input.GetKeyDown(KeyCode.Alpha7)) Go(Screens.Protect);
         }
         if (!GameSettings.MenuOpen && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)))
         {
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -103,7 +104,7 @@ public class LobbyUI : MonoBehaviour
         var panel = Column(660f, 380f, 600f, 240f);
         Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 110f, 560f, 40f, $"{Arena.Played + 1} / {Arena.Games}판", 30f, Ltk.Purple, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 20f, 160f, 560f, 40f, $"내 편 {Arena.MyWins}승 · 적 {Arena.EnemyWins}승", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 160f, 560f, 40f, $"{Sides.Color(0)} {Arena.MyWins}승 · {Sides.Color(1)} {Arena.EnemyWins}승", 26f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 
     private void Clear()
@@ -119,8 +120,8 @@ public class LobbyUI : MonoBehaviour
     private static string RaceName(int race) => race == 0 ? "휴머닉" : race == 1 ? "데모닉" : race == 2 ? "엔젤릭" : "무작위";
 
     private static string Summary() => LaneMap.Team
-        ? $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
-        : $"내 편 {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n적 {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
+        ? $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
+        : $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
     private static string SoloSummary() => Practice.Active ? "적은 공격하지 않습니다" : Challenge.EnemyRace >= 0 ? $"난이도 {Difficulty.Name(Difficulty.Of(1))} · {Challenge.Stage + 1}/3 상대 {Challenge.StageName}" : $"난이도 {Difficulty.Name(Difficulty.Of(1))} · 상대 {RaceName(Arena.DirectEnemy)}";
 
@@ -138,7 +139,7 @@ public class LobbyUI : MonoBehaviour
             if (!Practice.Active && !Challenge.Active)
             {
                 Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
-                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, "BOT 설정 (아군 1 · 적 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
+                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, $"BOT 설정 ({Sides.Color(0)} 1 · {Sides.Color(1)} 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
                 if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "위·아래 왕성 중 내 자리는 판마다 무작위이고 아군 BOT과 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
             }
             return;
@@ -167,8 +168,9 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Daily) { DrawDaily(); return; }
         if (Current == Screens.Expedition) { DrawExpedition(); return; }
         if (Current == Screens.Versus) { DrawVersus(); return; }
+        if (Current == Screens.Protect) { DrawProtect(); return; }
 
-        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 780f);
+        var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 800f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
         if (Current == Screens.Home)
         {
@@ -184,13 +186,54 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(panel, 20f, 704f, 560f, 30f, LastMatch(), 20f, Ltk.Ink, TextAlignmentOptions.Center);
             return;
         }
-        Mode(panel, 110f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
-        Mode(panel, 220f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
-        Mode(panel, 330f, "연습 과정", $"적이 공격하지 않는 짧은 연습, {Practice.DoneCount}/{Practice.All.Length} 완료 (3)", Ltk.Card, () => Go(Screens.Courses));
-        Mode(panel, 440f, "함께 하기", "같은 공유기의 친구와 1대1, 관전 4명까지 (4)", Ltk.Card, () => Go(Screens.Versus));
-        Mode(panel, 550f, "오늘의 전장", "날마다 정해지는 조합에 도전합니다 (5)", Ltk.Card, () => Go(Screens.Daily));
-        Mode(panel, 660f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다 (6)", Ltk.Card, () => Go(Screens.Expedition));
+        Mode(panel, 104f, "BOT 대 BOT", "두 봇의 대결을 관전합니다 (1)", Ltk.Card, () => Go(Screens.Watch));
+        Mode(panel, 203f, "플레이어 대 BOT", "직접 지휘해 봇과 싸웁니다 (2)", Ltk.Gold, () => Go(Screens.Solo));
+        Mode(panel, 302f, "연습 과정", $"적이 공격하지 않는 짧은 연습, {Practice.DoneCount}/{Practice.All.Length} 완료 (3)", Ltk.Card, () => Go(Screens.Courses));
+        Mode(panel, 401f, "함께 하기", "같은 공유기의 친구와 1대1, 관전 4명까지 (4)", Ltk.Card, () => Go(Screens.Versus));
+        Mode(panel, 500f, "오늘의 전장", "날마다 정해지는 조합에 도전합니다 (5)", Ltk.Card, () => Go(Screens.Daily));
+        Mode(panel, 599f, "원정", Modes.Running ? $"{Modes.RaceName(Modes.Race)} 원정 {Modes.Step + 1}/{Modes.STAGES}전 이어하기" : "한 종족으로 여섯 판을 이어서 이깁니다 (6)", Ltk.Card, () => Go(Screens.Expedition));
+        Mode(panel, 698f, "나를 지켜라!", "본진 없이 군주를 지키며 버팁니다 (7)", Ltk.Card, () => Go(Screens.Protect));
+        // 최종 보상 광고는 방식 단추 옆 빈자리에 둔다.
+        RewardAd.Make(root, 1310f, 250f, 560f, 270f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
+        RewardAd.Make(root, 1310f, 544f, 560f, 270f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
         Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
+    }
+
+    private static int ChristmasCount() => (Modes.Cleared(0) ? 1 : 0) + (Modes.Cleared(1) ? 1 : 0) + (Modes.Cleared(2) ? 1 : 0);
+    private static int NewYearCount() => (Protect.SkinEarned(0) ? 1 : 0) + (Protect.SkinEarned(1) ? 1 : 0) + (Protect.SkinEarned(2) ? 1 : 0);
+    private static string ChristmasProgress() => $"획득한 종족 {ChristmasCount()}/3" + (Modes.Running ? $" · 진행 중 {Modes.Step + 1}/{Modes.STAGES}전" : "");
+    private static string NewYearProgress()
+    {
+        int best = Mathf.Max(Protect.Best(0), Protect.Best(1), Protect.Best(2));
+        return $"획득한 종족 {NewYearCount()}/3 · 최고 {best / 60}:{best % 60:00} / 20:00";
+    }
+
+    private void DrawProtect()
+    {
+        var panel = Column(160f, 150f, 1060f, 700f);
+        Ltk.Text(panel, 30f, 24f, 1000f, 56f, "나를 지켜라!", 44f, Ltk.Ink, TextAlignmentOptions.Center);
+        string[] rules =
+        {
+            "본진이 없습니다. 병력과 일꾼은 증원 길목에서 나옵니다.",
+            "자원은 거점을 지어야 들어옵니다.",
+            "군주는 3분마다 거점 자리를 옮기며, 조종할 수 없습니다.",
+            "겁이 많아 밀리면 달아나고, 심심하면 밖을 돌아다닙니다.",
+            "적은 다섯 길목에서 몰려오고 점점 강해집니다. 군주가 쓰러지면 끝입니다.",
+        };
+        for (int i = 0; i < rules.Length; i++)
+            Ltk.Text(panel, 50f, 100f + i * 44f, 960f, 40f, rules[i], 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 340f, 1000f, 34f, "종족을 누르면 시작합니다", 24f, Ltk.Purple, TextAlignmentOptions.Center);
+        for (int i = 0; i < 3; i++)
+        {
+            int race = i, best = Protect.Best(i);
+            var card = Ltk.Button(panel, 50f + i * 330f, 390f, 300f, 160f, "", Protect.SkinEarned(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                  () => { Modes.StartProtect(race); StartMode(); }).transform;
+            Ltk.Text(card, 10f, 10f, 280f, 46f, Modes.RaceName(i), 36f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 62f, 280f, 34f, "군주: " + Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 104f, 280f, 34f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+        Ltk.Button(panel, 380f, 600f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        RewardAd.Make(root, 1260f, 150f, 560f, 700f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
     }
 
     private void DrawDaily()
@@ -221,6 +264,7 @@ public class LobbyUI : MonoBehaviour
 
     private void DrawExpedition()
     {
+        RewardAd.Make(root, 1600f, 130f, 300f, 340f, RewardAd.Kind.Christmas, "원정", "원정 완료", $"획득 {ChristmasCount()}/3", ChristmasCount() == 3);
         Modes.SettleAbandoned(); // 도중에 로비로 나온 판
         var panel = Column(410f, 110f, 1100f, 820f);
         Ltk.Text(panel, 30f, 20f, 1040f, 56f, "원정", 44f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -468,7 +512,8 @@ public class LobbyUI : MonoBehaviour
             char state = room.Layout[seat];
             bool mine = !watcher && seat == room.Seat, captain = room.Captain(seat), person = state >= '2';
             var card = Ltk.Box(panel, 40f + seat % 2 * 470f, 126f + 70f + seat / 2 * 118f, 450f, 108f, mine ? Ltk.Gold : person ? Ltk.Card : Ltk.Shade).transform;
-            string title = (seat % 2 == 0 ? "방장 편" : "상대 편") + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
+            // 경기에서는 내 편이 파랑으로 보인다. 관전자는 방장 편이 파랑이다.
+            string title = Sides.Color(seat % 2 == (watcher ? 0 : room.Seat % 2) ? 0 : 1) + " 팀" + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
             Ltk.Text(card, 14f, 8f, 290f, 30f, title, 22f, Ltk.Ink);
             string body = state == '0' ? "BOT" : state == '1' ? "빈 자리" : !captain ? "팀원" :
                           room.Revealed ? Modes.RaceName(seat % 2 == 0 ? room.HostRace : room.GuestRace) :
@@ -545,9 +590,9 @@ public class LobbyUI : MonoBehaviour
 
     private static void Mode(Transform panel, float y, string name, string about, Color color, UnityEngine.Events.UnityAction click)
     {
-        var button = Ltk.Button(panel, 40f, y, 520f, 100f, "", color, Ltk.Ink, click).transform;
-        Ltk.Text(button, 10f, 8f, 500f, 50f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(button, 10f, 60f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        var button = Ltk.Button(panel, 40f, y, 520f, 90f, "", color, Ltk.Ink, click).transform;
+        Ltk.Text(button, 10f, 4f, 500f, 48f, name, 36f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(button, 10f, 52f, 500f, 34f, about, 22f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;

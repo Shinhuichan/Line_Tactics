@@ -261,7 +261,8 @@ public class StrategyDirector : MonoBehaviour
                     if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
                 }
                 foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
-                hold = LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > 0f && theirs > mine * (walled ? 1.1f : 2f);
+                // 숨길 병력이 없으면 버티지 않는다. 버티면 일꾼만 들어가 철이 끊기고 막을 병력도 못 뽑는다.
+                hold = mine > 0f && (LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > mine * (walled ? 1.1f : 2f));
             }
             LaneHold.Set(home, hold); // 내 편 봇은 플레이어의 버티기와 같은 것을 쓴다
         }

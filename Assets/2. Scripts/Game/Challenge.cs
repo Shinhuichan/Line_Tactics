@@ -198,7 +198,7 @@ public class Challenge : MonoBehaviour
             holder = side;
             held = 0f;
             notified = 0f;
-            if (side != 0) Toast(side > 0 ? "중앙 점령! 3분 지키면 승리합니다" : "적이 중앙을 점령했습니다. 3분 안에 빼앗으세요");
+            if (side != 0) Toast(side > 0 ? "중앙 점령! 3분 지키면 승리합니다" : Sides.Subject(Sides.Team(1)) + " 중앙을 점령했습니다. 3분 안에 빼앗으세요");
         }
         if (side == 0) return;
         held += passed;
@@ -207,7 +207,7 @@ public class Challenge : MonoBehaviour
         if (mark > 0f && mark != notified)
         {
             notified = mark;
-            Toast($"{(side > 0 ? "중앙 승리까지" : "적의 중앙 승리까지")} {mark:0}초");
+            Toast($"{(side > 0 ? "중앙 승리까지" : Sides.Team(1) + "의 중앙 승리까지")} {mark:0}초");
         }
         if (held >= CENTER_SECONDS) GameManager.I.OnGameEnd(side > 0);
     }

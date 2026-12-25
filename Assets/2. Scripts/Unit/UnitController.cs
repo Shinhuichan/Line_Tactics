@@ -385,6 +385,7 @@ public partial class UnitController : MonoBehaviour
     public void Initialize(UnitData data, string myTag)
     {
         ResetPooledState();
+        ResetProtect();
         castleHome = null;
         leash = null;
         mate = false;
@@ -569,6 +570,8 @@ public partial class UnitController : MonoBehaviour
         attackCooldown = baseAttackCooldown / (totalCooldownMult * slaughterSpeedMult);
 
         ApplyRaceUpgrades();
+        maxHP *= protectPower;
+        attackDamage *= protectPower;
 
         // UI 갱신
         if (hpSlider != null) hpSlider.maxValue = maxHP;
@@ -630,6 +633,8 @@ public partial class UnitController : MonoBehaviour
         HandleRaceTraits();
         if (TickAngel()) return;
         TickSecond();
+
+        if (monarch) { TickMonarch(); return; }
 
         // 3. 농성(Siege) 명령 최우선 처리
         if (TickRecovery()) return;
@@ -699,6 +704,8 @@ public partial class UnitController : MonoBehaviour
         GameObject validTarget = null;
         
         if (canAttack) validTarget = FindBestTarget(); 
+        // 암살자는 병력을 지나쳐 군주만 노린다.
+        if (protectRole == Protect.ASSASSIN && Protect.Active) validTarget = Protect.InReach(this);
 
         // 사거리에는 건물뿐인데 근처에 적 유닛이 있으면 유닛부터 쫓아간다.
         if (validTarget != null && !IsStaticUnit && !isManualMove && IsBuilding(validTarget))
@@ -720,6 +727,14 @@ public partial class UnitController : MonoBehaviour
             Aim(validTarget);
             AttemptAttack(validTarget);
             StopMoving(); 
+        }
+        else if (protectRole >= 0 && Protect.Active)
+        {
+            MoveToPosition(Protect.EnemyGoal(this));
+        }
+        else if (!isManualMove && !IsStaticUnit && Escorting())
+        {
+            MoveToPosition(Protect.EscortSpot(this)); // 명령이 없는 병력은 군주를 호위한다.
         }
         else if (!isManualMove && !IsStaticUnit && DriveBotSquad())
         {
@@ -765,6 +780,7 @@ public partial class UnitController : MonoBehaviour
             if (obj == gameObject || !(obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag)) || !IsBuilding(obj)) continue;
             var work = obj.GetComponent<UnitController>();
             if (work != null && !CanHit(work)) continue;
+            if (Protect.IsGate(obj)) continue; // 증원 길목은 부술 수 없다
             float d = (obj.transform.position - transform.position).sqrMagnitude;
             if (d < buildingDistance) { buildingDistance = d; building = obj; }
         }
@@ -975,7 +991,7 @@ public partial class UnitController : MonoBehaviour
 
     // 🐍 [신규] 회복 불가 부여 (메두사 등에서 호출)
     // 성채 유닛은 어떤 상태 이상에도 걸리지 않는다.
-    public bool Immune => UnitKinds.IsFixed(unitType);
+    public bool Immune => UnitKinds.IsFixed(unitType) || monarch;
 
     public void ApplyUnhealable(float duration)
     {
@@ -1820,6 +1836,7 @@ public partial class UnitController : MonoBehaviour
     // targetTransform이 있으면 BaseController를 찾아보고, 없으면 위치 기준으로 찾습니다.
     bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null, bool wounded = false)
     {
+        if (monarch || Protect.Active && Time.time < shelterBan) return false;
         float dist = Vector3.Distance(transform.position, targetPos);
         
         // 거리가 0.5 이내면 진입
@@ -2380,6 +2397,7 @@ public partial class UnitController : MonoBehaviour
 
         float finalDamage = rawDamage;
         if (myAbility != null) finalDamage = myAbility.OnTakeDamage(rawDamage, null);
+        if (Protect.Guarded(this)) finalDamage *= 0.8f; // 국왕 곁의 아군
 
         if (isPoisoned) finalDamage *= (1.0f + POISON_AMP_RATIO);
 

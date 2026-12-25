@@ -449,7 +449,9 @@ public static class NetSnapshot
             if (guest)
             {
                 m.team = 1 - m.team;
-                m.text = m.text.StartsWith("내 진영") ? "적 진영" + m.text.Substring(4) : m.text.StartsWith("적 진영") ? "내 진영" + m.text.Substring(4) : m.text;
+                // 상대 PC는 편의 색이 뒤바뀌어 보인다.
+                string blue = Sides.Color(0) + " 진영", red = Sides.Color(1) + " 진영";
+                m.text = m.text.StartsWith(blue) ? red + m.text.Substring(blue.Length) : m.text.StartsWith(red) ? blue + m.text.Substring(red.Length) : m.text;
             }
             MatchStats.Timeline.Add(m);
         }

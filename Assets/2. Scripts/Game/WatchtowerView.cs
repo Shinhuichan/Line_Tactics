@@ -125,7 +125,7 @@ public class WatchtowerView : MonoBehaviour
             Color color = owner == 0 ? BLUE : owner == 1 ? RED : NEUTRAL;
             rings[i].startColor = rings[i].endColor = color;
             // 색을 구분하기 어려워도 알 수 있게 주인을 글자로도 쓴다.
-            string text = owner == 0 ? (Versus.Watching ? "감시탑 (방장)" : Spectator.Active ? "감시탑 (아래 봇)" : "감시탑 (우리)") : owner == 1 ? (Versus.Watching ? "감시탑 (참가자)" : Spectator.Active ? "감시탑 (위 봇)" : "감시탑 (상대)") : "감시탑";
+            string text = owner == 0 || owner == 1 ? $"감시탑 ({Sides.Team(owner)})" : "감시탑";
             bool visible = !FogView.Active || FogOfWar.Sees("Player", Watchtower.At(i));
             if (visible && Watchtower.Progress(i) > 0f) text += $" {Mathf.RoundToInt(Watchtower.Progress(i) * 100f)}%";
             if (!Spectator.Active && !RoadPath.CrossOpen("Player")) text += "\n<size=70%>중앙 거점 필요</size>";
