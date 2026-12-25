@@ -82,10 +82,11 @@ public class StrategyDirector : MonoBehaviour
         brain = bot;
         team = bot.Team;
         race = myRace;
-        var plans = StrategyBook.Of(race);
         var pool = StrategyBook.Pool(race, Level);
         int forced = team == 1 && Challenge.EnemyPlan(race) >= 0 ? Challenge.EnemyPlan(race) : team == 1 && Versus.Hosting ? NetBots.Plan[1] : Arena.Plan[team];
-        plan = plans[forced >= 0 ? forced % plans.Length : pool[Random.Range(0, pool.Length)]];
+        // 번호를 정해 준 판(도전, 모의)은 상위 10종에서, 아니면 난이도의 전략표에서 무작위로 고른다.
+        plan = forced >= 0 ? StrategyBook.Of(race)[forced % StrategyBook.Of(race).Length]
+                           : StrategyBook.For(race, Level)[pool[Random.Range(0, pool.Length)]];
         phase = 0;
         watchTimer = lastSwitch = 0f;
         planNames[team] = plan.name;
@@ -110,8 +111,8 @@ public class StrategyDirector : MonoBehaviour
         if (now != phase)
         {
             phase = now;
-            // 보통과 쉬움은 고른 전략의 초반·중반·후반을 그대로 이어 간다.
-            if (Level == Difficulty.Level.Hard) Adopt(CounterPlan(), gameTime);
+            // 쉬움은 고른 전략을 그대로 이어 간다. 보통은 단계가 바뀔 때, 어려움은 그 사이에도 상대를 보고 갈아탄다.
+            if (Level != Difficulty.Level.Easy) Adopt(CounterPlan(), gameTime);
             brain.SwitchStrategy(StrategyBook.Build(plan, phase, race), "단계 전환");
         }
 
@@ -189,7 +190,8 @@ public class StrategyDirector : MonoBehaviour
                 if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType)) continue;
                 if (Vector3.Distance(u.transform.position, front) > 12f) continue;
                 if (!u.CompareTag(MyTag) && !FogOfWar.Sees(team, u.transform.position)) continue;
-                float power = u.currentHP * 0.1f + u.attackDamage;
+                // 성채 유닛은 체력이 사실상 끝이 없어 체력으로 세면 하나만 있어도 크게 밀리는 것으로 보고 바로 달아났다. 공격력으로만 센다.
+                float power = u.IsStaticUnit ? u.attackDamage * 2f : u.currentHP * 0.1f + u.attackDamage;
                 if (u.CompareTag(MyTag)) here += power; else there += power;
             }
             // 거의 부순 본진 앞에서는 물러나지 않는다.
@@ -380,7 +382,7 @@ public class StrategyDirector : MonoBehaviour
 
         var fits = new List<StrategyBook.Plan>();
         // 어려움은 강한 전략들 안에서만 갈아탄다.
-        var all = StrategyBook.Of(race);
+        var all = StrategyBook.For(race, Level);
         var strong = System.Array.ConvertAll(StrategyBook.Pool(race, Difficulty.Level.Hard), i => all[i]);
         foreach (var candidate in Level == Difficulty.Level.Hard ? strong : all)
             if (air ? AirCover(candidate) >= 0.3f && (candidate.counter == want || AirCover(candidate) >= 0.5f)
