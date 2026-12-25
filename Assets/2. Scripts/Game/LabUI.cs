@@ -8,7 +8,7 @@ using UnityEngine.UI;
 // 유닛 실험실 편성 화면: 아래 목록의 유닛을 양쪽 지점 원에 끌어다 놓는다. 놓은 자리가 시작 위치다.
 public static class LabUI
 {
-    private const float WIDTH = 1840f, CIRCLE = 520f, ICON = 62f, TILE = 150f;
+    private const float WIDTH = 1840f, CIRCLE = 520f, TILE = 150f;
 
     public static int Stamp { get; private set; } // 바뀌면 로비가 다시 그린다
 
@@ -110,17 +110,7 @@ public static class LabUI
         var drop = field.gameObject.AddComponent<LabDrag>();
         drop.side = side;
         drop.index = -1;
-        float half = CIRCLE * 0.5f - ICON * 0.5f;
-        for (int i = 0; i < army.units.Count; i++)
-        {
-            var p = army.units[i];
-            var chip = Ltk.Box(field.transform, half + p.x * half, half - p.y * half, ICON, ICON, Ltk.Card);
-            chip.raycastTarget = true;
-            Picture(chip.transform, 2f, 2f, ICON - 4f, p.type);
-            var drag = chip.gameObject.AddComponent<LabDrag>();
-            drag.side = side;
-            drag.index = i;
-        }
+        Groups(field.transform, side);
         if (army.units.Count == 0)
             Ltk.Text(field.transform, 40f, CIRCLE * 0.5f - 40f, CIRCLE - 80f, 80f, "여기에 유닛을 끌어다 놓으세요", 24f, Ltk.Ink, TextAlignmentOptions.Center);
 
@@ -130,10 +120,34 @@ public static class LabUI
         Ltk.Button(panel, x + 270f, 640f, 250f, 50f, "비우기", Ltk.Card, Ltk.Ink, () => { Lab.Armies[side].units.Clear(); Changed(); }, 24f);
     }
 
+    // 놓은 유닛은 종류별로 묶어, 앞줄에 설 것부터 칸에 가지런히 보여 준다.
+    private static void Groups(Transform field, int side)
+    {
+        var count = new Dictionary<UnitType, int>();
+        foreach (var p in Lab.Armies[side].units) { count.TryGetValue(p.type, out int n); count[p.type] = n + 1; }
+        var types = new List<UnitType>(count.Keys);
+        types.Sort(Lab.Order);
+        int columns = types.Count <= 16 ? 4 : 6;
+        int rows = Mathf.Max(columns, (types.Count + columns - 1) / columns);
+        float cell = (CIRCLE - 16f) / rows;
+        float left = (CIRCLE - cell * columns) * 0.5f;
+        for (int i = 0; i < types.Count; i++)
+        {
+            var chip = Ltk.Box(field, left + i % columns * cell + 3f, 8f + i / columns * cell + 3f, cell - 6f, cell - 6f, Ltk.Card);
+            chip.raycastTarget = true;
+            Picture(chip.transform, 4f, 4f, cell - 14f, cell - 38f, types[i]);
+            Ltk.Text(chip.transform, 2f, cell - 36f, cell - 10f, 28f, "×" + count[types[i]], 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            var drag = chip.gameObject.AddComponent<LabDrag>();
+            drag.side = side;
+            drag.index = i;
+            drag.type = types[i];
+        }
+    }
+
     private static void DrawMiddle(Transform panel)
     {
         float x = 600f;
-        Ltk.Text(panel, x, 108f, 640f, 70f, "왼쪽과 오른쪽 지점 사이에는 길 하나뿐입니다.\n놓은 자리에서 그대로 시작합니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, x, 108f, 640f, 70f, "왼쪽과 오른쪽 지점 사이에는 길 하나뿐입니다.\n시작하면 방패·근접·원거리·지원 순서로 진형을 갖춥니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Button(panel, x + 60f, 190f, 520f, 54f, batch > 1 ? "한 번에 5명씩 놓기" : "한 번에 1명씩 놓기", batch > 1 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                    () => { batch = batch > 1 ? 1 : 5; Changed(); }, 24f);
         Ltk.Button(panel, x + 60f, 254f, 520f, 54f, "왼쪽 편성을 오른쪽에 복사", Ltk.Card, Ltk.Ink, () => { Mirror(); Changed("오른쪽에 복사했습니다"); }, 24f);
@@ -148,7 +162,7 @@ public static class LabUI
             Ltk.Button(panel, left, 486f, 96f, 50f, "열기", Lab.Saved(i) ? Ltk.Gold : Ltk.Shade, Ltk.Ink,
                        () => { if (Lab.Load(slot)) Changed($"{slot + 1}번 칸을 불러왔습니다"); }, 20f);
         }
-        Ltk.Text(panel, x, 556f, 640f, 70f, "놓은 유닛을 누르거나 원 밖으로 끌면 뺍니다.\nShift를 누르거나 길게 누르면 5명을 놓습니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, x, 556f, 640f, 70f, "놓은 칸을 누르면 빼고, 밖으로 끌면 그 종류를 모두 뺍니다.\nShift를 누르거나 길게 누르면 5명씩 놓고 뺍니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
     private static readonly string[] Races = { "휴머닉", "데모닉", "엔젤릭" };
@@ -212,50 +226,40 @@ public static class LabUI
     }
 
     // ───────── 놓기 ─────────
-    // 화면의 점이 그 편 원 안이면 -1~1 자리를 돌려준다.
-    private static bool Within(int side, Vector2 screen, out Vector2 at)
-    {
-        at = Vector2.zero;
-        var field = fields[side];
-        if (field == null || !RectTransformUtility.ScreenPointToLocalPointInRectangle(field, screen, null, out var local)) return false;
-        float half = CIRCLE * 0.5f - ICON * 0.5f;
-        at = new Vector2((local.x - CIRCLE * 0.5f) / half, (local.y + CIRCLE * 0.5f) / half);
-        if (at.magnitude > 1.15f) return false;
-        at = Vector2.ClampMagnitude(at, 1f);
-        return true;
-    }
+    // 화면의 점이 그 편 칸 안인가
+    private static bool Within(int side, Vector2 screen) =>
+        fields[side] != null && RectTransformUtility.RectangleContainsScreenPoint(fields[side], screen, null);
 
-    private static void Put(int side, UnitType type, Vector2 at, int count)
+    private static void Put(int side, UnitType type, int count)
     {
         var units = Lab.Armies[side].units;
         int added = 0;
-        for (int i = 0; i < count && units.Count < Lab.LIMIT; i++, added++)
-        {
-            var spot = i == 0 ? at : Vector2.ClampMagnitude(at + new Vector2(Mathf.Cos(i * 1.57f), Mathf.Sin(i * 1.57f)) * 0.14f, 1f);
-            units.Add(new Lab.Place { type = type, x = spot.x, y = spot.y });
-        }
+        for (int i = 0; i < count && units.Count < Lab.LIMIT; i++, added++) units.Add(new Lab.Place { type = type });
         Changed(added < count ? $"한 편은 {Lab.LIMIT}명까지입니다" : "");
     }
 
-    private static int Count(bool held) => held || Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift) ? 5 : batch;
+    private static int Take(int side, UnitType type, int count)
+    {
+        var units = Lab.Armies[side].units;
+        int taken = 0;
+        for (int i = units.Count - 1; i >= 0 && taken < count; i--)
+            if (units[i].type == type) { units.RemoveAt(i); taken++; }
+        Changed();
+        return taken;
+    }
+
+    private static bool Shift => Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+    private static int Count(bool held) => held || Shift ? 5 : batch;
 
     public static void Tap(LabDrag source, Vector2 screen, bool held)
     {
         if (source.side < 0) // 목록: 고른다
         {
             picked = (int)source.type;
-            Changed("원 안을 누르면 놓입니다");
+            Changed("놓을 편의 칸을 누르세요");
         }
-        else if (source.index >= 0) Remove(source.side, source.index);
-        else if (picked >= 0 && Within(source.side, screen, out var at)) Put(source.side, (UnitType)picked, at, Count(held));
-    }
-
-    private static void Remove(int side, int index)
-    {
-        var units = Lab.Armies[side].units;
-        if (index < 0 || index >= units.Count) return;
-        units.RemoveAt(index);
-        Changed();
+        else if (source.index >= 0) Take(source.side, source.type, held || Shift ? 5 : 1);
+        else if (picked >= 0) Put(source.side, (UnitType)picked, Count(held));
     }
 
     private static RectTransform ghost;
@@ -263,10 +267,9 @@ public static class LabUI
     public static void Lift(LabDrag source)
     {
         if (source.side >= 0 && source.index < 0) return;
-        var type = source.side < 0 ? source.type : Lab.Armies[source.side].units[source.index].type;
         ghost = Ltk.Box(page, 0f, 0f, 90f, 90f, Ltk.Gold).rectTransform;
         ghost.GetComponent<Image>().raycastTarget = false;
-        Picture(ghost, 3f, 3f, 84f, type);
+        Picture(ghost, 3f, 3f, 84f, source.type);
     }
 
     public static void Carry(Vector2 screen)
@@ -280,20 +283,15 @@ public static class LabUI
         if (ghost != null) Object.Destroy(ghost.gameObject);
         ghost = null;
         if (source.side >= 0 && source.index < 0) return;
-        var type = source.side < 0 ? source.type : Lab.Armies[source.side].units[source.index].type;
         for (int side = 0; side < 2; side++)
         {
-            if (!Within(side, screen, out var at)) continue;
-            if (source.side >= 0) // 놓은 유닛을 옮긴다
-            {
-                if (side != source.side && Lab.Armies[side].units.Count >= Lab.LIMIT) return;
-                Lab.Armies[source.side].units.RemoveAt(source.index);
-                Put(side, type, at, 1);
-            }
-            else Put(side, type, at, Count(held));
+            if (!Within(side, screen)) continue;
+            if (source.side < 0) Put(side, source.type, Count(held));
+            else if (side != source.side) // 그 종류를 통째로 옮긴다
+                Put(side, source.type, Take(source.side, source.type, Lab.LIMIT - Lab.Armies[side].units.Count));
             return;
         }
-        if (source.side >= 0) Remove(source.side, source.index);
+        if (source.side >= 0) Take(source.side, source.type, Lab.LIMIT);
     }
 }
 

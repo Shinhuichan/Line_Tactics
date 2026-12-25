@@ -221,6 +221,74 @@ public static class Lab
         return new Vector3(best.x, best.y, p.z);
     }
 
+    // ───────── 진형 ─────────
+    public const float FORM = 1.5f; // 시작할 때 진형을 보여 주는 시간(게임 초)
+    public static bool Holding => Active && SpawnManager.I != null && SpawnManager.I.MatchSeconds < FORM;
+
+    // 앞에서부터: 0 방패, 1 근접·돌격, 2 원거리, 3 비행, 4 치유·지원·공성
+    public static int Rank(UnitType type)
+    {
+        switch (type)
+        {
+            case UnitType.Healer: case UnitType.FlagBearer: case UnitType.Trumpeter: case UnitType.Choir:
+            case UnitType.Necromancer: case UnitType.Ballista:
+                return 4;
+        }
+        var data = DataOf(type);
+        if (data != null && data.isFlyingUnit) return 3;
+        switch (type)
+        {
+            case UnitType.Shielder: case UnitType.Warden: case UnitType.Bulwark: case UnitType.Guardian:
+            case UnitType.Gluttony: case UnitType.Giant: case UnitType.Corpse: case UnitType.Skeleton:
+                return 0;
+        }
+        return data != null && data.isRangedUnit ? 2 : 1;
+    }
+
+    public static int Order(UnitType a, UnitType b)
+    {
+        int rank = Rank(a).CompareTo(Rank(b));
+        return rank != 0 ? rank : a.CompareTo(b);
+    }
+
+    // 놓은 순서와 상관없이, 상대를 마주 보고 앞줄부터 가지런히 세운다.
+    private static void Arrange(int side)
+    {
+        const int WIDE = 9;          // 옆으로 서는 인원
+        const float GAP = 1.1f, BETWEEN = 0.4f, DEEP = 10.5f;
+        var units = Armies[side].units;
+        units.Sort((a, b) => Order(a.type, b.type));
+        var column = new int[units.Count];
+        var lateral = new float[units.Count];
+        var rank = new int[units.Count];
+        int columns = 0, ranks = 0;
+        for (int start = 0, end; start < units.Count; start = end)
+        {
+            int group = Rank(units[start].type);
+            for (end = start + 1; end < units.Count && Rank(units[end].type) == group; end++) { }
+            for (int i = start; i < end; i++)
+            {
+                int inColumn = Mathf.Min(WIDE, end - start - (i - start) / WIDE * WIDE);
+                column[i] = columns + (i - start) / WIDE;
+                lateral[i] = ((inColumn - 1) * 0.5f - (i - start) % WIDE) * GAP;
+                rank[i] = ranks;
+            }
+            columns += (end - start + WIDE - 1) / WIDE;
+            ranks++;
+        }
+        float total = Mathf.Max(0, columns - 1) * GAP + Mathf.Max(0, ranks - 1) * BETWEEN;
+        float squeeze = total > DEEP ? DEEP / total : 1f;
+        float forward = side == 0 ? 1f : -1f;
+        for (int i = 0; i < units.Count; i++)
+        {
+            float depth = (column[i] * GAP + rank[i] * BETWEEN) * squeeze;
+            var p = units[i];
+            p.x = forward * (total * squeeze * 0.5f - depth) / PLACE;
+            p.y = lateral[i] / PLACE;
+            units[i] = p;
+        }
+    }
+
     // ───────── 배치와 판정 ─────────
     private static float quiet, lastDamage, sampled;
     private static readonly List<Vector3> power = new List<Vector3>();
@@ -251,6 +319,7 @@ public static class Lab
             if (upgrades != null && upgrades.allUpgrades != null)
                 foreach (var u in upgrades.allUpgrades)
                     if (u != null && Armies[side].research.Contains(u.id)) upgrades.Grant(u, Tag(side));
+            Arrange(side);
             foreach (var p in Armies[side].units)
             {
                 var data = DataOf(p.type);

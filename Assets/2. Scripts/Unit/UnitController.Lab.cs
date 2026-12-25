@@ -11,6 +11,12 @@ public partial class UnitController
             if (myAbility.IsBusy) { StopMoving(); return; }
         }
         if (IsStaticUnit) return;
+        if (Lab.Holding) // 진형을 갖춘 채 상대를 마주 본다
+        {
+            RotateTowards(transform.position + (CompareTag("Enemy") ? Vector3.down : Vector3.up));
+            StopMoving();
+            return;
+        }
 
         // 치유와 지원 유닛은 앞줄을 따라간다.
         if (unitType == UnitType.Healer || UnitKinds.CannotAttack(unitType))
