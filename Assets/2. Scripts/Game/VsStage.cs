@@ -8,7 +8,9 @@ public class VsStage : MonoBehaviour
 {
     private const float FOOT_Y = 880f;
     // 2대2는 편마다 두 자리의 군주를 나란히 세운다. 순서: 파랑 1, 빨강 1, 파랑 2, 빨강 2
-    private static readonly float[] Solo = { 370f, 1110f }, Pair = { 200f, 960f, 530f, 1290f };
+    // MIDDLE: 오른쪽 설정 창을 뺀 자리의 한가운데. 배경의 사선도 여기를 지나고, 두 편의 자리는 좌우 대칭이다.
+    private const float MIDDLE = 740f;
+    private static readonly float[] Solo = { 370f, 1110f }, Pair = { 195f, 945f, 535f, 1285f };
     private static readonly string[] shown = new string[4];
     private static readonly float[] since = new float[4];
 
@@ -16,6 +18,29 @@ public class VsStage : MonoBehaviour
     private readonly Image[] lords = new Image[4];
     private readonly RawImage[] shadows = new RawImage[4];
     private readonly TextMeshProUGUI[] names = new TextMeshProUGUI[4], sides = new TextMeshProUGUI[4], unknown = new TextMeshProUGUI[4];
+
+    // 배경은 화면 비율에 따라 커지지만 1920x1080 배치는 그대로다. 커진 만큼 옮겨 사선과 바닥 띠를 배치에 맞춘다.
+    public static void Fit(RawImage backdrop) => backdrop.gameObject.AddComponent<Backdrop>();
+
+    private sealed class Backdrop : MonoBehaviour
+    {
+        private const float WIDE = 1920f, TALL = 1080f, BAND = 880f; // 그림 크기와 바닥 띠의 높이
+
+        private void Start() => Update();
+
+        private void Update()
+        {
+            var rect = (RectTransform)transform;
+            var screen = ((RectTransform)transform.parent).rect.size;
+            if (screen.x <= 0f || screen.y <= 0f) return;
+            float aside = WIDE * 0.5f - MIDDLE, floor = BAND - TALL * 0.5f;
+            float scale = Mathf.Max(screen.y / TALL, (screen.x * 0.5f - aside) / MIDDLE, (screen.x * 0.5f + aside) / (WIDE - MIDDLE));
+            float spare = (TALL * scale - screen.y) * 0.5f;
+            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0.5f, 0.5f);
+            rect.sizeDelta = new Vector2(WIDE, TALL) * scale;
+            rect.anchoredPosition = new Vector2(aside * (scale - 1f), Mathf.Clamp(floor * (scale - 1f), -spare, spare));
+        }
+    }
 
     public static void Make(RectTransform root)
     {
@@ -46,7 +71,7 @@ public class VsStage : MonoBehaviour
         if (vs != null)
         {
             float height = 300f * vs.height / vs.width;
-            Raw(root, 740f - 150f, 430f - height * 0.5f, 300f, height, vs);
+            Raw(root, MIDDLE - 150f, 430f - height * 0.5f, 300f, height, vs);
         }
         view.Update();
     }

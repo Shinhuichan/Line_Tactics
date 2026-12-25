@@ -19,7 +19,7 @@ def shadow():
     m=Image.new('L',(512,128)); ImageDraw.Draw(m).ellipse((16,16,496,112),fill=110); m=m.filter(ImageFilter.GaussianBlur(7))
     im=Image.new('RGBA',(512,128),(20,18,32,0)); im.putalpha(m); im.save(OUT+'/shadow.png')
 def backdrop():
-    W,H,K=1920,1080,2; mid=740; lean=90; rnd=random.Random(3)
+    W,H,K=1920,1080,2; mid=740; lean=30; rnd=random.Random(3)
     def side(top,bot,ray,cx):
         g=Image.new('RGBA',(1,H*K))
         for y in range(H*K): g.putpixel((0,y),tuple(int(a+(b-a)*y/(H*K-1)) for a,b in zip(top,bot))+(255,))

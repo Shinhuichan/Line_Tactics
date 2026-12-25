@@ -278,6 +278,7 @@ public class LobbyUI : MonoBehaviour
         image.transform.SetParent(canvas.transform, false);
         image.transform.SetAsFirstSibling();
         image.texture = texture;
+        if (path == "LTArt/Stage/backdrop") { VsStage.Fit(image); picture = image.gameObject; return true; }
         var fit = image.gameObject.AddComponent<AspectRatioFitter>();
         fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
         fit.aspectRatio = (float)texture.width / texture.height;
