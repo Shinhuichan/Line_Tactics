@@ -20,7 +20,7 @@ namespace LineTacticsArt.EditorTools
             importer.mipmapEnabled = false;
             importer.wrapMode = TextureWrapMode.Clamp;
             importer.maxTextureSize = 8192;
-            bool ground = assetPath.Contains("/Ground/");
+            bool ground = assetPath.Contains("/Ground/") || assetPath.EndsWith("/Area/dash.png");
             if (ground) importer.wrapMode = TextureWrapMode.Repeat;
             importer.textureCompression = assetPath.Contains("/UI/") || assetPath.Contains("/Fx/") || symbol || ground
                 ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;

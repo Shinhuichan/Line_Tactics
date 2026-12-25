@@ -16,6 +16,8 @@ public class ShockwaveProjectile : MonoBehaviour
     private Vector3 startPos;
     private HashSet<EntityId> hitTargets = new HashSet<EntityId>();
 
+    void Awake() => LineTacticsArt.AreaFx.Wave(gameObject);
+
     public void Initialize(float dmg, float spd, float dist, float knockback, string enemyTag, string baseTag)
     {
         this.damage = dmg;

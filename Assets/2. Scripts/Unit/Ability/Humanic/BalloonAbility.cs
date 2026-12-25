@@ -119,7 +119,7 @@ public class BalloonAbility : UnitAbility
             }
         }
 
-        if (explosionEffectPrefab != null)
+        if (!LineTacticsArt.AreaFx.Blast(center, explosionRadius, false) && explosionEffectPrefab != null)
         {
             GameObject vfxInstance = Instantiate(explosionEffectPrefab, center, Quaternion.identity);
             Destroy(vfxInstance, 1.0f);

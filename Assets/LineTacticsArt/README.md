@@ -74,3 +74,6 @@
 
 ## 옷장 정면 그림
 `Resources/LTArt/Front[/Xmas|/Seol]/{이름}_{동작}.png`(한 줄). 굽기 `ArtSource/front.py bake base|xmas|seol 이름...`. 새 유닛을 추가하면 함께 굽는다.
+
+## 범위 효과 그림
+`Resources/LTArt/Area`(용암, 폭발 2종, 악취, 수정 파열, 내려찍기, 검기, 보호막, 점선 범위). 굽기 `ArtSource/areafx.py`, 연결 `Runtime/LTArea.cs`(AreaFx). 칸 끝이 효과 범위이므로 판정 반지름을 그대로 넘긴다. 도형을 새로 그리지 말고 여기에 추가한다.

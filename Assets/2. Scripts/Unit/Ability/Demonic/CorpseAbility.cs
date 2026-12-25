@@ -79,6 +79,8 @@ public class CorpseAbility : UnitAbility
             // 너무 자주 뜨면 지저분하므로 확률적으로 표시하거나 생략 가능
             FloatingTextManager.I.ShowText(transform.position + Vector3.up, "Stench", new Color(0.2f, 0.8f, 0.2f), 15);
         }
+
+        if (hitAny) LineTacticsArt.AreaFx.Stench(transform.position, stenchRange);
     }
 
     public override bool OnAttack(GameObject target)

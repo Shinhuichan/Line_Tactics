@@ -231,6 +231,8 @@ public class RoadWorkVisual : MonoBehaviour
         look.aura.enabled = seen && radius > 0f && !unit.UnderConstruction;
         look.aura.transform.position = new Vector3(at.x, at.y, unit.transform.position.z + 0.6f);
         look.aura.transform.localScale = Vector3.one * (radius * 2f);
+        var dotted = radius > 0f ? LineTacticsArt.AreaFx.Range(radius) : null;
+        if (dotted != null) look.aura.sprite = dotted;
         look.aura.color = new Color(team.r, team.g, team.b, 0.35f);
 
         // 체력 막대는 그림 위로 올린다.

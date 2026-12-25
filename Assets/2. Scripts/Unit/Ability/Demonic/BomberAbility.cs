@@ -124,7 +124,7 @@ public class BomberAbility : UnitAbility
 
     private void SpawnExplosionEffect()
     {
-        if (explosionEffectPrefab != null)
+        if (!LineTacticsArt.AreaFx.Blast(transform.position, Mathf.Max(explosionRadius, TouchRange + 0.05f), false) && explosionEffectPrefab != null)
         {
             GameObject vfx = Instantiate(explosionEffectPrefab, transform.position, Quaternion.identity);
             // ✨ [유지] 맵 더러워짐 방지: 2초 후 자동 삭제

@@ -155,8 +155,8 @@ public static class NetSnapshot
             Place(w, at.position.x);
             Place(w, at.position.y * flip);
             Turn(w, at, flip);
-            Tenth(w, at.localScale.x);
-            Tenth(w, at.localScale.y);
+            Tenth(w, Mathf.Abs(at.localScale.x)); // 검기 틀은 배율이 음수다
+            Tenth(w, Mathf.Abs(at.localScale.y));
         }
 
         var list = fallen[to];

@@ -154,6 +154,8 @@ public class GiantAbility : UnitAbility
             }
         }
 
+        LineTacticsArt.AreaFx.Smash(centerPos, angle, smashWidth, smashLength);
+
         // 피드백
         if (hitAnything && FloatingTextManager.I != null)
         {

@@ -59,6 +59,8 @@ public class AngelVisual : MonoBehaviour
             if (!looks.TryGetValue(unit, out var look)) looks[unit] = look = new Look { bubble = Make(unit.transform, bubble, 3) };
 
             var ball = look.bubble;
+            var shine = LineTacticsArt.AreaFx.Frames("bubble", 6);
+            if (shine != null) ball.sprite = shine[(int)(Time.time * 6f) % shine.Length];
             float ratio = unit.maxShield > 0f ? unit.currentShield / unit.maxShield : 0f;
             ball.enabled = unit.Cocooned || ratio > 0.02f;
             ball.transform.localScale = Vector3.one * (unit.unitType == UnitType.Seraph ? 1.8f : 1.1f);

@@ -99,6 +99,7 @@ public class BattleAids : MonoBehaviour
             line.transform.SetParent(transform, false);
             if (paint == null) paint = new Material(Shader.Find("Sprites/Default"));
             line.material = paint;
+            LineTacticsArt.AreaFx.Dashed(line);
             line.sortingOrder = 60;
             line.loop = true;
             line.positionCount = DOTS;

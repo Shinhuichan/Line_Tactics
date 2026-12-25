@@ -93,7 +93,8 @@ public class WatchtowerView : MonoBehaviour
 
             var arc = new GameObject("Capture", typeof(LineRenderer)).GetComponent<LineRenderer>();
             arc.transform.SetParent(transform, false);
-            arc.material = ring.material;
+            arc.material = new Material(Shader.Find("Sprites/Default"));
+            LineTacticsArt.AreaFx.Dashed(ring);
             arc.startWidth = arc.endWidth = 0.5f;
             arc.sortingOrder = 3;
             arc.positionCount = 0;

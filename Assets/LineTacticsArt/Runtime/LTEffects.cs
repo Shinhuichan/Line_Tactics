@@ -42,7 +42,7 @@ namespace LineTacticsArt
             { "Shock!", new Look("bolt", Move.Pop, 1.3f, White) },
             { "Stone...", new Look("rock", Move.Pop, 1.4f, White) },
             { "Rotting...", new Look("poison", Move.Rise, 1.0f, Purple) },
-            { "Stench", new Look("ring", Move.Ground, 2.6f, Green) },
+            { "Stench", None }, // 범위 그림(LTArea)이 대신한다
             { "Hot!", new Look("flame", Move.Rise, 0.7f, White) },
             { "Cure!", new Look("heal", Move.Rise, 0.8f, Green) },
             { "Cured!", new Look("heal", Move.Rise, 1.0f, Green) },
@@ -63,11 +63,11 @@ namespace LineTacticsArt
             { "Assassination!", new Look("swords", Move.Pop, 1.8f, Purple) },
             { "Ambush!", new Look("swords", Move.Pop, 1.5f, Red) },
             { "Fire!", new Look("flame", Move.Pop, 1.5f, White) },
-            { "Lava Hell!", new Look("ring", Move.Ground, 4.0f, new Color(1f, 0.55f, 0.15f)) },
+            { "Lava Hell!", None }, // 범위 그림(LTArea)이 대신한다
             { "Siege!!", new Look("burst", Move.Pop, 1.8f, White) },
             { "Mayday!", new Look("puff", Move.Rise, 1.5f, new Color(0.55f, 0.55f, 0.6f)) },
-            { "Bomb!", new Look("burst", Move.Pop, 2.4f, White) },
-            { "SMASH!", new Look("ring", Move.Ground, 3.6f, Gold) },
+            { "Bomb!", None }, // 범위 그림(LTArea)이 대신한다
+            { "SMASH!", None }, // 범위 그림(LTArea)이 대신한다
             { "Harvest!", new Look("heart", Move.Rise, 1.1f, White) },
             { "Rise!", new Look("skull", Move.Rise, 0.9f, Purple) },
             { "Charge!", new Look("fast", Move.Pop, 1.1f, White) },

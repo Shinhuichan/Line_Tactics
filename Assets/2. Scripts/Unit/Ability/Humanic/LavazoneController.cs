@@ -16,6 +16,9 @@ public class LavaZoneController : MonoBehaviour
     private HashSet<UnitController> victims = new HashSet<UnitController>();
     private HashSet<BaseController> baseVictims = new HashSet<BaseController>();
 
+    // 상대 화면(멀티, 다시 보기)은 이 구성 요소를 지우지만 그 전에 Awake 가 돌아 같은 그림이 붙는다.
+    void Awake() => LineTacticsArt.AreaFx.Lava(gameObject);
+
     public void Initialize(float damage, float interval, float duration, string enemyTag, string baseTag)
     {
         this.damagePerTick = damage;

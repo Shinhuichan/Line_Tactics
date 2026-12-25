@@ -172,7 +172,7 @@ public class MageAbility : UnitAbility
             }
         }
 
-        if (hitAny && explosionVFX != null)
+        if (hitAny && !LineTacticsArt.AreaFx.Blast(target.transform.position, explosionRadius, true) && explosionVFX != null)
         {
             GameObject vfx = Instantiate(explosionVFX, target.transform.position, Quaternion.identity);
             Destroy(vfx, 1.0f);

@@ -1423,6 +1423,7 @@ public partial class UnitController : MonoBehaviour
             {
                 shieldInstance = Instantiate(prefab, transform.position, Quaternion.identity, transform);
                 shieldInstance.name = "Shield_Effect";
+                LineTacticsArt.AreaFx.Bubble(shieldInstance);
                 
                 // (옵션) 크기나 위치 미세 조정이 필요하면 여기서
                 shieldInstance.transform.localPosition = Vector3.zero;
