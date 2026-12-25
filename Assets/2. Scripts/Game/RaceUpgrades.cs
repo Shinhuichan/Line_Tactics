@@ -153,7 +153,7 @@ public static class RaceUpgrades
         d.upgradeName = title; d.description = about;
         d.raceRequirement = race;
         d.isCommonUpgrade = common;
-        if (common) d.icon = Resources.Load<Sprite>("LTArt/Symbols/iron");
+        if (common) d.icon = Resources.Load<Sprite>("LTArt/Icons/Upgrade_" + key);
         d.ironCost = iron; d.oilCost = oil;
         d.preRequisites = new List<UpgradeData>();
         if (before != null)
