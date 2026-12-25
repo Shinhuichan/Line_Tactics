@@ -212,7 +212,7 @@ public class TutorialUI : MonoBehaviour
             return null;
         }
         string name = mark == "pop" ? "PopulationBox" : mark == "queue" ? "QueueBar" : mark == "squad" || mark == "post" ? "SquadPanel" :
-                      mark == "advance" ? "Btn_Advance" : mark == "retreat" ? "Btn_Retreat" : mark == "lane" ? "Btn_Siege" :
+                      mark == "advance" ? "Btn_Advance" : mark == "retreat" ? "Btn_Retreat" : mark == "lane" ? "LaneRow" :
                       mark == "work" ? "LtkRoadWork" : mark == "outpost" ? "Btn_Outpost" : mark == "upgrade" ? "Btn_Upgrade" : null;
         var found = name == null ? null : GameObject.Find(name);
         return found != null ? found.transform as RectTransform : null;

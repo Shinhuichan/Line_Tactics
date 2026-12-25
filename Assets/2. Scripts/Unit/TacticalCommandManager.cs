@@ -288,7 +288,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
                 case TacticalState.Attack: stateStr = "<color=red>진격</color>"; break;
             }
 
-            statusText.text = $"목표: {locName}\n상태: {stateStr}";
+            statusText.text = $"목표: {locName} · {stateStr}"; // 한 줄. 아래에 갈래 칸이 있다
         }
     }
 

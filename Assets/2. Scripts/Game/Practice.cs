@@ -93,9 +93,21 @@ public class Practice : MonoBehaviour
         }
         if (!begun) Begin();
         var step = NowStep;
+        Refill(step);
         if (State != Phase.Say || step?.done == null || !step.done()) return;
         Signals.Raise(Signals.Kind.Command, new Vector3(0f, -200f, 0f)); // 소리만
         State = Phase.Praise;
+    }
+
+    // 해 보는 단계에서 막히지 않게: 자원이 모자라면 채워 주고, 싸울 병사가 다 쓰러졌으면 다시 보내 준다.
+    private float refillAt;
+
+    private void Refill(Step step)
+    {
+        if (State != Phase.Say || step?.done == null || Time.time < refillAt) return;
+        refillAt = Time.time + 3f;
+        if (ResourceManager.I != null && !ResourceManager.I.CheckCost(600, 200)) ResourceManager.I.AddResource(600, 200);
+        if (step.mark == "foe" && !Cleared && Army() < 3) GiveArmy(10);
     }
 
     // 다른 코드가 배속을 다시 넣어도 여기서 마지막에 멈춘다.
@@ -277,6 +289,9 @@ public class Practice : MonoBehaviour
     private static string Special => Race == UnitRace.Demonic ? "우리 마족은 쓰러진 적 곁에서 해골을 불러내기도 해. 무섭지? 크크." :
         Race == UnitRace.Angelic ? "우리 천족은 반짝이는 보호막이 있어. 잠시 쉬면 다시 차오른단다." : "우리 인간은 다친 건물을 일꾼이 고칠 수 있어. 뚝딱뚝딱!";
 
+    // 휴대폰에서는 손가락 말로 알려 준다.
+    private static string T(string mouse, string touch) => TouchInput.Active ? touch : mouse;
+
     private static Step Say(string text, string mark = null, Action enter = null) => new Step { text = text, mark = mark, enter = enter };
     private static Step Do(string text, string mark, Func<bool> done, Action enter = null) => new Step { text = text, mark = mark, done = done, enter = enter };
     private static Topic About(string name, string ask, string gist, Action skip, params Step[] steps) =>
@@ -288,9 +303,9 @@ public class Practice : MonoBehaviour
     {
         new Course { name = "1. 우리 마을", about = "화면 보기, 철과 기름, 일꾼", topics = () => new[]
         {
-            About("화면 보기", "우리 마을 둘러보는 법, 알려 줄까?", "화면을 끌거나 W A S D 로 움직이고, 휠로 크게 볼 수 있어.", null,
+            About("화면 보기", "우리 마을 둘러보는 법, 알려 줄까?", T("화면을 끌거나 W A S D 로 움직이고, 휠로 크게 볼 수 있어.", "손가락으로 밀어서 움직이고, 두 손가락을 벌려서 크게 볼 수 있어."), null,
                 Say($"{Greeting} 저기 큰 성이 우리 집이야. 저게 무너지면 지는 거란다.", "home"),
-                Say("화면은 끌어서 옮기거나 W A S D 로 움직여. 마우스 휠을 굴리면 크게 볼 수 있어.")),
+                Say(T("화면은 끌어서 옮기거나 W A S D 로 움직여. 마우스 휠을 굴리면 크게 볼 수 있어.", "화면은 손가락으로 밀어서 움직여. 두 손가락을 벌리면 크게 볼 수 있어."))),
             About("철과 기름", "병사를 만드는 재료, 알려 줄까?", "철과 기름을 모아서 병사와 건물을 만들어.", null,
                 Say("돌에서는 철이 나오고, 유전에서는 기름이 나와. 이게 있어야 뭐든 만들 수 있단다.", "home"),
                 Say("화면 위쪽 숫자가 지금 가진 철과 기름이야. 오늘은 넉넉히 넣어 줬어!")),
@@ -307,8 +322,8 @@ public class Practice : MonoBehaviour
                 Say("우와, 든든하다!")),
             About("인구", "병사를 몇 명까지 둘 수 있는지 알려 줄까?", "인구 칸이 꽉 차면 더 만들 수 없어.", null,
                 Say("이 숫자가 인구야. 꽉 차면 더는 만들 수 없단다.", "pop")),
-            About("생산 예약", "미리 줄 세워 두는 법, 알려 줄까?", "단추를 여러 번 누르면 차례대로 만들어. 오른쪽 클릭은 취소야.", null,
-                Say("단추를 여러 번 누르면 여기 줄을 서서 차례대로 나와. 마음이 바뀌면 단추를 오른쪽 클릭해.", "queue")),
+            About("생산 예약", "미리 줄 세워 두는 법, 알려 줄까?", T("단추를 여러 번 누르면 차례대로 만들어. 오른쪽 클릭은 취소야.", "단추를 여러 번 누르면 차례대로 만들어. 길게 누르면 취소야."), null,
+                Say(T("단추를 여러 번 누르면 여기 줄을 서서 차례대로 나와. 마음이 바뀌면 단추를 오른쪽 클릭해.", "단추를 여러 번 누르면 여기 줄을 서서 차례대로 나와. 마음이 바뀌면 단추를 길게 눌러."), "queue")),
         } },
         new Course { name = "3. 같이 움직이자", about = "분대, 전진과 후퇴, 두 갈래 길", topics = () => new[]
         {

@@ -316,7 +316,7 @@ public class UILayout : MonoBehaviour
 
         if (ui.TryGetValue("Txt_Status", out var status))
         {
-            status.sizeDelta = new Vector2(status.sizeDelta.x, 56f);
+            status.sizeDelta = new Vector2(status.sizeDelta.x, 28f);
             var text = status.GetComponent<TextMeshProUGUI>();
             if (text != null) { text.enableAutoSizing = true; text.fontSizeMin = 10f; text.fontSizeMax = 24f; }
         }
@@ -328,17 +328,9 @@ public class UILayout : MonoBehaviour
 
             Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
             Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
-            // 전체 버티기 단추는 갈래 고르기로 쓴다. 버티기는 거점을 눌러서 한다.
-            Label("Btn_Siege", $"갈래: 위쪽{Hotkeys.Key(Hotkeys.Act.Lane)}");
-            var lane = ui.TryGetValue("Btn_Siege", out var siege) ? siege.GetComponent<Button>() : null;
-            if (lane != null)
-            {
-                lane.onClick = new Button.ButtonClickedEvent(); // 씬에 연결된 전체 농성을 뗀다
-                lane.onClick.AddListener(() =>
-                {
-                    if (TacticalCommandManager.I != null) TacticalCommandManager.I.ToggleLane();
-                });
-            }
+            // 전체 버티기 단추는 쓰지 않는다. 갈래는 위의 큰 두 칸에서 고르고, 버티기는 거점을 눌러서 한다.
+            if (ui.TryGetValue("Btn_Siege", out var siege)) siege.gameObject.SetActive(false);
+            if (panel.Find("LaneRow") == null) BuildLanes(panel, row);
 
             if (panel.Find("Btn_Hold") == null)
             {
@@ -366,6 +358,60 @@ public class UILayout : MonoBehaviour
                 label.raycastTarget = false;
                 BuildTower((RectTransform)go.transform, label);
             }
+        }
+    }
+
+    // 갈래 고르기: 큰 두 칸 [▲ 위쪽 길] [▼ 아래쪽 길]. 고른 쪽이 진하다.
+    private readonly Image[] laneBacks = new Image[2];
+    private readonly TextMeshProUGUI[] laneTexts = new TextMeshProUGUI[2];
+
+    private void BuildLanes(RectTransform panel, RectTransform before)
+    {
+        var holder = (RectTransform)new GameObject("LaneRow", typeof(RectTransform)).transform;
+        holder.SetParent(panel, false);
+        holder.SetSiblingIndex(before.GetSiblingIndex());
+        holder.sizeDelta = new Vector2(390f, 46f);
+        for (int i = 0; i < 2; i++)
+        {
+            int lane = i == 0 ? LaneMap.LEFT : LaneMap.RIGHT; // 왼쪽 갈래가 화면의 위쪽 길
+            var go = new GameObject("Btn_Lane" + i, typeof(RectTransform), typeof(Image), typeof(Button));
+            go.transform.SetParent(holder, false);
+            var rect = (RectTransform)go.transform;
+            rect.anchorMin = new Vector2(i * 0.5f, 0f);
+            rect.anchorMax = new Vector2(i * 0.5f + 0.5f, 1f);
+            rect.offsetMin = new Vector2(i * 3f, 0f);
+            rect.offsetMax = new Vector2((i - 1) * 3f, 0f);
+            laneBacks[i] = go.GetComponent<Image>();
+            go.GetComponent<Button>().onClick.AddListener(() =>
+            {
+                var command = TacticalCommandManager.I;
+                if (command != null && command.currentLane != lane) command.ToggleLane();
+            });
+            var text = new GameObject("LtkLane", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+            text.transform.SetParent(go.transform, false);
+            var area = (RectTransform)text.transform;
+            area.anchorMin = Vector2.zero;
+            area.anchorMax = Vector2.one;
+            area.offsetMin = area.offsetMax = Vector2.zero;
+            if (font != null) text.font = font;
+            text.text = i == 0 ? "▲ 위쪽 길" : "▼ 아래쪽 길";
+            text.enableAutoSizing = true;
+            text.fontSizeMin = 14f;
+            text.fontSizeMax = 26f;
+            text.alignment = TextAlignmentOptions.Center;
+            text.raycastTarget = false;
+            laneTexts[i] = text;
+        }
+    }
+
+    private void RefreshLanes()
+    {
+        for (int i = 0; i < 2; i++)
+        {
+            if (laneBacks[i] == null) continue;
+            bool chosen = TacticalCommandManager.I.currentLane == (i == 0 ? LaneMap.LEFT : LaneMap.RIGHT);
+            laneBacks[i].color = chosen ? new Color(1f, 0.74f, 0.16f) : new Color(0.72f, 0.69f, 0.64f);
+            laneTexts[i].color = chosen ? new Color32(36, 34, 44, 255) : new Color32(95, 90, 90, 255);
         }
     }
 
@@ -842,8 +888,7 @@ public class UILayout : MonoBehaviour
         // 설정에서 단축키를 바꾸면 단추의 글자도 바로 따라간다.
         Label("Btn_Retreat", $"후퇴{Hotkeys.Key(Hotkeys.Act.Retreat)}");
         Label("Btn_Advance", $"전진{Hotkeys.Key(Hotkeys.Act.Advance)}");
-        string lane = $"갈래: {LaneMap.Name(TacticalCommandManager.I.currentLane)}{Hotkeys.Key(Hotkeys.Act.Lane)}";
-        Command("Btn_Siege", false, lane, lane);
+        RefreshLanes();
         RefreshTower();
         RefreshTodo();
         RefreshResearch();
