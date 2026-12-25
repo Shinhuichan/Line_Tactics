@@ -24,7 +24,7 @@ public class Feedback : MonoBehaviour
     private AudioClip crumble, whoosh, guessed, queued, cancelled, construct, study, pause, resume, siege, brace, razed;
     // 싸움 소리는 조금씩 다른 것을 세 벌 만들어 번갈아 쓴다.
     private readonly Dictionary<AudioClip, AudioClip[]> variants = new Dictionary<AudioClip, AudioClip[]>();
-    private AudioClip bornDeep, bornBright, bornHeavy;
+    private AudioClip bornDeep, bornBright, bornHeavy, upgradeDeep, upgradeBright, pluck, knell;
     // 화면 안에서 싸움이 많을수록 커지는 바탕 소리
     private AudioSource din;
     private float heat;
@@ -53,32 +53,27 @@ public class Feedback : MonoBehaviour
     {
         audioSource = gameObject.AddComponent<AudioSource>();
         audioSource.playOnAwake = false;
-        command = Tone("command", 0.12f, 660f, 990f, 0f);
-        alert = Tone("alert", 0.35f, 520f, 390f, 0f);
+        // 귀가 아프지 않게 모든 소리의 으뜸음은 900Hz 아래로 두고, 만들 때 높은 성분을 깎는다(Make).
+        command = Tone("command", 0.12f, 440f, 660f, 0f);
+        alert = Tone("alert", 0.35f, 440f, 330f, 0f);
         refuse = Tone("refuse", 0.18f, 200f, 150f, 0f);
         crash = Tone("crash", 0.7f, 120f, 45f, 0.8f);
         hit = Tone("hit", 0.06f, 300f, 90f, 0.6f);
-        done = Tone("done", 0.28f, 520f, 1040f, 0f);
-        shot = Tone("shot", 0.07f, 1400f, 500f, 0.35f);    // 화살이 날아가는 소리
-        thud = Tone("thud", 0.16f, 170f, 60f, 0.35f);      // 아군이 쓰러짐
+        done = Tone("done", 0.28f, 392f, 784f, 0f);
         boom = Tone("boom", 0.45f, 110f, 35f, 0.85f);      // 자폭
-        born = Tone("born", 0.14f, 440f, 700f, 0f);        // 병력 생산
-        hammer = Tone("hammer", 0.1f, 820f, 260f, 0.5f);   // 거점 완공
-        fanfare = Notes("fanfare", 0.13f, 523f, 659f, 784f, 1046f); // 감시탑 점령
-        click = Tone("click", 0.035f, 1100f, 900f, 0f);    // 단추
-        clang = Tone("clang", 0.08f, 2100f, 1500f, 0.2f);   // 칼이 부딪힘
-        bash = Tone("bash", 0.13f, 240f, 80f, 0.55f);       // 덩치 큰 근접 공격
-        zap = Tone("zap", 0.14f, 900f, 1900f, 0.12f);       // 마법
-        twang = Tone("twang", 0.16f, 520f, 160f, 0.2f);     // 노포, 작살
+        hammer = Tone("hammer", 0.1f, 520f, 200f, 0.5f);   // 거점 완공
+        fanfare = Notes("fanfare", 0.13f, 392f, 494f, 587f, 784f); // 감시탑 점령
+        click = Tone("click", 0.035f, 520f, 420f, 0f);    // 단추
+        zap = Tone("zap", 0.14f, 420f, 840f, 0.1f);        // 마법
+        twang = Tone("twang", 0.16f, 420f, 150f, 0.2f);     // 노포, 작살
         cannon = Tone("cannon", 0.2f, 190f, 55f, 0.6f);     // 포탑
-        chime = Notes("chime", 0.07f, 1319f, 1760f);        // 치유
-        upgrade = Notes("upgrade", 0.1f, 659f, 880f, 1319f); // 연구 완료
-        recovered = Notes("recovered", 0.09f, 784f, 988f, 1175f, 1568f); // 버티기 회복
-        joined = Notes("joined", 0.12f, 523f, 784f);                     // 방에 누가 들어옴
-        retreat = Notes("retreat", 0.09f, 784f, 523f);      // 후퇴 명령
-        groan = Tone("groan", 0.3f, 300f, 110f, 0.3f);      // 덩치 큰 아군이 쓰러짐
-        queued = Tone("queued", 0.06f, 700f, 900f, 0f);     // 생산 예약
-        cancelled = Tone("cancelled", 0.1f, 600f, 300f, 0f); // 예약 취소
+        chime = Notes("chime", 0.07f, 660f, 880f);        // 치유
+        recovered = Notes("recovered", 0.09f, 392f, 494f, 587f, 784f); // 버티기 회복
+        joined = Notes("joined", 0.12f, 392f, 587f);                     // 방에 누가 들어옴
+        retreat = Notes("retreat", 0.09f, 587f, 392f);      // 후퇴 명령
+        groan = Tone("groan", 0.3f, 260f, 100f, 0.3f);      // 덩치 큰 아군이 쓰러짐
+        queued = Tone("queued", 0.06f, 520f, 660f, 0f);     // 생산 예약
+        cancelled = Tone("cancelled", 0.1f, 500f, 250f, 0f); // 예약 취소
         construct = Notes("construct", 0.07f, 330f, 330f, 440f); // 착공
         study = Notes("study", 0.08f, 440f, 554f);          // 연구 시작
         pause = Notes("pause", 0.06f, 660f, 440f);
@@ -86,45 +81,61 @@ public class Feedback : MonoBehaviour
         siege = Notes("siege", 0.14f, 392f, 523f, 392f, 523f); // 내 거점이 공격받음
         brace = Tone("brace", 0.22f, 220f, 180f, 0.25f);    // 버티기 명령
         crumble = Tone("crumble", 0.5f, 160f, 40f, 0.9f);   // 길목 건물이 무너짐
-        whoosh = Tone("whoosh", 0.4f, 300f, 900f, 0.95f);   // 관전 카메라가 멀리 날아감
-        guessed = Notes("guessed", 0.11f, 659f, 784f, 1046f); // 승자 예상 적중
-        razed = Notes("razed", 0.12f, 784f, 988f, 1175f);   // 적 거점을 부숨
-        fire = Tone("fire", 0.28f, 260f, 90f, 0.92f);          // 마법병의 불길
-        hiss = Tone("hiss", 0.2f, 2600f, 1700f, 0.97f);        // 메두사, 몽마병
-        moan = Tone("moan", 0.34f, 170f, 120f, 0.18f);         // 강령술사
-        holy = Echo(Notes("holy", 0.05f, 1175f, 1568f), 0.07f, 0.35f); // 엔젤릭의 빛
-        rip = Tone("rip", 0.1f, 900f, 120f, 0.82f);            // 데모닉의 손톱과 이빨
-        ring = Tone("ring", 0.13f, 1760f, 1745f, 0.04f);       // 엔젤릭의 맑은 칼날
-        growl = Tone("growl", 0.24f, 150f, 65f, 0.4f);         // 데모닉이 쓰러짐
-        fade = Notes("fade", 0.08f, 988f, 740f, 587f);         // 엔젤릭이 스러짐
-        horn = Echo(Notes("horn", 0.2f, 262f, 392f, 523f), 0.16f, 0.4f); // 전투 시작
+        whoosh = Tone("whoosh", 0.4f, 250f, 600f, 0.95f);   // 관전 카메라가 멀리 날아감
+        guessed = Notes("guessed", 0.11f, 330f, 392f, 523f); // 승자 예상 적중
+        razed = Notes("razed", 0.12f, 392f, 494f, 587f);   // 적 거점을 부숨
+        horn = Echo(Notes("horn", 0.2f, 196f, 294f, 392f), 0.16f, 0.4f); // 전투 시작
+
+        // 휴머닉: 쇠와 나무. 짧고 마른 타격과 뿔나팔. (200~700Hz)
+        clang = Voice(UnitRace.Humanic, "clang", 0.09f, 640f, 520f, 0.2f);       // 칼
+        thrust = Voice(UnitRace.Humanic, "thrust", 0.09f, 300f, 620f, 0.45f);    // 창
+        shot = Voice(UnitRace.Humanic, "shot", 0.09f, 520f, 190f, 0.25f);        // 활시위
+        gong = Echo(Voice(UnitRace.Humanic, "gong", 0.16f, 300f, 285f, 0.1f), 0.045f, 0.3f); // 방패
+        gallop = Notes("gallop", 0.045f, 190f, 150f, 230f);                      // 기마병
+        fire = Tone("fire", 0.28f, 260f, 90f, 0.92f);                            // 마법병의 불길
+        bash = Voice(UnitRace.Humanic, "bash", 0.13f, 240f, 90f, 0.5f);          // 덩치 큰 근접
+        thud = Voice(UnitRace.Humanic, "thud", 0.16f, 200f, 70f, 0.35f);         // 쓰러짐
+        born = Voice(UnitRace.Humanic, "born", 0.18f, 262f, 392f, 0f);           // 생산: 짧은 나팔
+        upgrade = Phrase(UnitRace.Humanic, "upgrade", 0.1f, 294f, 392f, 587f);
+
+        // 데모닉: 살과 으르렁. 낮게 떨고 거칠다. (60~350Hz)
+        rip = Voice(UnitRace.Demonic, "rip", 0.11f, 330f, 80f, 0.6f);            // 손톱과 이빨
+        spit = Voice(UnitRace.Demonic, "spit", 0.11f, 260f, 90f, 0.65f);         // 뱉기(기본 원거리)
+        stomp = Echo(Voice(UnitRace.Demonic, "stomp", 0.24f, 95f, 34f, 0.4f), 0.08f, 0.35f); // 거인병
+        flap = Echo(Tone("flap", 0.09f, 230f, 130f, 0.9f), 0.07f, 0.6f);         // 날것
+        hiss = Tone("hiss", 0.2f, 700f, 450f, 0.97f);                            // 메두사, 몽마병
+        moan = Voice(UnitRace.Demonic, "moan", 0.34f, 170f, 110f, 0.15f);        // 강령술사
+        growl = Voice(UnitRace.Demonic, "growl", 0.3f, 130f, 55f, 0.35f);        // 쓰러짐
+        bornDeep = Voice(UnitRace.Demonic, "born_demonic", 0.26f, 90f, 160f, 0.25f);
+        upgradeDeep = Phrase(UnitRace.Demonic, "upgrade_demonic", 0.13f, 110f, 147f, 220f);
+
+        // 엔젤릭: 종과 합창. 부드럽게 시작해 여운이 남는다. (300~900Hz)
+        ring = Echo(Voice(UnitRace.Angelic, "ring", 0.16f, 660f, 650f, 0f), 0.06f, 0.3f); // 빛의 칼날
+        pluck = Voice(UnitRace.Angelic, "pluck", 0.13f, 587f, 440f, 0f);         // 기본 원거리
+        holy = Echo(Voice(UnitRace.Angelic, "holy", 0.16f, 523f, 784f, 0f), 0.07f, 0.35f); // 빛
+        knell = Echo(Voice(UnitRace.Angelic, "knell", 0.22f, 330f, 320f, 0f), 0.08f, 0.35f); // 덩치 큰 타격
+        fade = Echo(Phrase(UnitRace.Angelic, "fade", 0.1f, 659f, 523f, 392f), 0.08f, 0.3f); // 스러짐
+        bornBright = Phrase(UnitRace.Angelic, "born_angelic", 0.09f, 392f, 523f, 659f);
+        upgradeBright = Echo(Phrase(UnitRace.Angelic, "upgrade_angelic", 0.11f, 440f, 554f, 659f, 880f), 0.1f, 0.3f);
+
         // 크게 울리는 소리에는 메아리를 붙여 묵직하게 한다.
         crash = Echo(crash, 0.13f, 0.45f);
         boom = Echo(boom, 0.11f, 0.4f);
         fanfare = Echo(fanfare, 0.12f, 0.3f);
-        // 유닛의 몸집과 무기에 따라 때리는 소리를 더 나눈다.
-        slash = Echo(Tone("slash", 0.07f, 2600f, 700f, 0.7f), 0.05f, 0.7f);   // 암살병: 두 번 긋는 소리
-        gong = Echo(Tone("gong", 0.16f, 620f, 590f, 0.12f), 0.045f, 0.3f);    // 방패
-        stomp = Echo(Tone("stomp", 0.24f, 95f, 34f, 0.5f), 0.08f, 0.35f);     // 거인병
-        gallop = Notes("gallop", 0.045f, 190f, 150f, 230f);                    // 기마병
-        thrust = Tone("thrust", 0.09f, 500f, 1500f, 0.6f);                    // 창
-        spit = Tone("spit", 0.1f, 700f, 220f, 0.75f);                         // 데모닉의 뱉기
-        flap = Echo(Tone("flap", 0.09f, 230f, 130f, 0.9f), 0.07f, 0.6f);      // 날것
+        slash = Echo(Tone("slash", 0.07f, 800f, 260f, 0.6f), 0.05f, 0.7f);   // 암살병: 두 번 긋는 소리
         smash = Echo(Punch(Tone("smash", 0.18f, 150f, 42f, 0.7f), 1f), 0.06f, 0.35f); // 크게 깎이는 타격
-        kill = Punch(Tone("kill", 0.11f, 900f, 180f, 0.45f), 0.7f);                 // 적을 쓰러뜨림
+        kill = Punch(Tone("kill", 0.11f, 560f, 150f, 0.4f), 0.7f);                 // 적을 쓰러뜨림
         // 때리는 소리 앞머리에 낮은 울림과 짧은 파열음을 얹어 손맛을 더한다.
-        clang = Punch(clang, 0.55f); slash = Punch(slash, 0.45f); ring = Punch(ring, 0.45f); thrust = Punch(thrust, 0.55f);
+        clang = Punch(clang, 0.55f); slash = Punch(slash, 0.45f); thrust = Punch(thrust, 0.55f);
         rip = Punch(rip, 0.6f); bash = Punch(bash, 0.9f); gong = Punch(gong, 0.75f); stomp = Punch(stomp, 1f);
         hit = Punch(hit, 0.6f); cannon = Punch(cannon, 0.9f); boom = Punch(boom, 1f); crash = Punch(crash, 1f);
         foreach (var family in new[] { smash, kill, shot, clang, bash, zap, twang, cannon, hit, thud, fire, hiss, moan, holy, rip, ring, growl, fade,
-                                       slash, gong, stomp, gallop, thrust, spit, flap })
+                                       slash, gong, stomp, gallop, thrust, spit, flap, pluck, knell })
         {
-            // 높이를 바꾼 것 넷과 먼 곳에서 울리는 것 하나
-            variants[family] = new[] { family, Vary(family, 1.09f), Vary(family, 0.91f), Vary(family, 1.17f), Echo(Vary(family, 0.95f), 0.05f, 0.25f) };
+            // 높이를 바꾼 것 셋과 먼 곳에서 울리는 것 하나. 위로는 조금만 올린다.
+            variants[family] = new[] { family, Vary(family, 1.04f), Vary(family, 0.93f), Vary(family, 0.86f), Echo(Vary(family, 0.95f), 0.05f, 0.25f) };
             combat.Add(family);
         }
-        bornDeep = Tone("born_demonic", 0.2f, 230f, 360f, 0.22f);       // 데모닉은 낮고 거칠게
-        bornBright = Notes("born_angelic", 0.07f, 880f, 1175f);        // 엔젤릭은 맑게
         bornHeavy = Notes("born_heavy", 0.11f, 196f, 262f);            // 덩치 큰 병력
         din = gameObject.AddComponent<AudioSource>();
         din.playOnAwake = false;
@@ -195,10 +206,11 @@ public class Feedback : MonoBehaviour
             case UnitType.Shielder: case UnitType.Bulwark: case UnitType.Guardian: return gong;
             case UnitType.Giant: case UnitType.Gluttony: return stomp;
             case UnitType.Cavalry: return gallop;
-            case UnitType.Spearman: case UnitType.Sentinel: return thrust;
+            case UnitType.Spearman: return thrust;
+            case UnitType.Sentinel: return knell;
             case UnitType.Gargoyle: return flap;
         }
-        if (Heavy(type)) return bash;
+        if (Heavy(type)) return RaceOf(type) == UnitRace.Angelic ? knell : RaceOf(type) == UnitRace.Demonic ? stomp : bash;
         var race = RaceOf(type);
         return race == UnitRace.Demonic ? rip : race == UnitRace.Angelic ? ring : clang;
     }
@@ -219,7 +231,9 @@ public class Feedback : MonoBehaviour
             case UnitType.Medusa: case UnitType.Succubus: return hiss;
             case UnitType.Necromancer: return moan;
             case UnitType.Radiant: case UnitType.Seraph: case UnitType.Luminar: case UnitType.Arbiter: return holy;
-            default: return shot;
+            default:
+                var race = RaceOf(type);
+                return race == UnitRace.Demonic ? spit : race == UnitRace.Angelic ? pluck : shot;
         }
     }
 
@@ -240,9 +254,70 @@ public class Feedback : MonoBehaviour
                                            (1f - t * 0.7f) * Mathf.Min(1f, i / 80f) * Mathf.Min(1f, (length - i) / 120f);
                 }
             }
+        return Make(name, data, rate);
+    }
+
+    // 만든 파형에서 높은 성분을 깎아(2.4kHz 저역 통과 두 번) 클립으로 만든다. 귀를 찌르는 소리를 막는다.
+    private static AudioClip Make(string name, float[] data, int rate)
+    {
+        float keep = 1f - Mathf.Exp(-2f * Mathf.PI * 2400f / rate);
+        for (int pass = 0; pass < 2; pass++)
+        {
+            float low = 0f;
+            for (int i = 0; i < data.Length; i++) data[i] = low += (data[i] - low) * keep;
+        }
         var clip = AudioClip.Create(name, data.Length, 1, rate, false);
         clip.SetData(data, 0);
         return clip;
+    }
+
+    // 종족의 목소리. 휴머닉은 배음이 어긋난 쇠·나무, 데모닉은 낮게 떠는 으르렁, 엔젤릭은 화음이 겹친 종.
+    private static AudioClip Voice(UnitRace race, string name, float seconds, float from, float to, float noise)
+    {
+        const int rate = 22050;
+        var data = new float[(int)(rate * seconds)];
+        Sing(race, data, 0, data.Length, from, to, noise);
+        return Make(name, data, rate);
+    }
+
+    private static AudioClip Phrase(UnitRace race, string name, float each, params float[] pitches)
+    {
+        const int rate = 22050;
+        int length = (int)(rate * each);
+        var data = new float[length * pitches.Length];
+        for (int n = 0; n < pitches.Length; n++) Sing(race, data, n * length, length, pitches[n], pitches[n], 0f);
+        return Make(name, data, rate);
+    }
+
+    private static void Sing(UnitRace race, float[] data, int start, int length, float from, float to, float noise)
+    {
+        const int rate = 22050;
+        var random = new System.Random(7);
+        float phase = 0f, soft = 0f;
+        float attack = race == UnitRace.Angelic ? rate * 0.018f : 70f;
+        for (int i = 0; i < length; i++)
+        {
+            float t = i / (float)length;
+            phase += Mathf.Lerp(from, to, t) / rate;
+            float p = phase * 2f * Mathf.PI, wave, fall = 1f - t;
+            if (race == UnitRace.Demonic)
+            {
+                // 아래 옥타브를 섞고 눌러 찌그러뜨린 뒤 초당 34번 떨어 그르렁거리게 한다.
+                float raw = (Mathf.Sin(p) + 0.6f * Mathf.Sin(p * 0.5f)) * 2f;
+                wave = raw / (1f + Mathf.Abs(raw)) * (0.7f + 0.3f * Mathf.Sin(i / (float)rate * 34f * 2f * Mathf.PI)) * 1.25f;
+            }
+            else if (race == UnitRace.Angelic)
+                wave = (Mathf.Sin(p) + Mathf.Sin(p * 1.006f)) * 0.42f + 0.18f * Mathf.Sin(p * 1.5f);
+            else
+            {
+                wave = (Mathf.Sin(p) + 0.35f * Mathf.Sin(p * 2f) + 0.22f * Mathf.Sin(p * 2.76f) * fall) * 0.65f;
+                fall *= fall; // 마르게 끊긴다
+                fall = Mathf.Sqrt(fall * (1f - t * 0.5f));
+            }
+            soft = Mathf.Lerp(soft, (float)(random.NextDouble() * 2.0 - 1.0), race == UnitRace.Demonic ? 0.2f : 0.45f);
+            float grain = soft * (race == UnitRace.Demonic ? 2f : 1.3f);
+            data[start + i] = Mathf.Clamp(Mathf.Lerp(wave, grain, noise) * fall * Mathf.Min(1f, i / attack) * Mathf.Min(1f, (length - i) / 120f), -1f, 1f);
+        }
     }
 
     private static AudioClip Tone(string name, float seconds, float from, float to, float noise)
@@ -257,13 +332,11 @@ public class Feedback : MonoBehaviour
             phase += Mathf.Lerp(from, to, t) / rate;
             float wave = (Mathf.Sin(phase * 2f * Mathf.PI) + 0.2f * Mathf.Sin(phase * 4f * Mathf.PI)) * 0.85f;
             float grain = (float)(random.NextDouble() * 2.0 - 1.0);
-            soft = Mathf.Lerp(soft, grain, 0.55f); // 날카로운 잡음을 누그러뜨린다
-            data[i] = Mathf.Lerp(wave, soft * 1.3f, noise) * (1f - t) * Mathf.Sqrt(1f - t) * Mathf.Min(1f, i / 70f) * 1.15f;
+            soft = Mathf.Lerp(soft, grain, 0.28f); // 날카로운 잡음을 누그러뜨린다
+            data[i] = Mathf.Lerp(wave, soft * 1.8f, noise) * (1f - t) * Mathf.Sqrt(1f - t) * Mathf.Min(1f, i / 70f) * 1.15f;
             data[i] = Mathf.Clamp(data[i], -1f, 1f);
         }
-        var clip = AudioClip.Create(name, data.Length, 1, rate, false);
-        clip.SetData(data, 0);
-        return clip;
+        return Make(name, data, rate);
     }
 
     // 조금 늦게, 작게 한 번 더 울리는 메아리를 겹친 것
@@ -306,9 +379,7 @@ public class Feedback : MonoBehaviour
             if (i < click) v += (float)(random.NextDouble() * 2.0 - 1.0) * (1f - i / (float)click) * 0.5f * weight;
             data[i] = Mathf.Clamp(v, -1f, 1f);
         }
-        var clip = AudioClip.Create(source.name, data.Length, 1, source.frequency, false);
-        clip.SetData(data, 0);
-        return clip;
+        return Make(source.name, data, source.frequency);
     }
 
     // 시작 연출에서 두 아이콘이 부딪히는 순간
@@ -356,7 +427,7 @@ public class Feedback : MonoBehaviour
         {
             int start = random.Next(length);
             bool metal = n % 3 != 0;
-            float pitch = metal ? 1500f + random.Next(1400) : 90f + random.Next(120);
+            float pitch = metal ? 420f + random.Next(420) : 90f + random.Next(120);
             float loud = 0.15f + (float)random.NextDouble() * 0.3f;
             int span = metal ? rate / 14 : rate / 8;
             for (int i = 0; i < span; i++)
@@ -369,9 +440,7 @@ public class Feedback : MonoBehaviour
                 data[at] = Mathf.Clamp(data[at] + wave * loud * fade * fade * Mathf.Min(1f, i / 40f), -1f, 1f);
             }
         }
-        var clip = AudioClip.Create("melee", length, 1, rate, false);
-        clip.SetData(data, 0);
-        return clip;
+        return Make("melee", data, rate);
     }
 
     private void Din()
@@ -443,17 +512,15 @@ public class Feedback : MonoBehaviour
         foreach (float call in calls)
         {
             int start = (int)(call * rate), span = rate / 9;
-            float phase = 0f, high = 2300f + random.Next(900);
+            float phase = 0f, high = 900f + random.Next(250);
             for (int i = 0; i < span; i++)
             {
                 float t = i / (float)span;
-                phase += (high + 500f * Mathf.Sin(t * Mathf.PI * 3f)) / rate;
+                phase += (high + 150f * Mathf.Sin(t * Mathf.PI * 3f)) / rate;
                 data[start + i] = Mathf.Clamp(data[start + i] + Mathf.Sin(phase * 2f * Mathf.PI) * 0.22f * Mathf.Sin(t * Mathf.PI), -1f, 1f);
             }
         }
-        var clip = AudioClip.Create("nature", length, 1, rate, false);
-        clip.SetData(data, 0);
-        return clip;
+        return Make("nature", data, rate);
     }
 
     private void Stir(Vector3 position)
@@ -517,7 +584,7 @@ public class Feedback : MonoBehaviour
         voice.panStereo = side;
         // 싸움 소리는 높낮이를 조금씩 바꿔 같은 소리가 되풀이되지 않게 한다.
         voice.pitch = combat.Contains(clip) || clip == born
-            ? Random.Range(0.9f, 1.12f) : 1f;
+            ? Random.Range(0.94f, 1.04f) : 1f;
         voice.Stop();
         voice.clip = variants.TryGetValue(clip, out var set) ? set[Random.Range(0, set.Length)] : clip;
         voice.Play();
@@ -556,7 +623,10 @@ public class Feedback : MonoBehaviour
                 Play(brace, 0.55f);
                 marks.Add(new Mark { renderer = Spawn(flag, position, new Color(0.75f, 0.95f, 0.55f)), life = 1.6f, bounce = true, at = position });
                 break;
-            case Signals.Kind.Upgrade: Play(upgrade, 0.45f); break;
+            case Signals.Kind.Upgrade:
+                var race = GameManager.I != null ? GameManager.I.playerRace : UnitRace.Humanic;
+                Play(race == UnitRace.Demonic ? upgradeDeep : race == UnitRace.Angelic ? upgradeBright : upgrade, 0.45f);
+                break;
             case Signals.Kind.Recover: if (OnScreen(position)) PlayAt(recovered, 0.3f, position); break;
             case Signals.Kind.Joined: Play(joined, 0.5f); break;
             case Signals.Kind.Ping: Play(chime, 0.6f); break;
