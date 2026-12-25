@@ -171,7 +171,7 @@ public class RoadWorkVisual : MonoBehaviour
                 string kind = broken ? "PostBroken" : i == 0 || i == POSTS - 1 ? (player ? "PostBlue" : "PostRed") : "Post";
                 post.sprite = Picture(kind, 1, 3.2f, 1.05f, 0);
                 post.enabled = seen && (site ? i == 0 || i == POSTS - 1 : i < shown);
-                post.color = new Color(1f, 1f, 1f, unit.UnderConstruction ? 0.75f : 1f);
+                post.color = new Color(1f, 1f, 1f, unit.UnderConstruction ? 0.45f : 1f); // 아직 막지 못하는 것이 눈에 띄게
                 p.z = unit.transform.position.z + Vector3.Dot(p, up) * 0.002f;
                 post.transform.SetPositionAndRotation(p, upright);
             }

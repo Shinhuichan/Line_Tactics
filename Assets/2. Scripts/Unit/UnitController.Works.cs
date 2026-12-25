@@ -97,6 +97,7 @@ public partial class UnitController
                 if (s * side >= 0.59f) continue;
                 p += seg.along * (side * 0.6f - s);
                 transform.position = p;
+                if (rb != null) rb.position = p; // 물리 갱신이 되돌리지 않게
                 blocker = wall;
                 blockedAt = Time.time;
             }

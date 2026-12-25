@@ -1050,19 +1050,22 @@ public class GameHUD : MonoBehaviour
         }
     }
 
-    // 공사 중인 내 길목 건물 위에 일꾼이 어디까지 왔는지 적는다. 일꾼이 지어야만 올라간다.
+    // 공사 중인 내 길목 건물 위에 일꾼이 어디까지 왔는지(적 목책은 미완성이라는 것을) 적는다. 일꾼이 지어야만 올라간다.
     private void DrawWorkStatus()
     {
         if (Spectator.Active || helpOpen || Camera.main == null) return;
         foreach (var seg in RoadWorks.Segments)
         {
-            if (!seg.Occupied || !seg.work.CompareTag("Player") || !seg.work.UnderConstruction) continue;
+            if (!seg.Occupied || !seg.work.UnderConstruction) continue;
             var work = seg.work;
+            // 적의 짓는 중인 목책은 아직 아무도 막지 않으므로, 보이는 곳이면 미완성이라고 적는다.
+            bool mine = work.CompareTag("Player");
+            if (!mine && (work.unitType != UnitType.Palisade || (FogView.Active && !FogOfWar.Sees(0, seg.at)))) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at + Camera.main.transform.up * 2.4f);
             if (at.x < 0f || at.x > Screen.width) continue;
             var rect = new Rect(ScreenFit.ToHud(at).x - 90f, ScreenFit.ToHud(at).y - 36f, 180f, 32f);
             if (Covers(rect)) continue;
-            string text = work.BeingBuilt ? $"짓는 중 {work.BuildPercent}%" : work.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림";
+            string text = !mine ? $"미완성 목책 {work.BuildPercent}%" : work.BeingBuilt ? $"짓는 중 {work.BuildPercent}%" : work.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림";
             GUI.Box(rect, text);
         }
     }
