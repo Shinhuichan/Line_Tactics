@@ -626,7 +626,7 @@ namespace LineTacticsArt
             return arrow;
         }
 
-        static Sprite Dot()
+        internal static Sprite Dot()
         {
             if (dot != null) return dot;
             const int size = 32;

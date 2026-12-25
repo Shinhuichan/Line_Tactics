@@ -106,7 +106,7 @@ namespace LineTacticsArt
                 r.SetPositionAndRotation(ground + Vector3.forward * 0.5f, View.Rotation);
                 r.localScale = new Vector3(ringScale / Mathf.Max(0.001f, parent.x), ringScale * 0.6f / Mathf.Max(0.001f, parent.y), 1f);
                 team.sortingOrder = 1;
-                team.color = CompareTag("Player") ? new Color(0.15f, 0.55f, 1f, 0.9f) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
+                team.color = CompareTag("Player") ? (TeamMate.Owns(building, "Player") ? UnitSkin.MateColor : new Color(0.15f, 0.55f, 1f, 0.9f)) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
             }
 
             body.color = unfinished ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)

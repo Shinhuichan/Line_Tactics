@@ -393,6 +393,8 @@ namespace LineTacticsArt
                 local = new Vector3(world / Mathf.Max(0.001f, parent.x), world / Mathf.Max(0.001f, parent.y), 1f);
             }
 
+            Shade(feet, world, onBuilding);
+
             Vector3 ground = feet, stretch = local;
             if (LTMotion.Enabled && !unit.isPetrified) Juice(world, onBuilding, ref ground, ref stretch);
 
@@ -410,7 +412,8 @@ namespace LineTacticsArt
             r.localScale = new Vector3(local.x, local.y * 0.6f, 1f);
             ring.sortingOrder = 1;
             bool friend = CompareTag("Player");
-            ring.color = friend ? new Color(0.15f, 0.55f, 1f, 0.9f) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
+            // 2대2에서 아군 팀원의 병력은 내 것(파랑)과 달리 청록색 고리를 두른다.
+            ring.color = friend ? (LaneMap.Team && unit.mate ? MateColor : new Color(0.15f, 0.55f, 1f, 0.9f)) : TeamColors.Enemy(new Color(1f, 0.2f, 0.15f, 0.9f));
             ring.sprite = !friend && TeamColors.ColorBlind ? DashedRing() : Ring(); // 색약 표시: 적은 점선 고리
             if (onBuilding) ring.enabled = false; // 건물의 고리가 이미 팀을 알려 준다.
             if (onBuilding && bars != null)
@@ -419,6 +422,32 @@ namespace LineTacticsArt
                 bar.z = bars.transform.position.z;
                 bars.transform.position = bar;
             }
+        }
+
+        internal static readonly Color MateColor = new Color(0.2f, 1f, 0.7f, 0.9f);
+
+        SpriteRenderer shadow;
+
+        /// <summary>비행 유닛은 땅에 그림자를 드리워 떠 있는 높이가 보이게 한다.</summary>
+        void Shade(Vector3 feet, float world, bool onBuilding)
+        {
+            bool show = unit.isFlyingUnit && !onBuilding && LTMotion.Enabled;
+            if (shadow == null)
+            {
+                if (!show) return;
+                shadow = NewRenderer("LTShadow");
+                shadow.sprite = LTMotion.Dot();
+                shadow.sortingOrder = 1;
+            }
+            shadow.enabled = show && body.enabled;
+            if (!shadow.enabled) return;
+            shadow.color = new Color(0f, 0f, 0f, unit.isStealthed ? 0.1f : 0.28f);
+            // 위아래로 떠다니는 박자에 맞춰, 높이 뜨면 그림자가 작아진다.
+            float breathe = 1f - 0.08f * Mathf.Sin((Time.time + pace * 20f) * 3f);
+            Vector3 parent = transform.lossyScale;
+            Transform t = shadow.transform;
+            t.SetPositionAndRotation(new Vector3(feet.x, feet.y, transform.position.z + 0.6f), View.Rotation);
+            t.localScale = new Vector3(world * 0.85f * breathe / Mathf.Max(0.001f, parent.x), world * 0.36f * breathe / Mathf.Max(0.001f, parent.y), 1f);
         }
 
         /// <summary>몸에 드러나는 일들: 순간 이동, 질주, 회복, 보호막, 상태 이상, 짐.</summary>
