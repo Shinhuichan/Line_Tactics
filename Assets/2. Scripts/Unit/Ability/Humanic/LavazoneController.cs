@@ -7,6 +7,7 @@ public class LavaZoneController : MonoBehaviour
 {
     private static int made;
     [System.NonSerialized] public int id = ++made; // 멀티 대전에서 상대 화면에 그릴 때 쓰는 번호
+    [System.NonSerialized] public UnitController by; // 유닛 실험실 피해 기록용
     private float damagePerTick;
     private float tickInterval;
     private string targetTag;
@@ -48,6 +49,7 @@ public class LavaZoneController : MonoBehaviour
                 if (victim != null && victim.gameObject.activeInHierarchy)
                 {
                     if (UnitController.Researched("SMOKE", victim.enemyTag)) victim.Smoke();
+                    Lab.Actor = by;
                     victim.TakeDamage(damagePerTick, false); 
                     if (FloatingTextManager.I != null) 
                         FloatingTextManager.I.ShowText(victim.transform.position, "Hot!", new Color(1f, 0.5f, 0f), 20);

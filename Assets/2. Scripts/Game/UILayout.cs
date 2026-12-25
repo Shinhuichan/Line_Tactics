@@ -879,11 +879,11 @@ public class UILayout : MonoBehaviour
     {
         bool started = GameManager.I != null && GameManager.I.isGameStarted;
         // 관전·다시 보기에는 내 자원 창이 관전 정보판과 겹치므로 감춘다.
-        if (resources != null) resources.alpha = Spectator.Active || !started ? 0f : 1f; // 종족을 고르는 화면에는 남기지 않는다
+        if (resources != null) resources.alpha = Spectator.Active || Lab.Active || !started ? 0f : 1f; // 종족을 고르는 화면에는 남기지 않는다
         foreach (var group in inGameOnly)
         {
             if (group == null) continue;
-            bool shown = started && !Spectator.Active && !GameHUD.Clean; // 관전 중이거나 U 키로 숨기면 조작 창을 치운다
+            bool shown = started && !Spectator.Active && !Lab.Active && !GameHUD.Clean; // 관전 중이거나 U 키로 숨기면 조작 창을 치운다
             group.alpha = shown ? 1f : 0f;
             group.blocksRaycasts = shown;
             group.interactable = shown;

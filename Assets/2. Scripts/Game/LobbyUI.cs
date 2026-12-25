@@ -7,7 +7,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect, Wardrobe, Profile }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect, Wardrobe, Profile, Lab }
     public static Screens Current = Screens.Home;
     // 로비 그림은 로비(첫 화면, 방식 고르기)와 판 사이 로딩에서만 배경으로 깐다.
     // 판 사이(연속 대전)에는 DrawBetween 이 그림을 직접 깔므로 LTWorld 의 로비 그림은 끈다. 둘 다 켜면 겹쳐 보인다.
@@ -107,6 +107,7 @@ public class LobbyUI : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Alpha5)) Go(Screens.Daily);
             if (Input.GetKeyDown(KeyCode.Alpha6)) Go(Screens.Expedition);
             if (Input.GetKeyDown(KeyCode.Alpha7)) Go(Screens.Protect);
+            if (Input.GetKeyDown(KeyCode.Alpha8)) Go(Screens.Lab);
         }
         if (!GameSettings.MenuOpen && !ModeGuide.Open && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)))
         {
@@ -114,7 +115,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Watch) { StartWatch(); return; }
             if (Current == Screens.Solo) { StartSolo(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + ProfileUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + ProfileUI.Stamp + "|" + LabUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); Guide(); }
     }
 
@@ -217,6 +218,7 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Protect) { DrawProtect(); return; }
         if (Current == Screens.Wardrobe) { WardrobeUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
 
+        if (Current == Screens.Lab) { LabUI.Draw((RectTransform)Column(40f, 30f, 1840f, 1020f), () => Back()); return; }
         if (Current == Screens.Profile) { ProfileUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
         if (Current == Screens.Home) { DrawHome(art); return; }
         DrawModes();
@@ -264,6 +266,7 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 4, "오늘의 전장", Ltk.Card, () => Go(Screens.Daily));
         Mode(panel, 5, Modes.Running ? $"원정 이어하기 {Modes.Step + 1}/{Modes.STAGES}" : "원정", Ltk.Card, () => Go(Screens.Expedition));
         Mode(panel, 6, "나를 지켜라!", Ltk.Card, () => Go(Screens.Protect));
+        Mode(panel, 7, "유닛 실험실", Ltk.Card, () => Go(Screens.Lab));
         RewardAd.Make(panel, 1140f, 120f, 530f, 320f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
         RewardAd.Make(panel, 1140f, 464f, 530f, 320f, RewardAd.Kind.NewYear, "나를 지켜라!", "20분의 마지막 공세 막아내기", NewYearProgress(), NewYearCount() == 3);
         Size(Ltk.Button(panel, 40f, 756f, 205f, 72f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 30f), 30f);
@@ -740,7 +743,7 @@ public class LobbyUI : MonoBehaviour
 
     // 왼쪽 위부터 두 칸씩. 마지막 하나는 한 줄을 다 쓴다.
     private static void Mode(Transform panel, int i, string name, Color color, UnityEngine.Events.UnityAction click) =>
-        Size(Ltk.Button(panel, 40f + i % 2 * 540f, 120f + i / 2 * 154f, i == 6 ? 1060f : 520f, 134f, name, color, Ltk.Ink, click, 36f), 40f);
+        Size(Ltk.Button(panel, 40f + i % 2 * 540f, 120f + i / 2 * 154f, 520f, 134f, name, color, Ltk.Ink, click, 36f), 40f);
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
 

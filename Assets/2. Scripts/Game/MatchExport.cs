@@ -53,7 +53,7 @@ public class MatchExport : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || saved || Versus.Puppet || SpawnManager.I == null) return; // 다시 보기와 관전 손님은 적지 않는다
+        if (game == null || !game.isGameStarted || saved || Versus.Puppet || Lab.Active || SpawnManager.I == null) return; // 다시 보기와 관전 손님은 적지 않는다
         now = SpawnManager.I.MatchSeconds;
         if (!recording) Begin();
         if (game.IsGameOver) { Save(true); return; }

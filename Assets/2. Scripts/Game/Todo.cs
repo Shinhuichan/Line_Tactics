@@ -25,7 +25,7 @@ public static class Todo
     public static void Check()
     {
         bool playing = GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
-        if (!playing || !Enabled || Spectator.Active || Practice.Active || PlayerBot.AutoPlaying ||
+        if (!playing || !Enabled || Spectator.Active || Practice.Active || Lab.Active || PlayerBot.AutoPlaying ||
             SpawnManager.I == null || ResourceManager.I == null) { Reset(); return; }
 
         int used = SpawnManager.I.UsedPopulation("Player"), cap = SpawnManager.I.PopulationCap("Player");

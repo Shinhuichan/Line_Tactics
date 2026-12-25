@@ -108,6 +108,7 @@ public class BalloonAbility : UnitAbility
                 UnitController enemyUnit = col.GetComponent<UnitController>();
                 if (enemyUnit != null)
                 {
+                    Lab.Actor = owner;
                     enemyUnit.TakeDamage(owner.attackDamage);
                 }
                 else

@@ -103,6 +103,7 @@ public class MageAbility : UnitAbility
 
             LavaZoneController zone = lava.GetComponent<LavaZoneController>();
             if (zone == null) zone = lava.AddComponent<LavaZoneController>();
+            zone.by = owner;
 
             // owner가 null일 경우 대비
             string eTag = owner != null ? owner.enemyTag : "Enemy";

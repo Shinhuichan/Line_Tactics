@@ -180,7 +180,7 @@ public class ModeStage : MonoBehaviour
     private void Greet()
     {
         var game = GameManager.I;
-        if (Replay.Playing || Practice.Active) return;
+        if (Replay.Playing || Practice.Active || Lab.Active) return;
         UnitRace foe = game.enemyRace;
         if (Protect.Active) Show("나를 지켜라!", $"{Lord(game.playerRace)}이 쓰러지지 않게 지키세요", game.playerRace);
         else if (Modes.Active && Modes.Current == Modes.Kind.Expedition)

@@ -11,7 +11,7 @@ public class TeamOut : MonoBehaviour
     public static bool Main(string tag) => LaneMap.Team && main[Side(tag)];
     public static bool Mate(string tag) => LaneMap.Team && mate[Side(tag)];
     // 직접 플레이하던 사람이 탈락해 구경만 한다.
-    public static bool Watching => Main("Player") && !Arena.Enabled && !Versus.Active && !PlayerBot.AutoPlaying;
+    public static bool Watching => Main("Player") && !Arena.Enabled && !Versus.Active && !PlayerBot.AutoPlaying && !Lab.Active;
 
     // 사람 팀원의 일을 처리하는 동안에는 두 자리를 바꿔 본다(Seats).
     public static void Swap(string tag)

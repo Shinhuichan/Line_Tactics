@@ -18,6 +18,7 @@ public static class RoadPath
     public static Vector3 Clamp(Vector3 p, bool cross = false)
     {
         if (!Enabled) return p;
+        if (Lab.Active) return Lab.Clamp(p);
         if (Protect.Active) return ProtectMap.Clamp(p);
         Vector2 at = p, best = at;
         float nearest = float.MaxValue;
@@ -58,7 +59,7 @@ public static class RoadPath
     }
 
     // 중앙 거점 원 바깥의 연결 길 위인가(갈래와 겹치지 않는 부분)
-    public static bool InCross(Vector3 p) => !Protect.Active && Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
+    public static bool InCross(Vector3 p) => !Protect.Active && !Lab.Active && Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
 
     private static bool InHomeLink(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - HALF_WIDTH && Mathf.Abs(Mathf.Abs(p.y) - END) <= HALF_WIDTH;
 
@@ -85,6 +86,7 @@ public static class RoadPath
     // from에서 to로 갈 때 지금 향해야 할 지점. preferred는 어느 갈래도 아닐 때 고를 쪽(-1, 1).
     public static Vector3 Next(Vector3 from, Vector3 to, int preferred, bool cross = false)
     {
+        if (Lab.Active) return to;
         if (Enabled && Protect.Active) return ProtectMap.Next(from, to);
         if (!Enabled || (to - from).sqrMagnitude <= NEAR * NEAR) return to;
         int fromSide = SideOf(from.x), toSide = SideOf(to.x);

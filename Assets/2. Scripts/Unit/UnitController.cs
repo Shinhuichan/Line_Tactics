@@ -603,6 +603,7 @@ public partial class UnitController : MonoBehaviour
     void Update()
     {
         if (isDead || Versus.Puppet) return;
+        if (Lab.Active) Lab.Actor = this;
         KeepOnRoad();
         Barrier();
 
@@ -635,6 +636,7 @@ public partial class UnitController : MonoBehaviour
         if (BreakBarrier()) return;
         if (TickAngel()) return;
         TickSecond();
+        if (Lab.Active) { TickLab(); return; }
 
         if (monarch && protectRole < 0) { TickMonarch(); return; } // 마지막 공세의 적 군주는 여느 적처럼 쳐들어온다.
 
@@ -2424,6 +2426,7 @@ public partial class UnitController : MonoBehaviour
         if (finalDamage >= BIG_HIT) Signals.Raise(Signals.Kind.Smash, transform.position);
 
         MatchStats.Damage(tag, Mathf.Min(finalDamage, currentHP + currentShield));
+        if (Lab.Active) Lab.Hit(this, Mathf.Min(finalDamage, currentHP + currentShield), finalDamage >= currentHP + currentShield);
 
         // 🛡️ 보호막 흡수 로직
         if (currentShield > 0)

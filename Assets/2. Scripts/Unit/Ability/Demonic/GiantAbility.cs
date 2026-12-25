@@ -134,6 +134,7 @@ public class GiantAbility : UnitAbility
                 if (enemyUnit != null)
                 {
                     // 1. 데미지
+                    Lab.Actor = owner;
                     enemyUnit.TakeDamage(owner.attackDamage, false);
                     
                     // 2. 상태 이상: 기절

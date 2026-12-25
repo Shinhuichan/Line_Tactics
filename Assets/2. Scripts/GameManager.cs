@@ -46,7 +46,7 @@ public class GameManager : SingletonBehaviour<GameManager>
             UpdateTimerUI();
         }
 
-        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) NextMatch.Key();
+        if (isGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.R)) { if (Lab.Active) Lab.Fight(); else NextMatch.Key(); }
     }
 
     public void RestartGame()
@@ -144,6 +144,12 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (isGameOver) return;
         isGameOver = true;
         PlayerWon = isPlayerWin;
+        if (Lab.Active) // 실험실은 전적과 업적에 넣지 않는다.
+        {
+            Achievements.Fresh.Clear();
+            Time.timeScale = 0f;
+            return;
+        }
         if (Versus.Active) // 멀티 전적은 따로 남긴다. 봇 전적과 업적에는 섞지 않는다.
         {
             Achievements.Fresh.Clear();

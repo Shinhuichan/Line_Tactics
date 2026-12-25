@@ -5,6 +5,7 @@ public class ShockwaveProjectile : MonoBehaviour
 {
     private static int made;
     [System.NonSerialized] public int id = ++made; // 멀티 대전에서 상대 화면에 그릴 때 쓰는 번호
+    [System.NonSerialized] public UnitController by; // 유닛 실험실 피해 기록용
     private float damage;
     private float speed;
     private float maxDistance;
@@ -64,6 +65,7 @@ public class ShockwaveProjectile : MonoBehaviour
             UnitController enemyUnit = other.GetComponent<UnitController>();
             if (enemyUnit != null)
             {
+                Lab.Actor = by;
                 enemyUnit.TakeDamage(damage);
                 enemyUnit.ApplyKnockback(transform.up, knockbackForce);
                 if (FloatingTextManager.I != null) 

@@ -172,7 +172,7 @@ public class GameHUD : MonoBehaviour
         if (GameManager.I != null && GameManager.I.IsGameOver && Input.GetKeyDown(KeyCode.L)) { BackToLobby(); return; }
         if (GameManager.I != null && GameManager.I.IsGameOver && !resultFolded && Input.GetKeyDown(KeyCode.V)) resultView = (resultView + 1) % 3;
         if (GameManager.I != null && GameManager.I.IsGameOver && !resultFolded && Input.GetKeyDown(KeyCode.C)) copyAsked = true;
-        if (GameManager.I != null && GameManager.I.IsGameOver && !Versus.Active && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
+        if (GameManager.I != null && GameManager.I.IsGameOver && !Versus.Active && !Lab.Active && Input.GetKeyDown(KeyCode.Return)) { GameManager.I.RestartGame(); return; }
         if (Input.GetKeyDown(KeyCode.F2)) helpOpen = !helpOpen;
         if (Input.GetKeyDown(KeyCode.U) && Playing && !GameSettings.MenuOpen) Clean = !Clean; // 관전 중에도 된다
         if (Input.GetKeyDown(KeyCode.F1))
@@ -840,6 +840,14 @@ public class GameHUD : MonoBehaviour
         GUI.skin.label.wordWrap = false;
         float width = ScreenFit.Safe.width / scale;
         HudBlock.Begin();
+        if (Lab.Active) // 실험실은 자기 화면만 그린다.
+        {
+            if (!GameManager.I.isGameStarted) return;
+            if (GameManager.I.IsGameOver) LabHud.Result(width);
+            else if (Replay.Playing) DrawReplayBar(width);
+            else LabHud.Battle(width);
+            return;
+        }
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
         if (!GameManager.I.isGameStarted) return;
 
@@ -1217,7 +1225,8 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(width - 248f, 10f, 64f, Bar), $"x{Replay.Speeds[Replay.Speed]:0}")) Replay.SetSpeed((Replay.Speed + 1) % Replay.Speeds.Length);
         if (HudBlock.Button(new Rect(width - 328f, 10f, 74f, Bar), Replay.Paused ? "재생" : "정지")) Replay.TogglePause();
         if (HudBlock.Button(new Rect(width - 398f, 10f, 64f, Bar), "-30초")) Replay.Jump(-Replay.JUMP);
-        var box = new Rect(width - 398f, 62f, 388f, 36f);
+        if (HudBlock.Button(new Rect(width - 398f, 62f, 92f, 36f), Replay.Auto ? "[자동]" : "자동")) Replay.Auto = !Replay.Auto;
+        var box = new Rect(width - 300f, 62f, 290f, 36f);
         HudBlock.Add(box);
         GUI.Box(box, "");
         float done = Replay.Length > 0f ? Mathf.Clamp01(Replay.At / Replay.Length) : 0f;

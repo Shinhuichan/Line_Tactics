@@ -285,7 +285,7 @@ public class MatchStats : MonoBehaviour
             if (u != null && !u.isDead && !u.isDecoy && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) && !UnitKinds.IsWorker(u.unitType))
                 army[u.CompareTag("Enemy") ? 1 : 0]++;
         for (int i = 0; i < 2; i++) Sides[i].peakArmy = Mathf.Max(Sides[i].peakArmy, army[i]);
-        Achievements.Progress();
+        if (!Lab.Active) Achievements.Progress();
         elapsed += passed;
         if (elapsed >= Sides[0].history.Count * 10f)
             for (int i = 0; i < 2; i++) Sides[i].history.Add(army[i]);

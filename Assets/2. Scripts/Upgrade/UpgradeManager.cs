@@ -111,6 +111,12 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     }
 
     // 연구 완료 처리 (내부 호출)
+    // 유닛 실험실: 값과 시간 없이 바로 켠다.
+    public void Grant(UpgradeData data, string teamTag)
+    {
+        if (data != null && factionDatabase.ContainsKey(teamTag) && !IsUnlocked(data, teamTag)) ApplyUpgrade(data, teamTag, false);
+    }
+
     private void CompleteResearch(string upgradeId, string teamTag)
     {
         UpgradeData data = allUpgrades.Find(u => u.id == upgradeId);

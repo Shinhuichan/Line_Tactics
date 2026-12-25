@@ -13,7 +13,7 @@ public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
     // 봇 대 봇 경기 중에는 어느 편에도 명령할 수 없다. 정보 창으로 보기만 한다.
-    public static bool Locked => (Arena.Enabled || Versus.Onlooker || TeamOut.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
+    public static bool Locked => (Arena.Enabled || Versus.Onlooker || TeamOut.Watching || Lab.Active) && GameManager.I != null && GameManager.I.isGameStarted;
 
     // 두 편을 부르는 말
     public static string SideName(int team) => Sides.Team(team);

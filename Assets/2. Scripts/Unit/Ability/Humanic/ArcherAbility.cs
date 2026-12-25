@@ -70,6 +70,7 @@ public class ArcherAbility : UnitAbility
             if (enemy != null)
             {
                 // 1. 즉발 데미지
+                Lab.Actor = owner;
                 enemy.TakeDamage(fireDamage);
                 
                 // 2. 🔥 [수정] 화상 적용 (인자 없이 호출 -> UnitController 상수가 적용됨)

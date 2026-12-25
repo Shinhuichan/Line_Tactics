@@ -118,6 +118,7 @@ public class SpearmanAbility : UnitAbility
             if (script == null) script = proj.AddComponent<ShockwaveProjectile>();
 
             float dmg = owner.attackDamage * damageRatio;
+            script.by = owner;
             script.Initialize(dmg, projectileSpeed, projectileRange, projectileKnockback, owner.enemyTag, owner.targetBaseTag);
         }
         else

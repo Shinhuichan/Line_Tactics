@@ -26,7 +26,7 @@ public class VersusIntro : MonoBehaviour
 
     public static void Show()
     {
-        if (Protect.Active || Practice.Active || Replay.Playing) return;
+        if (Protect.Active || Practice.Active || Replay.Playing || Lab.Active) return;
         Holding = true;
         new GameObject("[VersusIntro]", typeof(VersusIntro));
     }

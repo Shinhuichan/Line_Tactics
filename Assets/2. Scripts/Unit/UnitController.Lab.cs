@@ -1,0 +1,73 @@
+using UnityEngine;
+
+// 유닛 실험실의 행동: 명령도 거점도 없이 가장 가까운 적을 찾아 전멸시킬 때까지 싸운다.
+public partial class UnitController
+{
+    private void TickLab()
+    {
+        if (myAbility != null)
+        {
+            myAbility.OnUpdate();
+            if (myAbility.IsBusy) { StopMoving(); return; }
+        }
+        if (IsStaticUnit) return;
+
+        // 치유와 지원 유닛은 앞줄을 따라간다.
+        if (unitType == UnitType.Healer || UnitKinds.CannotAttack(unitType))
+        {
+            var hurt = unitType == UnitType.Healer ? FindBestHealTarget() : null;
+            var friend = hurt != null ? hurt.transform : Front();
+            if (friend == null) { LabAdvance(); return; }
+            if ((friend.position - transform.position).sqrMagnitude > 4f) MoveToPosition(friend.position);
+            else StopMoving();
+            return;
+        }
+
+        var target = FindBestTarget();
+        if (target != null)
+        {
+            RotateTowards(target.transform.position);
+            Aim(target);
+            AttemptAttack(target);
+            StopMoving();
+            return;
+        }
+        LabAdvance();
+    }
+
+    private void LabAdvance()
+    {
+        var foe = NearestFoe(transform.position, true);
+        if (foe != null) MoveToPosition(foe.transform.position);
+        else StopMoving();
+    }
+
+    private UnitController NearestFoe(Vector3 from, bool reachable)
+    {
+        UnitController best = null;
+        float near = float.MaxValue;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || u.isStealthed || u.CompareTag(tag) || reachable && !UnitKinds.CannotAttack(unitType) && !CanHit(u)) continue;
+            float d = (u.transform.position - from).sqrMagnitude;
+            if (d < near) { near = d; best = u; }
+        }
+        return best;
+    }
+
+    // 싸우는 아군 가운데 적에게 가장 가까운 유닛
+    private Transform Front()
+    {
+        Transform best = null;
+        float near = float.MaxValue;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u == this || u.isDead || !u.CompareTag(tag) || u.unitType == UnitType.Healer || UnitKinds.CannotAttack(u.unitType)) continue;
+            var foe = NearestFoe(u.transform.position, false);
+            if (foe == null) return u.transform;
+            float d = (foe.transform.position - u.transform.position).sqrMagnitude;
+            if (d < near) { near = d; best = u.transform; }
+        }
+        return best;
+    }
+}

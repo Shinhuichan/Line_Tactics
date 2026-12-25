@@ -10,7 +10,7 @@ public static class Replay
 {
     public const float EVERY = 0.3f, STATS_EVERY = 5f, JUMP = 30f;
     private const float LONGEST = 3600f; // 한 시간이 넘는 판은 앞부분까지만
-    private const int FORMAT = 1;
+    private const int FORMAT = 2;
     public static readonly float[] Speeds = { 1f, 2f, 4f, 8f };
 
     private class Frame { public float at; public string snap, squads; }
@@ -22,7 +22,7 @@ public static class Replay
     private class Tape
     {
         public int player, enemy;
-        public bool arena, won;
+        public bool arena, won, lab;
         public string planPlayer = "", planEnemy = "";
         public readonly List<Frame> frames = new List<Frame>();
         public readonly List<Frame> stats = new List<Frame>();
@@ -45,6 +45,10 @@ public static class Replay
     public static float Length => saved != null ? saved.Length : 0f;
     public static bool Won => saved != null && saved.won;
     public static bool ArenaTape => saved != null && saved.arena;
+    public static bool LabTape => saved != null && saved.lab;
+    // 자동 배속: 교전이 크면 느리게, 조용하면 빠르게
+    public static bool Auto;
+    private static AutoPace pace = new AutoPace();
     public static string Plan(int team) => saved == null ? "" : team == 0 ? saved.planPlayer : saved.planEnemy;
 
     public static bool Available
@@ -83,11 +87,13 @@ public static class Replay
         if (GameManager.I.isGameStarted) GameManager.I.RestartGame();
     }
 
+    // 화면은 옮기지 않고 재생만 끝낸다.
+    public static void Quit() => pending = Playing = false;
+
     public static void Stop()
     {
-        pending = false;
-        Playing = false;
-        LobbyUI.Go(LobbyUI.Screens.Home);
+        Quit();
+        LobbyUI.Go(LabTape ? LobbyUI.Screens.Lab : LobbyUI.Screens.Home);
         if (GameManager.I != null) GameManager.I.RestartGame();
     }
 
@@ -97,7 +103,7 @@ public static class Replay
         Signals.Raise(Paused ? Signals.Kind.Pause : Signals.Kind.Resume, Vector3.zero);
     }
 
-    public static void SetSpeed(int value) { Speed = Mathf.Clamp(value, 0, Speeds.Length - 1); Paused = false; }
+    public static void SetSpeed(int value) { Speed = Mathf.Clamp(value, 0, Speeds.Length - 1); Paused = false; Auto = false; }
 
     // 앞으로는 바로 건너뛰고, 뒤로는 처음부터 다시 그려 그 자리까지 간다(부서진 광맥은 되돌릴 수 없어서).
     public static void Jump(float seconds)
@@ -129,7 +135,9 @@ public static class Replay
         At = startAt;
         index = statIndex = -1;
         Versus.AsViewer();
+        pace = new AutoPace();
         GameManager.I.StartVersus((UnitRace)saved.player, (UnitRace)saved.enemy);
+        if (saved.lab) Lab.Watch();
         Show();
     }
 
@@ -162,12 +170,15 @@ public static class Replay
         if (!GameSettings.MenuOpen && !LobbyUI.Typing)
         {
             if (Input.GetKeyDown(KeyCode.Space)) TogglePause();
+            if (Input.GetKeyDown(KeyCode.F10)) Auto = !Auto;
             if (Input.GetKeyDown(KeyCode.Tab)) SetSpeed((Speed + 1) % Speeds.Length);
             for (int i = 0; i < Speeds.Length; i++)
                 if (Input.GetKeyDown(KeyCode.Alpha1 + i)) SetSpeed(i);
             if (Input.GetKeyDown(KeyCode.LeftBracket)) { Jump(-JUMP); return; }
             if (Input.GetKeyDown(KeyCode.RightBracket)) Jump(JUMP);
         }
+        if (Auto && !Paused && !GameSettings.MenuOpen) Speed = System.Array.IndexOf(Speeds, pace.Next(Time.unscaledDeltaTime));
+        Speed = Mathf.Max(0, Speed);
         Time.timeScale = Paused || GameSettings.MenuOpen ? 0f : Speeds[Speed];
         At += Time.deltaTime;
         Show();
@@ -180,13 +191,13 @@ public static class Replay
     private static void TickRecord()
     {
         var game = GameManager.I;
-        if (!game.isGameStarted || Versus.Active || LaneMap.Team || Protect.Active || SpawnManager.I == null || EnemyResourceManager.I == null) return;
+        if (!game.isGameStarted || Versus.Active || LaneMap.Team || Protect.Active || Lab.Waiting || SpawnManager.I == null || EnemyResourceManager.I == null) return;
         if (recording == null)
         {
             if (game.IsGameOver) return;
             recording = new Tape
             {
-                player = (int)game.playerRace, enemy = (int)game.enemyRace, arena = Arena.Enabled,
+                player = (int)game.playerRace, enemy = (int)game.enemyRace, arena = Arena.Enabled, lab = Lab.Active,
                 planPlayer = StrategyDirector.PlayerPlanName ?? "", planEnemy = StrategyDirector.EnemyPlanName ?? ""
             };
             NetSnapshot.Reset();
@@ -286,7 +297,7 @@ public static class Replay
             using (var w = new StreamWriter(FilePath))
             {
                 var t = saved;
-                w.WriteLine($"LTREPLAY\t{FORMAT}\t{Application.version}\t{t.player}\t{t.enemy}\t{(t.arena ? 1 : 0)}\t{(t.won ? 1 : 0)}\t{t.planPlayer}\t{t.planEnemy}");
+                w.WriteLine($"LTREPLAY\t{FORMAT}\t{Application.version}\t{t.player}\t{t.enemy}\t{(t.arena ? 1 : 0)}\t{(t.won ? 1 : 0)}\t{t.planPlayer}\t{t.planEnemy}\t{(t.lab ? 1 : 0)}");
                 foreach (var f in t.frames) w.WriteLine($"F\t{(int)(f.at * 1000f)}\t{f.snap}\t{f.squads}");
                 foreach (var f in t.stats) w.WriteLine($"S\t{(int)(f.at * 1000f)}\t{f.snap}");
                 foreach (var m in t.marks) w.WriteLine($"M\t{(int)(m.at * 1000f)}\t{m.team}");
@@ -305,9 +316,9 @@ public static class Replay
             using (var r = new StreamReader(FilePath))
             {
                 var head = (r.ReadLine() ?? "").Split('\t');
-                if (head.Length != 9 || head[0] != "LTREPLAY" || head[1] != FORMAT.ToString() || head[2] != Application.version) return;
+                if (head.Length != 10 || head[0] != "LTREPLAY" || head[1] != FORMAT.ToString() || head[2] != Application.version) return;
                 if (!int.TryParse(head[3], out int player) || !int.TryParse(head[4], out int enemy)) return;
-                var t = new Tape { player = player, enemy = enemy, arena = head[5] == "1", won = head[6] == "1", planPlayer = head[7], planEnemy = head[8] };
+                var t = new Tape { player = player, enemy = enemy, arena = head[5] == "1", won = head[6] == "1", planPlayer = head[7], planEnemy = head[8], lab = head[9] == "1" };
                 string line;
                 while ((line = r.ReadLine()) != null)
                 {

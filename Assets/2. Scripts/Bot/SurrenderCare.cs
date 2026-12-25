@@ -66,7 +66,7 @@ public static class SurrenderCare
         var game = GameManager.I;
         int side = team == "Player" ? 0 : 1;
         // 사람이 지휘하는 편은 대신 항복하지 않는다. 도전·연습은 정해진 끝이 있다.
-        if (game == null || !game.isGameStarted || game.IsGameOver || team == "Player" && !Arena.Enabled && !Versus.BotPlayer ||
+        if (game == null || !game.isGameStarted || game.IsGameOver || Lab.Active || team == "Player" && !Arena.Enabled && !Versus.BotPlayer ||
             (Teams & (side + 1)) == 0 || !Enabled || Challenge.Active || Practice.Active ||
             LaneMap.Team && Versus.Active) { since[side] = -1f; return; } // 온라인 팀전은 사람 자리가 섞일 수 있어 BOT이 정하지 않는다
 
