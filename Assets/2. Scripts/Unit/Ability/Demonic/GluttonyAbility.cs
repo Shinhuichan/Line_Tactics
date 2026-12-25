@@ -35,8 +35,7 @@ public class GluttonyAbility : UnitAbility
         {
             float hpBefore = enemyUnit.currentHP;
             
-            // 킬 각 계산 (방어력 무시한 단순 계산이므로 참고만 함)
-            if (enemyUnit.currentHP <= damage) isKill = true; 
+            bool alive = !enemyUnit.isDead;
             
             enemyUnit.TakeDamage(damage, false);
             
@@ -50,24 +49,24 @@ public class GluttonyAbility : UnitAbility
             else
             {
                 damageDealt = Mathf.Max(0, hpBefore - enemyUnit.currentHP);
-                if (enemyUnit.currentHP <= 0) isKill = true;
+                isKill = alive && enemyUnit.isDead; // 방어력이나 구조로 살아남으면 처치가 아니다
             }
         }
         else if (enemyBase != null)
         {
             float hpBefore = enemyBase.currentHP;
             
-            if (enemyBase.currentHP <= damage) isKill = true;
-            
             enemyBase.TakeDamage(damage);
             
             if (enemyBase == null || enemyBase.gameObject == null)
             {
                 damageDealt = hpBefore;
+                isKill = true;
             }
             else
             {
                 damageDealt = Mathf.Max(0, hpBefore - enemyBase.currentHP);
+                isKill = hpBefore > 0f && enemyBase.currentHP <= 0f;
             }
         }
 
