@@ -37,6 +37,7 @@ public static class BotSquads
     public static void Reset()
     {
         foreach (var s in squads) { s.task = Task.None; s.target = null; s.size = 0; }
+        Hearing.Reset();
         nextScout[0] = nextScout[1] = 0f;
         Guards[0] = Guards[1] = 0;
         keptLane[0] = keptLane[1] = -1;
@@ -68,6 +69,7 @@ public static class BotSquads
     public static void Think(int team, TacticalState state, bool retreating, int attackLane, bool hunting)
     {
         if (!Enabled || (Teams & (1 << team)) == 0) return;
+        Hearing.Listen(team);
         string tag = team == 1 ? "Enemy" : "Player";
         var counts = new int[COUNT];
         int army = 0;
@@ -84,6 +86,9 @@ public static class BotSquads
         {
             // 본 병력이 몰린 쪽, 그리고 적이 확장한 것을 확인한 쪽을 더 경계한다.
             float left = Pressure(team, Front(team, 0)) + Expansions(team, 0) * 3, right = Pressure(team, Front(team, 1)) + Expansions(team, 1) * 3;
+            // 눈에 안 보여도 소리가 난 갈래는 조금 더 경계한다.
+            left += Mathf.Min(Hearing.Count(team, 0), 3);
+            right += Mathf.Min(Hearing.Count(team, 1), 3);
             // 지키던 갈래에 무게를 더 둔다. 적 한둘의 차이로 병력이 두 갈래를 오가지 않는다.
             if (keptLane[team] == 0) left += KEEP_LANE; else if (keptLane[team] == 1) right += KEEP_LANE;
             if (left > right) holdLane = 0; else if (right > left) holdLane = 1;
@@ -248,6 +253,8 @@ public static class BotSquads
         int step = scoutStep[team]++ % 4;
         float x = step % 2 == 0 ? -LaneMap.LANE_X : LaneMap.LANE_X;
         float y = (step < 2 ? LaneMap.BEND : 0f) * (team == 0 ? 1f : -1f);
+        // 소리를 들은 곳이 있으면 거기부터 살핀다.
+        if (Hearing.Investigate(team, out var heard)) { x = heard.x; y = heard.y; }
         best.scoutPoint = new Vector3(x, y, 0f);
         best.scoutUntil = Time.time + 35f;
         best.botLane = x < 0f ? LaneMap.LEFT : LaneMap.RIGHT;

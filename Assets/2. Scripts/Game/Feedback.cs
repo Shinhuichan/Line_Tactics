@@ -169,9 +169,10 @@ public class Feedback : MonoBehaviour
 
     private void OnFallen(UnitController unit)
     {
-        if (unit == null || !OnScreen(unit.transform.position)) return;
-        if (UnitKinds.IsWork(unit.unitType)) { PlayAt(crumble, 0.55f, unit.transform.position); Jolt(0.15f); }
-        else if (unit.unitType == UnitType.Bomber) { PlayAt(boom, 0.7f, unit.transform.position); Jolt(0.3f); }
+        if (unit == null) return;
+        bool shown = OnScreen(unit.transform.position); // 화면 흔들림은 보이는 것에만
+        if (UnitKinds.IsWork(unit.unitType)) { PlayAt(crumble, 0.55f, unit.transform.position); if (shown) Jolt(0.15f); }
+        else if (unit.unitType == UnitType.Bomber) { PlayAt(boom, 0.7f, unit.transform.position); if (shown) Jolt(0.3f); }
         else
         {
             // 쓰러지는 소리는 종족마다 다르다. 적의 것은 작게 낸다.
@@ -180,7 +181,7 @@ public class Feedback : MonoBehaviour
             var clip = Heavy(unit.unitType) ? groan : race == UnitRace.Demonic ? growl : race == UnitRace.Angelic ? fade : thud;
             PlayAt(clip, mine ? 0.34f : 0.2f, unit.transform.position);
             if (!mine) PlayAt(kill, 0.22f, unit.transform.position);
-            if (Heavy(unit.unitType) || unit.monarch) { PlayAt(smash, 0.4f, unit.transform.position); Jolt(0.2f); }
+            if (Heavy(unit.unitType) || unit.monarch) { PlayAt(smash, 0.4f, unit.transform.position); if (shown) Jolt(0.2f); }
         }
     }
 
@@ -563,6 +564,11 @@ public class Feedback : MonoBehaviour
     // 전장에서 난 소리는 화면의 왼쪽·오른쪽에서 들리고, 넓게 볼수록 작아진다.
     private void PlayAt(AudioClip clip, float volume, Vector3 at)
     {
+        float loud = Loudness(at, out bool shown);
+        if (loud <= 0f) return;
+        // 눈앞에서 싸우는 동안에는 화면 밖 소리가 같은 통로를 끊지 않게 한다.
+        if (!shown && heat > 0.3f) return;
+        volume *= loud;
         var view = Camera.main.WorldToViewportPoint(at);
         // 관전 카메라는 따로 확대하므로 실제 화면 크기를 본다.
         float far = Spectator.Active ? Mathf.InverseLerp(12f, 28f, Camera.main.orthographicSize) : VerticalScrollCamera.ZoomedOut;
@@ -605,9 +611,9 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Refuse: Play(refuse, 0.5f); break;
             case Signals.Kind.Done: Play(done, 0.45f); break;
             case Signals.Kind.BaseDown: Play(crash, 0.9f); if (!Signals.Mine) Play(razed, 0.5f); shake = GameSettings.ScreenShake ? 0.6f : 0f; break;
-            case Signals.Kind.Shot: Stir(position); if (OnScreen(position)) PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
-            case Signals.Kind.Swing: Stir(position); if (OnScreen(position)) PlayAt(SwingOf(Signals.Source), Heavy(Signals.Source) ? 0.28f : 0.13f, position); if (Signals.Source == UnitType.Giant || Signals.Source == UnitType.Gluttony) Jolt(0.08f); break;
-            case Signals.Kind.Heal: if (OnScreen(position)) PlayAt(chime, 0.12f, position); break;
+            case Signals.Kind.Shot: Stir(position); PlayAt(ShotOf(Signals.Source), Signals.Source == UnitType.Turret ? 0.25f : 0.12f, position); break;
+            case Signals.Kind.Swing: Stir(position); PlayAt(SwingOf(Signals.Source), Heavy(Signals.Source) ? 0.28f : 0.13f, position); if ((Signals.Source == UnitType.Giant || Signals.Source == UnitType.Gluttony) && OnScreen(position)) Jolt(0.08f); break;
+            case Signals.Kind.Heal: PlayAt(chime, 0.12f, position); break;
             case Signals.Kind.Queue: Play(queued, 0.3f); break;
             case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
             case Signals.Kind.Construct: Play(construct, 0.4f); break;
@@ -627,7 +633,7 @@ public class Feedback : MonoBehaviour
                 var race = GameManager.I != null ? GameManager.I.playerRace : UnitRace.Humanic;
                 Play(race == UnitRace.Demonic ? upgradeDeep : race == UnitRace.Angelic ? upgradeBright : upgrade, 0.45f);
                 break;
-            case Signals.Kind.Recover: if (OnScreen(position)) PlayAt(recovered, 0.3f, position); break;
+            case Signals.Kind.Recover: PlayAt(recovered, 0.3f, position); break;
             case Signals.Kind.Joined: Play(joined, 0.5f); break;
             case Signals.Kind.Ping: Play(chime, 0.6f); break;
             case Signals.Kind.Wave: Play(horn, 0.6f); break;
@@ -638,22 +644,56 @@ public class Feedback : MonoBehaviour
                 break;
             case Signals.Kind.Capture: Play(fanfare, 0.5f); break;
             case Signals.Kind.Build: Play(hammer, 0.5f); break;
-            case Signals.Kind.Smash: if (OnScreen(position)) PlayAt(smash, 0.26f, position); break;
+            case Signals.Kind.Smash: PlayAt(smash, 0.26f, position); break;
             case Signals.Kind.Hit:
-                if (Time.unscaledTime < nextHit || !OnScreen(position)) break;
+                if (Time.unscaledTime < nextHit || Loudness(position, out _) <= 0f) break;
                 nextHit = Time.unscaledTime + 0.12f;
                 PlayAt(hit, 0.22f, position);
                 break;
         }
     }
 
+    // 화면에 보이는 자리인가
     private static bool OnScreen(Vector3 position)
     {
         if (Camera.main == null) return false;
         Vector3 view = Camera.main.WorldToViewportPoint(position);
         if (view.x <= 0f || view.x >= 1f || view.y <= 0f || view.y >= 1f) return false;
-        // 안개 속의 싸움은 소리로도 새지 않게 한다.
         return !FogView.Active || FogOfWar.Sees(0, position);
+    }
+
+    // 전장의 소리가 얼마나 크게 들리는가(0이면 안 들림). 듣는 자리는 화면 가운데이고 가까울수록 크다.
+    // 화면 가운데가 내 시야 안이면 이웃 거점 거리까지의 안개 속 소리도 엿듣는다. 관전은 보이는 것만 듣는다.
+    private static float Loudness(Vector3 position, out bool shown)
+    {
+        shown = OnScreen(position);
+        if (Camera.main == null) return 0f;
+        if (Spectator.Active) return shown ? 1f : 0f;
+        Vector3 ear = Camera.main.transform.position;
+        ear.z = 0f;
+        float far = Vector2.Distance(ear, position);
+        if (far <= Hearing.RANGE && (FogOfWar.Sees(0, position) || FogOfWar.Sees(0, ear)))
+            return Mathf.Lerp(1f, 0.35f, far / Hearing.RANGE);
+        return shown ? 0.35f : 0f;
+    }
+
+    private float nextWorkSound;
+
+    // 근처에서 짓는 거점이나 길목 건물의 망치 소리
+    private void Builders()
+    {
+        var game = GameManager.I;
+        if (Spectator.Active || game == null || !game.isGameStarted || game.IsGameOver || Time.timeScale <= 0f || Time.unscaledTime < nextWorkSound) return;
+        nextWorkSound = Time.unscaledTime + 1.5f;
+        float best = 0f;
+        Vector3 at = default;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.isOutpost && !b.isConstructed && Loudness(b.transform.position, out _) > best)
+            { best = Loudness(b.transform.position, out _); at = b.transform.position; }
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.BeingBuilt && Loudness(u.transform.position, out _) > best)
+            { best = Loudness(u.transform.position, out _); at = u.transform.position; }
+        if (best > 0f) PlayAt(hammer, 0.14f, at);
     }
 
     private void Arrows(Vector3 from, Vector3 to)
@@ -673,6 +713,7 @@ public class Feedback : MonoBehaviour
     private void Update()
     {
         Din();
+        Builders();
         // 판이 시작되면 뿔피리
         var match = GameManager.I;
         if (!opened && match != null && match.isGameStarted && !match.IsGameOver) { opened = true; Play(horn, 0.45f); }
