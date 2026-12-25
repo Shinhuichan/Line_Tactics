@@ -354,7 +354,7 @@ public static partial class Versus
     public static void Finished(bool playerWon)
     {
         if (Me == Side.Watcher || !Active) return;
-        if (!LaneMap.Team) VersusRecord.Add(playerWon, GameManager.I.enemyRace); // 전적은 1대1만
+        VersusRecord.Add(playerWon, GameManager.I.enemyRace, LaneMap.Team); // 2대2는 따로 센다
         if (!Hosting) return;
         PausedBy = -1;
         WaitTime = PauseTime = 0f;
@@ -669,8 +669,9 @@ public static class VersusRecord
     public static int Wins => PlayerPrefs.GetInt(WIN, 0);
     public static int Losses => PlayerPrefs.GetInt(LOSE, 0);
 
-    public static void Add(bool won, UnitRace against)
+    public static void Add(bool won, UnitRace against, bool team = false)
     {
+        if (team) { Bump((won ? WIN : LOSE) + ".team"); PlayerPrefs.Save(); return; }
         Bump(won ? WIN : LOSE);
         Bump((won ? WIN : LOSE) + "." + (int)against);
         PlayerPrefs.Save();
@@ -682,7 +683,8 @@ public static class VersusRecord
     {
         string tail = race < 0 ? "" : "." + race;
         int w = PlayerPrefs.GetInt(WIN + tail, 0), l = PlayerPrefs.GetInt(LOSE + tail, 0);
-        return $"{w}승 {l}패";
+        int tw = PlayerPrefs.GetInt(WIN + ".team", 0), tl = PlayerPrefs.GetInt(LOSE + ".team", 0);
+        return $"{w}승 {l}패" + (race < 0 && tw + tl > 0 ? $" (2대2 {tw}승 {tl}패)" : "");
     }
 }
 

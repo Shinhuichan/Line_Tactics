@@ -1281,7 +1281,7 @@ public class GameHUD : MonoBehaviour
         string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
         if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 34f, 10f, 92f, Bar), notebook ? "[수첩]" : "수첩 O")) notebook = !notebook;
         // 눈에 잘 띄는 항복 단추. 잘못 누르지 않게 두 번 눌러야 한다.
-        if (!Spectator.Active && !Arena.Enabled && Playing)
+        if ((!Spectator.Active || TeamOut.Watching) && !Arena.Enabled && Playing) // 2대2에서 탈락해 지켜볼 때도 항복할 수 있다
         {
             bool armed = Time.unscaledTime < giveUpUntil;
             if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 122f, 10f, 80f, Bar), armed ? "확인?" : "항복"))
@@ -1674,8 +1674,9 @@ public class GameHUD : MonoBehaviour
         if (Versus.Watching) return career = "멀티 관전";
         if (Versus.Active) return career = $"멀티 전적 {VersusRecord.Line()}";
         string race = RaceName(GameManager.I.playerRace);
-        var total = StatsDatabase.Total(StatsDatabase.Load(), race, Arena.Enabled ? StatsDatabase.BOT : StatsDatabase.PLAYED);
-        return career = $"{race} 통산 {total.wins}승 {total.losses}패" + (Arena.Enabled ? "" : Streak(race));
+        var total = StatsDatabase.Total(StatsDatabase.Load(), race, LaneMap.Team ? (Arena.Enabled ? StatsDatabase.BOT_TEAM : StatsDatabase.PLAYED_TEAM)
+                                                                                : Arena.Enabled ? StatsDatabase.BOT : StatsDatabase.PLAYED);
+        return career = $"{race}{(LaneMap.Team ? " 2대2" : "")} 통산 {total.wins}승 {total.losses}패" + (Arena.Enabled ? "" : Streak(race));
     }
 
     // 방금 끝난 판까지 이어진 연승, 그리고 가장 빠른 승리였는지
@@ -1683,23 +1684,24 @@ public class GameHUD : MonoBehaviour
     {
         if (Challenge.Active || Practice.Active || Modes.Active) return "";
         var matches = StatsDatabase.Load().matches;
+        string control = LaneMap.Team ? StatsDatabase.PLAYED_TEAM : StatsDatabase.PLAYED;
         int run = 0;
         for (int i = matches.Count - 1; i >= 0; i--)
         {
             var m = matches[i];
-            if (m.mine == null || m.mine.control != StatsDatabase.PLAYED) continue;
+            if (m.mine == null || m.mine.control != control) continue;
             if (!m.mine.won) break;
             run++;
         }
         string text = run >= 2 ? $"   |   {run}연승" : "";
         if (matches.Count == 0) return text;
         var last = matches[matches.Count - 1];
-        if (last.mine == null || !last.mine.won || last.mine.control != StatsDatabase.PLAYED || SurrenderCare.Who != null) return text;
+        if (last.mine == null || !last.mine.won || last.mine.control != control || SurrenderCare.Who != null) return text;
         bool earlier = false;
         for (int i = 0; i < matches.Count - 1; i++)
         {
             var m = matches[i];
-            if (m.mine == null || !m.mine.won || m.mine.race != race || m.mine.control != StatsDatabase.PLAYED) continue;
+            if (m.mine == null || !m.mine.won || m.mine.race != race || m.mine.control != control) continue;
             if (m.seconds <= last.seconds) return text;
             earlier = true;
         }

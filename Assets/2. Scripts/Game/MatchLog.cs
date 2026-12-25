@@ -26,10 +26,10 @@ public class MatchLog : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || Versus.Active || LaneMap.Team) return; // 멀티 대전은 봇 기록과 도감에 남기지 않는다
+        if (game == null || !game.isGameStarted || Versus.Active) return; // 멀티 대전은 봇 기록과 도감에 남기지 않는다
         var bot = FindFirstObjectByType<PlayerBot>();
 
-        if (Input.GetKeyDown(KeyCode.F9) && bot != null && !Spectator.Locked)
+        if (Input.GetKeyDown(KeyCode.F9) && bot != null && !Spectator.Locked && !LaneMap.Team)
         {
             bot.autoPlay = !bot.autoPlay;
             if (UIManager.I != null) UIManager.I.ShowToast(bot.autoPlay ? "봇 대 봇: 켬" : "봇 대 봇: 끔");
@@ -37,7 +37,7 @@ public class MatchLog : MonoBehaviour
         if (bot != null && bot.autoPlay) auto = true;
 
         // 직접 싸운 판만 전략 도감에 남긴다. 봇에게 맡긴 판, 관전, 연습은 뺀다.
-        if (!studied && game.IsGameOver && !auto && !Spectator.Locked && !Practice.Active)
+        if (!studied && game.IsGameOver && !auto && !Spectator.Locked && !Practice.Active && !LaneMap.Team) // 도감은 혼자 이긴 판만
         {
             studied = true;
             StrategyDex.Record(game.enemyRace, StrategyDirector.EnemyPlanName, game.PlayerWon);
@@ -51,7 +51,7 @@ public class MatchLog : MonoBehaviour
         try
         {
             if (!File.Exists(FilePath)) File.WriteAllText(FilePath, "\uFEFF시각,난이도,내 종족,내 조작,적 전략,승자,경기 초\n");
-            string mine = auto ? "봇:" + StrategyDirector.PlayerPlanName : "직접";
+            string mine = (auto ? "봇:" + StrategyDirector.PlayerPlanName : "직접") + (LaneMap.Team ? " 2대2" : "");
             int seconds = SpawnManager.I != null ? (int)SpawnManager.I.MatchSeconds : 0;
             File.AppendAllText(FilePath, $"{DateTime.Now:yyyy-MM-dd HH:mm},{Difficulty.Label},{game.playerRace},{mine}," +
                                          $"{StrategyDirector.EnemyPlanName},{(game.PlayerWon ? "나" : "적")},{seconds}\n");

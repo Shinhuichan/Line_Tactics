@@ -10,6 +10,12 @@ public static class StatsDatabase
 {
     public const int KEPT_MATCHES = 500;
     public const string PLAYED = "직접", BOT = "봇";
+    // 2대2는 두 자리를 합친 수치라 1대1과 따로 쌓는다. 종족은 앞 자리(내 자리)의 것.
+    public const string TEAM = "2대2", PLAYED_TEAM = PLAYED + " " + TEAM, BOT_TEAM = BOT + " " + TEAM;
+
+    // wanted: null이면 1대1 전부, TEAM이면 2대2 전부, 그 밖에는 그 방식만
+    public static bool Fits(string wanted, string control) =>
+        wanted == null ? !control.EndsWith(TEAM) : wanted == TEAM ? control.EndsWith(TEAM) : control == wanted;
 
     [Serializable] public class UnitRow { public string name; public int produced, died, defeated; }
 
@@ -80,7 +86,7 @@ public static class StatsDatabase
     }
 
     // 경기가 끝난 순간 한 번 부른다. 기록에 실패해도 게임은 계속된다.
-    public static void Record(bool playerWon, UnitRace mine, UnitRace enemy, int seconds)
+    public static void Record(bool playerWon, UnitRace mine, UnitRace enemy, int seconds, bool team = false)
     {
         try
         {
@@ -90,8 +96,8 @@ public static class StatsDatabase
                 when = DateTime.Now.ToString("yyyy-MM-dd HH:mm"),
                 difficulty = Difficulty.Label,
                 seconds = seconds,
-                mine = Add(data, 0, mine, Arena.Enabled ? BOT : PLAYED, playerWon, seconds),
-                enemy = Add(data, 1, enemy, BOT, !playerWon, seconds),
+                mine = Add(data, 0, mine, Arena.Enabled ? (team ? BOT_TEAM : BOT) : (team ? PLAYED_TEAM : PLAYED), playerWon, seconds),
+                enemy = Add(data, 1, enemy, team ? BOT_TEAM : BOT, !playerWon, seconds),
             };
             data.matches.Add(match);
             if (data.matches.Count > KEPT_MATCHES) data.matches.RemoveRange(0, data.matches.Count - KEPT_MATCHES);
@@ -164,18 +170,18 @@ public static class StatsDatabase
         wins = losses = 0;
         foreach (var m in data.matches)
         {
-            if (m.mine.race != race || m.enemy.race != enemy || (control != null && m.mine.control != control)) continue;
+            if (m.mine.race != race || m.enemy.race != enemy || !Fits(control, m.mine.control)) continue;
             if (m.mine.won) wins++; else losses++;
         }
     }
 
-    // control이 null이면 직접 조작과 봇을 합친 기록
+    // control이 null이면 직접 조작과 봇을 합친 1대1 기록
     public static RaceRow Total(Data data, string race, string control)
     {
         var total = new RaceRow { race = race, control = control };
         foreach (var r in data.races)
         {
-            if (r.race != race || (control != null && r.control != control)) continue;
+            if (r.race != race || !Fits(control, r.control)) continue;
             total.games += r.games; total.wins += r.wins; total.losses += r.losses;
             total.iron += r.iron; total.oil += r.oil; total.damage += r.damage; total.seconds += r.seconds;
             total.army += r.army; total.workers += r.workers; total.kills += r.kills;

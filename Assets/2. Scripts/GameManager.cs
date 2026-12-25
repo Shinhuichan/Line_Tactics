@@ -151,7 +151,7 @@ public class GameManager : SingletonBehaviour<GameManager>
             return;
         }
         int seconds = SpawnManager.I != null ? Mathf.RoundToInt(SpawnManager.I.MatchSeconds) : 0;
-        if (!Challenge.Active && !Practice.Active && !Modes.Active && !LaneMap.Team) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds); // 도전 과제는 전적에 섞지 않는다.
+        if (!Challenge.Active && !Practice.Active && !Modes.Active) StatsDatabase.Record(isPlayerWin, playerRace, enemyRace, seconds, LaneMap.Team); // 도전 과제는 전적에 섞지 않는다.
         // 봇 대 봇 관전과 규칙을 바꾼 도전 과제는 업적에 넣지 않는다.
         if (Arena.Enabled) Achievements.Fresh.Clear();
         else if (Challenge.Active || Practice.Active || Modes.Active || LaneMap.Team) { } // 판 수치가 달라 일반 업적은 세지 않는다.

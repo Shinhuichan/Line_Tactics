@@ -27,7 +27,7 @@ public static class SurrenderCare
     public static void Give(string team)
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || game.IsGameOver || LaneMap.Team) return; // 팀전은 팀원이 남아 있어 항복하지 않는다
+        if (game == null || !game.isGameStarted || game.IsGameOver) return; // 팀전에서 항복하면 편 전체가 진다
         Who = team;
         MatchStats.Note(team == "Player" ? 0 : 1, "항복");
         game.OnGameEnd(team != "Player");
@@ -44,7 +44,16 @@ public static class SurrenderCare
         int side = team == "Player" ? 0 : 1;
         // 사람이 지휘하는 편은 대신 항복하지 않는다. 도전·연습은 정해진 끝이 있다.
         if (game == null || !game.isGameStarted || game.IsGameOver || team == "Player" && !Arena.Enabled ||
-            (Teams & (side + 1)) == 0 || !Enabled || Challenge.Active || Practice.Active) { since[side] = -1f; return; }
+            (Teams & (side + 1)) == 0 || !Enabled || Challenge.Active || Practice.Active ||
+            LaneMap.Team && Versus.Active) { since[side] = -1f; return; } // 온라인 팀전은 사람 자리가 섞일 수 있어 BOT이 정하지 않는다
+
+        // 팀전은 두 자리를 합쳐 본다: 일꾼은 모두, 왕성은 더 온전한 쪽.
+        if (LaneMap.Team)
+        {
+            workers = 0;
+            foreach (var u in UnitController.activeUnits)
+                if (u != null && !u.isDead && u.CompareTag(team) && UnitKinds.IsWorker(u.unitType)) workers++;
+        }
 
         float home = 0f;
         int outposts = 0, guards = 0;
@@ -52,7 +61,7 @@ public static class SurrenderCare
         {
             if (b == null || !b.CompareTag(team)) continue;
             guards += SpawnManager.CastleCount(b);
-            if (!b.isOutpost) home = b.maxHP > 0f ? b.currentHP / b.maxHP : 0f;
+            if (!b.isOutpost) home = UnityEngine.Mathf.Max(home, b.maxHP > 0f ? b.currentHP / b.maxHP : 0f);
             else if (b.isConstructed) outposts++;
         }
         float time = SpawnManager.I != null ? SpawnManager.I.MatchSeconds : 0f;

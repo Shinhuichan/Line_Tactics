@@ -6,7 +6,7 @@ using UnityEngine;
 public class StatsUI : MonoBehaviour
 {
     private static readonly string[] TABS = { "종족 요약", "유닛 기록", "최근 경기", "업적" };
-    private static readonly string[] WHO = { "전체", "직접 조작", "봇" };
+    private static readonly string[] WHO = { "1대1 전체", "직접 조작", "봇", "2대2" };
     private RectTransform root;
     private int tab, who;
     private string note = "";
@@ -34,10 +34,10 @@ public class StatsUI : MonoBehaviour
             Ltk.Button(window, 260f + i * 140f, 20f, 132f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; Show(canvas); }, 22f);
         }
         if (tab < 2)
-            for (int i = 0; i < 3; i++)
+            for (int i = 0; i < WHO.Length; i++)
             {
                 int value = i;
-                Ltk.Button(window, 830f + i * 130f, 20f, 122f, 50f, WHO[i], who == i ? Ltk.Gold : Ltk.Shade, Ltk.Ink, () => { who = value; Show(canvas); }, 22f);
+                Ltk.Button(window, 826f + i * 105f, 20f, 100f, 50f, WHO[i], who == i ? Ltk.Gold : Ltk.Shade, Ltk.Ink, () => { who = value; Show(canvas); }, 19f);
             }
         Ltk.Button(window, 1250f, 20f, 120f, 50f, "닫기", Ltk.Card, Ltk.Ink, Hide);
 
@@ -46,7 +46,7 @@ public class StatsUI : MonoBehaviour
         else if (tab == 2) Matches(window, data);
         else
         {
-            string control = who == 0 ? null : who == 1 ? StatsDatabase.PLAYED : StatsDatabase.BOT;
+            string control = who == 0 ? null : who == 1 ? StatsDatabase.PLAYED : who == 2 ? StatsDatabase.BOT : StatsDatabase.TEAM;
             string[] races = { "휴머닉", "데모닉", "엔젤릭" };
             Color[] colors = { Ltk.Blue, Ltk.Red, Ltk.Orange };
             for (int r = 0; r < 3; r++)
@@ -190,7 +190,7 @@ public class StatsUI : MonoBehaviour
         {
             var m = data.matches[i];
             var line = Ltk.Box(window, 20f, 126f + row * 39f, 1360f, 36f, row % 2 == 0 ? Ltk.Card : Ltk.Shade).transform;
-            string[] cells = { m.when, m.difficulty, $"{m.mine.race} ({m.mine.control})", $"{m.enemy.race} (봇)", m.mine.won ? "승리" : "패배",
+            string[] cells = { m.when, m.difficulty, $"{m.mine.race} ({m.mine.control})", $"{m.enemy.race} ({m.enemy.control})", m.mine.won ? "승리" : "패배",
                                $"{m.seconds / 60:00}:{m.seconds % 60:00}", $"{m.mine.kills}", $"{m.mine.lostArmy}" };
             float[] width = { 230f, 95f, 240f, 240f, 110f, 110f, 110f, 110f };
             for (int c = 0; c < cells.Length; c++) Ltk.Text(line, x[c] - 20f, 2f, width[c], 32f, cells[c], 20f, Ltk.Ink);
