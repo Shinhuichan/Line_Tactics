@@ -173,6 +173,13 @@ public class SquadPanel : MonoBehaviour
         var panel = current;
         if (panel == null || !panel.picked.HasValue || !UnitKinds.IsWorker(panel.picked.Value)) return false;
         if (panel.from == home && (job == 0 || job == panel.fromJob)) { panel.EndDrag(); return true; }
+        // 고칠 것이 없는 수리 칸에 놓으면 하던 일을 그대로 한다.
+        if (job == 3 && (home.buildingRace != UnitRace.Humanic || !RepairCare.Needs(home, "Player")))
+        {
+            Versus.Toast("Player", "고칠 것이 없습니다");
+            panel.EndDrag();
+            return true;
+        }
         panel.TakeOut();
         WorkerPost.Assign(home, panel.picked.Value, panel.All, "Player", job);
         panel.EndDrag();
