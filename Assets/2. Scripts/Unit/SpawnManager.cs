@@ -427,7 +427,7 @@ public partial class SpawnManager : SingletonBehaviour<SpawnManager>
 
     void FindSpawnPoints()
     {
-        GameObject pBase = GameObject.FindGameObjectWithTag("Player");
+        GameObject pBase = Protect.Home("Player");
         if (pBase != null) playerSpawnPoint = pBase.transform;
 
         GameObject eBase = GameObject.FindGameObjectWithTag("Enemy");

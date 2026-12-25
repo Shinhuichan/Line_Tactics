@@ -578,7 +578,7 @@ public class BaseController : MonoBehaviour
     public void TakeDamage(float damage)
     {
         if (isDestroyed) return;
-        if (!isOutpost && Protect.Active) return; // 증원 길목은 부술 수 없다
+
 
         // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);

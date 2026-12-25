@@ -13,7 +13,7 @@ public class Protect : MonoBehaviour
     private const float FIRST_DEPART = 60f, MOVE_EVERY = 180f, NOTICE = 30f;
     private const float FIRST_WAVE = 60f, WAVE_SLOW = 75f, WAVE_FAST = 30f;
     private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f;
-    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4;
+    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4, START_WORKERS = 3;
 
     public static bool Active => Modes.Current == Modes.Kind.Protect && !Arena.Enabled;
 
@@ -100,14 +100,27 @@ public class Protect : MonoBehaviour
         random = new System.Random();
         foreach (var bot in FindObjectsByType<EnemyBot>(FindObjectsSortMode.None)) bot.enabled = false;
 
+        // 양쪽 모두 본진이 없다. 내 본진 객체는 길 정보가 가리키고 있어 없애지 않고 꺼 둔다.
         foreach (var b in BaseController.activeBases.ToArray())
         {
             if (b == null || b.isOutpost) continue;
-            if (b.CompareTag("Enemy")) { BaseController.activeBases.Remove(b); b.gameObject.SetActive(false); Destroy(b.gameObject); }
-            else b.baseName = "증원 길목";
+            bool foe = b.CompareTag("Enemy");
+            BaseController.activeBases.Remove(b);
+            b.gameObject.SetActive(false);
+            if (foe) Destroy(b.gameObject);
         }
+        gatePoint = new GameObject("[증원 길목]");
+        gatePoint.transform.position = ProtectMap.Nodes[ProtectMap.GATE];
+
+        // 시작 일꾼은 시작 거점에서 다시 내보낸다.
+        int workers = 0;
+        UnitData worker = null;
         foreach (var u in UnitController.activeUnits.ToArray())
-            if (u != null && u.CompareTag("Enemy")) Vanish(u);
+        {
+            if (u == null) continue;
+            if (u.CompareTag("Enemy")) Vanish(u);
+            else if (UnitKinds.IsWorker(u.unitType)) { workers++; worker = SpawnManager.I.GetUnitDataByType(u.unitType); Vanish(u); }
+        }
         // 길목에는 캘 것이 없다. 거점을 지어야 자원이 들어온다.
         foreach (var node in FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
         {
@@ -117,10 +130,19 @@ public class Protect : MonoBehaviour
         var bank = ResourceManager.I;
         if (bank != null) bank.AddResource(Mathf.Max(0, START_IRON - bank.currentIron), Mathf.Max(0, START_OIL - bank.currentOil));
 
+        int first = random.Next(2) == 0 ? ProtectMap.A : ProtectMap.B;
+        var home = ConstructionManager.I != null ? ConstructionManager.I.Grant(ProtectMap.Nodes[first], "Player") : null;
+        if (home != null)
+        {
+            if (worker == null) worker = SpawnManager.I.UnitsOf(GameManager.I.playerRace).Find(u => u != null && UnitKinds.IsWorker(u.type));
+            if (worker != null)
+                for (int i = 0; i < Mathf.Max(workers, START_WORKERS); i++) Spawn(worker, "Player", home.transform.position + Vector3.up);
+        }
+
         Summon();
         for (int i = 0; i < START_ESCORT; i++) Ally(0);
         Destination = ProtectMap.GATE;
-        NextDestination = random.Next(2) == 0 ? ProtectMap.A : ProtectMap.B;
+        NextDestination = first;
         MoveIn = FIRST_DEPART;
         waveIn = FIRST_WAVE;
     }
@@ -133,6 +155,12 @@ public class Protect : MonoBehaviour
     }
 
     private static Vector3 Gate => ProtectMap.Nodes[ProtectMap.GATE];
+
+    private static GameObject gatePoint;
+
+    // 편의 근거지. 이 모드의 내 편은 본진이 없어 증원 길목을 가리킨다(병력이 나오고 물러나는 곳).
+    public static GameObject Home(string tag) =>
+        Active && tag == "Player" && gatePoint != null ? gatePoint : GameObject.FindGameObjectWithTag(tag);
 
     private static UnitController Spawn(UnitData data, string team, Vector3 at, float power = 1f)
     {
@@ -349,13 +377,6 @@ public class Protect : MonoBehaviour
     }
 
     // ───────── 적 ─────────
-    public static bool IsGate(GameObject target)
-    {
-        if (!Active) return false;
-        var b = target.GetComponent<BaseController>();
-        return b != null && !b.isOutpost && b.CompareTag("Player");
-    }
-
     public static Vector3 KeepFromGate(Vector3 p)
     {
         Vector3 off = p - Gate;

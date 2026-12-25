@@ -7,7 +7,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect, Wardrobe }
     public static Screens Current = Screens.Home;
     // 로비 그림은 로비(첫 화면, 방식 고르기)와 판 사이 로딩에서만 배경으로 깐다.
     public static bool Backdrop => Current == Screens.Home || Current == Screens.Mode || Arena.HasNext && Arena.Played > 0;
@@ -58,7 +58,7 @@ public class LobbyUI : MonoBehaviour
     public static bool Back()
     {
         if (Current == Screens.Home) return false;
-        Go(Current == Screens.Mode || Current == Screens.Challenges ? Screens.Home : Screens.Mode);
+        Go(Current == Screens.Mode || Current == Screens.Challenges || Current == Screens.Wardrobe ? Screens.Home : Screens.Mode);
         return true;
     }
 
@@ -92,7 +92,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -169,11 +169,13 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Expedition) { DrawExpedition(); return; }
         if (Current == Screens.Versus) { DrawVersus(); return; }
         if (Current == Screens.Protect) { DrawProtect(); return; }
+        if (Current == Screens.Wardrobe) { WardrobeUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
 
         var panel = Column(660f, 150f, 600f, Current == Screens.Home ? 740f : 800f);
         Ltk.Text(panel, 20f, 24f, 560f, 70f, "LINE TACTICS", 56f, Ltk.Ink, TextAlignmentOptions.Center);
         if (Current == Screens.Home)
         {
+            Ltk.Button(root, 1340f, 280f, 420f, 130f, "옷장 (스킨)", Ltk.Card, Ltk.Ink, () => Go(Screens.Wardrobe), 36f);
             Ltk.Button(panel, 60f, 130f, 480f, 130f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f);
             Ltk.Button(panel, 60f, 278f, 480f, 76f, $"도전 과제 ({Challenge.Cleared}/{Challenge.All.Length})", Ltk.Card, Ltk.Ink, () => Go(Screens.Challenges), 30f);
             Ltk.Button(panel, 60f, 364f, 480f, 76f, "전략 전적표", Ltk.Card, Ltk.Ink, () => ArenaUI.OpenRecords(), 30f);
@@ -215,7 +217,7 @@ public class LobbyUI : MonoBehaviour
         string[] rules =
         {
             "본진이 없습니다. 병력과 일꾼은 증원 길목에서 나옵니다.",
-            "자원은 거점을 지어야 들어옵니다.",
+            "거점 하나를 갖고 시작합니다. 거점을 모두 잃어도 끝나지 않습니다.",
             "군주는 3분마다 거점 자리를 옮기며, 조종할 수 없습니다.",
             "겁이 많아 밀리면 달아나고, 심심하면 밖을 돌아다닙니다.",
             "적은 다섯 길목에서 몰려오고 점점 강해집니다. 군주가 쓰러지면 끝입니다.",
