@@ -133,7 +133,7 @@ public partial class UnitController
         }
         if (foe == null) return;
         if (unitType == UnitType.Skirmisher && !foe.isDead && Has("ANKLE_BITE")) foe.ApplySlow(0.2f);
-        if (!foe.isDead) return;
+        if (!foe.isDead || foe.IsSummon) return;
         if (unitType == UnitType.Swordsman && Has("CLEAVE")) Heal(maxHP * 0.15f, false);
         if (unitType == UnitType.Assassin && Has("CHAIN_KILL") && Ready(8f)) stealthAt = Time.time + 1f;
     }

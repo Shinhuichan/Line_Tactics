@@ -86,6 +86,7 @@ public class GluttonyAbility : UnitAbility
         }
 
         // 3. 처치 성공 시 폭식(성장) 발동
+        if (enemyUnit != null && enemyUnit.IsSummon) isKill = false; // 소환체는 먹어도 자라지 않는다
         if (isKill)
         {
             TriggerGluttony();

@@ -6,6 +6,8 @@ public partial class UnitController
 {
     public float maxShield;
     public bool isDecoy;                 // 잔영무사의 분신
+    // 불려 나온 것(해골병, 빛날개, 분신)은 잡아도 처치 효과를 주지 않는다.
+    public bool IsSummon => isDecoy || unitType == UnitType.Skeleton || UnitKinds.IsDrone(unitType);
     public int wings;                    // 살아 있는 빛날개 수
     private readonly System.Collections.Generic.List<UnitController> wingUnits = new System.Collections.Generic.List<UnitController>();
     private UnitController ark;          // 빛날개가 따르는 방주
@@ -351,7 +353,7 @@ public partial class UnitController
         if (unitType == UnitType.Arbiter) Splash(target, damage * 0.6f);
 
         // 천검사: 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾는다.
-        if (unitType != UnitType.SkyBlade || !alive || !target.isDead) return;
+        if (unitType != UnitType.SkyBlade || !alive || !target.isDead || target.IsSummon) return;
         currentShield = maxShield;
         if (Has("CHASING_BLADE")) firstStrike = true;
         UnitController next = null;

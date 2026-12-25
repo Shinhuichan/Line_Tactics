@@ -90,7 +90,7 @@ public class GargoyleAbility : UnitAbility
         }
 
         // 🌟 4. 처치 시 수정 파열 발동
-        if (isDead)
+        if (isDead && !(targetUnit != null && targetUnit.IsSummon))
         {
             TriggerCrystalShatter(target.transform.position);
         }

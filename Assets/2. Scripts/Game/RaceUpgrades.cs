@@ -55,7 +55,7 @@ public static class RaceUpgrades
         Add(m, "GRAND_CHORD", "큰 화음", "성가대 범위 4", UnitRace.Angelic, 75, 50, null, "Choir", false);
         Add(m, "AFTERGLOW", "여운", "범위를 벗어나도 효과 5초 유지", UnitRace.Angelic, 75, 50, "GRAND_CHORD", "Choir", false);
         Add(m, "IRON_VOW", "철벽 서약", "성벽기사 피해 상한 10", UnitRace.Angelic, 125, 50, null, "Bulwark", false);
-        Add(m, "CHASING_BLADE", "추격의 검", "천검사 처치 후 첫 공격 2배", UnitRace.Angelic, 150, 100, null, "SkyBlade", false);
+        Add(m, "CHASING_BLADE", "추격의 검", "천검사 처치 후 첫 공격 2배 (소환체 제외)", UnitRace.Angelic, 150, 100, null, "SkyBlade", false);
         Add(m, "SWORD_FLIGHT", "검의 비행", "이동 중 받는 피해 -50%", UnitRace.Angelic, 100, 100, "CHASING_BLADE", "SkyBlade", false);
         Add(m, "ARK_WINGS", "빛날개 증설", "방주 빛날개 8개", UnitRace.Angelic, 200, 100, null, "Ark", false);
         Add(m, "ARK_REPAIR", "귀환 수리", "빛날개 재생 5초", UnitRace.Angelic, 150, 75, "ARK_WINGS", "Ark", false);
@@ -74,14 +74,14 @@ public static class RaceUpgrades
         Add(m, "DOCTRINE_MARCH", "교리: 진격", "공격 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_RAMPAGE", "교리: 폭주", "체력 40% 아래에서 공격 속도 +25%", UnitRace.Demonic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_UNDYING", "교리: 불사", "쓰러진 유닛의 20%가 15초 뒤 해골병으로 일어남", UnitRace.Demonic, 200, 150, null, null, true);
-        Add(m, "CLEAVE", "베어 넘기기", "적을 처치하면 최대 체력의 15% 회복", UnitRace.Humanic, 100, 75, "Upgrade_Fury", "Swordsman", false);
+        Add(m, "CLEAVE", "베어 넘기기", "적을 처치하면 최대 체력의 15% 회복 (소환체 제외)", UnitRace.Humanic, 100, 75, "Upgrade_Fury", "Swordsman", false);
         Add(m, "STANCE_SHOT", "진지 사격", "3초 이상 제자리면 사거리 +1", UnitRace.Humanic, 125, 50, "Upgrade_FireArrow", "Archer", false);
         Add(m, "SHIELD_WALL", "방패벽", "방패병끼리 붙어 있으면 원거리 피해 -20%", UnitRace.Humanic, 125, 75, "Upgrade_IronWall", "Shielder", false);
         Add(m, "PIERCE", "관통 돌격", "돌격이 뒤의 적에게도 절반 피해", UnitRace.Humanic, 125, 100, "Upgrade_HitAndRun", "Cavalry", false);
         Add(m, "FIRST_AID", "응급 처치", "30초에 한 번, 쓰러질 아군을 살림", UnitRace.Humanic, 100, 100, "Upgrade_StatusCure", "Healer", false);
         Add(m, "SMOKE", "자욱한 연기", "용암 위의 적은 사거리 -1", UnitRace.Humanic, 75, 100, "Upgrade_LavaHell", "Mage", false);
         Add(m, "PARATROOPER", "낙하산병", "열기구가 격추되면 대검병 2명이 내림", UnitRace.Humanic, 200, 75, "Upgrade_CrashLanding", "Balloon", false);
-        Add(m, "CHAIN_KILL", "연속 암살", "처치하면 1초 뒤 다시 은신 (8초에 한 번)", UnitRace.Humanic, 75, 100, "Upgrade_Assassination", "Assassin", false);
+        Add(m, "CHAIN_KILL", "연속 암살", "처치하면 1초 뒤 다시 은신 (8초에 한 번, 소환체 제외)", UnitRace.Humanic, 75, 100, "Upgrade_Assassination", "Assassin", false);
         Add(m, "WAR_DRUM", "진군의 북", "기수병 주변 아군 이동 속도 +15%", UnitRace.Humanic, 125, 25, "Upgrade_Protection", "FlagBearer", false);
         Add(m, "BRACE", "창 세우기", "멈춰 있는 장창병이 돌격하는 적을 기절시킴", UnitRace.Humanic, 100, 75, "Upgrade_Shockwave", "Spearman", false);
         Add(m, "SIEGE_BOLT", "공성 볼트", "건물에 주는 피해 +50%", UnitRace.Humanic, 150, 100, "Upgrade_ElectricArrow", "Ballista", false);
