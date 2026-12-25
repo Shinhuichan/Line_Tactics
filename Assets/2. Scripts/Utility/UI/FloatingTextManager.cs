@@ -76,6 +76,9 @@ public class FloatingTextManager : SingletonBehaviour<FloatingTextManager>
         
         if (tmp != null)
         {
+            // 글자 칸이 좁아 긴 말이 여러 줄로 접히던 것: 칸을 넘어가도 한 줄로 쓴다.
+            tmp.textWrappingMode = TextWrappingModes.NoWrap;
+            tmp.overflowMode = TextOverflowModes.Overflow;
             tmp.text = content;
             tmp.color = color;
             

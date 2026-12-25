@@ -295,8 +295,8 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (team != "Player" || remote) { Versus.Toast(team, msg); return; }
         if (UIManager.I != null) UIManager.I.ShowToast(msg);
-        if (FloatingTextManager.I != null)
-            FloatingTextManager.I.ShowText(Vector3.zero, msg, Color.white, 40);
+        // 화면 알림 줄에 이미 나오므로, 지도 한가운데(감시탑 자리)에 한 번 더 띄우지 않는다.
+        else if (FloatingTextManager.I != null) FloatingTextManager.I.ShowText(Vector3.zero, msg, Color.white, 40);
         Debug.Log(msg);
     }
 }
