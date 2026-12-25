@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// 봇 대 봇 화면: 로비 왼쪽의 전략 고르기 판과, 경기 중 위쪽의 대결 현황판.
+// 봇 대 봇 화면: 로비의 자리 설정 판(전략은 고르지 않고 항상 무작위)과, 경기 중 위쪽의 대결 현황판.
 public class ArenaUI : MonoBehaviour
 {
     private Canvas canvas;
@@ -31,7 +31,7 @@ public class ArenaUI : MonoBehaviour
         LoadChoices();
         lobby = Ltk.Area(canvas.transform, 0f, 0f, 556f, 800f);
         lobby.anchorMin = lobby.anchorMax = lobby.pivot = new Vector2(0.5f, 1f); // 넓은 화면에서도 가운데
-        lobby.anchoredPosition = new Vector2(0f, -100f);
+        lobby.anchoredPosition = new Vector2(0f, -260f);
         instance = this;
         score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
@@ -73,15 +73,12 @@ public class ArenaUI : MonoBehaviour
         Arena.Enabled = PlayerPrefs.GetInt("lt.arena", 0) == 1;
         Arena.MyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.myrace", -1), -1, 2);
         Arena.EnemyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.race", -1), -1, 2);
-        Arena.Plan[0] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan0", -1), -1, 9);
-        Arena.Plan[1] = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.plan1", -1), -1, 9);
         Arena.Games = Mathf.Max(1, PlayerPrefs.GetInt("lt.arena.games", 1));
         Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
         for (int t = 0; t < 2; t++)
         {
             Arena.Levels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.level" + t, 1), 0, 2);
             Arena.MateRace[t] = Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.race" + t, -1), -1, 2);
-            Arena.MatePlan[t] = Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.plan" + t, -1), -1, 9);
             Arena.MateLevels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.level" + t, 1), 0, 2);
         }
     }
@@ -91,15 +88,12 @@ public class ArenaUI : MonoBehaviour
         PlayerPrefs.SetInt("lt.arena", Arena.Enabled ? 1 : 0);
         PlayerPrefs.SetInt("lt.arena.myrace", Arena.MyRace);
         PlayerPrefs.SetInt("lt.arena.race", Arena.EnemyRace);
-        PlayerPrefs.SetInt("lt.arena.plan0", Arena.Plan[0]);
-        PlayerPrefs.SetInt("lt.arena.plan1", Arena.Plan[1]);
         PlayerPrefs.SetInt("lt.arena.games", Arena.Games);
         PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
         for (int t = 0; t < 2; t++)
         {
             PlayerPrefs.SetInt("lt.arena.level" + t, (int)Arena.Levels[t]);
             PlayerPrefs.SetInt("lt.mate.race" + t, Arena.MateRace[t]);
-            PlayerPrefs.SetInt("lt.mate.plan" + t, Arena.MatePlan[t]);
             PlayerPrefs.SetInt("lt.mate.level" + t, (int)Arena.MateLevels[t]);
         }
         PlayerPrefs.Save();
@@ -169,11 +163,8 @@ public class ArenaUI : MonoBehaviour
     private int net = -1; // 온라인 대기실에서 설정 중인 BOT 자리(1~3). 아니면 -1
 
     private static string SeatName(int s) => LaneMap.Team ? Sides.Color(s / 2) + " " + (s % 2 + 1) : Sides.Color(s / 2);
-    private int PlanOf(int s) => net >= 0 ? NetBots.Plan[net] : s % 2 == 0 ? Arena.Plan[s / 2] : Arena.MatePlan[s / 2];
     private Difficulty.Level LevelOf(int s) => net >= 0 ? NetBots.Level[net] : s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
     private int RaceOf(int s) => net >= 0 ? NetBots.Race[net] : s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
-
-    private void SetPlan(int value) { if (net >= 0) NetBots.Plan[net] = value; else if (seat % 2 == 0) Arena.Plan[seat / 2] = value; else Arena.MatePlan[seat / 2] = value; }
 
     private void SetLevel(Difficulty.Level value)
     {
@@ -192,7 +183,7 @@ public class ArenaUI : MonoBehaviour
         else Arena.EnemyRace = value;
     }
 
-    // 온라인 대기실: 방장이 BOT 자리 하나의 종족·난이도·전략을 고른다.
+    // 온라인 대기실: 방장이 BOT 자리 하나의 종족·난이도를 고른다.
     public static void OpenNetSeat(int botSeat)
     {
         if (instance == null || instance.canvas == null) return;
@@ -229,11 +220,11 @@ public class ArenaUI : MonoBehaviour
         records.anchorMin = Vector2.zero; records.anchorMax = Vector2.one;
         records.pivot = new Vector2(0.5f, 0.5f);
         records.anchoredPosition = records.sizeDelta = Vector2.zero;
-        var window = (RectTransform)Ltk.Box(records, 0f, 0f, 556f, 800f, Ltk.Paper).transform;
+        var window = (RectTransform)Ltk.Box(records, 0f, 0f, 556f, 300f, Ltk.Paper).transform;
         window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
         window.anchoredPosition = Vector2.zero;
         DrawChoices(window);
-        Ltk.Button(window, 178f, 730f, 200f, 52f, "확인", Ltk.Gold, Ltk.Ink, HideRecords, 26f);
+        Ltk.Button(window, 178f, 226f, 200f, 52f, "확인", Ltk.Gold, Ltk.Ink, HideRecords, 26f);
     }
 
     private void DrawLobby()
@@ -242,7 +233,7 @@ public class ArenaUI : MonoBehaviour
         shown = "lobby";
         direct = false;
         Ltk.Clear(lobby);
-        DrawChoices(Ltk.Box(lobby, 0f, 0f, 556f, 800f, Ltk.Paper).transform);
+        DrawChoices(Ltk.Box(lobby, 0f, 0f, 556f, 340f, Ltk.Paper).transform);
     }
 
     private void Redrawn()
@@ -272,53 +263,36 @@ public class ArenaUI : MonoBehaviour
                        seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
                        () => { seat = s; Redrawn(); }, 20f);
         }
-        StrategyBook.Plan[][] books = { StrategyBook.Humanic, StrategyBook.Demonic, StrategyBook.Angelic };
-        string[] columns = { "휴머닉", "데모닉", "엔젤릭" };
-        for (int r = 0; r < 3; r++) Ltk.Text(panel, 12f + r * 178f, 58f, 176f, 28f, columns[r], 22f, Ltk.Ink, TextAlignmentOptions.Center);
-        for (int i = -1; i < StrategyBook.Humanic.Length; i++)
-        {
-            int plan = i;
-            bool on = PlanOf(seat) == i;
-            var row = Ltk.Button(panel, 12f, 88f + (i + 1) * 49f, 532f, 48f, "", on ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                 () => { SetPlan(plan); Redrawn(); }).transform;
-            if (i < 0) { Ltk.Text(row, 10f, 7f, 512f, 34f, "무작위", 24f, Ltk.Ink, TextAlignmentOptions.Center); continue; }
-            for (int r = 0; r < 3; r++)
-            {
-                var strategy = books[r][i];
-                Ltk.Text(row, 4f + r * 178f, 0f, 168f, 25f, strategy.name, 20f, Ltk.Ink, TextAlignmentOptions.Center);
-                Ltk.Text(row, 4f + r * 178f, 24f, 168f, 24f, strategy.finisher, 20f, FinisherColor(strategy.finisher), TextAlignmentOptions.Center);
-            }
-        }
-
-        Ltk.Text(panel, 12f, 635f, 122f, 34f, "난이도", 20f, Ltk.Ink);
+        Ltk.Text(panel, 12f, 72f, 122f, 34f, "난이도", 20f, Ltk.Ink);
         for (int i = 0; i < 3; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(panel, 140f + i * 135f, 632f, 129f, 38f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 140f + i * 135f, 70f, 129f, 38f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { SetLevel(level); Redrawn(); }, 20f);
         }
-        Ltk.Text(panel, 12f, 678f, 76f, 34f, "종족", 20f, Ltk.Ink);
+        Ltk.Text(panel, 12f, 122f, 76f, 34f, "종족", 20f, Ltk.Ink);
         string[] races = { net >= 0 && Seats.IsMate(net) ? "편 종족" : "무작위", "휴머닉", "데모닉", "엔젤릭" };
         for (int i = 0; i < 4; i++)
         {
             int value = i - 1;
-            Ltk.Button(panel, 94f + i * 113f, 675f, 107f, 36f, races[i], RaceOf(seat) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 94f + i * 113f, 120f, 107f, 36f, races[i], RaceOf(seat) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { SetRace(value); Redrawn(); }, 19f);
         }
+        Ltk.Text(panel, 12f, 170f, 532f, 34f, "BOT의 전략은 항상 무작위입니다", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         if (direct) return;
-        Ltk.Text(panel, 16f, 717f, 70f, 34f, "판 수", 20f, Ltk.Ink);
+        Ltk.Text(panel, 16f, 222f, 70f, 34f, "판 수", 20f, Ltk.Ink);
         int[] games = { 1, 5, 10, 30 };
         for (int i = 0; i < games.Length; i++)
         {
             int value = games[i];
-            Ltk.Button(panel, 90f + i * 114f, 714f, 108f, 36f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 90f + i * 114f, 220f, 108f, 36f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Games = value; DrawLobby(); }, 19f);
         }
-        Ltk.Text(panel, 16f, 756f, 70f, 34f, "배속", 20f, Ltk.Ink);
+        Ltk.Text(panel, 16f, 274f, 70f, 34f, "배속", 20f, Ltk.Ink);
         for (int i = 0; i < 4; i++)
         {
             float value = 1 << i;
-            Ltk.Button(panel, 90f + i * 114f, 753f, 108f, 36f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 90f + i * 114f, 272f, 108f, 36f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { Arena.Speed = value; DrawLobby(); }, 19f);
         }
     }

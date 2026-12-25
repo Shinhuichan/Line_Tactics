@@ -163,7 +163,7 @@ public class LobbyUI : MonoBehaviour
             Ltk.Text(side, 20f, 70f, 380f, 130f, Summary(), 24f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Button(side, 30f, 230f, 360f, 100f, "관전 시작", Ltk.Gold, Ltk.Ink, StartWatch, 36f);
             Ltk.Button(side, 30f, 350f, 360f, 64f, "양 편 설정 바꾸기", Ltk.Card, Ltk.Ink, SwapSides, 24f);
-            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족·전략 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
+            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
             Ltk.Button(side, 30f, 510f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
             Ltk.Button(root, 1330f, 180f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
             return;
