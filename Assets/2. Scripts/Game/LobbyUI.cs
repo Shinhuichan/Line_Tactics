@@ -7,7 +7,7 @@ using UnityEngine.UI;
 // 로비: 첫 화면(게임 시작, 전적표, 기록실, 백과사전, 환경설정) → 대전 방식 → 방식별 설정.
 public class LobbyUI : MonoBehaviour
 {
-    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect, Wardrobe }
+    public enum Screens { Home, Mode, Solo, Watch, Challenges, Courses, Daily, Expedition, Versus, Protect, Wardrobe, Profile }
     public static Screens Current = Screens.Home;
     // 로비 그림은 로비(첫 화면, 방식 고르기)와 판 사이 로딩에서만 배경으로 깐다.
     public static bool Backdrop => Current == Screens.Home || Current == Screens.Mode || Arena.HasNext && Arena.Played > 0;
@@ -59,7 +59,7 @@ public class LobbyUI : MonoBehaviour
     public static bool Back()
     {
         if (Current == Screens.Home) return false;
-        Go(Current == Screens.Mode || Current == Screens.Challenges || Current == Screens.Wardrobe ? Screens.Home : Screens.Mode);
+        Go(Current == Screens.Mode || Current == Screens.Challenges || Current == Screens.Wardrobe || Current == Screens.Profile ? Screens.Home : Screens.Mode);
         return true;
     }
 
@@ -93,7 +93,7 @@ public class LobbyUI : MonoBehaviour
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
         }
-        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
+        string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + ProfileUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
     }
 
@@ -177,6 +177,7 @@ public class LobbyUI : MonoBehaviour
         if (Current == Screens.Protect) { DrawProtect(); return; }
         if (Current == Screens.Wardrobe) { WardrobeUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
 
+        if (Current == Screens.Profile) { ProfileUI.Draw((RectTransform)Column(160f, 140f, 1600f, 790f), () => Back()); return; }
         if (Current == Screens.Home) { DrawHome(art); return; }
         DrawModes();
     }
@@ -193,6 +194,9 @@ public class LobbyUI : MonoBehaviour
         Dock(480f, "기록실", () => ArenaUI.OpenArchive());
         Size(Ltk.Button(root, 730f, 940f, 460f, 120f, "게임 시작", Ltk.Gold, Ltk.Ink, () => Go(Screens.Mode), 48f), 56f);
         Dock(1235f, "옷장", () => Go(Screens.Wardrobe));
+        var me = Ltk.Button(root, 30f, 30f, 140f, 176f, "", Ltk.Card, Ltk.Ink, () => Go(Screens.Profile)).transform;
+        ProfileUI.Picture(me, 10f, 10f, 120f, Profile.Current);
+        Ltk.Text(me, 0f, 132f, 140f, 36f, "프로필", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         Dock(1455f, "백과사전", MenuUI.ToggleCodex);
         Dock(1675f, "환경설정", MenuUI.ToggleSettings);
     }
