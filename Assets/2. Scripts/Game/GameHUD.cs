@@ -1175,7 +1175,7 @@ public class GameHUD : MonoBehaviour
             if (TouchInput.Active) MenuUI.ToggleSettings(); else helpOpen = !helpOpen;
         }
         bool armed = Time.unscaledTime - surrenderAt < 3f;
-        string give = watching ? armed ? "한 번 더: 나가기" : "나가기" : armed ? "한 번 더: 항복" : "항복";
+        string give = watching ? armed ? "한 번 더: 나가기" : "나가기" : armed ? LaneMap.Team ? "한 번 더: 찬성" : "한 번 더: 항복" : LaneMap.Team ? "항복 투표" : "항복";
         if (HudBlock.Button(new Rect(width - 252f, 10f, 180f, Bar), give))
         {
             if (!armed) surrenderAt = Time.unscaledTime;
