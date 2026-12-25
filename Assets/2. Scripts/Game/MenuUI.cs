@@ -169,8 +169,13 @@ public class MenuUI : MonoBehaviour
         Add(list, RoadWorks.DataOf(race), "길목 건물");
         if (race == UnitRace.Angelic) Add(list, Angelic.Wing, "소환물");
         if (race == UnitRace.Demonic) Add(list, BoneArcher(spawn), "소환물");
-        return list;
+        // 유닛을 앞에, 건물을 뒤에 모은다. 방향키도 이 순서로 넘어간다.
+        var sorted = list.FindAll(e => !IsBuilding(e));
+        sorted.AddRange(list.FindAll(IsBuilding));
+        return sorted;
     }
+
+    private static bool IsBuilding(Entry e) => e.kind == "본진" || e.kind == "확장 거점" || e.kind == "길목 건물";
 
     private static void Add(List<Entry> list, UnitData data, string kind)
     {
@@ -195,14 +200,25 @@ public class MenuUI : MonoBehaviour
         var current = entries.Find(e => e.data == chosen) ?? entries[0];
         chosen = current.data;
 
-        for (int i = 0; i < entries.Count && i < 25; i++)
+        // 유닛과 건물을 제목으로 나눠 보여 준다.
+        float top = 58f;
+        foreach (bool buildings in new[] { false, true })
         {
-            var entry = entries[i];
-            float x = (i % 5) * 132f, y = 60f + (i / 5) * 138f;
-            var button = Ltk.Button(body, x, y, 124f, 130f, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                    () => { chosen = entry.data; Draw(); });
-            Icon(button.transform, 22f, 8f, 80f, entry.data.icon);
-            Ltk.Text(button.transform, 6f, 92f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
+            var group = entries.FindAll(e => IsBuilding(e) == buildings);
+            if (group.Count == 0) continue;
+            var title = Ltk.Box(body, 0f, top, 652f, 30f, buildings ? Ltk.Orange : Ltk.Purple);
+            Ltk.Text(title.transform, 12f, 0f, 620f, 30f, buildings ? "건물" : "유닛", 20f, Ltk.Cream);
+            top += 36f;
+            for (int i = 0; i < group.Count; i++)
+            {
+                var entry = group[i];
+                float x = (i % 5) * 132f, y = top + (i / 5) * 122f;
+                var button = Ltk.Button(body, x, y, 124f, 116f, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                        () => { chosen = entry.data; Draw(); });
+                Icon(button.transform, 26f, 6f, 72f, entry.data.icon);
+                Ltk.Text(button.transform, 6f, 80f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
+            }
+            top += (group.Count + 4) / 5 * 122f + 6f;
         }
         Detail(current, entries);
     }
@@ -360,7 +376,7 @@ public class MenuUI : MonoBehaviour
             Ltk.Text(chip.transform, 4f, 2f, 102f, 30f, tags[i].Item1, 17f, Ltk.Cream, TextAlignmentOptions.Center);
         }
 
-        bool building = entry.kind == "본진" || entry.kind == "확장 거점" || entry.kind == "길목 건물";
+        bool building = IsBuilding(entry);
         string cost = entry.kind == "본진" ? "처음부터 있음" : entry.kind == "소환물" ? "비용과 인구 없음" : $"철 {d.ironCost}   기름 {d.oilCost}";
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
@@ -379,7 +395,7 @@ public class MenuUI : MonoBehaviour
                              (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + Source(d.type), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         about.textWrappingMode = TextWrappingModes.Normal;
 
-        // 막대는 같은 종족 안에서 가장 큰 값을 가득 찬 것으로 본다.
+        // 막대는 같은 종족의 유닛끼리, 건물끼리 견줘 가장 큰 값을 가득 찬 것으로 본다.
         float y = 314f;
         if (UnitKinds.IsCastle(d.type)) { Ltk.Text(card, 22f, y, 648f, 32f, "무적이라 체력과 보호막이 없습니다", 20f, Ltk.Ink); y += 36f; }
         else Bar(card, ref y, "체력", d.hp, Max(all, building, u => u.hp), Ltk.Green, $"{d.hp:0}");
@@ -404,8 +420,9 @@ public class MenuUI : MonoBehaviour
     private static float Max(List<Entry> all, bool buildings, System.Func<UnitData, float> value)
     {
         float max = 0.001f;
+        // 무적인 수비병은 체력이 수만으로 적혀 있어 기준에서 뺀다(넣으면 다른 유닛의 막대가 보이지 않는다).
         foreach (var e in all)
-            if ((e.kind == "본진" || e.kind == "확장 거점" || e.kind == "길목 건물") == buildings) max = Mathf.Max(max, value(e.data));
+            if (IsBuilding(e) == buildings && !UnitKinds.IsCastle(e.data.type)) max = Mathf.Max(max, value(e.data));
         return max;
     }
 
