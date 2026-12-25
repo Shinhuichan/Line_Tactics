@@ -843,8 +843,8 @@ public class GameHUD : MonoBehaviour
         if (Lab.Active) // 실험실은 자기 화면만 그린다.
         {
             if (!GameManager.I.isGameStarted) return;
-            if (GameManager.I.IsGameOver) LabHud.Result(width);
-            else if (Replay.Playing) DrawReplayBar(width);
+            if (GameManager.I.IsGameOver) return; // 결과 창은 LabResult가 그린다.
+            if (Replay.Playing) DrawReplayBar(width);
             else LabHud.Battle(width);
             return;
         }

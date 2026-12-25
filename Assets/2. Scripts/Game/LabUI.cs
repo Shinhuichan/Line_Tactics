@@ -23,7 +23,7 @@ public static class LabUI
     private static readonly Dictionary<UnitType, Sprite> faces = new Dictionary<UnitType, Sprite>();
 
     // 그림에는 둘레의 빈 자리가 커서, 몸이 있는 부분만 잘라 칸을 채운다.
-    private static Sprite Face(UnitType type)
+    public static Sprite Face(UnitType type)
     {
         if (faces.TryGetValue(type, out var cut) && cut != null) return cut;
         var whole = Whole(type);
@@ -314,13 +314,10 @@ public class LabDrag : MonoBehaviour, IPointerDownHandler, IPointerClickHandler,
     public void OnEndDrag(PointerEventData data) => LabUI.Drop(this, data.position, false);
 }
 
-// 실험실 대전 중의 화면과 결과 창(IMGUI, GameHUD가 부른다).
+// 실험실 대전 중의 화면(IMGUI, GameHUD가 부른다).
 public static class LabHud
 {
     private static float leaveAt = -9f;
-    private static Vector2 scroll;
-    private static string saved;
-    private static Lab.Result shown;
 
     public static void Battle(float width)
     {
@@ -352,70 +349,179 @@ public static class LabHud
         if (Press(90f, Time.timeScale == 0f ? "재개" : "정지")) TimeManager.I.TogglePause();
         if (Press(150f, LabRunner.AutoCamera ? "[자동 카메라]" : "자동 카메라")) LabRunner.AutoCamera = !LabRunner.AutoCamera;
     }
+}
 
-    private static string Name(UnitType type) => Lab.DataOf(type)?.unitName ?? type.ToString();
+// 실험실 결과 창: 위에는 남은 병력 값의 흐름, 아래에는 유닛별 막대. 두 편을 좌우에 같은 눈금으로 둔다.
+public static class LabResult
+{
+    private const float WIDTH = 1600f, COLUMN = 760f, LINE = 46f;
+    private static readonly string[] Metrics = { "준 피해", "처치", "생존" };
+    private static Canvas canvas;
+    private static RectTransform panel;
+    private static Lab.Result shown;
+    private static string saved;
+    private static int metric;
+    private static bool dirty, replayable;
 
-    public static void Result(float width)
+    public static void Tick(Transform owner)
     {
-        var r = Lab.Last;
-        if (r != shown) { shown = r; saved = null; scroll = Vector2.zero; }
-        var box = new Rect((width - 1000f) * 0.5f, 100f, 1000f, 860f);
-        HudBlock.Add(box);
-        GUI.Box(box, "");
-        GUI.Box(box, "");
-        var title = new GUIStyle(GUI.skin.label) { fontSize = 34, alignment = TextAnchor.MiddleCenter };
-        var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
-        var cell = new GUIStyle(GUI.skin.label) { fontSize = 20, alignment = TextAnchor.MiddleCenter };
-
-        string words = r == null ? "다시 보기가 끝났습니다" : r.winner < 0 ? "무승부" : Sides.Color(r.winner) + " 승리";
-        GUI.Label(new Rect(box.x, box.y + 14f, box.width, 48f), words, title);
-        if (r != null)
+        var game = GameManager.I;
+        if (!Lab.Active || game == null || !game.isGameStarted || !game.IsGameOver || Ltk.Font == null)
         {
-            GUI.Label(new Rect(box.x, box.y + 64f, box.width, 32f), $"걸린 시간 {(int)r.seconds / 60:00}:{(int)r.seconds % 60:00}", head);
-            var area = new Rect(box.x + 20f, box.y + 104f, box.width - 40f, 560f);
-            float tall = 0f;
-            for (int side = 0; side < 2; side++) tall += 90f + r.rows[side].Count * 30f;
-            scroll = GUI.BeginScrollView(area, scroll, new Rect(0f, 0f, area.width - 30f, tall));
-            float y = 0f;
-            for (int side = 0; side < 2; side++)
-            {
-                GUI.Label(new Rect(0f, y, area.width - 30f, 32f), $"{Sides.Color(side)}: 남은 유닛 {r.left[side]}명 (철 {r.iron[side]}, 기름 {r.oil[side]})", head);
-                y += 36f;
-                Line(y, "유닛", "배치", "생존", "준 피해", "처치", cell);
-                y += 30f;
-                foreach (var row in r.rows[side])
-                {
-                    Line(y, Name(row.type), row.placed.ToString(), row.left.ToString(), Mathf.RoundToInt(row.damage).ToString(), row.kills.ToString(), cell);
-                    y += 30f;
-                }
-                y += 24f;
-            }
-            GUI.EndScrollView();
+            if (canvas != null) Object.Destroy(canvas.gameObject);
+            canvas = null;
+            return;
         }
-        if (saved != null) GUI.Label(new Rect(box.x + 10f, box.y + 670f, box.width - 20f, 30f), saved, cell);
-
-        float top = box.y + 708f;
-        if (HudBlock.Button(new Rect(box.x + 40f, top, 300f, 60f), "다시 하기" + Hotkeys.Key("R"))) Lab.Fight();
-        if (HudBlock.Button(new Rect(box.x + 350f, top, 300f, 60f), "편성 고치기")) Lab.Compose();
-        GUI.enabled = Replay.Available && Replay.LabTape;
-        if (HudBlock.Button(new Rect(box.x + 660f, top, 300f, 60f), "다시 보기")) Replay.Play();
-        GUI.enabled = r != null;
-        if (HudBlock.Button(new Rect(box.x + 195f, top + 72f, 300f, 60f), "파일 내보내기"))
+        bool ready = Replay.Available && Replay.LabTape; // 기록은 끝난 다음 프레임에 담긴다
+        if (canvas == null)
         {
-            string path = Lab.Export();
-            saved = path != null ? "저장했습니다: lab 폴더의 " + System.IO.Path.GetFileName(path) : "저장하지 못했습니다";
-            if (path != null && !Application.isMobilePlatform) Application.OpenURL(new System.Uri(Lab.Folder).AbsoluteUri);
+            canvas = Ltk.Canvas(owner, "LtkLabResult", 400);
+            var veil = Ltk.Box(canvas.transform, 0f, 0f, 0f, 0f, new Color(0f, 0f, 0f, 0.45f), false);
+            veil.raycastTarget = true;
+            var all = veil.rectTransform;
+            all.anchorMin = Vector2.zero;
+            all.anchorMax = Vector2.one;
+            all.offsetMin = all.offsetMax = Vector2.zero;
+            panel = null;
+            dirty = true;
         }
-        GUI.enabled = true;
-        if (HudBlock.Button(new Rect(box.x + 505f, top + 72f, 300f, 60f), "로비로" + Hotkeys.Key("L"))) GameHUD.BackToLobby();
+        if (shown != Lab.Last) { shown = Lab.Last; saved = null; dirty = true; }
+        if (ready != replayable) { replayable = ready; dirty = true; }
+        if (!dirty) return;
+        dirty = false;
+        Draw();
     }
 
-    private static void Line(float y, string name, string placed, string left, string damage, string kills, GUIStyle style)
+    private static Color SideColor(int side) => side == 0 ? Ltk.Blue : Ltk.Red;
+    private static string Clock(float s) => $"{(int)s / 60:00}:{(int)s % 60:00}";
+
+    private static void Draw()
     {
-        GUI.Label(new Rect(20f, y, 320f, 30f), name, style);
-        GUI.Label(new Rect(360f, y, 120f, 30f), placed, style);
-        GUI.Label(new Rect(490f, y, 120f, 30f), left, style);
-        GUI.Label(new Rect(620f, y, 150f, 30f), damage, style);
-        GUI.Label(new Rect(780f, y, 120f, 30f), kills, style);
+        if (panel != null) Object.Destroy(panel.gameObject);
+        var r = shown;
+        int lines = r == null ? 0 : Mathf.Max(r.rows[0].Count, r.rows[1].Count);
+        float bars = r == null ? 0f : Mathf.Clamp(lines * LINE, LINE, 368f);
+        float height = r == null ? 220f : 500f + bars + 124f;
+
+        var back = Ltk.Box(canvas.transform, 0f, 0f, WIDTH, height, Ltk.Paper);
+        panel = back.rectTransform;
+        panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(0.5f, 0.5f);
+        panel.anchoredPosition = Vector2.zero;
+
+        string words = r == null ? "다시 보기가 끝났습니다" : r.winner < 0 ? "무승부" : Sides.Color(r.winner) + " 승리";
+        Ltk.Text(panel, 20f, 14f, WIDTH - 40f, 48f, words, 36f, r == null || r.winner < 0 ? Ltk.Ink : SideColor(r.winner), TextAlignmentOptions.Center);
+
+        if (r != null)
+        {
+            Ltk.Text(panel, 20f, 64f, WIDTH - 40f, 32f, "걸린 시간 " + Clock(r.seconds), 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            for (int side = 0; side < 2; side++)
+                Ltk.Text(panel, 40f + side * (COLUMN), 100f, COLUMN, 32f, $"{Sides.Color(side)}  남은 {r.left[side]}명  ·  철 {r.iron[side]}  ·  기름 {r.oil[side]}",
+                         24f, SideColor(side), TextAlignmentOptions.Center);
+            Flow(r, 40f, 142f, WIDTH - 80f, 280f);
+            for (int i = 0; i < Metrics.Length; i++)
+            {
+                int which = i;
+                Ltk.Button(panel, WIDTH * 0.5f - 330f + i * 220f, 434f, 208f, 50f, Metrics[i], metric == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                           () => { metric = which; dirty = true; }, 24f);
+            }
+            Bars(r, 40f, 496f, bars, lines);
+        }
+
+        if (saved != null) Ltk.Text(panel, 20f, height - 118f, WIDTH - 40f, 30f, saved, 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        float top = height - 82f, step = 306f, left = (WIDTH - step * 5f + 16f) * 0.5f;
+        Ltk.Button(panel, left, top, 290f, 62f, "다시 하기" + Hotkeys.Key("R"), Ltk.Gold, Ltk.Ink, () => Lab.Fight(), 26f);
+        Ltk.Button(panel, left + step, top, 290f, 62f, "편성 고치기", Ltk.Card, Ltk.Ink, () => Lab.Compose(), 26f);
+        Ltk.Button(panel, left + step * 2f, top, 290f, 62f, "다시 보기", replayable ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { if (replayable) Replay.Play(); }, 26f);
+        Ltk.Button(panel, left + step * 3f, top, 290f, 62f, "파일 내보내기", r != null ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => Export(), 26f);
+        Ltk.Button(panel, left + step * 4f, top, 290f, 62f, "로비로" + Hotkeys.Key("L"), Ltk.Card, Ltk.Ink, () => GameHUD.BackToLobby(), 26f);
+    }
+
+    private static void Export()
+    {
+        if (shown == null) return;
+        string path = Lab.Export();
+        saved = path != null ? "저장했습니다: lab 폴더의 " + System.IO.Path.GetFileName(path) : "저장하지 못했습니다";
+        if (path != null && !Application.isMobilePlatform) Application.OpenURL(new System.Uri(Lab.Folder).AbsoluteUri);
+        dirty = true;
+    }
+
+    private static void Segment(Vector2 a, Vector2 b, Color color)
+    {
+        var line = Ltk.Box(panel, a.x, a.y, Vector2.Distance(a, b) + 2f, 5f, color, false);
+        line.raycastTarget = false;
+        var rect = line.rectTransform;
+        rect.pivot = new Vector2(0f, 0.5f);
+        rect.anchoredPosition = new Vector2(a.x, -a.y);
+        rect.localRotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(a.y - b.y, b.x - a.x) * Mathf.Rad2Deg);
+    }
+
+    // 시간에 따른 양 편의 남은 병력 값
+    private static void Flow(Lab.Result r, float x, float y, float width, float height)
+    {
+        Ltk.Box(panel, x, y, width, height, Ltk.Card);
+        Ltk.Text(panel, x + 16f, y + 6f, 500f, 30f, "남은 병력 값(철+기름)", 20f, Ltk.Ink);
+        float left = x + 90f, right = x + width - 40f, top = y + 48f, bottom = y + height - 40f;
+        float most = 1f, last = 1f;
+        foreach (var p in r.power) { most = Mathf.Max(most, p.y, p.z); last = Mathf.Max(last, p.x); }
+        for (int i = 0; i <= 4; i++)
+        {
+            float at = Mathf.Lerp(bottom, top, i / 4f);
+            var grid = Ltk.Box(panel, left, at, right - left, 1f, new Color(0f, 0f, 0f, 0.15f), false);
+            grid.raycastTarget = false;
+            Ltk.Text(panel, x + 4f, at - 14f, 78f, 28f, Mathf.RoundToInt(most * i / 4f).ToString(), 20f, Ltk.Ink, TextAlignmentOptions.Right);
+            Ltk.Text(panel, Mathf.Lerp(left, right, i / 4f) - 50f, bottom + 6f, 100f, 28f, Clock(last * i / 4f), 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+        int count = r.power.Count, stride = Mathf.Max(1, count / 100);
+        for (int side = 0; side < 2; side++)
+        {
+            Vector2 Point(Vector3 p) => new Vector2(Mathf.Lerp(left, right, p.x / last), Mathf.Lerp(bottom, top, (side == 0 ? p.y : p.z) / most));
+            for (int i = 0; i + 1 < count; i += stride) Segment(Point(r.power[i]), Point(r.power[Mathf.Min(i + stride, count - 1)]), SideColor(side));
+        }
+    }
+
+    private static float Value(Lab.Row row) => metric == 0 ? row.damage : metric == 1 ? row.kills : row.left;
+
+    private static void Bars(Lab.Result r, float x, float y, float height, int lines)
+    {
+        // 유닛 종류가 많으면 아래로 끌어서 본다.
+        var view = Ltk.Box(panel, x, y, WIDTH - 80f, height, new Color(0f, 0f, 0f, 0f), false);
+        view.raycastTarget = true;
+        view.gameObject.AddComponent<RectMask2D>();
+        var content = Ltk.Area(view.transform, 0f, 0f, WIDTH - 80f, Mathf.Max(height, lines * LINE));
+        var scroll = view.gameObject.AddComponent<ScrollRect>();
+        scroll.viewport = view.rectTransform;
+        scroll.content = content;
+        scroll.horizontal = false;
+        scroll.movementType = ScrollRect.MovementType.Clamped;
+        scroll.scrollSensitivity = 30f;
+
+        float most = 1f;
+        for (int side = 0; side < 2; side++)
+            foreach (var row in r.rows[side]) most = Mathf.Max(most, metric == 2 ? row.placed : Value(row));
+        for (int side = 0; side < 2; side++)
+        {
+            var rows = new List<Lab.Row>(r.rows[side]);
+            rows.Sort((a, b) => Value(b).CompareTo(Value(a)));
+            float left = side * COLUMN;
+            for (int i = 0; i < rows.Count; i++)
+            {
+                var row = rows[i];
+                float at = i * LINE;
+                var face = LabUI.Face(row.type);
+                if (face != null)
+                {
+                    var icon = Ltk.Box(content, left + 4f, at + 2f, 42f, 42f, Color.white, false);
+                    icon.sprite = face;
+                    icon.preserveAspect = true;
+                    icon.raycastTarget = false;
+                }
+                Ltk.Text(content, left + 54f, at + 8f, 140f, 30f, Lab.DataOf(row.type)?.unitName ?? row.type.ToString(), 20f, Ltk.Ink);
+                const float FULL = 420f;
+                Ltk.Box(content, left + 200f, at + 11f, metric == 2 ? Mathf.Max(6f, FULL * row.placed / most) : FULL, 24f, Ltk.Shade, false);
+                if (Value(row) > 0f) Ltk.Box(content, left + 200f, at + 11f, Mathf.Max(6f, FULL * Value(row) / most), 24f, SideColor(side), false);
+                string number = metric == 2 ? $"{row.left} / {row.placed}" : Mathf.RoundToInt(Value(row)).ToString();
+                Ltk.Text(content, left + 630f, at + 8f, 110f, 30f, number, 20f, Ltk.Ink);
+            }
+        }
     }
 }

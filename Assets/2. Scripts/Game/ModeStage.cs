@@ -85,7 +85,7 @@ public class ModeStage : MonoBehaviour
         }
         Animate();
         if (!game.IsGameOver && Watching) Comeback();
-        bool result = game.IsGameOver && GameHUD.ResultOpen && !Replay.Playing;
+        bool result = game.IsGameOver && GameHUD.ResultOpen && !Replay.Playing && !Lab.Active;
         if (result && badge == null) BuildBadge();
         if (badge != null) badge.SetActive(result);
     }

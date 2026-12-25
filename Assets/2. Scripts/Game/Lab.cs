@@ -37,6 +37,7 @@ public static class Lab
         public float seconds;
         public readonly int[] left = new int[2], iron = new int[2], oil = new int[2];
         public readonly List<Row>[] rows = { new List<Row>(), new List<Row>() };
+        public readonly List<Vector3> power = new List<Vector3>(); // (초, 파랑 남은 값, 빨강 남은 값)
     }
 
     public static bool Active { get; private set; }  // 지금 장면이 실험실인가(다시 보기 포함)
@@ -221,11 +222,27 @@ public static class Lab
     }
 
     // ───────── 배치와 판정 ─────────
-    private static float quiet, lastDamage;
+    private static float quiet, lastDamage, sampled;
+    private static readonly List<Vector3> power = new List<Vector3>();
+
+    // 시각별로 남은 병력의 값(철+기름)을 적어 결과 그래프를 그린다.
+    private static void Sample()
+    {
+        var value = new float[2];
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (!Alive(u) || UnitKinds.IsDrone(u.unitType)) continue;
+            var data = DataOf(u.unitType);
+            if (data != null) value[u.CompareTag("Enemy") ? 1 : 0] += data.ironCost + data.oilCost;
+        }
+        sampled = SpawnManager.I.MatchSeconds;
+        power.Add(new Vector3(sampled, value[0], value[1]));
+    }
 
     private static void Deploy()
     {
         tally.Clear();
+        power.Clear();
         quiet = 0f;
         lastDamage = -1f;
         for (int side = 0; side < 2; side++)
@@ -273,6 +290,7 @@ public static class Lab
         var left = new int[2];
         foreach (var u in UnitController.activeUnits)
             if (Alive(u) && !UnitKinds.IsDrone(u.unitType)) left[u.CompareTag("Enemy") ? 1 : 0]++;
+        if (power.Count == 0 || SpawnManager.I.MatchSeconds - sampled >= 0.5f) Sample();
         float damage = MatchStats.Sides[0].damage + MatchStats.Sides[1].damage;
         quiet = damage > lastDamage ? 0f : quiet + Time.deltaTime;
         lastDamage = damage;
@@ -292,6 +310,8 @@ public static class Lab
             var data = DataOf(u.unitType);
             if (data != null) { result.iron[side] += data.ironCost; result.oil[side] += data.oilCost; }
         }
+        Sample();
+        result.power.AddRange(power);
         foreach (var pair in tally) result.rows[pair.Key % 2].Add(pair.Value);
         for (int side = 0; side < 2; side++) result.rows[side].Sort((a, b) => b.damage.CompareTo(a.damage));
         Last = result;
@@ -440,6 +460,7 @@ public class LabRunner : MonoBehaviour
     {
         Lab.Tick();
         var game = GameManager.I;
+        LabResult.Tick(transform);
         if (!Lab.Active || Replay.Playing || game == null || !game.isGameStarted || game.IsGameOver) return;
         if (!AutoSpeed || Time.timeScale == 0f) { driven = 0f; return; }
         if (driven > 0f && !Mathf.Approximately(Time.timeScale, driven)) { AutoSpeed = false; driven = 0f; return; } // 단축키로 바꿈
