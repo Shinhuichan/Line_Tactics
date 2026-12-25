@@ -860,7 +860,7 @@ public class GameHUD : MonoBehaviour
 
         if (Clean)
         {
-            GUI.Box(new Rect(width - 250f, 8f, 240f, 34f), "U: 조작 창 다시 보기");
+            GUI.Box(new Rect(width - 250f, 8f, 240f, 34f), "U: 조작 창 다시 보기", OneLine);
             return;
         }
 
@@ -958,7 +958,7 @@ public class GameHUD : MonoBehaviour
     {
         var spawn = SpawnManager.I;
         if (spawn == null || !spawn.PlacingDefense || Camera.main == null) return;
-        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"수비병을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소");
+        GUI.Box(new Rect((width - 720f) * 0.5f, 230f, 720f, 40f), $"수비병을 둘 본진·거점을 클릭 ({spawn.DefensePriceText}) · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소", OneLine);
         foreach (var b in BaseController.activeBases)
         {
             if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
@@ -977,7 +977,7 @@ public class GameHUD : MonoBehaviour
     {
         if (!RoadWorks.Placing || Camera.main == null) return;
         string name = RoadWorks.NameOf(GameManager.I.playerRace);
-        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.Price}) · Shift 연속 · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소");
+        GUI.Box(new Rect((width - 760f) * 0.5f, 230f, 760f, 40f), $"{name}을 지을 길목을 클릭 (철 {RoadWorks.Price}) · Shift 연속 · {(TouchInput.Active ? "길게 눌러" : "우클릭/Esc")} 취소", OneLine);
         foreach (var seg in RoadWorks.Segments)
         {
             bool mine = seg.Occupied && seg.work.CompareTag("Player");
@@ -990,7 +990,7 @@ public class GameHUD : MonoBehaviour
             GUI.color = old;
         }
         var data = RoadWorks.DataOf(GameManager.I.playerRace);
-        if (data != null) GUI.Box(new Rect((width - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)");
+        if (data != null) GUI.Box(new Rect((width - 760f) * 0.5f, 274f, 760f, 36f), data.description + "  (내 건물을 누르면 철거, 75 환급)", OneLine);
     }
 
     // 하나라도 풀려 있으면 모두 버티고, 모두 버티는 중이면 모두 푼다.
@@ -1259,7 +1259,7 @@ public class GameHUD : MonoBehaviour
         float left = (width - W) * 0.5f;
         HudBlock.Add(new Rect(left - 12f, 428f, W + 24f, 238f));
         GUI.Box(new Rect(left - 12f, 428f, W + 24f, 238f), "");
-        GUI.Box(new Rect(left, 440f, W, 44f), TouchInput.Active ? "일시정지" : "일시정지 (Space로 계속)");
+        GUI.Box(new Rect(left, 440f, W, 44f), TouchInput.Active ? "일시정지" : "일시정지 (Space로 계속)", OneLine);
         if (HudBlock.Button(new Rect(left, 492f, B, 50f), "계속하기")) { surrenderArmed = leaveArmed = false; TimeManager.I.TogglePause(); }
         if (HudBlock.Button(new Rect(left + 189f, 492f, B, 50f), "환경설정")) MenuUI.ToggleSettings();
         if (HudBlock.Button(new Rect(left + 378f, 492f, B, 50f), "백과사전")) MenuUI.ToggleCodex();
@@ -1278,9 +1278,12 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(left, 604f, 277f, 50f), $"BOT 항복: {(SurrenderCare.Enabled ? "켬" : "끔")}")) SurrenderCare.Enabled = !SurrenderCare.Enabled;
         if (HudBlock.Button(new Rect(left + 283f, 604f, 277f, 50f), $"{(TouchInput.Active ? "앱 나가면" : "창 벗어나면")} 정지: {(AutoPause ? "켬" : "끔")}")) AutoPause = !AutoPause;
         HudBlock.Add(new Rect(left - 12f, 388f, W + 24f, 36f));
-        GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개 · 분당 채집 {MatchStats.Sides[0].outputNow:0}");
+        GUI.Box(new Rect(left - 12f, 388f, W + 24f, 36f), $"병력 {myArmy}명 · 확장 거점 {myOutposts}곳 · 연구 {Research("Player")}개 · 분당 채집 {MatchStats.Sides[0].outputNow:0}", OneLine);
         DrawHistory(left, 676f, W);
     }
+
+    // 낮은 한 줄 상자: 상자 그림의 위아래 여백 때문에 글자가 잘리지 않게 여백 없이 가운데에 쓴다.
+    private static GUIStyle OneLine => new GUIStyle(GUI.skin.box) { padding = new RectOffset(8, 8, 0, 0), alignment = TextAnchor.MiddleCenter, wordWrap = false };
 
     // 지난 알림. 누르면 그곳을 본다.
     private void DrawHistory(float left, float top, float w)
