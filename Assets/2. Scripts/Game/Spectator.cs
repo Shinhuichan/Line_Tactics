@@ -37,6 +37,8 @@ public class Spectator : MonoBehaviour
     private bool borrowed;  // 자동 카메라를 잠깐 손에 넘겨받은 상태
     private float touched;  // 마지막으로 손댄 시각
     private const float RETURN = 8f; // 손을 놓고 이만큼 지나면 다시 자동으로
+    private int sightSet = -99;            // 자동 카메라가 정해 둔 시야
+    private float sightShot = -200f, sightRest;
     private readonly int[] squadPick = { -1, -1 }, homePick = { -1, -1 }; // C·V, Z·X를 거듭 누른 차례
     private UnitController tracked; // 눌러서 따라보는 유닛
     private string trackedSide;
@@ -685,6 +687,7 @@ public class Spectator : MonoBehaviour
             {
                 think = 0.4f;
                 // 정보창이 양옆을 가리는 만큼 가로를 좁게 본다.
+                director.Flying = glide.Flying; // 날아가는 중에는 급한 일이 아니면 또 바꾸지 않는다
                 shot = director.Choose(Time.unscaledTime, view.aspect * (panels ? 0.62f : 0.92f));
             }
             goal = focus = shot.at;
@@ -714,6 +717,7 @@ public class Spectator : MonoBehaviour
             if (tracked != null && !tracked.isDead && tracked.isActiveAndEnabled) goal = focus = tracked.transform.position;
             else if (!HandOver()) mode = View.Free; // 곁에 이을 유닛이 없으면 그 자리에 머문다
         }
+        DriveSight();
         focus.x = Mathf.Clamp(focus.x, -MAP_X, MAP_X);
         focus.y = Mathf.Clamp(focus.y, -MAP_Y, MAP_Y);
 
@@ -733,6 +737,42 @@ public class Spectator : MonoBehaviour
         glide.Step(goal, goalSize, Time.unscaledDeltaTime, travel, calm);
         view.orthographicSize = glide.Size;
         view.transform.position = new Vector3(glide.At.x, glide.At.y, at.z);
+    }
+
+    // 시야는 자동 카메라의 장면을 따른다. 한 편의 행군만 비출 때는 그 편의 시야, 그 밖에는 두 편 합침.
+    // F8로 직접 고르면 잠시 그대로 두고, 손으로 화면을 옮기는 동안에도 바꾸지 않는다.
+    private void DriveSight()
+    {
+        if (sightSet == -99) sightSet = FogView.Watching;
+        if (FogView.Watching != sightSet) { sightSet = FogView.Watching; sightRest = RETURN; }
+        if (sightRest > 0f)
+        {
+            sightRest -= Time.unscaledDeltaTime;
+            sightShot = -200f;
+            return;
+        }
+        if (borrowed) { sightShot = -200f; return; }
+        if (mode != View.Auto)
+        {
+            if (sightShot > -200f) { FogView.Watching = sightSet = FogView.BOTH; sightShot = -200f; }
+            return;
+        }
+        // 장면이 바뀔 때 함께 바꾼다. 비추던 편 앞에 상대가 나타나면 바로 합친 시야로.
+        bool cut = director.Since != sightShot;
+        if (!cut && sightSet == FogView.BOTH) return;
+        sightShot = director.Since;
+        int side = shot.kind == DirectorCamera.Kind.March && Alone(shot) ? (shot.side == 0 ? 0 : 1) : FogView.BOTH;
+        if (cut || side == FogView.BOTH) FogView.Watching = sightSet = side;
+    }
+
+    // 비추는 화면 안에 상대 편 유닛이 없는가
+    private static bool Alone(DirectorCamera.Shot march)
+    {
+        float reach = march.size * 1.4f;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.CompareTag(march.side == 0 ? "Enemy" : "Player") &&
+                ((Vector2)u.transform.position - march.at).sqrMagnitude < reach * reach) return false;
+        return true;
     }
 
     // 자동 카메라를 쓰던 중에 손을 대면 잠깐 손에 넘긴다.

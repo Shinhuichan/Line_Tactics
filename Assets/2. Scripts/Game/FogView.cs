@@ -6,7 +6,8 @@ using UnityEngine.SceneManagement;
 // 봇 대 봇 관전에서는 모두 보인다.
 public class FogView : MonoBehaviour
 {
-    private const float DARK = 0.5f;
+    private const float DARK = 0.5f, FADE = 0.6f; // 안개가 걷히고 덮이는 데 걸리는 시간(초)
+    private bool fading;
     private Texture2D texture;
     private SpriteRenderer cover;
     private Color32[] pixels;
@@ -75,12 +76,17 @@ public class FogView : MonoBehaviour
             if (known) Bars(b.gameObject, both || !b.CompareTag(other) || FogOfWar.Sees(me, b.transform.position));
         }
 
-        if (drawn == FogOfWar.Version) return;
+        if (drawn == FogOfWar.Version && !fading) return;
         drawn = FogOfWar.Version;
+        // 관전에서는 시야가 화면과 함께 바뀌므로 서서히 걷고 덮는다. 플레이 중 안개는 전과 같다.
+        bool smooth = Spectator.Active;
+        float step = smooth ? Mathf.Max(1, Mathf.CeilToInt(DARK * 255f * Mathf.Min(Time.unscaledDeltaTime, 0.1f) / FADE)) : 70f;
+        fading = false;
         for (int i = 0; i < pixels.Length; i++)
         {
             float goal = (both ? FogOfWar.Cell(0, i) || FogOfWar.Cell(1, i) : FogOfWar.Cell(me, i)) ? 0f : DARK * 255f;
-            pixels[i].a = (byte)Mathf.MoveTowards(pixels[i].a, goal, 70f);
+            pixels[i].a = (byte)Mathf.MoveTowards(pixels[i].a, goal, step);
+            if (smooth && Mathf.Abs(pixels[i].a - goal) >= 1f) fading = true;
         }
         texture.SetPixels32(pixels);
         texture.Apply(false);

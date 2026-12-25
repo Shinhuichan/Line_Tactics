@@ -35,12 +35,16 @@ public class DirectorCamera
     public Shot Current { get; private set; }
     public float Since => since; // 지금 장면을 고른 시각
     private bool started;
+    public bool Flying;                   // 화면이 아직 지금 장면으로 가는 중인가
+    private float seen = -100f;           // 지금 장면이 마지막으로 이어진 시각
+    private const float LINGER = 1.5f;    // 싸움이 끝난 뒤의 여운
 
     public void Reset()
     {
         moments.Clear();
         started = false;
-        since = leftTime = -100f;
+        since = leftTime = seen = -100f;
+        Flying = false;
         towerOwner = Watchtower.NONE;
     }
 
@@ -78,6 +82,9 @@ public class DirectorCamera
             if (d < closest) { closest = d; same = i; }
         }
 
+        if (same >= 0) seen = now;
+        else if (Current.kind == Kind.Battle && now - seen < LINGER && best.score < URGENT) return Current;
+
         if (same < 0) return shown >= 2f || best.score >= URGENT ? Cut(best, now) : Current;
 
         var kept = found[same];
@@ -103,6 +110,8 @@ public class DirectorCamera
 
     private Shot Cut(Shot shot, float now)
     {
+        if (started && Flying && shot.score < URGENT) return Current;
+        seen = now;
         if (started && Current.kind == Kind.Battle && (shot.at - Current.at).sqrMagnitude > NEAR * NEAR) { leftAt = Current.at; leftTime = now; }
         started = true;
         since = now;
