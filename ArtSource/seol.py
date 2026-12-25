@@ -90,6 +90,7 @@ class Kite:
             j=i//2; x=-.22 if i%2==0 else .22
             sc.put(o,c+V(x+.1*S(t*14+j+i),0,-.5-.13*j)*s,scale=s*(1-.08*j),vis=v)
 xmas.Burst=Confetti
+xmas.OUTFIT=lambda un,n,r: xmas.outfits.Outfit(un,'hanbok',r,n in xmas.SKIRT)
 xmas.REVEAL=dict(humanic=Pouch,demonic=Yut,angelic=Kite)
 class Skin(xmas.Skin):
     def motion(k,anim,u,yaw):
