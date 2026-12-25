@@ -102,6 +102,7 @@ public class LobbyUI : MonoBehaviour
         Clear();
         var cards = FindFirstObjectByType<RaceSelectionUI>();
         if (cards != null) cards.HideChoices();
+        picture = LobbyArt.Make(canvas.transform, false); // 판 사이의 그림도 잘리지 않게
         var panel = Column(660f, 380f, 600f, 240f);
         Ltk.Text(panel, 20f, 30f, 560f, 60f, "다음 경기 준비 중", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 110f, 560f, 40f, $"{Arena.Played + 1} / {Arena.Games}판", 30f, Ltk.Purple, TextAlignmentOptions.Center);
@@ -225,23 +226,8 @@ public class LobbyUI : MonoBehaviour
 
     private bool LayPicture()
     {
-        var texture = Resources.Load<Texture2D>("LTArt/World/lobby");
-        if (texture == null) return false;
-        picture = new GameObject("LobbyPicture", typeof(RectTransform));
-        picture.transform.SetParent(canvas.transform, false);
-        picture.transform.SetAsFirstSibling();
-        var holder = (RectTransform)picture.transform;
-        holder.anchorMin = Vector2.zero;
-        holder.anchorMax = Vector2.one;
-        holder.offsetMin = new Vector2(0f, 180f); // 가운데가 90 올라가 아래 띠에 병사가 덜 가린다
-        holder.offsetMax = Vector2.zero;
-        var image = new GameObject("Art", typeof(RectTransform));
-        image.transform.SetParent(picture.transform, false);
-        image.AddComponent<RawImage>().texture = texture;
-        var fit = image.AddComponent<AspectRatioFitter>();
-        fit.aspectRatio = (float)texture.width / texture.height;
-        fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent; // 화면 비율이 달라도 빈틈 없이
-        return true;
+        picture = LobbyArt.Make(canvas.transform, Current == Screens.Home);
+        return picture != null;
     }
 
     private static int ChristmasCount() => (Modes.Cleared(0) ? 1 : 0) + (Modes.Cleared(1) ? 1 : 0) + (Modes.Cleared(2) ? 1 : 0);
