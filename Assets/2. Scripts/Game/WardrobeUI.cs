@@ -11,6 +11,11 @@ public class WardrobeUI : MonoBehaviour
     private static int race;
     private static string look = Skins.Christmas; // 지금 미리 보는 것
     private static Anim motion = Anim.Walk;
+    private static int lordMotion = -1; // 군주 전용 동작. -1이면 위에서 고른 동작을 따른다
+    private Image lord;
+
+    private static readonly (string name, Anim anim)[] LordMotions =
+        { ("겁먹음", Anim.Scared), ("도주", Anim.Flee), ("심심함", Anim.Idle2), ("기술", Anim.Special) };
 
     private readonly List<(Image image, UnitType type)> units = new List<(Image, UnitType)>();
     private readonly List<(Image image, bool outpost)> buildings = new List<(Image, bool)>();
@@ -51,15 +56,22 @@ public class WardrobeUI : MonoBehaviour
         bool drawn = look == "" || Skins.Has(look, chosen);
         var roster = SpawnManager.I != null ? SpawnManager.I.UnitsOf(chosen).FindAll(u => u != null) : new List<UnitData>();
         int perRow = Mathf.Max(7, (roster.Count + 1) / 2);
-        float cell = 1120f / perRow;
-        Ltk.Box(panel, 40f, 160f, 1140f, 520f, Ltk.Shade);
-        if (!drawn) Ltk.Text(panel, 60f, 390f, 1100f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Cream, TextAlignmentOptions.Center);
+        float cell = 860f / perRow;
+        Ltk.Box(panel, 40f, 160f, 880f, 520f, Ltk.Shade);
+        if (!drawn) Ltk.Text(panel, 60f, 390f, 840f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Cream, TextAlignmentOptions.Center);
         for (int i = 0; drawn && i < roster.Count; i++)
         {
             float x = 50f + i % perRow * cell, y = 175f + i / perRow * 250f;
             view.units.Add((Picture(panel, x, y, cell, 200f), roster[i].type));
             Ltk.Text(panel, x, y + 204f, cell, 30f, roster[i].unitName, 20f, Ltk.Cream, TextAlignmentOptions.Center);
         }
+
+        // 군주: 유닛 그림이 아직 없는 스킨도 군주는 볼 수 있다.
+        Ltk.Box(panel, 932f, 160f, 256f, 520f, Ltk.Shade);
+        view.lord = Picture(panel, 932f, 200f, 256f, 300f);
+        Ltk.Text(panel, 932f, 510f, 256f, 40f, "군주 " + Protect.MonarchName(chosen), 24f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 952f, 590f, 216f, 64f, lordMotion < 0 ? "군주 동작 보기" : LordMotions[lordMotion].name, Ltk.Card, Ltk.Ink,
+                   () => { lordMotion = lordMotion + 1 >= LordMotions.Length ? -1 : lordMotion + 1; Changed(); }, 24f);
 
         // 건물: 본진과 거점
         Ltk.Box(panel, 1200f, 160f, 360f, 520f, Ltk.Shade);
@@ -75,7 +87,7 @@ public class WardrobeUI : MonoBehaviour
         {
             var anim = motions[i].anim;
             Ltk.Button(panel, 40f + i * 170f, 700f, 160f, 56f, motions[i].name, motion == anim ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { motion = anim; Changed(); }, 24f);
+                       () => { motion = anim; lordMotion = -1; Changed(); }, 24f);
         }
 
         bool can = Unlocked(race, look) && drawn && worn != look;
@@ -109,6 +121,13 @@ public class WardrobeUI : MonoBehaviour
             if (sprite == null) sprite = Skins.UnitSprite(type, look, Anim.Idle, 0, (int)(time * Library.Fps[0]) % Library.Frames[0]);
             image.sprite = sprite;
             image.enabled = sprite != null;
+        }
+        if (lord != null)
+        {
+            var anim = lordMotion < 0 ? motion : LordMotions[lordMotion].anim;
+            var sprite = Skins.MonarchSprite((UnitRace)race, look, anim, 0, (int)(time * Library.Fps[(int)anim]) % Library.Frames[(int)anim]);
+            lord.sprite = sprite;
+            lord.enabled = sprite != null;
         }
         foreach (var (image, outpost) in buildings)
         {

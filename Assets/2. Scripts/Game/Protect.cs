@@ -178,7 +178,7 @@ public class Protect : MonoBehaviour
         return unit;
     }
 
-    // 군주는 그 종족의 튼튼한 근접 병사를 바탕으로 만든다. 전용 그림은 그래픽 작업이 끝나면 바꾼다.
+    // 군주의 능력치는 그 종족의 튼튼한 근접 병사를 바탕으로 만든다. 그림은 monarch 표시를 보고 그래픽 코드가 입힌다.
     private void Summon()
     {
         var race = GameManager.I.playerRace;
