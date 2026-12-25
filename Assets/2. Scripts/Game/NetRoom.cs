@@ -28,6 +28,8 @@ public sealed class NetRoom : IDisposable
         public Role role;
         public int seat = -1;                   // 선수의 자리(1~3). 방장이 보는 상대 쪽 연결에만 있다
         public int race = -1;
+        public string icon = "";                // 그 사람의 프로필 아이콘 id
+        public bool loaded;                     // 이번 경기의 화면을 다 열었다
         public bool ready, again;
         public bool joined, streaming;          // streaming: 관전자가 이 경기의 시작을 받았다
         public double since = Now(), heard = Now();
@@ -70,8 +72,45 @@ public sealed class NetRoom : IDisposable
     private readonly bool[] left = new bool[SEATS];
     public bool DelayWatchers { get; private set; } = true;
     public bool TeamGame { get; private set; } // 2대2: 두 사람이 각각 아군 BOT과 한 편
-    private const string PROTOCOL = "+n5";      // 주고받는 글의 형식이 바뀌면 올린다
+    private const string PROTOCOL = "+n6";      // 주고받는 글의 형식이 바뀌면 올린다
     public string Token { get; private set; } = ""; // 끊긴 상대가 제자리로 돌아올 때 보이는 표
+
+    // ───────── 프로필 아이콘 ─────────
+    public const int ICON_LENGTH = 40;
+    public string MyIcon { get; private set; } = "";
+    private readonly string[] icons = { "", "", "", "" };
+    private readonly List<string> watcherIcons = new List<string>();
+    // 그 자리에 앉은 사람의 아이콘. 사람이 없거나 아직 모르면 ""
+    public string IconOf(int seat) => seat >= 0 && seat < SEATS ? icons[seat] : "";
+    // 관전석에 있는 사람들의 아이콘(들어온 순서)
+    public IReadOnlyList<string> WatcherIcons => watcherIcons;
+    public string IconKey => string.Join(",", icons) + "/" + string.Join(",", watcherIcons);
+
+    // 상대가 보낸 글은 믿지 않는다. 그림 이름에 쓰는 글자만 받는다.
+    public static bool GoodIcon(string id)
+    {
+        if (string.IsNullOrEmpty(id) || id.Length > ICON_LENGTH) return false;
+        foreach (char c in id)
+            if (!(c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z' || c >= '0' && c <= '9' || c == '_')) return false;
+        return true;
+    }
+
+    // 내 아이콘을 방에 알린다. 바뀌었을 때만 보낸다.
+    public void SetIcon(string id)
+    {
+        if (!GoodIcon(id)) id = "";
+        if (id == MyIcon || !Alive) return;
+        MyIcon = id;
+        if (Me == Role.Host) Refresh();
+        else if (iconReady) Send(peers.Count > 0 ? peers[0] : null, "ICON " + Or(id));
+    }
+    private bool iconReady; // 방장이 받아 주어 아이콘을 보낼 수 있다
+
+    private static string Or(string id) => id.Length > 0 ? id : "-";
+    private static string From(string word) => GoodIcon(word) && word != "-" ? word : "";
+
+    private string IconLine() => "ICONS " + Or(icons[0]) + " " + Or(icons[1]) + " " + Or(icons[2]) + " " + Or(icons[3]) + " " +
+                                 (watcherIcons.Count > 0 ? string.Join(",", watcherIcons.ConvertAll(Or)) : "none");
 
     // 둘 다 준비한 뒤 시작까지 남은 초. 세는 중이 아니면 0
     public double CountLeft => Revealed && !Playing ? Math.Max(0, revealedAt + COUNTDOWN - Now()) : 0;
@@ -195,8 +234,13 @@ public sealed class NetRoom : IDisposable
     {
         if (Me != Role.Host) return;
         Layout = MakeLayout();
-        Watchers = peers.FindAll(p => p.joined && p.role == Role.Watcher).Count;
+        var watching = peers.FindAll(p => p.joined && p.role == Role.Watcher);
+        Watchers = watching.Count;
+        for (int s = 0; s < SEATS; s++) icons[s] = s == 0 ? MyIcon : At(s)?.icon ?? "";
+        watcherIcons.Clear();
+        foreach (var p in watching) watcherIcons.Add(p.icon);
         Broadcast(RoomLine());
+        Broadcast(IconLine());
     }
 
     // 방장: 2대2에서 빈 자리를 사람에게 열거나 BOT에게 맡긴다.
@@ -277,11 +321,14 @@ public sealed class NetRoom : IDisposable
         lastOver = null;
         MyAgain = false;
         Array.Clear(left, 0, left.Length);
-        foreach (var peer in peers) peer.again = false;
+        foreach (var peer in peers) peer.again = peer.loaded = false;
         Commands.Clear();
         for (int s = 1; s < SEATS; s++) ToSeat(s, player(s));
         ToWatchers(watcher);
     }
+
+    // 방장: 들어온 선수가 모두 화면을 다 열었다.
+    public bool AllLoaded => peers.TrueForAll(p => !Player(p) || p.loaded);
 
     public void Finish(string over = null)
     {
@@ -482,6 +529,16 @@ public sealed class NetRoom : IDisposable
                 if (part.Length > 1) Token = part[1];
                 if (part.Length > 2 && int.TryParse(part[2], out int given) && given >= 0 && given < SEATS) Seat = given;
                 Status = Me == Role.Watcher ? "관전자로 들어왔습니다" : "방에 들어왔습니다";
+                iconReady = true;
+                if (MyIcon.Length > 0) Send(peer, "ICON " + MyIcon);
+                break;
+            case "ICONS":
+                if (part.Length != 6) break;
+                for (int s = 0; s < SEATS; s++) icons[s] = From(part[1 + s]);
+                watcherIcons.Clear();
+                if (part[5] != "none")
+                    foreach (var word in part[5].Split(','))
+                        if (watcherIcons.Count < MAX_WATCHERS) watcherIcons.Add(From(word));
                 break;
             case "NO":
                 Fail(line.EndsWith("version") ? "게임 버전이 달라 들어갈 수 없습니다" : line.EndsWith("busy") ? "이미 경기 중인 방입니다. 관전으로는 들어갈 수 있습니다" : "자리가 꽉 찼습니다", End.Refused);
@@ -514,7 +571,7 @@ public sealed class NetRoom : IDisposable
                 break;
             case "START": Playing = true; MyAgain = hostAgain = false; Match.Enqueue(line); break;
             case "OVER": Playing = false; Match.Enqueue(line); break;
-            case "SNAP": case "STATS": case "CUE": case "TOAST": case "PING": Match.Enqueue(line); break;
+            case "SNAP": case "STATS": case "CUE": case "TOAST": case "PING": case "GO": Match.Enqueue(line); break;
         }
         return true;
     }
@@ -558,7 +615,13 @@ public sealed class NetRoom : IDisposable
             if (!Playing) Status = HasGuest ? "상대가 들어왔습니다" : "상대를 기다립니다";
             return true;
         }
-        if (peer.role != Role.Guest) return line != "BYE"; // 관전자가 보내는 것은 듣지 않는다.
+        if (part[0] == "ICON")
+        {
+            string icon = part.Length == 2 ? From(part[1]) : "";
+            if (icon != peer.icon) { peer.icon = icon; Refresh(); }
+            return true;
+        }
+        if (peer.role != Role.Guest) return line != "BYE"; // 관전자가 보내는 것은 아이콘만 듣는다.
         switch (part[0])
         {
             case "RACE":
@@ -580,6 +643,7 @@ public sealed class NetRoom : IDisposable
             case "CMD":
                 if (Playing && line.Length > 4 && Commands.Count < 600) Commands.Enqueue((peer.seat, line.Substring(4)));
                 break;
+            case "LOADED": if (Playing) peer.loaded = true; break;
             case "AGAIN": if (!Playing) peer.again = true; break;
             case "LOBBY": if (!Playing) ToLobby(); break;
             case "BYE": left[peer.seat] = true; return false;
