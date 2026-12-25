@@ -195,7 +195,7 @@ public class LaneHoldControl : MonoBehaviour
                 if (u != null && UnitKinds.IsWorker(u.unitType)) hidden++;
             inside -= hidden;
             string workers = hidden > 0 ? $" · 일꾼 {hidden}" : "";
-            tag.text = on && b.Sallying ? $"이길 만해 나가서 싸우는 중{workers}" : on ? $"버티는 중(무적) · {inside}명{workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
+            tag.text = on && b.Struck && b.Sallying ? $"본진을 지키러 나가 싸우는 중{workers}" : on && b.Sallying ? $"이길 만해 나가서 싸우는 중{workers}" : on ? $"버티는 중(무적) · {inside}명{workers}" : inside > 0 ? $"{inside}명{workers}" : hidden > 0 ? $"일꾼 {hidden}" : "";
             if (tag.text.Length > 0)
             {
                 float cure = b.CureLeft, health = b.ShelterHealth;

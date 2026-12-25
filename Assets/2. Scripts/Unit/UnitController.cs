@@ -1813,7 +1813,8 @@ public partial class UnitController : MonoBehaviour
             return;
         }
 
-        // 3. 감지 범위 안의 적과는 알아서 싸운다. 후퇴 중에는 지나친다.
+        // 3. 감지 범위 안의 적과는 알아서 싸운다. 후퇴 중에는 지나친다. 돌아온 거점을 치는 적은 범위 밖이라도 상대한다.
+        if (!IsRetreating() && !Obeying && !HasEnemyInDetectRange() && DefendPost(rallyPoint.position)) return;
         if (!IsRetreating() && !Obeying && HasEnemyInDetectRange())
         {
             GameObject target = FindEnemyInDetectRange();

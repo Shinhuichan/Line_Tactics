@@ -75,12 +75,12 @@ public partial class UnitController
     private bool IsRetreating()
     {
         var slot = SquadOrder();
-        if (slot != null) return slot.order == ArmySquads.Order.Retreat && Vector3.Distance(transform.position, slot.point) > 6f;
+        if (slot != null) return slot.order == ArmySquads.Order.Retreat && Vector3.Distance(transform.position, slot.point) > ArriveRange(slot.point);
         var command = Commander;
         // "나를 지켜라!"에서 시작 자리까지의 후퇴는 호위로 돌아가라는 뜻이라, 싸움을 막지 않는다.
         return command != null && command.retreating && Soldier && !Rallying() && command.currentRallyPoint != null &&
                !(Protect.Active && command.currentRallyIndex == 0) &&
-               Vector3.Distance(transform.position, command.currentRallyPoint.position) > 6f;
+               Vector3.Distance(transform.position, command.currentRallyPoint.position) > ArriveRange(command.currentRallyPoint.position);
     }
 
     // 집결지가 정해지면 대기 병력은 전체 명령 대신 거기서 기다린다.
@@ -102,7 +102,40 @@ public partial class UnitController
         if (MarchInFormation(slot.point, slot.order)) return true;
         if (slot.order == ArmySquads.Order.Watch) { MoveToTower(); return true; }
         if (slot.order == ArmySquads.Order.Advance && !Obeying && EngageNearby()) return true;
+        if (!IsRetreating() && !Obeying && DefendPost(slot.point)) return true;
         MoveToPost(slot.point);
+        return true;
+    }
+
+    private BaseController OwnBaseAt(Vector3 point) =>
+        BaseController.activeBases.Find(b => b != null && b.CompareTag(tag) && (b.transform.position - point).sqrMagnitude < 9f);
+
+    // 도착으로 보는 거리. 아군 거점은 건물 둘레의 설 자리가 6보다 멀 수 있어 넉넉히 본다.
+    // 6으로만 보면 제자리에 선 병력이 계속 "후퇴 중"이라 싸우지 않았다.
+    private float ArriveRange(Vector3 point)
+    {
+        var post = OwnBaseAt(point);
+        return post == null ? CommandPriority.ARRIVE : post.isOutpost ? 8f : 10f;
+    }
+
+    // 지키는 거점을 적이 치고 있으면 감지 범위 밖(건물 반대편)이라도 다가가 싸운다.
+    private bool DefendPost(Vector3 point)
+    {
+        if (unitType == UnitType.Healer || UnitKinds.CannotAttack(unitType)) return false;
+        var post = OwnBaseAt(point);
+        if (post == null) return false;
+        float reach = post.isOutpost ? 9f : 12f, near = float.MaxValue;
+        UnitController best = null;
+        foreach (var u in activeUnits)
+        {
+            if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || u.IsStaticUnit || !CanHit(u) ||
+                (u.transform.position - post.transform.position).sqrMagnitude > reach * reach || Walled(u.transform.position)) continue;
+            float d = (u.transform.position - transform.position).sqrMagnitude;
+            if (d < near) { near = d; best = u; }
+        }
+        if (best == null) return false;
+        RotateTowards(best.transform.position);
+        MoveToPosition(best.transform.position);
         return true;
     }
 
@@ -129,6 +162,6 @@ public partial class UnitController
     // 거점에서 대기하며 가까이 온 적만 상대한다.
     private void Guard(BaseController post)
     {
-        if (Obeying || !EngageNearby()) MoveToRallyPoint(post.transform);
+        if (Obeying || !EngageNearby() && !DefendPost(post.transform.position)) MoveToRallyPoint(post.transform);
     }
 }

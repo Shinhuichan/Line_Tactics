@@ -7,7 +7,7 @@ public static class CommandPriority
     public const float BREAK_AWAY = 3f;  // 전진 명령 직후 교전을 끊는 시간(초)
     public const float ARRIVE = 6f;      // 목적지에서 이 거리 안이면 도착으로 본다
 
-    public static bool Obey(bool untilArrival, float since, float far) => far > ARRIVE && (untilArrival || since < BREAK_AWAY);
+    public static bool Obey(bool untilArrival, float since, float far, float arrive = ARRIVE) => far > arrive && (untilArrival || since < BREAK_AWAY);
 }
 
 public partial class UnitController
@@ -24,7 +24,7 @@ public partial class UnitController
             {
                 if (slot.order == ArmySquads.Order.Hold) return false; // 버티기는 거점으로 들어가는 것이 먼저다
                 bool stay = slot.order != ArmySquads.Order.Advance || slot.viaHome;
-                return CommandPriority.Obey(stay, Time.time - slot.issued, Vector2.Distance(transform.position, slot.point));
+                return CommandPriority.Obey(stay, Time.time - slot.issued, Vector2.Distance(transform.position, slot.point), ArriveRange(slot.point));
             }
             var command = Commander;
             if (Rallying()) // 집결지를 새로 정하면 싸우던 것을 두고 먼저 향한다.
@@ -35,7 +35,7 @@ public partial class UnitController
                 return CommandPriority.Obey(true, 0f, Vector2.Distance(transform.position, Watchtower.At(0)));
             if (command.currentRallyPoint == null) return false;
             return CommandPriority.Obey(command.retreating, Time.time - command.issuedAt,
-                                        Vector2.Distance(transform.position, command.currentRallyPoint.position));
+                                        Vector2.Distance(transform.position, command.currentRallyPoint.position), ArriveRange(command.currentRallyPoint.position));
         }
     }
 }

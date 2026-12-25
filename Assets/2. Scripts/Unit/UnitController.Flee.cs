@@ -31,6 +31,8 @@ public partial class UnitController
     {
         bool skirmisher = unitType == UnitType.Skirmisher;
         if (recovering && RecoveryDone) EndRecovery();
+        // 맞고 있는 본진 곁에서는 물러나지 않고 지킨다.
+        if (HomeStruck()) { EndRecovery(); return false; }
         if (!recovering)
         {
             if ((FleeTeams & (CompareTag("Player") ? 1 : 2)) == 0 || royal || IsStaticUnit || UnitKinds.IsDrone(unitType) || UnitKinds.IsWorker(unitType) || isDecoy) return false;
@@ -51,6 +53,13 @@ public partial class UnitController
         if (!TryEnterGarrison(refuge.transform.position, refuge.transform, true))
             MoveToPosition(refuge.transform.position);
         return true;
+    }
+
+    private bool HomeStruck()
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.Struck && b.CompareTag(tag) && (b.transform.position - transform.position).sqrMagnitude < 196f) return true;
+        return false;
     }
 
     // 가장 가까운 아군 거점. 적 목책에 막히지 않은 곳을 먼저 고른다.

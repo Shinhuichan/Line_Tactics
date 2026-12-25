@@ -267,7 +267,12 @@ public class BaseController : MonoBehaviour
 
         sallyTimer -= Time.deltaTime;
         if (sallyTimer <= 0f) { sallyTimer = 0.25f; JudgeSally(); }
-        if (Sallying && garrisonedUnits.Count > 0) ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType) && !u.recovering);
+        if (Sallying && garrisonedUnits.Count > 0)
+        {
+            bool all = Struck; // 본진이 맞는 중에는 회복하던 병력도 나온다
+            if (all) foreach (var u in garrisonedUnits) if (u != null && !UnitKinds.IsWorker(u.unitType)) u.EndRecovery();
+            ReleaseWhere(u => !UnitKinds.IsWorker(u.unitType) && (all || !u.recovering));
+        }
 
         if (garrisonedUnits.Count > 0) RecoverGarrison();
 
@@ -332,6 +337,9 @@ public class BaseController : MonoBehaviour
 
     // 버티기 중이라도 이길 만한 적이 오면 숨지 않고 나가서 싸운다.
     public bool Sallying { get; private set; }
+    // 본진이 실제로 맞고 있는가. 그동안은 전력이 밀려도 숨지 않는다(본진을 잃으면 숨어 있어도 진다).
+    public bool Struck => !isOutpost && Time.time - struckAt < 3f;
+    private float struckAt = -10f;
     private float sallyTimer;
     private const float SALLY_RANGE = 10f, SALLY_CHASE = 13f;
 
@@ -349,7 +357,7 @@ public class BaseController : MonoBehaviour
         foreach (var u in garrisonedUnits)
             if (u != null && !u.isDead && !UnitKinds.IsWorker(u.unitType)) mine += u.currentHP * 0.1f + u.attackDamage;
         // 비슷하거나 앞서면 나가고, 한번 나간 뒤에는 확실히 밀릴 때만 다시 들어간다.
-        Sallying = theirs > 0f && mine >= theirs * (Sallying ? 0.8f : 1.05f);
+        Sallying = theirs > 0f && (Struck || mine >= theirs * (Sallying ? 0.8f : 1.05f));
     }
 
     public UnitController NearestInvader(UnitController hunter)
@@ -584,6 +592,7 @@ public class BaseController : MonoBehaviour
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
         if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 60f;
         damage = Cover(damage);
+        if (damage > 0f) struckAt = Time.time;
         MatchStats.Damage(tag, Mathf.Min(damage, currentHP));
         currentHP -= damage;
         ShowDamageText(damage);

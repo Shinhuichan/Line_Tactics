@@ -125,7 +125,7 @@ public partial class UnitController
             else MoveToPosition(goal); // 정한 거점까지만 간다. 싸움은 범위 안의 적과.
             return true;
         }
-        if (squad.task == BotSquads.Task.Retreat) MoveToRallyPoint(squad.target.transform);
+        if (squad.task == BotSquads.Task.Retreat) { if (!DefendPost(squad.target.transform.position)) MoveToRallyPoint(squad.target.transform); }
         else Guard(squad.target);
         return true;
     }
