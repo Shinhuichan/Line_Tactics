@@ -74,7 +74,9 @@ namespace LineTacticsArt
                 grown = transform.lossyScale.x / startScale; // 그림을 붙인 뒤에 커진 만큼
             }
 
-            int tick = Mathf.FloorToInt(Time.time * 8f);
+            bool unfinished = building != null && !building.isConstructed;
+            // 짓는 중에는 움직임 그림을 돌리지 않는다. 연기나 후광이 오르내리면 건물이 커졌다 작아지는 것처럼 보인다.
+            int tick = unfinished ? 0 : Mathf.FloorToInt(Time.time * 8f);
             Sprite sprite = null;
             string skin = building != null && !TeamMate.Owns(building) ? Skins.Worn(gameObject.tag, building.buildingRace) : "";
             if (skin.Length > 0) sprite = Library.Building(Skins.Dress(sheet, skin), tick); // 크기 계산은 원래 시트 값을 그대로 쓴다.
@@ -92,7 +94,6 @@ namespace LineTacticsArt
             Vector3 ground = transform.position + View.Up * (offset * 0.4f * grown);
             ground.z += View.Depth(ground);
             Vector3 drawn = ground;
-            bool unfinished = building != null && !building.isConstructed;
             if (building != null && LTMotion.Enabled)
                 drawn += View.Right * wear.Update(ground, world, building.currentHP, building.maxHP, !unfinished);
             if (node != null && LTMotion.Enabled) drawn += View.Right * Dig(ground, world);

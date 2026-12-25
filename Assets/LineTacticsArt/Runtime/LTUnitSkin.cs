@@ -282,8 +282,9 @@ namespace LineTacticsArt
             {
                 // 짓거나 고칠 때는 곡괭이 대신 망치질을 하고 불꽃을 튀긴다.
                 string state = worker != null ? worker.currentState.ToString() : "";
-                building_ = state.Contains("Build") || state.Contains("Construct") || state.Contains("Repair");
-                next = building_ ? Anim.Special : Anim.Attack;
+                bool site = state.Contains("Build") || state.Contains("Construct") || state.Contains("Repair");
+                building_ = site && worker.Hammering; // 현장에 닿아 일할 때만
+                next = building_ ? Anim.Special : site ? Anim.Idle : Anim.Attack;
                 if (building_ && now >= hammerAt)
                 {
                     hammerAt = now + Length(Anim.Special) * 0.5f;

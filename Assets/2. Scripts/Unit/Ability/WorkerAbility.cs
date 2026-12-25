@@ -53,6 +53,20 @@ public class WorkerAbility : UnitAbility
     private ResourceType savedResourceBeforeSiege;  
     private bool wasSiegeMode = false;
     private WorkerState lastState = WorkerState.Idle;
+    // 실제로 짓거나 고친 마지막 때. 현장으로 가는 도중에 잠깐 멈춰도 망치질로 보이지 않게 그림이 본다.
+    private float workedAt = -10f;
+    private Vector3 restedAt;
+    private float restedFrom;
+    public bool Hammering
+    {
+        get
+        {
+            if (!Versus.Puppet) return Time.time - workedAt < 0.25f;
+            // 손님 화면에는 호스트의 공사 시각이 오지 않으므로, 한자리에 잠시 서 있으면 일하는 것으로 본다.
+            if ((transform.position - restedAt).sqrMagnitude > 0.01f) { restedAt = transform.position; restedFrom = Time.time; }
+            return Time.time - restedFrom > 0.6f;
+        }
+    }
 
     // 🤖 [신규] 스마트 기능 활성화 여부 (PlayerBot 등에서 강제로 켜고 싶을 때 사용)
     [Header("AI 설정")]
@@ -313,6 +327,7 @@ public class WorkerAbility : UnitAbility
             else
             {
                 owner.StopMoving();
+                workedAt = Time.time;
                 float had = mendWork.currentHP;
                 mendWork.Heal(MEND_RATE * Time.deltaTime, false);
                 mendWork.mendedAt = Time.time;
@@ -330,6 +345,7 @@ public class WorkerAbility : UnitAbility
         }
         else
         {
+            workedAt = Time.time;
             float repairAmount = 100f * Time.deltaTime;
             float before = targetConstructionSite.currentHP;
             targetConstructionSite.Repair(repairAmount);
@@ -774,6 +790,7 @@ public class WorkerAbility : UnitAbility
         }
         else
         {
+            workedAt = Time.time;
             targetConstructionSite.Construct(Time.deltaTime);
         }
     }
@@ -866,7 +883,7 @@ public class WorkerAbility : UnitAbility
             // 다 지었거나, 부서졌거나, 헐렸으면 돌아간다.
             if (roadJob.work != roadTarget || !roadJob.Occupied || !roadTarget.UnderConstruction) goingBack = true;
             else if (Vector3.Distance(transform.position, roadJob.at) > 1.8f) MoveTowards(roadJob.at);
-            else { owner.StopMoving(); roadTarget.Construct(Time.deltaTime); }
+            else { owner.StopMoving(); workedAt = Time.time; roadTarget.Construct(Time.deltaTime); }
             return;
         }
         // 캐던 일꾼은 하던 자원으로, 쉬던 일꾼은 서 있던 자리로 돌아간다.
