@@ -7,6 +7,10 @@ using UnityEngine.UI;
 // "나를 지켜라!"의 화면: 새로 깐 길, 적 길목 이름, 군주 머리 위 글, 위쪽 안내와 기술 단추, 지원 고르기.
 public class ProtectUI : MonoBehaviour
 {
+    private static readonly string[] SIGHS = { "심심하구나", "바람이나 쐬자", "다들 어디 갔느냐" };
+    private static readonly string[] CRIES = { "살려라!", "물러서라, 물러서!", "호위는 어디 있느냐!" };
+    // 몇 초 동안은 같은 말을 한다.
+    private static string Line(string[] lines) => lines[(int)(Time.time / 8f) % lines.Length];
     private bool built;
     private TextMeshPro crown;
     private Canvas canvas;
@@ -52,7 +56,7 @@ public class ProtectUI : MonoBehaviour
         var view = Camera.main;
         if (view == null) return;
         crown.transform.SetPositionAndRotation(monarch.transform.position + view.transform.up * 2.4f, view.transform.rotation);
-        crown.text = protect.Sighing ? name + ": 심심하구나" : protect.Fleeing ? name + ": 살려라!" : name;
+        crown.text = protect.Sighing ? name + ": " + Line(SIGHS) : protect.Fleeing ? name + ": " + Line(CRIES) : name;
     }
 
     private void Build()

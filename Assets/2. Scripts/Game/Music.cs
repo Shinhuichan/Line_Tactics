@@ -35,6 +35,7 @@ public class Music : MonoBehaviour
         if (game == null || !game.isGameStarted) return "lobby";
         if (game.IsGameOver && !Arena.Enabled && !Versus.Watching) return game.PlayerWon ? "victory" : "defeat";
         if (Arena.Enabled || Versus.Watching) return "spectator";
+        if (Modes.Active) return Modes.Current == Modes.Kind.Daily ? "daily" : Modes.Current == Modes.Kind.Protect ? "protect" : "expedition";
         return game.playerRace == UnitRace.Demonic ? "demonic" : game.playerRace == UnitRace.Angelic ? "angelic" : "humanic";
     }
 

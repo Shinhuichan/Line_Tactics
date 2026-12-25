@@ -4,7 +4,7 @@ using UnityEngine;
 // 소리, 깃발, 흔들림 같은 반응을 게임 규칙에서 떼어 놓는다. 듣는 쪽은 Game/Feedback.cs.
 public static class Signals
 {
-    public enum Kind { Command, Alert, Refuse, BaseDown, Hit, Done, Shot, Capture, Build, Swing, Heal, Upgrade, Retreat, Queue, Cancel, Construct, Research, Pause, Resume, Siege, Hold, Preview, Recover, Joined, Swoosh, Guessed, Ping, Smash }
+    public enum Kind { Command, Alert, Refuse, BaseDown, Hit, Done, Shot, Capture, Build, Swing, Heal, Upgrade, Retreat, Queue, Cancel, Construct, Research, Pause, Resume, Siege, Hold, Preview, Recover, Joined, Swoosh, Guessed, Ping, Smash, Wave }
 
     // Shot, Swing을 알릴 때 때린 유닛의 종류. 소리를 고르는 데 쓴다.
     public static UnitType Source;
