@@ -50,6 +50,7 @@ public class TimeManager : SingletonBehaviour<TimeManager>
     {
         if (Versus.Active)
         {
+            if (Versus.Refereeing) return;
             // 관전자는 멈출 수 없다. 상대 PC는 호스트에 부탁한다.
             if (!Versus.Relay(NetCommand.Kind.Pause)) Versus.TogglePause("Player");
             return;

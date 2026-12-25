@@ -80,7 +80,7 @@ public partial class SpawnManager
 
     public bool IsPopulationFull(string teamTag, UnitType type)
     {
-        if ((teamTag == "Enemy" && !Versus.Human("Enemy") || Arena.Enabled) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
+        if ((teamTag == "Enemy" && !Versus.Human("Enemy") || Arena.Enabled || Versus.BotPlayer) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
             return true;
         if (!IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Challenge.ArmyLimit) return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);

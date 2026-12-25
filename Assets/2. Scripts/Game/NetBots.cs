@@ -14,7 +14,7 @@ public static class NetBots
     {
         if (loaded) return;
         loaded = true;
-        for (int s = 1; s < Seats.COUNT; s++)
+        for (int s = 0; s < Seats.COUNT; s++)
         {
             Race[s] = Mathf.Clamp(PlayerPrefs.GetInt("lt.net.botrace" + s, -1), -1, 2);
             Level[s] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.net.botlevel" + s, 1), 0, 2);
@@ -23,7 +23,7 @@ public static class NetBots
 
     public static void Save()
     {
-        for (int s = 1; s < Seats.COUNT; s++)
+        for (int s = 0; s < Seats.COUNT; s++)
         {
             PlayerPrefs.SetInt("lt.net.botrace" + s, Race[s]);
             PlayerPrefs.SetInt("lt.net.botlevel" + s, (int)Level[s]);

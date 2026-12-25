@@ -51,7 +51,10 @@ public sealed class NetRoom : IDisposable
     public bool Has(int seat) => Layout[seat] >= '2';
     public int BotRivalRace = -1; // 방장: 상대 편 대표가 BOT일 때의 종족. -1 무작위
     // 2대2에서 편의 종족을 고르는 사람. 상대 편은 1번 자리, 그 자리가 BOT이면 3번
-    public bool Captain(int seat) => seat == 0 || seat == 1 || seat == 3 && Layout[1] == '0';
+    public bool Captain(int seat) => seat == 0 || seat == 1 || seat == 3 && Layout[1] == '0' || seat == 2 && Layout[0] == '0';
+    // 방장이 관전석으로 옮겼다. 방과 계산은 그대로 방장이 맡고, 0번 자리는 사람이나 BOT이 앉는다.
+    public bool HostWatching { get; private set; }
+    public int BotHostRace = -1; // 방장: 관전 중 0번 자리가 BOT일 때의 종족. -1 무작위
     public bool HasGuest => Has(1);
     public int Watchers { get; private set; }
     public int MyRace { get; private set; } = -1;
@@ -72,7 +75,7 @@ public sealed class NetRoom : IDisposable
     private readonly bool[] left = new bool[SEATS];
     public bool DelayWatchers { get; private set; } = true;
     public bool TeamGame { get; private set; } // 2대2: 두 사람이 각각 아군 BOT과 한 편
-    private const string PROTOCOL = "+n6";      // 주고받는 글의 형식이 바뀌면 올린다
+    private const string PROTOCOL = "+n7";      // 주고받는 글의 형식이 바뀌면 올린다
     public string Token { get; private set; } = ""; // 끊긴 상대가 제자리로 돌아올 때 보이는 표
 
     // ───────── 프로필 아이콘 ─────────
@@ -114,7 +117,7 @@ public sealed class NetRoom : IDisposable
 
     // 둘 다 준비한 뒤 시작까지 남은 초. 세는 중이 아니면 0
     public double CountLeft => Revealed && !Playing ? Math.Max(0, revealedAt + COUNTDOWN - Now()) : 0;
-    public bool CountedDown => Me == Role.Host && Revealed && !Playing && !begun && (HasGuest || TeamGame) && Now() >= revealedAt + COUNTDOWN;
+    public bool CountedDown => Me == Role.Host && Revealed && !Playing && !begun && (HasGuest || TeamGame || HostWatching) && Now() >= revealedAt + COUNTDOWN;
 
     // 호스트가 받은 상대의 명령, 상대와 관전자가 받은 경기 줄
     public readonly Queue<(int seat, string line)> Commands = new Queue<(int, string)>();
@@ -218,13 +221,36 @@ public sealed class NetRoom : IDisposable
 
     private static bool Player(Peer p) => p.joined && p.role == Role.Guest;
     private Peer At(int seat) => peers.Find(p => Player(p) && p.seat == seat);
-    private bool Open(int seat) => TeamGame ? open[seat] : seat == 1;
+    private bool Open(int seat) =>
+        seat == 0 ? HostWatching && open[0] : TeamGame ? open[seat] : seat == 1 && (!HostWatching || open[1]);
+    // 사람에게 연 자리가 모두 찼는가(방장)
+    public bool SeatsFilled
+    {
+        get
+        {
+            for (int s = 0; s < SEATS; s++)
+                if (Open(s) && At(s) == null) return false;
+            return true;
+        }
+    }
+
+    // 방장: 관전석으로 옮기거나 선수 자리로 돌아온다. 0번 자리에 다른 사람이 앉아 있으면 돌아오지 못한다.
+    public void SetHostWatching(bool on)
+    {
+        if (!Alive || Me != Role.Host || Playing || Revealed || on == HostWatching || !on && At(0) != null) return;
+        HostWatching = on;
+        MyReady = false;
+        Seat = on ? -1 : 0;
+        open[0] = false; // 비운 자리는 우선 BOT
+        if (on && !TeamGame) open[1] = true;
+        Refresh();
+    }
 
     private string MakeLayout()
     {
         var made = new char[SEATS];
         made[0] = MyReady ? '4' : MyRace >= 0 ? '3' : '2';
-        for (int s = 1; s < SEATS; s++)
+        for (int s = HostWatching ? 0 : 1; s < SEATS; s++)
         {
             var p = At(s);
             made[s] = p != null ? p.ready ? '4' : p.race >= 0 ? '3' : '2' : Open(s) ? '1' : '0';
@@ -239,7 +265,7 @@ public sealed class NetRoom : IDisposable
         Layout = MakeLayout();
         var watching = peers.FindAll(p => p.joined && p.role == Role.Watcher);
         Watchers = watching.Count;
-        for (int s = 0; s < SEATS; s++) icons[s] = s == 0 ? MyIcon : At(s)?.icon ?? "";
+        for (int s = 0; s < SEATS; s++) icons[s] = s == 0 && !HostWatching ? MyIcon : At(s)?.icon ?? "";
         watcherIcons.Clear();
         foreach (var p in watching) watcherIcons.Add(p.icon);
         Broadcast(RoomLine());
@@ -249,7 +275,7 @@ public sealed class NetRoom : IDisposable
     // 방장: 2대2에서 빈 자리를 사람에게 열거나 BOT에게 맡긴다.
     public void SetSeatOpen(int seat, bool on)
     {
-        if (!Alive || Me != Role.Host || Playing || Revealed || !TeamGame || seat < 1 || seat >= SEATS || At(seat) != null) return;
+        if (!Alive || Me != Role.Host || Playing || Revealed || !TeamGame && !HostWatching || seat < (HostWatching ? 0 : 1) || seat >= (TeamGame ? SEATS : 2) || At(seat) != null) return;
         open[seat] = on;
         Refresh();
         TryReveal(); // 마지막 빈 자리를 BOT에게 맡겼으면 바로 시작할 수 있다
@@ -258,7 +284,7 @@ public sealed class NetRoom : IDisposable
     // 들어온 사람: 열려 있는 다른 빈 자리로 옮긴다.
     public void Move(int seat)
     {
-        if (!Alive || Me != Role.Guest || Playing || Revealed || MyReady || seat < 1 || seat >= SEATS || Layout[seat] != '1') return;
+        if (!Alive || Me != Role.Guest || Playing || Revealed || MyReady || seat < 0 || seat >= SEATS || Layout[seat] != '1') return;
         ToHost("MOVE " + seat);
     }
 
@@ -273,22 +299,28 @@ public sealed class NetRoom : IDisposable
     // 상대 편에 사람이 3번 자리에만 있으면 대표 자리로 옮긴다. 위·아래는 판마다 무작위라 달라지는 것이 없다.
     public void Compact()
     {
-        if (Me != Role.Host || At(1) != null || At(3) == null) return;
-        open[1] = true;
-        open[3] = false;
-        Reseat(At(3), 1);
-        Refresh();
+        if (Me != Role.Host) return;
+        for (int captain = HostWatching ? 0 : 1; captain < 2; captain++)
+        {
+            int mate = captain + 2;
+            if (At(captain) != null || At(mate) == null) continue;
+            open[captain] = true;
+            open[mate] = false;
+            Reseat(At(mate), captain);
+            Refresh();
+        }
     }
 
     private void TryReveal()
     {
-        if (Revealed || Playing || !MyReady || MyRace < 0) return;
-        for (int s = 1; s < SEATS; s++)
+        if (Revealed || Playing || !MyReady || !HostWatching && MyRace < 0) return;
+        for (int s = 0; s < SEATS; s++)
             if (Open(s) && (At(s) == null || !At(s).ready)) return;
         Compact();
+        var mine = HostWatching ? At(0) : null;
         var rival = At(1);
-        if (rival != null && rival.race < 0) return;
-        HostRace = Drawn(MyRace);
+        if (mine != null && mine.race < 0 || rival != null && rival.race < 0) return;
+        HostRace = !HostWatching ? Drawn(MyRace) : mine != null ? Drawn(mine.race) : BotHostRace >= 0 ? BotHostRace : draw.Next(3);
         GuestRace = rival != null ? Drawn(rival.race) : BotRivalRace >= 0 ? BotRivalRace : draw.Next(3);
         Refresh();
         Revealed = true;
@@ -326,7 +358,7 @@ public sealed class NetRoom : IDisposable
         Array.Clear(left, 0, left.Length);
         foreach (var peer in peers) peer.again = peer.loaded = false;
         Commands.Clear();
-        for (int s = 1; s < SEATS; s++) ToSeat(s, player(s));
+        for (int s = 0; s < SEATS; s++) ToSeat(s, player(s));
         ToWatchers(watcher);
     }
 
@@ -392,7 +424,7 @@ public sealed class NetRoom : IDisposable
 
     public void ToPlayers(string line)
     {
-        for (int s = 1; s < SEATS; s++) ToSeat(s, line);
+        for (int s = 0; s < SEATS; s++) ToSeat(s, line);
     }
 
     public void ToWatchers(string line) => late.Enqueue((Now(), line));
@@ -553,6 +585,7 @@ public sealed class NetRoom : IDisposable
                 DelayWatchers = part[3] == "1";
                 TeamGame = part[4] == "1";
                 Layout = part[5];
+                HostWatching = part.Length > 6 && part[6] == "1";
                 if (Me == Role.Guest) MyReady = Layout[Seat] == '4';
                 break;
             case "SEAT": if (First() >= 0 && First() < SEATS) Seat = First(); break;
@@ -588,7 +621,7 @@ public sealed class NetRoom : IDisposable
             var role = part[2] == "2" ? Role.Watcher : Role.Guest;
             // 쓰던 표를 가진 사람은 제자리로 돌아온다(경기 중에 끊겼거나 결과를 못 받았다).
             int old = -1;
-            for (int s = 1; s < SEATS; s++)
+            for (int s = 0; s < SEATS; s++)
                 if (tokens[s] == part[3] && At(s) == null && !left[s]) old = s;
             int seat = -1;
             bool back = false;
@@ -601,7 +634,7 @@ public sealed class NetRoom : IDisposable
                 if (old >= 0 && (Playing || lastOver != null)) { seat = old; back = !Playing; }
                 else if (Playing) { Refuse(peer, "NO busy"); return false; }
                 else
-                    for (int s = 1; s < SEATS && seat < 0; s++)
+                    for (int s = 0; s < SEATS && seat < 0; s++)
                         if (Open(s) && At(s) == null) seat = s;
                 if (seat < 0) { Refuse(peer, "NO full"); return false; }
                 if (seat != old) tokens[seat] = Guid.NewGuid().ToString("N");
@@ -639,7 +672,7 @@ public sealed class NetRoom : IDisposable
                 TryReveal();
                 break;
             case "MOVE":
-                if (Playing || Revealed || peer.ready || first < 1 || first >= SEATS || !Open(first) || At(first) != null) break;
+                if (Playing || Revealed || peer.ready || first < 0 || first >= SEATS || !Open(first) || At(first) != null) break;
                 Reseat(peer, first);
                 Refresh();
                 break;
@@ -654,7 +687,7 @@ public sealed class NetRoom : IDisposable
         return true;
     }
 
-    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)} {(TeamGame ? 1 : 0)} {Layout}";
+    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)} {(TeamGame ? 1 : 0)} {Layout} {(HostWatching ? 1 : 0)}";
 
     private void Broadcast(string line)
     {

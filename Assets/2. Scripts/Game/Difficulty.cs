@@ -10,7 +10,7 @@ public static class Difficulty
     private static readonly float[] nextAction = new float[2];
 
     // 0 = 내 편 봇, 1 = 적. 봇 대 봇 관전에서는 편마다 로비에서 고른 난이도를 쓴다.
-    public static Level Of(int team) => team == 1 && Versus.Hosting ? NetBots.Level[1] : Arena.Enabled ? Arena.Levels[team] : team == 1 ? (Challenge.EasyEnemy ? Level.Easy : Modes.Active ? Modes.Level : Current) : Level.Normal;
+    public static Level Of(int team) => team == 1 && Versus.Hosting ? NetBots.Level[1] : Versus.Refereeing ? NetBots.Level[0] : Arena.Enabled ? Arena.Levels[team] : team == 1 ? (Challenge.EasyEnemy ? Level.Easy : Modes.Active ? Modes.Level : Current) : Level.Normal;
 
     public static string Name(Level level) => level == Level.Easy ? "쉬움" : level == Level.Hard ? "어려움" : "보통";
     public static string Label => Arena.Enabled ? $"{Name(Of(0))} 대 {Name(Of(1))}" : Name(Of(1));

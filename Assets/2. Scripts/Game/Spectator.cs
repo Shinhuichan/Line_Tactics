@@ -13,7 +13,7 @@ public class Spectator : MonoBehaviour
 {
     public static bool Active { get; private set; }
     // 봇 대 봇 경기 중에는 어느 편에도 명령할 수 없다. 정보 창으로 보기만 한다.
-    public static bool Locked => (Arena.Enabled || Versus.Watching || TeamOut.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
+    public static bool Locked => (Arena.Enabled || Versus.Onlooker || TeamOut.Watching) && GameManager.I != null && GameManager.I.isGameStarted;
 
     // 두 편을 부르는 말
     public static string SideName(int team) => Sides.Team(team);
@@ -303,7 +303,7 @@ public class Spectator : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        bool watching = game != null && game.isGameStarted && (Arena.Enabled && (Arena.Running || Arena.Played > 0) || Versus.Watching && Versus.Received || TeamOut.Watching);
+        bool watching = game != null && game.isGameStarted && (Arena.Enabled && (Arena.Running || Arena.Played > 0) || Versus.Watching && Versus.Received || Versus.Refereeing || TeamOut.Watching);
         if (watching != Active) Switch(watching);
         if (!Active || view == null) return;
 
@@ -1285,7 +1285,7 @@ public class Spectator : MonoBehaviour
         int seat = Seat(team);
         var mate = TeamView ? TeamMate.Of(tag) : null;
         var race = team == 0 ? GameManager.I.playerRace : GameManager.I.enemyRace;
-        string plan = Replay.Playing ? Replay.ArenaTape || team == 1 ? Replay.Plan(team) : "" : Versus.Watching ? "" : team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName;
+        string plan = Replay.Playing ? Replay.ArenaTape || team == 1 ? Replay.Plan(team) : "" : Versus.Watching || Versus.Refereeing && Seats.Human[team] ? "" : team == 0 ? StrategyDirector.PlayerPlanName : StrategyDirector.EnemyPlanName;
         if (mate != null && seat == SECOND) { race = mate.Race; plan = mate.PlanName; }
         bool out1 = TeamOut.Main(tag), out2 = TeamOut.Mate(tag);
         if (seat == FIRST && out1 || seat == SECOND && out2) plan = "탈락";

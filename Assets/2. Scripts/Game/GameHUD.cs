@@ -134,7 +134,7 @@ public class GameHUD : MonoBehaviour
             greeted = true;
             muted = GameSettings.Muted;
             if (Replay.Playing) AddAlert(TouchInput.Active ? "경기 다시 보기: 위의 단추로 정지, 배속, 30초 이동" : "경기 다시 보기: Space 정지, 1~4 배속, [ ] 30초 이동");
-            else if (Versus.Active) AddAlert(Versus.Watching ? $"{Sides.Team(0)} 대 {Sides.Team(1)}" : $"상대: {Sides.Team(1)} · 멀티 대전");
+            else if (Versus.Active) AddAlert(Versus.Onlooker ? $"{Sides.Team(0)} 대 {Sides.Team(1)}" : $"상대: {Sides.Team(1)} · 멀티 대전");
             else if (!Arena.Enabled) AddAlert($"상대: {Sides.Team(1)} · 난이도 {Difficulty.Name(Difficulty.Of(1))}");
         }
         if (greeted && muted != GameSettings.Muted)
@@ -846,7 +846,7 @@ public class GameHUD : MonoBehaviour
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
         // 고르는 창은 누름을 먼저 받도록 다른 단추보다 앞에서 그린다.
-        if (Versus.Active && !Versus.Watching) PingUI.DrawChoices(width);
+        if (Versus.Active && !Versus.Onlooker) PingUI.DrawChoices(width);
         if (Versus.Active) PingUI.DrawMarkers(width);
 
         if (Clean)
@@ -1170,7 +1170,7 @@ public class GameHUD : MonoBehaviour
         if (words == null || helpOpen || notebook) return;
         const float W = 640f;
         float left = (width - W) * 0.5f;
-        bool mine = Versus.PausedBy == 0 && !Versus.Watching && !Versus.Waiting && !Versus.Redialing;
+        bool mine = Versus.PausedBy == 0 && !Versus.Onlooker && !Versus.Waiting && !Versus.Redialing;
         bool button = mine || Versus.Voided;
         var area = new Rect(left, 420f, W, button ? 124f : 64f);
         HudBlock.Add(area);
@@ -1188,13 +1188,13 @@ public class GameHUD : MonoBehaviour
     private void DrawVersusBar(float width)
     {
         if (Replay.Playing) { DrawReplayBar(width); return; }
-        bool watching = Versus.Watching;
+        bool watching = Versus.Onlooker;
         if (HudBlock.Button(new Rect(width - 68f, 10f, 58f, Bar), TouchInput.Active ? "메뉴" : "?"))
         {
             if (TouchInput.Active) MenuUI.ToggleSettings(); else helpOpen = !helpOpen;
         }
         bool armed = Time.unscaledTime - surrenderAt < 3f;
-        string give = watching ? armed ? "한 번 더: 나가기" : "나가기" : armed ? LaneMap.Team ? "한 번 더: 찬성" : "한 번 더: 항복" : LaneMap.Team ? "항복 투표" : "항복";
+        string give = watching ? armed ? Versus.Refereeing ? "한 번 더: 방 닫기" : "한 번 더: 나가기" : "나가기" : armed ? LaneMap.Team ? "한 번 더: 찬성" : "한 번 더: 항복" : LaneMap.Team ? "항복 투표" : "항복";
         if (HudBlock.Button(new Rect(width - 252f, 10f, 180f, Bar), give))
         {
             if (!armed) surrenderAt = Time.unscaledTime;
@@ -1334,7 +1334,7 @@ public class GameHUD : MonoBehaviour
     private void DrawSituation(float width)
     {
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        string words = $"{m:00}:{s:00}  |  {(Protect.Active ? "" : $"본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  ")}확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Watching ? $"관전 {Versus.Room?.Watchers ?? 1}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}";
+        string words = $"{m:00}:{s:00}  |  {(Protect.Active ? "" : $"본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  ")}확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Onlooker ? $"관전 {(Versus.Room?.Watchers ?? 0) + (Versus.Refereeing ? 1 : 0)}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}";
         // 전투력 막대는 구경할 때만 보인다. 직접 하는 동안에는 글 한 줄만 두고,
         // 창은 글 길이에 맞춰 오른쪽 위의 항복 단추를 덮지 않게 한다.
         bool watching = Spectator.Active;
@@ -1451,7 +1451,7 @@ public class GameHUD : MonoBehaviour
 
     private void DrawResult(float width)
     {
-        bool watched = Arena.Enabled || Versus.Watching;
+        bool watched = Arena.Enabled || Versus.Onlooker;
         bool win = GameManager.I.PlayerWon;
         // 결과 창을 잠깐 접고 마지막 전장을 볼 수 있다.
         if (resultFolded)
@@ -1725,7 +1725,7 @@ public class GameHUD : MonoBehaviour
             bool together = room != null && room.Alive && room.Me != NetRoom.Role.Watcher;
             if (together)
             {
-                GUI.enabled = !room.MyAgain && (room.HasGuest || room.TeamGame || room.Me == NetRoom.Role.Guest);
+                GUI.enabled = !room.MyAgain && (room.Me == NetRoom.Role.Guest || (room.HostWatching ? room.SeatsFilled : room.HasGuest || room.TeamGame));
                 if (HudBlock.Button(new Rect(box.x + 30f, box.yMax - 108f, 226f, 46f), room.MyAgain ? "상대를 기다리는 중" : "다시 하기")) room.Again();
                 GUI.enabled = true;
                 if (HudBlock.Button(new Rect(box.x + 267f, box.yMax - 108f, 226f, 46f), "대기실로")) room.ToLobby();
@@ -1785,7 +1785,7 @@ public class GameHUD : MonoBehaviour
     {
         if (career != null) return career;
         if (Replay.Playing) return career = "다시 보기";
-        if (Versus.Watching) return career = "멀티 관전";
+        if (Versus.Onlooker) return career = "멀티 관전";
         if (Versus.Active) return career = $"멀티 전적 {VersusRecord.Line()}";
         string race = RaceName(GameManager.I.playerRace);
         var total = StatsDatabase.Total(StatsDatabase.Load(), race, LaneMap.Team ? (Arena.Enabled ? StatsDatabase.BOT_TEAM : StatsDatabase.PLAYED_TEAM)

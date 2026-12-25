@@ -40,7 +40,7 @@ public class ModeStage : MonoBehaviour
 
     private void Awake() => instance = this;
 
-    private static bool Watching => Arena.Enabled || Versus.Watching;
+    private static bool Watching => Arena.Enabled || Versus.Onlooker;
 
     private static Look LookNow()
     {
@@ -192,7 +192,7 @@ public class ModeStage : MonoBehaviour
         }
         else if (Modes.Active) Show("오늘의 전장", Modes.Rule < 0 ? "적 본진을 부수세요" : Challenge.All[Modes.Rule].rule, foe);
         else if (Watching)
-            Show("BOT 대 BOT", Versus.Watching ? $"{Sides.Team(0)} · {Sides.Team(1)}" :
+            Show("BOT 대 BOT", Versus.Onlooker ? $"{Sides.Team(0)} · {Sides.Team(1)}" :
                  $"{Sides.Team(0)} '{StrategyDirector.PlayerPlanName}'  VS  {Sides.Team(1)} '{StrategyDirector.EnemyPlanName}'", null);
         else if (Challenge.Active) Show("도전 과제", $"{Challenge.Name} · {Challenge.All[Challenge.Current].rule}", foe);
         else if (Versus.Active) Show("함께 하기", "적 본진을 먼저 부수면 승리", null);

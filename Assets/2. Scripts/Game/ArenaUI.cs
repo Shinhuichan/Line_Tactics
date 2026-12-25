@@ -363,7 +363,7 @@ public class ArenaUI : MonoBehaviour
         if (net >= 0)
         {
             count = 0;
-            string who = net == 1 ? Sides.Color(1) + " 팀 BOT 1" : net == 2 ? Sides.Color(0) + " 팀 BOT (팀원)" : Sides.Color(1) + " 팀 BOT 2";
+            string who = net == 0 ? Sides.Color(0) + " 팀 BOT" : net == 1 ? Sides.Color(1) + " 팀 BOT 1" : net == 2 ? Sides.Color(0) + " 팀 BOT (팀원)" : Sides.Color(1) + " 팀 BOT 2";
             Ltk.Text(panel, 12f, 16f, 532f, 36f, who, 26f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         for (int i = 0; i < count; i++)

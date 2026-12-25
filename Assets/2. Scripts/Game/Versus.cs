@@ -17,6 +17,11 @@ public static partial class Versus
     public static bool Hosting => Me == Side.Host;
     public static bool Puppet => Me == Side.Guest || Me == Side.Watcher;
     public static bool Watching => Me == Side.Watcher;
+    // 방장이 관전석에 앉아 경기를 돌린다. 화면은 관전이지만 계산은 이 PC의 것을 그대로 본다.
+    private static bool refereeing;
+    public static bool Refereeing => Me == Side.Host && refereeing;
+    public static bool Onlooker => Watching || Refereeing;                 // 어느 쪽도 지휘하지 않는 화면
+    public static bool BotPlayer => Refereeing && !Seats.Human[0];         // 방장 편 자리를 BOT이 지휘한다
     private static int mySeat; // 0 = 방장, 1~3 = 들어온 사람(Seats), -1 = 관전
     // 이 화면이 방장의 상대 편인가. 그러면 편과 앞뒤가 뒤바뀌어 보인다.
     public static bool Flipped => Me == Side.Guest && mySeat % 2 == 1;
@@ -51,7 +56,7 @@ public static partial class Versus
     public static void Cue(string team, Signals.Kind kind, Vector3 at, Vector3? from = null)
     {
         int seat = SeatFor(team);
-        if (seat == 0) { Signals.Raise(kind, at, from); return; }
+        if (seat == 0 && !Refereeing) { Signals.Raise(kind, at, from); return; }
         if (!Hosting || Room == null) return;
         float flip = seat % 2 == 1 ? -1f : 1f;
         string line = $"CUE {(int)kind} {Num(at.x)} {Num(at.y * flip)}";
@@ -69,7 +74,7 @@ public static partial class Versus
 
     private static void ToastSeat(int seat, string message)
     {
-        if (seat == 0) { if (UIManager.I != null) UIManager.I.ShowToast(message); return; }
+        if (seat == 0 && !Refereeing) { if (UIManager.I != null) UIManager.I.ShowToast(message); return; }
         if (Hosting && Room != null) Room.ToSeat(seat, "TOAST " + Convert.ToBase64String(Encoding.UTF8.GetBytes(message)), true);
     }
 
@@ -125,7 +130,7 @@ public static partial class Versus
 
     public static void SendPing(int kind, Vector2 at)
     {
-        if (!Active || Watching || Over) return;
+        if (!Active || Onlooker || Over) return;
         if (Relay(NetCommand.Kind.Ping, kind, Mathf.RoundToInt(at.x * 10f), Mathf.RoundToInt(at.y * 10f).ToString(CultureInfo.InvariantCulture))) return;
         Ping(0, kind, at);
     }
@@ -142,9 +147,10 @@ public static partial class Versus
         for (int to = 0; to < Seats.COUNT; to++)
         {
             if (!Pings.Shown(kind, seat, to)) continue;
-            if (to == 0) Pings.Add(kind, seat, at);
+            if (to == 0 && !Refereeing) Pings.Add(kind, seat, at);
             else if (Room != null && Room.Has(to)) Room.ToSeat(to, $"PING {kind} {seat} {Num(at.x)} {Num(at.y * (to % 2 == 1 ? -1f : 1f))}", true);
         }
+        if (Refereeing) Pings.Add(kind, seat, at); // 관전석의 방장은 모두 본다
         if (Room != null) Room.ToWatchers($"PING {kind} {seat} {Num(at.x)} {Num(at.y)}");
     }
 
@@ -189,7 +195,7 @@ public static partial class Versus
     public static bool Over => GameManager.I != null && GameManager.I.IsGameOver;
     public static bool Voided { get; private set; }     // 방장이 사라져 무효가 된 판
     private static string voidWords = "";
-    public enum Cause { Razed, HostGaveUp, GuestGaveUp, GuestLeft, GuestLost }
+    public enum Cause { Razed, HostGaveUp, GuestGaveUp, GuestLeft, GuestLost, HostSideLeft, HostSideLost }
     public static Cause Ending { get; private set; }    // 어떻게 끝났는가
 
     // 결과 화면의 첫 줄. 보는 사람의 자리에서 말한다.
@@ -199,9 +205,10 @@ public static partial class Versus
         // 화면의 파랑(0)은 보는 사람의 편이다. 관전에서는 방장이 파랑이다.
         string host = Sides.Team(hostSide ? 0 : 1), guest = Sides.Team(hostSide ? 1 : 0);
         string how = Ending == Cause.HostGaveUp ? Sides.Subject(host) + " 항복했습니다" : Ending == Cause.GuestGaveUp ? Sides.Subject(guest) + " 항복했습니다"
+                   : Ending == Cause.HostSideLeft ? Sides.Subject(host) + " 경기에서 나갔습니다" : Ending == Cause.HostSideLost ? host + "의 연결이 돌아오지 않았습니다"
                    : Ending == Cause.GuestLeft ? Sides.Subject(guest) + " 경기에서 나갔습니다" : Ending == Cause.GuestLost ? guest + "의 연결이 돌아오지 않았습니다"
                    : $"{Sides.Team(playerWon ? 1 : 0)} 본진이 무너졌습니다";
-        return (Watching ? Sides.Team(playerWon ? 0 : 1) + " 승리: " : playerWon ? "승리: " : "패배: ") + how;
+        return (Onlooker ? Sides.Team(playerWon ? 0 : 1) + " 승리: " : playerWon ? "승리: " : "패배: ") + how;
     }
     public static string LastWords = "";                // 로비로 돌아온 뒤 한 번 보여 줄 말
     public static bool Received { get; private set; }   // 상대·관전 화면: 첫 상태를 받았다
@@ -365,11 +372,13 @@ public static partial class Versus
         Me = pendingSide;
         mySeat = pendingSeat;
         Seats.Reset();
+        refereeing = Hosting && Room.HostWatching;
+        away[0] = away[1] = false;
         // 2대2의 위·아래 자리는 방장이 정한다. 장면을 열며 뽑은 것을 덮어쓴다.
         if (LaneMap.Team) { LaneMap.PlayerMain = pendingLane; LaneMap.EnemyMain = pendingOtherLane; }
         if (Hosting)
         {
-            Seats.Human[0] = true;
+            Seats.Human[0] = !refereeing || Room.Has(0);
             Seats.Human[1] = Room.Has(1);
         }
         Arena.Enabled = Arena.Running = false;
@@ -391,6 +400,11 @@ public static partial class Versus
         Application.runInBackground = true;
         GameManager.I.StartVersus((UnitRace)pendingPlayer, (UnitRace)pendingEnemy);
         if (!Hosting) return;
+        if (BotPlayer)
+        {
+            var bot = UnityEngine.Object.FindFirstObjectByType<PlayerBot>();
+            if (bot != null) bot.autoPlay = true;
+        }
         // 두 사람이 똑같은 자원 규칙으로 시작한다.
         UnitController.RivalStance = UnitController.PlayerStance = Stance.Auto;
         if (RivalHuman)
@@ -436,7 +450,7 @@ public static partial class Versus
     public static void Finished(bool playerWon)
     {
         if (Me == Side.Watcher || !Active) return;
-        VersusRecord.Add(playerWon, GameManager.I.enemyRace, LaneMap.Team); // 2대2는 따로 센다
+        if (!Refereeing) VersusRecord.Add(playerWon, GameManager.I.enemyRace, LaneMap.Team); // 2대2는 따로 센다
         if (!Hosting) return;
         PausedBy = -1;
         WaitTime = PauseTime = 0f;
@@ -468,7 +482,7 @@ public static partial class Versus
         if (LaneMap.Team)
         {
             int partner = Seats.Partner(seat);
-            bool needed = Seats.Human[partner] && (partner == 0 || Room != null && Room.Has(partner)) && !Seats.Out(partner);
+            bool needed = Seats.Human[partner] && (partner == 0 && !Refereeing || Room != null && Room.Has(partner)) && !Seats.Out(partner);
             if (!SurrenderVote.Cast(team, Seats.IsMate(seat), needed, Time.unscaledTime))
             {
                 ToastSeat(seat, "항복 투표를 올렸습니다. 팀원이 찬성하면 항복합니다");
@@ -521,6 +535,7 @@ public static partial class Versus
         {
             NetBots.Load();
             Room.BotRivalRace = NetBots.Race[1];
+            Room.BotHostRace = NetBots.Race[0];
         }
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.SetIcon(Profile.Current);
@@ -534,7 +549,7 @@ public static partial class Versus
         if (!Room.Alive || Room.Me != NetRoom.Role.Host) return;
         while (Room.Match.Count > 0)
             if (Room.Match.Dequeue() == "LOBBY" && Hosting) { GoRoom(); return; }
-        if (Hosting && Over && (Room.HasGuest || Room.TeamGame) && Room.MyAgain && Room.RivalAgain) OpenMatch();
+        if (Hosting && Over && (Room.HostWatching ? Room.SeatsFilled : Room.HasGuest || Room.TeamGame) && Room.MyAgain && Room.RivalAgain) OpenMatch();
     }
 
     // 방은 그대로 두고 대기실 화면으로 돌아간다.
@@ -559,15 +574,22 @@ public static partial class Versus
             }
             if (Over) return;
             SyncMates();
-            if (Seats.Human[1] && !Room.HasGuest && !TeamOut.Main("Enemy"))
+            // 편 대표 자리의 사람이 끊기면 기다리고, 돌아오면 지금 경기를 다시 알린다.
+            int missing = Refereeing && Seats.Human[0] && !Room.Has(0) && !TeamOut.Main("Player") ? 0
+                        : Seats.Human[1] && !Room.HasGuest && !TeamOut.Main("Enemy") ? 1 : -1;
+            for (int s = 0; s < 2; s++)
+                if (away[s] && Room.Has(s)) { away[s] = false; Restart(s); }
+            if (missing >= 0)
             {
-                if (Room.GuestLeft) { Ending = Cause.GuestLeft; GameManager.I.OnGameEnd(true); return; }
+                bool guest = missing == 1;
+                if (Room.Left(missing)) { Ending = guest ? Cause.GuestLeft : Cause.HostSideLeft; GameManager.I.OnGameEnd(guest); return; }
+                away[missing] = true;
                 if (!Waiting) WaitTime = WAIT_LIMIT;
                 WaitTime -= dt;
-                if (WaitTime <= 0f) { WaitTime = 0f; Ending = Cause.GuestLost; GameManager.I.OnGameEnd(true); return; }
+                if (WaitTime <= 0f) { WaitTime = 0f; Ending = guest ? Cause.GuestLost : Cause.HostSideLost; GameManager.I.OnGameEnd(guest); return; }
             }
-            else if (Waiting) { WaitTime = 0f; Restart(1); }
-            else if (PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
+            else if (Waiting) WaitTime = 0f;
+            if (missing < 0 && PausedBy >= 0 && (PauseTime -= dt) <= 0f) Resume();
 
             Time.timeScale = Loading || PausedBy >= 0 || Waiting ? 0f : 1f; // 멀티에서는 늘 1배속이다
             if (Time.timeScale > 0f && RivalHuman)
@@ -602,7 +624,7 @@ public static partial class Versus
             ToastSeat(seat, "일시정지는 편의 대표만 할 수 있습니다");
             return;
         }
-        if (seat == 1 && !Seats.Human[1]) return;
+        if (seat == 1 && !Seats.Human[1] || seat == 0 && !Seats.Human[0]) return;
         // 탈락한 자리는 구경만 한다. 동료가 BOT이면 대표는 항복할 수 있다.
         if (Seats.Out(seat) && command.kind != NetCommand.Kind.Pause && !(command.kind == NetCommand.Kind.Surrender && !Seats.Human[Seats.Partner(seat)]))
         {
@@ -636,7 +658,7 @@ public static partial class Versus
 
     private static void SendSnapshots(bool droppable)
     {
-        for (int s = 1; s < Seats.COUNT; s++)
+        for (int s = Refereeing ? 0 : 1; s < Seats.COUNT; s++)
         {
             int seat = s;
             if (Room.Has(seat)) Seats.Run(seat, () => Room.ToSeat(seat, "SNAP " + NetSnapshot.WriteSeat(seat), droppable));
@@ -721,6 +743,7 @@ public static partial class Versus
     }
 
     private static float lostFor;
+    private static readonly bool[] away = new bool[2]; // 끊겨서 기다리는 편 대표 자리
 
     // 연결이 끊긴 상대: 30초 동안 같은 자리로 다시 접속해 본다. 방장이 사라졌으면 그 판은 무효다.
     private static bool Redial(float dt)
@@ -757,6 +780,7 @@ public static partial class Versus
         {
             if (Room == null || !Room.Alive) return "방이 닫혔습니다";
             if (Watching) return "두 사람이 다시 시작하면 이어서 관전합니다";
+            if (Refereeing) return !Room.SeatsFilled ? "선수 자리가 비었습니다. 대기실로 가서 맞춰 주세요" : "선수들과 방장이 다시 하기를 누르면 바로 시작합니다";
             if (Me == Side.Host && !Room.HasGuest && !Room.TeamGame) return "상대가 방에 없습니다";
             return Room.RivalAgain ? "상대가 다시 하기를 눌렀습니다" : "둘 다 다시 하기를 누르면 같은 종족으로 바로 시작합니다";
         }
@@ -772,10 +796,10 @@ public static partial class Versus
             if (Loading) return "모두의 준비를 기다립니다";
             if (Redialing) return $"연결이 끊겨 다시 잇는 중입니다 ({Mathf.CeilToInt(RedialLeft)}초)";
             if (Puppet && !Received) return Watching && Room != null && Room.DelayWatchers ? "관전 화면은 30초 늦게 시작합니다" : "전장을 받는 중입니다";
-            if (Waiting) return $"상대의 연결이 끊겼습니다. 기다리는 중 ({Mathf.CeilToInt(WaitTime)}초)";
+            if (Waiting) return $"{(Refereeing ? "선수" : "상대")}의 연결이 끊겼습니다. 기다리는 중 ({Mathf.CeilToInt(WaitTime)}초)";
             if (PausedBy >= 0)
             {
-                string who = Watching ? PausedBy == 0 ? "방장이" : "참가자가" : PausedBy == 0 ? "내가" : "상대가";
+                string who = Refereeing ? Sides.Subject(Sides.Team(PausedBy)) : Watching ? PausedBy == 0 ? "방장이" : "참가자가" : PausedBy == 0 ? "내가" : "상대가";
                 return $"{who} 멈췄습니다 ({Mathf.CeilToInt(PauseTime)}초 뒤 계속)";
             }
             return null;

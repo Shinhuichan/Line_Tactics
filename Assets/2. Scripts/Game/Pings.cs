@@ -33,7 +33,7 @@ public static class Pings
     }
 
     // 지금 이 화면에서 핑을 찍을 수 있는가. 관전자와 다시 보기는 받기만 한다.
-    public static bool Usable => Versus.Active && !Versus.Watching && !Replay.Playing &&
+    public static bool Usable => Versus.Active && !Versus.Onlooker && !Replay.Playing &&
                                  GameManager.I != null && GameManager.I.isGameStarted && !GameManager.I.IsGameOver;
 
     public static void Reset()
@@ -77,7 +77,7 @@ public static class Pings
     public static void Add(int kind, int seat, Vector2 at)
     {
         if (kind < 0 || kind >= Words.Length || seat < 0 || seat >= Seats.COUNT) return;
-        if (Muted && !Versus.Watching && seat % 2 != Versus.OwnSeat % 2) return; // 상대 핑 끄기
+        if (Muted && !Versus.Onlooker && seat % 2 != Versus.OwnSeat % 2) return; // 상대 핑 끄기
         Live.RemoveAll(p => p.seat == seat && p.kind == (Kind)kind);
         Live.Add(new Ping { kind = (Kind)kind, seat = seat, at = at, until = Time.unscaledTime + SHOW });
         Signals.Raise(Signals.Kind.Ping, new Vector3(at.x, at.y, 0f));

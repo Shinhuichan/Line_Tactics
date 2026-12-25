@@ -48,12 +48,12 @@ public static class PingUI
 
     private static string Who(Pings.Ping ping)
     {
-        if (!Versus.Watching && ping.seat == Versus.OwnSeat) return "나";
+        if (!Versus.Onlooker && ping.seat == Versus.OwnSeat) return "나";
         // 이 화면의 편 번호: 내 편이 0. 관전은 방장의 화면이다.
-        int team = Versus.Watching ? ping.seat % 2 : ping.seat % 2 == Versus.OwnSeat % 2 ? 0 : 1;
+        int team = Versus.Onlooker ? ping.seat % 2 : ping.seat % 2 == Versus.OwnSeat % 2 ? 0 : 1;
         bool mate = Seats.IsMate(ping.seat);
         // 팀원 자리에 앉은 사람의 화면에서는 우리 편 두 자리가 바뀌어 있다.
-        if (!Versus.Watching && team == 0 && Seats.IsMate(Versus.OwnSeat)) mate = !mate;
+        if (!Versus.Onlooker && team == 0 && Seats.IsMate(Versus.OwnSeat)) mate = !mate;
         return Sides.Name(team, mate);
     }
 

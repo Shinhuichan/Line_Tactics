@@ -50,7 +50,7 @@ public class TeamOut : MonoBehaviour
         if (UIManager.I == null) return;
         int team = tag == "Enemy" ? 1 : 0;
         string out_ = Sides.Subject(Sides.Name(team, mateSeat)) + " 탈락했습니다";
-        if (team == 1 || Versus.Watching) UIManager.I.ShowToast(out_);
+        if (team == 1 || Versus.Onlooker) UIManager.I.ShowToast(out_);
         else if (mateSeat) UIManager.I.ShowToast(out_ + ". 그 왕성 자리에 거점을 지을 수 있습니다");
         else UIManager.I.ShowToast($"{out_}. {Sides.Name(0, true)}의 경기를 관전합니다");
     }

@@ -83,7 +83,7 @@ public class StrategyDirector : MonoBehaviour
         team = bot.Team;
         race = myRace;
         var pool = StrategyBook.Pool(race, Level);
-        int forced = team == 1 && Challenge.EnemyPlan(race) >= 0 ? Challenge.EnemyPlan(race) : team == 1 && Versus.Hosting ? NetBots.Plan[1] : Arena.Plan[team];
+        int forced = team == 1 && Challenge.EnemyPlan(race) >= 0 ? Challenge.EnemyPlan(race) : team == 1 && Versus.Hosting ? NetBots.Plan[1] : Versus.Refereeing ? -1 : Arena.Plan[team];
         // 번호를 정해 준 판(도전, 모의)은 상위 10종에서, 아니면 난이도의 전략표에서 무작위로 고른다.
         plan = forced >= 0 ? StrategyBook.Of(race)[forced % StrategyBook.Of(race).Length]
                            : StrategyBook.For(race, Level)[pool[Random.Range(0, pool.Length)]];

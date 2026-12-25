@@ -469,7 +469,7 @@ public class LobbyUI : MonoBehaviour
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
         return room == null ? address + Versus.LastWords + Versus.Dialing :
-            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{BotKey(room)}{room.IconKey}{Mathf.CeilToInt((float)room.CountLeft)}";
+            $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{room.HostWatching}{BotKey(room)}{room.IconKey}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
     private void TickRoom()
@@ -586,10 +586,10 @@ public class LobbyUI : MonoBehaviour
             Ltk.Button(panel, 670f, 126f, 180f, 52f, "IP 복사", Ltk.Card, Ltk.Ink, () => GUIUtility.systemCopyBuffer = ip, 24f);
         }
 
-        if (room.TeamGame) DrawSeats(panel, room);
+        if (room.TeamGame || room.HostWatching) DrawSeats(panel, room);
         else for (int seat = 0; seat < 2; seat++)
         {
-            bool mine = !watcher && (seat == 0) == host;
+            bool mine = !watcher && seat == room.Seat;
             bool taken = seat == 0 || room.HasGuest;
             var card = Ltk.Box(panel, 40f + seat * 470f, 212f, 450f, 150f, mine ? Ltk.Gold : Ltk.Card).transform;
             LobbyIcons.Draw(card, 12f, 40f, 90f, "seat" + seat, taken, room.IconOf(seat));
@@ -606,7 +606,7 @@ public class LobbyUI : MonoBehaviour
         }
 
         // 위에서부터 자리, 관전석, 방 설정, 종족, 준비, 닫기. 줄마다 높이를 나눠 겹치지 않게 한다.
-        Ltk.Text(panel, 60f, 422f, 260f, 34f, $"관전석 {room.Watchers}/{NetRoom.MAX_WATCHERS}" + (watcher ? " (나 포함)" : ""), 22f, Ltk.Ink, TextAlignmentOptions.Right);
+        Ltk.Text(panel, 60f, 422f, 260f, 34f, $"관전석 {room.Watchers}/{NetRoom.MAX_WATCHERS}" + (watcher ? " (나 포함)" : room.HostWatching ? " + 방장" : ""), 22f, Ltk.Ink, TextAlignmentOptions.Right);
         for (int i = 0; i < NetRoom.MAX_WATCHERS; i++)
         {
             bool there = i < room.WatcherIcons.Count;
@@ -616,15 +616,24 @@ public class LobbyUI : MonoBehaviour
         string mode = room.TeamGame ? "2대2" : "1대1";
         if (host)
         {
-            Ltk.Button(panel, 150f, 478f, 340f, 50f, delay, room.DelayWatchers ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { Versus.Room?.SetWatchDelay(!Versus.Room.DelayWatchers); edits++; }, 24f);
-            Ltk.Button(panel, 510f, 478f, 340f, 50f, "방식: " + mode, room.TeamGame ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Versus.Room?.SetTeam(!Versus.Room.TeamGame); edits++; }, 24f);
+            Ltk.Button(panel, 55f, 478f, 290f, 50f, delay, room.DelayWatchers ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { Versus.Room?.SetWatchDelay(!Versus.Room.DelayWatchers); edits++; }, 24f);
+            Ltk.Button(panel, 355f, 478f, 290f, 50f, "방식: " + mode, room.TeamGame ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Versus.Room?.SetTeam(!Versus.Room.TeamGame); edits++; }, 24f);
+            bool taken = room.HostWatching && room.Layout[0] >= '2'; // 내 자리에 다른 사람이 앉았다
+            Ltk.Button(panel, 655f, 478f, 290f, 50f, !room.HostWatching ? "관전석으로" : taken ? "선수 자리 참" : "선수 자리로", taken ? Ltk.Shade : Ltk.Card, Ltk.Ink,
+                       () => { Versus.Room?.SetHostWatching(!Versus.Room.HostWatching); edits++; }, 24f);
         }
-        else Ltk.Text(panel, 30f, 486f, 940f, 34f, $"방식: {mode}   |   {delay}", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        else Ltk.Text(panel, 30f, 486f, 940f, 34f, $"방식: {mode}   |   {delay}" + (room.HostWatching ? "   |   방장 관전 중(지연 없음)" : ""), 22f, Ltk.Ink, TextAlignmentOptions.Center);
 
         if (room.Revealed)
             Ltk.Text(panel, 30f, 600f, 940f, 60f, room.CountLeft > 0 ? $"{Mathf.CeilToInt((float)room.CountLeft)}초 뒤 시작합니다" : "시작합니다", 44f, Ltk.Ink, TextAlignmentOptions.Center);
         else if (watcher)
             Ltk.Text(panel, 30f, 600f, 940f, 34f, "두 편이 준비하면 경기가 시작됩니다", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        else if (host && room.HostWatching)
+        {
+            Ltk.Text(panel, 30f, 544f, 940f, 34f, "방장 화면은 30초 지연 없이 바로 보입니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 30f, 600f, 940f, 34f, "사람 자리가 모두 준비되면 시작합니다. BOT끼리도 됩니다", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Button(panel, 300f, 676f, 400f, 68f, room.MyReady ? "시작 취소" : "경기 시작", room.MyReady ? Ltk.Shade : Ltk.Gold, Ltk.Ink, () => { Versus.Room?.SetReady(!Versus.Room.MyReady); edits++; }, 34f);
+        }
         else
         {
             bool captain = room.Captain(room.Seat);
@@ -648,22 +657,22 @@ public class LobbyUI : MonoBehaviour
     private void DrawSeats(Transform panel, NetRoom room)
     {
         bool host = room.Me == NetRoom.Role.Host, watcher = room.Me == NetRoom.Role.Watcher;
-        for (int i = 0; i < NetRoom.SEATS; i++)
+        for (int i = 0; i < (room.TeamGame ? NetRoom.SEATS : 2); i++)
         {
             int seat = i;
             char state = room.Layout[seat];
             bool mine = !watcher && seat == room.Seat, captain = room.Captain(seat), person = state >= '2';
-            var card = Ltk.Box(panel, 40f + seat % 2 * 470f, 186f + seat / 2 * 110f, 450f, 104f, mine ? Ltk.Gold : person ? Ltk.Card : Ltk.Shade).transform;
+            var card = Ltk.Box(panel, 40f + seat % 2 * 470f, (room.TeamGame ? 186f + seat / 2 * 110f : 236f), 450f, 104f, mine ? Ltk.Gold : person ? Ltk.Card : Ltk.Shade).transform;
             LobbyIcons.Draw(card, 10f, 14f, 76f, "seat" + seat, person, room.IconOf(seat), state == '0' ? "BOT" : "");
             // 경기에서는 내 편이 파랑으로 보인다. 관전자는 방장 편이 파랑이다.
-            string title = Sides.Color(SideOf(room, seat)) + " 팀" + (seat == 0 ? " · 방장" : "") + (mine ? " (나)" : "");
+            string title = Sides.Color(SideOf(room, seat)) + " 팀" + (seat == 0 && !room.HostWatching ? " · 방장" : "") + (mine ? " (나)" : "");
             Ltk.Text(card, 100f, 6f, 200f, 28f, title, 22f, Ltk.Ink);
             string body = state == '0' ? "BOT" : state == '1' ? "빈 자리" : !captain ? "팀원" :
                           room.Revealed ? Modes.RaceName(seat % 2 == 0 ? room.HostRace : room.GuestRace) :
                           mine ? Picked(room.MyRace) : state >= '3' ? "종족 선택함" : "고르는 중";
             Ltk.Text(card, 100f, 36f, 200f, 34f, body, 26f, Ltk.Ink);
             Ltk.Text(card, 100f, 72f, 200f, 26f, state == '1' ? "들어오기를 기다립니다" : person ? state == '4' ? "준비 완료" : "준비 전" : host ? NetBots.Summary(seat) : "BOT이 지휘합니다", 19f, Ltk.Ink);
-            if (room.Revealed || seat == 0) continue;
+            if (room.Revealed || seat == 0 && !room.HostWatching) continue;
             if (host && state == '0')
                 Ltk.Button(card, 312f, 10f, 126f, 38f, "BOT 설정", Ltk.Gold, Ltk.Ink, () => ArenaUI.OpenNetSeat(seat), 19f);
             if (host && !person)
@@ -674,14 +683,14 @@ public class LobbyUI : MonoBehaviour
     }
 
     // 이 화면에서 그 자리의 편 색. 내 편이 파랑(0)이고, 관전자는 방장 편이 파랑이다.
-    private static int SideOf(NetRoom room, int seat) => seat % 2 == (room.Me == NetRoom.Role.Watcher ? 0 : room.Seat % 2) ? 0 : 1;
+    private static int SideOf(NetRoom room, int seat) => seat % 2 == (room.Me == NetRoom.Role.Watcher || room.Seat < 0 ? 0 : room.Seat % 2) ? 0 : 1;
 
     // 방장 화면: BOT 설정이 바뀌면 다시 그린다.
     private static string BotKey(NetRoom room)
     {
-        if (room.Me != NetRoom.Role.Host || !room.TeamGame) return "";
+        if (room.Me != NetRoom.Role.Host || !room.TeamGame && !room.HostWatching) return "";
         NetBots.Load();
-        return NetBots.Summary(1) + NetBots.Summary(2) + NetBots.Summary(3);
+        return NetBots.Summary(0) + NetBots.Summary(1) + NetBots.Summary(2) + NetBots.Summary(3);
     }
 
     private static void StartMode()
