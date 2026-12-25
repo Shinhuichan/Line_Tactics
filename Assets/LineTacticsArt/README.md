@@ -77,3 +77,6 @@
 
 ## 범위 효과 그림
 `Resources/LTArt/Area`(용암, 폭발 2종, 악취, 수정 파열, 내려찍기, 검기, 보호막, 점선 범위). 굽기 `ArtSource/areafx.py`, 연결 `Runtime/LTArea.cs`(AreaFx). 칸 끝이 효과 범위이므로 판정 반지름을 그대로 넘긴다. 도형을 새로 그리지 말고 여기에 추가한다.
+
+## 앱 아이콘
+`AppIcon/`(기본, 둥근, 적응형 배경·앞). 굽기 `ArtSource/appicon.py`. `Editor/LTAppIcon.cs`가 기본 아이콘이 비어 있으면 Player Settings 에 넣는다(메뉴 LineTactics Art > 앱 아이콘 적용).
