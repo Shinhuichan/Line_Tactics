@@ -11,7 +11,7 @@ public class Protect : MonoBehaviour
     public const float REWARD_SECONDS = 1200f;
     private const float FIRST_DEPART = 60f, MOVE_EVERY = 300f, NOTICE = 30f;
     private const float FIRST_WAVE = 60f, WAVE_SLOW = 75f, WAVE_FAST = 30f;
-    private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f, DEMON_SKILL_COOLDOWN = 120f;
+    private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f;
     private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_WORKERS = 3;
 
     public const float PHASE = 300f; // 낮과 밤이 5분마다 바뀐다.
@@ -35,7 +35,7 @@ public class Protect : MonoBehaviour
     public static string MonarchName(UnitRace race) => race == UnitRace.Demonic ? "마왕" : race == UnitRace.Angelic ? "천신" : "국왕";
     public static string SkillName(UnitRace race) => race == UnitRace.Demonic ? "망자의 부름" : race == UnitRace.Angelic ? "가호" : "왕의 깃발";
 
-    public static float SkillCooldown(UnitRace race) => race == UnitRace.Demonic ? DEMON_SKILL_COOLDOWN : SKILL_COOLDOWN;
+    public static float SkillCooldown(UnitRace race) => SKILL_COOLDOWN;
 
     // 모드에 들어가기 전 화면, 게임 안 안내, 백과사전이 같은 말을 쓴다.
     public static string SkillText(UnitRace race) =>
@@ -428,8 +428,8 @@ public class Protect : MonoBehaviour
     public bool UseSkill()
     {
         if (!begun || SkillWait > 0f || Monarch == null || Monarch.isDead) return false;
+        SkillWait = SKILL_COOLDOWN;
         var race = GameManager.I.playerRace;
-        SkillWait = race == UnitRace.Demonic ? DEMON_SKILL_COOLDOWN : SKILL_COOLDOWN;
         Vector3 at = Monarch.transform.position;
         if (race == UnitRace.Demonic)
         {
