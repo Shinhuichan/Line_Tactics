@@ -1627,8 +1627,10 @@ public class GameHUD : MonoBehaviour
         float last = -100f;
         foreach (var m in list)
             if (m.text.Contains(" 교전, ") && Mathf.Abs(m.at - last) > 0.01f) { fights++; last = m.at; }
-        GUI.Label(new Rect(box.x, box.y + 124f, box.width, 30f),
-                  $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   왼쪽 {Spectator.SideName(0)}, 오른쪽 {Spectator.SideName(1)}" + (tape ? "   시각을 누르면 다시 보기" : "   ▶를 누르면 그 자리"), time);
+        // 양쪽 이름은 윗줄에 이미 있다. 오른쪽의 "연구 빼기" 단추를 비운 자리에 맞춰 적는다.
+        string summary = $"큰 교전 {fights}번   거점 상실 {MatchStats.Sides[0].outpostsLost} : {MatchStats.Sides[1].outpostsLost}   " + (tape ? "시각을 누르면 다시 보기" : "▶를 누르면 그 자리");
+        var room = new Rect(box.x + 16f, box.y + 122f, box.width - 180f, 30f);
+        GUI.Label(room, summary, Fit(time, summary, room.width));
         // 교전은 끝난 뒤에 적히므로 시작 시각으로 다시 줄 세운다.
         if (timelineBrief) list.Sort((p, q) => p.at.CompareTo(q.at)); // 거른 목록은 복사본이라 매번 세운다
         else if (timelineSorted != list.Count) { list.Sort((p, q) => p.at.CompareTo(q.at)); timelineSorted = list.Count; }
