@@ -35,7 +35,7 @@ public class Protect : MonoBehaviour
     public static string MonarchName(UnitRace race) => race == UnitRace.Demonic ? "마왕" : race == UnitRace.Angelic ? "천신" : "국왕";
     public static string SkillName(UnitRace race) => race == UnitRace.Demonic ? "망자의 부름" : race == UnitRace.Angelic ? "가호" : "왕의 깃발";
 
-    public static float SkillCooldown(UnitRace race) => race == UnitRace.Demonic ? DEMON_SKILL_COOLDOWN : SKILL_COOLDOWN;
+    public static float SkillCooldown(UnitRace race) => SKILL_COOLDOWN;
 
     // 모드에 들어가기 전 화면, 게임 안 안내, 백과사전이 같은 말을 쓴다.
     public static string SkillText(UnitRace race) =>
