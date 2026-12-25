@@ -345,7 +345,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         // 봇 대 봇 관전에서는 내 편 봇도 난이도의 확장 한도를 지킨다.
         if (Arena.Enabled && BaseController.activeBases.Count(b => b != null && b.isOutpost && !TeamMate.Owns(b) && b.CompareTag("Player")) >= Difficulty.MaxOutposts(0)) return false;
         Vector3 searchOrigin = Vector3.zero;
-        GameObject playerBase = GameObject.FindGameObjectWithTag("Player");
+        GameObject playerBase = Protect.Home("Player");
         
         if (playerBase == null) return false;
 
@@ -369,7 +369,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     {
         if (GameManager.I == null || TeamOut.Main(teamTag)) return false;
 
-        GameObject teamBase = GameObject.FindGameObjectWithTag(teamTag);
+        GameObject teamBase = Protect.Home(teamTag);
         if (teamBase == null) return false;
 
         UnitRace race = (teamTag == "Player") ? GameManager.I.playerRace : GameManager.I.enemyRace;
@@ -438,6 +438,21 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         made.Initialize(data, teamTag);
         spot.OccupySpot(made);
         made.linkedSpot = spot;
+        return made;
+    }
+
+    // 처음부터 주는 거점: 그 자리에서 가장 가까운 빈 자리에 다 지은 채로 놓는다.
+    public BaseController Grant(Vector3 near, string teamTag)
+    {
+        var spot = GetNearestFreeSpot(near, -1, teamTag);
+        if (spot == null) return null;
+        var made = MirrorOutpost(spot, teamTag);
+        if (made == null) return null;
+        made.isConstructed = true;
+        made.currentProgress = 1f;
+        made.currentHP = made.maxHP;
+        made.currentTask = BaseTask.Iron;
+        if (made.constructionSlider != null) made.constructionSlider.gameObject.SetActive(false);
         return made;
     }
 

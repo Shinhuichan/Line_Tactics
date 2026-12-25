@@ -64,6 +64,8 @@ public class ProtectUI : MonoBehaviour
             var tag = Label("침공 길목 " + (i + 1), new Color32(255, 120, 100, 255), 14f);
             tag.transform.SetPositionAndRotation(new Vector3(at.x, at.y, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
         }
+        var gate = ProtectMap.Nodes[ProtectMap.GATE];
+        Label("증원 길목", new Color32(150, 210, 255, 255), 14f).transform.SetPositionAndRotation(new Vector3(gate.x, gate.y, -1f), Quaternion.Euler(0f, 0f, HorizontalView.ROLL));
         crown = Label("", Ltk.Gold, 14f);
 
         canvas = Ltk.Canvas(transform, "LtkProtect", 180);

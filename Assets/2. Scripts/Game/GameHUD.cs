@@ -638,7 +638,7 @@ public class GameHUD : MonoBehaviour
                 if (w.CompareTag("Player") && w.currentState == WorkerState.Idle) { idle++; where = w.transform.position.y; }
             if (idle > 0) { AddAlert($"쉬고 있는 일꾼이 {idle}명 있습니다 (눌러서 이동)", where); idleCooldown = 30f; }
         }
-        if (!baseWarned && myBaseMax > 0f && myBaseHp < myBaseMax * 0.35f)
+        if (!baseWarned && !Protect.Active && myBaseMax > 0f && myBaseHp < myBaseMax * 0.35f)
         {
             baseWarned = true;
             AddAlert($"[!] {Sides.Name(0)} 본진 체력이 35% 아래입니다 (B로 이동)");
@@ -1315,7 +1315,7 @@ public class GameHUD : MonoBehaviour
     private void DrawSituation(float width)
     {
         int m = (int)(playTime / 60f), s = (int)(playTime % 60f);
-        string words = $"{m:00}:{s:00}  |  본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Watching ? $"관전 {Versus.Room?.Watchers ?? 1}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}";
+        string words = $"{m:00}:{s:00}  |  {(Protect.Active ? "" : $"본진 {Percent(myBaseHp, myBaseMax)}% : {(enemyBaseMax > 0 ? Percent(enemyBaseHp, enemyBaseMax) + "%" : "?")}  |  ")}확장 {myOutposts} : {enemyOutposts}{Seen}  |  병력 {myArmy} : {enemyArmy}{Seen}  |  {(!Versus.Active ? Difficulty.Label : Versus.Watching ? $"관전 {Versus.Room?.Watchers ?? 1}명" : (Versus.Room?.Watchers ?? 0) > 0 ? $"멀티 (관전 {Versus.Room.Watchers})" : "멀티 대전")}";
         // 전투력 막대는 구경할 때만 보인다. 직접 하는 동안에는 글 한 줄만 두고,
         // 창은 글 길이에 맞춰 오른쪽 위의 항복 단추를 덮지 않게 한다.
         bool watching = Spectator.Active;
@@ -1492,7 +1492,7 @@ public class GameHUD : MonoBehaviour
             var home = BaseController.activeBases.Find(x => x != null && !x.isOutpost && x.CompareTag(tag));
             return home == null || home.currentHP <= 0f ? "0%" : $"{Mathf.CeilToInt(100f * home.currentHP / home.maxHP)}%";
         }
-        Row("남은 본진 체력", HomeHealth("Player"), HomeHealth("Enemy"));
+        if (!Protect.Active) Row("남은 본진 체력", HomeHealth("Player"), HomeHealth("Enemy"));
         Row("획득한 철", $"{a.iron}", $"{b.iron}");
         Row("획득한 기름", $"{a.oil}", $"{b.oil}");
         Row("생산한 병력", $"{a.army}", $"{b.army}");

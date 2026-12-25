@@ -202,7 +202,7 @@ public class CavalryAbility : UnitAbility
     {
         isRetreating = true;
         retreatTimer = 0f;
-        GameObject myBase = GameObject.FindGameObjectWithTag(owner.myBaseTag);
+        GameObject myBase = Protect.Home(owner.myBaseTag);
         if (myBase != null) lockedRetreatDir = (myBase.transform.position - transform.position).normalized;
         else lockedRetreatDir = -transform.up; 
         
@@ -213,7 +213,7 @@ public class CavalryAbility : UnitAbility
     void ProcessRetreat()
     {
         retreatTimer += Time.deltaTime;
-        GameObject home = GameObject.FindGameObjectWithTag(owner.myBaseTag);
+        GameObject home = Protect.Home(owner.myBaseTag);
         if (home != null)
         {
             Vector3 way = RoadPath.Next(transform.position, home.transform.position, transform.position.x >= 0f ? 1 : -1, owner.CrossOpen) - transform.position;

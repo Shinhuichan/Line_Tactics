@@ -780,7 +780,6 @@ public partial class UnitController : MonoBehaviour
             if (obj == gameObject || !(obj.CompareTag(enemyTag) || obj.CompareTag(targetBaseTag)) || !IsBuilding(obj)) continue;
             var work = obj.GetComponent<UnitController>();
             if (work != null && !CanHit(work)) continue;
-            if (Protect.IsGate(obj)) continue; // 증원 길목은 부술 수 없다
             float d = (obj.transform.position - transform.position).sqrMagnitude;
             if (d < buildingDistance) { buildingDistance = d; building = obj; }
         }
@@ -1980,7 +1979,7 @@ public partial class UnitController : MonoBehaviour
         // 3. 만약 주변에 아무도 없다면(혹은 노동병만 있다면)? 기지 앞으로 이동
         if (maxScore <= 0)
         {
-            GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+            GameObject myBase = Protect.Home(myBaseTag);
             if (myBase != null)
             {
                 Vector3 forward = (myBaseTag == "Player") ? Vector3.up : Vector3.down;
@@ -2047,7 +2046,7 @@ public partial class UnitController : MonoBehaviour
     // 🛡️ [수정됨] 수비 로직: 기지 앞 거리 + 랜덤 X축
     void MoveToBase()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = Protect.Home(myBaseTag);
 
         if (myBase != null)
         {
@@ -2089,7 +2088,7 @@ public partial class UnitController : MonoBehaviour
     // 🏰 [수정됨] 농성 로직: 기지 내부(Collider 안)로 숨기
     void MoveToSiege()
     {
-        GameObject myBase = GameObject.FindGameObjectWithTag(myBaseTag);
+        GameObject myBase = Protect.Home(myBaseTag);
         if (myBase != null)
         {
             // 1. 기지의 정중앙 찾기
