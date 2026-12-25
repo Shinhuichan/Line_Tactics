@@ -118,6 +118,7 @@ public class GameManager : SingletonBehaviour<GameManager>
         isGameStarted = true;
         playTimeTimer = 0f; 
         Time.timeScale = 1f;
+        VersusIntro.Show();
 
         Debug.Log($"🎮 Game Start! Player: {playerRace}");
 

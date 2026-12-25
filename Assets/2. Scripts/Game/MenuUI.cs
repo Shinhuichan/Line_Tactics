@@ -89,7 +89,7 @@ public class MenuUI : MonoBehaviour
 
     private void Toggle(Page next)
     {
-        if (canvas == null) return;
+        if (canvas == null || VersusIntro.Holding) return;
         if (page == next) { Close(); return; }
         if (page == Page.None)
         {
