@@ -1688,7 +1688,7 @@ public class GameHUD : MonoBehaviour
     }
 
     // 남은 판을 이어서 시작하지 않고 로비로 돌아간다.
-    private static void BackToLobby()
+    public static void BackToLobby()
     {
         if (Replay.Playing) { Replay.Stop(); return; }
         if (Versus.Active) { Versus.Quit(); return; }

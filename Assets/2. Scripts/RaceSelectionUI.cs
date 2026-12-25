@@ -21,7 +21,7 @@ public class RaceSelectionUI : MonoBehaviour
                 else if (name == "Btn_Angelic") label.text = "엔젤릭";
                 else if (name == "Btn_Randomize") label.text = "무작위";
             }
-        if (raceTitleText != null) raceTitleText.text = "";
+        if (raceTitleText != null) raceTitleText.text = "종족을 고르세요"; // 빈 띠로 남지 않게
         if (raceDescText != null) raceDescText.text = "종족에 마우스를 올리면 설명이 나옵니다.";
     }
 

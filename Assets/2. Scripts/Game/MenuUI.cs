@@ -132,6 +132,7 @@ public class MenuUI : MonoBehaviour
         var head = Ltk.Box(window, 16f, 14f, W - 32f, 66f, page == Page.Codex ? Ltk.Blue : Ltk.Purple);
         Ltk.Text(head.transform, 24f, 8f, 500f, 50f, page == Page.Codex ? "백과사전" : "환경설정", 34f, Ltk.Cream);
         Ltk.Button(head.transform, W - 32f - 150f, 10f, 134f, 46f, "닫기", Ltk.Cream, Ltk.Ink, Close);
+        if (page == Page.Settings && GameManager.I != null && GameManager.I.isGameStarted) LobbyButton(head.transform);
         body = Ltk.Area(window, 16f, 92f, W - 32f, H - 108f);
         Draw();
     }
@@ -548,10 +549,24 @@ public class MenuUI : MonoBehaviour
         Ltk.Button(right, 346f, 674f, 306f, 56f, $"할 일 표시: {(Todo.Enabled ? "켬" : "끔")}", Ltk.Paper, Ltk.Ink,
                    () => { Todo.Enabled = !Todo.Enabled; Draw(); }, 22f);
         if (GameManager.I != null && GameManager.I.isGameStarted && !Versus.Active) // 멀티 대전은 혼자 다시 시작할 수 없다
-            Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "처음부터 다시", Ltk.Orange, Ltk.Cream,
+            Ltk.Button(right, 236f, 600f, 204f, 58f, armed == 1 ? "한 번 더: 다시" : "다시 하기", Ltk.Orange, Ltk.Cream,
                    () => { if (armed != 1) { armed = 1; Draw(); return; } Arena.Running = false; Close(); GameManager.I.RestartGame(); });
         Ltk.Button(right, 448f, 600f, 204f, 58f, armed == 2 ? "한 번 더: 종료" : "게임 종료", Ltk.Red, Ltk.Cream,
                    () => { if (armed != 2) { armed = 2; Draw(); return; } Save(); Quit(); });
+    }
+
+    // 경기 중에 로비로 나간다. 잘못 누르지 않게 한 번 더 묻는다.
+    private void LobbyButton(Transform head)
+    {
+        TextMeshProUGUI words = null;
+        bool sure = false;
+        var button = Ltk.Button(head, W - 32f - 420f, 10f, 250f, 46f, "로비로", Ltk.Gold, Ltk.Ink, () =>
+        {
+            if (!sure) { sure = true; if (words != null) words.text = "한 번 더: 로비로"; return; }
+            Close();
+            GameHUD.BackToLobby();
+        });
+        words = button.GetComponentInChildren<TextMeshProUGUI>();
     }
 
     private bool rebinding;
