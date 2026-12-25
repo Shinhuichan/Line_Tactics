@@ -58,6 +58,7 @@ public class ProtectUI : MonoBehaviour
     private void Build()
     {
         built = true;
+        shownUI = this;
         LayRoads();
         for (int i = 0; i < ProtectMap.Gates.Length; i++)
         {
@@ -97,6 +98,22 @@ public class ProtectUI : MonoBehaviour
             Ltk.Button(card.transform, 12f + i * 248f, 38f, 240f, 50f, Protect.Supports[i], Ltk.Gold, Ltk.Ink, () => Protect.I?.Choose(pick), 20f);
         }
         supports.SetActive(false);
+    }
+
+    private static ProtectUI shownUI;
+    private readonly Vector3[] corners = new Vector3[4];
+
+    // 안내 판(지원 고르기 포함)의 아랫변. 화면 위에서부터 잰 픽셀이고, 판이 없으면 0.
+    public static float Bottom
+    {
+        get
+        {
+            var ui = shownUI;
+            if (ui == null || ui.panel == null || !ui.panel.activeInHierarchy) return 0f;
+            var lowest = ui.supports != null && ui.supports.activeInHierarchy ? ui.supports : ui.panel;
+            ((RectTransform)lowest.transform).GetWorldCorners(ui.corners);
+            return Screen.height - ui.corners[0].y;
+        }
     }
 
     private TextMeshPro Label(string value, Color color, float size)

@@ -675,7 +675,7 @@ public partial class UnitController : MonoBehaviour
         }
 
         // 플레이어 진영의 공격 이동은 공격 상태에서만 유효하다. (봇이나 버튼으로 후퇴하면 즉시 취소)
-        var command = Commander;
+        var command = royal ? null : Commander; // 호위대는 전체 명령을 듣지 않는다
         if (isAttackMoving && command != null
             && (command.currentState != TacticalState.Attack || command.watching || Rallying() || SquadOrder() != null))
         {
@@ -699,7 +699,7 @@ public partial class UnitController : MonoBehaviour
         // 공격 가능 여부 체크
         bool canAttack = true;
         if (isSiegeMode && !isRangedUnit && !IsStaticUnit && !(FindNearestBase() is { Sallying: true })) canAttack = false;
-        if (IsRetreating() || Obeying) canAttack = false;
+        if (!royal && (IsRetreating() || Obeying)) canAttack = false;
 
         GameObject validTarget = null;
         
@@ -902,7 +902,7 @@ public partial class UnitController : MonoBehaviour
         bool isSiege = false;
 
         // 플레이어 확인
-        var command = Commander;
+        var command = royal ? null : Commander; // 호위대는 버티기 명령에도 건물에 숨지 않는다
         if (command != null)
         {
             isSiege = (command.currentState == TacticalState.Siege);

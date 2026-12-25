@@ -33,7 +33,7 @@ public partial class UnitController
         if (recovering && RecoveryDone) EndRecovery();
         if (!recovering)
         {
-            if ((FleeTeams & (CompareTag("Player") ? 1 : 2)) == 0 || IsStaticUnit || UnitKinds.IsDrone(unitType) || UnitKinds.IsWorker(unitType) || isDecoy) return false;
+            if ((FleeTeams & (CompareTag("Player") ? 1 : 2)) == 0 || royal || IsStaticUnit || UnitKinds.IsDrone(unitType) || UnitKinds.IsWorker(unitType) || isDecoy) return false;
             bool hurt = skirmisher ? currentHP <= maxHP * FLEE_AT : Dotted && currentHP <= maxHP * AILING_AT && !Obeying;
             if (!hurt) return false;
             refuge = Refuge(skirmisher ? float.MaxValue : AILING_REACH);
