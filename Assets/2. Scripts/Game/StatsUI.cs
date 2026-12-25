@@ -85,6 +85,9 @@ public class StatsUI : MonoBehaviour
             confirming = !confirming;
             Show(canvas);
         }, 22f);
+        if (Replay.Available)
+            Ltk.Button(window, 770f, 798f, 320f, 46f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink,
+                       () => { Close(); Replay.Play(); }, 22f);
         Ltk.Button(window, 500f, 798f, 250f, 46f, "경기 상세 기록", Ltk.Card, Ltk.Ink, () =>
         {
             System.IO.Directory.CreateDirectory(MatchExport.Folder);

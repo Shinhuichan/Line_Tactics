@@ -41,7 +41,7 @@ public static class Ltk
         get
         {
             if (round != null) return round;
-            const int size = 48, radius = 14;
+            const int size = 56, radius = 18;
             var texture = new Texture2D(size, size, TextureFormat.RGBA32, false);
             for (int y = 0; y < size; y++)
                 for (int x = 0; x < size; x++)
@@ -49,14 +49,14 @@ public static class Ltk
                     float dx = Mathf.Max(radius - x - 0.5f, x + 0.5f - (size - radius), 0f);
                     float dy = Mathf.Max(radius - y - 0.5f, y + 0.5f - (size - radius), 0f);
                     float d = Mathf.Sqrt(dx * dx + dy * dy);
-                    bool edge = d > radius - 3f || x < 3 || y < 3 || x >= size - 3 || y >= size - 3;
-                    Color color = edge ? new Color(0.28f, 0.25f, 0.3f, 1f) : Color.white;
+                    bool edge = d > radius - 4f || x < 4 || y < 4 || x >= size - 4 || y >= size - 4;
+                    Color color = edge ? Ink : Color.white;
                     color.a *= Mathf.Clamp01(radius - d + 0.5f);
                     texture.SetPixel(x, y, color);
                 }
             texture.Apply();
             round = Sprite.Create(texture, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), 100f, 0,
-                                  SpriteMeshType.FullRect, new Vector4(16, 16, 16, 16));
+                                  SpriteMeshType.FullRect, new Vector4(20, 20, 20, 20));
             round.name = "ltk_round";
             return round;
         }
