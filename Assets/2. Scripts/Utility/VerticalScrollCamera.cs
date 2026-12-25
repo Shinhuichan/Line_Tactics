@@ -34,6 +34,7 @@ public class VerticalScrollCamera : MonoBehaviour
     private Vector3 _targetPosition;
     private Vector3 _currentVelocity; // SmoothDamp용 참조 변수
 
+    private const float SIDE_ROOM = 0.35f; // 화면 절반 폭에 대한 비율
     private const float MIN_SIZE = 12f, SPARE = 4f; // 가장 크게 볼 때의 화면 높이 절반, 조작 창 뒤를 볼 수 있는 여유
     private Camera _view;
     private float _baseSize, _baseX;
@@ -182,7 +183,8 @@ public class VerticalScrollCamera : MonoBehaviour
         }
         float size = _view.orthographicSize, free = Mathf.Max(0f, _baseSize - size) + SPARE;
         _targetPosition.x = Mathf.Clamp(_targetPosition.x, _baseX - free, _baseX + free);
-        float room = Mathf.Max(0f, HorizontalView.HALF_LENGTH - size * _view.aspect);
+        // 양옆의 조작 창에 가린 맵과 글자를 볼 수 있게, 맵 끝보다 더 옆으로도 옮긴다.
+        float room = Mathf.Max(0f, HorizontalView.HALF_LENGTH - size * _view.aspect) + size * _view.aspect * SIDE_ROOM;
         _targetPosition.y = Mathf.Clamp(_targetPosition.y, -room, room);
     }
 

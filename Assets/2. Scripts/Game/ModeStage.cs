@@ -14,6 +14,9 @@ public class ModeStage : MonoBehaviour
     private static ModeStage instance;
 
     private CanvasGroup sky, banner;
+    // 시작 깃발이 떠 있는 동안에는 알림을 그 아래로 내린다.
+    public static bool BannerShowing => instance != null && instance.card != null;
+    public const float BANNER_BOTTOM = 300f;
     private Image veil;
     private Canvas front;
     private RectTransform card;

@@ -14,14 +14,18 @@ public class UILayout : MonoBehaviour
 
     // 글자 크기는 세 가지만 쓴다.
     private const float FONT_SMALL = 15f, FONT_NORMAL = 20f, FONT_LARGE = 26f;
-    private const float QUEUE_Y = BAR_HEIGHT + 8f, QUEUE_SLOT = 52f;
-    private const float SIDE_Y = QUEUE_Y + QUEUE_SLOT + 10f;
+    private const float QUEUE_Y = BAR_HEIGHT + 8f;
+    // 휴대폰은 화면이 작아 대기열 칸과 글씨를 키운다.
+    private static float QUEUE_SLOT => ScreenFit.Phone ? 64f : 52f;
+    private static float TIME_FONT => ScreenFit.Phone ? 26f : 19f;
+    private static float SIDE_Y => QUEUE_Y + QUEUE_SLOT + 10f;
     private const float MARGIN = 10f;
     private const float BAR_HEIGHT = 220f;
     private const float CELL = 100f, GAP = 5f;
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
-    private const float DASHBOARD_WIDTH = 560f, DASHBOARD_MIN_HEIGHT = 200f;
+    private const float DASHBOARD_MIN_HEIGHT = 200f;
+    private static float DASHBOARD_WIDTH => ScreenFit.Phone ? SquadPanel.WIDTH : 560f; // 휴대폰: 아래의 대기 줄만큼 넓게
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
     private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
@@ -33,6 +37,7 @@ public class UILayout : MonoBehaviour
     public static TMP_FontAsset TmpFont { get; private set; }
     private readonly HashSet<TMP_Text> styled = new HashSet<TMP_Text>();
     private readonly List<QueueSlot> queue = new List<QueueSlot>();
+    private Image timeBack; // 첫 칸의 남은 시간 바탕
     private TextMeshProUGUI population;
     private VerticalScrollCamera scroller;
     private bool lookedAtHome;
@@ -295,9 +300,10 @@ public class UILayout : MonoBehaviour
         var corner = (RectTransform)slot.time.transform;
         corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(0f, 1f);
         corner.anchoredPosition = new Vector2(5f, -3f);
-        corner.sizeDelta = new Vector2(46f, 22f);
+        corner.sizeDelta = ScreenFit.Phone ? new Vector2(58f, 28f) : new Vector2(46f, 22f);
         slot.time.alignment = TextAlignmentOptions.Left;
-        slot.time.fontSize = FONT_SMALL;
+        slot.time.fontSize = ScreenFit.Phone ? 21f : FONT_SMALL;
+        slot.time.textWrappingMode = TextWrappingModes.NoWrap;
 
         if (unit != null)
         {
@@ -665,7 +671,7 @@ public class UILayout : MonoBehaviour
         var root = (RectTransform)new GameObject("QueueBar", typeof(RectTransform)).transform;
         root.SetParent(bar.parent, false);
         root.SetSiblingIndex(bar.GetSiblingIndex() + 1); // 업그레이드 창보다는 뒤에 있어야 한다
-        Place(root, MARGIN, QUEUE_Y, 760f, QUEUE_SLOT);
+        Place(root, MARGIN, QUEUE_Y, GameRules.QUEUE_LIMIT * (QUEUE_SLOT + 4f) + 240f, QUEUE_SLOT);
         Track(root);
 
         for (int i = 0; i < GameRules.QUEUE_LIMIT; i++)
@@ -687,10 +693,22 @@ public class UILayout : MonoBehaviour
             slot.icon.preserveAspect = true;
             slot.icon.raycastTarget = false;
 
+            if (i == 0) // 남은 초는 어두운 바탕에 크게 적어 그림 위에서도 읽히게 한다.
+            {
+                var shade = new GameObject("QueueTimeBack", typeof(RectTransform), typeof(Image));
+                shade.transform.SetParent(go.transform, false);
+                Place((RectTransform)shade.transform, 2f, (QUEUE_SLOT - TIME_FONT - 8f) * 0.5f, QUEUE_SLOT - 4f, TIME_FONT + 8f);
+                timeBack = shade.GetComponent<Image>();
+                timeBack.color = new Color32(26, 26, 34, 215);
+                timeBack.raycastTarget = false;
+            }
             slot.text = ChildText(go.transform, "QueueText");
-            Place((RectTransform)slot.text.transform, 0f, 0f, QUEUE_SLOT, 22f);
+            if (i == 0) Place((RectTransform)slot.text.transform, 0f, (QUEUE_SLOT - TIME_FONT - 8f) * 0.5f, QUEUE_SLOT, TIME_FONT + 8f);
+            else Place((RectTransform)slot.text.transform, 0f, 0f, QUEUE_SLOT, 22f);
             slot.text.alignment = TextAlignmentOptions.Center;
-            slot.text.fontSize = FONT_SMALL;
+            slot.text.fontSize = i == 0 ? TIME_FONT : FONT_SMALL;
+            slot.text.textWrappingMode = TextWrappingModes.NoWrap;
+            if (i == 0) { slot.text.color = Color.white; }
 
             var fill = new GameObject("QueueFill", typeof(RectTransform), typeof(Image));
             fill.transform.SetParent(go.transform, false);
@@ -794,7 +812,8 @@ public class UILayout : MonoBehaviour
             slot.background.color = filled ? Color.white : new Color(1f, 1f, 1f, 0.35f);
             slot.icon.enabled = filled && order.data.icon != null;
             if (slot.icon.enabled) slot.icon.sprite = order.data.icon;
-            slot.text.text = !filled ? "" : i == 0 ? $"{Mathf.CeilToInt(order.remaining)}초" : order.data.icon == null ? order.data.unitName : "";
+            if (i == 0 && timeBack != null) timeBack.enabled = filled;
+            slot.text.text = !filled ? "" : i == 0 ? $"<b>{Mathf.CeilToInt(order.remaining)}초</b>" : order.data.icon == null ? order.data.unitName : "";
             slot.fill.sizeDelta = new Vector2(filled && i == 0 ? QUEUE_SLOT * order.Progress : 0f, 5f);
         }
 

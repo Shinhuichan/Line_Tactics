@@ -1380,6 +1380,7 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
         float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f + guideHeight; // 대결 현황판이나 첫 게임 안내 아래
+        if (ModeStage.BannerShowing) y = Mathf.Max(y, (ModeStage.BANNER_BOTTOM + 8f) / ScreenFit.Boost);
         float protectPanel = ProtectUI.Bottom;
         if (protectPanel > 0f) y = Mathf.Max(y, (protectPanel - (Screen.height - ScreenFit.Safe.yMax)) / scale + 6f); // "나를 지켜라!" 안내 판 아래
         // 지도를 덜 가리도록 최신 세 줄만 6초 동안 보여 준다.

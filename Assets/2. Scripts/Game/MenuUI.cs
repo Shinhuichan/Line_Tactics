@@ -76,7 +76,7 @@ public class MenuUI : MonoBehaviour
     {
         CaptureKey();
         // 휴대폰에서 위쪽 단추가 커지면 그만큼 아래로 내려 겹치지 않게 한다.
-        if (cornerBar != null) cornerBar.anchoredPosition = new Vector2(-10f, -56f * ScreenFit.Boost);
+        if (cornerBar != null) cornerBar.anchoredPosition = new Vector2(-10f, -(TouchInput.Active ? 70f : 56f) * ScreenFit.Boost); // 손가락용 단추는 더 높다
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);

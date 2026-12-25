@@ -119,7 +119,9 @@ public class LobbyArt : MonoBehaviour
         if (size == laid || size.x <= 0f || size.y <= 0f) return;
         laid = size;
         // 로비의 배치는 화면 가운데의 1920x1080 안에 있으므로 띠의 윗변도 거기서 잰다.
-        float area = band ? (size.y - 1080f) * 0.5f + 1080f - BAND : size.y;
+        // 휴대폰은 단추들이 안전 영역 가운데에 놓이므로 띠의 윗변도 그만큼 옮겨 잰다.
+        float shift = (Screen.height * 0.5f - ScreenFit.Safe.center.y) * size.y / Mathf.Max(1, Screen.height);
+        float area = band ? (size.y - 1080f) * 0.5f + 1080f - BAND + shift : size.y;
         float k = Mathf.Min(area / (1080f - (band ? SKY_SPARE : 0f)), size.x / 1920f);
         float width = 1920f * k, height = 1080f * k;
         float x = (size.x - width) * 0.5f, y = area - height, seen = Mathf.Max(0f, y);

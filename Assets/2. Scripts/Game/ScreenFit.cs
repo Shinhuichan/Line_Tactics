@@ -134,6 +134,8 @@ public class ScreenFit : MonoBehaviour
         {
             var rect = parent.GetChild(i) as RectTransform;
             if (rect == null || FollowsWorld(rect)) continue;
+            // 화면을 다 덮는 그림은 옮기지 않는다. 옮기면 비운 자리에 지난 그림이 남아 두 겹으로 보인다.
+            if (rect.GetComponent<LobbyArt>() != null || rect.name == "MenuBackdrop") continue;
             if (rect.anchorMin == Vector2.zero && rect.anchorMax == Vector2.one && rect.offsetMin == Vector2.zero && rect.offsetMax == Vector2.zero)
             {
                 if (rect.GetComponent<ScrollRect>() == null && rect.GetComponent<LayoutGroup>() == null) Fit(rect);
