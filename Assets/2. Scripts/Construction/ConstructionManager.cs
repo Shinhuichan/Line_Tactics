@@ -269,6 +269,8 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
             EnemyResourceManager.I.SpendResource(data.ironCost, data.oilCost);
         }
         StartConstruction(spot, teamTag, data);
+        if (mine && RoadWorks.Worker(teamTag, spot.transform.position) == null)
+            Versus.Toast(teamTag, "일꾼이 없어 공사가 멈춰 있습니다. 일꾼을 뽑아 주세요");
         return true;
     }
 
