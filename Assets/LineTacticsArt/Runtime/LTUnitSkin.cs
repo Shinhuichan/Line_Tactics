@@ -48,6 +48,7 @@ namespace LineTacticsArt
         // 실행 중 동작: 등장, 피격, 돌진/반동, 걸음 먼지
         float pace = 1f, rate = 1f, born, hurtAt, attackAt, fidgetAt, stepAt, lastHP;
         bool swung = true, striking, building_;
+        float heavy = 1f;
         float hammerAt, healMark, shieldMark, shieldAt, mendAt, ailAt, ghostAt;
         Vector3 wasAt;
         SpriteRenderer cargo;
@@ -326,6 +327,9 @@ namespace LineTacticsArt
             if (lastHP - hp > unit.maxHP * 0.03f && Time.time - hurtAt > 0.3f && !unit.isDead)
             {
                 hurtAt = Time.time;
+                heavy = lastHP - hp > unit.maxHP * 0.18f ? 1.8f : 1f;
+                if (heavy > 1f && body != null && body.enabled)
+                    LTMotion.Impact(body.transform.position + View.Up * 0.45f, 1.3f, new Color(1f, 0.45f, 0.25f));
                 if (body != null && body.enabled)
                     LTMotion.Chips(body.transform.position + View.Up * 0.45f, 0.35f, 3, new Color(1f, 0.93f, 0.75f));
             }
@@ -596,6 +600,8 @@ namespace LineTacticsArt
                 {
                     striking = false;
                     LTMotion.Strike(unit, at + View.Up * (0.75f * world) + forward.normalized * (0.35f * world));
+                    // 묵직한 유닛은 맞히는 순간 동작이 잠깐 멈춰 무게가 실린다.
+                    if (!unit.isRangedUnit && unit.maxHP >= 300f) { started += 0.07f; holdUntil += 0.07f; }
                 }
                 if (!swung && swing > 0.55f)
                 {
@@ -608,9 +614,10 @@ namespace LineTacticsArt
             float hurt = (now - hurtAt) / 0.18f;
             if (hurt >= 0f && hurt < 1f)
             {
-                squashX *= 1f + 0.12f * (1f - hurt);
-                squashY *= 1f - 0.12f * (1f - hurt);
-                at += View.Right * (Mathf.Sin(hurt * 25f) * 0.06f * world * (1f - hurt));
+                squashX *= 1f + 0.18f * heavy * (1f - hurt);
+                squashY *= 1f - 0.15f * heavy * (1f - hurt);
+                at += View.Right * (Mathf.Sin(hurt * 25f) * 0.1f * heavy * world * (1f - hurt));
+                at += View.Up * (Mathf.Sin(Mathf.PI * hurt) * 0.12f * (heavy - 1f) * world); // 큰 타격에는 튀어 오른다
             }
 
             // 비행 유닛은 위아래로 떠다니고, 지상 유닛은 걸을 때 먼지를 낸다.
@@ -722,6 +729,8 @@ namespace LineTacticsArt
                 for (int i = 0; i < 4; i++) LTMotion.Smoke(at + View.Right * ((i - 1.5f) * 0.5f), 0.9f, i % 2 == 0);
             }
             if (unit.unitType == UnitType.Bomber) return;
+            LTMotion.Impact(body.transform.position + View.Up * 0.45f, unit.maxHP >= 300f ? 1.8f : 1.15f, new Color(1f, 0.95f, 0.8f));
+            LTMotion.Chips(body.transform.position + View.Up * 0.4f, 0.45f, 7, new Color(1f, 0.93f, 0.75f));
             LTMotion.Soul(transform.position, unit.unitRace, 1f);
 
             var corpse = new GameObject("LTCorpse");

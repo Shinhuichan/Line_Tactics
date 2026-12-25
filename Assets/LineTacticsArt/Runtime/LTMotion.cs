@@ -201,6 +201,63 @@ namespace LineTacticsArt
             Emit(at + Vector3.back * 0.55f, Vector3.zero, size * 0.4f, size, 0.12f, color);
         }
 
+        /// <summary>타격: 번쩍이는 별 모양과 사방으로 뻗는 선. power 1 = 보통 병사, 2 = 거대한 것.</summary>
+        public static void Impact(Vector3 at, float power, Color color)
+        {
+            float turn = Random.Range(0f, 45f);
+            Puff p = Emit(at + Vector3.back * 0.58f, Vector3.zero, 0.55f * power, 1.35f * power, 0.13f, color, 0f, Star());
+            if (p == null) return;
+            p.angle = turn; Apply(p);
+            p = Emit(at + Vector3.back * 0.6f, Vector3.zero, 0.3f * power, 0.75f * power, 0.1f, Color.white, 0f, Star());
+            if (p != null) { p.angle = turn + 22.5f; Apply(p); }
+            if (Busy) return;
+            int lines = power >= 1.5f ? 8 : 5;
+            for (int i = 0; i < lines; i++)
+            {
+                float a = turn + 360f / lines * i + Random.Range(-12f, 12f);
+                Vector3 d = View.Right * Mathf.Cos(a * Mathf.Deg2Rad) + View.Up * Mathf.Sin(a * Mathf.Deg2Rad);
+                p = Emit(at + d * (0.3f * power) + Vector3.back * 0.57f, d * (5.5f * power), 0.09f * power, 0.02f, 0.16f,
+                    Color.Lerp(color, Color.white, i % 2 == 0 ? 0.7f : 0.1f));
+                if (p == null) continue;
+                p.wide = 5f; p.angle = a; Apply(p);
+            }
+            if (power >= 1.5f)
+            {
+                Shockwave(at - View.Up * 0.35f, 0.4f, 1.7f * power, 0.24f, new Color(color.r, color.g, color.b, 0.8f));
+                Chips(at, 0.3f * power, 5, color);
+            }
+        }
+
+        static Sprite star;
+
+        static Sprite Star()
+        {
+            if (star != null) return star;
+            const int size = 64;
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    float dx = (x + 0.5f) / size * 2f - 1f, dy = (y + 0.5f) / size * 2f - 1f;
+                    float d = Mathf.Sqrt(dx * dx + dy * dy);
+                    // 긴 가시 넷과 짧은 가시 넷.
+                    float a = Mathf.Atan2(dy, dx);
+                    float tip = Mathf.Pow(Mathf.Abs(Mathf.Cos(a * 4f)), 6f) * (Mathf.Cos(a * 2f) * Mathf.Cos(a * 2f) > 0.5f ? 1f : 0.62f);
+                    float edge = 0.24f + 0.76f * tip;
+                    tex.SetPixel(x, y, new Color(1f, 1f, 1f, Mathf.Clamp01((edge - d) * 14f)));
+                }
+            tex.Apply();
+            star = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size); // 지름 1
+            return star;
+        }
+
+        static float Power(UnitController unit) =>
+            unit.unitType == UnitType.Giant || unit.unitType == UnitType.Gluttony || unit.monarch ? 1.9f
+            : unit.unitType == UnitType.Cavalry || unit.maxHP >= 300f ? 1.5f : 1f;
+
+        static Color HitColor(UnitRace race) =>
+            race == UnitRace.Angelic ? new Color(1f, 0.85f, 0.3f) : race == UnitRace.Demonic ? new Color(1f, 0.4f, 0.3f) : new Color(1f, 0.8f, 0.25f);
+
         /// <summary>폭발이나 불이 남기는 그을음.</summary>
         public static void Scorch(Vector3 at, float size)
         {
@@ -408,7 +465,7 @@ namespace LineTacticsArt
             if (!Enabled || unit == null || !FindTarget(unit, out Vector3 target)) return;
             Vector3 hit = target + View.Up * 0.35f;
             string type = unit.unitType.ToString();
-            if (!unit.isRangedUnit && !Busy && Melee(type, unit, muzzle, hit)) return;
+            if (!unit.isRangedUnit && !Busy && Melee(type, unit, muzzle, hit)) { Impact(hit, Power(unit), HitColor(unit.unitRace)); return; }
             Color wood = new Color(0.45f, 0.3f, 0.16f), light = new Color(1f, 0.95f, 0.65f);
             switch (type)
             {
@@ -429,9 +486,10 @@ namespace LineTacticsArt
                     Flash(hit, 1.1f, Color.white); Shockwave(target, 0.5f, 2.6f, 0.3f, new Color(1f, 0.95f, 0.8f, 0.8f)); Dust(target, 0.6f, 4); break;
                 default:
                     if (unit.isRangedUnit) Fly(muzzle, hit, null, 0.4f, 0.24f, light, 22f);
-                    else Flash(hit, 0.6f, new Color(1f, 1f, 0.9f, 0.8f));
+                    else Impact(hit, Power(unit), HitColor(unit.unitRace));
                     break;
             }
+            if (type == "Giant" || type == "Cavalry" || type == "Gluttony") Impact(hit, Power(unit), HitColor(unit.unitRace));
         }
 
         /// <summary>근접 공격은 무기마다 다른 자국을 남긴다. 따로 정한 것이 없으면 false.</summary>
@@ -595,7 +653,7 @@ namespace LineTacticsArt
                     if (arrived)
                     {
                         Chips(end, 0.28f, 3, Color.Lerp(color, Color.white, 0.5f));
-                        Flash(end, 0.7f, Color.Lerp(color, Color.white, 0.6f));
+                        Impact(end, 0.8f, Color.Lerp(color, new Color(1f, 0.85f, 0.3f), 0.6f));
                         // 불덩이는 터지며 자국을 남긴다.
                         if (color.r > 0.95f && color.g < 0.6f && color.b < 0.3f) { Shockwave(end, 0.5f, 2.4f, 0.3f, color); Scorch(end - View.Up * 0.3f, 1.1f); }
                     }
