@@ -11,7 +11,7 @@ ROOT='/home/user/line_tactics/Assets/LineTacticsArt/Resources/LTArt/Units'
 ANIMS=dict(idle=8,walk=8,attack=10,special=10,death=10,scared=8,flee=8,idle2=12)
 LOOP={'idle','walk','scared','flee','idle2'}
 kit.PAL.update({k:(v,v) for k,v in dict(vred='#b4202c',vred2='#7c1520',plat='#e6ecf5',vgold='#ffc53a',vblack='#2a2434',vpurple='#9a4ff0',vviolet='#d7a8ff',
-    xsnow='#eef8ff',xice='#8fd6ff',xgreen='#2f8a52',sblue='#2456b8',sgreen='#2f9a5c',syellow='#ffd23a',swhite='#fbf7ee',spink='#ff9ab8',smoon='#ffe9a8').items()})
+    xsnow='#eef8ff',xice='#8fd6ff',xgreen='#2f8a52',sblue='#2456b8',sgreen='#2f9a5c',syellow='#ffd23a',swhite='#fbf7ee',spink='#ff9ab8',smoon='#ffe9a8',vhot='#ffe6ff',vorange='#ff8a2a').items()})
 
 def spikes(n,R,h,w,color,z=0.):
     g=[]
@@ -19,12 +19,15 @@ def spikes(n,R,h,w,color,z=0.):
         a=2*pi*i/n; g.append((prism([(-w,0),(w,0),(0,h)],.05,color),(R*S(a),R*C(a),z),Rz(-a)))
     return g
 class Lord(H):
-    size=448; ortho=6.0; cz=1.45; lw=4.6; shadow=.62; hr=.40; skin='base'
+    size=448; ortho=6.0; cz=1.45; lw=4.6; shadow=.62; hr=.40; skin='base'; stage=None; drop=0.
     def gearup(s):
         s.dust=Burst(8,.09,'smoke'); s.sweat=[ball(.075,'xice',sz=1.5,line=.015) for _ in 'ab']; s.arc=Arc(alpha=.8); s.wave=ring('glow',.9,.14,.03); s.kit_()
     def pose(s,anim,u):
         w=2*pi*u; base={'scared':'idle','idle2':'idle','flee':'walk'}.get(anim,anim)
         P=super().pose(base,u)
+        if s.stage is not None:
+            k=s.stage; P['lift']=s.drop; P['lean']=-.1*k; P['head']=V(.12*k,0,.1*S(w)*k)
+            P['off']=V(0,0,.02*S(w)-.02-.22*max(0,1-abs(k-.35)*4)*(s.drop<.05 and k<.99)); P['fL']=V(-s.hw*(1.3+.9*k),.05+.1*k,0); P['fR']=V(s.hw*(1.3+.9*k),-.08*k,0)
         if anim=='scared':   # knees together, shrink back and tremble
             j=.035*S(w*4); P['off']=V(j,-.05,-.13+.012*S(w*2)); P['lean']=-.2; P['head']=V(-.12,0,.25*S(w*2)); P['fL']=V(-.09,.02,0); P['fR']=V(.09,-.06,0)
         if anim=='flee':
@@ -105,6 +108,8 @@ class King(Lord):
         if anim=='special':   # 왕의 깃발
             k=K(u,(0,0),(.35,1),(.8,1),(1,0)); R2=V(.3,.35,1.75); g=g*(1-k)+R2*k; d=d*(1-k)+V(0,0,1)*k; L=L*(1-k)+V(-.55,.3,.75)*k; P['head']=V(.22*k,0,0); P['lean']=-.1*k
         if anim in('scared','flee'): g=R; d=V(.7,-.5,.2); R=g
+        if s.stage is not None:
+            k=s.stage; g=g*(1-k)+V(.74,.3,1.08+.04*S(w))*k; d=d*(1-k)+V(.42,-.05,1)*k; L=L*(1-k)+V(-.62,.3,.8)*k
         if anim=='death': k=K(u,(0,0),(.5,1)); g=g+V(.3,0,.1)*k; d=d*(1-k)+V(1,-.3,.05)*k
         if anim=='idle2' and u<.6: d=V(.15,.25,-1); g=V(.46,.34,1.05)
         s.g,s.d=g,d/np.linalg.norm(d); return (g-s.d*.22 if anim in('attack',) else L),(g if anim not in('scared','flee') else R)
@@ -117,6 +122,7 @@ class King(Lord):
         drop=anim in('scared','flee')
         s.blade.put(s.sc,s.hp[1] if not drop else s.hp[1],frame(s.d,V(0,1,.02)),vis=True)
         k=K(u,(0,0),(.25,1),(.82,1),(1,0)) if anim=='special' else 0
+        if s.stage is not None: k=1. if s.stage>.45 else 0.
         s.flag.put(s.sc,V(-.72,.15,-1.9+1.9*min(1,k)),I3,vis=k>.05)
     def fx2(s,anim,u,P):
         on=anim=='attack' and .5<u<.82; a=getattr(s,'ang',0); s.arc.set(s.sc,V(0,.36,.9),np.eye(3),1.15,2.15,min(2.2,a+2.5*(1 if u<.62 else .8 if u<.72 else .45)),a,on)
@@ -157,11 +163,20 @@ class DemonKing(Lord):
         bl=[(0,1.12),(.34,1.34),(.8,1.30),(1.18,.96),(1.34,.52),(1.02,.86),(.66,1.02),(.3,1.02),(0,.9)]
         sc.add(prism([(x,z) for x,z in bl],.06,'plat' if k=='base' else 'xice' if k=='xmas' else 'swhite')); sc.add(ball(.13,edge),(0,0,1.03)); sc.add(cone(.07,0,.3,bone,n=6),(0,0,1.1))
         s.scythe=sc
-        s.fl=[flamet(fire,.11) for _ in range(9)]; s.aura=[flamet(fire,.16) for _ in range(10)]; s.skulls=[ball(.15,'bone') for _ in range(5)]; s.eyes_=[ball(.035,'vblack',line=0,flat=True) for _ in range(10)]
+        mid,core={'base':('vviolet','vhot'),'seol':('vorange','syellow'),'xmas':('xsnow','swhite')}[k]
+        s.fl=[]; s.aura=[]   # no fire: flat flame shapes read as crude
+        s.skulls=[]
+        for _ in range(4):
+            g=G(); g.add(ball(.19,'bone',sy=.8),(0,0,.04)); g.add(box(.2,.13,.11,'bone'),(0,0,-.17))
+            for x in(-.075,.075): g.add(ball(.052,'vblack',sz=1.15,sy=.4,line=0,flat=True),(x,-.17,.04)); g.add(ball(.02,fire,sy=.4,line=0,flat=True),(x,-.2,.04))
+            g.add(prism([(-.022,0),(.022,0),(0,.045)],.03,'vblack',line=0,flat=True),(0,-.18,-.08))
+            for x in(-.045,0,.045): g.add(box(.012,.02,.07,'vblack',line=0),(x,-.075,-.18))
+            s.skulls.append(g)
     def dress(s,anim,u,P):
         w=2*pi*u; open_={'idle':.45,'walk':.55,'attack':.8,'special':1.0,'flee':.75,'scared':.1,'death':.0,'idle2':.3}[anim]
         beat={'walk':.14,'flee':.3,'special':.12}.get(anim,.06)*S(w*(2 if anim in('flee',) else 1))
         if anim=='death': open_=float(K(u,(0,.45),(.6,0)))
+        if s.stage is not None: open_=.35+.65*s.stage; beat=.09*S(w)
         for i,x in enumerate((-1,1)):
             root=s.ch+s.Rt@V(x*.16,-.3,0)
             def edge(t):
@@ -179,6 +194,8 @@ class DemonKing(Lord):
         if anim=='special':   # 망자의 부름
             k=K(u,(0,0),(.35,1),(.8,1),(1,0)); g=g*(1-k)+V(.1,.4,1.7)*k; d=d*(1-k)+V(0,0,1)*k; L=L*(1-k)+V(-.6,.4,1.55)*k; P['lean']=-.14*k; P['head']=V(.25*k,0,0)
         if anim in('scared','flee'): g=R; d=V(.6,-.6,.35)
+        if s.stage is not None:
+            k=s.stage; g=g*(1-k)+V(.98,.2,1.12+.04*S(w))*k; d=d*(1-k)+V(.42,-.1,1)*k; L=L*(1-k)+V(-.72,.3,1.45+.06*S(w))*k
         if anim=='death': k=K(u,(0,0),(.5,1)); g=g+V(.3,0,-.3)*k; d=d*(1-k)+V(1,-.3,.05)*k
         s.g,s.d,s.n=g,d/np.linalg.norm(d),n
         return (g-s.d*.45 if anim=='attack' else L),g
@@ -191,19 +208,19 @@ class DemonKing(Lord):
         R=np.column_stack([x,np.cross(s.d,x),s.d]); s.scythe.put(sc,s.hp[1],R)
         lit=not(anim=='death' and u>.45)
         for i,t in enumerate(s.fl):
-            q=i/8; base=s.hp[1]+R@V(.08+1.2*q,0,1.34-.75*q*q)
-            t.set([base+V(.07*S(j*5-w*2-i)*j,0,(.3+.1*S(i*2.4+w*2))*j) for j in np.linspace(0,1,8)]); sc.put(t,V(0,0,0),vis=lit and anim not in('scared','flee'))
+            q=i/4; p=s.hp[1]+R@V(.18+1.08*q,0,1.34-.62*q*q)
+            t.put(sc,p+V(0,-.06,0),u*2+i*.29,scale=1-.3*q,vis=lit and anim not in('scared','flee'))
     def fx2(s,anim,u,P):
         sc=s.sc; w=2*pi*u
         on=anim=='attack' and .5<u<.82; a=getattr(s,'ang',0); s.arc.set(sc,V(0,.34,.95),np.eye(3),1.2,2.25,min(2.4,a+2.6*(1 if u<.62 else .8 if u<.72 else .45)),a,on)
         k=K(u,(0,0),(.3,1),(.8,1),(1,0)) if anim=='special' else 0
+        if s.stage is not None: k=.72*s.stage
         for i,t in enumerate(s.aura):
-            q=2*pi*i/10+.3
-            if k>.2: t.set([V(.95*C(q)*(1-.15*j)+.07*S(j*6+u*18+i),.95*S(q)*(1-.15*j),.04+(.7+.3*S(i*2.4+w*2))*k*j) for j in np.linspace(0,1,8)])
-            sc.put(t,V(0,0,0),vis=k>.2)
-        for i,o in enumerate(s.skulls):
-            q=w+i*2*pi/5; p=V(1.25*C(q),1.25*S(q),.2+1.3*k+.1*S(q*2)); sc.put(o,p,vis=k>.2,scale=max(.1,k))
-            for j,x in enumerate((-.055,.055)): sc.put(s.eyes_[i*2+j],p+V(x,-.14,.02),vis=k>.2)
+            q=2*pi*i/8+.3
+            t.put(sc,V(1.02*C(q),1.02*S(q),.04),u*2+i*.37,scale=max(.05,k*(.8+.2*S(i*2.4+w*2))),vis=k>.2)
+        for i,g in enumerate(s.skulls):
+            q=w*.5+i*2*pi/4+.4; p=V(1.3*C(q),1.3*S(q),.5+1.2*k+.1*S(q*3))
+            g.put(sc,p,sc.G.T,vis=k>.3)
 
 class SkyGod(Lord):
     head='ivory'; limb='ivory'; hr=.39; sw=.30; torso=.58; hip=.72; shadow=.5
@@ -243,8 +260,13 @@ class SkyGod(Lord):
         s.tiara=G()
         for o,p,r in spikes(5,.26,.22,.07,trim,.0): s.tiara.add(o,p,r)
         s.tiara.add(torus(.27,.035,trim),(0,0,0))
-        s.orb=[ball(.14,glowc,flat=True,line=.025) for _ in range(3)]; s.big=ball(.34,glowc,flat=True,line=.03); s.beam=Tube(2,.14,glowc,line=.02,flat=True)
-        s.rays=[Tube(2,.05,glowc,line=.012,flat=True) for _ in range(10)]; s.motes=Burst(14,.085,glowc,True)
+        s.orb=[ball(.14,glowc,flat=True,line=.025) for _ in range(3)]
+        s.glint=[angelic.star4(.12,trim if k!='xmas' else 'xice') for _ in range(3)]; s.big=ball(.34,glowc,flat=True,line=.03); s.beam=Tube(2,.14,glowc,line=.02,flat=True)
+        core={'base':'swhite','xmas':'xsnow','seol':'swhite'}[k]; edge={'base':'vgold','xmas':'xice','seol':'spink'}[k]
+        s.rays=[]
+        for i in range(12):
+            L=1.0 if i%2==0 else .62; wd=.13 if i%2==0 else .09
+            s.rays.append((prism([(0,0),(wd,.3*L),(0,L),(-wd,.3*L)],.05,edge,line=.026,flat=True),prism([(0,.07*L),(wd*.45,.3*L),(0,.78*L),(-wd*.45,.3*L)],.07,core,line=0,flat=True))); s.motes=Burst(14,.085,glowc,True)
     def pose(s,anim,u):
         P=super().pose(anim,u); w=2*pi*u
         if anim in('idle','walk','attack','special','idle2'):
@@ -256,6 +278,8 @@ class SkyGod(Lord):
         if anim in('scared','flee'):
             return (V(-.2,.42,1.34),V(.22,.4,1.24)) if anim=='scared' else (V(-.62,.05,1.55+.2*S(w)),V(.62,.05,1.55-.2*S(w)))
         if anim=='attack': k=K(u,(0,0),(.35,1),(.5,0),(1,0)); f=K(u,(0,0),(.35,0),(.52,1),(.8,1),(1,0)); R=R*(1-k-f)+V(.45,-.15,1.55)*k+V(.2,.72,1.2)*f; P['lean']=.2*f-.1*k
+        if s.stage is not None:
+            k=s.stage; return L*(1-k)+V(-.7,.25,1.35+.06*S(w))*k,R*(1-k)+V(.66,.22,1.85+.06*S(w))*k
         if anim=='special': k=K(u,(0,0),(.35,1),(.8,1),(1,0)); R=R*(1-k)+V(.62,.2,1.9)*k; L=L*(1-k)+V(-.62,.2,1.9)*k; P['head']=V(.25*k,0,0)
         if anim=='death': k=K(u,(0,0),(.5,1)); R=R+V(.2,0,.3)*k; L=L+V(-.2,0,.3)*k
         if anim=='idle2':
@@ -282,6 +306,7 @@ class SkyGod(Lord):
             a=w*(3 if anim=='special' else 1)+i*2*pi/3; r=.3+(.45*K(u,(0,0),(.4,1),(.9,1),(1,0)) if anim=='special' else 0)
             p=hand+V(r*C(a),r*S(a),.12*S(a*2)) if anim not in('scared','flee') else s.Hd+V(.6*C(a*3),.6*S(a*3),.5)
             sc.put(o,p,scale=.8+.2*S(w*2+i),vis=not gone)
+            sc.put(s.glint[i],p+sc.G.T@V(0,-.2,.12),sc.G.T@Ry(w+i),scale=.8+.25*S(w*3+i*2),vis=not gone)
         charge=K(u,(0,0),(.42,1),(.5,.8),(.56,0)) if anim=='attack' else 0
         sc.put(s.big,hand,scale=max(.05,charge),vis=charge>.08)
     def fx2(s,anim,u,P):
@@ -291,11 +316,11 @@ class SkyGod(Lord):
         if on: h=(u-.5)*7; s.beam.set([hand+V(0,max(0,h-.9),0),hand+V(0,min(h+.3,2.0),-.2*min(h,1.5))])
         sc.put(s.beam,V(0,0,0),vis=on)
         k=K(u,(0,0),(.3,1),(.85,1),(1,0)) if anim=='special' else 0
-        top=s.ch+V(0,-.3,.5)
-        for i,t in enumerate(s.rays):
-            a=2*pi*i/10+u*2
-            if k>.2: d=V(C(a),0,S(a)); t.set([top+d*(.9+.1*S(u*30+i)),top+d*(.9+.95*k)])
-            sc.put(t,V(0,0,0),vis=k>.2)
+        if s.stage is not None: k=s.stage
+        top=s.ch+s.Rt@V(0,-.55,.55)
+        for i,(edge,core) in enumerate(s.rays):
+            a=2*pi*i/12+u*pi/3; R_=sc.G.T@Ry(a); p=top+R_@V(0,0,.82)
+            for o,dy in((edge,0),(core,-.01)): sc.put(o,p+sc.G.T@V(0,dy,0),R_,scale=max(.05,k*(.95+.08*S(u*25+i))),vis=k>.2)
         s.motes.set(sc,V(0,0,1.0),(u-.45)*1.8,rad=1.0,up=1.4,vis=anim=='death')
 
 LORDS=dict(King=King,DemonKing=DemonKing,SkyGod=SkyGod)

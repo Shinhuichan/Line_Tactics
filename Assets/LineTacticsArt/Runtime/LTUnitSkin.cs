@@ -54,7 +54,7 @@ namespace LineTacticsArt
         SpriteRenderer cargo;
         int load;
         float speed, walkFrame;
-        const float MaxStride = 1.5f; // 화면 한 장에 넘기는 걷기 동작 수의 한도(8장이 한 걸음)
+        const float StridePerSecond = 36f; // 실제 1초에 넘기는 걷기 칸의 한도. 앞뒤 4칸이 닮아서, 빨리 넘기면 발이 멈춘 듯 보인다
         bool walking;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -209,7 +209,7 @@ namespace LineTacticsArt
                 if (speed > (walking ? 0.25f : 0.5f)) movingUntil = now + Mathf.Max(0.12f, dt * 1.5f);
                 // 실제 빠르기에 발을 맞춰 미끄러져 보이지 않게 한다.
                 // 배속에서 한 번에 너무 많이 넘기면 다리가 느리거나 거꾸로 도는 것처럼 보여 끌리는 느낌이 난다.
-                walkFrame += Mathf.Min(MaxStride, dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 2.6f));
+                walkFrame += Mathf.Min(Mathf.Min(1f, Time.unscaledDeltaTime * StridePerSecond), dt * Library.Fps[(int)Anim.Walk] * Mathf.Clamp(speed / 2.5f, 0.6f, 2.6f));
             }
             lastPosition = position;
             bool moving = walking = now < movingUntil;

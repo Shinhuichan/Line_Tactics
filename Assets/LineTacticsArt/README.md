@@ -64,3 +64,7 @@
 
 - 휴머닉 갓과 고름(죽으면 복주머니), 데모닉 도깨비 뿔과 색동 갈기(윷가락), 엔젤릭 족두리와 고름(방패연). 걷기는 어깨춤, 사자춤, 부채춤. 수치 변화 없음.
 - 유닛 `Units/Seol`(`ArtSource/seol.py`), 건물과 길목 건물 `Buildings/Seol`(`ArtSource/seol_bld.py`): 청사초롱, 오방색 깃발, 복주머니, 방패연.
+
+## 대전 준비(VS) 화면 그림
+`Runtime/LTStage.cs`: `Stage.Draw(정사각 영역, 종족, 스킨, 고른 뒤 지난 초, 좌우 뒤집기)`, `Stage.Monarch(...)`(Sprite), `Stage.Backdrop / Vs / Shadow`.
+그림은 `Resources/LTArt/Stage`, 굽기는 `ArtSource/stage.py`(군주 9종), `ArtSource/vsart.py`(VS 글자, 그림자, 배경). 설정 창은 오른쪽.
