@@ -441,13 +441,16 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         return made;
     }
 
-    // 처음부터 주는 거점: 그 자리에서 가장 가까운 빈 자리에 다 지은 채로 놓는다.
-    public BaseController Grant(Vector3 near, string teamTag)
+    // 처음부터 주는 거점: 그 자리를 그 편의 거점 부지로 열고 다 지은 채로 놓는다(부서지면 다시 지을 수 있다).
+    public BaseController Grant(Vector3 at, string teamTag, float scanRange)
     {
-        var spot = GetNearestFreeSpot(near, -1, teamTag);
-        if (spot == null) return null;
+        var spot = new GameObject("StartSpot " + teamTag).AddComponent<ConstructionSpot>();
+        spot.transform.position = at;
+        spot.owner = teamTag;
+        constructionSpots.Add(spot);
         var made = MirrorOutpost(spot, teamTag);
         if (made == null) return null;
+        made.resourceScanRange = scanRange;
         made.isConstructed = true;
         made.currentProgress = 1f;
         made.currentHP = made.maxHP;

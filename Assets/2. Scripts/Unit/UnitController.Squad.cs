@@ -77,7 +77,9 @@ public partial class UnitController
         var slot = SquadOrder();
         if (slot != null) return slot.order == ArmySquads.Order.Retreat && Vector3.Distance(transform.position, slot.point) > 6f;
         var command = Commander;
+        // "나를 지켜라!"에서 시작 자리까지의 후퇴는 호위로 돌아가라는 뜻이라, 싸움을 막지 않는다.
         return command != null && command.retreating && Soldier && !Rallying() && command.currentRallyPoint != null &&
+               !(Protect.Active && command.currentRallyIndex == 0) &&
                Vector3.Distance(transform.position, command.currentRallyPoint.position) > 6f;
     }
 
