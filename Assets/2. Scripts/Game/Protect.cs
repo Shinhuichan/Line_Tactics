@@ -344,7 +344,7 @@ public class Protect : MonoBehaviour
 
     // 군주의 능력치는 그 종족의 튼튼한 병사를 바탕으로 만든다. 그림은 monarch 표시를 보고 그래픽 코드가 입힌다.
     // 국왕은 단단한 몸, 마왕은 강한 한 방, 천신은 원거리 공격으로 갈린다. 내 군주와 마지막 공세의 군주가 같은 값을 쓴다.
-    private static UnitData MonarchData(UnitRace race)
+    public static UnitData MonarchData(UnitRace race)
     {
         var type = race == UnitRace.Demonic ? UnitType.Gluttony : race == UnitRace.Angelic ? UnitType.Warden : UnitType.Swordsman;
         var source = DataOf(type);

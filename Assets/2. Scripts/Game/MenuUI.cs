@@ -170,6 +170,7 @@ public class MenuUI : MonoBehaviour
         Add(list, RoadWorks.DataOf(race), "길목 건물");
         if (race == UnitRace.Angelic) Add(list, Angelic.Wing, "소환물");
         if (race == UnitRace.Demonic) Add(list, BoneArcher(spawn), "소환물");
+        Add(list, Lord(race), "군주");
         // 유닛을 앞에, 건물을 뒤에 모은다. 방향키도 이 순서로 넘어간다.
         var sorted = list.FindAll(e => !IsBuilding(e));
         sorted.AddRange(list.FindAll(IsBuilding));
@@ -186,7 +187,8 @@ public class MenuUI : MonoBehaviour
     private void DrawCodex()
     {
         if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); detailed = PlayerPrefs.GetInt("lt.codex.detail", 0) == 1; }
-        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감", "군주" };
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
+        if (tab >= tabs.Length) tab = 0;
         for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
@@ -195,7 +197,6 @@ public class MenuUI : MonoBehaviour
         }
         if (tab == 3) { DrawUpgrades(); return; }
         if (tab == 4) { DrawDex(); return; }
-        if (tab == 5) { DrawLords(); return; }
 
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
@@ -235,20 +236,19 @@ public class MenuUI : MonoBehaviour
         Draw();
     }
 
-    // ───────── 군주 ─────────
-    private void DrawLords()
+    // 군주는 종족 탭의 유닛 가운데 하나로 보여 준다. 화면에서 고른 것을 알아보도록 한 번만 만든다.
+    private readonly UnitData[] lords = new UnitData[3];
+
+    private UnitData Lord(UnitRace race)
     {
-        Ltk.Text(body, 0f, 60f, 1360f, 34f, "군주는 \"나를 지켜라!\" 모드에만 나옵니다. 조종할 수 없고, 쓰러지면 끝입니다. 기술은 화면 위 단추로 씁니다.", 22f, Ltk.Ink);
-        for (int i = 0; i < 3; i++)
-        {
-            var race = (UnitRace)i;
-            var card = Ltk.Box(body, i * 456f, 106f, 444f, 480f, Ltk.Card).transform;
-            Icon(card, 142f, 16f, 160f, LineTacticsArt.Skins.MonarchPortrait(race, ""));
-            Ltk.Text(card, 20f, 186f, 404f, 44f, $"{Modes.RaceName(i)} {Protect.MonarchName(race)}", 32f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 20f, 242f, 404f, 34f, $"{Protect.SkillName(race)} · 대기 {Protect.SkillCooldown(race):0}초", 26f, Ltk.Purple, TextAlignmentOptions.Center);
-            var about = Ltk.Text(card, 24f, 290f, 396f, 150f, Protect.SkillText(race), 22f, Ltk.Ink, TextAlignmentOptions.Center);
-            about.textWrappingMode = TextWrappingModes.Normal;
-        }
+        if (lords[(int)race] != null) return lords[(int)race];
+        var data = SpawnManager.I != null ? Protect.MonarchData(race) : null;
+        if (data == null) return null;
+        var face = LineTacticsArt.Skins.MonarchPortrait(race, "");
+        if (face != null) data.icon = face;
+        data.description = $"\"나를 지켜라!\" 모드의 {Protect.MonarchName(race)}입니다({Protect.Trait(race)}). 조종할 수 없고, 쓰러지면 끝입니다. 상태 이상에 걸리지 않습니다.\n" +
+                           $"{Protect.SkillName(race)}(대기 {Protect.SkillCooldown(race):0}초): {Protect.SkillText(race)}";
+        return lords[(int)race] = data;
     }
 
     private int dexRace = -1, dexPlan;
@@ -363,7 +363,8 @@ public class MenuUI : MonoBehaviour
         var card = Ltk.Box(body, 676f, 60f, 692f, 690f, Ltk.Card).transform;
         Icon(card, 22f, 22f, 150f, d.icon);
         Ltk.Text(card, 190f, 22f, 300f, 48f, d.unitName, 34f, Ltk.Ink);
-        string guide = entry.kind == "본진" || entry.kind == "확장 거점" ? UnitGuide.Base(entry.kind == "확장 거점", d.race) : UnitGuide.Of(d.type);
+        string guide = entry.kind == "군주" ?
+                $"{d.description.Split('\n')[0]}\n\n기술\n{Protect.SkillName(d.race)} (대기 {Protect.SkillCooldown(d.race):0}초). {Protect.SkillText(d.race)} 화면 위 단추로 씁니다.\n\n버릇\n5분마다 거점 자리를 옮깁니다. 적이 호위보다 많으면 담력이 줄고, 바닥나면 잠깐 달아납니다. 오래 조용하면 심심해서 밖을 돌아다닙니다.\n\n보스\n20분의 마지막 공세에는 내 종족이 아닌 군주 가운데 하나가 적으로 옵니다." : entry.kind == "본진" || entry.kind == "확장 거점" ? UnitGuide.Base(entry.kind == "확장 거점", d.race) : UnitGuide.Of(d.type);
         if (guide != null)
             Ltk.Button(card, 500f, 22f, 170f, 46f, detailed ? "능력치 보기" : "자세한 설명", Ltk.Gold, Ltk.Ink, () => { detailed = !detailed; PlayerPrefs.SetInt("lt.codex.detail", detailed ? 1 : 0); Draw(); }, 20f);
 
@@ -382,7 +383,7 @@ public class MenuUI : MonoBehaviour
             tags.Add(("날개 공격", Ltk.Green));
             tags.Add(("대공 가능", Ltk.Green));
         }
-        else if (entry.kind == "유닛" || entry.kind == "거점 방어" || entry.kind == "소환물")
+        else if (entry.kind == "유닛" || entry.kind == "거점 방어" || entry.kind == "소환물" || entry.kind == "군주")
         {
             tags.Add(d.isRangedUnit ? ("원거리", Ltk.Green) : ("근접", Ltk.Orange));
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
@@ -395,7 +396,7 @@ public class MenuUI : MonoBehaviour
         }
 
         bool building = IsBuilding(entry);
-        string cost = entry.kind == "본진" ? "처음부터 있음" : entry.kind == "소환물" ? "비용과 인구 없음" : $"철 {d.ironCost}   기름 {d.oilCost}";
+        string cost = entry.kind == "군주" ? "\"나를 지켜라!\" 전용" : entry.kind == "본진" ? "처음부터 있음" : entry.kind == "소환물" ? "비용과 인구 없음" : $"철 {d.ironCost}   기름 {d.oilCost}";
         string time = entry.kind == "유닛" ? $"   생산 {GameRules.BuildSeconds(d.type):0}초   인구 {GameRules.Population(d.type)}" : "";
         Ltk.Text(card, 190f, 126f, 480f, 40f, cost + time, 20f, Ltk.Ink);
 
@@ -410,7 +411,7 @@ public class MenuUI : MonoBehaviour
         }
 
         var about = Ltk.Text(card, 22f, 188f, 648f, 110f,
-                             (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + Source(d.type), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+                             (string.IsNullOrEmpty(d.description) ? "설명이 아직 없습니다." : d.description.Replace("\\n", "\n")) + (entry.kind == "군주" ? "" : Source(d.type)), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
         about.textWrappingMode = TextWrappingModes.Normal;
 
         // 막대는 같은 종족의 유닛끼리, 건물끼리 견줘 가장 큰 값을 가득 찬 것으로 본다.
@@ -440,7 +441,7 @@ public class MenuUI : MonoBehaviour
         float max = 0.001f;
         // 무적인 수비병은 체력이 수만으로 적혀 있어 기준에서 뺀다(넣으면 다른 유닛의 막대가 보이지 않는다).
         foreach (var e in all)
-            if (IsBuilding(e) == buildings && !UnitKinds.IsCastle(e.data.type)) max = Mathf.Max(max, value(e.data));
+            if (IsBuilding(e) == buildings && e.kind != "군주" && !UnitKinds.IsCastle(e.data.type)) max = Mathf.Max(max, value(e.data));
         return max;
     }
 
