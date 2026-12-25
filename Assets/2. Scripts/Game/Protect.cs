@@ -43,6 +43,65 @@ public class Protect : MonoBehaviour
         race == UnitRace.Angelic ? "천신 둘레 아군과 천신의 보호막을 가득 채웁니다." :
         "둘레 아군의 공격 속도가 10초 동안 30% 늘어납니다. 곁의 휴머닉은 늘 피해를 20% 덜 받습니다.";
 
+    public static string Trait(UnitRace race) => race == UnitRace.Demonic ? "강한 한 방" : race == UnitRace.Angelic ? "원거리 빛 공격" : "단단한 몸";
+
+    // ───────── 마지막 공세 ─────────
+    // 20분에 내 종족이 아닌 두 군주가 분대를 거느리고 온다. 둘 다 쓰러뜨리면 승리.
+    public bool FinalWave { get; private set; }
+    private readonly List<UnitController> finalLords = new List<UnitController>();
+
+    public int LordsLeft
+    {
+        get
+        {
+            int left = 0;
+            foreach (var u in finalLords)
+                if (u != null && !u.isDead && u.monarch && u.gameObject.activeInHierarchy) left++;
+            return left;
+        }
+    }
+
+    private void Final()
+    {
+        FinalWave = true;
+        var mine = GameManager.I.playerRace;
+        float power = 1f + 0.12f * Level(Now);
+        var names = new List<string>();
+        var open = new List<int>();
+        for (int i = 0; i < ProtectMap.Gates.Length; i++)
+            if (Now >= ProtectMap.GateOpens[i]) open.Add(ProtectMap.Gates[i]);
+        var escort = new[] { UnitType.Swordsman, UnitType.Corpse, UnitType.Warden, UnitType.Spearman, UnitType.Gluttony, UnitType.Archer, UnitType.Harpooner, UnitType.Radiant };
+        for (int r = 0; r < 3; r++)
+        {
+            var race = (UnitRace)r;
+            if (race == mine) continue;
+            int pick = random.Next(open.Count), gate = open[pick];
+            if (open.Count > 1) open.RemoveAt(pick);
+            var lord = Spawn(MonarchData(race), "Enemy", ProtectMap.Nodes[gate]);
+            if (lord == null) continue;
+            int id = ++squadCount;
+            lord.monarch = true;
+            lord.Enlarge(1.6f);
+            lord.protectRole = BOSS;
+            lord.protectSquad = id;
+            lord.protectSince = Now;
+            attackers.Add(lord);
+            finalLords.Add(lord);
+            names.Add(MonarchName(race));
+            foreach (var type in escort)
+            {
+                var data = DataOf(type);
+                if (data == null || Spawn(data, "Enemy", ProtectMap.Nodes[gate], power) is not { } unit) continue;
+                unit.protectRole = CHASE;
+                unit.protectSquad = id;
+                unit.protectSince = Now;
+                attackers.Add(unit);
+            }
+        }
+        ModeStage.Announce("마지막 공세!", $"{string.Join("과 ", names)}이 직접 옵니다. 둘 다 쓰러뜨리면 승리!");
+        if (finalLords.Count > 0) Signals.Raise(Signals.Kind.Wave, finalLords[0].transform.position);
+    }
+
     // 방금 온 원군. 발밑에 고리를 그려 알려 준다.
     public static readonly List<UnitController> Reinforced = new List<UnitController>();
     public static float ReinforcedUntil;
@@ -102,13 +161,22 @@ public class Protect : MonoBehaviour
         if (!warned && PHASE - Now % PHASE <= WARN_AHEAD)
         {
             warned = true;
-            ModeStage.Announce(night ? "곧 날이 밝습니다" : "해가 집니다", $"{(int)WARN_AHEAD}초 뒤 원군이 옵니다. 조금만 버티세요!");
+            if (!FinalWave && Now + WARN_AHEAD + 1f >= REWARD_SECONDS)
+                ModeStage.Announce("마지막 공세가 다가옵니다", $"{(int)WARN_AHEAD}초 뒤 적의 군주들이 옵니다. 원군도 함께 옵니다!");
+            else
+                ModeStage.Announce(night ? "곧 날이 밝습니다" : "해가 집니다", $"{(int)WARN_AHEAD}초 뒤 원군이 옵니다. 조금만 버티세요!");
         }
         if (Night(Now) != night)
         {
             night = !night;
             warned = false;
             RefillEscort();
+        }
+        if (!FinalWave && Now >= REWARD_SECONDS) Final();
+        else if (FinalWave && finalLords.Count > 0 && LordsLeft == 0)
+        {
+            game.OnGameEnd(true);
+            return;
         }
         tick += passed;
         if (tick < 0.25f) return;
@@ -273,20 +341,32 @@ public class Protect : MonoBehaviour
         return unit;
     }
 
-    // 군주의 능력치는 그 종족의 튼튼한 근접 병사를 바탕으로 만든다. 그림은 monarch 표시를 보고 그래픽 코드가 입힌다.
-    private void Summon()
+    // 군주의 능력치는 그 종족의 튼튼한 병사를 바탕으로 만든다. 그림은 monarch 표시를 보고 그래픽 코드가 입힌다.
+    // 국왕은 단단한 몸, 마왕은 강한 한 방, 천신은 원거리 공격으로 갈린다. 내 군주와 마지막 공세의 군주가 같은 값을 쓴다.
+    private static UnitData MonarchData(UnitRace race)
     {
-        var race = GameManager.I.playerRace;
         var type = race == UnitRace.Demonic ? UnitType.Gluttony : race == UnitRace.Angelic ? UnitType.Warden : UnitType.Swordsman;
-        var source = SpawnManager.I.GetUnitDataByType(type);
+        var source = DataOf(type);
         var data = Instantiate(source);
         data.name = data.unitName = MonarchName(race);
-        data.hp = race == UnitRace.Demonic ? 2600f : race == UnitRace.Angelic ? 1500f : 3000f;
+        data.hp = race == UnitRace.Demonic ? 2600f : race == UnitRace.Angelic ? 1500f : 3800f;
         data.shield = race == UnitRace.Angelic ? 2000f : 0f;
-        data.defense = 15f;
-        data.attackDamage = race == UnitRace.Demonic ? 60f : race == UnitRace.Angelic ? 8f : 25f;
+        data.defense = race == UnitRace.Humanic ? 25f : 15f;
+        data.attackDamage = race == UnitRace.Demonic ? 80f : race == UnitRace.Angelic ? 35f : 25f;
+        data.attackCooldown = race == UnitRace.Demonic ? 2f : race == UnitRace.Angelic ? 1.5f : 1f;
+        if (race == UnitRace.Angelic)
+        {
+            data.isRangedUnit = true;
+            data.attackRange = 5f;
+        }
         data.moveSpeed = source.moveSpeed * 0.75f;
         data.isFlyingUnit = false;
+        return data;
+    }
+
+    private void Summon()
+    {
+        var data = MonarchData(GameManager.I.playerRace);
         Monarch = Spawn(data, "Player", Gate + Vector3.up * 3f);
         if (Monarch == null) return;
         Monarch.monarch = true;
@@ -506,6 +586,7 @@ public class Protect : MonoBehaviour
                 if (attackers[i] != null && attackers[i].isDead && attackers[i].protectRole == BOSS) SupportChoices++;
                 attackers.RemoveAt(i);
             }
+        if (FinalWave || t >= REWARD_SECONDS) return; // 마지막 공세 뒤로는 새로 오지 않는다.
         if (t >= bossAt)
         {
             bosses++;
@@ -712,17 +793,18 @@ public class Protect : MonoBehaviour
     public static int Best(int race) => PlayerPrefs.GetInt("lt.protect.best." + race, 0);
     public static bool SkinEarned(int race) => PlayerPrefs.GetInt("lt.skin.seol." + race, 0) > 0;
     public static string Mark(int seconds) =>
-        seconds >= 1800 ? "칭호" : seconds >= 1200 ? "금" : seconds >= 900 ? "은" : seconds >= 600 ? "동" : "";
+        seconds >= 900 ? "은" : seconds >= 600 ? "동" : "";
 
-    public static string Record(int race, int seconds)
+    public static string Record(int race, int seconds, bool won)
     {
         int best = Best(race);
-        bool newly = seconds >= REWARD_SECONDS && !SkinEarned(race);
+        bool newly = won && !SkinEarned(race);
         if (seconds > best) PlayerPrefs.SetInt("lt.protect.best." + race, seconds);
-        if (seconds >= REWARD_SECONDS) PlayerPrefs.SetInt("lt.skin.seol." + race, 1);
+        if (won) PlayerPrefs.SetInt("lt.skin.seol." + race, 1);
         PlayerPrefs.Save();
-        string mark = Mark(seconds);
-        return $"군주가 쓰러졌습니다. {seconds / 60}:{seconds % 60:00} 버팀" + (mark.Length > 0 ? $" · {mark} 표식" : "") +
-               (newly ? " · 설날 스킨 획득" : !SkinEarned(race) && seconds >= 600 ? $" · 설날 스킨까지 {Mathf.CeilToInt((REWARD_SECONDS - seconds) / 60f)}분" : seconds > best ? " · 최고 기록" : "");
+        string mark = won ? "금" : Mark(seconds);
+        string head = won ? $"마지막 공세를 막아 냈습니다!  {seconds / 60}:{seconds % 60:00}" : $"군주가 쓰러졌습니다. {seconds / 60}:{seconds % 60:00} 버팀";
+        return head + (mark.Length > 0 ? $" · {mark} 표식" : "") +
+               (newly ? " · 설날 스킨 획득" : !SkinEarned(race) && seconds >= 600 ? " · 마지막 공세를 막으면 설날 스킨" : !won && seconds > best ? " · 최고 기록" : "");
     }
 }

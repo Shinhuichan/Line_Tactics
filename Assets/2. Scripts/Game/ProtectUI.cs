@@ -47,7 +47,7 @@ public class ProtectUI : MonoBehaviour
         if (!GameSettings.MenuOpen && Input.GetKeyDown(KeyCode.BackQuote)) protect.UseSkill();
 
         status.text = $"{name} 체력 {(int)monarch.currentHP}/{(int)monarch.maxHP} · 담력 {(int)protect.Courage}";
-        plan.text = protect.Fleeing ? "겁을 먹고 달아나는 중" : protect.Wandering ? "심심해서 밖을 돌아다니는 중" :
+        plan.text = protect.FinalWave ? $"마지막 공세! 남은 적 군주 {protect.LordsLeft}명" : protect.Fleeing ? "겁을 먹고 달아나는 중" : protect.Wandering ? "심심해서 밖을 돌아다니는 중" :
             protect.NextShown ? $"{Mathf.CeilToInt(protect.MoveIn)}초 뒤 {ProtectMap.SpotName(protect.NextDestination)}(으)로 행차" :
             "행차: " + ProtectMap.SpotName(protect.Destination);
         skill.text = protect.SkillWait > 0f ? $"{Protect.SkillName(race)} {Mathf.CeilToInt(protect.SkillWait)}초" : Protect.SkillName(race) + Hotkeys.Key("`");

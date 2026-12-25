@@ -220,7 +220,7 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 5, Modes.Running ? $"원정 이어하기 {Modes.Step + 1}/{Modes.STAGES}" : "원정", Ltk.Card, () => Go(Screens.Expedition));
         Mode(panel, 6, "나를 지켜라!", Ltk.Card, () => Go(Screens.Protect));
         RewardAd.Make(panel, 1140f, 120f, 530f, 320f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
-        RewardAd.Make(panel, 1140f, 464f, 530f, 320f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
+        RewardAd.Make(panel, 1140f, 464f, 530f, 320f, RewardAd.Kind.NewYear, "나를 지켜라!", "20분의 마지막 공세 막아내기", NewYearProgress(), NewYearCount() == 3);
         Size(Ltk.Button(panel, 40f, 756f, 205f, 72f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 30f), 30f);
     }
 
@@ -265,7 +265,7 @@ public class LobbyUI : MonoBehaviour
             "낮과 밤이 바뀔 때마다 호위가 채워집니다. 거점을 다 잃어도 끝나지 않습니다.",
             "군주는 5분마다 거점 자리를 옮기며, 조종할 수 없습니다.",
             "겁이 많아 밀리면 달아나고, 심심하면 밖을 돌아다닙니다.",
-            "적은 세 종족이 섞인 분대로 다섯 길목에서 몰려옵니다. 군주가 쓰러지면 끝입니다.",
+            "적은 세 종족이 섞여 다섯 길목에서 옵니다. 20분에 적 군주 둘을 쓰러뜨리면 승리!",
         };
         for (int i = 0; i < rules.Length; i++)
             Ltk.Text(panel, 50f, 100f + i * 44f, 960f, 40f, rules[i], 24f, Ltk.Ink, TextAlignmentOptions.Center);
@@ -277,13 +277,13 @@ public class LobbyUI : MonoBehaviour
                                   () => { Modes.StartProtect(race); StartMode(); }).transform;
             var lord = (UnitRace)i;
             Ltk.Text(card, 10f, 6f, 280f, 40f, $"{Modes.RaceName(i)} {Protect.MonarchName(lord)}", 30f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 48f, 280f, 28f, $"{Protect.SkillName(lord)} (대기 {Protect.SkillCooldown(lord):0}초)", 21f, Ltk.Purple, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 48f, 280f, 28f, $"{Protect.Trait(lord)} · {Protect.SkillName(lord)}", 21f, Ltk.Purple, TextAlignmentOptions.Center);
             var about = Ltk.Text(card, 14f, 78f, 272f, 88f, Protect.SkillText(lord), 18f, Ltk.Ink, TextAlignmentOptions.Center);
             about.textWrappingMode = TextWrappingModes.Normal;
-            Ltk.Text(card, 10f, 170f, 280f, 30f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 170f, 280f, 30f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {(Protect.SkinEarned(i) ? "금" : Protect.Mark(best))}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         Ltk.Button(panel, 380f, 610f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
-        RewardAd.Make(root, 1260f, 150f, 560f, 700f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
+        RewardAd.Make(root, 1260f, 150f, 560f, 700f, RewardAd.Kind.NewYear, "나를 지켜라!", "20분의 마지막 공세 막아내기", NewYearProgress(), NewYearCount() == 3);
     }
 
     private void DrawDaily()

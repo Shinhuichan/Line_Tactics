@@ -164,7 +164,7 @@ public static class Modes
     {
         Result = "";
         if (!Active) return;
-        if (Current == Kind.Protect) { Result = global::Protect.Record(protectRace, seconds); return; }
+        if (Current == Kind.Protect) { Result = global::Protect.Record(protectRace, seconds, won); return; }
         if (Current == Kind.Daily)
         {
             int best = Best(daily.seed);

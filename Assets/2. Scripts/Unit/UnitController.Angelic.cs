@@ -163,7 +163,7 @@ public partial class UnitController
 
         switch (unitType)
         {
-            case UnitType.Warden: TickBlink(); break;
+            case UnitType.Warden: if (!monarch) TickBlink(); break; // 천신은 멀리서 싸운다.
             case UnitType.Phantom: TickPhantom(); break;
             case UnitType.Choir: TickChoir(); break;
             case UnitType.Guardian: ShieldAllies(3f, 8f * Time.deltaTime); break;

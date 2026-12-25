@@ -30,7 +30,7 @@ public class WardrobeUI : MonoBehaviour
         skin == "" || (skin == Skins.Christmas ? Modes.Cleared(r) : Protect.SkinEarned(r));
 
     private static string Condition(string skin) =>
-        skin == Skins.Christmas ? "이 종족으로 원정 완료" : "\"나를 지켜라!\"에서 이 종족으로 20분 버티기";
+        skin == Skins.Christmas ? "이 종족으로 원정 완료" : "\"나를 지켜라!\"에서 이 종족으로 마지막 공세 막아내기";
 
     private static void Changed() => Stamp++;
 
