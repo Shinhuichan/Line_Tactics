@@ -265,7 +265,7 @@ public class LobbyUI : MonoBehaviour
             "낮과 밤이 바뀔 때마다 호위가 채워집니다. 거점을 다 잃어도 끝나지 않습니다.",
             "군주는 5분마다 거점 자리를 옮기며, 조종할 수 없습니다.",
             "겁이 많아 밀리면 달아나고, 심심하면 밖을 돌아다닙니다.",
-            "적은 세 종족이 섞여 다섯 길목에서 옵니다. 20분에 적 군주 둘을 쓰러뜨리면 승리!",
+            "적은 세 종족이 섞여 다섯 길목에서 옵니다. 20분에 오는 적 군주를 쓰러뜨리면 승리!",
         };
         for (int i = 0; i < rules.Length; i++)
             Ltk.Text(panel, 50f, 100f + i * 44f, 960f, 40f, rules[i], 24f, Ltk.Ink, TextAlignmentOptions.Center);

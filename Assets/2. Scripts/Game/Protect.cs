@@ -46,7 +46,7 @@ public class Protect : MonoBehaviour
     public static string Trait(UnitRace race) => race == UnitRace.Demonic ? "강한 한 방" : race == UnitRace.Angelic ? "원거리 빛 공격" : "단단한 몸";
 
     // ───────── 마지막 공세 ─────────
-    // 20분에 내 종족이 아닌 두 군주가 분대를 거느리고 온다. 둘 다 쓰러뜨리면 승리.
+    // 20분에 내 종족이 아닌 두 군주 가운데 하나가 분대를 거느리고 온다. 쓰러뜨리면 승리.
     public bool FinalWave { get; private set; }
     private readonly List<UnitController> finalLords = new List<UnitController>();
 
@@ -66,28 +66,29 @@ public class Protect : MonoBehaviour
         FinalWave = true;
         var mine = GameManager.I.playerRace;
         float power = 1f + 0.12f * Level(Now);
-        var names = new List<string>();
+        string lordName = "";
         var open = new List<int>();
         for (int i = 0; i < ProtectMap.Gates.Length; i++)
             if (Now >= ProtectMap.GateOpens[i]) open.Add(ProtectMap.Gates[i]);
         var escort = new[] { UnitType.Swordsman, UnitType.Corpse, UnitType.Warden, UnitType.Spearman, UnitType.Gluttony, UnitType.Archer, UnitType.Harpooner, UnitType.Radiant };
-        for (int r = 0; r < 3; r++)
+        var race = (UnitRace)(((int)mine + 1 + random.Next(2)) % 3);
+        // 분대 둘이 서로 다른 길목으로 오고, 군주는 첫 분대를 이끈다.
+        for (int s = 0; s < 2; s++)
         {
-            var race = (UnitRace)r;
-            if (race == mine) continue;
             int pick = random.Next(open.Count), gate = open[pick];
             if (open.Count > 1) open.RemoveAt(pick);
-            var lord = Spawn(MonarchData(race), "Enemy", ProtectMap.Nodes[gate]);
-            if (lord == null) continue;
             int id = ++squadCount;
-            lord.monarch = true;
-            lord.Enlarge(1.6f);
-            lord.protectRole = BOSS;
-            lord.protectSquad = id;
-            lord.protectSince = Now;
-            attackers.Add(lord);
-            finalLords.Add(lord);
-            names.Add(MonarchName(race));
+            if (s == 0 && Spawn(MonarchData(race), "Enemy", ProtectMap.Nodes[gate]) is { } lord)
+            {
+                lord.monarch = true;
+                lord.Enlarge(1.6f);
+                lord.protectRole = BOSS;
+                lord.protectSquad = id;
+                lord.protectSince = Now;
+                attackers.Add(lord);
+                finalLords.Add(lord);
+                lordName = MonarchName(race);
+            }
             foreach (var type in escort)
             {
                 var data = DataOf(type);
@@ -98,7 +99,7 @@ public class Protect : MonoBehaviour
                 attackers.Add(unit);
             }
         }
-        ModeStage.Announce("마지막 공세!", $"{string.Join("과 ", names)}이 직접 옵니다. 둘 다 쓰러뜨리면 승리!");
+        ModeStage.Announce("마지막 공세!", $"적의 {lordName}이 직접 옵니다. 쓰러뜨리면 승리!");
         if (finalLords.Count > 0) Signals.Raise(Signals.Kind.Wave, finalLords[0].transform.position);
     }
 
@@ -162,7 +163,7 @@ public class Protect : MonoBehaviour
         {
             warned = true;
             if (!FinalWave && Now + WARN_AHEAD + 1f >= REWARD_SECONDS)
-                ModeStage.Announce("마지막 공세가 다가옵니다", $"{(int)WARN_AHEAD}초 뒤 적의 군주들이 옵니다. 원군도 함께 옵니다!");
+                ModeStage.Announce("마지막 공세가 다가옵니다", $"{(int)WARN_AHEAD}초 뒤 적의 군주가 옵니다. 원군도 함께 옵니다!");
             else
                 ModeStage.Announce(night ? "곧 날이 밝습니다" : "해가 집니다", $"{(int)WARN_AHEAD}초 뒤 원군이 옵니다. 조금만 버티세요!");
         }
