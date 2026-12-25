@@ -89,7 +89,7 @@ public partial class UnitController
             {
                 if (!seg.Occupied) continue;
                 var wall = seg.work;
-                if (wall.unitType != UnitType.Palisade || wall.UnderConstruction || wall.CompareTag(tag)) continue;
+                if (wall.unitType != UnitType.Palisade || wall.CompareTag(tag)) continue; // 완공 전에도 막는다
                 Vector3 rel = p - seg.at, was = barrierFrom - seg.at;
                 float s = rel.x * seg.along.x + rel.y * seg.along.y;
                 float before = was.x * seg.along.x + was.y * seg.along.y;

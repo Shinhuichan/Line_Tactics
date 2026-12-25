@@ -886,7 +886,7 @@ public partial class UnitController : MonoBehaviour
         if (isFlyingUnit) return false;
         foreach (var seg in RoadWorks.Segments)
         {
-            if (!seg.Occupied || seg.work.unitType != UnitType.Palisade || seg.work.UnderConstruction || seg.work.CompareTag(tag)) continue;
+            if (!seg.Occupied || seg.work.unitType != UnitType.Palisade || seg.work.CompareTag(tag)) continue; // 짓는 중인 목책도 막는다
             Vector3 mine = transform.position - seg.at, theirs = target - seg.at;
             float a = mine.x * seg.along.x + mine.y * seg.along.y, b = theirs.x * seg.along.x + theirs.y * seg.along.y;
             if (a * b < 0f && Mathf.Abs(a) < 9f && Mathf.Abs(b) < 9f) return true;
