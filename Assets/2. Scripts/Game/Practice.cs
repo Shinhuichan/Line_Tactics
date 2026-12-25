@@ -108,6 +108,7 @@ public class Practice : MonoBehaviour
         refillAt = Time.time + 3f;
         if (ResourceManager.I != null && !ResourceManager.I.CheckCost(600, 200)) ResourceManager.I.AddResource(600, 200);
         if (step.mark == "foe" && !Cleared && Army() < 3) GiveArmy(10);
+        if ((step.mark == "work" || step.mark == "outpost") && Workers() == 0) Give(Worker(), 2, 0); // 지으러 갈 일꾼
     }
 
     // 다른 코드가 배속을 다시 넣어도 여기서 마지막에 멈춘다.

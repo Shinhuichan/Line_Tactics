@@ -952,6 +952,7 @@ public class GameHUD : MonoBehaviour
             if (b == null || !b.isConstructed || !b.CompareTag("Player")) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(b.transform.position);
             var rect = new Rect(ScreenFit.ToHud(at).x - 85f, ScreenFit.ToHud(at).y - 20f, 170f, 40f);
+            if (Covers(rect)) continue;
             int count = SpawnManager.CastleCount(b);
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
@@ -972,6 +973,7 @@ public class GameHUD : MonoBehaviour
             if (!mine && !RoadWorks.CanBuild("Player", seg)) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at);
             var rect = new Rect(ScreenFit.ToHud(at).x - 60f, ScreenFit.ToHud(at).y - 20f, 120f, 40f);
+            if (Covers(rect)) continue; // 튜토리얼 말풍선 같은 창 위에는 그리지 않는다
             Color old = GUI.color;
             if (rect.Contains(Event.current.mousePosition)) GUI.color = Color.yellow;
             GUI.Box(rect, mine ? "X 철거" : $"▼ {name}");
