@@ -55,11 +55,11 @@ public class FogView : MonoBehaviour
         }
         if (me < 0)
         {
-            if (cover != null) cover.enabled = false;
+            if (cover != null) cover.gameObject.SetActive(false);
             return;
         }
         if (cover == null) Build();
-        cover.enabled = true;
+        cover.gameObject.SetActive(true);
         FogOfWar.Refresh();
 
         string other = me == 0 ? "Enemy" : "Player";
@@ -132,5 +132,33 @@ public class FogView : MonoBehaviour
         cover.sprite = Sprite.Create(texture, new Rect(0, 0, FogOfWar.WIDTH, FogOfWar.HEIGHT), Vector2.zero, 1f);
         cover.transform.position = new Vector3(FogOfWar.Min.x, FogOfWar.Min.y, 0f);
         cover.sortingOrder = 60;
+        Surround();
+    }
+
+    // 지도 밖까지 화면에 들어오면(전체 보기, 넓은 화면) 그 둘레도 같은 어둠으로 덮는다.
+    private const float MARGIN = 300f;
+
+    private void Surround()
+    {
+        var white = new Texture2D(1, 1, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp };
+        white.SetPixel(0, 0, Color.white);
+        white.Apply(false);
+        var square = Sprite.Create(white, new Rect(0, 0, 1, 1), Vector2.zero, 1f);
+        float x = FogOfWar.Min.x, y = FogOfWar.Min.y, w = FogOfWar.WIDTH, h = FogOfWar.HEIGHT;
+        Band(square, x - MARGIN, y - MARGIN, w + MARGIN * 2f, MARGIN); // 아래
+        Band(square, x - MARGIN, y + h, w + MARGIN * 2f, MARGIN);      // 위
+        Band(square, x - MARGIN, y, MARGIN, h);                        // 왼쪽
+        Band(square, x + w, y, MARGIN, h);                             // 오른쪽
+    }
+
+    private void Band(Sprite square, float x, float y, float w, float h)
+    {
+        var band = new GameObject("FogEdge").AddComponent<SpriteRenderer>();
+        band.transform.SetParent(cover.transform, false);
+        band.transform.position = new Vector3(x, y, 0f);
+        band.transform.localScale = new Vector3(w, h, 1f);
+        band.sprite = square;
+        band.color = new Color32(12, 18, 30, (byte)(DARK * 255f));
+        band.sortingOrder = cover.sortingOrder;
     }
 }
