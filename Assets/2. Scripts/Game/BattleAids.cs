@@ -51,6 +51,11 @@ public class BattleAids : MonoBehaviour
             foreach (var u in UnitController.activeUnits)
                 if (u != null && !u.isDead && u.isActiveAndEnabled && Spectator.InShownSquad(u))
                     Ring(u.transform.position, 0.7f, u.CompareTag("Enemy") ? new Color(1f, 0.55f, 0.4f, 0.9f) : new Color(0.45f, 0.75f, 1f, 0.9f));
+        // "나를 지켜라!": 방금 온 원군
+        if (Protect.Active && Time.time < Protect.ReinforcedUntil)
+            foreach (var u in Protect.Reinforced)
+                if (u != null && !u.isDead && u.isActiveAndEnabled)
+                    Ring(u.transform.position, 0.8f + Mathf.PingPong(Time.time, 0.3f), new Color(1f, 0.82f, 0.2f, 0.95f));
         var hovered = UnitController.Hovered;
         if (hovered != null && !hovered.isDead && hovered.isActiveAndEnabled && hovered.roadWork == null && // 길목 건물은 늘 원이 보인다
             !UnitKinds.CannotAttack(hovered.unitType) && hovered.attackRange > 1f &&

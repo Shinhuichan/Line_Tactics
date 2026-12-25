@@ -273,13 +273,16 @@ public class LobbyUI : MonoBehaviour
         for (int i = 0; i < 3; i++)
         {
             int race = i, best = Protect.Best(i);
-            var card = Ltk.Button(panel, 50f + i * 330f, 390f, 300f, 160f, "", Protect.SkinEarned(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            var card = Ltk.Button(panel, 50f + i * 330f, 382f, 300f, 208f, "", Protect.SkinEarned(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                   () => { Modes.StartProtect(race); StartMode(); }).transform;
-            Ltk.Text(card, 10f, 10f, 280f, 46f, Modes.RaceName(i), 36f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 62f, 280f, 34f, Protect.MonarchName((UnitRace)i), 24f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(card, 10f, 104f, 280f, 34f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            var lord = (UnitRace)i;
+            Ltk.Text(card, 10f, 6f, 280f, 40f, $"{Modes.RaceName(i)} {Protect.MonarchName(lord)}", 30f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 48f, 280f, 28f, $"{Protect.SkillName(lord)} (대기 {Protect.SkillCooldown(lord):0}초)", 21f, Ltk.Purple, TextAlignmentOptions.Center);
+            var about = Ltk.Text(card, 14f, 78f, 272f, 88f, Protect.SkillText(lord), 18f, Ltk.Ink, TextAlignmentOptions.Center);
+            about.textWrappingMode = TextWrappingModes.Normal;
+            Ltk.Text(card, 10f, 170f, 280f, 30f, best == 0 ? "기록 없음" : $"최고 {best / 60}:{best % 60:00} {Protect.Mark(best)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         }
-        Ltk.Button(panel, 380f, 600f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Button(panel, 380f, 610f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
         RewardAd.Make(root, 1260f, 150f, 560f, 700f, RewardAd.Kind.NewYear, "나를 지켜라!", "한 종족으로 20분 버티기", NewYearProgress(), NewYearCount() == 3);
     }
 

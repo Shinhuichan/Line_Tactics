@@ -142,12 +142,6 @@ public class ModeStage : MonoBehaviour
             if (p.y < -1100f) p.y = 10f;
             f.anchoredPosition = p;
         }
-        if (Protect.Active && look != last && greeted)
-        {
-            if (look == Look.Dusk) Show("해가 집니다", "곧 밤이 옵니다", null);
-            if (look == Look.Night) Show("밤이 되었습니다", "새 호위가 군주 곁에 모였습니다", null);
-            if (look == Look.Day) Show("날이 밝았습니다", "새 호위가 군주 곁에 모였습니다", null);
-        }
         last = look;
     }
 

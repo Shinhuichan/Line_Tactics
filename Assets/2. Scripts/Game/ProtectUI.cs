@@ -87,11 +87,11 @@ public class ProtectUI : MonoBehaviour
         skill = button.GetComponentInChildren<TextMeshProUGUI>();
 
         var race = GameManager.I.playerRace;
-        string about = race == UnitRace.Demonic ? "망자의 부름: 마왕 곁에 해골병 5기를 부릅니다" :
-            race == UnitRace.Angelic ? "가호: 천신 둘레 아군의 보호막을 가득 채웁니다" :
-            "왕의 깃발: 둘레 아군 공격 속도 30% 증가(10초). 곁의 아군은 늘 피해 감소";
+        string about = $"{Protect.SkillName(race)}: {Protect.SkillText(race)}";
         var hint = Ltk.Text(box.transform, 18f, 86f, 724f, 32f, about, 20f, Ltk.Ink);
-        hint.fontSize = hint.fontSizeMax = 20f;
+        hint.fontSizeMax = 20f;
+        hint.fontSizeMin = 14f;
+        hint.enableAutoSizing = true;
 
         var card = Ltk.Box(root, 0f, 132f, 760f, 96f, Ltk.Card);
         supports = card.gameObject;

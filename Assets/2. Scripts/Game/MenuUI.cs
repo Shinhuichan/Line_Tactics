@@ -186,7 +186,7 @@ public class MenuUI : MonoBehaviour
     private void DrawCodex()
     {
         if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); detailed = PlayerPrefs.GetInt("lt.codex.detail", 0) == 1; }
-        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감", "군주" };
         for (int i = 0; i < tabs.Length; i++)
         {
             int index = i;
@@ -195,6 +195,7 @@ public class MenuUI : MonoBehaviour
         }
         if (tab == 3) { DrawUpgrades(); return; }
         if (tab == 4) { DrawDex(); return; }
+        if (tab == 5) { DrawLords(); return; }
 
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
@@ -232,6 +233,22 @@ public class MenuUI : MonoBehaviour
         int at = Mathf.Max(0, entries.FindIndex(e => e.data == chosen));
         chosen = entries[(at + step + entries.Count) % entries.Count].data;
         Draw();
+    }
+
+    // ───────── 군주 ─────────
+    private void DrawLords()
+    {
+        Ltk.Text(body, 0f, 60f, 1360f, 34f, "군주는 \"나를 지켜라!\" 모드에만 나옵니다. 조종할 수 없고, 쓰러지면 끝입니다. 기술은 화면 위 단추로 씁니다.", 22f, Ltk.Ink);
+        for (int i = 0; i < 3; i++)
+        {
+            var race = (UnitRace)i;
+            var card = Ltk.Box(body, i * 456f, 106f, 444f, 480f, Ltk.Card).transform;
+            Icon(card, 142f, 16f, 160f, LineTacticsArt.Skins.MonarchPortrait(race, ""));
+            Ltk.Text(card, 20f, 186f, 404f, 44f, $"{Modes.RaceName(i)} {Protect.MonarchName(race)}", 32f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 20f, 242f, 404f, 34f, $"{Protect.SkillName(race)} · 대기 {Protect.SkillCooldown(race):0}초", 26f, Ltk.Purple, TextAlignmentOptions.Center);
+            var about = Ltk.Text(card, 24f, 290f, 396f, 150f, Protect.SkillText(race), 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            about.textWrappingMode = TextWrappingModes.Normal;
+        }
     }
 
     private int dexRace = -1, dexPlan;

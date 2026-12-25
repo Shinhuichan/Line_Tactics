@@ -35,6 +35,20 @@ public class Protect : MonoBehaviour
     public static string MonarchName(UnitRace race) => race == UnitRace.Demonic ? "마왕" : race == UnitRace.Angelic ? "천신" : "국왕";
     public static string SkillName(UnitRace race) => race == UnitRace.Demonic ? "망자의 부름" : race == UnitRace.Angelic ? "가호" : "왕의 깃발";
 
+    public static float SkillCooldown(UnitRace race) => race == UnitRace.Demonic ? DEMON_SKILL_COOLDOWN : SKILL_COOLDOWN;
+
+    // 모드에 들어가기 전 화면, 게임 안 안내, 백과사전이 같은 말을 쓴다.
+    public static string SkillText(UnitRace race) =>
+        race == UnitRace.Demonic ? "마왕 곁에 해골병 5기를 불러 호위로 세웁니다." :
+        race == UnitRace.Angelic ? "천신 둘레 아군과 천신의 보호막을 가득 채웁니다." :
+        "둘레 아군의 공격 속도가 10초 동안 30% 늘어납니다. 곁의 휴머닉은 늘 피해를 20% 덜 받습니다.";
+
+    // 방금 온 원군. 발밑에 고리를 그려 알려 준다.
+    public static readonly List<UnitController> Reinforced = new List<UnitController>();
+    public static float ReinforcedUntil;
+    private const float WARN_AHEAD = 30f;
+    private bool warned;
+
     private bool begun;
     public const float BORED_AFTER = 45f, BORED_WARNING = 5f, WANDER = 20f;
     private const float CALM_RANGE = 10f;
@@ -85,9 +99,15 @@ public class Protect : MonoBehaviour
         SkillWait = Mathf.Max(0f, SkillWait - passed);
         Schedule(passed);
         Waves(passed);
+        if (!warned && PHASE - Now % PHASE <= WARN_AHEAD)
+        {
+            warned = true;
+            ModeStage.Announce(night ? "곧 날이 밝습니다" : "해가 집니다", $"{(int)WARN_AHEAD}초 뒤 원군이 옵니다. 조금만 버티세요!");
+        }
         if (Night(Now) != night)
         {
             night = !night;
+            warned = false;
             RefillEscort();
         }
         tick += passed;
@@ -174,7 +194,30 @@ public class Protect : MonoBehaviour
         int alive = 0;
         foreach (var u in UnitController.activeUnits)
             if (u != null && u != Monarch && !u.isDead && u.royal && u.bodyguard && u.CompareTag("Player")) alive++;
-        for (int i = alive; i < ESCORT_REFILL; i++) Guard(Mathf.Min(3, (int)(Now / PHASE)), Monarch.transform.position);
+        Reinforced.Clear();
+        var names = new Dictionary<string, int>();
+        for (int i = alive; i < ESCORT_REFILL; i++)
+        {
+            var before = new HashSet<UnitController>(UnitController.activeUnits);
+            Guard(Mathf.Min(3, (int)(Now / PHASE)), Monarch.transform.position);
+            foreach (var u in UnitController.activeUnits)
+            {
+                if (u == null || before.Contains(u)) continue;
+                Reinforced.Add(u);
+                var data = SpawnManager.I.GetUnitDataByType(u.unitType);
+                string name = data != null ? data.unitName : "병사";
+                names.TryGetValue(name, out int n);
+                names[name] = n + 1;
+            }
+        }
+        string sky = night ? "밤이 되었습니다" : "날이 밝았습니다";
+        if (Reinforced.Count == 0) { ModeStage.Announce(sky, $"호위가 가득 차 있어 원군은 쉬고 있습니다 ({ESCORT_REFILL}명)"); return; }
+        var list = new List<string>();
+        foreach (var pair in names) list.Add($"{pair.Key} {pair.Value}");
+        ReinforcedUntil = Time.time + 8f;
+        ModeStage.Announce($"원군 {Reinforced.Count}명 도착!", $"{sky}. {string.Join(", ", list)} 이(가) {MonarchName(GameManager.I.playerRace)} 곁에 섰습니다");
+        Signals.Mine = true;
+        Signals.Raise(Signals.Kind.Wave, Monarch.transform.position);
     }
 
     private static void Vanish(UnitController u)
