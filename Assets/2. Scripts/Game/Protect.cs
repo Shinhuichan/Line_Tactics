@@ -9,7 +9,7 @@ public class Protect : MonoBehaviour
 {
     public const int CHASE = 0, HARASS = 1, ASSASSIN = 2, BOSS = 3;
     public const float REWARD_SECONDS = 1200f;
-    private const float FIRST_DEPART = 60f, MOVE_EVERY = 240f, NOTICE = 30f;
+    private const float FIRST_DEPART = 60f, MOVE_EVERY = 300f, NOTICE = 30f;
     private const float FIRST_WAVE = 60f, WAVE_SLOW = 75f, WAVE_FAST = 30f;
     private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f;
     private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4, ESCORT_REFILL = 6, START_WORKERS = 3;
