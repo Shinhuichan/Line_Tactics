@@ -146,7 +146,11 @@ public class Protect : MonoBehaviour
 
         Summon();
         for (int i = 0; i < START_ESCORT; i++)
-            if (Ally(0, Gate + Vector3.up * 2f) is { } guard) guard.bodyguard = true;
+            if (Ally(0, Gate + Vector3.up * 2f) is { } guard)
+            {
+                guard.royal = guard.bodyguard = true;
+                guard.squadSlot = -1;
+            }
         Destination = ProtectMap.GATE;
         NextDestination = first;
         MoveIn = FIRST_DEPART;
@@ -333,7 +337,7 @@ public class Protect : MonoBehaviour
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.CompareTag("Player")) Closer(b.transform.position);
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u != Monarch && !u.isDead && ArmySquads.IsArmy(u)) Closer(u.transform.position);
+            if (u != null && u != Monarch && !u.isDead && (u.royal || ArmySquads.IsArmy(u))) Closer(u.transform.position);
         return best;
 
         void Closer(Vector3 p)

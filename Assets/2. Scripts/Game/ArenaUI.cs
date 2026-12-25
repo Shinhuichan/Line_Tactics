@@ -55,12 +55,14 @@ public class ArenaUI : MonoBehaviour
         if (records != null && (Input.GetKeyDown(KeyCode.Escape) && net < 0 || !inLobby)) HideRecords();
         if (stats.Open && (Input.GetKeyDown(KeyCode.Escape) || !inLobby)) stats.Hide();
         bool watching = !inLobby && Arena.Enabled && (Arena.Running || Arena.Played > 0);
-        bool setting = inLobby && LobbyUI.Current == LobbyUI.Screens.Watch && !(Arena.HasNext && Arena.Played > 0);
+        bool solo = LobbyUI.Current == LobbyUI.Screens.Solo;
+        bool setting = inLobby && (solo || LobbyUI.Current == LobbyUI.Screens.Watch) && !(Arena.HasNext && Arena.Played > 0);
         lobby.gameObject.SetActive(setting);
-        if (!setting) shown = shown == "lobby" ? "" : shown;
+        string page = $"lobby|{solo}|{Challenge.Current}|{Practice.Current}";
+        if (!setting) shown = shown.StartsWith("lobby") ? "" : shown;
         // 결과 창 위의 단추와 겹치므로 결과가 펼쳐진 동안은 감춘다.
         score.gameObject.SetActive(watching && !GameSettings.WindowOpen && !GameHUD.ResultOpen);
-        if (inLobby) { if (setting && shown != "lobby") DrawLobby(); return; }
+        if (inLobby) { if (setting && shown != page) { DrawLobby(); shown = page; } return; }
         if (watching && timer <= 0f) { timer = 0.5f; DrawScore(); }
     }
 
@@ -74,6 +76,7 @@ public class ArenaUI : MonoBehaviour
         Arena.Enabled = PlayerPrefs.GetInt("lt.arena", 0) == 1;
         Arena.MyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.myrace", -1), -1, 2);
         Arena.EnemyRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.race", -1), -1, 2);
+        Arena.SoloRace = Mathf.Clamp(PlayerPrefs.GetInt("lt.solo.race", -1), -1, 2);
         Arena.Games = Mathf.Max(1, PlayerPrefs.GetInt("lt.arena.games", 1));
         Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
         for (int t = 0; t < 2; t++)
@@ -89,6 +92,7 @@ public class ArenaUI : MonoBehaviour
         PlayerPrefs.SetInt("lt.arena", Arena.Enabled ? 1 : 0);
         PlayerPrefs.SetInt("lt.arena.myrace", Arena.MyRace);
         PlayerPrefs.SetInt("lt.arena.race", Arena.EnemyRace);
+        PlayerPrefs.SetInt("lt.solo.race", Arena.SoloRace);
         PlayerPrefs.SetInt("lt.arena.games", Arena.Games);
         PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
         for (int t = 0; t < 2; t++)
@@ -203,15 +207,6 @@ public class ArenaUI : MonoBehaviour
         return true;
     }
 
-    public static void OpenSeats()
-    {
-        if (instance == null || instance.canvas == null) return;
-        instance.HideRecords();
-        instance.direct = true;
-        instance.seat = 1;
-        instance.DrawSeats();
-    }
-
     private void DrawSeats()
     {
         if (records != null) Destroy(records.gameObject);
@@ -231,8 +226,8 @@ public class ArenaUI : MonoBehaviour
     private void DrawLobby()
     {
         SaveChoices(); // 고를 때마다 다시 그리므로 여기서 저장한다
-        shown = "lobby";
-        direct = false;
+        direct = LobbyUI.Current == LobbyUI.Screens.Solo;
+        if (direct) { DrawSolo(); return; }
         Ltk.Clear(lobby);
         if (!LaneMap.Team && seat % 2 == 1) seat--;
         var panel = Ltk.Box(lobby, 0f, 0f, 440f, 880f, Ltk.Paper).transform;
@@ -277,6 +272,63 @@ public class ArenaUI : MonoBehaviour
         Ltk.Text(panel, 10f, 838f, 420f, 32f, "BOT의 전략은 항상 무작위입니다", 20f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
+    // 플레이어 대 BOT: 내 종족과 BOT의 종족·난이도. 2대2는 BOT 세 자리를 탭으로 고른다.
+    private void DrawSolo()
+    {
+        Ltk.Clear(lobby);
+        bool special = Practice.Active || Challenge.Active;
+        var panel = Ltk.Box(lobby, 0f, 0f, 440f, 880f, Ltk.Paper).transform;
+        string title = Practice.Active ? "연습 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT";
+        Ltk.Text(panel, 10f, 12f, 420f, 44f, title, 32f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (special) Ltk.Text(panel, 14f, 56f, 412f, 66f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.All[Challenge.Current].rule, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+
+        Ltk.Text(panel, 14f, 126f, 412f, 30f, "내 종족", 24f, Ltk.Blue);
+        RaceRow(panel, 160f, Arena.SoloRace, value => { Arena.SoloRace = value; DrawLobby(); });
+
+        float y = 222f;
+        if (LaneMap.Team)
+        {
+            if (seat < 1) seat = 1;
+            for (int i = 1; i < 4; i++)
+            {
+                int s = i;
+                string who = s == 1 ? Sides.Color(0) + " BOT" : $"{Sides.Color(1)} BOT {s - 1}";
+                Ltk.Button(panel, 10f + (i - 1) * 142f, y, 136f, 54f, who, seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
+                           () => { seat = s; DrawLobby(); }, 22f);
+            }
+            y += 62f;
+        }
+        else seat = 2; // 상대 BOT
+        Ltk.Text(panel, 14f, y, 412f, 30f, LaneMap.Team ? (seat == 1 ? Sides.Color(0) + " BOT (팀원)" : $"{Sides.Color(1)} BOT {seat - 1}") : Sides.Color(1) + " BOT", 24f, seat < 2 ? Ltk.Blue : Ltk.Red);
+        if (Challenge.EnemyRace >= 0) Ltk.Text(panel, 14f, y + 34f, 412f, 48f, $"상대 {Challenge.StageName} ({Challenge.Stage + 1}/3)", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        else RaceRow(panel, y + 34f, RaceOf(seat), value => { SetRace(value); DrawLobby(); });
+        if (Practice.Active) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "적은 공격하지 않습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        else if (Challenge.EasyEnemy) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "난이도는 쉬움으로 고정입니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        else for (int i = 0; i < 3; i++)
+        {
+            var level = (Difficulty.Level)i;
+            Ltk.Button(panel, 10f + i * 142f, y + 88f, 136f, 48f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { SetLevel(level); DrawLobby(); }, 22f);
+        }
+
+        if (!special)
+            Ltk.Button(panel, 10f, 450f, 420f, 56f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, LobbyUI.ToggleMap, 24f);
+        if (LaneMap.Team) Ltk.Text(panel, 14f, 516f, 412f, 140f, "위·아래 왕성 중 내 자리는 판마다 무작위이고 아군 BOT과 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
+        Ltk.Button(panel, 10f, 670f, 420f, 92f, "게임 시작", Ltk.Gold, Ltk.Ink, LobbyUI.StartSolo, 36f);
+        Ltk.Button(panel, 10f, 772f, 420f, 56f, "← 뒤로", Ltk.Card, Ltk.Ink, () => LobbyUI.Back(), 26f);
+        if (!Practice.Active) Ltk.Text(panel, 10f, 838f, 420f, 32f, "BOT의 전략은 항상 무작위입니다", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+    }
+
+    private static void RaceRow(Transform panel, float y, int chosen, System.Action<int> pick)
+    {
+        string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
+        for (int i = 0; i < 4; i++)
+        {
+            int value = i - 1;
+            Ltk.Button(panel, 10f + i * 106f, y, 100f, 48f, races[i], chosen == value ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => pick(value), 22f);
+        }
+    }
+
     // 한 자리의 종족 네 칸과 난이도 세 칸
     private void SideChoice(Transform panel, int s, float y)
     {
@@ -299,7 +351,6 @@ public class ArenaUI : MonoBehaviour
     private void Redrawn()
     {
         if (net >= 0) { NetBots.Save(); DrawSeats(); }
-        else if (direct) { SaveChoices(); DrawSeats(); }
         else DrawLobby();
     }
 

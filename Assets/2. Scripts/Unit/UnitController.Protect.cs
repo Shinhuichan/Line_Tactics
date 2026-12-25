@@ -6,6 +6,7 @@ public partial class UnitController
     [System.NonSerialized] public bool monarch;
     [System.NonSerialized] public int protectRole = -1;   // 적 부대: Protect.CHASE, HARASS, ASSASSIN, BOSS
     [System.NonSerialized] public bool bodyguard;         // 처음에 받은 호위병(해골 부름 포함)만 군주를 따라다닌다
+    [System.NonSerialized] public bool royal;             // 처음에 받은 호위대: 플레이어가 조종하지 못하고 늘 군주를 따른다
     [System.NonSerialized] public float protectPower = 1f; // 적의 체력과 공격 배수
     [System.NonSerialized] public float shelterBan;        // 이때까지 건물에 다시 숨지 못한다
     private bool protectScaled;
@@ -16,6 +17,7 @@ public partial class UnitController
         monarch = false;
         protectRole = -1;
         bodyguard = false;
+        royal = false;
         protectPower = 1f;
         shelterBan = 0f;
     }
@@ -27,9 +29,10 @@ public partial class UnitController
         transform.localScale = Vector3.one * scale;
     }
 
-    // 호위병은 명령이 없으면 군주를 따라다닌다. 생산한 병력은 평소처럼 거점 명령을 따른다.
+    // 호위대(royal)는 늘, 해골 부름(bodyguard)은 명령이 없으면 군주를 따라다닌다. 생산한 병력은 평소처럼 거점 명령을 따른다.
     private bool Escorting()
     {
+        if (royal) return Protect.Active && CompareTag("Player");
         if (!Protect.Active || !bodyguard || !CompareTag("Player") || !ArmySquads.IsArmy(this) || SquadOrder() != null || Rallying()) return false;
         var command = Commander;
         // 전체 명령으로 앞의 지점에 보냈으면 그 명령이 먼저다. 시작 자리로 후퇴시키면 다시 호위한다.

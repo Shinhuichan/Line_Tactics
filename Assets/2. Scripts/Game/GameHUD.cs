@@ -811,30 +811,6 @@ public class GameHUD : MonoBehaviour
 
     // ───────── 화면 ─────────
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
-    private void DrawDifficulty(float width)
-    {
-        if (GameSettings.MenuOpen) return; // 설정 창 위에 겹쳐 그리지 않는다
-        float left = (width - 700) * 0.5f;
-        GUI.Box(new Rect(left, 16, 700, 108), "");
-        GUI.Label(new Rect(left + 14, 28, 100, 30), "난이도");
-        for (int i = 0; i < 3; i++)
-        {
-            var level = (Difficulty.Level)i;
-            string label = (Difficulty.Current == level ? "▶ " : "") + Difficulty.Name(level);
-            if (HudBlock.Button(new Rect(left + 120 + i * 190, 22, 182, 44), label)) Difficulty.Current = level;
-        }
-        // 상대 종족도 고른다. 봇 대 봇 관전은 왼쪽 판의 설정을 따른다.
-        if (Arena.Enabled) return;
-        GUI.Label(new Rect(left + 14, 78, 100, 30), $"{Sides.Color(1)} 종족");
-        for (int i = -1; i < 3; i++)
-        {
-            string label = (Arena.DirectEnemy == i ? "▶ " : "") + (i < 0 ? "무작위" : RaceName((UnitRace)i));
-            if (!HudBlock.Button(new Rect(left + 120 + (i + 1) * 142, 72, 136, 44), label)) continue;
-            Arena.DirectEnemy = i;
-            PlayerPrefs.SetInt("lt.enemy", i);
-        }
-    }
-
     private void OnGUI()
     {
         if (VersusIntro.Holding) return; // IMGUI는 시작 연출 위에 그려지므로 그동안 감춘다
@@ -851,7 +827,7 @@ public class GameHUD : MonoBehaviour
         float width = ScreenFit.Safe.width / scale;
         HudBlock.Begin();
         if (GameManager.I.IsGameOver) { DrawResult(width); return; }
-        if (!GameManager.I.isGameStarted) { if (LobbyUI.Current == LobbyUI.Screens.Solo) DrawDifficulty(width); return; }
+        if (!GameManager.I.isGameStarted) return;
 
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
@@ -867,7 +843,7 @@ public class GameHUD : MonoBehaviour
 
         DrawSituation(width);
         DrawSpeedBar(width);
-        guideHeight = !Spectator.Active && !Versus.Active && !helpOpen && !notebook ? FirstGuide.Draw(width, 66f) : 0f;
+        guideHeight = !Spectator.Active && !Versus.Active && !Protect.Active && !helpOpen && !notebook ? FirstGuide.Draw(width, 66f) : 0f;
         DrawAlerts();
         DrawPlacement(width);
         DrawWorkPlacement(width);
@@ -1370,6 +1346,8 @@ public class GameHUD : MonoBehaviour
         if (upgradeWindow != null && upgradeWindow.uiPanel != null && upgradeWindow.uiPanel.activeSelf) return;
 
         float y = Arena.Enabled && Arena.Played + (Arena.Running ? 1 : 0) > 0 ? 114f : 66f + guideHeight; // 대결 현황판이나 첫 게임 안내 아래
+        float protectPanel = ProtectUI.Bottom;
+        if (protectPanel > 0f) y = Mathf.Max(y, (protectPanel - (Screen.height - ScreenFit.Safe.yMax)) / scale + 6f); // "나를 지켜라!" 안내 판 아래
         // 지도를 덜 가리도록 최신 세 줄만 6초 동안 보여 준다.
         int older = alerts.FindAll(a => Time.unscaledTime - a.time <= 6f).Count - 3;
         int closed = -1;

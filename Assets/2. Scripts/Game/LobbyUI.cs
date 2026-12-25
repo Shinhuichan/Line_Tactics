@@ -92,6 +92,7 @@ public class LobbyUI : MonoBehaviour
         {
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
+            if (Current == Screens.Solo) { StartSolo(); return; }
         }
         string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + ProfileUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
         if (key != shown) { shown = key; Draw(); }
@@ -132,25 +133,9 @@ public class LobbyUI : MonoBehaviour
     {
         Clear();
 
-        if (Current == Screens.Solo)
-        {
-            Ltk.Button(root, 30f, 30f, 180f, 56f, "← 뒤로", Ltk.Paper, Ltk.Ink, () => Back(), 24f);
-            var tip = Ltk.Box(root, 30f, 100f, 420f, 128f, Ltk.Paper).transform;
-            Ltk.Text(tip, 16f, 8f, 390f, 36f, Practice.Active ? "연습 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT", 28f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 48f, 390f, 32f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.Active ? Challenge.All[Challenge.Current].rule : "종족 카드를 누르면 시작합니다", 20f, Ltk.Ink);
-            Ltk.Text(tip, 16f, 84f, 390f, 32f, SoloSummary(), 20f, Ltk.Purple);
-            if (!Practice.Active && !Challenge.Active)
-            {
-                Ltk.Button(root, 1470f, 100f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
-                if (LaneMap.Team) Ltk.Button(root, 1470f, 304f, 420f, 56f, $"BOT 설정 ({Sides.Color(0)} 1 · {Sides.Color(1)} 2)", Ltk.Card, Ltk.Ink, ArenaUI.OpenSeats, 24f);
-                if (LaneMap.Team) Ltk.Text(Ltk.Box(root, 1470f, 172f, 420f, 124f, Ltk.Paper).transform, 16f, 8f, 390f, 108f, "위·아래 왕성 중 내 자리는 판마다 무작위이고 아군 BOT과 자원은 따로입니다. 업그레이드는 함께 씁니다. 왕성 둘이 모두 무너지면 집니다.", 20f, Ltk.Ink);
-            }
-            return;
-        }
-
         // 첫 화면은 로비 그림을 그대로 보이고, 방식 고르기와 설정 화면에는 흐린 전장 그림을 깐다.
         bool art = Current == Screens.Home && LayPicture();
-        bool laid = Current == Screens.Home ? art : Current == Screens.Watch ? LayBackdrop("LTArt/Stage/backdrop") : LayBackdrop("LTArt/World/menu_bg");
+        bool laid = Current == Screens.Home ? art : Current == Screens.Watch || Current == Screens.Solo ? LayBackdrop("LTArt/Stage/backdrop") : LayBackdrop("LTArt/World/menu_bg");
         if (!laid)
         {
             var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.11f, 0.13f, 0.15f, 1f), false).rectTransform;
@@ -159,7 +144,7 @@ public class LobbyUI : MonoBehaviour
             back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
         }
 
-        if (Current == Screens.Watch) { VsStage.Make(root); return; } // 오른쪽 설정 창은 ArenaUI가 그린다
+        if (Current == Screens.Watch || Current == Screens.Solo) { VsStage.Make(root); return; } // 오른쪽 설정 창은 ArenaUI가 그린다
 
         if (Current == Screens.Challenges) { DrawChallenges(); return; }
         if (Current == Screens.Courses) { DrawCourses(); return; }
@@ -658,6 +643,14 @@ public class LobbyUI : MonoBehaviour
         Arena.MateRace[0] = Arena.MateRace[1] = Arena.MatePlan[0] = Arena.MatePlan[1] = -1;
         ArenaUI.Redraw();
         edits++;
+    }
+
+    internal static void StartSolo()
+    {
+        string race = Arena.SoloRace == 0 ? "Humanic" : Arena.SoloRace == 1 ? "Demonic" : Arena.SoloRace == 2 ? "Angelic" : "Random";
+        var cards = FindFirstObjectByType<RaceSelectionUI>();
+        if (cards != null) cards.OnClickRace(race);
+        else GameManager.I.SelectRaceAndStart(race);
     }
 
     internal static void StartWatch()
