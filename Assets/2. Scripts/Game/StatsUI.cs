@@ -172,10 +172,10 @@ public class StatsUI : MonoBehaviour
             bool done = Achievements.Has(e.id);
             // 두 줄 세로로: 왼쪽을 채우고 오른쪽으로 넘어간다.
             int half = (Achievements.All.Length + 1) / 2;
-            var line = Ltk.Box(window, 20f + (i / half) * 685f, 130f + (i % half) * 56f, 675f, 52f, done ? Ltk.Gold : Ltk.Shade).transform;
-            Ltk.Text(line, 14f, 8f, 180f, 36f, e.name, 22f, Ltk.Ink);
-            Ltk.Text(line, 200f, 4f, 375f, 44f, e.how, 19f, Ltk.Ink).textWrappingMode = TextWrappingModes.Normal;
-            Ltk.Text(line, 580f, 8f, 82f, 36f, done ? "달성" : "-", 20f, Ltk.Ink, TextAlignmentOptions.Right);
+            var line = Ltk.Box(window, 20f + (i / half) * 685f, 128f + (i % half) * 50f, 675f, 46f, done ? Ltk.Gold : Ltk.Shade).transform;
+            Ltk.Text(line, 14f, 5f, 180f, 36f, e.name, 22f, Ltk.Ink);
+            Ltk.Text(line, 200f, 2f, 375f, 42f, e.how, 19f, Ltk.Ink).textWrappingMode = TextWrappingModes.Normal;
+            Ltk.Text(line, 580f, 5f, 82f, 36f, done ? "달성" : "-", 20f, Ltk.Ink, TextAlignmentOptions.Right);
         }
     }
 

@@ -1243,10 +1243,10 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(left + 189f, 492f, B, 50f), "환경설정")) MenuUI.ToggleSettings();
         if (HudBlock.Button(new Rect(left + 378f, 492f, B, 50f), "백과사전")) MenuUI.ToggleCodex();
         // 봇 대 봇 관전에는 항복할 편이 없다.
-        if (!Arena.Enabled && HudBlock.Button(new Rect(left, 548f, 277f, 50f), surrenderArmed ? "한 번 더: 항복" : "항복"))
+        if (!Arena.Enabled && HudBlock.Button(new Rect(left, 548f, 277f, 50f), surrenderArmed ? (LaneMap.Team ? "한 번 더: 찬성" : "한 번 더: 항복") : LaneMap.Team ? "항복 투표" : "항복"))
         {
             if (!surrenderArmed) { surrenderArmed = true; leaveArmed = false; }
-            else { surrenderArmed = false; SurrenderCare.Give("Player"); }
+            else { surrenderArmed = false; SurrenderCare.Ask("Player"); }
         }
         float x = Arena.Enabled ? left + 141f : left + 283f;
         if (HudBlock.Button(new Rect(x, 548f, 277f, 50f), leaveArmed ? "한 번 더: 로비로 나가기" : "로비로"))
@@ -1284,9 +1284,9 @@ public class GameHUD : MonoBehaviour
         if ((!Spectator.Active || TeamOut.Watching) && !Arena.Enabled && Playing) // 2대2에서 탈락해 지켜볼 때도 항복할 수 있다
         {
             bool armed = Time.unscaledTime < giveUpUntil;
-            if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 122f, 10f, 80f, Bar), armed ? "확인?" : "항복"))
+            if (HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 122f, 10f, 80f, Bar), armed ? (LaneMap.Team ? "찬성?" : "확인?") : LaneMap.Team ? "항복표" : "항복"))
             {
-                if (armed) SurrenderCare.Give("Player");
+                if (armed) SurrenderCare.Ask("Player");
                 giveUpUntil = armed ? -1f : Time.unscaledTime + 4f;
             }
         }
@@ -1432,7 +1432,8 @@ public class GameHUD : MonoBehaviour
         string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
         string headline = watched ? (win ? "내 편 승리" : "적 편 승리") : win ? "승리: 적 본진을 파괴했습니다" : "패배: 아군 본진이 파괴되었습니다";
         if (SurrenderCare.Who != null && !Versus.Active)
-            headline = watched ? (win ? "내 편 승리 (적이 항복)" : "적 편 승리 (내 편이 항복)") : win ? "승리: 적이 항복했습니다" : "패배: 항복했습니다";
+            headline = watched ? (win ? "내 편 승리 (적이 항복)" : "적 편 승리 (내 편이 항복)") : win ? "승리: 적이 항복했습니다"
+                : SurrenderCare.Voted ? "패배: 투표로 항복 (BOT 팀원 찬성)" : "패배: 항복했습니다";
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
         if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";

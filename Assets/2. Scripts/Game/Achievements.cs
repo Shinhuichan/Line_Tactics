@@ -31,6 +31,12 @@ public static class Achievements
         new Entry("razer", "길 열기", "한 판에서 적 길목 건물 3개 부수기"),
         new Entry("veteran", "백전노장", "한 판에서 적 200기 처치"),
         new Entry("builder", "길 위의 건축가", "한 판에서 길목 건물 4개 짓기"),
+        new Entry("team_win", "첫 전우", "2대2에서 첫 승리"),
+        new Entry("team_intact", "낙오자 없이", "2대2에서 두 자리 모두 살아남아 승리"),
+        new Entry("team_alone", "홀로 남아", "2대2에서 한 자리가 탈락하고도 승리"),
+        new Entry("team_fast", "번개 협공", "2대2에서 10분 안에 승리"),
+        new Entry("team_mixed", "서로 다른 깃발", "2대2에서 팀원과 다른 종족으로 승리"),
+        new Entry("team_hard", "어깨를 나란히", "적 BOT 둘 다 어려움인 2대2에서 승리"),
     };
 
     private static readonly string[][] DOCTRINES =
@@ -91,6 +97,20 @@ public static class Achievements
         if (me.works >= 4) Grant("builder");
     }
 
+    // 직접 지휘한 2대2 판. 두 자리의 수치가 합쳐지므로 1대1 업적과 따로 둔다.
+    public static void EvaluateTeam(bool won, int seconds)
+    {
+        if (!won) return;
+        bool lostSeat = TeamOut.Main("Player") || TeamOut.Mate("Player");
+        Grant("team_win");
+        Grant(lostSeat ? "team_alone" : "team_intact");
+        if (seconds <= 600) Grant("team_fast");
+        var mate = TeamMate.Of("Player");
+        if (mate != null && mate.Race != GameManager.I.playerRace) Grant("team_mixed");
+        if (Difficulty.Of(1) == Difficulty.Level.Hard && Arena.MateLevels[1] == Difficulty.Level.Hard) Grant("team_hard");
+        PlayerPrefs.Save();
+    }
+
     // 전략 도감에 기록한 다음에 부른다.
     public static void Strategist()
     {
@@ -101,7 +121,7 @@ public static class Achievements
     // 경기 도중에 채운 업적은 바로 알려 준다.
     public static void Progress()
     {
-        if (Arena.Enabled || Versus.Active || Challenge.Active || Practice.Active || Modes.Active) return;
+        if (Arena.Enabled || Versus.Active || Challenge.Active || Practice.Active || Modes.Active || LaneMap.Team) return;
         var me = MatchStats.Sides[0];
         int before = Fresh.Count;
         if (me.peakOutposts >= 4) Grant("outposts");

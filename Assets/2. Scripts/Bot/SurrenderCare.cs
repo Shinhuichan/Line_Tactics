@@ -20,8 +20,23 @@ public static class SurrenderCare
 
     public static void Reset()
     {
+        SurrenderVote.Reset();
+        Voted = false;
         Who = null;
         since[0] = since[1] = -1f;
+    }
+
+    // 사람 혼자 BOT 팀원과 하는 2대2는 투표가 그 자리에서 가결된다.
+    public static bool Voted { get; private set; }
+
+    public static void Ask(string team)
+    {
+        if (LaneMap.Team)
+        {
+            if (!SurrenderVote.Cast(team, false, false, UnityEngine.Time.unscaledTime)) return;
+            Voted = true;
+        }
+        Give(team);
     }
 
     public static void Give(string team)
@@ -29,7 +44,7 @@ public static class SurrenderCare
         var game = GameManager.I;
         if (game == null || !game.isGameStarted || game.IsGameOver) return; // 팀전에서 항복하면 편 전체가 진다
         Who = team;
-        MatchStats.Note(team == "Player" ? 0 : 1, "항복");
+        MatchStats.Note(team == "Player" ? 0 : 1, Voted ? "항복 (투표 2:0, BOT 팀원 찬성)" : "항복");
         game.OnGameEnd(team != "Player");
     }
 
