@@ -1638,6 +1638,10 @@ public class GameHUD : MonoBehaviour
             return;
         }
         if (!Versus.Active && Replay.Available && HudBlock.Button(new Rect(box.x, box.y - 44f, 260f, 38f), "이 경기 다시 보기")) Replay.Play();
+        // 이번 판의 상세 기록은 끝날 때 저장된다. PC에서는 그 폴더를 바로 연다.
+        if (MatchExport.LastPath != null && !Application.isMobilePlatform &&
+            HudBlock.Button(new Rect(box.x + 290f, box.y - 44f, 290f, 38f), "상세 기록 파일 열기"))
+            Application.OpenURL(new System.Uri(MatchExport.Folder).AbsoluteUri);
         if (Versus.Active)
         {
             if (HudBlock.Button(new Rect(box.xMax - 150f, box.y - 44f, 150f, 38f), "전장 보기")) resultFolded = true;

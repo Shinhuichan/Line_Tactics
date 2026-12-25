@@ -31,7 +31,7 @@ public class StatsUI : MonoBehaviour
         for (int i = 0; i < TABS.Length; i++)
         {
             int value = i;
-            Ltk.Button(window, 260f + i * 140f, 20f, 132f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; Show(canvas); }, 22f);
+            Ltk.Button(window, 260f + i * 140f, 20f, 132f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { tab = value; confirming = false; Show(canvas); }, 22f);
         }
         if (tab < 2)
             for (int i = 0; i < WHO.Length; i++)
@@ -70,14 +70,30 @@ public class StatsUI : MonoBehaviour
         }, 22f);
         Ltk.Button(window, 290f, 798f, 200f, 46f, "폴더 열기", Ltk.Card, Ltk.Ink,
                    () => Application.OpenURL(new System.Uri(StatsDatabase.Folder).AbsoluteUri), 22f);
-        Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 새로 시작" : "새로 기록하기", confirming ? Ltk.Red : Ltk.Shade,
+        if (tab == 3) // 업적 탭에서는 업적만 되돌린다
+            Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 지움" : "업적 초기화", confirming ? Ltk.Red : Ltk.Shade,
+                       confirming ? Ltk.Cream : Ltk.Ink, () =>
+            {
+                if (confirming) { Achievements.Reset(); note = "업적을 처음으로 되돌렸습니다."; }
+                confirming = !confirming;
+                Show(canvas);
+            }, 22f);
+        else Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 새로 시작" : "새로 기록하기", confirming ? Ltk.Red : Ltk.Shade,
                    confirming ? Ltk.Cream : Ltk.Ink, () =>
         {
             if (confirming) { StatsDatabase.Archive(); note = "이전 기록은 날짜가 붙은 파일로 남겼습니다."; }
             confirming = !confirming;
             Show(canvas);
         }, 22f);
-        Ltk.Text(window, 506f, 804f, 590f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
+        Ltk.Button(window, 500f, 798f, 250f, 46f, "경기 상세 기록", Ltk.Card, Ltk.Ink, () =>
+        {
+            System.IO.Directory.CreateDirectory(MatchExport.Folder);
+            note = "경기마다 저장: " + MatchExport.Folder;
+            GUIUtility.systemCopyBuffer = MatchExport.Folder;
+            if (!Application.isMobilePlatform) Application.OpenURL(new System.Uri(MatchExport.Folder).AbsoluteUri);
+            Show(canvas);
+        }, 22f);
+        Ltk.Text(window, 764f, 804f, 332f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
     }
 
     public void Hide()
