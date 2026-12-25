@@ -12,7 +12,7 @@ public class Protect : MonoBehaviour
     private const float FIRST_DEPART = 60f, MOVE_EVERY = 300f, NOTICE = 30f;
     private const float FIRST_WAVE = 60f, WAVE_SLOW = 75f, WAVE_FAST = 30f;
     private const float SHELTER_LIMIT = 20f, REFILL_EVERY = 300f, SKILL_COOLDOWN = 60f, DEMON_SKILL_COOLDOWN = 120f;
-    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_ESCORT = 4, ESCORT_REFILL = 6, START_WORKERS = 3;
+    private const int ENEMY_LIMIT = 150, START_IRON = 800, START_OIL = 200, START_WORKERS = 3;
 
     public const float PHASE = 300f; // 낮과 밤이 5분마다 바뀐다.
     public static bool Night(float t) => (int)(t / PHASE) % 2 == 1;
@@ -174,16 +174,36 @@ public class Protect : MonoBehaviour
         }
 
         Summon();
-        for (int i = 0; i < START_ESCORT; i++) Guard(0, Gate + Vector3.up * 2f);
+        foreach (var type in Escorts(GameManager.I.playerRace, 0)) Guard(type, Gate + Vector3.up * 2f);
         Destination = ProtectMap.GATE;
         NextDestination = first;
         MoveIn = FIRST_DEPART;
         waveIn = FIRST_WAVE;
     }
 
-    private void Guard(int tier, Vector3 at)
+    // 종족별 원군. 한 번에 오는 값(철 + 기름 × 2)을 비슷하게 맞췄다: 시작 500~600, 그 뒤 1000~1100.
+    private static UnitType[] Escorts(UnitRace race, int tier)
     {
-        if (Ally(tier, at) is not { } guard) return;
+        const UnitType Sw = UnitType.Swordsman, Ar = UnitType.Archer, Sp = UnitType.Spearman, Mg = UnitType.Mage,
+                       Ha = UnitType.Harpooner, Co = UnitType.Corpse, Su = UnitType.Succubus, Gl = UnitType.Gluttony,
+                       Wa = UnitType.Warden, Ra = UnitType.Radiant, Ph = UnitType.Phantom;
+        if (race == UnitRace.Demonic)
+            return tier == 0 ? new[] { Ha, Ha, Ha, Ha } : tier == 1 ? new[] { Co, Co, Co, Co, Co, Co } : new[] { Gl, Su, Gl, Su, Gl, Su };
+        if (race == UnitRace.Angelic)
+            return tier == 0 ? new[] { Wa, Wa, Wa } : tier == 1 ? new[] { Ra, Ra, Ra, Ra } : new[] { Ph, Ph, Ph, Ph };
+        return tier == 0 ? new[] { Sw, Sw, Sw, Sw } : tier == 1 ? new[] { Ar, Ar, Ar, Ar, Ar, Ar } : new[] { Sp, Mg, Sp, Mg, Sp, Mg };
+    }
+
+    private static UnitData DataOf(UnitType type)
+    {
+        Angelic.Install();
+        return SpawnManager.I.GetUnitDataByType(type);
+    }
+
+    private void Guard(UnitType type, Vector3 at)
+    {
+        var data = DataOf(type);
+        if (data == null || Spawn(data, "Player", at) is not { } guard) return;
         guard.royal = guard.bodyguard = true;
         guard.squadSlot = -1;
     }
@@ -196,22 +216,23 @@ public class Protect : MonoBehaviour
             if (u != null && u != Monarch && !u.isDead && u.royal && u.bodyguard && u.CompareTag("Player")) alive++;
         Reinforced.Clear();
         var names = new Dictionary<string, int>();
-        for (int i = alive; i < ESCORT_REFILL; i++)
+        var set = Escorts(GameManager.I.playerRace, Mathf.Min(2, (int)(Now / PHASE)));
+        for (int i = alive; i < set.Length; i++)
         {
             var before = new HashSet<UnitController>(UnitController.activeUnits);
-            Guard(Mathf.Min(3, (int)(Now / PHASE)), Monarch.transform.position);
+            Guard(set[i], Monarch.transform.position);
             foreach (var u in UnitController.activeUnits)
             {
                 if (u == null || before.Contains(u)) continue;
                 Reinforced.Add(u);
-                var data = SpawnManager.I.GetUnitDataByType(u.unitType);
+                var data = DataOf(u.unitType);
                 string name = data != null ? data.unitName : "병사";
                 names.TryGetValue(name, out int n);
                 names[name] = n + 1;
             }
         }
         string sky = night ? "밤이 되었습니다" : "날이 밝았습니다";
-        if (Reinforced.Count == 0) { ModeStage.Announce(sky, $"호위가 가득 차 있어 원군은 쉬고 있습니다 ({ESCORT_REFILL}명)"); return; }
+        if (Reinforced.Count == 0) { ModeStage.Announce(sky, $"호위가 가득 차 있어 원군은 쉬고 있습니다 ({set.Length}명)"); return; }
         var list = new List<string>();
         foreach (var pair in names) list.Add($"{pair.Key} {pair.Value}");
         ReinforcedUntil = Time.time + 8f;
@@ -275,17 +296,11 @@ public class Protect : MonoBehaviour
     // 그 종족의 병사를 값이 싼 순서로 고른다. 지원 전담과 일꾼은 뺀다.
     private static List<UnitData> Roster(UnitRace race)
     {
+        Angelic.Install();
         var list = SpawnManager.I.UnitsOf(race).FindAll(u => u != null && !UnitKinds.IsWorker(u.type) && !UnitKinds.IsDrone(u.type) &&
             !UnitKinds.IsFixed(u.type) && !UnitKinds.CannotAttack(u.type) && u.type != UnitType.Bomber && u.attackDamage > 0f);
         list.Sort((a, b) => (a.ironCost + a.oilCost * 2).CompareTo(b.ironCost + b.oilCost * 2));
         return list;
-    }
-
-    private UnitController Ally(int tier, Vector3 arrive)
-    {
-        var list = Roster(GameManager.I.playerRace);
-        if (list.Count == 0) return null;
-        return Spawn(list[Mathf.Min(tier, list.Count - 1)], "Player", arrive);
     }
 
     // ───────── 군주 ─────────
@@ -458,6 +473,7 @@ public class Protect : MonoBehaviour
     {
         var p = I;
         if (p == null || p.Monarch == null) return u.transform.position;
+        if (p.Waits(u)) return u.transform.position;
         if (u.protectRole == HARASS)
         {
             BaseController near = null;
@@ -501,50 +517,122 @@ public class Protect : MonoBehaviour
         waveIn = WaveGap(t);
         waves++;
 
+        March(t);
+    }
+
+    // ───────── 침공 분대 ─────────
+    // 세 종족이 섞인 분대. 뒤의 분대일수록 늦게 나온다.
+    private static readonly (float opens, string name, UnitType[] units)[] Squads =
+    {
+        (0f, "방패벽", new[] { UnitType.Swordsman, UnitType.Corpse, UnitType.Warden, UnitType.Archer }),
+        (180f, "기습대", new[] { UnitType.Skirmisher, UnitType.Cavalry, UnitType.Phantom }),
+        (420f, "진군대", new[] { UnitType.Spearman, UnitType.Harpooner, UnitType.Guardian }),
+        (600f, "포격대", new[] { UnitType.Gluttony, UnitType.Ballista, UnitType.Luminar }),
+        (900f, "공중대", new[] { UnitType.Gargoyle, UnitType.Balloon, UnitType.Seraph }),
+    };
+    private const float MARCH_TOGETHER = 45f, CLOSE = 12f;
+    private int squadCount;
+    // 분대마다 가장 뒤처진 인원의 남은 거리
+    private readonly Dictionary<int, float> rear = new Dictionary<int, float>();
+    private float rearAt;
+
+    private static int Cost(UnitData d) => d.ironCost + d.oilCost * 2;
+
+    // 한 번의 공세에 쓰는 값. 한 종족이 쳐들어올 때의 평균과 같게 잡아 더 세지지 않게 한다.
+    private static float Budget(float t)
+    {
+        float sum = 0f;
+        for (int r = 0; r < 3; r++)
+        {
+            var list = Roster((UnitRace)r);
+            if (list.Count == 0) continue;
+            int kinds = Mathf.Clamp(t < 300f ? 2 : t < 600f ? 5 : t < 900f ? list.Count - 1 : list.Count, 1, list.Count);
+            float total = 0f;
+            for (int i = 0; i < kinds; i++) total += Cost(list[i]);
+            sum += total / kinds;
+        }
+        return sum / 3f * WaveSize(t);
+    }
+
+    private void March(float t)
+    {
         var open = new List<int>();
         for (int i = 0; i < ProtectMap.Gates.Length; i++)
             if (t >= ProtectMap.GateOpens[i]) open.Add(ProtectMap.Gates[i]);
-        int first = open[random.Next(open.Count)], second = first;
-        if (t >= 600f) while (second == first) second = open[random.Next(open.Count)];
+        var ready = new List<int>();
+        for (int i = 0; i < Squads.Length; i++)
+            if (t >= Squads[i].opens) ready.Add(i);
 
-        var list = Roster(GameManager.I.enemyRace);
-        if (list.Count == 0) return;
-        // 시간이 지날수록 비싼 병력이 섞인다.
-        int kinds = Mathf.Clamp(t < 300f ? 2 : t < 600f ? 5 : t < 900f ? list.Count - 1 : list.Count, 1, list.Count);
-        int size = WaveSize(t);
-        int room = ENEMY_LIMIT - attackers.Count;
+        int count = t < 300f ? 1 : t < 600f ? 2 : 3;
+        float share = Budget(t) / count;
+        int size = WaveSize(t), room = ENEMY_LIMIT - attackers.Count;
         // 적의 수가 한도에 닿으면 더 나오는 대신 강해진다.
         float power = 1f + 0.12f * Level(t) + Mathf.Max(0, size - room) * 0.04f;
-        for (int i = 0; i < Mathf.Min(size, room); i++)
+
+        var gates = new List<int>(open);
+        for (int s = 0; s < count && room > 0; s++)
         {
-            int role = CHASE;
-            UnitData data = list[random.Next(kinds)];
-            if (t >= 900f && i % 4 == 0) data = Pick(list, u => u.isFlyingUnit) ?? data;
-            if (t >= 600f && waves % 2 == 0 && i < 2)
+            // 새로 열린 분대부터 차례로 돌아가며 나온다.
+            var squad = Squads[ready[(waves + s) % ready.Count]];
+            if (gates.Count == 0) gates.AddRange(open);
+            int pick = random.Next(gates.Count), gate = gates[pick];
+            gates.RemoveAt(pick);
+            // 두 번째 분대는 거점을 노린다. 한 분대만 올 때는 번갈아 가며.
+            bool raid = t >= 240f && (count > 1 ? s == 1 : waves % 2 == 0);
+            int id = ++squadCount;
+            float spent = 0f;
+            for (int i = 0; i < 12 && room > 0; i++)
             {
-                role = ASSASSIN;
-                data = Pick(list, u => u.isFlyingUnit || u.moveSpeed >= 3f) ?? data;
+                var data = DataOf(squad.units[i % squad.units.Length]);
+                if (data == null) continue;
+                if (i >= 2 && spent + Cost(data) * 0.5f > share) break;
+                var unit = Spawn(data, "Enemy", ProtectMap.Nodes[gate], power);
+                if (unit == null) continue;
+                spent += Cost(data);
+                room--;
+                unit.protectRole = raid ? HARASS : CHASE;
+                unit.protectSquad = id;
+                unit.protectSince = t;
+                attackers.Add(unit);
             }
-            else if (t >= 240f && i % 3 == 2) role = HARASS;
-            int gate = i % 2 == 0 ? first : second;
-            var unit = Spawn(data, "Enemy", ProtectMap.Nodes[gate], power);
-            if (unit == null) continue;
-            unit.protectRole = role;
-            attackers.Add(unit);
         }
+        // 10분부터는 이따금 암살자 둘이 따로 군주를 노린다.
+        if (t >= 600f && waves % 2 == 0)
+            for (int i = 0; i < 2 && room > 0; i++, room--)
+            {
+                var data = DataOf(i == 0 ? UnitType.Phantom : t >= 900f ? UnitType.Gargoyle : UnitType.Cavalry);
+                if (data == null) continue;
+                var unit = Spawn(data, "Enemy", ProtectMap.Nodes[open[random.Next(open.Count)]], power);
+                if (unit == null) continue;
+                unit.protectRole = ASSASSIN;
+                attackers.Add(unit);
+            }
     }
 
-    private UnitData Pick(List<UnitData> list, System.Predicate<UnitData> fits)
+    // 앞선 인원은 뒤처진 인원을 잠시 기다려 뭉쳐서 온다.
+    private bool Waits(UnitController u)
     {
-        var found = list.FindAll(fits);
-        return found.Count == 0 ? null : found[random.Next(found.Count)];
+        if (u.protectSquad == 0 || Now - u.protectSince > MARCH_TOGETHER) return false;
+        if (Time.time >= rearAt)
+        {
+            rearAt = Time.time + 0.5f;
+            rear.Clear();
+            foreach (var other in attackers)
+            {
+                if (other == null || other.isDead || other.protectSquad == 0) continue;
+                float far = Vector2.Distance(other.transform.position, Monarch.transform.position);
+                if (!rear.TryGetValue(other.protectSquad, out float was) || far > was) rear[other.protectSquad] = far;
+            }
+        }
+        float mine = Vector2.Distance(u.transform.position, Monarch.transform.position);
+        return mine > CLOSE && rear.TryGetValue(u.protectSquad, out float last) && mine < last - 4f;
     }
 
     private static readonly string[] WaveNames = { "검은 행군", "붉은 나팔", "강철 파도", "불타는 밤", "마지막 새벽" };
 
     private void Boss()
     {
-        var list = Roster(GameManager.I.enemyRace).FindAll(u => !u.isFlyingUnit);
+        var list = Roster((UnitRace)(bosses % 3)).FindAll(u => !u.isFlyingUnit); // 대장은 종족을 돌아가며
         if (list.Count == 0) return;
         list.Sort((a, b) => b.hp.CompareTo(a.hp));
         var unit = Spawn(list[0], "Enemy", ProtectMap.Nodes[ProtectMap.FRONT], 3f + 0.4f * (bosses - 1));
@@ -558,13 +646,18 @@ public class Protect : MonoBehaviour
     }
 
     // ───────── 대장을 잡은 지원 ─────────
-    public static readonly string[] Supports = { "원군 6기", "보급: 철 800, 기름 400", "군주의 체력 모두 회복" };
+    public static readonly string[] Supports = { "원군 한 무리", "보급: 철 800, 기름 400", "군주의 체력 모두 회복" };
 
     public void Choose(int support)
     {
         if (SupportChoices <= 0 || Monarch == null) return;
         SupportChoices--;
-        if (support == 0) for (int i = 0; i < 6; i++) Ally(i % 4, ProtectMap.Nodes[ProtectMap.ENTRY]);
+        if (support == 0)
+            foreach (var type in Escorts(GameManager.I.playerRace, 1))
+            {
+                var data = DataOf(type);
+                if (data != null) Spawn(data, "Player", ProtectMap.Nodes[ProtectMap.ENTRY]);
+            }
         else if (support == 1) ResourceManager.I.AddResource(800, 400);
         else { Monarch.currentHP = Monarch.maxHP; Monarch.currentShield = Monarch.maxShield; }
     }

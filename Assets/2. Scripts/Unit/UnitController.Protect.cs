@@ -5,6 +5,8 @@ public partial class UnitController
 {
     [System.NonSerialized] public bool monarch;
     [System.NonSerialized] public int protectRole = -1;   // 적 부대: Protect.CHASE, HARASS, ASSASSIN, BOSS
+    [System.NonSerialized] public int protectSquad;       // 침공 분대 번호(0이면 분대 없음)
+    [System.NonSerialized] public float protectSince;     // 분대가 나온 때
     [System.NonSerialized] public bool bodyguard;         // 처음에 받은 호위병(해골 부름 포함)만 군주를 따라다닌다
     [System.NonSerialized] public bool royal;             // 처음에 받은 호위대: 플레이어가 조종하지 못하고 늘 군주를 따른다
     [System.NonSerialized] public float protectPower = 1f; // 적의 체력과 공격 배수
