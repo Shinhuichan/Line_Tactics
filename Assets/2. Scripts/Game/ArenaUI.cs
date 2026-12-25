@@ -29,9 +29,10 @@ public class ArenaUI : MonoBehaviour
         canvas = Ltk.Canvas(transform, "LtkArena", 400);
         stats = gameObject.AddComponent<StatsUI>();
         LoadChoices();
-        lobby = Ltk.Area(canvas.transform, 0f, 0f, 556f, 800f);
-        lobby.anchorMin = lobby.anchorMax = lobby.pivot = new Vector2(0.5f, 1f); // 넓은 화면에서도 가운데
-        lobby.anchoredPosition = new Vector2(0f, -260f);
+        // VS 화면의 오른쪽 설정 창. 1920x1080 배치의 오른쪽에 둔다.
+        lobby = Ltk.Area(canvas.transform, 0f, 0f, 440f, 880f);
+        lobby.anchorMin = lobby.anchorMax = lobby.pivot = new Vector2(0.5f, 0.5f);
+        lobby.anchoredPosition = new Vector2(720f, 0f);
         instance = this;
         score = Ltk.Area(canvas.transform, 0f, 0f, 820f, 44f);
         score.anchorMin = score.anchorMax = score.pivot = new Vector2(0.5f, 1f);
@@ -233,7 +234,66 @@ public class ArenaUI : MonoBehaviour
         shown = "lobby";
         direct = false;
         Ltk.Clear(lobby);
-        DrawChoices(Ltk.Box(lobby, 0f, 0f, 556f, 340f, Ltk.Paper).transform);
+        if (!LaneMap.Team && seat % 2 == 1) seat--;
+        var panel = Ltk.Box(lobby, 0f, 0f, 440f, 880f, Ltk.Paper).transform;
+        Ltk.Text(panel, 10f, 12f, 420f, 44f, "BOT 대 BOT", 32f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (LaneMap.Team)
+        {
+            // 2대2는 자리 넷을 탭으로 골라 하나씩 정한다.
+            for (int i = 0; i < 4; i++)
+            {
+                int s = i;
+                Ltk.Button(panel, 10f + i % 2 * 213f, 62f + i / 2 * 66f, 207f, 58f, $"{SeatName(s)} · {Difficulty.Name(LevelOf(s))}",
+                           seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
+                           () => { seat = s; DrawLobby(); }, 20f);
+            }
+            SideChoice(panel, seat, 200f);
+        }
+        else
+        {
+            SideChoice(panel, 0, 60f);
+            SideChoice(panel, 2, 206f);
+        }
+        Ltk.Text(panel, 14f, 352f, 412f, 30f, "판 수", 24f, Ltk.Ink);
+        int[] games = { 1, 5, 10, 30 };
+        for (int i = 0; i < games.Length; i++)
+        {
+            int value = games[i];
+            Ltk.Button(panel, 10f + i * 106f, 386f, 100f, 48f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.Games = value; DrawLobby(); }, 22f);
+        }
+        Ltk.Text(panel, 14f, 440f, 412f, 30f, "배속", 24f, Ltk.Ink);
+        for (int i = 0; i < 4; i++)
+        {
+            float value = 1 << i;
+            Ltk.Button(panel, 10f + i * 106f, 474f, 100f, 48f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { Arena.Speed = value; DrawLobby(); }, 22f);
+        }
+        Ltk.Button(panel, 10f, 538f, 420f, 52f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, LobbyUI.ToggleMap, 24f);
+        Ltk.Button(panel, 10f, 598f, 207f, 52f, "편 바꾸기", Ltk.Card, Ltk.Ink, LobbyUI.SwapSides, 22f);
+        Ltk.Button(panel, 223f, 598f, 207f, 52f, "종족 무작위", Ltk.Card, Ltk.Ink, LobbyUI.Randomize, 22f);
+        Ltk.Button(panel, 10f, 670f, 420f, 92f, "관전 시작", Ltk.Gold, Ltk.Ink, LobbyUI.StartWatch, 36f);
+        Ltk.Button(panel, 10f, 772f, 420f, 56f, "← 뒤로", Ltk.Card, Ltk.Ink, () => LobbyUI.Back(), 26f);
+        Ltk.Text(panel, 10f, 838f, 420f, 32f, "BOT의 전략은 항상 무작위입니다", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+    }
+
+    // 한 자리의 종족 네 칸과 난이도 세 칸
+    private void SideChoice(Transform panel, int s, float y)
+    {
+        Ltk.Text(panel, 14f, y, 412f, 30f, SeatName(s), 24f, s < 2 ? Ltk.Blue : Ltk.Red);
+        string[] races = { "무작위", "휴머닉", "데모닉", "엔젤릭" };
+        for (int i = 0; i < 4; i++)
+        {
+            int value = i - 1;
+            Ltk.Button(panel, 10f + i * 106f, y + 34f, 100f, 48f, races[i], RaceOf(s) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { seat = s; SetRace(value); Redrawn(); }, 22f);
+        }
+        for (int i = 0; i < 3; i++)
+        {
+            var level = (Difficulty.Level)i;
+            Ltk.Button(panel, 10f + i * 142f, y + 88f, 136f, 48f, Difficulty.Name(level), LevelOf(s) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { seat = s; SetLevel(level); Redrawn(); }, 22f);
+        }
     }
 
     private void Redrawn()
@@ -279,22 +339,6 @@ public class ArenaUI : MonoBehaviour
                        () => { SetRace(value); Redrawn(); }, 19f);
         }
         Ltk.Text(panel, 12f, 170f, 532f, 34f, "BOT의 전략은 항상 무작위입니다", 20f, Ltk.Purple, TextAlignmentOptions.Center);
-        if (direct) return;
-        Ltk.Text(panel, 16f, 222f, 70f, 34f, "판 수", 20f, Ltk.Ink);
-        int[] games = { 1, 5, 10, 30 };
-        for (int i = 0; i < games.Length; i++)
-        {
-            int value = games[i];
-            Ltk.Button(panel, 90f + i * 114f, 220f, 108f, 36f, value + "판", Arena.Games == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { Arena.Games = value; DrawLobby(); }, 19f);
-        }
-        Ltk.Text(panel, 16f, 274f, 70f, 34f, "배속", 20f, Ltk.Ink);
-        for (int i = 0; i < 4; i++)
-        {
-            float value = 1 << i;
-            Ltk.Button(panel, 90f + i * 114f, 272f, 108f, 36f, value + "배", Mathf.Approximately(Arena.Speed, value) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { Arena.Speed = value; DrawLobby(); }, 19f);
-        }
     }
 
     private void DrawScore()

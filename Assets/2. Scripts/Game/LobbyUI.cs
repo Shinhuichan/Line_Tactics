@@ -48,7 +48,7 @@ public class LobbyUI : MonoBehaviour
     }
 
     // 맵은 장면이 열릴 때 만들어지므로 바꾸면 장면을 다시 연다.
-    private static void ToggleMap()
+    internal static void ToggleMap()
     {
         LaneMap.Team = !LaneMap.Team;
         edits++;
@@ -150,7 +150,8 @@ public class LobbyUI : MonoBehaviour
 
         // 첫 화면은 로비 그림을 그대로 보이고, 방식 고르기와 설정 화면에는 흐린 전장 그림을 깐다.
         bool art = Current == Screens.Home && LayPicture();
-        if (Current != Screens.Home && !LayBackdrop() || Current == Screens.Home && !art)
+        bool laid = Current == Screens.Home ? art : Current == Screens.Watch ? LayBackdrop("LTArt/Stage/backdrop") : LayBackdrop("LTArt/World/menu_bg");
+        if (!laid)
         {
             var back = Ltk.Box(root, 0f, 0f, 0f, 0f, new Color(0.11f, 0.13f, 0.15f, 1f), false).rectTransform;
             back.anchorMin = back.anchorMax = back.pivot = new Vector2(0.5f, 0.5f);
@@ -158,18 +159,7 @@ public class LobbyUI : MonoBehaviour
             back.sizeDelta = new Vector2(4000f, 3000f); // 어떤 화면 비율에서도 다 덮는다
         }
 
-        if (Current == Screens.Watch)
-        {
-            var side = Column(1330f, 260f, 420f, 610f);
-            Ltk.Text(side, 20f, 14f, 380f, 40f, "BOT 대 BOT", 30f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(side, 20f, 70f, 380f, 130f, Summary(), 24f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Button(side, 30f, 230f, 360f, 100f, "관전 시작", Ltk.Gold, Ltk.Ink, StartWatch, 36f);
-            Ltk.Button(side, 30f, 350f, 360f, 64f, "양 편 설정 바꾸기", Ltk.Card, Ltk.Ink, SwapSides, 24f);
-            Ltk.Button(side, 30f, 424f, 360f, 64f, "종족 모두 무작위", Ltk.Card, Ltk.Ink, Randomize, 24f);
-            Ltk.Button(side, 30f, 510f, 360f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
-            Ltk.Button(root, 1330f, 180f, 420f, 64f, LaneMap.Team ? "맵: 2대2" : "맵: 1대1", LaneMap.Team ? Ltk.Gold : Ltk.Card, Ltk.Ink, ToggleMap, 26f);
-            return;
-        }
+        if (Current == Screens.Watch) { VsStage.Make(root); return; } // 오른쪽 설정 창은 ArenaUI가 그린다
 
         if (Current == Screens.Challenges) { DrawChallenges(); return; }
         if (Current == Screens.Courses) { DrawCourses(); return; }
@@ -231,9 +221,9 @@ public class LobbyUI : MonoBehaviour
     }
 
     // 흐린 배경이라 비율을 지키며 화면을 덮고 넘치는 쪽은 잘라도 된다.
-    private bool LayBackdrop()
+    private bool LayBackdrop(string path)
     {
-        var texture = Resources.Load<Texture2D>("LTArt/World/menu_bg");
+        var texture = Resources.Load<Texture2D>(path);
         if (texture == null) return false;
         var image = new GameObject("MenuBackdrop", typeof(RectTransform)).AddComponent<RawImage>();
         image.transform.SetParent(canvas.transform, false);
@@ -649,7 +639,7 @@ public class LobbyUI : MonoBehaviour
 
     private Transform Column(float x, float y, float w, float h) => Ltk.Box(root, x, y, w, h, Ltk.Paper).transform;
 
-    private static void SwapSides()
+    internal static void SwapSides()
     {
         (Arena.MyRace, Arena.EnemyRace) = (Arena.EnemyRace, Arena.MyRace);
         (Arena.Plan[0], Arena.Plan[1]) = (Arena.Plan[1], Arena.Plan[0]);
@@ -661,7 +651,7 @@ public class LobbyUI : MonoBehaviour
         edits++;
     }
 
-    private static void Randomize()
+    internal static void Randomize()
     {
         Arena.MyRace = Arena.EnemyRace = -1;
         Arena.Plan[0] = Arena.Plan[1] = -1;
@@ -670,7 +660,7 @@ public class LobbyUI : MonoBehaviour
         edits++;
     }
 
-    private static void StartWatch()
+    internal static void StartWatch()
     {
         string race = Arena.MyRace == 0 ? "Humanic" : Arena.MyRace == 1 ? "Demonic" : Arena.MyRace == 2 ? "Angelic" : "Random";
         Arena.Enabled = true;

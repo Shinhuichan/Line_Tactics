@@ -58,18 +58,19 @@ public class WardrobeUI : MonoBehaviour
         int perRow = Mathf.Max(7, (roster.Count + 1) / 2);
         float cell = 860f / perRow;
         Ltk.Box(panel, 40f, 160f, 880f, 520f, Ltk.Shade);
-        if (!drawn) Ltk.Text(panel, 60f, 390f, 840f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Cream, TextAlignmentOptions.Center);
+        if (!drawn) Ltk.Text(panel, 60f, 390f, 840f, 50f, $"{SkinName(look)} 스킨 그림은 준비 중입니다", 36f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; drawn && i < roster.Count; i++)
         {
             float x = 50f + i % perRow * cell, y = 175f + i / perRow * 250f;
-            view.units.Add((Picture(panel, x, y, cell, 200f), roster[i].type));
-            Ltk.Text(panel, x, y + 204f, cell, 30f, roster[i].unitName, 20f, Ltk.Cream, TextAlignmentOptions.Center);
+            // 그림 칸에는 여백이 많아서 자리보다 두 배 크게 놓는다(여백끼리만 겹친다).
+            view.units.Add((Picture(panel, x - cell * 0.5f, y - 20f, cell * 2f, 250f), roster[i].type));
+            Ltk.Text(panel, x, y + 204f, cell, 30f, roster[i].unitName, 20f, Ltk.Ink, TextAlignmentOptions.Center);
         }
 
         // 군주: 유닛 그림이 아직 없는 스킨도 군주는 볼 수 있다.
         Ltk.Box(panel, 932f, 160f, 256f, 520f, Ltk.Shade);
-        view.lord = Picture(panel, 932f, 200f, 256f, 300f);
-        Ltk.Text(panel, 932f, 510f, 256f, 40f, Protect.MonarchName(chosen), 24f, Ltk.Cream, TextAlignmentOptions.Center);
+        view.lord = Picture(panel, 850f, 140f, 420f, 420f);
+        Ltk.Text(panel, 932f, 510f, 256f, 40f, Protect.MonarchName(chosen), 24f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Button(panel, 952f, 590f, 216f, 64f, lordMotion < 0 ? "군주 동작 보기" : LordMotions[lordMotion].name, Ltk.Card, Ltk.Ink,
                    () => { lordMotion = lordMotion + 1 >= LordMotions.Length ? -1 : lordMotion + 1; Changed(); }, 24f);
 
@@ -79,7 +80,7 @@ public class WardrobeUI : MonoBehaviour
         {
             view.buildings.Add((Picture(panel, 1220f, 170f, 320f, 250f), false));
             view.buildings.Add((Picture(panel, 1260f, 430f, 240f, 200f), true));
-            Ltk.Text(panel, 1200f, 636f, 360f, 30f, "본진과 거점", 20f, Ltk.Cream, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 1200f, 636f, 360f, 30f, "본진과 거점", 20f, Ltk.Ink, TextAlignmentOptions.Center);
         }
 
         (string name, Anim anim)[] motions = { ("대기", Anim.Idle), ("걷기", Anim.Walk), ("공격", Anim.Attack), ("쓰러짐", Anim.Death) };
@@ -94,7 +95,7 @@ public class WardrobeUI : MonoBehaviour
         string words = worn == look ? (look == "" ? "기본 모습 착용 중" : "착용 중 (기본을 고르면 벗습니다)")
                      : !Unlocked(race, look) ? "잠김: " + Condition(look) : !drawn ? "그림 준비 중" : look == "" ? "스킨 벗기" : "착용하기";
         var wear = look;
-        Ltk.Button(panel, 760f, 700f, 560f, 70f, words, can ? Ltk.Gold : Ltk.Shade, can ? Ltk.Ink : Ltk.Cream,
+        Ltk.Button(panel, 760f, 700f, 560f, 70f, words, can ? Ltk.Gold : Ltk.Shade, Ltk.Ink,
                    can ? () => { Skins.Set((UnitRace)race, wear); Changed(); } : (UnityEngine.Events.UnityAction)null, 28f);
         Ltk.Button(panel, 1340f, 700f, 220f, 70f, "← 뒤로", Ltk.Card, Ltk.Ink, back, 26f);
         view.Update();
