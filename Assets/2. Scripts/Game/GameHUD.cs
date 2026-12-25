@@ -1080,10 +1080,10 @@ public class GameHUD : MonoBehaviour
             if (!mine && (work.unitType != UnitType.Palisade || (FogView.Active && !FogOfWar.Sees(0, seg.at)))) continue;
             Vector3 at = Camera.main.WorldToScreenPoint(seg.at + Camera.main.transform.up * 2.4f);
             if (at.x < 0f || at.x > Screen.width) continue;
-            var rect = new Rect(ScreenFit.ToHud(at).x - 90f, ScreenFit.ToHud(at).y - 36f, 180f, 32f);
+            var rect = new Rect(ScreenFit.ToHud(at).x - 100f, ScreenFit.ToHud(at).y - 40f, 200f, 42f);
             if (Covers(rect)) continue;
             string text = !mine ? $"미완성 목책 {work.BuildPercent}%" : work.BeingBuilt ? $"짓는 중 {work.BuildPercent}%" : work.HasBuilder ? "일꾼 오는 중" : "일꾼 기다림";
-            GUI.Box(rect, text);
+            GUI.Box(rect, text, OneLine); // 위아래가 잘리지 않게 가운데 한 줄
         }
     }
 
