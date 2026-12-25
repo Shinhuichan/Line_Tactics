@@ -8,7 +8,7 @@ using UnityEngine.UI;
 // 유닛 실험실 편성 화면: 아래 목록의 유닛을 양쪽 지점 원에 끌어다 놓는다. 놓은 자리가 시작 위치다.
 public static class LabUI
 {
-    private const float WIDTH = 1840f, CIRCLE = 520f, ICON = 46f, TILE = 126f;
+    private const float WIDTH = 1840f, CIRCLE = 520f, ICON = 62f, TILE = 150f;
 
     public static int Stamp { get; private set; } // 바뀌면 로비가 다시 그린다
 
@@ -20,17 +20,59 @@ public static class LabUI
 
     private static void Changed(string say = "") { note = say; Stamp++; }
 
+    private static readonly Dictionary<UnitType, Sprite> faces = new Dictionary<UnitType, Sprite>();
+
+    // 그림에는 둘레의 빈 자리가 커서, 몸이 있는 부분만 잘라 칸을 채운다.
     private static Sprite Face(UnitType type)
+    {
+        if (faces.TryGetValue(type, out var cut) && cut != null) return cut;
+        var whole = Whole(type);
+        return whole != null ? faces[type] = Trim(whole) : null;
+    }
+
+    private static Sprite Trim(Sprite whole)
+    {
+        var tex = whole.texture;
+        var area = whole.textureRect;
+        int w = (int)area.width, h = (int)area.height;
+        var render = RenderTexture.GetTemporary(w, h, 0, RenderTextureFormat.ARGB32);
+        Graphics.Blit(tex, render, new Vector2(area.width / tex.width, area.height / tex.height), new Vector2(area.x / tex.width, area.y / tex.height));
+        var before = RenderTexture.active;
+        RenderTexture.active = render;
+        var copy = new Texture2D(w, h, TextureFormat.RGBA32, false);
+        copy.ReadPixels(new Rect(0f, 0f, w, h), 0, 0);
+        copy.Apply();
+        RenderTexture.active = before;
+        RenderTexture.ReleaseTemporary(render);
+
+        var pixels = copy.GetPixels32();
+        int left = w, right = -1, bottom = h, top = -1;
+        for (int y = 0; y < h; y++)
+            for (int x = 0; x < w; x++)
+            {
+                if (pixels[y * w + x].a <= 40) continue;
+                if (x < left) left = x;
+                if (x > right) right = x;
+                if (y < bottom) bottom = y;
+                if (y > top) top = y;
+            }
+        if (right < left) return whole;
+        return Sprite.Create(copy, new Rect(left, bottom, right - left + 1, top - bottom + 1), new Vector2(0.5f, 0.5f), 100f);
+    }
+
+    private static Sprite Whole(UnitType type)
     {
         var sprite = Skins.FrontSprite(type, "", Anim.Idle, 0) ?? Skins.UnitSprite(type, "", Anim.Idle, 0, 0);
         return sprite != null ? sprite : Lab.DataOf(type)?.icon;
     }
 
-    private static void Picture(Transform parent, float x, float y, float size, UnitType type)
+    private static void Picture(Transform parent, float x, float y, float size, UnitType type) => Picture(parent, x, y, size, size, type);
+
+    private static void Picture(Transform parent, float x, float y, float width, float height, UnitType type)
     {
         var sprite = Face(type);
         if (sprite == null) return;
-        var image = Ltk.Box(parent, x, y, size, size, Color.white, false);
+        var image = Ltk.Box(parent, x, y, width, height, Color.white, false);
         image.sprite = sprite;
         image.preserveAspect = true;
         image.raycastTarget = false;
@@ -125,7 +167,7 @@ public static class LabUI
             var data = units[i];
             var tile = Ltk.Box(panel, 40f + i * step, 766f, step - 6f, 160f, picked == (int)data.type ? Ltk.Gold : Ltk.Card);
             tile.raycastTarget = true;
-            Picture(tile.transform, (step - 6f - 84f) * 0.5f, 6f, 84f, data.type);
+            Picture(tile.transform, 4f, 4f, step - 14f, 90f, data.type);
             Ltk.Text(tile.transform, 4f, 94f, step - 14f, 30f, data.unitName, 20f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Text(tile.transform, 4f, 126f, step - 14f, 28f, $"{data.ironCost} · {data.oilCost}", 20f, Ltk.Purple, TextAlignmentOptions.Center);
             var drag = tile.gameObject.AddComponent<LabDrag>();
@@ -222,15 +264,15 @@ public static class LabUI
     {
         if (source.side >= 0 && source.index < 0) return;
         var type = source.side < 0 ? source.type : Lab.Armies[source.side].units[source.index].type;
-        ghost = Ltk.Box(page, 0f, 0f, 70f, 70f, Ltk.Gold).rectTransform;
+        ghost = Ltk.Box(page, 0f, 0f, 90f, 90f, Ltk.Gold).rectTransform;
         ghost.GetComponent<Image>().raycastTarget = false;
-        Picture(ghost, 3f, 3f, 64f, type);
+        Picture(ghost, 3f, 3f, 84f, type);
     }
 
     public static void Carry(Vector2 screen)
     {
         if (ghost == null || page == null || !RectTransformUtility.ScreenPointToLocalPointInRectangle(page, screen, null, out var local)) return;
-        ghost.anchoredPosition = new Vector2(local.x - 35f, local.y + 35f);
+        ghost.anchoredPosition = new Vector2(local.x - 45f, local.y + 45f);
     }
 
     public static void Drop(LabDrag source, Vector2 screen, bool held)
