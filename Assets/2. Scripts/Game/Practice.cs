@@ -61,6 +61,8 @@ public class Practice : MonoBehaviour
 
     private readonly List<UnitController> foes = new List<UnitController>();
     private bool begun, stopped;
+    // 설명 중이라 멈춘 것인가. 이때는 일시정지 창을 띄우지 않는다.
+    public static bool Talking => Active && I != null && I.stopped;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Hook()

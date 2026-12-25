@@ -31,6 +31,7 @@ public static class Ltk
             var button = GameObject.Find("Btn_Advance");
             var label = button != null ? button.GetComponentInChildren<TextMeshProUGUI>(true) : null;
             if (label != null) gameFont = label.font;
+            if (gameFont != null) gameFont.isMultiAtlasTexturesEnabled = true;
             return gameFont;
         }
     }

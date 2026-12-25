@@ -869,7 +869,7 @@ public class GameHUD : MonoBehaviour
         DrawMiniMap();
         if (notebook && !helpOpen && !Spectator.Active) DrawNotebook(width);
         if (Versus.Active) DrawNotice(width);
-        else if (Time.timeScale == 0f && !helpOpen && !notebook) DrawPause(width);
+        else if (Time.timeScale == 0f && !helpOpen && !notebook && !Practice.Talking) DrawPause(width);
         else leaveArmed = surrenderArmed = false;
         if (helpOpen) DrawHelp(width);
     }
@@ -928,7 +928,7 @@ public class GameHUD : MonoBehaviour
     private void DrawMiniMap()
     {
         // 건물을 놓는 중이거나 도움말·일시정지 화면에서는 감춘다.
-        if (helpOpen || Time.timeScale == 0f || RoadWorks.Placing || (SpawnManager.I != null && SpawnManager.I.PlacingDefense)) return;
+        if (helpOpen || Time.timeScale == 0f && !Practice.Talking || RoadWorks.Placing || (SpawnManager.I != null && SpawnManager.I.PlacingDefense)) return;
         pings.Clear();
         foreach (var a in alerts)
             if (a.hasPlace && Time.unscaledTime - a.time <= 6f) pings.Add(new Vector2(a.x, a.y));
@@ -1293,7 +1293,7 @@ public class GameHUD : MonoBehaviour
     private void DrawSpeedBar(float width)
     {
         if (Versus.Active) { DrawVersusBar(width); return; }
-        string[] labels = { Time.timeScale == 0 ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
+        string[] labels = { Time.timeScale == 0 && !Practice.Talking ? "재개" : "정지", "x1", "x2", "x4", "x8", TouchInput.Active ? "메뉴" : "?" };
         if (!Spectator.Active && HudBlock.Button(new Rect(width - 10f - (labels.Length + 1) * Slot - 34f, 10f, 92f, Bar), notebook ? "[수첩]" : TouchInput.Active ? "수첩" : "수첩 O")) notebook = !notebook;
         // 눈에 잘 띄는 항복 단추. 잘못 누르지 않게 두 번 눌러야 한다.
         if ((!Spectator.Active || TeamOut.Watching) && !Arena.Enabled && Playing) // 2대2에서 탈락해 지켜볼 때도 항복할 수 있다
