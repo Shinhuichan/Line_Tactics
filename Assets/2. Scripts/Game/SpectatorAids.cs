@@ -19,12 +19,13 @@ public class SpectatorAids : MonoBehaviour
     public void Build(Transform canvas)
     {
         skim = PlayerPrefs.GetInt(KEY, 0) == 1;
-        var fast = Ltk.Button(canvas, 0f, 0f, 150f, 44f, "", Ltk.Paper, Ltk.Ink, ToggleSkim, 17f);
-        Place(fast, -235f);
+        // 글자 없이 만들면 글자 칸이 생기지 않으므로 처음부터 이름을 넣는다.
+        var fast = Ltk.Button(canvas, 0f, 0f, 170f, 44f, "조용하면 빨리", Ltk.Paper, Ltk.Ink, ToggleSkim, 17f);
+        Place(fast, -240f);
         skimButton = fast.gameObject;
         skimLabel = fast.GetComponentInChildren<TextMeshProUGUI>();
         var past = Ltk.Button(canvas, 0f, 0f, 150f, 44f, "지난 장면" + Hotkeys.Key("F11"), Ltk.Paper, Ltk.Ink, Recall, 17f);
-        Place(past, -390f);
+        Place(past, -405f);
         Paint();
     }
 
