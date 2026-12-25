@@ -24,7 +24,7 @@ public class StatsUI : MonoBehaviour
         root.pivot = new Vector2(0.5f, 0.5f);
         root.anchoredPosition = root.sizeDelta = Vector2.zero;
 
-        var window = (RectTransform)Ltk.Box(root, 0f, 0f, 1400f, 860f, Ltk.Paper).transform;
+        var window = (RectTransform)Ltk.Box(root, 0f, 0f, 1400f, 900f, Ltk.Paper).transform;
         window.anchorMin = window.anchorMax = window.pivot = new Vector2(0.5f, 0.5f);
         window.anchoredPosition = Vector2.zero;
         Ltk.Text(window, 30f, 18f, 220f, 50f, "기록실", 36f, Ltk.Ink);
@@ -96,7 +96,8 @@ public class StatsUI : MonoBehaviour
             if (!Application.isMobilePlatform) Application.OpenURL(new System.Uri(MatchExport.Folder).AbsoluteUri);
             Show(canvas);
         }, 22f);
-        Ltk.Text(window, 764f, 804f, 332f, 34f, note.Length > 0 ? note : "기록 파일: " + StatsDatabase.FilePath, 20f, Ltk.Ink);
+        // 안내 글은 아래 단추 줄과 겹치지 않게 그 밑의 한 줄에 둔다.
+        if (note.Length > 0) Ltk.Text(window, 30f, 854f, 1340f, 34f, note, 20f, Ltk.Ink, TextAlignmentOptions.Center);
     }
 
     public void Hide()
