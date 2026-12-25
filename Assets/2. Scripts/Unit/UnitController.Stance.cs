@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // 교전 방식. 집중: 같은 분대가 한 대상을 함께 친다. 분산: 가까운 적을 나눠 치고 서로 떨어진다.
-// 자동: 함께 치되, 넓게 터지는 공격을 하는 적이 가까우면 흩어진다. 봇은 늘 자동이다.
+// 자동: 가장 가까운 적을 치고, 넓게 터지는 공격을 하는 적이 가까우면 흩어진다. 봇은 늘 자동이다.
 public enum Stance { Auto, Focus, Spread }
 
 public partial class UnitController

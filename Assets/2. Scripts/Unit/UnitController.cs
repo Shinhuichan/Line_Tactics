@@ -861,13 +861,13 @@ public partial class UnitController : MonoBehaviour
         return bestTarget != null ? bestTarget : building;
     }
 
-    // 낮을수록 먼저 친다. 사거리 안에서는 거의 쓰러진 적부터 마무리해 상대 화력을 빨리 줄이고,
+    // 낮을수록 먼저 친다. 집중 방식은 사거리 안에서 거의 쓰러진 적부터 마무리하고,
     // 돌이 되어 피해를 받지 않는 적은 다른 상대가 없을 때만 친다.
     private float Priority(UnitController target, float distSqr)
     {
         if (target.isPetrified) return 100000f + distSqr;
         float reach = attackRange + 0.6f;
-        if (distSqr > reach * reach || MyStance == Stance.Spread) return distSqr; // 분산: 가까운 적을 나눠 친다
+        if (distSqr > reach * reach || MyStance != Stance.Focus) return distSqr; // 기본은 가장 가까운 적. 집중을 고른 때만 함께 마무리한다
         if (IsFocus(target)) return -1f;
         float left = (target.currentHP + target.currentShield) / Mathf.Max(1f, target.maxHP + target.maxShield);
         return left * reach * reach * 0.999f;
@@ -2569,6 +2569,7 @@ public partial class UnitController : MonoBehaviour
         GameObject nearest = null;
         float minDistanceSqr = Mathf.Infinity;
         Vector3 currentPos = transform.position;
+        bool unitFound = false; // 유닛이 하나라도 있으면 건물보다 먼저다
 
         foreach (GameObject t in candidates)
         {
@@ -2585,6 +2586,10 @@ public partial class UnitController : MonoBehaviour
             {
                 if (targetUnit == null || !targetUnit.isRangedUnit) continue;
             }
+
+            bool isUnit = !IsBuilding(t);
+            if (unitFound && !isUnit) continue;
+            if (isUnit && !unitFound) { unitFound = true; minDistanceSqr = Mathf.Infinity; }
 
             float distSqr = (t.transform.position - currentPos).sqrMagnitude;
             if (distSqr < minDistanceSqr)

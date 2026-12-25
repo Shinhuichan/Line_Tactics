@@ -132,6 +132,7 @@ public partial class SpawnManager
     // 봇이 지휘하는 편에는 아무 소리도 나지 않는다.
     private static bool Refuse(string teamTag, string message)
     {
+        if (!Versus.Human(teamTag)) return false;
         Versus.Cue(teamTag, Signals.Kind.Refuse, Vector3.zero);
         Versus.Toast(teamTag, message);
         return false;

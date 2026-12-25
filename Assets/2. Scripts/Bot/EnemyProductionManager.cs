@@ -407,6 +407,8 @@ public class EnemyProductionManager : MonoBehaviour
 
     public bool TryPurchaseUnit(int unitId)
     {
+        // 예약 칸이 가득하면 빈 칸이 날 때까지 기다린다(성채 수비병은 예약을 쓰지 않는다).
+        if (SpawnManager.I != null && !UnitKinds.IsCastle((UnitType)unitId) && SpawnManager.I.Orders("Enemy").Count >= GameRules.QUEUE_LIMIT) return false;
         if (SpawnManager.I == null) return false;
         return SpawnManager.I.TrySpawnEnemyUnit(unitId);
     }

@@ -97,11 +97,12 @@ public class BomberAbility : UnitAbility
             {
                 targetUnit.TakeDamage(targetUnit.isMechanical ? explosionDamage * 2f : explosionDamage); // 기계는 2배(설명 그대로)
 
+                targetUnit.ApplyBurn();         // 자폭에 맞은 적은 모두 화상
+
                 // ⚡ [복구] 업그레이드 시 상태이상 부여 (CC기)
                 if (isKamikazeActive)
                 {
                     targetUnit.ApplyStun(1.0f); // 1초 기절
-                    targetUnit.ApplyBurn();     // 화상 적용
                     
                     // 넉백 방향 계산 (폭발 중심에서 바깥으로)
                     Vector3 knockbackDir = (targetUnit.transform.position - transform.position).normalized;
