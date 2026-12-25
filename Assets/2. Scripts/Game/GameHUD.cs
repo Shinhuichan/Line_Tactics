@@ -180,7 +180,8 @@ public class GameHUD : MonoBehaviour
             foreach (var v in FindObjectsByType<BotStateVisualizer>(FindObjectsSortMode.None)) v.showDebugInfo = debugOpen;
         }
 
-        if (Input.GetKeyDown(KeyCode.Escape) && RoadWorks.Placing) RoadWorks.CancelPlacing();
+        if (Input.GetKeyDown(KeyCode.Escape) && (Pings.Armed || Pings.Choosing.HasValue)) Pings.Cancel();
+        else if (Input.GetKeyDown(KeyCode.Escape) && RoadWorks.Placing) RoadWorks.CancelPlacing();
         else if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
             SpawnManager.I.CancelDefensePlacement();
         else if (Input.GetKeyDown(KeyCode.Escape))
@@ -853,6 +854,10 @@ public class GameHUD : MonoBehaviour
 
         if (GameSettings.WindowOpen) return; // 업그레이드 창을 가리지 않는다
 
+        // 고르는 창은 누름을 먼저 받도록 다른 단추보다 앞에서 그린다.
+        if (Versus.Active && !Versus.Watching) PingUI.DrawChoices(width);
+        if (Versus.Active) PingUI.DrawMarkers(width);
+
         if (Clean)
         {
             GUI.Box(new Rect(width - 250f, 8f, 240f, 34f), "U: 조작 창 다시 보기");
@@ -940,7 +945,12 @@ public class GameHUD : MonoBehaviour
         pings.Clear();
         foreach (var a in alerts)
             if (a.hasPlace && Time.unscaledTime - a.time <= 6f) pings.Add(new Vector2(a.x, a.y));
-        MiniMap.Draw(pings, (y, x) => { LookAt(y, x); FirstGuide.UsedMap = true; });
+        MiniMap.Draw(pings, (y, x) =>
+        {
+            // 핑을 찍는 중이면 작은 지도의 그 자리에 찍는다.
+            if (Pings.Usable && (Pings.Armed || Event.current.alt)) { if (Event.current.type == EventType.MouseDown) Pings.Open(new Vector2(x, y)); return; }
+            LookAt(y, x); FirstGuide.UsedMap = true;
+        });
     }
 
     // 성채 유닛 배치 중: 고를 수 있는 본진·거점 위에 표시를 띄운다.
@@ -1189,6 +1199,10 @@ public class GameHUD : MonoBehaviour
             else { surrenderAt = -9f; if (watching) Versus.Quit(); else Versus.Surrender(); }
         }
         if (watching) return;
+        if (HudBlock.Button(new Rect(width - 582f, 10f, 92f, Bar), Pings.Armed ? "[핑]" : TouchInput.Active ? "핑" : "핑 Alt"))
+        {
+            if (Pings.Armed || Pings.Choosing.HasValue) Pings.Cancel(); else Pings.Armed = true;
+        }
         if (HudBlock.Button(new Rect(width - 386f, 10f, 130f, Bar), Versus.PausedBy == 0 ? "계속" : $"정지 ({Versus.PausesLeft[0]})")) TimeManager.I.TogglePause();
         if (HudBlock.Button(new Rect(width - 482f, 10f, 92f, Bar), notebook ? "[수첩]" : TouchInput.Active ? "수첩" : "수첩 O")) notebook = !notebook;
     }

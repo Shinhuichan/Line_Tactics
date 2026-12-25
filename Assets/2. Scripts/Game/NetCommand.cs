@@ -13,7 +13,7 @@ public struct NetCommand
         Tower, Advance, Retreat, Lane, Siege, Expand, Demolish, Defense,
         SquadAssign, SquadRemove, SquadAll, SquadDisband, SquadOrder, SquadLane, Stance,
         RallyBase, RallyTower, Hold, HoldSet,
-        WorkerPlus, WorkerMinus, WorkerTask, Repair, WorkersAll, Pause
+        WorkerPlus, WorkerMinus, WorkerTask, Repair, WorkersAll, Pause, Ping
     }
 
     public Kind kind;
