@@ -36,6 +36,7 @@ public class LobbyUI : MonoBehaviour
 
     public static void Go(Screens screen)
     {
+        ModeGuide.Close();
         Current = screen;
         if (LaneMap.Team) ToggleMap(); // 화면을 옮기면 1대1로 돌아간다. 2대2는 직접 플레이와 관전 화면에서 켠다.
         Challenge.Current = -1; // 도전 과제와 연습은 목록에서 고른 직후에만 걸린다.
@@ -72,14 +73,15 @@ public class LobbyUI : MonoBehaviour
         // 연속 대전의 다음 판은 로비를 거치지 않는다. 판 사이에는 종족 선택 UI를 빼고 안내만 띄운다.
         bool between = Arena.HasNext && Arena.Played > 0;
         canvas.gameObject.SetActive(!game.isGameStarted);
-        if (game.isGameStarted) return;
+        if (guide != null) guide.gameObject.SetActive(!game.isGameStarted && !GameSettings.MenuOpen);
+        if (game.isGameStarted) { ModeGuide.Close(); return; }
         if (between)
         {
             if (shown != "between") { shown = "between"; DrawBetween(); }
             return;
         }
         if (Current == Screens.Versus) TickRoom();
-        if (!GameSettings.MenuOpen && Current == Screens.Mode)
+        if (!GameSettings.MenuOpen && !ModeGuide.Open && Current == Screens.Mode)
         {
             if (Input.GetKeyDown(KeyCode.Alpha1)) Go(Screens.Watch);
             if (Input.GetKeyDown(KeyCode.Alpha2)) Go(Screens.Solo);
@@ -89,14 +91,28 @@ public class LobbyUI : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.Alpha6)) Go(Screens.Expedition);
             if (Input.GetKeyDown(KeyCode.Alpha7)) Go(Screens.Protect);
         }
-        if (!GameSettings.MenuOpen && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)))
+        if (!GameSettings.MenuOpen && !ModeGuide.Open && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)))
         {
             if (Current == Screens.Home) { Go(Screens.Mode); return; }
             if (Current == Screens.Watch) { StartWatch(); return; }
             if (Current == Screens.Solo) { StartSolo(); return; }
         }
         string key = Current + "|" + Challenge.Current + "|" + Practice.Current + "|" + edits + "|" + Achievements.Count + "|" + WardrobeUI.Stamp + "|" + ProfileUI.Stamp + "|" + RoomKey() + "|" + (Current == Screens.Watch ? Summary() : Current == Screens.Solo ? SoloSummary() : "");
-        if (key != shown) { shown = key; Draw(); }
+        if (key != shown) { shown = key; Draw(); Guide(); }
+    }
+
+    private Canvas guide;
+
+    // 처음 켰을 때와 모드 화면에 처음 들어갈 때 설명을 들을지 묻는다. 설정 창보다 위에 둔다.
+    private void Guide()
+    {
+        if (guide == null) guide = Ltk.Canvas(transform, "LtkGuide", 500);
+        if (Current == Screens.Home) { ModeGuide.Welcome(guide.transform, () => { Go(Screens.Courses); }); return; }
+        int mode = ModeGuide.Index(Current == Screens.Expedition ? "expedition" : Current == Screens.Daily ? "daily" : Current == Screens.Protect ? "protect" :
+                                   Current == Screens.Challenges ? "challenge" : Current == Screens.Watch ? "watch" : Current == Screens.Versus ? "versus" : "");
+        if (mode < 0) return;
+        Size(Ltk.Button(root, 30f, 30f, 190f, 58f, "모드 설명", Ltk.Gold, Ltk.Ink, () => ModeGuide.Ask(guide.transform, mode), 24f), 26f);
+        ModeGuide.Offer(guide.transform, mode);
     }
 
     private void DrawBetween()
@@ -129,7 +145,7 @@ public class LobbyUI : MonoBehaviour
         ? $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])}) + {RaceName(Arena.MateRace[0])} ({Difficulty.Name(Arena.MateLevels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])}) + {RaceName(Arena.MateRace[1])} ({Difficulty.Name(Arena.MateLevels[1])})\n{Arena.Games}판 · {Arena.Speed}배속"
         : $"{Sides.Color(0)} {RaceName(Arena.MyRace)} ({Difficulty.Name(Arena.Levels[0])})\n{Sides.Color(1)} {RaceName(Arena.EnemyRace)} ({Difficulty.Name(Arena.Levels[1])})\n{Arena.Games}판 · {Arena.Speed}배속";
 
-    private static string SoloSummary() => Practice.Active ? "적은 공격하지 않습니다" : Challenge.EnemyRace >= 0 ? $"난이도 {Difficulty.Name(Difficulty.Of(1))} · {Challenge.Stage + 1}/3 상대 {Challenge.StageName}" : $"난이도 {Difficulty.Name(Difficulty.Of(1))} · 상대 {RaceName(Arena.DirectEnemy)}";
+    private static string SoloSummary() => Practice.Active ? "튜토리얼: 적은 먼저 공격하지 않습니다" : Challenge.EnemyRace >= 0 ? $"난이도 {Difficulty.Name(Difficulty.Of(1))} · {Challenge.Stage + 1}/3 상대 {Challenge.StageName}" : $"난이도 {Difficulty.Name(Difficulty.Of(1))} · 상대 {RaceName(Arena.DirectEnemy)}";
 
     private void Draw()
     {
@@ -198,7 +214,7 @@ public class LobbyUI : MonoBehaviour
         Ltk.Text(panel, 30f, 30f, 1660f, 60f, "방식 선택", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Mode(panel, 0, "BOT 대 BOT", Ltk.Card, () => Go(Screens.Watch));
         Mode(panel, 1, "플레이어 대 BOT", Ltk.Gold, () => Go(Screens.Solo));
-        Mode(panel, 2, "연습 과정", Ltk.Card, () => Go(Screens.Courses));
+        Mode(panel, 2, "튜토리얼", Ltk.Card, () => Go(Screens.Courses));
         Mode(panel, 3, "함께 하기", Ltk.Card, () => Go(Screens.Versus));
         Mode(panel, 4, "오늘의 전장", Ltk.Card, () => Go(Screens.Daily));
         Mode(panel, 5, Modes.Running ? $"원정 이어하기 {Modes.Step + 1}/{Modes.STAGES}" : "원정", Ltk.Card, () => Go(Screens.Expedition));
@@ -646,19 +662,20 @@ public class LobbyUI : MonoBehaviour
 
     private void DrawCourses()
     {
-        var panel = Column(460f, 150f, 1000f, 480f);
-        Ltk.Text(panel, 20f, 20f, 960f, 50f, $"연습 과정  {Practice.DoneCount}/{Practice.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 20f, 76f, 960f, 30f, "고른 뒤 종족 카드를 누르면 시작합니다. 적은 공격하지 않습니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        var panel = Column(460f, 150f, 1000f, 740f);
+        Ltk.Text(panel, 20f, 20f, 960f, 50f, $"튜토리얼  {Practice.DoneCount}/{Practice.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 20f, 76f, 960f, 30f, "장을 고른 뒤 종족 카드를 누르면 그 종족의 군주가 알려 줍니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         for (int i = 0; i < Practice.All.Length; i++)
         {
             int index = i;
-            var row = Ltk.Button(panel, 30f, 120f + i * 88f, 940f, 80f, "", Practice.Done(i) ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                 () => { Go(Screens.Solo); Practice.Current = index; }).transform;
-            Ltk.Text(row, 20f, 22f, 200f, 36f, Practice.All[i].name, 28f, Ltk.Ink);
-            Ltk.Text(row, 240f, 24f, 480f, 32f, Practice.All[i].about, 22f, Ltk.Ink);
+            bool open = i == 0 || Practice.Done(i - 1) || Practice.Done(i); // 장은 순서대로 열린다
+            var row = Ltk.Button(panel, 30f, 120f + i * 88f, 940f, 80f, "", Practice.Done(i) ? Ltk.Gold : open ? Ltk.Card : Ltk.Shade, Ltk.Ink,
+                                 () => { if (!open) return; Go(Screens.Solo); Practice.Current = index; }).transform;
+            Ltk.Text(row, 20f, 22f, 260f, 36f, Practice.All[i].name, 28f, Ltk.Ink);
+            Ltk.Text(row, 290f, 24f, 430f, 32f, open ? Practice.All[i].about : "앞 장을 마치면 열립니다", 22f, Ltk.Ink);
             Ltk.Text(row, 730f, 24f, 190f, 32f, Practice.Done(i) ? "완료" : "아직", 22f, Ltk.Ink, TextAlignmentOptions.Right);
         }
-        Ltk.Button(panel, 350f, 395f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Button(panel, 350f, 660f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
     // 왼쪽 위부터 두 칸씩. 마지막 하나는 한 줄을 다 쓴다.

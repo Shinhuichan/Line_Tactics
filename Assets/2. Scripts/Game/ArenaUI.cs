@@ -278,7 +278,7 @@ public class ArenaUI : MonoBehaviour
         Ltk.Clear(lobby);
         bool special = Practice.Active || Challenge.Active;
         var panel = Ltk.Box(lobby, 0f, 0f, 440f, 880f, Ltk.Paper).transform;
-        string title = Practice.Active ? "연습 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT";
+        string title = Practice.Active ? "튜토리얼 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT";
         Ltk.Text(panel, 10f, 12f, 420f, 44f, title, 32f, Ltk.Ink, TextAlignmentOptions.Center);
         if (special) Ltk.Text(panel, 14f, 56f, 412f, 66f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.All[Challenge.Current].rule, 20f, Ltk.Ink, TextAlignmentOptions.Center);
 
@@ -302,7 +302,7 @@ public class ArenaUI : MonoBehaviour
         Ltk.Text(panel, 14f, y, 412f, 30f, LaneMap.Team ? (seat == 1 ? Sides.Color(0) + " BOT (팀원)" : $"{Sides.Color(1)} BOT {seat - 1}") : Sides.Color(1) + " BOT", 24f, seat < 2 ? Ltk.Blue : Ltk.Red);
         if (Challenge.EnemyRace >= 0) Ltk.Text(panel, 14f, y + 34f, 412f, 48f, $"상대 {Challenge.StageName} ({Challenge.Stage + 1}/3)", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         else RaceRow(panel, y + 34f, RaceOf(seat), value => { SetRace(value); DrawLobby(); });
-        if (Practice.Active) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "적은 공격하지 않습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        if (Practice.Active) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "적은 먼저 공격하지 않습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         else if (Challenge.EasyEnemy) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "난이도는 쉬움으로 고정입니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         else for (int i = 0; i < 3; i++)
         {

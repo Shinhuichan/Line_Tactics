@@ -1426,7 +1426,7 @@ public class GameHUD : MonoBehaviour
         float top = Mathf.Max(8f, (ScreenFit.Safe.height / scale - tall - 60f) * 0.5f);
         HudBlock.Add(new Rect((width - 720f) * 0.5f, top, 720f, tall));
         GUI.Box(new Rect((width - 720f) * 0.5f, top, 720f, tall), help, sheet);
-        if (HudBlock.Button(new Rect((width - 320f) * 0.5f, top + tall + 8f, 320f, 46f), "첫 게임 안내 다시 보기")) { FirstGuide.Restart(); helpOpen = false; }
+
     }
 
     // 글이 칸보다 길면 들어갈 때까지 글자를 줄인다.
@@ -1462,7 +1462,7 @@ public class GameHUD : MonoBehaviour
                 : SurrenderCare.Voted ? "패배: 투표로 항복 (BOT 팀원 찬성)" : "패배: 항복했습니다";
         if (Challenge.Active) headline = (win ? "도전 성공: " : "도전 실패: ") + Challenge.Name;
         if (Challenge.MoreStages) headline = $"세 종족 도전: 다음 상대는 {Challenge.StageName} (다시 시작)";
-        if (Practice.Completed) headline = $"연습 완료: {Practice.Name}";
+        if (Practice.Completed) headline = $"튜토리얼 완료: {Practice.Name}";
         if (Modes.Active && Modes.Result.Length > 0) headline = Modes.Result;
         if (Replay.Playing) headline = win ? $"다시 보기 끝: {Sides.Team(0)} 승리" : $"다시 보기 끝: {Sides.Team(1)} 승리";
         else if (Versus.Active) headline = Versus.Headline(win);
@@ -1501,7 +1501,7 @@ public class GameHUD : MonoBehaviour
             : !watched && Records.Fresh.Length > 0 ? Records.Fresh
             : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
             : watched && Forecast.Fresh.Length > 0 ? Forecast.Fresh
-            : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 연습: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 연습 과정)"
+            : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 장: {Practice.All[Practice.Current + 1].name} (로비 → 게임 시작 → 튜토리얼)"
             : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Fit(Tinted(cell, new Color(0.05f, 0.3f, 0.75f)), note, box.width - 20f));

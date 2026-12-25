@@ -22,7 +22,7 @@ public static class Achievements
         new Entry("nocastle", "맨몸의 성", "수비병 없이 승리"),
         new Entry("hard", "강적을 넘어", "어려움 난이도에서 승리"),
         new Entry("long", "긴 전쟁", "20분을 넘긴 경기에서 승리"),
-        new Entry("practice", "기본기", "연습 과정 3개를 모두 완료"),
+        new Entry("practice", "기본기", "튜토리얼 6장을 모두 완료"),
         new Entry("challenges", "도전자", "도전 과제를 모두 성공"),
         new Entry("strategist", "전략가", "한 종족 봇의 전략을 모두 이겨 보기"),
         new Entry("tower", "망루의 주인", "한 판에서 감시탑을 5분 넘게 지키기"),
