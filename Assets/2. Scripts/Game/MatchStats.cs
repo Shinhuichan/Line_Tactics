@@ -264,7 +264,7 @@ public class MatchStats : MonoBehaviour
         timer -= Time.unscaledDeltaTime;
         if (timer > 0f || GameManager.I == null || !GameManager.I.isGameStarted) return;
         if (GameManager.I.IsGameOver) { Finish(); return; }
-        timer = 0.5f;
+        timer = 0.5f / Mathf.Max(1f, Time.timeScale); // 배속에서도 경기 시간 0.5초마다 잰다
         if (watching == null && UpgradeManager.I != null) { watching = UpgradeManager.I; watching.OnResearched += Researched; }
         CloseBattle();
         Homes();
@@ -303,9 +303,9 @@ public class MatchStats : MonoBehaviour
         }
         Lead(Sides[0].powerNow, Sides[1].powerNow, army[0] + army[1]);
         for (int i = 0; i < 2; i++) Output(Sides[i], elapsed);
-        if (elapsed >= Sides[0].output.Count * 5f)
+        while (elapsed >= Sides[0].output.Count * 5f) // 화면이 끊겨도 가로축이 경기 시간과 어긋나지 않는다
             for (int i = 0; i < 2; i++) Sides[i].output.Add(Sides[i].outputNow);
-        if (elapsed >= Sides[0].power.Count * 5f)
+        while (elapsed >= Sides[0].power.Count * 5f)
             for (int i = 0; i < 2; i++) Sides[i].power.Add(Sides[i].powerNow);
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && b.isConstructed && built.Add(b)) {

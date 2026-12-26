@@ -62,12 +62,13 @@ public static class ArmyPower
             float full = data.hp + data.shield;
             float now = u.currentHP + u.currentShield;
             // 다친 유닛도 쓰러지기 전까지는 때리므로 체력의 제곱근만큼만 깎는다.
-            if (full > 0f) value *= Mathf.Sqrt(Mathf.Clamp(now / full, 0f, 2.5f));
+            // 군주는 체력과 공격이 몇 배라 위쪽 한계를 훨씬 높게 둔다.
+            if (full > 0f) value *= Mathf.Sqrt(Mathf.Clamp(now / full, 0f, u.monarch ? 30f : 2.5f));
             float hits = 1f;
             if (data.attackDamage > 0f) hits = u.attackDamage * u.multiplierAttack / data.attackDamage;
             if (data.attackCooldown > 0.1f && u.attackCooldown > 0.1f) hits *= data.attackCooldown / u.attackCooldown * Mathf.Max(0.2f, u.multiplierCooldown);
             float guard = (50f + u.defense) / (50f + data.defense);
-            value *= Mathf.Sqrt(Mathf.Clamp(hits * guard, 0.25f, 4f));
+            value *= Mathf.Sqrt(Mathf.Clamp(hits * guard, 0.25f, u.monarch ? 16f : 4f));
         }
         // 공중을 못 때리는 병력은 상대에 공중이 많을수록 값이 떨어진다.
         if (!u.HitsAir && !UnitKinds.CannotAttack(u.unitType)) value *= 1f - AIR * enemyAir;
@@ -98,27 +99,43 @@ public static class ArmyPower
 
     private static readonly List<UnitController> members = new List<UnitController>();
 
-    // 한 편의 전투력 합. seenOnly: 안개 속에서는 본 적 병력만 센다(내 편 값을 잴 때의 상대 공중 비중도 마찬가지).
+    // 한 편의 전투력 합. seenOnly: 안개 속에서는 본 적 병력만 센다(내 편 값을 잴 때의 상대 비중도 마찬가지).
+    // 화면에 보이는 숫자(그래프, 우열 막대)라서 상대 구성에 따른 상성까지 센다.
     public static float Team(string tag, bool seenOnly = false)
     {
-        float enemyAir = AirShare(tag == "Player" ? "Enemy" : "Player", seenOnly);
+        Shares(tag == "Player" ? "Enemy" : "Player", seenOnly, out float air, out float sky, out float machine);
         Gather(tag, seenOnly);
         float sum = 0f;
-        foreach (var u in members) sum += Of(u, enemyAir);
+        foreach (var u in members) sum += Of(u, air) * Matchup(u, sky, machine);
         return sum;
     }
 
-    private static float AirShare(string tag, bool seenOnly)
+    private static float Matchup(UnitController u, float enemySky, float enemyMachine)
+    {
+        // 천검사는 비행 적과 거대형만 벤다. 벨 것이 적을수록 값이 떨어진다.
+        if (u.unitType == UnitType.SkyBlade) return 1f - AIR * (1f - enemySky);
+        // 기계에 추가 피해를 주는 병력. 전투력은 피해의 제곱근에 비례하므로 같은 식으로 올린다.
+        if (u.unitType == UnitType.Ballista || u.unitType == UnitType.Luminar || u.unitType == UnitType.Bomber)
+            return Mathf.Sqrt(1f + (UnitKinds.MACHINE_BONUS * u.SiegeBoltBonus() - 1f) * enemyMachine);
+        return 1f;
+    }
+
+    // 상대 병력 중 공중, 천검사가 벨 수 있는 것, 기계의 몫. 상대 병력이 없으면 벨 것이 있는 것으로 친다.
+    private static void Shares(string tag, bool seenOnly, out float air, out float sky, out float machine)
     {
         Gather(tag, seenOnly);
-        float all = 0f, air = 0f;
+        float all = 0f;
+        air = sky = machine = 0f;
         foreach (var u in members)
         {
             float value = Base(u.unitType);
             all += value;
             if (u.isFlyingUnit) air += value;
+            if (u.isFlyingUnit || UnitController.Tall(u)) sky += value;
+            if (u.isMechanical) machine += value;
         }
-        return all > 0f ? air / all : 0f;
+        if (all <= 0f) { sky = 1f; return; }
+        air /= all; sky /= all; machine /= all;
     }
 
     // 전장의 병력과 거점 안에 숨은 병력
