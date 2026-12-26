@@ -28,13 +28,13 @@ MonoBehaviour:
   constructionTime: 10
   ironCost: 60
   oilCost: 0
-  hp: 50
+  hp: 65
   shield: 0
   defense: 0
   moveSpeed: 2.25
   attackRange: 0.25
   detectRange: 6
-  attackDamage: 5
+  attackDamage: 7
   attackCooldown: 0.5
   explosionRadius: 0
   defendDistance: 2.75

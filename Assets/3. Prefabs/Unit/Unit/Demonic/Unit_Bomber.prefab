@@ -383,7 +383,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BomberAbility
   owner: {fileID: 0}
   explosionRadius: 0.5
-  explosionDamage: 50
+  explosionDamage: 70
   explosionEffectPrefab: {fileID: 0}
   kamikazeKey: KAMIKAZE
 --- !u!58 &6512204076506236178

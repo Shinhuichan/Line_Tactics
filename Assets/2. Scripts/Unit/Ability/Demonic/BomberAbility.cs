@@ -4,7 +4,7 @@ public class BomberAbility : UnitAbility
 {
     [Header("Bomber Settings")]
     public float explosionRadius = 3.0f;
-    public float explosionDamage = 50.0f;
+    public float explosionDamage = 70.0f;
     public GameObject explosionEffectPrefab;
 
     [Header("Upgrade Keys")]
