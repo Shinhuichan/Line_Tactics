@@ -95,7 +95,7 @@ public class BomberAbility : UnitAbility
             UnitController targetUnit = hit.GetComponent<UnitController>();
             if (targetUnit != null)
             {
-                targetUnit.TakeDamage(targetUnit.isMechanical ? explosionDamage * 2f : explosionDamage); // 기계는 2배(설명 그대로)
+                targetUnit.TakeDamage(targetUnit.isMechanical ? explosionDamage * UnitKinds.MACHINE_BONUS : explosionDamage); // 기계는 1.5배
 
                 targetUnit.ApplyBurn();         // 자폭에 맞은 적은 모두 화상
 
@@ -117,7 +117,7 @@ public class BomberAbility : UnitAbility
             BaseController targetBase = hit.GetComponent<BaseController>();
             if (targetBase != null)
             {
-                targetBase.TakeDamage(explosionDamage * 2f); // 건물은 2배(설명 그대로)
+                targetBase.TakeDamage(explosionDamage * UnitKinds.MACHINE_BONUS); // 본진과 거점도 기계
             }
         }
     }

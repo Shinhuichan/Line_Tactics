@@ -4,6 +4,8 @@ public static class UnitKinds
     public static bool IsWorker(UnitType t) => t == UnitType.Worker || t == UnitType.Slave || t == UnitType.AngelServant;
     public static bool IsWork(UnitType t) => t == UnitType.Palisade || t == UnitType.Turret || t == UnitType.Shrine; // 길목 건물
     public static bool IsFixed(UnitType t) => IsCastle(t) || IsWork(t); // 움직이지도 명령을 받지도 않는다
+    // 기계: 화상 3배, 수면·기절·감전·중독·석화 면역. 기계를 노린 추가 피해는 모두 1.5배. 본진과 거점(BaseController)은 늘 기계다.
+    public const float MACHINE_BONUS = 1.5f;
     public static bool IsDrone(UnitType t) => t == UnitType.ArkWing; // 방주를 따라다니는 빛날개
     // 공중 공격 태그. 백과사전과 생산 버튼 설명이 같은 말을 쓴다.
     public static string AirText(UnitData d)

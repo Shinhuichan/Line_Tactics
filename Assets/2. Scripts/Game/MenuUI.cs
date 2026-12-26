@@ -423,6 +423,7 @@ public class MenuUI : MonoBehaviour
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
             tags.Add(d.type == UnitType.SkyBlade ? ("대공 전용", Ltk.Blue) : d.isRangedUnit && d.type != UnitType.Luminar ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
         }
+        if (d.isMechanical || IsBuilding(entry)) tags.Add(("기계", Ltk.Blue));
         if (!IsBuilding(entry))
         {
             bool huge = UnitKinds.IsHuge(d.type, entry.kind == "군주");

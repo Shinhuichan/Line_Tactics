@@ -148,7 +148,7 @@ public partial class UnitController
         if (next != null) next.TakeDamage(damage * 0.5f);
     }
 
-    public float BuildingBonus() => unitType == UnitType.Ballista && Has("SIEGE_BOLT") ? 1.5f : 1f;
+    public float SiegeBoltBonus() => unitType == UnitType.Ballista && Has("SIEGE_BOLT") ? UnitKinds.MACHINE_BONUS : 1f;
 
     public void BecomeArcher()
     {

@@ -3,7 +3,6 @@ using UnityEngine;
 public class BallistaAbility : UnitAbility
 {
     [Header("공성 설정")]
-    public float buildingDamageMultiplier = 2.5f; 
     public GameObject projectileEffect; 
 
     [Header("신규 능력: 감전 화살 (Electric Arrow)")]
@@ -18,36 +17,28 @@ public class BallistaAbility : UnitAbility
     public override bool OnAttack(GameObject target)
     {
         float finalDamage = owner.attackDamage;
-        bool isBuilding = false;
-
-        // 1. 타겟 확인 (기지/건물)
+        // 기계(본진, 거점, 길목 건물 포함)에는 1.5배. 공성 볼트를 연구하면 한 번 더 1.5배.
         BaseController baseCtrl = target.GetComponent<BaseController>();
-        if (baseCtrl != null)
-        {
-            isBuilding = true;
-            finalDamage *= buildingDamageMultiplier;
-        }
+        UnitController enemyUnit = target.GetComponent<UnitController>();
+        if (baseCtrl != null || (enemyUnit != null && enemyUnit.isMechanical))
+            finalDamage *= UnitKinds.MACHINE_BONUS * owner.SiegeBoltBonus();
 
         // 2. 데미지 적용 및 감전 부여
-        if (isBuilding)
+        if (baseCtrl != null)
         {
-            if (baseCtrl != null) baseCtrl.TakeDamage((finalDamage) * owner.BuildingBonus());
-            
+            baseCtrl.TakeDamage(finalDamage);
+
             if (FloatingTextManager.I != null)
                 FloatingTextManager.I.ShowText(target.transform.position, "Siege!!", Color.red, 40);
         }
-        else
+        else if (enemyUnit != null)
         {
-            UnitController enemyUnit = target.GetComponent<UnitController>();
-            if (enemyUnit != null)
-            {
-                enemyUnit.TakeDamage(finalDamage);
+            enemyUnit.TakeDamage(finalDamage);
 
-                // ⚡ [핵심] 업그레이드 확인 후 감전 부여
-                if (UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(electricUpgradeKey, owner.tag))
-                {
-                    enemyUnit.ApplyShock(shockDuration);
-                }
+            // ⚡ [핵심] 업그레이드 확인 후 감전 부여
+            if (UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(electricUpgradeKey, owner.tag))
+            {
+                enemyUnit.ApplyShock(shockDuration);
             }
         }
 

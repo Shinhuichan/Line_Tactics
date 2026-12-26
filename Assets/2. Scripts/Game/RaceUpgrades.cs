@@ -84,7 +84,7 @@ public static class RaceUpgrades
         Add(m, "CHAIN_KILL", "연속 암살", "처치하면 1초 뒤 다시 은신 (8초에 한 번, 소환체 제외)", UnitRace.Humanic, 75, 100, "Upgrade_Assassination", "Assassin", false);
         Add(m, "WAR_DRUM", "진군의 북", "기수병 주변 아군 이동 속도 +15%", UnitRace.Humanic, 125, 25, "Upgrade_Protection", "FlagBearer", false);
         Add(m, "BRACE", "창 세우기", "멈춰 있는 장창병이 돌격하는 적을 기절시킴", UnitRace.Humanic, 100, 75, "Upgrade_Shockwave", "Spearman", false);
-        Add(m, "SIEGE_BOLT", "공성 볼트", "건물에 주는 피해 +50%", UnitRace.Humanic, 150, 100, "Upgrade_ElectricArrow", "Ballista", false);
+        Add(m, "SIEGE_BOLT", "공성 볼트", "기계(거점 포함)에 주는 피해 1.5배 추가", UnitRace.Humanic, 150, 100, "Upgrade_ElectricArrow", "Ballista", false);
         Add(m, "ANKLE_BITE", "발목 물기", "때린 적을 느리게 함", UnitRace.Demonic, 75, 25, "Upgrade_Frenzy", "Skirmisher", false);
         Add(m, "ACID", "산성 잔해", "폭발 자리의 적 방어력 -10 (4초)", UnitRace.Demonic, 75, 75, "Upgrade_Kamikaze", "Bomber", false);
         Add(m, "CORPSE_BURST", "부풀어 터지기", "쓰러진 자리에 4초간 독구름", UnitRace.Demonic, 125, 50, "Upgrade_RottenStench", "Corpse", false);

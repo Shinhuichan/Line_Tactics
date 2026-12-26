@@ -39,13 +39,15 @@ public static class Angelic
         Units.Add(Make("수호자", UnitType.Guardian, 200, 150, 10, 1.5f, 2f, 20, 1.25f, 220, 100, true, false, "주변 아군의 보호막을 전투 중에도 초당 16씩 채웁니다."));
         Units.Add(Make("성벽기사", UnitType.Bulwark, 280, 150, 45, 1.6f, 0.5f, 30, 1.0f, 260, 40, false, false, "아무리 강한 한 방도 15까지만 받습니다. 작은 공격 여럿에는 약합니다."));
         Units.Add(Make("천검사", UnitType.SkyBlade, 240, 140, 45, 0.8f, 0.75f, 10, 3.0f, 225, 150, false, true, "비행 적과 거인병, 광휘포, 군주만 공격합니다. 처치하면 다음 비행 적에게 점멸하고 보호막을 되찾습니다(소환체 제외)."));
-        Units.Add(Make("방주", UnitType.Ark, 410, 250, 10, 1.0f, 5f, 15, 0.75f, 450, 220, true, true, "빛날개 6개를 따로 내보내 공격합니다. 방주가 잠들어도 싸우며, 잃은 날개는 8초마다 다시 만듭니다."));
+        Units.Add(Make("방주", UnitType.Ark, 410, 250, 10, 1.0f, 5f, 15, 0.75f, 450, 220, true, true, "빛날개 6개를 따로 내보내 공격합니다. 기계라 재울 수 없고, 잃은 날개는 8초마다 다시 만듭니다."));
         Units.Add(Make("세라핌", UnitType.Seraph, 645, 460, 65, 2.0f, 1f, 25, 1.0f, 450, 200, false, true, "쓰러지면 빛의 고치가 되고, 6초를 버티면 한 번 되살아납니다."));
         Units.Add(Make("심판관", UnitType.Arbiter, 140, 75, 30, 1.8f, 4f, 5, 1.0f, 200, 80, true, false, "적의 머리 위에 빛기둥을 내려 둘레의 지상·공중 적 6기까지 피해를 줍니다. 뭉친 병력에 강합니다."));
-        var cannon = Make("광휘포", UnitType.Luminar, 265, 155, 75, 3.0f, 7.5f, 10, 0.6f, 260, 120, true, false, "멀리서 빛을 쏘는 공성 병기입니다. 거점과 길목 건물에 2.5배의 피해를 줍니다. 공중은 쏘지 못합니다.");
+        var cannon = Make("광휘포", UnitType.Luminar, 265, 155, 75, 3.0f, 7.5f, 10, 0.6f, 260, 120, true, false, "멀리서 빛을 쏘는 공성 병기입니다. 기계(거점 포함)에 1.5배의 피해를 줍니다. 공중은 쏘지 못합니다.");
         cannon.isMechanical = true;
         Units.Add(cannon);
+        Units.Find(u => u.type == UnitType.Ark).isMechanical = true;
         Wing = Make("빛날개", UnitType.ArkWing, 100, 0, 10, 1.0f, 5f, 0, 2.5f, 0, 0, true, true, "방주를 따라다니며 따로 공격합니다.");
+        Wing.isMechanical = true;
         Sentinel = Make("성소 파수꾼", UnitType.Sentinel, 150, 100, 30, 1.2f, 9f, 10, 0f, 300, 0, true, false, "거점을 지키는 원거리 수비병입니다. 살 때마다 비싸집니다.");
     }
 

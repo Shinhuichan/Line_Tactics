@@ -81,7 +81,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         AppendStats(sb, data.type, UnitKinds.IsCastle(data.type) ? "<color=#c25a00>무적</color>" : FormatStat("체력", data.hp), !UnitKinds.IsCastle(data.type) && data.shield > 0f ? FormatStat("보호막", data.shield) : null,
                     data.attackDamage, data.defense, data.moveSpeed, data.attackRange, data.attackCooldown, data.detectRange);
         if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type)) AppendAir(sb, data);
-        sb.Append($"\n{UnitKinds.SizeText(data.type)}");
+        sb.Append($"\n{UnitKinds.SizeText(data.type)}{(data.isMechanical ? " · 기계" : "")}");
         if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 거점 원 안의 적만 공격</color>");
 
         // 공용 함수 호출
@@ -280,7 +280,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
                     unit.attackDamage, unit.defense, unit.moveSpeed, unit.attackRange, unit.attackCooldown, unit.detectRange, staticData,
                     unit.unitType == UnitType.Skeleton && unit.isRangedUnit ? 2.5f : staticData.attackRange);
         if (!UnitKinds.CannotAttack(unit.unitType) && !UnitKinds.IsWorker(unit.unitType)) AppendAir(sb, staticData);
-        sb.Append($"\n{UnitKinds.SizeText(unit.unitType, unit.monarch)}");
+        sb.Append($"\n{UnitKinds.SizeText(unit.unitType, unit.monarch)}{(unit.isMechanical ? " · 기계" : "")}");
         if (ArmyPower.Counts(unit)) sb.Append($"\n<color=#6b5d4f>전투력 {ArmyPower.Of(unit, 0f):0}</color>");
         // 생산하지 않고 소환되는 병사는 어디서 오는지 적는다.
         if (unit.unitType == UnitType.Skeleton)
