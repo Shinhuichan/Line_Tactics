@@ -112,8 +112,8 @@ public class UpgradeTabs : MonoBehaviour
             timer = 0f;
         });
 
-        // 그림을 크게: 세 줄이면 100, 줄이 더 많으면 76
-        float size = height >= 230f ? 100f : 76f;
+        // 그림을 크게: 세 줄이면 100, 줄이 더 많으면 76
+        float size = height >= 230f ? 100f : 76f;
         if (data.icon != null)
         {
             var icon = Ltk.Box(card, 12f, 10f, size, size, Color.white, false);

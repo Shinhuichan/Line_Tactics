@@ -834,7 +834,7 @@ public class UILayout : MonoBehaviour
             var order = filled ? orders[i] : null;
             // 만들고 있는 칸은 금색 바탕이라 기다리는 칸과 바로 구별된다.
             slot.background.color = !filled ? new Color(1f, 1f, 1f, 0.35f) : i == 0 ? (Color)new Color32(255, 214, 92, 255) : Color.white;
-            slot.icon.enabled = filled && order.data.icon != null;
+            slot.icon.enabled = filled && order.data.icon != null;
             slot.cancel.SetActive(filled);
             if (slot.icon.enabled) slot.icon.sprite = order.data.icon;
             if (i == 0 && timeBack != null) timeBack.enabled = filled;
