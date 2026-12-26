@@ -33,7 +33,7 @@ def santa(r):
     h=Part(); tilt=Ry(.32)
     h.add(cone(r*.76,r*.34,r*.85,'xred'),tilt@V(0,0,r*.66),tilt)
     a=2.0; L=r*1.3; h.add(horn(L,r*.36,a,'xred'),tilt@V(0,0,r*1.47),tilt)
-    h.add(ball(r*.23,'xwhite'),tilt@(V(0,0,r*1.47)+V(L*(1-C(a))/a,0,L*S(a)/a)))
+    h.add(ball(r*.29,'team'),tilt@(V(0,0,r*1.47)+V(L*(1-C(a))/a,0,L*S(a)/a)))
     h.add(obj(*lathe([(r*.74+r*.14*C(q),r*.14*S(q)) for q in np.linspace(0,2*pi,9)],24,False),'xwhite'),tilt@V(0,0,r*.68),tilt)
     return h
 def antlers(r):
@@ -52,7 +52,7 @@ def wreath(r):
     return h
 def scarf(r,col,col2,bell=False):
     h=Part()
-    h.add(obj(*lathe([(r*.56+r*.17*C(q),r*.17*S(q)) for q in np.linspace(0,2*pi,9)],22,False),col),(0,0,-r*.9))
+    h.add(obj(*lathe([(r*(.6 if col=='team' else .56)+r*(.25 if col=='team' else .17)*C(q),r*(.25 if col=='team' else .17)*S(q)) for q in np.linspace(0,2*pi,9)],22,False),col),(0,0,-r*.9))
     if bell: h.add(ball(r*.2,'xgold'),(0,r*.68,-r*1.1)); h.tail=None; return h
     t=Part(); t.add(box(r*.34,r*.1,r*.95,col,(0,0,-r*.45))); t.add(box(r*.36,r*.12,r*.16,col2,(0,0,-r*.86))); h.tail=t
     return h

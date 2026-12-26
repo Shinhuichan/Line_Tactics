@@ -59,7 +59,13 @@ def build(name):
     r='humanic' if name.endswith('Humanic') else 'demonic' if name.endswith('Demonic') else 'angelic'
     xmas.palette(r); c=props.B[name]; kit.STYLE='color'; kit.LINE=.05
     sc=kit.Scene(int(round(c.size*K)),c.ortho*K,c.cz); b=c(sc); b.apply(0)
-    lights,flakes=decorate(sc,name,c); return sc,b,c,lights,flakes
+    lights,flakes=decorate(sc,name,c)
+    big='Castle' in name; w=c.ortho*.42*.8
+    for side in(-1,1):   # two flags in the team colour
+        x,y=side*w*.56,-w*.98; h=1.7 if big else 1.25
+        sc.put(capsule(h,.05,.05,'xbrown'),V(x,y,0)); sc.put(ball(.11,'xgold'),V(x,y,h))
+        sc.put(prism([(0,0),(.7 if big else .55,-.06),(.5 if big else .4,-.24),(.7 if big else .55,-.44),(0,-.48)],.07,'team'),V(x,y,h-.1))
+    return sc,b,c,lights,flakes
 def shot(sc,b,c,lights,flakes,f,path):
     u=f/8; b.apply(u)
     for o,q,i in lights: sc.put(o,q,scale=1.28 if (i+f//2)%3==0 else .82)
