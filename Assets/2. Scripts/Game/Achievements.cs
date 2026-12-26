@@ -52,7 +52,7 @@ public static class Achievements
         new Entry("dex", "전략 사전", "세 종족 BOT의 전략을 모두 이기기"),
         new Entry("shield", "군주의 방패", "\"나를 지켜라!\"를 군주 체력 절반 이상으로 끝내기"),
         new Entry("monarchs", "세 군주의 생존", "\"나를 지켜라!\"를 세 종족으로 모두 끝내기"),
-        new Entry("lastone", "홍단신", "어려움 2대2에서 동료가 탈락한 뒤 승리"),
+        new Entry("lastone", "혈혈단신", "어려움 2대2에서 동료가 탈락한 뒤 승리"),
         new Entry("slayer", "만인적", "누적 처치 10,000 (직접 지휘한 1대1)"),
         new Entry("hundred", "천 전의 장수", "누적 승리 100회 (직접 지휘한 판)"),
         new Entry("dice", "주사위의 왕", "어려움에서 종족 무작위를 골라 5연승"),
