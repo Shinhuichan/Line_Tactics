@@ -90,6 +90,9 @@ public class BaseController : MonoBehaviour
         }
     }
 
+    // 둘레의 그 자원을 모두 캤는가
+    public bool Exhausted(ResourceType type) => GetSurroundingResourceAmount(type) <= 0;
+
     public bool HasIronNear => GetAvailableResource(ResourceType.Iron) != null;
     public bool HasOilNear => GetAvailableResource(ResourceType.Oil) != null;
 

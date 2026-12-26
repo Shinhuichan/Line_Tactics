@@ -46,6 +46,7 @@ public class WorkerCommandManager : MonoBehaviour
             {
                 // 🏗️ 건설 중인 노동자는 건드리지 않음
                 if (worker.currentState == WorkerState.Building || worker.owner.squadSlot >= 0) continue;
+                if (worker.assignedBase != null && worker.assignedBase.Exhausted(type)) continue; // 다 캔 자원으로는 보내지 않는다
 
                 worker.SetStateToMine(type);
             }
