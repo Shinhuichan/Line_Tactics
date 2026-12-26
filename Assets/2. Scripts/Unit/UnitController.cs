@@ -320,6 +320,7 @@ public partial class UnitController : MonoBehaviour
         holdBase = null;
         holding = false;
         botLane = -1;
+        raised = false;
         botSquad = -1;
         botTower = false;
         scoutPoint = null;
@@ -465,6 +466,7 @@ public partial class UnitController : MonoBehaviour
     // ⚔️ [신규] 공격 이동 명령 (EnemyTacticsManager에서 호출)
     public void SetStateToAttackMove(Vector3 target)
     {
+        if (unitType == UnitType.Skeleton) return; // 해골병은 명령을 받지 않는다
         isAttackMoving = true;
         attackMoveTarget = target;
         isManualMove = false; // 봇 제어이므로 수동 조작 해제
@@ -664,6 +666,7 @@ public partial class UnitController : MonoBehaviour
     // 🌟 [핵심] 행동 결정 메인 함수 (수정됨)
     void ProcessMainBehavior()
     {
+        if (raised) { Charge(); return; }
         if (MateBehave()) return;
 
         // A. 특수 유닛 이동 (전투 안 함)
@@ -900,7 +903,7 @@ public partial class UnitController : MonoBehaviour
     bool CheckAndProcessSiege()
     {
         // 건물형 유닛(BaseArcher 등)은 이동 불가하므로 농성 로직 제외
-        if (IsStaticUnit || BotMate) return false;
+        if (IsStaticUnit || BotMate || unitType == UnitType.Skeleton) return false;
 
         bool isSiege = false;
 
@@ -1849,7 +1852,7 @@ public partial class UnitController : MonoBehaviour
     // targetTransform이 있으면 BaseController를 찾아보고, 없으면 위치 기준으로 찾습니다.
     bool TryEnterGarrison(Vector3 targetPos, Transform targetTransform = null, bool wounded = false)
     {
-        if (monarch || Protect.Active && Time.time < shelterBan) return false;
+        if (monarch || unitType == UnitType.Skeleton || Protect.Active && Time.time < shelterBan) return false;
         float dist = Vector3.Distance(transform.position, targetPos);
         
         // 거리가 0.5 이내면 진입
@@ -2054,6 +2057,34 @@ public partial class UnitController : MonoBehaviour
         if (EngageNearby()) return;
         var home = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(enemyTag));
         if (home != null) MoveToPosition(home.transform.position);
+        else StopMoving();
+    }
+
+    // 교리, 뼈의 성벽, 군주 기술로 일어난 해골병. 명령과 상관없이 적에게 돌진한다.
+    [System.NonSerialized] public bool raised;
+
+    private void Charge()
+    {
+        var target = FindBestTarget();
+        if (target != null)
+        {
+            RotateTowards(target.transform.position);
+            Aim(target);
+            AttemptAttack(target);
+            StopMoving();
+            return;
+        }
+        if (EngageNearby()) return;
+        // 적 본진이 무너졌으면 가장 가까운 적 거점으로 간다.
+        BaseController goal = null;
+        float best = float.MaxValue;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.CompareTag(enemyTag)) continue;
+            float d = b.isOutpost ? (b.transform.position - transform.position).sqrMagnitude + 100000f : 0f;
+            if (d < best) { best = d; goal = b; }
+        }
+        if (goal != null) MoveToPosition(goal.transform.position);
         else StopMoving();
     }
 

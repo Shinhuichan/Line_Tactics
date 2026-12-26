@@ -70,7 +70,7 @@ public partial class UnitController
     private bool BotLed => CompareTag("Enemy") || CompareTag("Player") && PlayerBot.AutoPlaying;
 
     // 사람이 지휘하는 병력인가 (일꾼, 성채 유닛, 소환물 제외)
-    private bool Soldier => mate ? !isDead && !isDecoy && !IsStaticUnit && !UnitKinds.IsDrone(unitType) && !UnitKinds.IsWorker(unitType) && MySeat != null
+    private bool Soldier => mate ? !isDead && !isDecoy && !IsStaticUnit && !UnitKinds.IsDrone(unitType) && unitType != UnitType.Skeleton && !UnitKinds.IsWorker(unitType) && MySeat != null
         : ArmySquads.IsArmy(this) || Versus.RivalHuman && ArmySquads.IsArmy(this, "Enemy");
 
     public ProductionRally.Point MyRally => MySeat?.rally ?? ProductionRally.Of(CompareTag("Enemy") ? "Enemy" : "Player");
