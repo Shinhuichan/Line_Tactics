@@ -344,6 +344,7 @@ def bake(n,skin):
     sc,un=make(n,skin); sc.sc.render.threads_mode='FIXED'; sc.sc.render.threads=1
     out=ROOT+{'base':'','xmas':'/Xmas','seol':'/Seol'}[skin]; os.makedirs(out,exist_ok=True); z=int(round(sc.sc.render.resolution_x*OUT)); clip={}
     for a,m in ANIMS.items():
+        if os.path.exists(f'{out}/{n}_{a}.png') and os.path.getmtime(f'{out}/{n}_{a}.png')>os.path.getmtime('/home/user/art/stamp'): continue
         s=Image.new('RGBA',(z*m,z*8))
         for y,d in enumerate(units.DIRS):
             for f in range(m):
