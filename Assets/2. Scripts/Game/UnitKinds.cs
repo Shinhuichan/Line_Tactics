@@ -14,6 +14,10 @@ public static class UnitKinds
         return d.isRangedUnit && d.type != UnitType.Luminar ? "대공 가능" : "대공 불가";
     }
 
+    // 거대형은 지상과 비행 속성을 모두 가져 공중만 베는 천검사의 검도 닿는다. 나머지는 일반형.
+    public static bool IsHuge(UnitType t, bool monarch = false) => monarch || t == UnitType.Giant || t == UnitType.Luminar;
+    public static string SizeText(UnitType t, bool monarch = false) => IsHuge(t, monarch) ? "거대형" : "일반형";
+
     public static bool IsCastle(UnitType t) => t == UnitType.BaseArcher || t == UnitType.BaseCorpse || t == UnitType.Sentinel;
     public static UnitType Worker(UnitRace race) =>
         race == UnitRace.Demonic ? UnitType.Slave : race == UnitRace.Angelic ? UnitType.AngelServant : UnitType.Worker;

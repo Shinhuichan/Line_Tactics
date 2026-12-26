@@ -93,7 +93,7 @@ public partial class UnitController
     public bool Dazzled => Time.time < dazzledUntil;
 
     // 거인병은 덩치가 커서 공중만 베는 공격에도 맞는다.
-    public static bool Tall(UnitController u) => u.unitType == UnitType.Giant || u.unitType == UnitType.Luminar || u.monarch; // 천검사의 대공 공격이 닿는 큰 유닛
+    public static bool Tall(UnitController u) => UnitKinds.IsHuge(u.unitType, u.monarch); // 천검사의 대공 공격이 닿는 큰 유닛
 
     public const float GUARD_ZONE = 7.5f; // 거점 원(지름 15)의 반지름
 

@@ -194,7 +194,7 @@ public class MenuUI : MonoBehaviour
         {
             int index = i;
             Ltk.Button(body, i * 186f, 0f, 178f, 48f, tabs[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { tab = index; chosen = null; PlayerPrefs.SetInt("lt.codex.tab", index); Draw(); });
+                       () => { tab = index; chosen = null; showTrait = false; PlayerPrefs.SetInt("lt.codex.tab", index); Draw(); });
         }
         if (tab == 3) { DrawUpgrades(); return; }
         if (tab == 4) { DrawDex(); return; }
@@ -211,25 +211,58 @@ public class MenuUI : MonoBehaviour
             var group = entries.FindAll(e => IsBuilding(e) == buildings);
             if (group.Count == 0) continue;
             var title = Ltk.Box(body, 0f, top, 652f, 30f, buildings ? Ltk.Orange : Ltk.Purple);
-            Ltk.Text(title.transform, 12f, 0f, 620f, 30f, buildings ? "건물" : "유닛", 20f, Ltk.Cream);
+            Ltk.Text(title.transform, 12f, 0f, 300f, 30f, buildings ? "건물" : "유닛", 20f, Ltk.Cream);
+            if (!buildings)
+                Ltk.Button(title.transform, 500f, 1f, 148f, 28f, "종족 특성", showTrait ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                           () => { showTrait = true; Draw(); }, 17f);
             top += 36f;
             for (int i = 0; i < group.Count; i++)
             {
                 var entry = group[i];
                 float x = (i % 5) * 132f, y = top + (i / 5) * 122f;
                 var button = Ltk.Button(body, x, y, 124f, 116f, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                                        () => { chosen = entry.data; Draw(); });
+                                        () => { chosen = entry.data; showTrait = false; Draw(); });
                 Icon(button.transform, 26f, 6f, 72f, entry.data.icon);
                 Ltk.Text(button.transform, 6f, 80f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
             }
             top += (group.Count + 4) / 5 * 122f + 6f;
         }
-        Detail(current, entries);
+        if (showTrait) Trait((UnitRace)tab);
+        else Detail(current, entries);
+    }
+
+    private bool showTrait; // 항목 대신 종족 특성을 보여 준다
+
+    // 수치는 UnitController(HandleRaceTraits, RegenShield)와 BaseController(HandleRaceTraits, TickShield)의 값이다. 바꾸면 여기도 고친다.
+    private void Trait(UnitRace race)
+    {
+        var card = Ltk.Box(body, 676f, 60f, 692f, 690f, Ltk.Card).transform;
+        Ltk.Text(card, 22f, 22f, 648f, 48f, race == UnitRace.Demonic ? "종족 특성: 자연 회복" : race == UnitRace.Angelic ? "종족 특성: 보호막" : "종족 특성", 34f, Ltk.Ink);
+        string text = race == UnitRace.Demonic
+            ? "데모닉의 유닛과 건물은 다친 체력이 저절로 차오릅니다.\n\n" +
+              "회복량\n유닛과 건물 모두 5초마다 체력 5.\n\n" +
+              "조건\n기다릴 필요 없이 싸우는 중에도 회복합니다. 회복 불가 상태에 걸린 유닛, 광휘포의 성벽 균열에 맞은 거점은 그동안 회복하지 못합니다.\n\n" +
+              "장점\n수리하거나 치료할 일꾼, 치유병이 없어도 시간을 두면 낫습니다.\n\n" +
+              "단점\n회복이 느려(초당 1) 싸움 한 번 안에서는 차이가 작습니다. 보호막은 없습니다."
+            : race == UnitRace.Angelic
+            ? "엔젤릭의 유닛과 건물은 체력 앞에 보호막이 있습니다. 보호막이 먼저 깎이고, 한동안 맞지 않으면 다시 찹니다.\n\n" +
+              "유닛\n5초 동안 맞지 않으면 초당 10씩 찹니다.\n\n" +
+              "건물\n8초 동안 맞지 않으면 초당 거점 20, 본진 40씩 찹니다. 경기 20분이 지나면 본진 보호막은 다시 차지 않습니다.\n\n" +
+              "연구\n성광 순환: 대기 시간이 유닛 3초, 건물 6초. 짙은 성막: 최대 보호막 +10/20/30%.\n성역: 아군 거점 6칸 안의 유닛은 2배로 참. 교리와 귀환의 빛도 유닛의 재생을 돕습니다.\n\n" +
+              "장점\n물러났다 다시 싸우면 보호막이 온전히 돌아옵니다.\n\n" +
+              "단점\n보호막만 저절로 차고, 깎인 체력은 이 특성으로 돌아오지 않습니다. 계속 맞으면 차지 않습니다."
+            : "휴머닉은 저절로 회복하는 특성이나 보호막이 없습니다.\n\n건물은 일꾼에게 수리를 직접 명령해야 고쳐지고, 유닛은 치유병이 치료합니다.";
+        var words = Ltk.Text(card, 22f, 86f, 648f, 590f, text, 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+        words.textWrappingMode = TextWrappingModes.Normal;
+        words.enableAutoSizing = true;
+        words.fontSizeMin = 17f;
+        words.fontSizeMax = 20f;
     }
 
     // 방향키로 항목 넘기기
     private void Turn(int step)
     {
+        showTrait = false;
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) return;
         int at = Mathf.Max(0, entries.FindIndex(e => e.data == chosen));
@@ -390,10 +423,20 @@ public class MenuUI : MonoBehaviour
             if (d.isFlyingUnit) tags.Add(("비행", Ltk.Blue));
             tags.Add(d.type == UnitType.SkyBlade ? ("대공 전용", Ltk.Blue) : d.isRangedUnit && d.type != UnitType.Luminar ? ("대공 가능", Ltk.Green) : ("대공 불가", Ltk.Red));
         }
+        if (!IsBuilding(entry))
+        {
+            bool huge = UnitKinds.IsHuge(d.type, entry.kind == "군주");
+            tags.Add((UnitKinds.SizeText(d.type, entry.kind == "군주"), huge ? Ltk.Orange : Ltk.Purple));
+        }
+        // 태그가 많으면 칸을 좁혀 카드 안에 모두 담는다.
+        float step = Mathf.Min(118f, 496f / tags.Count);
         for (int i = 0; i < tags.Count; i++)
         {
-            var chip = Ltk.Box(card, 190f + i * 118f, 78f, 110f, 34f, tags[i].Item2);
-            Ltk.Text(chip.transform, 4f, 2f, 102f, 30f, tags[i].Item1, 17f, Ltk.Cream, TextAlignmentOptions.Center);
+            var chip = Ltk.Box(card, 190f + i * step, 78f, step - 6f, 34f, tags[i].Item2);
+            var word = Ltk.Text(chip.transform, 2f, 2f, step - 10f, 30f, tags[i].Item1, 17f, Ltk.Cream, TextAlignmentOptions.Center);
+            word.enableAutoSizing = true;
+            word.fontSizeMin = 13f;
+            word.fontSizeMax = 17f;
         }
 
         bool building = IsBuilding(entry);
