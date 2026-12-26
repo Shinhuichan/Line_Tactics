@@ -25,12 +25,13 @@ namespace LineTacticsArt.EditorTools
             bool raw = assetPath.Contains("/UI/") || assetPath.Contains("/Fx/") || symbol || ground;
             importer.textureCompression = raw ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
 
-            // 휴대폰: 원본 크기 그대로면 그림만 10GB가 넘어 빌드가 메모리 부족으로 죽는다. 유닛 시트는 1024, 나머지는 2048까지 줄인다.
+            // 휴대폰: 원본 크기 그대로면 그림만 10GB가 넘어 빌드가 메모리 부족으로 죽는다. 크기는 2048까지 줄인다.
+            // 유닛 시트는 수가 많아 압축 칸을 크게(8x8) 잡는다. 1024·6x6 은 화면에서 흐렸다.
             if (raw) return;
             var phone = importer.GetPlatformTextureSettings("Android");
             phone.overridden = true;
-            phone.maxTextureSize = assetPath.Contains("/Units/") ? 1024 : 2048;
-            phone.format = TextureImporterFormat.ASTC_6x6;
+            phone.maxTextureSize = 2048;
+            phone.format = assetPath.Contains("/Units/") ? TextureImporterFormat.ASTC_8x8 : TextureImporterFormat.ASTC_6x6;
             importer.SetPlatformTextureSettings(phone);
         }
     }
