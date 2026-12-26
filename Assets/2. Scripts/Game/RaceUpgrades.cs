@@ -174,7 +174,7 @@ public static class RaceUpgrades
         return d.targetType == UpgradeTargetType.AllUnits || d.targetType == UpgradeTargetType.SpecificUnit && d.specificUnit == u.unitType;
     }
 
-    private static UpgradeData Find(UpgradeManager m, string key) => m.allUpgrades.Find(u => u != null && u.id == "lt." + key);
+    public static UpgradeData Find(UpgradeManager m, string key) => m.allUpgrades.Find(u => u != null && u.id == "lt." + key);
 
     private static void Add(UpgradeManager m, string key, string title, string about, UnitRace race, int iron, int oil,
                             string before, string unit, bool needsOutpost, bool common = false)

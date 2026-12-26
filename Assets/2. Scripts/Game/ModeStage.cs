@@ -197,7 +197,7 @@ public class ModeStage : MonoBehaviour
         else if (Watching)
             Show("BOT 대 BOT", Versus.Onlooker ? $"{Sides.Team(0)} · {Sides.Team(1)}" :
                  $"{Sides.Team(0)} '{StrategyDirector.PlayerPlanName}'  VS  {Sides.Team(1)} '{StrategyDirector.EnemyPlanName}'", null);
-        else if (Challenge.Active) Show("도전 과제", $"{Challenge.Name} · {Challenge.All[Challenge.Current].rule}", foe);
+        else if (Challenge.Active) Show("도전 과제", $"{Challenge.Name} · 시련: {Challenge.All[Challenge.Current].trial}", foe);
         else if (Versus.Active) Show("함께 하기", "적 본진을 먼저 부수면 승리", null);
         else Show("플레이어 대 BOT", $"{Lord(foe)}: {Taunt(foe)}", foe);
     }

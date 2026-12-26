@@ -1523,7 +1523,7 @@ public class GameHUD : MonoBehaviour
             : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
             : watched && Forecast.Fresh.Length > 0 ? Forecast.Fresh
             : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 장: {Practice.All[Practice.Current + 1].name}"
-            : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
+            : Challenge.Active && !win ? $"시련: {Challenge.All[Challenge.Current].trial}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Fit(Tinted(cell, new Color(0.05f, 0.3f, 0.75f)), note, box.width - 20f));
         if (resultView == 1) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }

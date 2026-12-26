@@ -520,7 +520,7 @@ public class BaseController : MonoBehaviour
     }
 
     private float crackedUntil;
-    public bool Cracked => Time.time < crackedUntil; // 성벽 균열: 수리와 회복이 안 된다
+    public bool Cracked => Time.time < crackedUntil || Challenge.Sealed(this); // 성벽 균열: 수리와 회복이 안 된다
     public void Crack(float seconds) => crackedUntil = Time.time + seconds;
 
     public void Repair(float amount)
@@ -568,7 +568,7 @@ public class BaseController : MonoBehaviour
         }
         if (!shieldRaised) { shieldRaised = true; currentShield = MaxShield; return; }
         float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 3f : 5f;
-        if (Time.time - shieldHit < wait) return;
+        if (Time.time - shieldHit < wait || Challenge.Sealed(this)) return;
         // 성역: 건물은 거점 자신이 6칸 안이라 늘 2배다.
         float rate = UnitController.Researched("SANCTUARY", tag) ? 20f : 10f;
         currentShield = Mathf.Min(MaxShield, currentShield + rate * Time.deltaTime);

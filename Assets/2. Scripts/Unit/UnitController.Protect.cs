@@ -11,12 +11,14 @@ public partial class UnitController
     [System.NonSerialized] public bool royal;             // 처음에 받은 호위대: 플레이어가 조종하지 못하고 늘 군주를 따른다
     [System.NonSerialized] public float protectPower = 1f; // 적의 체력과 공격 배수
     [System.NonSerialized] public float shelterBan;        // 이때까지 건물에 다시 숨지 못한다
+    [System.NonSerialized] public bool bonus;            // 도전 과제의 BOT 혜택으로 받은 병력: 인구에 세지 않는다
     private bool protectScaled;
 
     private void ResetProtect()
     {
         if (protectScaled) { transform.localScale = defaultScale; protectScaled = false; }
         monarch = false;
+        bonus = false;
         protectRole = -1;
         bodyguard = false;
         royal = false;

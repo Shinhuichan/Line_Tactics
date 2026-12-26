@@ -651,6 +651,7 @@ public class WorkerAbility : UnitAbility
         {
             if (ResourceManager.I != null) 
             {
+                currentLoad = Challenge.Gathered("Player", currentLoad);
                 MatchStats.Gather("Player", heldResourceType == ResourceType.Iron ? currentLoad : 0, heldResourceType == ResourceType.Iron ? 0 : currentLoad);
                 if(heldResourceType == ResourceType.Iron) ResourceManager.I.AddResource(currentLoad, 0);
                 else ResourceManager.I.AddResource(0, currentLoad);
@@ -658,6 +659,7 @@ public class WorkerAbility : UnitAbility
         }
         else if (owner.CompareTag("Enemy") && EnemyResourceManager.I != null)
         {
+             currentLoad = Challenge.Gathered("Enemy", currentLoad);
              MatchStats.Gather("Enemy", heldResourceType == ResourceType.Iron ? currentLoad : 0, heldResourceType == ResourceType.Iron ? 0 : currentLoad);
              if(heldResourceType == ResourceType.Iron) EnemyResourceManager.I.AddResource(currentLoad, 0);
              else EnemyResourceManager.I.AddResource(0, currentLoad);

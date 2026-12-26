@@ -804,7 +804,7 @@ public class UILayout : MonoBehaviour
             bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
             if (!b.isConstructed) tag.text += $" (건설 {Mathf.Clamp(Mathf.FloorToInt(b.currentProgress * 100f), 0, 99)}%)";
-            if (details && b.Cracked) tag.text += " · 균열(수리 불가)";
+            if (details && b.Cracked) tag.text += Challenge.Sealed(b) ? " · 수리 불가" : " · 균열(수리 불가)";
             else if (details && Time.time - b.workerRepairAt < 0.5f) tag.text += " · 수리 중";
             int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
             if (guards > 0) tag.text += $" · 수비병 {guards}명";

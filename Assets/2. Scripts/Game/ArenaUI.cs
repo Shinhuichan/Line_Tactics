@@ -280,7 +280,7 @@ public class ArenaUI : MonoBehaviour
         var panel = Ltk.Box(lobby, 0f, 0f, 440f, 880f, Ltk.Paper).transform;
         string title = Practice.Active ? "튜토리얼 · " + Practice.Name : Challenge.Active ? "도전 · " + Challenge.Name : "플레이어 대 BOT";
         Ltk.Text(panel, 10f, 12f, 420f, 44f, title, 32f, Ltk.Ink, TextAlignmentOptions.Center);
-        if (special) Ltk.Text(panel, 14f, 56f, 412f, 66f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.All[Challenge.Current].rule, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (special) Ltk.Text(panel, 14f, 56f, 412f, 66f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.All[Challenge.Current].Both, 20f, Ltk.Ink, TextAlignmentOptions.Center);
 
         Ltk.Text(panel, 14f, 126f, 412f, 30f, "내 종족", 24f, Ltk.Blue);
         RaceRow(panel, 160f, Arena.SoloRace, value => { Arena.SoloRace = value; DrawLobby(); });

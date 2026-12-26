@@ -5,7 +5,7 @@ using UnityEngine.UI;
 // 모드의 최종 보상 광고: 빛이 번갈아 반짝이고 눈이나 폭죽 조각이 내린다. 다른 단추를 가리지 않는 빈자리에만 놓는다.
 public class RewardAd : MonoBehaviour
 {
-    public enum Kind { Christmas, NewYear }
+    public enum Kind { Christmas, NewYear, Summer }
 
     private RectTransform[] bits;
     private float[] speed, sway;
@@ -16,7 +16,7 @@ public class RewardAd : MonoBehaviour
     public static void Make(Transform parent, float x, float y, float w, float h, Kind kind, string mode, string goal, string progress, bool earned)
     {
         bool snow = kind == Kind.Christmas;
-        Color back = snow ? new Color32(24, 78, 60, 255) : new Color32(140, 32, 40, 255);
+        Color back = snow ? new Color32(24, 78, 60, 255) : kind == Kind.Summer ? new Color32(16, 86, 130, 255) : new Color32(140, 32, 40, 255);
         var box = Ltk.Box(parent, x, y, w, h, back);
         box.raycastTarget = false;
         var ad = box.gameObject.AddComponent<RewardAd>();
@@ -46,11 +46,14 @@ public class RewardAd : MonoBehaviour
             ad.sway[i] = Random.Range(0f, 6f);
         }
 
+        // 낮은 광고(방식 선택에 셋을 쌓을 때)는 줄 간격을 좁힌다.
+        bool low = h < 280f;
+        string skin = snow ? "크리스마스 스킨" : kind == Kind.Summer ? "바캉스 스킨" : "설날 스킨";
         Ltk.Text(box.transform, 16f, 10f, w - 32f, 34f, mode + " 최종 보상", 24f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h * 0.5f - 46f, w - 32f, 60f, snow ? "크리스마스 스킨" : "설날 스킨", 36f, Ltk.Gold, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h * 0.5f + 14f, w - 32f, 34f, goal, 24f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h - 78f, w - 32f, 30f, earned ? "획득! 옷장에서 입어 보세요" : progress, 20f, Ltk.Cream, TextAlignmentOptions.Center);
-        Ltk.Text(box.transform, 16f, h - 44f, w - 32f, 28f, "옷장에서 미리 볼 수 있습니다", 19f, Ltk.Shade, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, low ? 48f : h * 0.5f - 46f, w - 32f, low ? 52f : 60f, skin, 36f, Ltk.Gold, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, low ? 106f : h * 0.5f + 14f, w - 32f, 34f, goal, 24f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, low ? 148f : h - 78f, w - 32f, 30f, earned ? "획득! 옷장에서 입어 보세요" : progress, 20f, Ltk.Cream, TextAlignmentOptions.Center);
+        Ltk.Text(box.transform, 16f, low ? 188f : h - 44f, w - 32f, 28f, "옷장에서 미리 볼 수 있습니다", 19f, Ltk.Shade, TextAlignmentOptions.Center);
     }
 
     private void Update()

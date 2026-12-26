@@ -132,7 +132,7 @@ public static class RoadWorks
         return false;
     }
 
-    public static bool CanBuild(string team, Segment seg) => !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
+    public static bool CanBuild(string team, Segment seg) => !Challenge.NoWorks(team) && !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
 
     // 적 병력이 올라선 길목에는 짓지 못한다. 짓던 것은 그대로 둔다. 숨은 적은 세지 않는다(위치가 드러나지 않게).
     public const float BLOCK_RANGE = 4f;
@@ -170,6 +170,22 @@ public static class RoadWorks
         MatchStats.Of(team).works++;
         if (Versus.Human(team)) Versus.Cue(team, Signals.Kind.Construct, seg.at);
         return true;
+    }
+
+    // 다 지어진 건물을 값 없이 세운다(도전 과제의 BOT 혜택).
+    public static void Grant(string team, Segment seg, UnitData unitData)
+    {
+        if (seg == null || seg.Occupied || unitData == null || PoolManager.I == null) return;
+        var go = PoolManager.I.Get(unitData.type);
+        if (go == null) return;
+        go.transform.position = seg.at;
+        go.transform.rotation = Quaternion.identity;
+        var unit = go.GetComponent<UnitController>();
+        unit.Initialize(unitData, team);
+        unit.BeginWork(seg);
+        unit.CompleteWork();
+        seg.work = unit;
+        seg.builder = null;
     }
 
     // 사람이 고른 길목에 짓는다. 못 짓는 까닭을 그 사람에게 알려 준다.
@@ -210,6 +226,11 @@ public static class RoadWorks
     public static void BeginPlacing()
     {
         if (Placing) { Placing = false; return; }
+        if (Challenge.NoWorks("Player"))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast("이 도전에서는 길목 건물을 지을 수 없습니다");
+            return;
+        }
         bool own = Segments.Exists(s => s.Occupied && s.work.CompareTag("Player"));
         if (!Affordable("Player") && !own)
         {
