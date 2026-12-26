@@ -19,7 +19,7 @@ namespace LineTacticsArt
         static readonly Dictionary<(string, Anim), Sprite[]> units = new Dictionary<(string, Anim), Sprite[]>();
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() { cache.Clear(); units.Clear(); }
+        internal static void Reset() { cache.Clear(); units.Clear(); }
 
         /// <summary>rows x columns 시트를 잘라 [row * columns + column] 배열로 돌려준다. 없으면 null.</summary>
         internal static Sprite[] Sheet(string path, int rows, int columns, float ortho, float centerZ)

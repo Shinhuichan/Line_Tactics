@@ -90,6 +90,10 @@ public static class BotSquads
         bool forward0 = Front(team, 0) is { isOutpost: true }, forward1 = Front(team, 1) is { isOutpost: true };
         // 안개 때문에 어느 쪽으로 올지 모르므로 수비할 때는 늘 두 갈래에 병력을 둔다.
         bool guardBoth = state != TacticalState.Attack && army >= 6;
+        // 부품 전략의 분대 운영: 한 덩어리면 별동대를 따로 치게 하지 않고, 나눠 운용이면 일찍부터 셋 중 하나를 다른 갈래로 보낸다.
+        int mode = PartBot.On(team) ? PartBot.Squad(team) : -1;
+        if (mode == 1 && state == TacticalState.Attack) flankReady = false;
+        if (mode == 2 && state == TacticalState.Attack && army >= 8) flankReady = true;
         int holdLane = attackLane;
         if (state != TacticalState.Attack)
         {
@@ -139,9 +143,11 @@ public static class BotSquads
 
         if (guardBoth && !flankReady) PickGuards(tag, army / 3, squads[team, FLANK].target);
         else if (siege) PickGuards(tag, army / 4, castle);
+        int order = 0;
         foreach (var u in Army(tag))
         {
             int role = Role(u);
+            if (mode == 2 && state == TacticalState.Attack && flankReady) role = order++ % 3 == 0 ? FLANK : role == FLANK ? VAN : role;
             if (role == FLANK && (!flankReady || siege)) role = VAN;
             // 별동대가 없으면 셋 중 하나를 떼어 다른 갈래의 거점을 지키게 한다.
             if ((guardBoth && !flankReady || siege) && guards.Contains(u)) role = FLANK;

@@ -33,6 +33,7 @@ public class StrategyDirector : MonoBehaviour
         BotSquads.Reset();
         CastleCare.Reset();
         SurrenderCare.Reset();
+        PartBot.Reset();
         for (int i = 0; i < 2; i++) regroupUntil[i] = waryUntil[i] = beaten[i] = 0f;
         for (int team = 0; team < 2; team++)
         {
@@ -75,7 +76,7 @@ public class StrategyDirector : MonoBehaviour
     private float airTimer, holdTimer, watchTimer, lastSwitch;
 
     // BOT 지능 후보 4: 본 거대형·기계에 맞는 병력을 섞는다. 효과를 재기 전이라 꺼 둔다(비트 0 = 파랑, 1 = 빨강).
-    public static int TagTeams = 0;
+    public static int TagTeams = 3;
     public static readonly int[] Tagged = new int[2]; // 모의 시험 확인용
 
     private Difficulty.Level Level => Difficulty.Of(team);
@@ -91,6 +92,9 @@ public class StrategyDirector : MonoBehaviour
         // 번호를 정해 준 판(도전, 모의)은 상위 10종에서, 아니면 난이도의 전략표에서 무작위로 고른다.
         plan = forced >= 0 ? StrategyBook.Of(race)[forced % StrategyBook.Of(race).Length]
                            : StrategyBook.For(race, Level)[pool[Random.Range(0, pool.Length)]];
+        // 보통·어려움은 전략 부품을 이어 붙인다. 번호를 정해 준 판, 도전, 특별 모드는 위의 전략표대로 한다.
+        if (forced < 0 && Level != Difficulty.Level.Easy && !Challenge.Active && !Modes.Active && (PartBot.Teams & (1 << team)) != 0)
+            plan = PartBot.Begin(team, race);
         phase = 0;
         watchTimer = lastSwitch = 0f;
         planNames[team] = plan.name;
@@ -118,13 +122,14 @@ public class StrategyDirector : MonoBehaviour
         {
             phase = now;
             // 쉬움은 고른 전략을 그대로 이어 간다. 보통은 단계가 바뀔 때, 어려움은 그 사이에도 상대를 보고 갈아탄다.
-            if (Level != Difficulty.Level.Easy) Adopt(CounterPlan(), gameTime);
+            if (PartBot.On(team)) Adopt(PartBot.Next(team, race, phase), gameTime);
+            else if (Level != Difficulty.Level.Easy) Adopt(CounterPlan(), gameTime);
             brain.SwitchStrategy(StrategyBook.Build(plan, phase, race), "단계 전환");
         }
 
         // 어려움은 단계 중간에도 상대 병력을 살펴 유리한 전략으로 갈아탄다.
         watchTimer += Time.deltaTime;
-        if (Level == Difficulty.Level.Hard && watchTimer >= 15f)
+        if (Level == Difficulty.Level.Hard && !PartBot.On(team) && watchTimer >= 15f)
         {
             watchTimer = 0f;
             if (gameTime >= 90f && gameTime - lastSwitch >= 60f)

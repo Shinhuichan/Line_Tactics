@@ -17,7 +17,7 @@ namespace LineTacticsArt
         static readonly Dictionary<string, Sprite[]> sheets = new Dictionary<string, Sprite[]>();
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() => sheets.Clear();
+        internal static void Reset() => sheets.Clear();
 
         /// <summary>배경(1920x1080). 왼쪽 파랑, 오른쪽 빨강, 경계는 x=740 부근이라 오른쪽에 설정 창을 둘 수 있다.</summary>
         public static Texture2D Backdrop => Resources.Load<Texture2D>("LTArt/Stage/backdrop");

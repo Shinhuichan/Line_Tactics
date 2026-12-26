@@ -24,7 +24,7 @@ public class MedusaAbility : UnitAbility
         if (enemyUnit != null)
         {
             // 2. 속성 확인: 건물이거나 기계(거인병 등)인가?
-            if (enemyUnit.isMechanical) 
+            if (enemyUnit.isMechanical || enemyUnit.monarch) 
             {
                 // 🧱 기계/건물 속성 -> 일반 데미지
                 enemyUnit.TakeDamage(owner.attackDamage, false);

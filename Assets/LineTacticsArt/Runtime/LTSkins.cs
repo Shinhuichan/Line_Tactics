@@ -114,6 +114,9 @@ namespace LineTacticsArt
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void Reset() { readAt = -1f; shown.Clear(); }
 
+        /// <summary>잘라 둔 초상과 정면 그림을 놓는다(LTMemory).</summary>
+        internal static void Release() { portraits.Clear(); fronts.Clear(); }
+
         // 옷장용 정면 그림(낮은 카메라). 동작 하나가 한 줄이고 ArtSource/front.py 가 굽는다.
         const float FrontElevation = 10f, FrontMargin = 1.16f;
         static readonly System.Collections.Generic.Dictionary<string, Sprite[]> fronts = new System.Collections.Generic.Dictionary<string, Sprite[]>();

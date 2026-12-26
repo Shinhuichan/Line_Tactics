@@ -26,7 +26,7 @@ public static class ExpansionCare
             if (!b.isConstructed) { build.ResumeAbandoned(team); return false; }
         }
         if (main == null || owned >= DUE.Length || owned >= Difficulty.MaxOutposts(index) || !build.HasFreeSpot() || !build.HasSafeSpot(team)) return false;
-        float due = DUE[owned] * Difficulty.WaveTiming(index);
+        float due = PartBot.On(index) ? PartBot.Due(index, owned) : DUE[owned] * Difficulty.WaveTiming(index);
         if (SpawnManager.I.MatchSeconds < due) return false;
 
         int army = 0;

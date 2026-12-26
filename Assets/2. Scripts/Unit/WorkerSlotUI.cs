@@ -37,13 +37,12 @@ public class WorkerSlotUI : MonoBehaviour
 
     // 단추 자리에는 일꾼을 끌어다 놓는 큰 칸 [철] [기름] [수리]를 둔다. 인원 수도 칸에 적는다.
     private class Box { public RectTransform rect; public Image back; public Outline line; public TextMeshProUGUI text; public bool over;
-        public readonly System.Collections.Generic.List<Image> icons = new System.Collections.Generic.List<Image>(); public Image boards; }
+        public Image icon, boards; }
     private static Sprite boards; // 다 캔 자원의 칸을 막는 나무판자
     private readonly bool[] closed = new bool[2];
     private float nextLook;
-    private const int ICONS = 12;            // 칸에 그리는 일꾼 그림의 최대 수 (숫자는 그대로 적는다)
-    private const float ROW_HEIGHT = 84f;    // 칸에 이름과 그림 두 줄이 들어가는 줄 높이
-    private const float NAME_WIDTH = 150f;   // 왼쪽의 거점 이름 자리
+    private const float NAME_HEIGHT = 30f;   // 칸 위의 거점 이름 자리
+    private const float PAD = 6f, GAP = 6f;
     private readonly Box[] boxes = new Box[3];
     private static readonly string[] BoxNames = { "철", "기름", "수리" };
 
@@ -54,12 +53,12 @@ public class WorkerSlotUI : MonoBehaviour
         if (targetBase == null || minusBtn == null || idleBtn == null) return;
         if (boxes[0] == null) Build();
         if (workerCountText != null) workerCountText.enabled = false;
-        // 칸은 거점 이름의 오른쪽부터 줄 끝까지를 나눠 쓴다. 줄이 넓어지면 칸도 따라 넓어진다.
+        // 이름 아래를 칸들이 똑같이 나눠 쓴다. 칸마다 일꾼 그림 하나와 인원 수.
         var parent = (RectTransform)transform;
         Rect area = parent.rect;
-        float left = area.xMin + NAME_WIDTH, right = area.xMax - 8f;
         int shown = targetBase.buildingRace == UnitRace.Humanic ? 3 : 2; // 수리는 휴머닉 전용
-        float gap = 8f, width = (right - left - gap * (shown - 1)) / shown;
+        float width = (area.width - PAD * 2f - GAP * (shown - 1)) / shown;
+        float height = area.height - NAME_HEIGHT - PAD - 4f;
         bool holding = SquadPanel.HoldingWorker;
         if (Time.unscaledTime >= nextLook)
         {
@@ -71,14 +70,14 @@ public class WorkerSlotUI : MonoBehaviour
         {
             var box = boxes[i];
             box.rect.gameObject.SetActive(i < shown);
-            box.rect.localPosition = new Vector3(left + width * 0.5f + i * (width + gap), area.center.y, 0f);
-            float height = area.height - 10f;
+            box.rect.localPosition = new Vector3(area.xMin + PAD + width * 0.5f + i * (width + GAP), area.yMin + PAD + height * 0.5f, 0f);
             box.rect.sizeDelta = new Vector2(width, height);
             box.back.color = holding ? (box.over ? new Color(1f, 0.8f, 0.2f) : new Color(1f, 0.93f, 0.62f)) : new Color(1f, 1f, 1f, 0.92f);
             box.line.effectColor = holding ? new Color(0.85f, 0.5f, 0.05f) : new Color(0.35f, 0.32f, 0.4f, 0.9f);
             box.line.effectDistance = holding ? new Vector2(3f, -3f) : new Vector2(2f, -2f);
-            box.text.text = $"{BoxNames[i]} {Count(i + 1)}";
-            ShowIcons(box, i + 1, width, height);
+            int count = Count(i + 1);
+            box.text.text = $"{BoxNames[i]} {count}";
+            ShowIcon(box, count, width, height);
             Board(box, i < 2 && closed[i]);
         }
     }
@@ -107,29 +106,18 @@ public class WorkerSlotUI : MonoBehaviour
         if (on) box.boards.transform.SetAsLastSibling();
     }
 
-    // 칸의 일꾼을 한 명씩 그림으로. 왼쪽부터 나란히 놓고, 넘치면 겹쳐서 칸 안에 담는다.
-    private void ShowIcons(Box box, int job, float width, float height)
+    // 칸마다 큰 일꾼 그림 하나. 아무도 없으면 흐리게 둔다.
+    private void ShowIcon(Box box, int count, float width, float height)
     {
-        int n = 0;
-        foreach (var w in targetBase.assignedWorkers)
-        {
-            if (n >= ICONS) break;
-            if (w == null || w.owner == null || w.IsMate || w.Doing != job) continue;
-            if (n >= box.icons.Count) box.icons.Add(Icon(box.rect));
-            var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(w.owner.unitType) : null;
-            box.icons[n].sprite = data != null ? data.icon : null;
-            n++;
-        }
-        float size = Mathf.Min(height * 0.56f, width - 8f);
-        float step = n > 1 ? Mathf.Min(size, (width - 8f - size) / (n - 1)) : 0f;
-        for (int i = 0; i < box.icons.Count; i++)
-        {
-            var icon = box.icons[i];
-            icon.gameObject.SetActive(i < n);
-            var rect = (RectTransform)icon.transform;
-            rect.sizeDelta = new Vector2(size, size);
-            rect.anchoredPosition = new Vector2(4f + i * step, 2f);
-        }
+        if (box.icon == null) box.icon = Icon(box.rect);
+        var type = targetBase.buildingRace == UnitRace.Demonic ? UnitType.Slave : targetBase.buildingRace == UnitRace.Angelic ? UnitType.AngelServant : UnitType.Worker;
+        var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(type) : null;
+        box.icon.sprite = data != null ? data.icon : null;
+        box.icon.color = new Color(1f, 1f, 1f, count > 0 ? 1f : 0.35f);
+        float size = Mathf.Min(height * 0.64f, width - 6f);
+        var rect = (RectTransform)box.icon.transform;
+        rect.sizeDelta = new Vector2(size, size);
+        rect.anchoredPosition = new Vector2(0f, -2f);
     }
 
     private static Image Icon(RectTransform box)
@@ -137,7 +125,7 @@ public class WorkerSlotUI : MonoBehaviour
         var icon = new GameObject("WorkerIcon", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
         var rect = (RectTransform)icon.transform;
         rect.SetParent(box, false);
-        rect.anchorMin = rect.anchorMax = rect.pivot = Vector2.zero;
+        rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0.5f, 1f);
         icon.preserveAspect = true;
         icon.raycastTarget = false; // 끌기는 칸이 받는다
         return icon;
@@ -154,18 +142,17 @@ public class WorkerSlotUI : MonoBehaviour
     private void Build()
     {
         var row = (RectTransform)transform;
-        if (row.rect.height < ROW_HEIGHT) row.sizeDelta = new Vector2(row.sizeDelta.x, row.sizeDelta.y + ROW_HEIGHT - row.rect.height);
-        // 이름은 왼쪽에 붙여 둔다. 가로 배치를 켜 두면 줄이 넓어질 때 이름이 밀려 칸과 겹친다.
+        // 이름은 위쪽에 붙여 둔다. 가로 배치를 켜 두면 이름이 칸과 겹친다.
         var layout = GetComponent<HorizontalLayoutGroup>();
         if (layout != null) layout.enabled = false;
         if (baseNameText != null)
         {
             var caption = baseNameText.rectTransform;
-            caption.anchorMin = Vector2.zero;
-            caption.anchorMax = new Vector2(0f, 1f);
-            caption.pivot = new Vector2(0f, 0.5f);
-            caption.anchoredPosition = new Vector2(10f, 0f);
-            caption.sizeDelta = new Vector2(NAME_WIDTH - 16f, 0f);
+            caption.anchorMin = new Vector2(0f, 1f);
+            caption.anchorMax = Vector2.one;
+            caption.pivot = new Vector2(0.5f, 1f);
+            caption.anchoredPosition = new Vector2(0f, -1f);
+            caption.sizeDelta = new Vector2(-2f * PAD, NAME_HEIGHT - 2f);
         }
         foreach (var button in new[] { minusBtn, plusBtn, ironBtn, oilBtn, idleBtn, repairBtn })
         {
@@ -188,18 +175,19 @@ public class WorkerSlotUI : MonoBehaviour
             drag.row = this;
             drag.job = i + 1;
 
-            var label = (RectTransform)new GameObject("WorkerSlotText", typeof(RectTransform)).transform;
+            var label = (RectTransform)new GameObject("LtkWorkerText", typeof(RectTransform)).transform;
             label.SetParent(box.rect, false);
-            label.anchorMin = new Vector2(0f, 0.56f);
-            label.anchorMax = Vector2.one;
+            label.anchorMin = Vector2.zero;
+            label.anchorMax = new Vector2(1f, 0.36f);
             label.sizeDelta = Vector2.zero;
             box.text = label.gameObject.AddComponent<TextMeshProUGUI>();
             if (Ltk.Font != null) box.text.font = Ltk.Font;
             box.text.color = new Color32(36, 34, 44, 255);
             box.text.alignment = TextAlignmentOptions.Center;
             box.text.enableAutoSizing = true;
-            box.text.fontSizeMin = 11f;
-            box.text.fontSizeMax = 24f;
+            box.text.fontSizeMin = 16f;
+            box.text.fontSizeMax = 32f;
+            box.text.textWrappingMode = TextWrappingModes.NoWrap;
             box.text.raycastTarget = false;
         }
     }
@@ -218,6 +206,16 @@ public class WorkerSlotUI : MonoBehaviour
         var drop = GetComponent<WorkerDrop>();
         if (drop == null) drop = gameObject.AddComponent<WorkerDrop>();
         drop.row = this;
+        // "Ltk" 로 시작하면 화면 공통 글자 맞춤이 크기를 건드리지 않는다.
+        baseNameText.name = "LtkBaseName";
+        if (Ltk.Font != null) baseNameText.font = Ltk.Font;
+        baseNameText.color = new Color32(36, 34, 44, 255);
+        baseNameText.alignment = TextAlignmentOptions.Center;
+        baseNameText.textWrappingMode = TextWrappingModes.NoWrap;
+        baseNameText.overflowMode = TextOverflowModes.Ellipsis;
+        baseNameText.enableAutoSizing = true;
+        baseNameText.fontSizeMin = 16f;
+        baseNameText.fontSizeMax = 26f;
         baseNameText.text = BaseNames.Of(baseCtrl);
         // 이름을 누르면 그 거점을 비춘다.
         baseNameText.raycastTarget = true;
@@ -258,9 +256,8 @@ public class WorkerSlotUI : MonoBehaviour
     {
         if (targetBase == null) return;
 
-        if (ScreenFit.Phone) { baseNameText.enableAutoSizing = true; baseNameText.fontSizeMin = 14f; baseNameText.fontSizeMax = 26f; }
         string ally = TeamMate.Owns(targetBase) ? "아군 " : ""; // 여기에 보낸 내 일꾼이 캔 자원은 아군의 것이 된다
-        baseNameText.text = $"{ally}{BaseNames.Of(targetBase)}\n<size={(ScreenFit.Phone ? 95 : 80)}%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
+        baseNameText.text = ally + BaseNames.Of(targetBase);
 
     }
 }

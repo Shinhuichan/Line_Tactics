@@ -28,8 +28,9 @@ public class UILayout : MonoBehaviour
     private const float CELL = 100f, GAP = 5f;
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
-    private const float DASHBOARD_MIN_HEIGHT = 200f;
-    private static float DASHBOARD_WIDTH => SquadPanel.Width; // 아래의 대기 줄과 좌우 폭을 맞춘다
+    private const float DASHBOARD_MIN_HEIGHT = 186f;
+    private const float DASHBOARD_WIDTH = 290f;             // 맵을 덜 가리게 오른쪽 끝의 좁고 긴 창
+    private const float ROW_MIN = 128f, ROW_MAX = 146f;     // 거점 하나: 이름과 그 아래 칸
     public const float TACTICAL_END = TACTICAL_X + TACTICAL_WIDTH;
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
@@ -229,6 +230,7 @@ public class UILayout : MonoBehaviour
         {
             Place(dashboard, MARGIN, SIDE_Y, DASHBOARD_WIDTH, DASHBOARD_MIN_HEIGHT, true); // 아래 자리는 분대 창이 쓴다
             ui.TryGetValue("SimpleUI_IG", out workerRows);
+            BuildScroll();
             BuildFold();
         }
         // Command_Btn은 일꾼 현황 위에 뜨게 한다.
@@ -247,9 +249,36 @@ public class UILayout : MonoBehaviour
         holder.SetParent(dashboard, false);
         holder.anchorMin = holder.anchorMax = holder.pivot = new Vector2(1f, 1f);
         holder.anchoredPosition = new Vector2(-10f, -7f);
-        holder.sizeDelta = new Vector2(140f, 36f);
-        var button = Ltk.Button(holder, 0f, 0f, 140f, 36f, "", Ltk.Gold, Ltk.Ink, ToggleWorkers).transform;
-        foldLabel = Ltk.Text(button, 4f, 2f, 132f, 32f, "", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        holder.sizeDelta = new Vector2(116f, 36f);
+        var button = Ltk.Button(holder, 0f, 0f, 116f, 36f, "", Ltk.Gold, Ltk.Ink, ToggleWorkers).transform;
+        foldLabel = Ltk.Text(button, 4f, 2f, 108f, 32f, "", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        // 좁은 창의 제목 줄에는 쉬는 일꾼 수와 접기 단추만 둔다.
+        var title = dashboard.Find("TitleUI/Title_Text");
+        if (title != null) title.gameObject.SetActive(false);
+    }
+
+    // 거점이 많아 창에 다 들어가지 않으면 이름 쪽을 끌거나 휠을 굴려 넘긴다. (칸을 끌면 일꾼이 옮겨진다.)
+    private void BuildScroll()
+    {
+        if (workerRows == null || workerRows.parent != dashboard) return;
+        var view = new GameObject("WorkerScroll", typeof(RectTransform), typeof(Image), typeof(RectMask2D), typeof(ScrollRect)).GetComponent<RectTransform>();
+        view.SetParent(dashboard, false);
+        view.anchorMin = Vector2.zero;
+        view.anchorMax = Vector2.one;
+        view.offsetMin = new Vector2(5f, 6f);
+        view.offsetMax = new Vector2(-5f, -50f);
+        view.GetComponent<Image>().color = Color.clear; // 끌기와 휠을 받는 투명한 판
+        workerRows.SetParent(view, false);
+        workerRows.anchorMin = new Vector2(0f, 1f);
+        workerRows.anchorMax = Vector2.one;
+        workerRows.pivot = new Vector2(0.5f, 1f);
+        workerRows.anchoredPosition = Vector2.zero;
+        var scroll = view.GetComponent<ScrollRect>();
+        scroll.content = workerRows;
+        scroll.viewport = view;
+        scroll.horizontal = false;
+        scroll.movementType = ScrollRect.MovementType.Clamped;
+        scroll.scrollSensitivity = 30f;
     }
 
     private void ToggleWorkers()
@@ -921,7 +950,7 @@ public class UILayout : MonoBehaviour
             }
             float size = FONT_NORMAL;
             if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = name == "Txt_Name" ? 26f : name == "Txt_Cost" ? 23f : 22f;
-            else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL;
+            else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL; // 숨긴 옛 단추의 글자
             else if (name.Contains("Title") || name == "Txt_Timer" || name == "Iron" || name == "Oil" ||
                      name == "Txt_Iron" || name == "Txt_Oil") size = FONT_LARGE;
 
@@ -986,15 +1015,18 @@ public class UILayout : MonoBehaviour
                 if (workerRows.GetChild(i).gameObject.activeSelf) rows++;
             // 줄이 창 아래로 흘러 대기 줄을 덮었다. 줄 높이를 정해 주고 창을 그만큼 키운다. 거점이 많으면 줄을 낮춘다.
             float screen = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
-            float tall = Mathf.Clamp((screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE) / Mathf.Max(1, rows), 56f, 84f);
-            float wide = DASHBOARD_WIDTH - 20f; // 줄은 창의 좌우 폭을 다 쓴다
+            float room = screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE;
+            float tall = Mathf.Clamp(room / Mathf.Max(1, rows), ROW_MIN, ROW_MAX);
+            float wide = DASHBOARD_WIDTH - 10f; // 줄은 창의 좌우 폭을 다 쓴다
             for (int i = 0; i < workerRows.childCount; i++)
             {
                 var line = (RectTransform)workerRows.GetChild(i);
                 if (line.gameObject.activeSelf && (Mathf.Abs(line.sizeDelta.y - tall) > 0.5f || Mathf.Abs(line.sizeDelta.x - wide) > 0.5f))
                     line.sizeDelta = new Vector2(wide, tall);
             }
-            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, DASHBOARD_EDGE + rows * tall) : DASHBOARD_FOLDED);
+            workerRows.sizeDelta = new Vector2(0f, rows * tall);
+            float height = DASHBOARD_EDGE + Mathf.Min(rows * tall, Mathf.Max(ROW_MIN, room));
+            dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? height : DASHBOARD_FOLDED);
             var list = workerRows.GetComponent<CanvasGroup>();
             if (list == null) list = workerRows.gameObject.AddComponent<CanvasGroup>();
             list.alpha = workersOpen ? 1f : 0f;
@@ -1005,6 +1037,14 @@ public class UILayout : MonoBehaviour
                 // 접어 둔 동안 쉬는 일꾼이 생기면 단추가 붉어진다.
                 var count = dashboard.Find("TitleUI/Txt_IdleWorker");
                 var idle = count != null ? count.GetComponent<TMP_Text>() : null;
+                if (idle != null)
+                {
+                    idle.enableAutoSizing = true;
+                    idle.fontSizeMin = 16f;
+                    idle.fontSizeMax = 26f;
+                    idle.textWrappingMode = TextWrappingModes.NoWrap;
+                    idle.rectTransform.sizeDelta = new Vector2(150f, 40f);
+                }
                 var face = foldLabel.transform.parent.GetComponent<Image>();
                 if (face != null) face.color = !workersOpen && idle != null && idle.text != null && !idle.text.EndsWith(" 0") ? Ltk.Red : Ltk.Gold;
             }

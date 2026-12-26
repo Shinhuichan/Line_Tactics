@@ -106,6 +106,9 @@ public class WorkerCare
             target += Quota(b, MainQuota(planned));
             hasMain |= !b.isOutpost;
         }
+        // 부품 전략은 일꾼 수를 직접 정한다.
+        int side = team == "Enemy" ? 1 : 0;
+        if (PartBot.On(side)) return hasMain ? Mathf.Min(PartBot.Workers(team), MAX_WORKERS) : 0;
         return hasMain ? Mathf.Min(target, MAX_WORKERS) : 0;
     }
 

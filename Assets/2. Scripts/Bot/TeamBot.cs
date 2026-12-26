@@ -356,7 +356,7 @@ public abstract class TeamBot : MonoBehaviour, IStrategyBot
 
                 List<BuildStep> candidates = new List<BuildStep>(runtimeMidGameBuildList);
                 float expansionWeight = CalculateExpansionWeight(currentIron, remainingIron, outpostCost);
-                candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
+                if (PartBot.MayExpand(Team)) candidates.Add(new BuildStep { stepType = BuildStepType.Expansion, weight = expansionWeight });
 
                 BuildStep pickedStep = GetWeightedRandomStep(candidates);
                 UpdateWeightsForNextWave(pickedStep);
