@@ -4,7 +4,7 @@ using UnityEngine;
 // 기본 강화 3단계(세 종족)와 엔젤릭의 업그레이드. 설계 문서 7장, 8장의 값.
 public static class RaceUpgrades
 {
-    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째·창고" };
+    public static readonly string[] TabNames = { "기본·종족", "유닛 능력", "두 번째 능력" };
     private static readonly HashSet<string> second = new HashSet<string>();
 
     // 업그레이드 창과 백과사전의 탭: 0 기본·종족, 1 유닛 능력, 2 두 번째 능력
@@ -68,9 +68,9 @@ public static class RaceUpgrades
         Add(m, "FIELD_WORKS", "야전 축성", "거점 건설 시간 -50%, 거점 방어력 +20", UnitRace.Humanic, 125, 25, null, null, false);
         Add(m, "COMRADES", "전우애", "주변 아군이 쓰러지면 6초간 공격 속도 +10% (3번까지)", UnitRace.Humanic, 150, 100, null, null, false);
         Add(m, "CORPSE_FEAST", "시체의 잔치", "가까이서 적이 쓰러지면 최대 체력 5% 회복", UnitRace.Demonic, 125, 75, null, null, false);
-        Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -10%", UnitRace.Demonic, 100, 50, null, null, false);
-        Add(m, "BONE_WALL", "뼈의 성벽", "왕성 절반일 때 한 번, 움막 파괴 때 해골병 6기 (체력 10, 공격 15, 방어 5)", UnitRace.Demonic, 100, 50, null, null, false);
-        Add(m, "DOCTRINE_PHALANX", "교리: 방진", "거점에서 나온 뒤 30초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
+        Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -2.5%", UnitRace.Demonic, 100, 50, null, null, false);
+        Add(m, "BONE_WALL", "뼈의 성벽", "왕성 체력 절반(한 번)·움막 파괴 때 해골병 6기", UnitRace.Demonic, 100, 50, null, null, false);
+        Add(m, "DOCTRINE_PHALANX", "교리: 방진", "거점에 3초 이상 머물다 나오면 30초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_MARCH", "교리: 진격", "공격 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_RAMPAGE", "교리: 폭주", "체력 40% 아래에서 공격 속도 +25%", UnitRace.Demonic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_UNDYING", "교리: 불사", "쓰러진 유닛의 20%가 15초 뒤 해골병으로 일어남", UnitRace.Demonic, 200, 150, null, null, true);
@@ -96,7 +96,7 @@ public static class RaceUpgrades
         Add(m, "DIVE", "급강하", "전투의 첫 공격이 범위에 35 추가 피해", UnitRace.Demonic, 100, 75, "Upgrade_CrystalShatter", "Gargoyle", false);
         Add(m, "CHARGE_HORN", "돌격 나팔", "공격에 나서면 주변 아군 이동 속도 +30% (30초에 한 번)", UnitRace.Demonic, 75, 75, "Upgrade_SlaughterHorn", "Trumpeter", false);
         Add(m, "ROCK_THROW", "바위 던지기", "8초마다 멀리 있는 적에게 60 범위 피해", UnitRace.Demonic, 200, 100, "Upgrade_GiantGrowth_1", "Giant", false);
-        Add(m, "WHIP", "채찍질", "채집 시간 -20%, 최대 체력 -30%", UnitRace.Demonic, 100, 0, null, "Slave", false);
+        Add(m, "WHIP", "채찍질", "채굴 시간 -20%, 최대 체력 -15%", UnitRace.Demonic, 100, 0, null, "Slave", false);
         Add(m, "STORE_1", "창고 증축 1", "철재·기름 보관량 +25%", UnitRace.Humanic, 150, 50, null, null, false, true);
         Add(m, "STORE_2", "창고 증축 2", "철재·기름 보관량 +25% (합계 +50%)", UnitRace.Humanic, 300, 125, "STORE_1", null, false, true);
         Add(m, "STORE_3", "창고 증축 3", "철재·기름 보관량 +50% (합계 +100%)", UnitRace.Humanic, 500, 250, "STORE_2", null, false, true);
@@ -186,7 +186,6 @@ public static class RaceUpgrades
             if (race != UnitRace.Angelic || before != null || key == "LIGHT_FOUNDATION" || key == "LAST_BARRIER") second.Add("lt." + key);
             else unitAbility.Add("lt." + key);
         }
-        if (common) second.Add("lt." + key); // 첫 탭은 칸이 모자라 창고는 셋째 탭에 둔다
         if (Find(m, key) != null) return;
         var d = ScriptableObject.CreateInstance<UpgradeData>();
         d.name = "Upgrade_" + key;

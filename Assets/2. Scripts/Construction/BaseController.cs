@@ -430,6 +430,7 @@ public class BaseController : MonoBehaviour
         if (!garrisonedUnits.Contains(unit))
         {
             garrisonedUnits.Add(unit);
+            unit.MarkShelter();
             unit.shelterTime = 0f;
             unit.sheltered = true;
             unit.gameObject.SetActive(false);

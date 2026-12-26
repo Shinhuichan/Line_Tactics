@@ -15,9 +15,7 @@ MonoBehaviour:
   id: UP_ElectricArrow
   upgradeName: "\uAC10\uC804\uD654\uC0B4"
   icon: {fileID: 21300000, guid: e8e372bc2a3382f459dac35c35510d80, type: 3}
-  description: "\uB178\uD3EC\uBCD1\uC774 \uC0C8\uB85C\uC6B4 \uD654\uC0B4\uC744 \uC7A5\uCC29\uD588\uC2B5\uB2C8\uB2E4.
-    \uC774\uC81C \uBAA8\uB4E0 \uACF5\uACA9\uC5D0 \uAC10\uC804 \uC0C1\uD0DC\uB97C
-    \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+  description: "\uB178\uD3EC\uBCD1\uC758 \uBAA8\uB4E0 \uACF5\uACA9\uC774 \uAC10\uC804 \uBD80\uC5EC"
   raceRequirement: 0
   isCommonUpgrade: 0
   ironCost: 50

@@ -40,7 +40,7 @@ public partial class UnitController
         if (boneArcher) attackRange = 2.5f;
         if (planted) attackRange += 1f;
         if (smoked) attackRange = Mathf.Max(0.25f, attackRange - 1f);
-        if (unitType == UnitType.Slave && Has("WHIP")) maxHP *= 0.7f;
+        if (unitType == UnitType.Slave && Has("WHIP")) maxHP *= 0.85f;
     }
 
     private UnitController NearestFoe(float within, System.Predicate<UnitController> fits = null)

@@ -15,9 +15,7 @@ MonoBehaviour:
   id: UP_Harvest
   upgradeName: "\uC218\uD655"
   icon: {fileID: 21300000, guid: b1b4e9c0ea9d0664898d872bfc5f24a0, type: 3}
-  description: "\uBABD\uB9C8\uBCD1\uC774 \uC7AC\uC6B4 \uC801\uC774 \uAE68\uC5B4\uB098\uB294
-    \uC21C\uAC04, \uBABD\uB9C8\uBCD1\uC758 \uACF5\uACA9\uB825\uB9CC\uD07C \uCD94\uAC00
-    \uD53C\uD574\uB97C \uC8FC\uACE0 \uADF8\uB9CC\uD07C \uBABD\uB9C8\uBCD1\uC774 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+  description: "\uC7AC\uC6B4 \uC801\uC774 \uAE68\uBA74 \uACF5\uACA9\uB825\uB9CC\uD07C \uCD94\uAC00 \uD53C\uD574\uB97C \uC8FC\uACE0 \uADF8\uB9CC\uD07C \uD68C\uBCF5"
   raceRequirement: 1
   isCommonUpgrade: 0
   ironCost: 25

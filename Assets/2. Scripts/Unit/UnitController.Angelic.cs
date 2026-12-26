@@ -48,7 +48,7 @@ public partial class UnitController
         {
             attackDamage *= 1f + 0.08f * Level("DEMON_ATK");
             maxHP *= 1f + 0.08f * Level("DEMON_HP");
-            if (Has("BLOOD_PACT")) maxHP *= 0.9f;
+            if (Has("BLOOD_PACT")) maxHP *= 0.975f;
         }
         else
         {

@@ -8,7 +8,7 @@ using UnityEngine.UI;
 // 업그레이드 창: 씬의 창은 열림 상태만 쓰고 보이지 않게 하며, 코드로 만든 정돈된 창을 그 위에 그린다.
 public class UpgradeTabs : MonoBehaviour
 {
-    private const float WIDTH = 1600f, HEIGHT = 920f, HEADER = 96f, PAD = 24f, GAP = 16f;
+    private const float WIDTH = 1860f, HEIGHT = 1040f, HEADER = 96f, PAD = 24f, GAP = 16f;
 
     private class Cell
     {
@@ -112,18 +112,21 @@ public class UpgradeTabs : MonoBehaviour
             timer = 0f;
         });
 
-        // 그림을 크게: 세 줄이면 100, 줄이 더 많으면 76
-        float size = height >= 230f ? 100f : 76f;
+        // 위에는 큰 그림과 이름, 가운데는 설명, 아래는 상태. 어느 탭이든 세 줄이라 칸 높이가 넉넉하다.
+        float size = Mathf.Min(150f, height * 0.5f);
         if (data.icon != null)
         {
-            var icon = Ltk.Box(card, 12f, 10f, size, size, Color.white, false);
+            var icon = Ltk.Box(card, 8f, 8f, size, size, Color.white, false);
             icon.sprite = data.icon;
             icon.preserveAspect = true;
             icon.raycastTarget = false;
         }
-        var name = Ltk.Text(card, size + 22f, 10f, width - size - 30f, size, data.upgradeName, 24f, Ltk.Ink);
+        var name = Ltk.Text(card, size + 14f, 8f, width - size - 20f, size, data.upgradeName, 24f, Ltk.Ink);
         name.textWrappingMode = TextWrappingModes.Normal;
-        var about = Ltk.Text(card, 12f, size + 14f, width - 24f, height - size - 76f, data.description, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        name.enableAutoSizing = true;
+        name.fontSizeMin = 17f;
+        name.fontSizeMax = 24f;
+        var about = Ltk.Text(card, 10f, size + 12f, width - 20f, height - size - 66f, data.description.Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.Center);
         about.enableAutoSizing = true;
         about.fontSizeMin = 14f;
         about.fontSizeMax = 20f;
