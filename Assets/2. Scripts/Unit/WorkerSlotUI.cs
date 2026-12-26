@@ -43,6 +43,7 @@ public class WorkerSlotUI : MonoBehaviour
     private float nextLook;
     private const int ICONS = 12;            // 칸에 그리는 일꾼 그림의 최대 수 (숫자는 그대로 적는다)
     private const float ROW_HEIGHT = 84f;    // 칸에 이름과 그림 두 줄이 들어가는 줄 높이
+    private const float NAME_WIDTH = 150f;   // 왼쪽의 거점 이름 자리
     private readonly Box[] boxes = new Box[3];
     private static readonly string[] BoxNames = { "철", "기름", "수리" };
 
@@ -53,20 +54,12 @@ public class WorkerSlotUI : MonoBehaviour
         if (targetBase == null || minusBtn == null || idleBtn == null) return;
         if (boxes[0] == null) Build();
         if (workerCountText != null) workerCountText.enabled = false;
-        // 단추는 자리를 잡는 데만 쓰고 보이지 않게 한다. 지우면 줄 배치가 바뀐다.
-        var parent = (RectTransform)boxes[0].rect.parent;
-        var corners = new Vector3[4];
-        ((RectTransform)minusBtn.transform).GetWorldCorners(corners);
-        Vector3 low = parent.InverseTransformPoint(corners[0]), high = parent.InverseTransformPoint(corners[2]);
-        ((RectTransform)idleBtn.transform).GetWorldCorners(corners);
-        float right = parent.InverseTransformPoint(corners[2]).x;
-        if (repairBtn != null)
-        {
-            ((RectTransform)repairBtn.transform).GetWorldCorners(corners);
-            right = Mathf.Max(right, parent.InverseTransformPoint(corners[2]).x);
-        }
+        // 칸은 거점 이름의 오른쪽부터 줄 끝까지를 나눠 쓴다. 줄이 넓어지면 칸도 따라 넓어진다.
+        var parent = (RectTransform)transform;
+        Rect area = parent.rect;
+        float left = area.xMin + NAME_WIDTH, right = area.xMax - 8f;
         int shown = targetBase.buildingRace == UnitRace.Humanic ? 3 : 2; // 수리는 휴머닉 전용
-        float gap = 8f, width = (right - low.x - gap * (shown - 1)) / shown;
+        float gap = 8f, width = (right - left - gap * (shown - 1)) / shown;
         bool holding = SquadPanel.HoldingWorker;
         if (Time.unscaledTime >= nextLook)
         {
@@ -78,8 +71,8 @@ public class WorkerSlotUI : MonoBehaviour
         {
             var box = boxes[i];
             box.rect.gameObject.SetActive(i < shown);
-            box.rect.localPosition = new Vector3(low.x + width * 0.5f + i * (width + gap), (low.y + high.y) * 0.5f, 0f);
-            float height = Mathf.Max((high.y - low.y) * 1.12f, ((RectTransform)transform).rect.height - 10f);
+            box.rect.localPosition = new Vector3(left + width * 0.5f + i * (width + gap), area.center.y, 0f);
+            float height = area.height - 10f;
             box.rect.sizeDelta = new Vector2(width, height);
             box.back.color = holding ? (box.over ? new Color(1f, 0.8f, 0.2f) : new Color(1f, 0.93f, 0.62f)) : new Color(1f, 1f, 1f, 0.92f);
             box.line.effectColor = holding ? new Color(0.85f, 0.5f, 0.05f) : new Color(0.35f, 0.32f, 0.4f, 0.9f);
@@ -162,6 +155,18 @@ public class WorkerSlotUI : MonoBehaviour
     {
         var row = (RectTransform)transform;
         if (row.rect.height < ROW_HEIGHT) row.sizeDelta = new Vector2(row.sizeDelta.x, row.sizeDelta.y + ROW_HEIGHT - row.rect.height);
+        // 이름은 왼쪽에 붙여 둔다. 가로 배치를 켜 두면 줄이 넓어질 때 이름이 밀려 칸과 겹친다.
+        var layout = GetComponent<HorizontalLayoutGroup>();
+        if (layout != null) layout.enabled = false;
+        if (baseNameText != null)
+        {
+            var caption = baseNameText.rectTransform;
+            caption.anchorMin = Vector2.zero;
+            caption.anchorMax = new Vector2(0f, 1f);
+            caption.pivot = new Vector2(0f, 0.5f);
+            caption.anchoredPosition = new Vector2(10f, 0f);
+            caption.sizeDelta = new Vector2(NAME_WIDTH - 16f, 0f);
+        }
         foreach (var button in new[] { minusBtn, plusBtn, ironBtn, oilBtn, idleBtn, repairBtn })
         {
             if (button == null) continue;
@@ -174,7 +179,7 @@ public class WorkerSlotUI : MonoBehaviour
         {
             var box = boxes[i] = new Box();
             box.rect = (RectTransform)new GameObject("WorkerSlot", typeof(RectTransform), typeof(Image), typeof(Outline)).transform;
-            box.rect.SetParent(minusBtn.transform.parent, false);
+            box.rect.SetParent(row, false);
             box.rect.anchorMin = box.rect.anchorMax = box.rect.pivot = new Vector2(0.5f, 0.5f);
             box.rect.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
             box.back = box.rect.GetComponent<Image>();

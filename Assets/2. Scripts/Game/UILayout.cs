@@ -969,10 +969,12 @@ public class UILayout : MonoBehaviour
             // 줄이 창 아래로 흘러 대기 줄을 덮었다. 줄 높이를 정해 주고 창을 그만큼 키운다. 거점이 많으면 줄을 낮춘다.
             float screen = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
             float tall = Mathf.Clamp((screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE) / Mathf.Max(1, rows), 56f, 84f);
+            float wide = DASHBOARD_WIDTH - 20f; // 줄은 창의 좌우 폭을 다 쓴다
             for (int i = 0; i < workerRows.childCount; i++)
             {
                 var line = (RectTransform)workerRows.GetChild(i);
-                if (line.gameObject.activeSelf && Mathf.Abs(line.sizeDelta.y - tall) > 0.5f) line.sizeDelta = new Vector2(line.sizeDelta.x, tall);
+                if (line.gameObject.activeSelf && (Mathf.Abs(line.sizeDelta.y - tall) > 0.5f || Mathf.Abs(line.sizeDelta.x - wide) > 0.5f))
+                    line.sizeDelta = new Vector2(wide, tall);
             }
             dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, DASHBOARD_EDGE + rows * tall) : DASHBOARD_FOLDED);
             var list = workerRows.GetComponent<CanvasGroup>();
