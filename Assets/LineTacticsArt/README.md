@@ -86,3 +86,7 @@
 
 ## 바캉스 스킨, 스킨 굽기
 `Skins.Summer`. 유닛 `ArtSource/skinbake.py bake summer 이름`(xmas, seol 도 같은 방식, 두 번째 동작 포함), 군주 `lordbake.py`, 건물 `summer_bld.py`. 전체 순서는 `bake2.sh`(이어서 굽기). 스킨 유닛 시트는 0.8 배(군주 0.75). 팀 색은 소품에만(`team`).
+
+## 그림 크기 규칙
+
+- 시트의 가로와 세로는 4의 배수여야 Unity 가 압축한다(아니면 RGBA32 로 남아 메모리를 4배 쓴다). 그림을 구운 뒤에는 항상 `python ArtSource/mult4.py` 를 실행한다.
