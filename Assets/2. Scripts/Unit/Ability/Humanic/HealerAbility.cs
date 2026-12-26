@@ -78,7 +78,7 @@ public class HealerAbility : UnitAbility
             {
                 // 하나라도 해제되면 보너스 힐 적용
                 if (bestTarget.IsBurning || bestTarget.IsPoisoned || bestTarget.IsShocked || 
-                    bestTarget.isStunned || bestTarget.IsSlowed)
+                    bestTarget.isStunned || bestTarget.IsSlowed || bestTarget.isSleeping)
                 {
                     bestTarget.CureBurn();
                     bestTarget.CurePoison();

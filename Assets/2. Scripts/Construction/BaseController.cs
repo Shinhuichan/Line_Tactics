@@ -263,6 +263,7 @@ public class BaseController : MonoBehaviour
             return;
         }
         TickShield();
+        TickBurn();
         if (!isConstructed) CallBuilder();
         if (isConstructed)
         {
@@ -599,6 +600,37 @@ public class BaseController : MonoBehaviour
         // 20분이 지나면 본진과 거점이 점점 약해져 긴 경기가 끝나게 된다.
         if (SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds, isOutpost);
         damage *= 50f / (50f + Armor);
+        Hurt(damage);
+    }
+
+    // 화상: 본진과 거점은 기계라 초당 15를 3초 받는다. 다시 붙으면 남은 시간만 새로 채우고 겹치지 않는다. 방어력은 무시하고 보호막이 먼저 막는다.
+    private int burnTicks;
+    private float burnClock;
+    public bool IsBurning => burnTicks > 0;
+
+    public void ApplyBurn()
+    {
+        if (isDestroyed) return;
+        if (burnTicks <= 0) burnClock = 0f;
+        burnTicks = Mathf.RoundToInt(UnitController.BURN_DURATION);
+        if (FloatingTextManager.I != null) FloatingTextManager.I.ShowText(transform.position, "Burn", new Color(1f, 0.5f, 0f), 20);
+    }
+
+    private void TickBurn()
+    {
+        if (burnTicks <= 0 || isDestroyed) return;
+        burnClock += Time.deltaTime;
+        if (burnClock < 1f) return;
+        burnClock -= 1f;
+        burnTicks--;
+        float damage = UnitController.BURN_DAMAGE_PER_SEC * UnitKinds.MACHINE_BURN;
+        if (SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds, isOutpost);
+        Hurt(damage);
+    }
+
+    // 방어력까지 따진 뒤의 피해를 실제로 입힌다.
+    private void Hurt(float damage)
+    {
         if (Lab.Active) Lab.Hit(this, Mathf.Min(damage, currentHP + currentShield));
         damage = Cover(damage);
         if (damage > 0f) struckAt = Time.time;

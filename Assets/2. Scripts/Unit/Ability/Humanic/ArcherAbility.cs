@@ -87,7 +87,11 @@ public class ArcherAbility : UnitAbility
             {
                 BaseController baseCtrl = target.GetComponent<BaseController>();
                 Lab.Actor = owner;
-                if (baseCtrl != null) baseCtrl.TakeDamage(fireDamage);
+                if (baseCtrl != null)
+                {
+                    baseCtrl.TakeDamage(fireDamage);
+                    baseCtrl.ApplyBurn();
+                }
             }
         }
 

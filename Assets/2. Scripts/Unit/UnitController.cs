@@ -1595,7 +1595,7 @@ public partial class UnitController : MonoBehaviour
         // 🏗️ [수정] 기계/건물 속성(isMechanical)은 화상 피해 3배 적용
         if (isMechanical)
         {
-            currentBurnDps = BURN_DAMAGE_PER_SEC * 3.0f;
+            currentBurnDps = BURN_DAMAGE_PER_SEC * UnitKinds.MACHINE_BURN;
         }
         else
         {
