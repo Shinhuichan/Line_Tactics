@@ -34,7 +34,7 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
 
     public void Mirror(int iron, int oil) { currentIron = iron; currentOil = oil; }
 
-    // 버티기로 자원이 다섯 배가 되는 때
+    // 버티기로 자원이 두 배가 되는 때
     private static bool Holding => Versus.Human("Enemy")
         ? LaneHold.Both("Enemy") || TacticalCommandManager.Of("Enemy").currentState == TacticalState.Siege
         : EnemyBot.enemyState == TacticalState.Siege;
@@ -59,12 +59,12 @@ public class EnemyResourceManager : SingletonBehaviour<EnemyResourceManager>
             {
                 timer = 0f;
                 
-                // 🏰 [신규] 적군도 농성 모드면 자원 수급 5배
+                // 🏰 [신규] 적군도 농성 모드면 자원 수급 2배
                 int amountToAdd = ironRegenAmount;
 
                 if (Holding)
                 {
-                    amountToAdd *= 5;
+                    amountToAdd *= 2;
                 }
 
                 MatchStats.Gather("Enemy", amountToAdd, 0);

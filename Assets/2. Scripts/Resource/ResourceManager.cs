@@ -38,18 +38,18 @@ public class ResourceManager : SingletonBehaviour<ResourceManager>
             {
                 timer = 0f;
 
-                // 🏰 [신규] 농성 모드 시 자원 수급량 5배 증가
+                // 🏰 [신규] 농성 모드 시 자원 수급량 2배 증가
                 int amountToAdd = ironRegenAmount;
                 
                 // 방향별 버티기는 양쪽을 다 걸었을 때만 (한쪽만 걸고 다른 쪽에서 싸우며 벌 수 없게)
-                // 봇은 두 편 모두 농성 상태일 때만 다섯 배다.
+                // 봇은 두 편 모두 농성 상태일 때만 두 배다.
                 if (!PlayerBot.AutoPlaying && LaneHold.Both("Player") || (TacticalCommandManager.I != null && 
                     TacticalCommandManager.I.currentState == TacticalState.Siege))
                 {
-                    amountToAdd *= 5;
+                    amountToAdd *= 2;
                     
                     // (선택사항) 농성 효과가 적용 중임을 알리고 싶다면 여기에 로그나 효과 추가 가능
-                    // Debug.Log("농성 보너스: 자원 수급 5배!");
+                    // Debug.Log("농성 보너스: 자원 수급 2배!");
                 }
 
                 MatchStats.Gather("Player", amountToAdd, 0);
