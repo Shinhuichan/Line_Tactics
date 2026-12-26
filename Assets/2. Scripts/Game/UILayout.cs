@@ -29,7 +29,7 @@ public class UILayout : MonoBehaviour
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
     private const float DASHBOARD_MIN_HEIGHT = 200f;
-    private static float DASHBOARD_WIDTH => ScreenFit.Phone ? SquadPanel.WIDTH : 560f; // 휴대폰: 아래의 대기 줄만큼 넓게
+    private const float DASHBOARD_WIDTH = SquadPanel.WIDTH; // 아래의 대기 줄과 좌우 폭을 맞춘다
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
     private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
