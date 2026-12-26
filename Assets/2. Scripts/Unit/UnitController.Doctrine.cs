@@ -28,7 +28,8 @@ public partial class UnitController
     private void ResetDoctrine() { shelteredAt = float.MaxValue; phalanxUntil = comradeUntil = feastReady = 0f; comrades = 0; ResetSecond(); }
 
     private float DoctrineSpeed() =>
-        (unitRace == UnitRace.Humanic && Has("DOCTRINE_MARCH") && Advancing ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f);
+        (unitRace == UnitRace.Humanic && Has("DOCTRINE_MARCH") && Advancing ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f) *
+        (unitRace == UnitRace.Angelic && Has("RETURN_LIGHT") && RetreatOrdered ? 1.2f : 1f); // 귀환의 빛: 명령이 바뀌는 즉시 걸리게 여기서 본다
 
     private float DoctrineCooldown()
     {

@@ -32,7 +32,7 @@ public static class Angelic
     {
         Units.Clear();
         Units.Add(Make("봉사자", UnitType.AngelServant, 80, 40, 5, 1.5f, 0.5f, 5, 0.75f, 165, 0, false, false, "자원을 캐고 거점을 짓는 일꾼입니다."));
-        Units.Add(Make("성위병", UnitType.Warden, 225, 110, 28, 1.2f, 0.5f, 20, 1.5f, 200, 0, false, false, "거리 3 안의 적에게 8초마다 점멸해 붙습니다."));
+        Units.Add(Make("성위병", UnitType.Warden, 225, 110, 28, 1.2f, 0.5f, 20, 1.5f, 200, 0, false, false, "사거리 3 안의 적에게 8초마다 점멸해 붙습니다."));
         Units.Add(Make("광휘병", UnitType.Radiant, 155, 85, 26, 0.8f, 3.5f, 5, 1.25f, 200, 30, true, false, "같은 적을 오래 비출수록 광선이 강해집니다. 2초마다 50%씩, 최대 2.5배."));
         Units.Add(Make("잔영무사", UnitType.Phantom, 145, 85, 36, 1.0f, 0.5f, 10, 2.0f, 170, 50, false, false, "10초마다 분신을 앞에 보내고, 본체는 숨어서 적 후열로 파고듭니다."));
         Units.Add(Make("성가대", UnitType.Choir, 100, 100, 0, 1f, 3f, 5, 1.25f, 100, 60, true, false, "공격하지 않습니다. 주변 아군의 공격 속도를 50% 올립니다."));

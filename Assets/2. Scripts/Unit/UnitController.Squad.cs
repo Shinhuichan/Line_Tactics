@@ -97,6 +97,19 @@ public partial class UnitController
         return slot;
     }
 
+    // 후퇴 명령을 받고 돌아가는 중인가(연구 효과용). BOT의 분대 후퇴도 사람의 후퇴 명령과 같다.
+    private bool RetreatOrdered
+    {
+        get
+        {
+            if (IsRetreating()) return true;
+            if (!BotLed || botSquad < 0 || SquadOrder() != null) return false;
+            var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
+            return squad.task == BotSquads.Task.Retreat && squad.target != null &&
+                   Vector3.Distance(transform.position, squad.target.transform.position) > ArriveRange(squad.target.transform.position);
+        }
+    }
+
     // 후퇴 중에는 목적지에 거의 다 올 때까지 싸우지 않는다.
     private bool IsRetreating()
     {

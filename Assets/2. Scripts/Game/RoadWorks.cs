@@ -107,8 +107,8 @@ public static class RoadWorks
     {
         if (data[0] != null) return;
         data[0] = Make(UnitRace.Humanic, UnitType.Palisade, "목책", "적의 지상 유닛이 길목을 지나지 못합니다(짓는 중에도). 부숴야 지나갑니다. 붙은 거점에서 수리 명령을 내리면 일꾼이 고칩니다.", 1100f, 10f, 0f, 0f);
-        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", $"범위 {TURRET_RANGE} 안의 적을 쏩니다. 공중 유닛도 공격합니다.", 500f, 5f, 14f, TURRET_RANGE);
-        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", $"범위 {SHRINE_RADIUS} 안의 엔젤릭 유닛 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
+        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", $"사거리 {TURRET_RANGE} 안의 적을 쏩니다. 공중 유닛도 공격합니다.", 500f, 5f, 14f, TURRET_RANGE);
+        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", $"사거리 {SHRINE_RADIUS} 안의 엔젤릭 유닛 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
         string[] icons = { "Palisade", "Turret", "Shrine" };
         for (int i = 0; i < data.Length; i++) data[i].icon = Resources.Load<Sprite>("LTArt/Icons/Building_" + icons[i]);
     }

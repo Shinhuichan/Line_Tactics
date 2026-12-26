@@ -82,7 +82,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
                     data.attackDamage, data.defense, data.moveSpeed, data.attackRange, data.attackCooldown, data.detectRange);
         if (!UnitKinds.CannotAttack(data.type) && !UnitKinds.IsWorker(data.type)) AppendAir(sb, data);
         sb.Append($"\n{UnitKinds.SizeText(data.type)}{(data.isMechanical ? " · 기계" : "")}");
-        if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 거점 원 안의 적만 공격</color>");
+        if (UnitKinds.IsCastle(data.type)) sb.Append("\n<color=#c25a00>무적 · 거점 원(사거리 7.5) 안의 적만 공격</color>");
 
         // 공용 함수 호출
         int owned = 0;
@@ -314,7 +314,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
             sb.Append("\n지상과 공중을 모두 쏨");
         }
         else
-            sb.Append($"범위 {RoadWorks.SHRINE_RADIUS} 안의 아군 보호막\n초당 {RoadWorks.SHRINE_RATE} 회복");
+            sb.Append($"사거리 {RoadWorks.SHRINE_RADIUS} 안의 아군 보호막\n초당 {RoadWorks.SHRINE_RATE} 회복");
 
         string bottom = unit.CompareTag("Player") ? $"<color={colorIron}>철재: {data.ironCost}</color>   R 누른 뒤 클릭: 철거" : "적의 건물";
         ShowGenericInfo(data.unitName, data.icon, sb.ToString(), bottom);
