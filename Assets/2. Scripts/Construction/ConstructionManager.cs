@@ -133,10 +133,10 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         UnitData data = GetOutpostData(race);
 
         if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.PlayerMain) == null)
-            buildButtonInfoText.text = $"본진 재건\n<size=70%>철 {data.ironCost}</size>";
+            buildButtonInfoText.text = $"본진 재건\n철 {data.ironCost}";
         else if (data != null)
         {
-            buildButtonInfoText.text = $"{data.unitName}\n<size=70%>철 {data.ironCost}</size>";
+            buildButtonInfoText.text = $"{data.unitName}\n철 {data.ironCost}";
         }
     }
 

@@ -134,6 +134,7 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         {
             sb.AppendLine($"<color=#c25a00>건설 중</color>");
             sb.AppendLine($"진행: <color=#24222c>{(baseCtrl.currentProgress * 100):F0}%</color>");
+            sb.AppendLine(FormatStat("체력", Mathf.RoundToInt(baseCtrl.currentHP), $" / {Mathf.RoundToInt(baseCtrl.maxHP)}"));
         }
         else
         {
