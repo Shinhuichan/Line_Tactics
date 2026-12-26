@@ -3,17 +3,17 @@ using UnityEngine;
 namespace LineTacticsArt
 {
     /// <summary>
-    /// 스킨. 종족마다 하나를 고른다("" = 원래 모습, "xmas" = 크리스마스). 수치는 바뀌지 않는다.
+    /// 스킨. 종족마다 하나를 고른다("" = 원래 모습, "xmas" = 크리스마스, "seol" = 설날, "vacation" = 바캉스). 수치는 바뀌지 않는다.
     /// 고른 것은 PlayerPrefs "lt.skin.on.&lt;종족 번호&gt;" 에 있고 내 편(Player)에 적용된다.
     /// 해금 조건은 여기서 판단하지 않는다. 멀티에서 상대나 다른 자리의 선택은 Show 로 그 판에만 알린다.
     /// </summary>
     public static class Skins
     {
-        public const string Christmas = "xmas", NewYear = "seol";
+        public const string Christmas = "xmas", NewYear = "seol", Vacation = "vacation";
         public const float UnitMargin = 1.16f, BuildingMargin = 1.08f; // ArtSource/xmas.py, xmas_bld.py 와 같은 값
 
         /// <summary>스킨 이름 목록. 그림이 아직 없는 것도 있으니 Has 로 확인한다.</summary>
-        public static readonly string[] All = { Christmas, NewYear };
+        public static readonly string[] All = { Christmas, NewYear, Vacation };
 
         static readonly string[] chosen = new string[3];
         static float readAt = -1f;
@@ -129,7 +129,7 @@ namespace LineTacticsArt
             return frames == null ? null : frames[Mathf.Clamp(frame, 0, frames.Length - 1)];
         }
 
-        public static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : "";
+        public static string Folder(string skin) => skin == Christmas ? "Xmas/" : skin == NewYear ? "Seol/" : skin == Vacation ? "Vacation/" : "";
 
         internal static UnitSheet Dress(UnitSheet s, string skin) =>
             new UnitSheet(Folder(skin) + s.name, s.ortho * (Table.IsLord(s.name) ? 1f : UnitMargin), s.centerZ, s.prefabScale, s.worldScale);
