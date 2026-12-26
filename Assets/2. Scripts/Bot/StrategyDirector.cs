@@ -74,6 +74,10 @@ public class StrategyDirector : MonoBehaviour
     private int team, phase;
     private float airTimer, holdTimer, watchTimer, lastSwitch;
 
+    // BOT 지능 후보 4: 본 거대형·기계에 맞는 병력을 섞는다. 효과를 재기 전이라 꺼 둔다(비트 0 = 파랑, 1 = 빨강).
+    public static int TagTeams = 0;
+    public static readonly int[] Tagged = new int[2]; // 모의 시험 확인용
+
     private Difficulty.Level Level => Difficulty.Of(team);
     private string MyTag => team == 1 ? "Enemy" : "Player";
 
@@ -163,6 +167,7 @@ public class StrategyDirector : MonoBehaviour
         {
             airTimer = 0f;
             AnswerAir();
+            if ((TagTeams & (1 << team)) != 0) AnswerTags();
         }
     }
 
@@ -421,6 +426,36 @@ public class StrategyDirector : MonoBehaviour
                     : candidate.counter == want)
                 fits.Add(candidate);
         return fits.Count > 0 ? fits[Random.Range(0, fits.Count)] : plan;
+    }
+
+    // 거인병·광휘포는 때리지 못하는 공중 병력(기구병·석상병·천검사)으로, 휴머닉은 방주를 노포병으로 상대한다.
+    // 상대 하나에 둘까지만 갖춘다.
+    private void AnswerTags()
+    {
+        if (brain.Queued > 4) return;
+        int huge = 0, arks = 0;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (u == null || u.isDead || u.isDecoy || u.CompareTag(MyTag) || !FogOfWar.Remembers(team, u)) continue;
+            if (u.unitType == UnitType.Giant || u.unitType == UnitType.Luminar) huge++;
+            else if (u.unitType == UnitType.Ark) arks++;
+        }
+        Mix(race == UnitRace.Demonic ? UnitType.Gargoyle : race == UnitRace.Angelic ? UnitType.SkyBlade : UnitType.Balloon, huge * 2);
+        if (race == UnitRace.Humanic) Mix(UnitType.Ballista, arks * 2);
+    }
+
+    private void Mix(UnitType type, int enough)
+    {
+        if (enough <= 0) return;
+        int have = 0;
+        foreach (var u in UnitController.activeUnits)
+            if (u != null && !u.isDead && u.CompareTag(MyTag) && u.unitType == type) have++;
+        int want = Mathf.Min(enough - have, 2);
+        for (int i = 0; i < want; i++)
+        {
+            brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
+            Tagged[team]++;
+        }
     }
 
     private void AnswerAir()
