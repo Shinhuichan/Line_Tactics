@@ -18,6 +18,8 @@ namespace LineTacticsArt
         bool wasUnfinished, quitting;
         float careAt, crackAt, lastMissing;
         int lastInside;
+        SpriteRenderer[] flames;
+        float burnAt = -1f, smokeAt;
 
         /// <summary>성채 유닛을 세울 때 쓰는, 그림의 바닥 중심과 모형 1 유닛의 월드 크기.</summary>
         public Vector3 Ground { get; private set; }
@@ -95,6 +97,7 @@ namespace LineTacticsArt
             original.enabled = sprite == null;
             body.enabled = sprite != null;
             if (team != null) team.enabled = sprite != null;
+            if (building != null && sprite == null) Douse();
             if (sprite == null) return;
             body.sprite = sprite;
             if (building != null)
@@ -120,6 +123,8 @@ namespace LineTacticsArt
             body.sortingOrder = 1;
             if (building != null && LTMotion.Enabled) { Raise(ground, world, unfinished); Shelter(ground, world); }
 
+            if (building != null) Burn(ground, world);
+
             if (team != null)
             {
                 float ringScale = worldPerModel * 1.12f / Mathf.Max(0.001f, team.sprite.bounds.size.x);
@@ -132,6 +137,65 @@ namespace LineTacticsArt
 
             body.color = unfinished && !staged ? new Color(1f, 1f, 1f, 0.35f + 0.5f * building.currentProgress)
                        : wear.Hurting ? new Color(1f, 0.78f, 0.74f) : Color.white;
+        }
+
+        // 불이 붙는 자리(모형 좌표: 좌우, 높이)와 크기. 성채는 다섯 곳, 움막은 앞의 세 곳을 쓴다.
+        static readonly Vector3[] Hearths = { new Vector3(-1.45f, 0.45f, 1.25f), new Vector3(1.35f, 0.7f, 1.1f), new Vector3(0.15f, 2.05f, 1.45f),
+                                              new Vector3(-0.85f, 1.5f, 0.85f), new Vector3(0.8f, 0.15f, 0.8f) };
+
+        /// <summary>화상을 입은 동안 건물 곳곳에서 불길이 일고 검은 연기가 난다. 안개 속에서는 다른 그림과 함께 감춰진다.</summary>
+        void Burn(Vector3 ground, float world)
+        {
+            if (!building.IsBurning || building.currentHP <= 0f) { Douse(); return; }
+            Sprite[] frames = AreaFx.Frames("burn", 8);
+            if (frames == null) return;
+            int count = building.isOutpost ? 3 : Hearths.Length;
+            if (flames == null)
+            {
+                flames = new SpriteRenderer[Hearths.Length];
+                for (int i = 0; i < flames.Length; i++)
+                {
+                    var go = new GameObject("LTFlame");
+                    go.transform.SetParent(transform, false);
+                    flames[i] = go.AddComponent<SpriteRenderer>();
+                    flames[i].sortingOrder = 1;
+                    flames[i].enabled = false;
+                }
+            }
+            float now = Time.time;
+            if (burnAt < 0f) burnAt = now;
+            Vector3 parent = transform.lossyScale;
+            float spread = building.isOutpost ? 0.75f : 1f;
+            for (int i = 0; i < flames.Length; i++)
+            {
+                // 한 곳씩 차례로 옮겨붙는다.
+                float grow = Mathf.Clamp01((now - burnAt - i * 0.08f) * 4f);
+                bool lit = i < count && grow > 0f;
+                flames[i].enabled = lit;
+                if (!lit) continue;
+                Vector3 h = Hearths[i];
+                float size = h.z * world * grow * (building.isOutpost ? 0.9f : 1f);
+                flames[i].sprite = frames[((int)(now * 12f) + i * 3) % frames.Length];
+                Vector3 at = ground + View.Right * (h.x * spread * world) + View.Up * (h.y * spread * world + size * 0.7f);
+                at.z = ground.z - 0.02f - i * 0.001f; // 건물 그림 바로 앞
+                flames[i].transform.SetPositionAndRotation(at, View.Rotation);
+                flames[i].transform.localScale = new Vector3(size / Mathf.Max(0.001f, parent.x) * (i % 2 == 0 ? 1f : -1f), size / Mathf.Max(0.001f, parent.y), 1f);
+            }
+            if (LTMotion.Enabled && now >= smokeAt)
+            {
+                smokeAt = now + 0.22f;
+                Vector3 h = Hearths[Random.Range(0, count)];
+                Vector3 from = ground + View.Right * (h.x * spread * world) + View.Up * ((h.y * spread + h.z) * world);
+                LTMotion.Smoke(from, 0.55f * world, false);
+                LTMotion.Chips(from, 0.25f * world, 2, new Color(1f, 0.75f, 0.2f)); // 튀는 불티
+            }
+        }
+
+        void Douse()
+        {
+            burnAt = -1f;
+            if (flames == null) return;
+            foreach (var f in flames) if (f != null) f.enabled = false;
         }
 
         /// <summary>안의 병력이 차오르면 십자 표시가 피어오르고, 균열이 난 동안에는 성벽에서 돌이 떨어진다.</summary>
