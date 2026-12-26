@@ -293,6 +293,8 @@ public class UnitInfoPanel : SingletonBehaviour<UnitInfoPanel>
         // 해골 궁수는 이름과 초상이 따로다.
         bool bow = unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
         Sprite portrait = bow ? Resources.Load<Sprite>("LTArt/Icons/Unit_SkeletonArcher") : null;
+        Sprite dressed = LineTacticsArt.Skins.UnitPortrait(unit);
+        if (dressed != null) portrait = dressed;
         ShowGenericInfo(bow ? "해골 궁수" : staticData.unitName, portrait != null ? portrait : staticData.icon, sb.ToString(), costInfo, unit);
     }
 

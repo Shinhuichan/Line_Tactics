@@ -42,7 +42,7 @@ public static class Profile
     {
         if (string.IsNullOrEmpty(id) || id.Length > 40 || !(id.StartsWith("Unit_") || id.StartsWith("Lord_"))) return Load(DEFAULT);
         var texture = Load(id);
-        if (texture == null && (id.EndsWith("_xmas") || id.EndsWith("_seol"))) texture = Load(id.Substring(0, id.Length - 5));
+        if (texture == null && (id.EndsWith("_xmas") || id.EndsWith("_seol") || id.EndsWith("_summer"))) texture = Load(id.Substring(0, id.LastIndexOf('_')));
         return texture != null ? texture : Load(DEFAULT);
     }
 
