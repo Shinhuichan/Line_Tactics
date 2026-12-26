@@ -22,8 +22,16 @@ namespace LineTacticsArt.EditorTools
             importer.maxTextureSize = 8192;
             bool ground = assetPath.Contains("/Ground/") || assetPath.EndsWith("/Area/dash.png");
             if (ground) importer.wrapMode = TextureWrapMode.Repeat;
-            importer.textureCompression = assetPath.Contains("/UI/") || assetPath.Contains("/Fx/") || symbol || ground
-                ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
+            bool raw = assetPath.Contains("/UI/") || assetPath.Contains("/Fx/") || symbol || ground;
+            importer.textureCompression = raw ? TextureImporterCompression.Uncompressed : TextureImporterCompression.CompressedHQ;
+
+            // 휴대폰: 원본 크기 그대로면 그림만 10GB가 넘어 빌드가 메모리 부족으로 죽는다. 유닛 시트는 1024, 나머지는 2048까지 줄인다.
+            if (raw) return;
+            var phone = importer.GetPlatformTextureSettings("Android");
+            phone.overridden = true;
+            phone.maxTextureSize = assetPath.Contains("/Units/") ? 1024 : 2048;
+            phone.format = TextureImporterFormat.ASTC_6x6;
+            importer.SetPlatformTextureSettings(phone);
         }
     }
 
