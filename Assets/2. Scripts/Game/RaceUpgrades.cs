@@ -86,7 +86,7 @@ public static class RaceUpgrades
         Add(m, "BRACE", "창 세우기", "멈춰 있는 장창병이 돌격하는 적을 기절시킴", UnitRace.Humanic, 100, 75, "Upgrade_Shockwave", "Spearman", false);
         Add(m, "SIEGE_BOLT", "공성 볼트", "기계(거점 포함)에 주는 피해 1.5배 추가", UnitRace.Humanic, 150, 100, "Upgrade_ElectricArrow", "Ballista", false);
         Add(m, "ANKLE_BITE", "발목 물기", "때린 적을 느리게 함", UnitRace.Demonic, 75, 25, "Upgrade_Frenzy", "Skirmisher", false);
-        Add(m, "ACID", "산성 잔해", "폭발 자리의 적 방어력 -10 (4초)", UnitRace.Demonic, 75, 75, "Upgrade_Kamikaze", "Bomber", false);
+        Add(m, "ACID", "산성 잔해", "폭발 자리의 지상 적 방어력 -10 (4초)", UnitRace.Demonic, 75, 75, "Upgrade_Kamikaze", "Bomber", false);
         Add(m, "CORPSE_BURST", "부풀어 터지기", "쓰러진 자리에 4초간 독구름", UnitRace.Demonic, 125, 50, "Upgrade_RottenStench", "Corpse", false);
         Add(m, "BONE_SPIT", "뼈 뱉기", "체력이 절반이 되면 한 번, 앞의 적에게 80 피해", UnitRace.Demonic, 125, 25, "Upgrade_Omnivore", "Gluttony", false);
         Add(m, "HOOK", "끌어당기기", "12초마다 뒤쪽의 적을 끌어옴", UnitRace.Demonic, 100, 100, "Upgrade_EnhancedHarpoon", "Harpooner", false);

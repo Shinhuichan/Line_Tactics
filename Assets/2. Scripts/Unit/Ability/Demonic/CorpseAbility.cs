@@ -56,6 +56,7 @@ public class CorpseAbility : UnitAbility
             if (col.CompareTag(owner.enemyTag) || col.CompareTag(owner.targetBaseTag))
             {
                 UnitController enemy = col.GetComponent<UnitController>();
+                if (enemy != null && enemy.isFlyingUnit) continue; // 악취는 땅에 깔린다
                 if (enemy != null)
                 {
                     enemy.TakeDamage(stenchDamage, false);
