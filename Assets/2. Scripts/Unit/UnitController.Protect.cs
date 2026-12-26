@@ -15,7 +15,7 @@ public partial class UnitController
 
     private void ResetProtect()
     {
-        if (protectScaled) { transform.localScale = Vector3.one; protectScaled = false; }
+        if (protectScaled) { transform.localScale = defaultScale; protectScaled = false; }
         monarch = false;
         protectRole = -1;
         bodyguard = false;
