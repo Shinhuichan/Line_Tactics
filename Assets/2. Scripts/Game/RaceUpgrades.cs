@@ -38,7 +38,7 @@ public static class RaceUpgrades
         Add(m, "ANGEL_SHIELD_2", "짙은 성막 2", "유닛과 건물의 보호막 +40%", UnitRace.Angelic, 125, 75, "ANGEL_SHIELD_1", null, false);
         Add(m, "ANGEL_SHIELD_3", "짙은 성막 3", "유닛과 건물의 보호막 +60%", UnitRace.Angelic, 200, 125, "ANGEL_SHIELD_2", null, false);
         Add(m, "SHIELD_CYCLE", "성광 순환", "보호막 재생 대기 5초에서 3초", UnitRace.Angelic, 150, 50, null, null, false);
-        Add(m, "SANCTUARY", "성역", "아군 거점 6칸 안에서 보호막 재생 2배", UnitRace.Angelic, 125, 50, null, null, false);
+        Add(m, "SANCTUARY", "성역", "아군 거점 6칸 안(건물 포함)에서 보호막 재생 2배", UnitRace.Angelic, 125, 50, null, null, false);
         Add(m, "RETURN_LIGHT", "귀환의 빛", "후퇴 중 이동 속도 +20%, 대기 없이 보호막 재생", UnitRace.Angelic, 100, 75, null, null, false);
         Add(m, "DOCTRINE_BOND", "교리: 결속", "2칸 안에 아군이 둘 이상이면 보호막 재생 +50%", UnitRace.Angelic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_SOLITUDE", "교리: 고고", "2칸 안에 아군이 없으면 방어력 +10", UnitRace.Angelic, 200, 150, null, null, true);

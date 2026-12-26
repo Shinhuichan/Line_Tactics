@@ -541,7 +541,7 @@ public class BaseController : MonoBehaviour
         }
     }
 
-    // 엔젤릭 건물 보호막: 맞지 않고 8초가 지나면 다시 찬다. 수리로는 차지 않는다.
+    // 엔젤릭 건물 보호막: 유닛과 같은 규칙으로 다시 찬다(UnitController.RegenShield). 수리로는 차지 않는다.
     private float baseShield;
     [System.NonSerialized] public float currentShield;
     private float shieldHit = -100f;
@@ -557,9 +557,6 @@ public class BaseController : MonoBehaviour
         }
     }
 
-    // 20분이 지난 본진의 보호막은 더는 다시 차지 않는다.
-    private bool Decaying() => !isOutpost && SpawnManager.I != null && GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds) > 1f;
-
     private void TickShield()
     {
         if (baseShield <= 0f) return;
@@ -570,9 +567,11 @@ public class BaseController : MonoBehaviour
             return;
         }
         if (!shieldRaised) { shieldRaised = true; currentShield = MaxShield; return; }
-        float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 6f : 8f;
-        if (Time.time - shieldHit < wait || Decaying()) return;
-        currentShield = Mathf.Min(MaxShield, currentShield + (isOutpost ? 20f : 40f) * Time.deltaTime);
+        float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 3f : 5f;
+        if (Time.time - shieldHit < wait) return;
+        // 성역: 건물은 거점 자신이 6칸 안이라 늘 2배다.
+        float rate = UnitController.Researched("SANCTUARY", tag) ? 20f : 10f;
+        currentShield = Mathf.Min(MaxShield, currentShield + rate * Time.deltaTime);
     }
 
     private float Cover(float damage)
