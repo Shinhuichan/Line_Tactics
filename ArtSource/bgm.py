@@ -145,28 +145,81 @@ def render(name, s):
     print(name, f"{total / RATE:.1f}s", f"rms {np.sqrt((mix ** 2).mean()):.3f}", f"seam {abs(mix[0] - mix[-1]):.3f}")
 
 
-def jingle(name, notes, chord, lead):
-    """경기가 끝날 때 한 번만 나는 짧은 곡"""
-    mix = np.zeros(int(4.5 * RATE))
+def cymbal(rng, seconds):
+    n = int(seconds * RATE)
+    t = np.arange(n) / RATE
+    return np.diff(rng.uniform(-1, 1, n), prepend=0) * np.exp(-3.5 * t / seconds)
 
-    def put(at, sound, gain):
+
+def jingle(name, seconds, parts):
+    """경기가 끝날 때 한 번만 나는 곡. parts는 (시각, 소리, 크기)."""
+    mix = np.zeros(int(seconds * RATE))
+    for at, sound, gain in parts:
         start = int(at * RATE)
         part = sound[:len(mix) - start]
         mix[start:start + len(part)] += part * gain
-
-    for i, note in enumerate(notes):
-        put(i * .28, tone(lead, note, 1.6 if i == len(notes) - 1 else .45), .3)
-    for n in chord:
-        put((len(notes) - 1) * .28, tone("pad", n, 2.8), .14)
-    mix = mix / np.abs(mix).max() * .7
+    fade = int(.6 * RATE)
+    mix[-fade:] *= np.linspace(1, 0, fade)
+    mix = np.tanh(1.6 * mix / np.abs(mix).max()) / np.tanh(1.6) * .85   # 배경음악보다 또렷하게
     with wave.open(os.path.join(OUT, name + ".wav"), "wb") as f:
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(RATE)
         f.writeframes((mix * 32767).astype("<i2").tobytes())
+    print(name, f"{seconds:.1f}s", f"rms {np.sqrt((mix ** 2).mean()):.3f}")
+
+
+def victory():
+    """C장조 팡파르: 세 번 두드리고 올라가 큰 화음과 종소리로 맺는다 (8초)."""
+    rng = np.random.default_rng(7)
+    p = []
+    for i in range(6):                                   # 작은북 구르기
+        p.append((i * .07, drum("snare", rng), .12 + i * .04))
+    # (시각, 음, 길이)
+    for at, note, length in ((.45, 67, .22), (.70, 67, .22), (.95, 67, .22), (1.20, 72, .85),
+                             (2.10, 68, .55), (2.70, 70, .55), (3.30, 72, .35), (3.70, 70, .22),
+                             (3.95, 72, 3.6)):
+        p.append((at, tone("brass", note, length + .12), .30))
+        p.append((at, tone("brass", note - (5 if note == 67 else 4), length + .12), .15))
+    for at, chord, length in ((1.20, (48, 60, 64, 67), 1.0), (2.10, (44, 56, 60, 63), .65),
+                              (2.70, (46, 58, 62, 65), .65), (3.95, (48, 60, 64, 67, 72), 3.9)):
+        p.append((at, tone("bass", chord[0] - 12, length), .26))
+        for n in chord[1:]:
+            p.append((at, tone("pad", n, length + .2) if length > 2 else tone("brass", n, length), .09))
+        p.append((at, drum("kick", rng), .55))
+        p.append((at, drum("tom", rng), .30))
+    p.append((1.20, cymbal(rng, 1.0), .13))
+    p.append((3.95, cymbal(rng, 2.4), .17))
+    for i, n in enumerate((84, 88, 91, 96, 91, 96)):     # 종소리
+        p.append((4.15 + i * .16, tone("bell", n, 1.2), .08))
+    for i in range(10):                                  # 마지막 화음 밑에서 구르는 북
+        p.append((5.4 + i * .09, drum("tom", rng), .06 + i * .02))
+    p.append((6.35, drum("kick", rng), .6))
+    p.append((6.35, cymbal(rng, 1.4), .14))
+    jingle("victory", 8.0, p)
+
+
+def defeat():
+    """A단조: 느리게 내려앉는 선율과 무거운 북 (8초)."""
+    rng = np.random.default_rng(11)
+    p = []
+    for at, note, length in ((.0, 64, 1.0), (1.1, 62, .5), (1.65, 60, 1.0), (2.8, 59, 1.1),
+                             (4.0, 60, .45), (4.5, 59, .45), (5.0, 57, 2.9)):
+        p.append((at, tone("choir", note, length + .25), .28))
+        p.append((at, tone("low", note - 12, length + .1), .17))
+    for at, chord, length in ((0, (45, 57, 60, 64), 1.7), (1.65, (41, 53, 57, 60), 1.2),
+                              (2.8, (40, 52, 56, 59), 2.2), (5.0, (45, 52, 57, 60), 2.9)):
+        p.append((at, tone("bass", chord[0] - 12 if chord[0] > 43 else chord[0], length), .22))
+        for n in chord[1:]:
+            p.append((at, tone("pad", n, length + .3), .11))
+        p.append((at, drum("tom", rng), .5))
+    for at in (5.0, 6.2):
+        p.append((at, tone("bell", 57, 1.8), .10))
+    p.append((6.2, drum("tom", rng), .28))
+    jingle("defeat", 8.0, p)
 
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    jingle("victory", [67, 72, 76, 79, 76, 84], (60, 64, 67, 72), "brass")
-    jingle("defeat", [69, 68, 65, 64, 60, 57], (45, 48, 52), "low")
+    victory()
+    defeat()
     for n, song in SONGS.items():
         render(n, song)
