@@ -87,7 +87,7 @@ public class WorkerSlotUI : MonoBehaviour
         foreach (var w in targetBase.assignedWorkers)
         {
             if (n >= ICONS) break;
-            if (w == null || w.owner == null || w.Doing != job) continue;
+            if (w == null || w.owner == null || w.IsMate || w.Doing != job) continue;
             if (n >= box.icons.Count) box.icons.Add(Icon(box.rect));
             var data = SpawnManager.I != null ? SpawnManager.I.GetUnitDataByType(w.owner.unitType) : null;
             box.icons[n].sprite = data != null ? data.icon : null;
@@ -120,7 +120,7 @@ public class WorkerSlotUI : MonoBehaviour
     {
         int n = 0;
         foreach (var w in targetBase.assignedWorkers)
-            if (w != null && w.Doing == job) n++;
+            if (w != null && !w.IsMate && w.Doing == job) n++;
         return n;
     }
 
@@ -220,7 +220,8 @@ public class WorkerSlotUI : MonoBehaviour
         if (targetBase == null) return;
 
         if (ScreenFit.Phone) { baseNameText.enableAutoSizing = true; baseNameText.fontSizeMin = 14f; baseNameText.fontSizeMax = 26f; }
-        baseNameText.text = $"{BaseNames.Of(targetBase)}\n<size={(ScreenFit.Phone ? 95 : 80)}%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
+        string ally = TeamMate.Owns(targetBase) ? "아군 " : ""; // 여기에 보낸 내 일꾼이 캔 자원은 아군의 것이 된다
+        baseNameText.text = $"{ally}{BaseNames.Of(targetBase)}\n<size={(ScreenFit.Phone ? 95 : 80)}%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
 
     }
 }

@@ -67,11 +67,12 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         BaseController[] bases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
         foreach (var b in bases)
         {
-            if (b.CompareTag("Player") && b.isConstructed && !TeamMate.Owns(b))
+            if (b.CompareTag("Player") && b.isConstructed && !WorkerOrders.Closed(b))
             {
                 list.Add(b);
             }
         }
+        list.Sort((a, b) => TeamMate.Owns(a).CompareTo(TeamMate.Owns(b))); // 내 거점이 먼저, 아군 거점이 뒤
         return list;
     }
 

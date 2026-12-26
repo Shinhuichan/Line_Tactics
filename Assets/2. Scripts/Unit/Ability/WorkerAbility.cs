@@ -637,11 +637,14 @@ public class WorkerAbility : UnitAbility
     }
 
     public bool IsMate => owner != null && owner.mate;
+    // 2대2: 아군 거점에 빌려 준 일꾼. 캔 자원은 배정된 거점 주인의 창고로 들어간다.
+    [System.NonSerialized] public bool lent;
 
     void DepositResource()
     {
-        var partner = owner.mate ? TeamMate.Of(owner.tag) : null;
-        if (partner != null) // 팀원의 일꾼은 팀원의 자원이 된다.
+        bool toMate = lent && assignedBase != null ? TeamMate.Owns(assignedBase) : owner.mate;
+        var partner = toMate ? TeamMate.Of(owner.tag) : null;
+        if (partner != null) // 팀원의 일꾼(또는 팀원에게 빌려 준 일꾼)이 캔 것은 팀원의 자원이 된다.
         {
             int gainedIron = heldResourceType == ResourceType.Iron ? currentLoad : 0, gainedOil = currentLoad - gainedIron;
             MatchStats.Gather(owner.tag, gainedIron, gainedOil);

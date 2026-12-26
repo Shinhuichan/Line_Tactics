@@ -8,16 +8,27 @@ public static class WorkerOrders
 
     // 팀전의 아군 거점과 그 일꾼은 팀원의 것이다.
     private static bool Allys(BaseController home) => TeamMate.Owns(home); // 사람이 맡은 상대 편도 같다
+    // 아군 것이라도 거점에는 내 일꾼을 보낼 수 있다. 할 일 바꾸기와 수리는 주인이 한다.
+    public static bool Closed(BaseController home) => Allys(home) && !home.isOutpost;
+
+    // 아군 거점에 보내는 일꾼은 그 거점의 명령이 아니라 맡긴 자원을 캔다. 돌아온 일꾼은 다시 거점 명령을 따른다.
+    public static void Lend(WorkerAbility w, BaseController home, int job = 0)
+    {
+        bool away = Allys(home);
+        if (away) w.job = job > 0 ? job : home.currentTask == BaseTask.Oil ? 2 : 1;
+        else if (w.lent) w.job = job;
+        w.lent = away;
+    }
 
     // 이 거점에 일꾼 한 명을 더 배치한다. 소속 없는 일꾼이 먼저, 그다음 가까운 일꾼.
     public static bool Add(BaseController home)
     {
-        if (home == null || !home.isConstructed || Allys(home)) return false;
+        if (home == null || !home.isConstructed || Closed(home)) return false;
         WorkerAbility best = null;
         float bestScore = Mathf.Infinity;
         foreach (var w in Object.FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
         {
-            if (!w.CompareTag(home.tag) || w.IsMate != TeamMate.Owns(home) || w.assignedBase == home || w.owner.squadSlot >= 0) continue;
+            if (!w.CompareTag(home.tag) || w.IsMate || w.assignedBase == home || w.owner.squadSlot >= 0) continue;
             if (w.currentState == WorkerState.Repairing) continue; // 수리 중인 인원은 제외
             float score = Vector3.Distance(w.transform.position, home.transform.position);
             if (w.assignedBase != null) score += 10000f;
@@ -27,18 +38,23 @@ public static class WorkerOrders
         if (best.assignedBase != null) best.assignedBase.assignedWorkers.Remove(best);
         best.assignedBase = home;
         home.assignedWorkers.Add(best);
-        Apply(best, home.currentTask);
+        Lend(best, home);
+        Apply(best, best.lent ? (best.job == 2 ? BaseTask.Oil : BaseTask.Iron) : home.currentTask);
         return true;
     }
 
     // 이 거점에서 한 명을 뺀다. 빈손인 일꾼이 먼저, 수리 중인 일꾼은 빼지 않는다.
     public static bool Remove(BaseController home)
     {
-        if (home == null || Allys(home) || home.assignedWorkers.Count == 0) return false;
+        if (home == null || Closed(home)) return false;
+        // 빌려 온 아군 일꾼은 빼지 않는다.
         WorkerAbility leaving = null;
         foreach (var w in home.assignedWorkers)
-            if (w.currentState != WorkerState.Repairing && w.currentLoad == 0) { leaving = w; break; }
-        if (leaving == null && home.assignedWorkers[0].currentState != WorkerState.Repairing) leaving = home.assignedWorkers[0];
+        {
+            if (w.IsMate || w.currentState == WorkerState.Repairing) continue;
+            if (w.currentLoad == 0) { leaving = w; break; }
+            if (leaving == null) leaving = w;
+        }
         if (leaving == null) return false;
         home.assignedWorkers.Remove(leaving);
         leaving.assignedBase = null;
@@ -51,9 +67,9 @@ public static class WorkerOrders
         if (home == null || !home.isConstructed || Allys(home)) return false;
         home.currentTask = task;
         foreach (var w in home.assignedWorkers)
-            w.job = 0;
+            if (!w.IsMate) w.job = 0;
         foreach (var w in home.assignedWorkers)
-            if (w.currentState != WorkerState.Repairing) Apply(w, task); // 수리하던 일꾼은 하던 일을 마친다
+            if (!w.IsMate && w.currentState != WorkerState.Repairing) Apply(w, task); // 수리하던 일꾼은 하던 일을 마친다
         return true;
     }
 
@@ -70,10 +86,10 @@ public static class WorkerOrders
 
         WorkerAbility best = null;
         foreach (var w in home.assignedWorkers)
-            if (w.currentState == WorkerState.Idle) { best = w; break; }
+            if (!w.IsMate && w.currentState == WorkerState.Idle) { best = w; break; }
         if (best == null)
             foreach (var w in home.assignedWorkers)
-                if (w.currentState != WorkerState.Building && w.currentState != WorkerState.Repairing) { best = w; break; }
+                if (!w.IsMate && w.currentState != WorkerState.Building && w.currentState != WorkerState.Repairing) { best = w; break; }
         if (best == null) { Say(team, "가용한 노동병이 없습니다."); return false; }
 
         Pay(team, true); // 선불

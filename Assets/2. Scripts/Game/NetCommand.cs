@@ -102,8 +102,8 @@ public struct NetCommand
             case Kind.Siege: if (command == null) return false; command.ToggleSiegeMode(); return true;
 
             case Kind.SquadAssign: if (!Squad(number)) return false; return ArmySquads.Assign(number, (UnitType)extra, team) > 0;
-            case Kind.WorkerPost: return global::WorkerPost.Assign(Mine(number, team), (UnitType)(extra / 8), extra % 2 == 1, team, extra / 2 % 4) > 0;
-            case Kind.WorkerTake: return global::WorkerPost.Take(Mine(number, team), extra, team);
+            case Kind.WorkerPost: return global::WorkerPost.Assign(NetPlace.Own(number, team), (UnitType)(extra / 8), extra % 2 == 1, team, extra / 2 % 4) > 0;
+            case Kind.WorkerTake: return global::WorkerPost.Take(NetPlace.Own(number, team), extra, team);
             case Kind.SquadWorker: if (!Squad(number)) return false; return global::WorkerPost.Enlist(number, (UnitType)(extra / 2), extra % 2 == 1, team) > 0;
             case Kind.SquadMove:
                 if (number < 0 || number > ArmySquads.COUNT || extra < 0) return false;
@@ -129,8 +129,8 @@ public struct NetCommand
                 LaneHold.SetAll(team, number != 0);
                 return true;
 
-            case Kind.WorkerPlus: return WorkerOrders.Add(Mine(number, team));
-            case Kind.WorkerMinus: return WorkerOrders.Remove(Mine(number, team));
+            case Kind.WorkerPlus: return WorkerOrders.Add(NetPlace.Own(number, team));
+            case Kind.WorkerMinus: return WorkerOrders.Remove(NetPlace.Own(number, team));
             case Kind.WorkerTask:
                 return Enum.IsDefined(typeof(BaseTask), extra) && WorkerOrders.SetTask(Mine(number, team), (BaseTask)extra);
             case Kind.Repair: return WorkerOrders.Repair(Mine(number, team));
