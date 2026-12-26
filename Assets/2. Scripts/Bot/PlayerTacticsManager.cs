@@ -37,6 +37,19 @@ public class PlayerTacticsManager : MonoBehaviour
     // 1. 현재 전선(가장 적과 가까운 아군 기지) 찾기 및 명령 하달
     void UpdateFrontline()
     {
+        // 짓는 중인 거점이 있으면 그곳을 지킨다 (EnemyTacticsManager와 같다)
+        if (TacticalCommandManager.I != null && TacticalCommandManager.I.currentState == TacticalState.Defend && Difficulty.Defends(0)
+            && BotHelpers.FindThreatenedBase(brain.myTeamTag) == null)
+        {
+            foreach (var b in BaseController.activeBases)
+            {
+                if (b == null || !b.CompareTag(brain.myTeamTag) || b.isConstructed) continue;
+                currentFrontBase = b;
+                playerFrontLinePos = b.transform.position;
+                return;
+            }
+        }
+
         Vector3 targetPos = Vector3.zero;
         if (brain.scout != null && brain.scout.primaryTargetPos != Vector3.zero)
         {
@@ -247,7 +260,7 @@ public class PlayerTacticsManager : MonoBehaviour
             {
                 Debug.Log($"🏳️ [PlayerBot] Retreating! Power dropped to {powerRatio * 100:F1}% (Threshold: {currentRetreatThreshold * 100}%)");
                 StrategyDirector.FellBack(0);
-                TacticalCommandManager.I.SetState(TacticalState.Defend);
+                Retreat();
             }
             return;
         }
@@ -258,6 +271,28 @@ public class PlayerTacticsManager : MonoBehaviour
         {
             if(currentState != TacticalState.Defend && currentState != TacticalState.Siege)
                 TacticalCommandManager.I.SetState(TacticalState.Defend);
+        }
+        else if (currentState == TacticalState.Defend) RallyTroopsToFrontline();
+    }
+
+    // 상태만 바꾸면 적 기지로 향하던 병력이 그대로 간다. 공격 이동을 취소해야 돌아온다.
+    public void Retreat()
+    {
+        if (TacticalCommandManager.I != null) TacticalCommandManager.I.SetState(TacticalState.Defend);
+        foreach (var unit in UnitController.activeUnits)
+            if (unit != null && unit.CompareTag(brain.myTeamTag) && !unit.mate) unit.CancelAttackMove();
+    }
+
+    // 흩어진 병력을 전선 거점으로 모은다
+    void RallyTroopsToFrontline()
+    {
+        if (currentFrontBase == null) return;
+        foreach (var unit in UnitController.activeUnits)
+        {
+            if (unit == null || unit.isDead || !unit.CompareTag(brain.myTeamTag) || unit.mate) continue;
+            if (UnitKinds.IsWorker(unit.unitType) || UnitKinds.IsFixed(unit.unitType)) continue;
+            if (Vector3.Distance(unit.transform.position, playerFrontLinePos) > 8.0f)
+                unit.SetStateToAttackMove(unit.DefendPosition(currentFrontBase.transform));
         }
     }
 
