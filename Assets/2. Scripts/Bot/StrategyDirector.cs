@@ -76,7 +76,7 @@ public class StrategyDirector : MonoBehaviour
     private float airTimer, holdTimer, watchTimer, lastSwitch;
 
     // BOT 지능 후보 4: 본 거대형·기계에 맞는 병력을 섞는다. 효과를 재기 전이라 꺼 둔다(비트 0 = 파랑, 1 = 빨강).
-    public static int TagTeams = 0;
+    public static int TagTeams = 3;
     public static readonly int[] Tagged = new int[2]; // 모의 시험 확인용
 
     private Difficulty.Level Level => Difficulty.Of(team);
