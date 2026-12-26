@@ -211,7 +211,8 @@ namespace LineTacticsArt
                 // 배속에서는 한 화면 사이에 멀리 가므로, 순간 이동으로 볼 거리도 그만큼 늘린다.
                 if (step < Mathf.Max(1.4f, 14f * dt)) speed = Mathf.Lerp(speed, step / dt, 1f - Mathf.Exp(-12f * Mathf.Min(dt, Time.unscaledDeltaTime * 1.5f))); // 배속에서 한두 장 멈춘 것에 흔들리지 않게
                 // 일꾼(0.75)처럼 느리거나 둔화된 유닛은 밀림 기준에 걸리므로, 스스로 가는 중이면 낮은 기준을 쓴다.
-                bool driving = drive != null && drive.linearVelocity.sqrMagnitude > 0.01f;
+                // 해골병·분신처럼 자리를 직접 옮겨 따라다니는 소환체도 같다. 느린 주인을 따라가면 기준 아래의 빠르기로 간다.
+                bool driving = unit.IsSummon || drive != null && drive.linearVelocity.sqrMagnitude > 0.01f;
                 if (speed > (driving ? 0.08f : walking ? 0.25f : 0.5f)) movingUntil = now + Mathf.Max(0.12f, Time.timeScale * 0.15f); // 배속에서도 실제 0.15초는 걷기를 유지
                 // 실제 빠르기에 발을 맞춰 미끄러져 보이지 않게 한다.
                 // 배속에서 한 번에 너무 많이 넘기면 다리가 느리거나 거꾸로 도는 것처럼 보여 끌리는 느낌이 난다.
