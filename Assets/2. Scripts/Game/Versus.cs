@@ -255,8 +255,64 @@ public static partial class Versus
     private static RelayGate.Request dialing;
     private static Action<RelayGate.Request> arrived;
 
+    // ───────── 방 목록 ─────────
+    public static string PlayerName
+    {
+        get => RoomAd.CleanName(PlayerPrefs.GetString("lt.net.name", ""));
+        set => PlayerPrefs.SetString("lt.net.name", RoomAd.CleanName(value));
+    }
+    // 비공개 방은 목록에 올리지 않는다. 코드나 IP를 아는 사람만 들어온다.
+    public static bool PrivateRoom
+    {
+        get => PlayerPrefs.GetInt("lt.net.private", 0) == 1;
+        set => PlayerPrefs.SetInt("lt.net.private", value ? 1 : 0);
+    }
+
+    private static LanBeacon beacon;
+    private static RoomAd ad;
+    private static double adAt;
+    private static bool listed;           // 인터넷 목록에 올렸다
+    private static string hostApp = "";
+
+    private static void Advertise()
+    {
+        if (Room == null || !Room.Alive || Room.Me != NetRoom.Role.Host || PrivateRoom) { Withdraw(); return; }
+        if (ad == null || NetRoom.Now() - adAt >= 1)
+        {
+            adAt = NetRoom.Now();
+            ad = RoomAd.Of(Room, hostApp, PlayerName, Port);
+            if (Tunnel != null)
+            {
+                ad.code = RoomCode;
+                if (LobbyGate.Publish != null && RoomCode.Length > 0) { listed = true; LobbyGate.Publish(ad); }
+            }
+        }
+        if (Tunnel == null)
+        {
+            if (beacon == null) beacon = new LanBeacon();
+            beacon.Tick(ad);
+        }
+    }
+
+    private static void Withdraw()
+    {
+        if (beacon != null) beacon.Dispose();
+        beacon = null;
+        ad = null;
+        if (listed) LobbyGate.Withdraw?.Invoke();
+        listed = false;
+    }
+
+    // 같은 Wi-Fi의 방을 만든다.
+    public static NetRoom OpenLocal(string app)
+    {
+        hostApp = app;
+        return NetRoom.Open(app, Port);
+    }
+
     public static void HostOnline(string app)
     {
+        hostApp = app;
         Leave();
         LastWords = "";
         if (RelayGate.Host == null) { LastWords = "이 빌드에는 인터넷 방 기능이 없습니다"; return; }
@@ -319,6 +375,7 @@ public static partial class Versus
 
     public static void Leave()
     {
+        Withdraw();
         if (Room != null) Room.Dispose();
         Room = null;
         pending = false;
@@ -540,6 +597,7 @@ public static partial class Versus
         Application.runInBackground = true; // 주소를 보내려고 다른 창을 봐도 방이 멈추지 않는다
         Room.SetIcon(Profile.Current);
         Room.Tick();
+        Advertise();
         if (Hosting) TickHost(dt);
         else if (Room.Me == NetRoom.Role.Host)
         {

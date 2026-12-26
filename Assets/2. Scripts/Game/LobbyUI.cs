@@ -79,6 +79,7 @@ public class LobbyUI : MonoBehaviour
         canvas.sortingOrder = between ? 30000 : 390; // 판 사이의 로딩 화면은 다른 모든 UI 위에
         canvas.gameObject.SetActive(!game.isGameStarted);
         if (guide != null) guide.gameObject.SetActive(!game.isGameStarted && !GameSettings.MenuOpen);
+        if (game.isGameStarted || Current != Screens.Versus) LeaveList();
         if (game.isGameStarted) { ModeGuide.Close(); return; }
         // 이어하기: 장면의 다른 것들이 자리를 잡은 다음 틀에 바로 시작한다.
         if (NextMatch.Race != null)
@@ -473,7 +474,9 @@ public class LobbyUI : MonoBehaviour
     {
         if (Current != Screens.Versus) return "";
         var room = Versus.Room;
-        return room == null ? address + Versus.LastWords + Versus.Dialing :
+        if (room == null || !room.Alive)
+            return address + Versus.LastWords + Versus.Dialing + (room != null ? room.Status : "") + RoomBrowser.Sign + page + nameText + Input.compositionString + typingName + Versus.PrivateRoom;
+        return
             $"{Versus.RoomCode}{room.Status}{room.Layout}{room.Seat}{room.Watchers}{room.MyRace}{room.RivalPicked}{room.MyReady}{room.RivalReady}{room.Revealed}{room.Alive}{room.DelayWatchers}{room.TeamGame}{room.HostWatching}{BotKey(room)}{room.IconKey}{Mathf.CeilToInt((float)room.CountLeft)}";
     }
 
@@ -482,6 +485,7 @@ public class LobbyUI : MonoBehaviour
         var room = Versus.Room;
         if (room != null && room.Alive)
         {
+            LeaveList();
             // 누가 들어오거나 종족이 공개되면 소리로 알린다.
             if ((room.HasGuest && !hadGuest) || (room.Revealed && !wasRevealed)) Signals.Raise(Signals.Kind.Joined, Vector3.zero);
             hadGuest = room.HasGuest;
@@ -491,20 +495,64 @@ public class LobbyUI : MonoBehaviour
         hadGuest = wasRevealed = false;
         LobbyIcons.Forget();
         if (address.Length == 0 && !edited) address = PlayerPrefs.GetString("lt.net.ip", "");
+        if (nameText == null) nameText = Versus.PlayerName;
+        if (Versus.Dialing) LeaveList(); else RoomBrowser.Tick(Application.version);
         // 휴대폰은 화면 글자판으로 받는다.
         if (keyboard != null)
         {
-            string typed = Clean(keyboard.text);
-            if (typed != address) { address = typed; edited = true; edits++; }
+            if (typingName) SetName(keyboard.text);
+            else
+            {
+                string typed = Clean(keyboard.text);
+                if (typed != address) { address = typed; edited = true; edits++; }
+            }
             if (keyboard.status != TouchScreenKeyboard.Status.Visible) keyboard = null;
             return;
         }
         // IP 주소나 방 코드(글자와 숫자)를 받는다. Ctrl+V로 붙여 넣을 수 있다.
         if ((Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)) && Input.GetKeyDown(KeyCode.V)) { Paste(); return; }
+        if (typingName)
+        {
+            foreach (char c in Input.inputString)
+                if (c == '\b') { if (nameText.Length > 0) SetName(nameText.Substring(0, nameText.Length - 1)); }
+                else if (c == '\n' || c == '\r') Focus(false);
+                else SetName(nameText + c);
+            return;
+        }
         if (Input.inputString.Length > 0) edited = true;
         foreach (char c in Input.inputString)
             if (c == '\b') { if (address.Length > 0) address = address.Substring(0, address.Length - 1); }
             else if (Fits(char.ToUpperInvariant(c)) && address.Length < LONGEST) address += char.ToUpperInvariant(c);
+    }
+
+    // ───────── 내 이름 ─────────
+    private static string nameText;
+    private static bool typingName; // 글자를 이름 칸이 받는다(아니면 코드 칸)
+    private static int page;
+    private const int ROWS = 4;
+
+    private static void SetName(string text)
+    {
+        if (text.Length > RoomAd.NAME_LENGTH) text = text.Substring(0, RoomAd.NAME_LENGTH);
+        // 치는 동안의 빈칸은 살려 두고, 저장할 때 다듬는다.
+        var kept = new string(text.Where(c => char.IsLetterOrDigit(c) || " _-.!?".IndexOf(c) >= 0).ToArray());
+        if (kept == nameText) return;
+        nameText = kept;
+        Versus.PlayerName = kept;
+        edits++;
+    }
+
+    private static void Focus(bool name)
+    {
+        typingName = name;
+        Input.imeCompositionMode = name ? IMECompositionMode.On : IMECompositionMode.Auto; // 한글 이름
+        edits++;
+    }
+
+    private static void LeaveList()
+    {
+        RoomBrowser.Stop();
+        if (typingName) Focus(false);
     }
 
     private static void Paste()
@@ -537,29 +585,44 @@ public class LobbyUI : MonoBehaviour
     private void DrawDoor(Transform panel, NetRoom failed)
     {
         MobileNet.AskPermission();
-        Ltk.Text(panel, 30f, 82f, 940f, 34f, "PC와 휴대폰끼리 1대1이나 2대2로 싸웁니다. 2대2의 빈 자리는 BOT이 채웁니다. 관전은 4명까지입니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
-        // 접속이 안 된 까닭, 또는 방금 끝난 경기의 사정
+        // 접속이 안 된 까닭이나 방금 끝난 경기의 사정이 있으면 안내 말 대신 보여 준다.
         string words = failed != null ? failed.Status : Versus.LastWords;
-        if (words.Length > 0) Ltk.Text(panel, 30f, 128f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);
+        if (words.Length > 0) Ltk.Text(panel, 30f, 80f, 940f, 34f, words, 22f, Ltk.Red, TextAlignmentOptions.Center);
+        else Ltk.Text(panel, 30f, 80f, 940f, 34f, "PC와 휴대폰끼리 1대1이나 2대2로 싸웁니다. 2대2의 빈 자리는 BOT이 채웁니다.", 22f, Ltk.Purple, TextAlignmentOptions.Center);
         if (Versus.Dialing)
         {
             Ltk.Text(panel, 30f, 330f, 940f, 40f, "중계 서버에 연결하는 중입니다", 28f, Ltk.Ink, TextAlignmentOptions.Center);
             Ltk.Button(panel, 350f, 420f, 300f, 70f, "취소", Ltk.Card, Ltk.Ink, () => { Versus.Leave(); edits++; }, 26f);
             return;
         }
-        Ltk.Button(panel, 120f, 180f, 370f, 90f, "인터넷 방 만들기", Ltk.Gold, Ltk.Ink, () => { Versus.HostOnline(Application.version); edits++; }, 32f);
-        Ltk.Button(panel, 510f, 180f, 370f, 90f, "같은 Wi-Fi 방 만들기", Ltk.Card, Ltk.Ink, () => Enter(NetRoom.Open(Application.version, Versus.Port)), 30f);
-        Ltk.Text(panel, 30f, 318f, 940f, 34f, "남의 방에 들어가려면 방 코드(인터넷)나 IP(같은 Wi-Fi)를 입력하세요", 22f, Ltk.Ink, TextAlignmentOptions.Center);
-        var field = Ltk.Box(panel, 200f, 364f, 440f, 70f, Ltk.Card).transform;
-        if (TouchInput.Active)
-            Ltk.Button(field, 0f, 0f, 440f, 70f, address.Length > 0 ? address : "눌러서 코드 입력", Ltk.Card, Ltk.Ink,
-                       () => keyboard = TouchScreenKeyboard.Open(address, TouchScreenKeyboardType.ASCIICapable, false), 30f);
-        else Ltk.Text(field, 10f, 16f, 420f, 42f, address.Length > 0 ? address : "방 코드 또는 IP", 34f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Button(panel, 656f, 364f, 144f, 70f, "붙여넣기", Ltk.Card, Ltk.Ink, () => { Paste(); edits++; }, 24f);
+
+        // 내 이름과 공개 여부
+        Ltk.Text(panel, 60f, 128f, 130f, 50f, "내 이름", 24f, Ltk.Ink, TextAlignmentOptions.Right);
+        string shownName = (nameText ?? "") + (typingName && !TouchInput.Active ? Input.compositionString + "_" : "");
+        Ltk.Button(panel, 210f, 124f, 420f, 60f, shownName.Length > 0 ? shownName : "눌러서 이름 입력", typingName ? Ltk.Gold : Ltk.Card, Ltk.Ink, () =>
+        {
+            Focus(true);
+            if (TouchInput.Active) keyboard = TouchScreenKeyboard.Open(nameText, TouchScreenKeyboardType.Default, false);
+        }, 24f);
+        Ltk.Button(panel, 650f, 124f, 260f, 60f, Versus.PrivateRoom ? "만들 방: 비공개" : "만들 방: 공개", Versus.PrivateRoom ? Ltk.Shade : Ltk.Card, Ltk.Ink,
+                   () => { Versus.PrivateRoom = !Versus.PrivateRoom; edits++; }, 24f);
+        Ltk.Button(panel, 120f, 196f, 370f, 66f, "인터넷 방 만들기", Ltk.Gold, Ltk.Ink, () => { Focus(false); Versus.HostOnline(Application.version); edits++; }, 32f);
+        Ltk.Button(panel, 510f, 196f, 370f, 66f, "같은 Wi-Fi 방 만들기", Ltk.Card, Ltk.Ink, () => { Focus(false); Enter(Versus.OpenLocal(Application.version)); }, 30f);
+
+        DrawRooms(panel);
+
+        // 코드나 IP로 들어가기(비공개 방도 된다)
+        var field = Ltk.Box(panel, 30f, 706f, 390f, 60f, typingName ? Ltk.Card : Ltk.Shade).transform;
+        Ltk.Button(field, 4f, 4f, 382f, 52f, address.Length > 0 ? address : "방 코드 또는 IP 입력", Ltk.Card, Ltk.Ink, () =>
+        {
+            Focus(false);
+            if (TouchInput.Active) keyboard = TouchScreenKeyboard.Open(address, TouchScreenKeyboardType.ASCIICapable, false);
+        }, 26f);
+        Ltk.Button(panel, 432f, 706f, 138f, 60f, "붙여넣기", Ltk.Card, Ltk.Ink, () => { Focus(false); Paste(); edits++; }, 24f);
         for (int i = 0; i < 2; i++)
         {
             bool watch = i == 1;
-            Ltk.Button(panel, 240f + i * 270f, 460f, 250f, 80f, watch ? "관전으로 참가" : "대전 참가", Ltk.Card, Ltk.Ink, () =>
+            Ltk.Button(panel, 582f + i * 196f, 706f, 184f, 60f, watch ? "관전으로 참가" : "대전 참가", Ltk.Card, Ltk.Ink, () =>
             {
                 PlayerPrefs.SetString("lt.net.ip", address);
                 PlayerPrefs.Save();
@@ -567,10 +630,53 @@ public class LobbyUI : MonoBehaviour
                 if (IsCode(address)) { Versus.JoinOnline(Application.version, address, watch); edits++; return; }
                 Versus.Remember(address, Application.version);
                 Enter(NetRoom.Join(Application.version, address, watch, Versus.Port));
-            }, 30f);
+            }, 24f);
         }
-        Ltk.Text(panel, 30f, 590f, 940f, 34f, $"멀티 전적 {VersusRecord.Line()}   (봇 전적, 업적과 따로 셉니다)", 22f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Button(panel, 350f, 780f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Text(panel, 30f, 772f, 940f, 28f, $"멀티 전적 {VersusRecord.Line()}   (봇 전적, 업적과 따로 셉니다)", 18f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 350f, 806f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    // 열린 방 목록: 한 줄을 눌러 바로 들어간다.
+    private void DrawRooms(Transform panel)
+    {
+        var rooms = RoomBrowser.Rooms;
+        int pages = Mathf.Max(1, (rooms.Count + ROWS - 1) / ROWS);
+        page = Mathf.Clamp(page, 0, pages - 1);
+        Ltk.Text(panel, 40f, 278f, 500f, 40f, "열린 방 " + rooms.Count + "개", 28f, Ltk.Ink);
+        Ltk.Button(panel, 800f, 274f, 160f, 46f, "새로고침", Ltk.Card, Ltk.Ink, () => { RoomBrowser.Refresh(); edits++; }, 24f);
+        Ltk.Box(panel, 30f, 326f, 940f, 320f, Ltk.Shade);
+        if (rooms.Count == 0)
+            Ltk.Text(panel, 50f, 450f, 900f, 40f, RoomBrowser.Searching ? "방을 찾는 중입니다" : "열린 방이 없습니다. 방을 만들어 보세요", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (RoomBrowser.Words.Length > 0)
+            Ltk.Text(panel, 50f, rooms.Count == 0 ? 500f : 650f, rooms.Count == 0 ? 900f : 560f, 30f, RoomBrowser.Words, 18f, Ltk.Red, TextAlignmentOptions.Center);
+        for (int i = 0; i < ROWS && page * ROWS + i < rooms.Count; i++)
+        {
+            var ad = rooms[page * ROWS + i];
+            var row = Ltk.Box(panel, 36f, 332f + i * 78f, 928f, 72f, Ltk.Card).transform;
+            LobbyIcons.Draw(row, 8f, 6f, 60f, "list" + ad.Key, true, ad.icon);
+            Ltk.Text(row, 82f, 4f, 460f, 34f, (ad.name.Length > 0 ? ad.name : "이름 없음") + "의 방", 24f, Ltk.Ink);
+            string where = (ad.team ? "2대2" : "1대1") + (ad.Internet ? " · 인터넷" : " · 같은 Wi-Fi") +
+                           (ad.playing ? " · 경기 중" : " · 빈자리 " + ad.open) + " · 관전 " + ad.watch;
+            Ltk.Text(row, 82f, 38f, 460f, 30f, where, 18f, Ltk.Ink);
+            if (!ad.playing && ad.open > 0)
+                Ltk.Button(row, 560f, 10f, 172f, 52f, "참가", Ltk.Gold, Ltk.Ink, () => JoinListed(ad, false), 24f);
+            else Ltk.Text(row, 560f, 20f, 172f, 34f, ad.playing ? "경기 중" : "가득 참", 24f, Ltk.Purple, TextAlignmentOptions.Center);
+            if (ad.watch > 0)
+                Ltk.Button(row, 744f, 10f, 172f, 52f, "관전", Ltk.Card, Ltk.Ink, () => JoinListed(ad, true), 24f);
+        }
+        if (pages < 2) return;
+        Ltk.Button(panel, 660f, 652f, 90f, 44f, "◀", Ltk.Card, Ltk.Ink, () => { page--; edits++; }, 24f);
+        Ltk.Text(panel, 756f, 658f, 100f, 34f, $"{page + 1}/{pages}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 862f, 652f, 90f, 44f, "▶", Ltk.Card, Ltk.Ink, () => { page++; edits++; }, 24f);
+    }
+
+    private static void JoinListed(RoomAd ad, bool watch)
+    {
+        Focus(false);
+        keyboard = null;
+        if (ad.Internet) { Versus.JoinOnline(Application.version, ad.code, watch); edits++; return; }
+        Versus.Remember(ad.address, Application.version);
+        Enter(NetRoom.Join(Application.version, ad.address, watch, ad.port));
     }
 
     // 대기실: 두 선수의 자리, 관전자 자리, 종족 고르기와 준비

@@ -50,12 +50,18 @@ public static class UnityRelay
         return request;
     }
 
+    // 방 목록(UnityLobby)도 같은 로그인을 쓴다.
+    public static Task SignedIn()
+    {
+        if (ready == null || ready.IsFaulted || ready.IsCanceled) ready = SignIn();
+        return ready;
+    }
+
     private static async void Run(RelayGate.Request request, Func<Task<IRelayLink>> open)
     {
         try
         {
-            if (ready == null || ready.IsFaulted || ready.IsCanceled) ready = SignIn();
-            await ready;
+            await SignedIn();
             request.Link = await open();
         }
         catch (Exception e)
