@@ -8,7 +8,8 @@ public static class GameRules
     public const int OUTPOST_POPULATION = 15;
     public const int MAX_POPULATION = 120;
     public const float SIEGE_DECAY_START = 20f * 60f;   // 20분
-    public const float SIEGE_DECAY_PER_MINUTE = 0.1f;   // 1분마다 본진과 거점이 받는 피해 +10%
+    public const float SIEGE_DECAY_PER_MINUTE = 0.2f;   // 1분마다 본진이 받는 피해 +20%
+    public const float OUTPOST_DECAY_PER_MINUTE = 0.1f;  // 1분마다 거점이 받는 피해 +10%
 
     public static float BuildSeconds(UnitType type) => Practice.Active ? LESSON_SECONDS
         : BaseSeconds(type) * (UnitKinds.IsWorker(type) ? 1f : Challenge.BuildScale);
@@ -114,8 +115,8 @@ public static class GameRules
         return total <= 100 ? 30f : total <= 200 ? 45f : 60f;
     }
 
-    public static float CastleDamageMultiplier(float matchSeconds)
+    public static float CastleDamageMultiplier(float matchSeconds, bool outpost = false)
     {
-        return 1f + Mathf.Max(0f, matchSeconds - SIEGE_DECAY_START) / 60f * SIEGE_DECAY_PER_MINUTE;
+        return 1f + Mathf.Max(0f, matchSeconds - SIEGE_DECAY_START) / 60f * (outpost ? OUTPOST_DECAY_PER_MINUTE : SIEGE_DECAY_PER_MINUTE);
     }
 }

@@ -594,7 +594,7 @@ public class BaseController : MonoBehaviour
 
 
         // 20분이 지나면 본진과 거점이 점점 약해져 긴 경기가 끝나게 된다.
-        if (SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
+        if (SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds, isOutpost);
         damage *= 50f / (50f + Armor);
         damage = Cover(damage);
         if (damage > 0f) struckAt = Time.time;
