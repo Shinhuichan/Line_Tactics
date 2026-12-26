@@ -378,6 +378,9 @@ public static class StrategyBook
         return new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
     }
 
+    // 첫 빌드 글에 쓰는 일꾼 유닛 이름. 0 휴머닉, 1 데모닉, 2 엔젤릭.
+    public static string WorkerKey(int race) => race == 1 ? "Slave" : race == 2 ? "AngelServant" : "Worker";
+
     public static int PhaseAt(float seconds) => seconds < MID_START ? 0 : seconds < LATE_START ? 1 : 2;
 
     // "Swordsman:4,Healer:2" 형태를 읽는다.
@@ -399,7 +402,7 @@ public static class StrategyBook
     {
         var phase = plan.phases[index];
         // 중반과 후반에는 종족 강화와 교리도 연구한다. 이미 끝났거나 못 여는 것은 봇이 건너뛴다.
-        string common = index == 0 ? "" : race == UnitRace.Demonic ? (index == 1 ? ",DEMON_HP_1,CORPSE_FEAST" : ",DEMON_ATK_1,DOCTRINE_RAMPAGE")
+        string common = index == 0 || PartBot.Owns(plan) ? "" : race == UnitRace.Demonic ? (index == 1 ? ",DEMON_HP_1,CORPSE_FEAST" : ",DEMON_ATK_1,DOCTRINE_RAMPAGE")
                       : race == UnitRace.Angelic ? (index == 1 ? ",SHIELD_CYCLE" : ",ANGEL_SHIELD_1,DOCTRINE_BOND")
                       : (index == 1 ? ",HUMAN_ATK_1,LOGISTICS" : ",HUMAN_DEF_1,DOCTRINE_PHALANX");
         var data = ScriptableObject.CreateInstance<BotStrategyData>();

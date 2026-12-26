@@ -53,11 +53,14 @@ public static class CastleCare
         // 초반 러시 대비: 성채 유닛이 하나도 없으면 본진에 하나를 먼저 세운다.
         bool opening = total == 0 && now >= OPENING && (BotHelpers.GuardTeams & (1 << index)) != 0;
         if (target == null && opening) target = main;
+        // 부품 전략이 정한 수비병 수를 미리 채운다.
+        bool planned = target == null && PartBot.On(index) && total < PartBot.Guard(index) && now >= OPENING;
+        if (planned) target = front != null ? front : main;
         if (target == null) return;
 
         int iron = team == "Enemy" ? spawn.enemyDefIronCost : spawn.playerDefIronCost;
         int oil = team == "Enemy" ? spawn.enemyDefOilCost : spawn.playerDefOilCost;
-        int keep = attacked != null || opening ? 0 : SPARE_IRON;
+        int keep = attacked != null || opening || planned ? 0 : SPARE_IRON;
         bool can = team == "Enemy"
             ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(iron + keep, oil)
             : ResourceManager.I != null && ResourceManager.I.CheckCost(iron + keep, oil);
