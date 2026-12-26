@@ -15,7 +15,7 @@ public partial class UnitController
     public static bool Researched(string key, string team) => UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(key, team);
 
     // 버티기에서 막 나온 병력
-    public void MarkSortie() => phalanxUntil = Time.time + 10f;
+    public void MarkSortie() => phalanxUntil = Time.time + 30f;
 
     private void ResetDoctrine() { phalanxUntil = comradeUntil = feastReady = 0f; comrades = 0; ResetSecond(); }
 
