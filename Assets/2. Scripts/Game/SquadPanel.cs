@@ -12,6 +12,8 @@ public class SquadPanel : MonoBehaviour
     public const float WIDTH = 746f, HEIGHT = 205f;
     private const float CARD = 182f, GAP = 6f;
     private const int CHIPS = 8, RESERVE = 12;
+    // 대기 줄: 누가 기다리는지 알아볼 수 있게 크게 둔다. 종류가 많으면 칸을 줄여 모두 보인다.
+    private const float STRIP = 72f, RESERVE_CHIP = 66f, RESERVE_STEP = 69f, RESERVE_ROOM = 576f;
     private static readonly Color Ink = new Color32(36, 34, 44, 255);
     private static readonly Color Alert = new Color32(190, 30, 20, 255);
 
@@ -81,12 +83,12 @@ public class SquadPanel : MonoBehaviour
         font = useFont;
 
         // 대기 병력 줄은 분대 창 바로 위에 놓는다.
-        var strip = Box("Reserve", transform, 0f, HEIGHT + 9f, WIDTH, 52f, true);
-        reserveTitle = Text(strip, 0f, 0f, 64f, 52f, 15f);
+        var strip = Box("Reserve", transform, 0f, HEIGHT + 9f, WIDTH, STRIP, true);
+        reserveTitle = Text(strip, 0f, 0f, 68f, STRIP, 20f);
         strip.gameObject.AddComponent<ReserveDrop>().panel = this; // 거점의 일꾼을 여기에 놓으면 대기로 돌아온다
         for (int i = 0; i < RESERVE; i++)
         {
-            reserve[i] = MakeChip(strip, 66f + i * 48.5f, 3f, 46f);
+            reserve[i] = MakeChip(strip, 70f + i * RESERVE_STEP, 3f, RESERVE_CHIP);
             var source = reserve[i].root.AddComponent<Source>();
             source.panel = this;
             source.chip = reserve[i];
@@ -95,9 +97,9 @@ public class SquadPanel : MonoBehaviour
         }
 
         // 대기 줄 오른쪽: 교전 방식(자동 → 집중 → 분산)
-        var mode = Box("SquadCommand", strip, WIDTH - 98f, 3f, 94f, 46f, true);
+        var mode = Box("SquadCommand", strip, WIDTH - 98f, 3f, 94f, STRIP - 6f, true);
         mode.gameObject.AddComponent<Button>().onClick.AddListener(() => { NextStance(); Refresh(); });
-        stance = Text(mode, 2f, 0f, 90f, 46f, 19f);
+        stance = Text(mode, 2f, 0f, 90f, STRIP - 6f, 19f);
 
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {
@@ -424,6 +426,22 @@ public class SquadPanel : MonoBehaviour
             chip.back.color = isReserve && picked == pair.Key ? new Color(1f, 0.85f, 0.3f) : Color.white;
         }
         for (; i < chips.Length; i++) chips[i].root.SetActive(false);
+        if (isReserve) FitReserve(Mathf.Min(counts.Count, chips.Length));
+    }
+
+    private void FitReserve(int shown)
+    {
+        float step = Mathf.Min(RESERVE_STEP, RESERVE_ROOM / Mathf.Max(1, shown)), size = step - 3f;
+        for (int i = 0; i < shown; i++)
+        {
+            var root = (RectTransform)reserve[i].root.transform;
+            root.anchoredPosition = new Vector2(70f + i * step, (STRIP - size) * 0.5f);
+            root.sizeDelta = new Vector2(size, size);
+            ((RectTransform)reserve[i].icon.transform).sizeDelta = new Vector2(size - 4f, size - 4f);
+            var count = (RectTransform)reserve[i].count.transform;
+            count.sizeDelta = new Vector2(size - 2f, 22f);
+            reserve[i].count.fontSizeMax = 20f;
+        }
     }
 
     private RectTransform Box(string name, Transform parent, float x, float y, float width, float height, bool visible)
