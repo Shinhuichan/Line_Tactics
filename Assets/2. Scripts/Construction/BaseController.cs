@@ -192,6 +192,7 @@ public class BaseController : MonoBehaviour
 
         this.baseName = data.unitName;
         this.maxHP = data.hp;
+        armor = data.defense;
         baseShield = data.race == UnitRace.Angelic ? data.shield : 0f;
         if (isConstructed) currentShield = MaxShield;
         this.constructionTime = data.constructionTime; 
@@ -583,6 +584,10 @@ public class BaseController : MonoBehaviour
         return damage - absorbed;
     }
 
+    private float armor; // 자료의 방어력. 유닛과 같은 식으로 피해를 줄인다.
+    public float Armor => armor + (isOutpost && UnitController.Researched("FIELD_WORKS", tag) ? FIELD_WORKS_ARMOR : 0f);
+    private const float FIELD_WORKS_ARMOR = 20f;
+
     public void TakeDamage(float damage)
     {
         if (isDestroyed) return;
@@ -590,7 +595,7 @@ public class BaseController : MonoBehaviour
 
         // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
-        if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 70f;
+        damage *= 50f / (50f + Armor);
         damage = Cover(damage);
         if (damage > 0f) struckAt = Time.time;
         MatchStats.Damage(tag, Mathf.Min(damage, currentHP));
