@@ -8,8 +8,8 @@ using UnityEngine.SceneManagement;
 public class Feedback : MonoBehaviour
 {
     private AudioSource audioSource;
-    private AudioClip command, alert, refuse, crash, hit, done;
-    private AudioClip shot, thud, boom, born, hammer, fanfare, click;
+    private AudioClip command, alert, refuse, crash, hit, done, working, built;
+    private AudioClip shot, thud, boom, born, fanfare, click;
     private AudioClip clang, bash, zap, twang, cannon, chime, upgrade, retreat, groan, recovered, joined;
     private AudioClip fire, hiss, moan, holy, rip, ring, growl, fade, horn;
     private AudioClip slash, gong, stomp, gallop, thrust, spit, flap;
@@ -61,7 +61,10 @@ public class Feedback : MonoBehaviour
         hit = Tone("hit", 0.06f, 300f, 90f, 0.6f);
         done = Tone("done", 0.28f, 392f, 784f, 0f);
         boom = Tone("boom", 0.45f, 110f, 35f, 0.85f);      // 자폭
-        hammer = Tone("hammer", 0.1f, 520f, 200f, 0.5f);   // 거점 완공
+        // 건설: 착공은 말뚝 박는 세 번, 공사 중에는 망치 두 번, 완공은 망치 뒤에 올라가는 화음
+        working = Work("working", 0.55f, new[] { 0f, 560f, 1f, 0.24f, 470f, 0.8f }, new float[0]);
+        built = Echo(Work("built", 1.3f, new[] { 0f, 540f, 0.9f, 0.16f, 620f, 1f },
+                          new[] { 0.34f, 392f, 0.46f, 494f, 0.58f, 587f, 0.72f, 784f }), 0.09f, 0.3f);
         fanfare = Notes("fanfare", 0.13f, 392f, 494f, 587f, 784f); // 감시탑 점령
         click = Tone("click", 0.035f, 520f, 420f, 0f);    // 단추
         zap = Tone("zap", 0.14f, 420f, 840f, 0.1f);        // 마법
@@ -74,7 +77,8 @@ public class Feedback : MonoBehaviour
         groan = Tone("groan", 0.3f, 260f, 100f, 0.3f);      // 덩치 큰 아군이 쓰러짐
         queued = Tone("queued", 0.06f, 520f, 660f, 0f);     // 생산 예약
         cancelled = Tone("cancelled", 0.1f, 500f, 250f, 0f); // 예약 취소
-        construct = Notes("construct", 0.07f, 330f, 330f, 440f); // 착공
+        construct = Work("construct", 0.85f, new[] { 0f, 220f, 1f, 0.2f, 220f, 0.85f, 0.4f, 300f, 1f },
+                         new[] { 0.52f, 330f, 0.62f, 440f }); // 착공
         study = Notes("study", 0.08f, 440f, 554f);          // 연구 시작
         pause = Notes("pause", 0.06f, 660f, 440f);
         resume = Notes("resume", 0.06f, 440f, 660f);
@@ -255,6 +259,39 @@ public class Feedback : MonoBehaviour
                                            (1f - t * 0.7f) * Mathf.Min(1f, i / 80f) * Mathf.Min(1f, (length - i) / 120f);
                 }
             }
+        return Make(name, data, rate);
+    }
+
+    // knocks는 (시각, 높이, 세기) 망치질, notes는 (시각, 높이) 끝까지 울리는 음
+    private static AudioClip Work(string name, float seconds, float[] knocks, float[] notes)
+    {
+        const int rate = 22050;
+        var data = new float[(int)(rate * seconds)];
+        var random = new System.Random(11);
+        for (int k = 0; k < knocks.Length; k += 3)
+        {
+            int start = (int)(knocks[k] * rate);
+            float pitch = knocks[k + 1], loud = knocks[k + 2];
+            for (int i = 0; i < rate / 5 && start + i < data.Length; i++)
+            {
+                float t = i / (float)rate;
+                float body = Mathf.Sin(t * pitch * 2f * Mathf.PI) * Mathf.Exp(-22f * t) +
+                             0.45f * Mathf.Sin(t * pitch * 2.76f * 2f * Mathf.PI) * Mathf.Exp(-40f * t) +
+                             0.7f * Mathf.Sin(t * pitch * 0.5f * 2f * Mathf.PI) * Mathf.Exp(-30f * t);
+                float snap = (float)(random.NextDouble() * 2.0 - 1.0) * Mathf.Exp(-220f * t);
+                data[start + i] = Mathf.Clamp(data[start + i] + (body * 0.62f + snap * 0.6f) * loud * Mathf.Min(1f, i / 20f), -1f, 1f);
+            }
+        }
+        for (int n = 0; n < notes.Length; n += 2)
+        {
+            int start = (int)(notes[n] * rate);
+            for (int i = 0; start + i < data.Length; i++)
+            {
+                float t = i / (float)rate, angle = t * notes[n + 1] * 2f * Mathf.PI;
+                float wave = (Mathf.Sin(angle) + 0.3f * Mathf.Sin(angle * 2f)) * 0.26f * Mathf.Exp(-3.5f * t);
+                data[start + i] = Mathf.Clamp(data[start + i] + wave * Mathf.Min(1f, i / 120f) * Mathf.Min(1f, (data.Length - start - i) / 600f), -1f, 1f);
+            }
+        }
         return Make(name, data, rate);
     }
 
@@ -616,7 +653,7 @@ public class Feedback : MonoBehaviour
             case Signals.Kind.Heal: PlayAt(chime, 0.12f, position); break;
             case Signals.Kind.Queue: Play(queued, 0.3f); break;
             case Signals.Kind.Cancel: Play(cancelled, 0.35f); break;
-            case Signals.Kind.Construct: Play(construct, 0.4f); break;
+            case Signals.Kind.Construct: Play(construct, 0.55f); break;
             case Signals.Kind.Research: Play(study, 0.4f); break;
             case Signals.Kind.Pause: Play(pause, 0.35f); break;
             case Signals.Kind.Resume: Play(resume, 0.35f); break;
@@ -643,7 +680,7 @@ public class Feedback : MonoBehaviour
                 if (from.HasValue) Arrows(from.Value, position);
                 break;
             case Signals.Kind.Capture: Play(fanfare, 0.5f); break;
-            case Signals.Kind.Build: Play(hammer, 0.5f); break;
+            case Signals.Kind.Build: Play(built, 0.65f); break;
             case Signals.Kind.Smash: PlayAt(smash, 0.26f, position); break;
             case Signals.Kind.Hit:
                 if (Time.unscaledTime < nextHit || Loudness(position, out _) <= 0f) break;
@@ -683,8 +720,8 @@ public class Feedback : MonoBehaviour
     private void Builders()
     {
         var game = GameManager.I;
-        if (Spectator.Active || game == null || !game.isGameStarted || game.IsGameOver || Time.timeScale <= 0f || Time.unscaledTime < nextWorkSound) return;
-        nextWorkSound = Time.unscaledTime + 1.5f;
+        if (game == null || !game.isGameStarted || game.IsGameOver || Time.timeScale <= 0f || Time.unscaledTime < nextWorkSound) return;
+        nextWorkSound = Time.unscaledTime + 1.2f;
         float best = 0f;
         Vector3 at = default;
         foreach (var b in BaseController.activeBases)
@@ -693,7 +730,7 @@ public class Feedback : MonoBehaviour
         foreach (var u in UnitController.activeUnits)
             if (u != null && !u.isDead && u.BeingBuilt && Loudness(u.transform.position, out _) > best)
             { best = Loudness(u.transform.position, out _); at = u.transform.position; }
-        if (best > 0f) PlayAt(hammer, 0.14f, at);
+        if (best > 0f) PlayAt(working, 0.34f, at);
     }
 
     private void Arrows(Vector3 from, Vector3 to)

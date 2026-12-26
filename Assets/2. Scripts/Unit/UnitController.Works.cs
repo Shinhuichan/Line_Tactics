@@ -31,6 +31,7 @@ public partial class UnitController
         workAge += seconds;
         builtAt = Time.time;
         currentHP = Mathf.Min(maxHP, currentHP + maxHP * 0.7f / RoadWorks.BUILD_SECONDS * seconds);
+        if (!UnderConstruction && Versus.Human(tag)) Versus.Cue(tag, Signals.Kind.Build, transform.position);
     }
 
     public void BeginWork(RoadWorks.Segment seg)

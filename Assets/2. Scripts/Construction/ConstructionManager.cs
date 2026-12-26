@@ -498,6 +498,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         }
 
         DispatchWorker(newBase, teamTag);
+        if (Versus.Human(teamTag)) Versus.Cue(teamTag, Signals.Kind.Construct, newObj.transform.position);
     }
 
     public static int RichTeams = 3; // 0번 비트 = 내 편, 1번 비트 = 적. 모의 시험에서 비교할 때만 바꾼다.
