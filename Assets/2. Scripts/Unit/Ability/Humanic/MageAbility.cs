@@ -11,7 +11,7 @@ public class MageAbility : UnitAbility
     public string lavaUpgradeKey = "LAVA_HELL";
     public float lavaCooldown = 25.0f;
     public float lavaDuration = 3.0f;   
-    public float lavaDamagePerTick = 5.0f; 
+    public float lavaDamagePerTick = 6.25f; 
     public float lavaTickInterval = 0.5f;
     public GameObject lavaPrefab; 
 

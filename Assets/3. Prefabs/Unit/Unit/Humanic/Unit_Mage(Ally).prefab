@@ -386,7 +386,7 @@ MonoBehaviour:
   lavaUpgradeKey: LAVA_HELL
   lavaCooldown: 25
   lavaDuration: 3
-  lavaDamagePerTick: 5
+  lavaDamagePerTick: 6.25
   lavaTickInterval: 0.5
   lavaPrefab: {fileID: 3953645937938674979, guid: cd1dd40457134654c946ec5723ff6c58, type: 3}
   debugForceActive: 0
