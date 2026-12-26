@@ -100,7 +100,7 @@ namespace LineTacticsArt
             if (building != null)
             {
                 Material paint = TeamLook.For(building.buildingRace, false, gameObject.CompareTag("Enemy"));
-                body.sharedMaterial = paint != null ? paint : plain;
+                body.sharedMaterial = paint != null ? TeamLook.With(paint, sprite) : plain;
             }
 
             // 그림의 바닥 원반은 칸 너비의 약 85% 를 차지한다.

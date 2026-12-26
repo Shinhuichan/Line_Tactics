@@ -406,7 +406,7 @@ namespace LineTacticsArt
             if (sprite == null) return;
             body.sprite = sprite;
             Material team = TeamLook.For(unit.unitRace, sheet.name.IndexOf('/') >= 0, gameObject.CompareTag("Enemy"));
-            body.sharedMaterial = team != null ? team : plain; // 색약 설정이 판 도중에 바뀌어도 따라간다
+            body.sharedMaterial = team != null ? TeamLook.With(team, sprite) : plain; // 색약 설정이 판 도중에 바뀌어도 따라간다
 
             Place();
             if (cheering && LTMotion.Enabled)
@@ -817,7 +817,7 @@ namespace LineTacticsArt
         {
             float age = Time.time - born;
             Sprite sprite = Library.Unit(sheet, anim, direction, Mathf.FloorToInt(age * Library.Fps[(int)anim]));
-            if (sprite != null) body.sprite = sprite;
+            if (sprite != null) { body.sprite = sprite; body.sharedMaterial = TeamLook.With(body.sharedMaterial, sprite); }
 
             // 비행 유닛은 떨어지고, 쓰러지는 순간 먼지가 일고, 마지막에는 땅으로 가라앉는다.
             float scale = size.y;
