@@ -65,6 +65,7 @@ public class ShockwaveProjectile : MonoBehaviour
             hitTargets.Add(other.gameObject.GetEntityId());
 
             UnitController enemyUnit = other.GetComponent<UnitController>();
+            if (enemyUnit != null && enemyUnit.isFlyingUnit) return; // 충격파는 땅을 훑는다
             if (enemyUnit != null)
             {
                 Lab.Actor = by;
