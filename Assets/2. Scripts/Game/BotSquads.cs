@@ -234,6 +234,26 @@ public static class BotSquads
     private static readonly int[] scoutStep = new int[2];
     private const float SCOUT_EVERY = 45f;
 
+    // 공격 전에 살필 곳으로 병력 하나를 보낸다. 이미 살피러 나간 병력이 있으면 두 번 보내지 않는다.
+    public static bool Peek(int team, Vector3 at)
+    {
+        if (!Enabled || (Teams & (1 << team)) == 0) return false;
+        UnitController best = null;
+        float rank = float.MinValue;
+        foreach (var u in Army(team == 1 ? "Enemy" : "Player"))
+        {
+            if (u.scoutPoint.HasValue) return false;
+            if (u.botTower || u.botSquad < 0) continue;
+            float value = (u.isFlyingUnit ? 1000f : Role(u) == FLANK ? 500f : 0f) - Vector2.Distance(u.transform.position, at);
+            if (value > rank) { best = u; rank = value; }
+        }
+        if (best == null) return false;
+        best.scoutPoint = at;
+        best.scoutUntil = Time.time + 35f;
+        best.botLane = at.x < 0f ? LaneMap.LEFT : LaneMap.RIGHT;
+        return true;
+    }
+
     // 가끔 병력 하나를 보내 상대 쪽 거점 자리를 차례로 살핀다. 비행 유닛, 빠른 유닛 순으로 고른다.
     private static void Scout(int team, string tag)
     {

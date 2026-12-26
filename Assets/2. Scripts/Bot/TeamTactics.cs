@@ -181,6 +181,9 @@ public abstract class TeamTactics : MonoBehaviour
             }
         }
 
+        // 정해진 시각의 공격은 본 것을 따져 보고 나선다(AttackJudge).
+        if (wave.requiredArmy > 0 && (AttackJudge.Parts & 7) != 0 && !AttackJudge.Ready(brain, CalculateMyCombatPower())) return false;
+
         // 🏳️ [신규] 공격 시작 전, 현재 전력과 후퇴 기준 저장
         RecordWave(wave.retreatThreshold);
 

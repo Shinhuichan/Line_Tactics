@@ -50,9 +50,22 @@ public abstract class TeamScout : MonoBehaviour
         }
 
         // 2. 기지 분석
+        bool judged = AttackJudge.Uses(brain.Team);
+        if (judged)
+        {
+            AttackJudge.Observe(brain.Team);
+            enemyTotalPower = AttackJudge.Known(brain.Team);
+        }
         BaseController[] allBases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
         
         Vector3 myMainBasePos = transform.position; // 봇 위치
+        // 본 거점만 목표로 하고, 거리는 전선(없으면 왕성)에서 잰다.
+        if (judged && (AttackJudge.Parts & 8) != 0)
+        {
+            var from = brain.tactics != null ? brain.tactics.currentFrontBase : null;
+            if (from == null) from = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag(brain.myTeamTag));
+            if (from != null) myMainBasePos = from.transform.position;
+        }
         float minDist = Mathf.Infinity;
         BaseController mainTarget = null;
 
@@ -62,7 +75,7 @@ public abstract class TeamScout : MonoBehaviour
             {
                 myBaseCount++;
             }
-            else if (baseCtrl.CompareTag(Foe))
+            else if (baseCtrl.CompareTag(Foe) && (!judged || (AttackJudge.Parts & 8) == 0 || FogOfWar.Knows(brain.Team, baseCtrl)))
             {
                 enemyBaseCount++;
                 float d = Vector3.Distance(myMainBasePos, baseCtrl.transform.position);

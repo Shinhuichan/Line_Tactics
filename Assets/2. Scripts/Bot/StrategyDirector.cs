@@ -93,6 +93,8 @@ public class StrategyDirector : MonoBehaviour
         attackLane[team] = Random.Range(0, 2);
         attacking[team] = split[team] = false;
         ClearHolds();
+        AttackJudge.Reset(team);
+        aimed = false;
         return StrategyBook.Build(plan, 0, race);
     }
 
@@ -149,7 +151,11 @@ public class StrategyDirector : MonoBehaviour
 
         played += Time.deltaTime;
         bool attackNow = brain.State == TacticalState.Attack;
-        if (attackNow && !attacking[team]) ChooseLanes();
+        if (attackNow && !attacking[team])
+        {
+            if (!aimed) ChooseLanes();
+            aimed = false;
+        }
         attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
@@ -212,6 +218,12 @@ public class StrategyDirector : MonoBehaviour
 
         losing = 0;
         if (brain.State != TacticalState.Defend) return;
+        if (AttackJudge.Uses(team) && (AttackJudge.Parts & 16) != 0)
+        {
+            // 안 보인다고 없는 것으로 치지 않는다. 한 번도 못 봤으면 정찰이 먼저다(시각이 된 공격은 따로 나간다).
+            theirs = Mathf.Max(theirs, AttackJudge.Known(team));
+            if (!AttackJudge.Met(team) && played <= 900f) return;
+        }
         // 다시 모여 전력이 앞서면 쉬는 시간을 줄인다.
         if (Regrouping(team) && mine > theirs * 1.3f && mine >= beaten[team] * STRONGER && army >= 6) regroupUntil[team] = waryUntil[team] = 0f;
         if (!Regrouping(team) && army >= 12 && mine > theirs * 2.2f) brain.Advance();
@@ -279,6 +291,23 @@ public class StrategyDirector : MonoBehaviour
             if (b != null && b.CompareTag(MyTag)) LaneHold.Set(b, false);
     }
 
+
+    private bool aimed; // 출발 전에 갈래를 이미 골랐는가
+
+    // 공격을 기다리는 동안 갈래를 먼저 정해 그쪽을 살핀다.
+    public void PrepareLane()
+    {
+        if (aimed) return;
+        ChooseLanes();
+        aimed = true;
+    }
+
+    // 공격할 갈래의 상대 왕성 앞
+    public Vector3 RivalFront()
+    {
+        float y = (LaneMap.END - 8f) * (team == 0 ? 1f : -1f);
+        return new Vector3(RoadPath.X(attackLane[team] == LaneMap.LEFT ? -1 : 1, y), y, 0f);
+    }
 
     private void ChooseLanes()
     {

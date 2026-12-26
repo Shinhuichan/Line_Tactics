@@ -58,6 +58,7 @@ public abstract class TeamBot : MonoBehaviour, IStrategyBot
     private Queue<BuildStep> executionQueue = new Queue<BuildStep>();
     private bool isInitialized = false;
     private StrategyDirector director;
+    public StrategyDirector Director => director;
     private bool isOpeningFinished = false;
     private bool hasLoadedOpening = false; 
     
@@ -274,6 +275,8 @@ public abstract class TeamBot : MonoBehaviour, IStrategyBot
 
         float earliestTime = isRepeating ? lastWaveTime + activeStrategy.repeatWaveInterval * Difficulty.WaveTiming(Team)
                                          : nextWave.timing * Difficulty.WaveTiming(Team);
+
+        if (gameTime >= earliestTime - AttackJudge.SCOUT_LEAD && tactics.currentState != TacticalState.Attack) AttackJudge.Scout(this);
 
         if (gameTime >= earliestTime)
         {
