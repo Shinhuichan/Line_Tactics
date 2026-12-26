@@ -119,6 +119,8 @@ public class GameManager : SingletonBehaviour<GameManager>
         playTimeTimer = 0f; 
         Time.timeScale = 1f;
         VersusIntro.Show();
+        if (!Lab.Active && !Versus.Active && !Arena.Enabled && !Challenge.Active && !Practice.Active && !Modes.Active && !LaneMap.Team && Difficulty.Current == Difficulty.Level.Hard)
+            Achievements.Begin();
 
         Debug.Log($"🎮 Game Start! Player: {playerRace}");
 

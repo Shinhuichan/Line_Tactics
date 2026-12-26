@@ -11,6 +11,10 @@ public class MatchStats : MonoBehaviour
         public float centerSeconds; // 중앙 거점을 가지고 있던 게임 시간
         public float towerSeconds;  // 감시탑을 가지고 있던 게임 시간
         public float firstOutpost = -1f;
+        public int peakWorkers, lostTroops; // 업적용: 동시에 가장 많았던 일꾼, 잃은 전투 유닛(소환체 제외)
+        public bool homeHit;                // 본진 체력이 깎인 적이 있는가
+        public float homeHP;
+        public readonly HashSet<UnitType> kinds = new HashSet<UnitType>(); // 뽑은 전투 유닛의 종류(소환체, 군주 제외)
         public readonly List<int> history = new List<int>(); // 10초마다의 병력 수
         public float damage;
         public float repaired; // 일꾼이 수리한 체력
@@ -102,6 +106,8 @@ public class MatchStats : MonoBehaviour
         {
             if (b == null || b.isOutpost || b.maxHP <= 0f) continue;
             int team = b.CompareTag("Enemy") ? 1 : 0;
+            if (b.currentHP < Sides[team].homeHP - 0.5f) Sides[team].homeHit = true;
+            Sides[team].homeHP = b.currentHP;
             if (!breached[team] && b.currentHP > 0f && b.currentHP < b.maxHP * 0.5f) { breached[team] = true; Note(team, "본진 체력이 절반 아래로", (Vector2)b.transform.position); }
         }
     }
@@ -204,7 +210,8 @@ public class MatchStats : MonoBehaviour
         if (Versus.Puppet || u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.made, u);
-        if (UnitKinds.IsWorker(u.unitType)) { side.workers++; return; }
+        if (UnitKinds.IsWorker(u.unitType)) { side.workers++; side.peakWorkers = Mathf.Max(side.peakWorkers, side.workers - side.lostWorkers); return; }
+        if (!u.IsSummon && !u.monarch) side.kinds.Add(u.unitType);
         side.army++;
         Count(side.produced, u);
     }
@@ -217,7 +224,7 @@ public class MatchStats : MonoBehaviour
         if (u == null || u.isDecoy || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWork(u.unitType)) return;
         var side = Of(u.tag);
         Count(side.died, u);
-        if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else { side.lostArmy++; Fell(u.CompareTag("Enemy") ? 1 : 0, u.transform.position); }
+        if (UnitKinds.IsWorker(u.unitType)) side.lostWorkers++; else { side.lostArmy++; if (!u.IsSummon) side.lostTroops++; Fell(u.CompareTag("Enemy") ? 1 : 0, u.transform.position); }
         Sides[u.CompareTag("Enemy") ? 0 : 1].kills++;
     }
 

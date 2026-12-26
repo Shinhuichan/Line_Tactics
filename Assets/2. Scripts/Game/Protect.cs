@@ -803,6 +803,8 @@ public class Protect : MonoBehaviour
         if (seconds > best) PlayerPrefs.SetInt("lt.protect.best." + race, seconds);
         if (won) PlayerPrefs.SetInt("lt.skin.seol." + race, 1);
         PlayerPrefs.Save();
+        var lord = I != null ? I.Monarch : null;
+        if (won && !Replay.Playing) Achievements.Protected(lord != null && lord.maxHP > 0f ? lord.currentHP / lord.maxHP : 0f);
         string mark = won ? "금" : Mark(seconds);
         string head = won ? $"마지막 공세를 막아 냈습니다!  {seconds / 60}:{seconds % 60:00}" : $"군주가 쓰러졌습니다. {seconds / 60}:{seconds % 60:00} 버팀";
         return head + (mark.Length > 0 ? $" · {mark} 표식" : "") +
