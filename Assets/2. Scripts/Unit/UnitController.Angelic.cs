@@ -53,7 +53,7 @@ public partial class UnitController
         else
         {
             attackDamage *= 1f + 0.08f * Level("ANGEL_ATK");
-            maxShield = baseShield * (1f + 0.1f * Level("ANGEL_SHIELD"));
+            maxShield = baseShield * (1f + 0.2f * Level("ANGEL_SHIELD"));
             if (unitType == UnitType.Luminar && Has("CRYSTAL_SIGHT"))
             {
                 attackRange = Mathf.Max(attackRange, 8.5f);

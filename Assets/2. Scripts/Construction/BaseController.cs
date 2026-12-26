@@ -553,7 +553,7 @@ public class BaseController : MonoBehaviour
         {
             int level = UnitController.Researched("ANGEL_SHIELD_3", tag) ? 3 : UnitController.Researched("ANGEL_SHIELD_2", tag) ? 2 :
                         UnitController.Researched("ANGEL_SHIELD_1", tag) ? 1 : 0;
-            return baseShield * (1f + 0.1f * level);
+            return baseShield * (1f + 0.2f * level);
         }
     }
 
