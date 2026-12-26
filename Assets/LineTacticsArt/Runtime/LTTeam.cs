@@ -12,10 +12,13 @@ namespace LineTacticsArt
         static readonly Vector4 Marker = new Vector4(0.667f, 0.028f, 0f, 0f);   // ArtSource 의 'team' 색
         const float Blue = 0.62f, Red = 0.995f, Orange = 0.09f;
         static readonly Dictionary<int, Material> cache = new Dictionary<int, Material>();
+        // 그림(텍스처)이 다른 곳끼리 재질을 같이 쓰면 성채에 병사 시트가 통째로 그려지는 일이 있어, 그림마다 재질을 따로 둔다.
+        static readonly Dictionary<Material, Material> looks = new Dictionary<Material, Material>();             // 팀 색 재질 -> 원본
+        static readonly Dictionary<(Material, Texture), Material> painted = new Dictionary<(Material, Texture), Material>();
         static Shader shader;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() { cache.Clear(); shader = null; }
+        static void Reset() { cache.Clear(); looks.Clear(); painted.Clear(); shader = null; }
 
         /// <summary>바꿀 것이 없거나 셰이더를 쓸 수 없으면 null(원래 재질을 쓴다).</summary>
         public static Material For(UnitRace race, bool skinned, bool enemy)
@@ -37,7 +40,22 @@ namespace LineTacticsArt
             material.SetVector("_B", Marker);
             material.SetFloat("_To", to);
             cache[key] = material;
+            looks[material] = material;
             return material;
+        }
+
+        /// <summary>팀 색 재질이면 이 그림 전용 재질로 바꿔 준다. 다른 재질은 그대로. 그림(sprite)을 바꿀 때마다 거쳐야 한다.</summary>
+        public static Material With(Material material, Sprite sprite)
+        {
+            if (material == null || sprite == null || !looks.TryGetValue(material, out Material look)) return material;
+            var key = (look, (Texture)sprite.texture);
+            if (!painted.TryGetValue(key, out Material own) || own == null)
+            {
+                own = new Material(look) { name = "LTTeam", mainTexture = sprite.texture };
+                painted[key] = own;
+                looks[own] = look;
+            }
+            return own;
         }
     }
 }
