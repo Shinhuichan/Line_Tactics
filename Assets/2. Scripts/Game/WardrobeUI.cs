@@ -24,13 +24,13 @@ public class WardrobeUI : MonoBehaviour
     private readonly List<(Image image, UnitType type)> units = new List<(Image, UnitType)>();
     private readonly List<(Image image, bool outpost)> buildings = new List<(Image, bool)>();
 
-    private static string SkinName(string skin) => skin == Skins.Christmas ? "크리스마스" : skin == Skins.NewYear ? "설날" : "기본";
+    private static string SkinName(string skin) => skin == Skins.Christmas ? "크리스마스" : skin == Skins.NewYear ? "설날" : skin == Skins.Summer ? "바캉스" : "기본";
 
     private static bool Unlocked(int r, string skin) =>
-        skin == "" || (skin == Skins.Christmas ? Modes.Cleared(r) : Protect.SkinEarned(r));
+        skin == "" || (skin == Skins.Christmas ? Modes.Cleared(r) : skin == Skins.Summer ? Achievements.SummerEarned : Protect.SkinEarned(r));
 
     private static string Condition(string skin) =>
-        skin == Skins.Christmas ? "이 종족으로 원정 완료" : "\"나를 지켜라!\"에서 이 종족으로 마지막 공세 막아내기";
+        skin == Skins.Christmas ? "이 종족으로 원정 완료" : skin == Skins.Summer ? $"업적 모두 달성 ({Achievements.Count}/{Achievements.All.Length})" : "\"나를 지켜라!\"에서 이 종족으로 마지막 공세 막아내기";
 
     private static void Changed() => Stamp++;
 
@@ -38,6 +38,7 @@ public class WardrobeUI : MonoBehaviour
     {
         Angelic.Install(); // 로비에서는 경기를 시작하기 전이라 엔젤릭 병사 목록이 아직 없을 수 있다
         var view = panel.gameObject.AddComponent<WardrobeUI>();
+        Achievements.Sync();
         Ltk.Text(panel, 30f, 18f, 1540f, 52f, "옷장", 44f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < 3; i++)
         {
@@ -47,12 +48,12 @@ public class WardrobeUI : MonoBehaviour
         }
         var chosen = (UnitRace)race;
         string worn = Skins.On(chosen);
-        string[] skins = { "", Skins.Christmas, Skins.NewYear };
+        string[] skins = { "", Skins.Christmas, Skins.NewYear, Skins.Summer };
         for (int i = 0; i < skins.Length; i++)
         {
             string skin = skins[i];
             string state = worn == skin ? "착용 중" : !Unlocked(race, skin) ? "잠김" : skin != "" && !Skins.Has(skin, chosen) ? "준비 중" : "보유";
-            Ltk.Button(panel, 900f + i * 222f, 84f, 214f, 60f, $"{SkinName(skin)} · {state}", look == skin ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 624f + i * 236f, 84f, 228f, 60f, $"{SkinName(skin)} · {state}", look == skin ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { look = skin; Changed(); }, 24f);
         }
 

@@ -42,7 +42,7 @@ public class StatsUI : MonoBehaviour
         Ltk.Button(window, 1250f, 20f, 120f, 50f, "닫기", Ltk.Card, Ltk.Ink, Hide);
 
         var data = StatsDatabase.Load();
-        if (tab == 3) Medals(window);
+        if (tab == 3) Medals(window, canvas);
         else if (tab == 2) Matches(window, data);
         else
         {
@@ -182,16 +182,27 @@ public class StatsUI : MonoBehaviour
         }
     }
 
-    private static void Medals(Transform window)
+    private static bool hardMedals; // 업적 탭의 둘째 쪽(도전 업적)
+
+    private void Medals(Transform window, Canvas canvas)
     {
-        Ltk.Text(window, 30f, 90f, 600f, 34f, $"업적 {Achievements.Count} / {Achievements.All.Length}", 24f, Ltk.Purple);
-        Ltk.Text(window, 420f, 90f, 940f, 34f, Records.Summary(), 20f, Ltk.Ink, TextAlignmentOptions.Right);
-        for (int i = 0; i < Achievements.All.Length; i++)
+        Achievements.Sync();
+        Ltk.Text(window, 30f, 90f, 260f, 34f, $"업적 {Achievements.Count} / {Achievements.All.Length}", 24f, Ltk.Purple);
+        for (int p = 0; p < 2; p++)
         {
-            var e = Achievements.All[i];
+            bool second = p == 1;
+            Ltk.Button(window, 300f + p * 186f, 84f, 176f, 40f, second ? "도전 업적" : "기본 업적", hardMedals == second ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { hardMedals = second; Show(canvas); }, 22f);
+        }
+        Ltk.Text(window, 690f, 90f, 690f, 34f, Records.Summary(), 20f, Ltk.Ink, TextAlignmentOptions.Right);
+        int first = hardMedals ? Achievements.BASIC : 0;
+        int shown = (hardMedals ? Achievements.All.Length : Achievements.BASIC) - first;
+        for (int i = 0; i < shown; i++)
+        {
+            var e = Achievements.All[first + i];
             bool done = Achievements.Has(e.id);
             // 두 줄 세로로: 왼쪽을 채우고 오른쪽으로 넘어간다.
-            int half = (Achievements.All.Length + 1) / 2;
+            int half = (shown + 1) / 2;
             var line = Ltk.Box(window, 20f + (i / half) * 685f, 128f + (i % half) * 50f, 675f, 46f, done ? Ltk.Gold : Ltk.Shade).transform;
             Ltk.Text(line, 14f, 5f, 180f, 36f, e.name, 22f, Ltk.Ink);
             Ltk.Text(line, 200f, 2f, 375f, 42f, e.how, 19f, Ltk.Ink).textWrappingMode = TextWrappingModes.Normal;
