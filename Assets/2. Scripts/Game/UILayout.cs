@@ -29,7 +29,8 @@ public class UILayout : MonoBehaviour
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
     private const float DASHBOARD_MIN_HEIGHT = 200f;
-    private const float DASHBOARD_WIDTH = SquadPanel.WIDTH; // 아래의 대기 줄과 좌우 폭을 맞춘다
+    private static float DASHBOARD_WIDTH => SquadPanel.Width; // 아래의 대기 줄과 좌우 폭을 맞춘다
+    public const float TACTICAL_END = TACTICAL_X + TACTICAL_WIDTH;
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
     private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
@@ -778,9 +779,24 @@ public class UILayout : MonoBehaviour
         var root = (RectTransform)new GameObject("SquadPanel", typeof(RectTransform)).transform;
         root.SetParent(bar.parent, false);
         root.SetSiblingIndex(bar.GetSiblingIndex() + 1);
-        Place(root, MARGIN, 7f, SquadPanel.WIDTH, SquadPanel.HEIGHT, true);
+        Place(root, MARGIN, 7f, SquadPanel.Width, SquadPanel.HEIGHT, true);
         Track(root);
         root.gameObject.AddComponent<SquadPanel>().Build(font);
+    }
+
+    private SquadPanel squadPanel;
+    private float squadWidth;
+
+    // 화면 폭이 바뀌면 분대 창과 그 위의 일꾼 창을 남는 폭에 다시 맞춘다.
+    private void FitSquad()
+    {
+        if (squadPanel == null) squadPanel = FindFirstObjectByType<SquadPanel>();
+        if (squadPanel == null || !(squadPanel.transform.parent is RectTransform screen) || screen.rect.width <= 0f) return;
+        SquadPanel.Measure(screen.rect.width);
+        if (Mathf.Abs(squadWidth - SquadPanel.Width) < 1f) return;
+        squadWidth = SquadPanel.Width;
+        squadPanel.Arrange();
+        if (ui.TryGetValue("Command_Btn", out var command)) command.anchoredPosition = new Vector2(-(MARGIN + DASHBOARD_WIDTH + 10f), command.anchoredPosition.y);
     }
 
     private readonly Dictionary<BaseController, (float hp, float until)> seenHp = new Dictionary<BaseController, (float, float)>();
@@ -959,6 +975,8 @@ public class UILayout : MonoBehaviour
             group.blocksRaycasts = shown;
             group.interactable = shown;
         }
+
+        FitSquad();
 
         // 확장 기지가 늘면 일꾼 현황 줄이 창 밖으로 나가므로 창을 위로 키운다.
         if (dashboard != null && workerRows != null)
