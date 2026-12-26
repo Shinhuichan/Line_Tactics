@@ -88,12 +88,10 @@ public class StatsUI : MonoBehaviour
         if (Replay.Available)
             Ltk.Button(window, 770f, 798f, 320f, 46f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink,
                        () => { Close(); Replay.Play(); }, 22f);
-        Ltk.Button(window, 500f, 798f, 250f, 46f, "경기 상세 기록", Ltk.Card, Ltk.Ink, () =>
+        Ltk.Button(window, 500f, 798f, 250f, 46f, "모든 기록 내보내기", Ltk.Gold, Ltk.Ink, () =>
         {
-            System.IO.Directory.CreateDirectory(MatchExport.Folder);
-            note = "경기마다 저장: " + MatchExport.Folder;
-            GUIUtility.systemCopyBuffer = MatchExport.Folder;
-            if (!Application.isMobilePlatform) Application.OpenURL(new System.Uri(MatchExport.Folder).AbsoluteUri);
+            RecordExport.Run();
+            note = RecordExport.Message;
             Show(canvas);
         }, 22f);
         // 안내 글은 아래 단추 줄과 겹치지 않게 그 밑의 한 줄에 둔다.

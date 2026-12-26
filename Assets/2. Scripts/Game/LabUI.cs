@@ -438,8 +438,8 @@ public static class LabResult
     {
         if (shown == null) return;
         string path = Lab.Export();
-        saved = path != null ? "저장했습니다: lab 폴더의 " + System.IO.Path.GetFileName(path) : "저장하지 못했습니다";
-        if (path != null && !Application.isMobilePlatform) Application.OpenURL(new System.Uri(Lab.Folder).AbsoluteUri);
+        if (path != null) RecordExport.Run(); // 실험 결과를 포함한 모든 기록을 꺼낼 수 있는 폴더로
+        saved = path != null ? RecordExport.Message : "저장하지 못했습니다";
         dirty = true;
     }
 

@@ -10,15 +10,18 @@ using UnityEngine.SceneManagement;
 //   meta  : 판의 설정과 읽는 법      state : 3초마다의 자원, 병력, 거점, 모든 유닛
 //   spawn, death : 유닛이 나오고 죽은 때와 자리      order : 명령이 바뀐 때      note : 큰일(연구, 거점, 교전)
 //   end   : 승패와 합계
-// 게임이 끝나거나 도중에 나가면 match_detail 폴더에 저장하고 최근 10판만 남긴다. 게임에는 손대지 않는다.
+// 모든 모드(유닛 실험실과 온라인 손님 포함, 다시 보기만 제외)에서 게임이 끝나거나 도중에 나가면 match_detail 폴더에 저장하고 최근 30판을 남긴다.
 public class MatchExport : MonoBehaviour
 {
     public const float EVERY = 3f;
     private const float CHECK = 0.5f;
-    private const int KEEP = 10;
+    private const int KEEP = 30;
 
     public static string Folder => Path.Combine(Application.persistentDataPath, "match_detail");
     public static string LastPath { get; private set; } // 이번 판을 저장한 파일
+    private static MatchExport current;
+    // 아직 끝나지 않아 파일로 남기지 않은 이번 판
+    public static string Ongoing => current != null && current.recording && !current.saved && current.log.Length > 0 ? current.log.ToString() : null;
 
     private readonly StringBuilder log = new StringBuilder();
     private readonly Dictionary<UnitController, int> ids = new Dictionary<UnitController, int>();
@@ -41,7 +44,7 @@ public class MatchExport : MonoBehaviour
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
-    private void OnEnable() { UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
+    private void OnEnable() { current = this; UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
 
     private void OnDisable()
     {
@@ -53,7 +56,7 @@ public class MatchExport : MonoBehaviour
     private void Update()
     {
         var game = GameManager.I;
-        if (game == null || !game.isGameStarted || saved || Versus.Puppet || Lab.Active || SpawnManager.I == null) return; // 다시 보기와 관전 손님은 적지 않는다
+        if (game == null || !game.isGameStarted || saved || Replay.Playing || SpawnManager.I == null) return; // 다시 보기는 이미 적은 판이다
         now = SpawnManager.I.MatchSeconds;
         if (!recording) Begin();
         if (game.IsGameOver) { Save(true); return; }
@@ -73,10 +76,12 @@ public class MatchExport : MonoBehaviour
         var line = Start("meta");
         line.Append(",\"when\":").Append(Text(DateTime.Now.ToString("yyyy-MM-dd HH:mm")))
             .Append(",\"map\":").Append(Text(LaneMap.Team ? "2v2" : "1v1"))
-            .Append(",\"mode\":").Append(Text(Versus.Active ? "online" : Arena.Enabled ? "bot_vs_bot" : Challenge.Active ? "challenge" : Practice.Active ? "practice" : Modes.Active ? "mode" : "direct"))
+            .Append(",\"mode\":").Append(Text(Lab.Active ? "lab" : Versus.Active ? (Versus.Puppet ? "online_guest" : "online") : Arena.Enabled ? "bot_vs_bot" : Challenge.Active ? "challenge" : Practice.Active ? "practice" : Modes.Active ? "mode" : "direct"))
+            .Append(",\"detail\":").Append(Text(Challenge.Active ? Challenge.Name : Modes.Active ? Modes.Current.ToString() + " " + (Modes.Step + 1) : ""))
+            .Append(",\"version\":").Append(Text(Application.version))
             .Append(",\"difficulty\":[").Append(Text(Difficulty.Of(0).ToString())).Append(',').Append(Text(Difficulty.Of(1).ToString())).Append(']')
             .Append(",\"race\":[").Append(Text(game.playerRace.ToString())).Append(',').Append(Text(game.enemyRace.ToString())).Append(']')
-            .Append(",\"guide\":").Append(Text("side 0 = Player(left), 1 = Enemy(right). y = road axis (Player home negative), x = lane (negative/positive). unit = [id, side, type, x, y, hp, shield, tags]. tags: worker job (iron/oil/idle/build/repair), in = inside a base, mate = 2v2 teammate, sqN = squad N, botN = bot squad N."));
+            .Append(",\"guide\":").Append(Text("side 0 = Player(left), 1 = Enemy(right). y = road axis (Player home negative), x = lane (negative/positive). unit = [id, side, type, x, y, hp, shield, tags]. tags: worker job (iron/oil/idle/build/repair), status (burn/poison/shock/stun/sleep/stone/slow/seal), in = inside a base, mate = 2v2 teammate, sqN = squad N, botN = bot squad N."));
         End(line);
     }
 
@@ -212,6 +217,14 @@ public class MatchExport : MonoBehaviour
             tags = w.currentState == WorkerState.Repairing ? "repair" : w.currentState == WorkerState.Building ? "build" :
                    w.currentState == WorkerState.Idle || w.currentState == WorkerState.Attack ? "idle" :
                    w.targetResourceType == ResourceType.Oil ? "oil" : "iron";
+        if (u.IsBurning) tags += " burn";
+        if (u.IsPoisoned) tags += " poison";
+        if (u.IsShocked) tags += " shock";
+        if (u.isStunned) tags += " stun";
+        if (u.isSleeping) tags += " sleep";
+        if (u.isPetrified) tags += " stone";
+        if (u.IsSlowed) tags += " slow";
+        if (u.isUnhealable) tags += " seal";
         if (u.sheltered) tags += " in";
         if (u.mate) tags += " mate";
         if (u.squadSlot >= 0) tags += " sq" + u.squadSlot;
@@ -251,7 +264,7 @@ public class MatchExport : MonoBehaviour
     {
         if (!recording || saved) return;
         saved = true;
-        if (now < 10f) return; // 시작하자마자 나간 판은 버린다
+        if (now < (Lab.Active ? 2f : 10f)) return; // 시작하자마자 나간 판은 버린다
         if (over && GameManager.I != null)
         {
             Notes();
@@ -263,7 +276,9 @@ public class MatchExport : MonoBehaviour
                 var s = MatchStats.Sides[i];
                 line.Append(i > 0 ? "," : "").Append("{\"iron\":").Append(s.iron).Append(",\"oil\":").Append(s.oil).Append(",\"army\":").Append(s.army)
                     .Append(",\"workers\":").Append(s.workers).Append(",\"lostArmy\":").Append(s.lostArmy).Append(",\"lostWorkers\":").Append(s.lostWorkers)
-                    .Append(",\"kills\":").Append(s.kills).Append(",\"damage\":").Append(Num(s.damage)).Append(",\"outposts\":").Append(s.outpostsBuilt).Append('}');
+                    .Append(",\"kills\":").Append(s.kills).Append(",\"damage\":").Append(Num(s.damage)).Append(",\"outposts\":").Append(s.outpostsBuilt)
+                    .Append(",\"outpostsLost\":").Append(s.outpostsLost).Append(",\"peakArmy\":").Append(s.peakArmy).Append(",\"repaired\":").Append(Num(s.repaired))
+                    .Append(",\"centerSeconds\":").Append(Num(s.centerSeconds)).Append(",\"armyEvery10s\":[").Append(string.Join(",", s.history)).Append("]}");
             }
             line.Append(']');
             End(line);
