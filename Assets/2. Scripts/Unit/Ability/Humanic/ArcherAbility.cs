@@ -62,9 +62,13 @@ public class ArcherAbility : UnitAbility
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg - 90f;
         transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
 
+        // 쏘는 사이에 대상이 쓰러지면 같은 몸이 새 유닛으로 다시 나올 수 있어, 겨눈 그 유닛인지 확인한다.
+        var aimed = target.GetComponent<UnitController>();
+        int aimedLife = aimed != null ? aimed.Life : 0;
+
         yield return new WaitForSeconds(castTime);
 
-        if (target != null && target.activeInHierarchy)
+        if (target != null && target.activeInHierarchy && (aimed == null || aimed.Life == aimedLife))
         {
             UnitController enemy = target.GetComponent<UnitController>();
             if (enemy != null)

@@ -11,6 +11,7 @@ public partial class UnitController
     public int wings;                    // 살아 있는 빛날개 수
     private readonly System.Collections.Generic.List<UnitController> wingUnits = new System.Collections.Generic.List<UnitController>();
     private UnitController ark;          // 빛날개가 따르는 방주
+    public int Life => life; // 풀에서 다시 나올 때마다 달라진다
     private int life, arkLife, arkSlot;         // 풀에서 다시 꺼낸 방주를 옛 빛날개가 따라가지 않게
     private bool wingsMade;
     public bool Cocooned => cocoonTimer > 0f;
