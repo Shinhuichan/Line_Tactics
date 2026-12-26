@@ -138,7 +138,10 @@ public sealed class NetRoom : IDisposable
     private string running; // 관전 흐름에서 지금 진행 중인 경기의 시작 줄
     private string lastOver; // 호스트: 방금 끝난 판의 결과. 끊겼던 상대가 늦게 돌아오면 알려 준다
 
-    private NetRoom(string version) { this.version = version.Replace(' ', '_') + PROTOCOL; }
+    // 같은 판끼리만 만난다.
+    public static string VersionOf(string app) => app.Replace(' ', '_') + PROTOCOL;
+
+    private NetRoom(string version) { this.version = VersionOf(version); }
 
     public static NetRoom Open(string version, int port = PORT)
     {
