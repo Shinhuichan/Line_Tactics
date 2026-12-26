@@ -994,8 +994,8 @@ public partial class UnitController : MonoBehaviour
     }
 
     // 🐍 [신규] 회복 불가 부여 (메두사 등에서 호출)
-    // 성채 유닛은 어떤 상태 이상에도 걸리지 않는다.
-    public bool Immune => UnitKinds.IsFixed(unitType) || monarch;
+    // 수비병과 길목 건물은 상태 이상에 걸리지 않는다. 다만 길목 건물에는 화상이 붙는다. 군주는 석화만 걸리지 않는다.
+    public bool Immune => UnitKinds.IsFixed(unitType);
 
     public void ApplyUnhealable(float duration)
     {
@@ -1074,7 +1074,7 @@ public partial class UnitController : MonoBehaviour
     public void ApplyPetrify(float durationBeforeBreak = 1.5f, UnitController by = null)
     {
         if (sheltered) return;
-        if (Immune) return;
+        if (Immune || monarch) return;
         if (isDead || isPetrified) return; // 이미 죽었거나 돌이면 무시
 
         StartCoroutine(PetrifyRoutine(durationBeforeBreak, by));
@@ -1588,7 +1588,7 @@ public partial class UnitController : MonoBehaviour
     public void ApplyBurn()
     {
         if (sheltered) return;
-        if (Immune) return;
+        if (Immune && !UnitKinds.IsWork(unitType)) return;
         isBurning = true;
         burnTimer = BURN_DURATION; // 상수값 3.0f 사용
         
