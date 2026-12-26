@@ -131,6 +131,7 @@ public class GiantAbility : UnitAbility
             if (hit.CompareTag(owner.enemyTag) || hit.CompareTag(owner.targetBaseTag))
             {
                 UnitController enemyUnit = hit.GetComponent<UnitController>();
+                if (enemyUnit != null && enemyUnit.isFlyingUnit) continue; // 내려찍기는 땅만 친다
                 if (enemyUnit != null)
                 {
                     // 1. 데미지
