@@ -65,7 +65,7 @@ public static class RaceUpgrades
         Add(m, "LAST_BARRIER", "마지막 방벽", "수호자가 쓰러질 때 주변 아군 보호막 50% 충전", UnitRace.Angelic, 100, 50, null, "Guardian", false);
 
         Add(m, "LOGISTICS", "병참", "유닛 생산 시간 -15%", UnitRace.Humanic, 150, 50, null, null, false);
-        Add(m, "FIELD_WORKS", "야전 축성", "거점 건설 시간 -50%, 거점 방어력 +10", UnitRace.Humanic, 125, 25, null, null, false);
+        Add(m, "FIELD_WORKS", "야전 축성", "거점 건설 시간 -50%, 거점 방어력 +20", UnitRace.Humanic, 125, 25, null, null, false);
         Add(m, "COMRADES", "전우애", "주변 아군이 쓰러지면 6초간 공격 속도 +10% (3번까지)", UnitRace.Humanic, 150, 100, null, null, false);
         Add(m, "CORPSE_FEAST", "시체의 잔치", "가까이서 적이 쓰러지면 최대 체력 5% 회복", UnitRace.Demonic, 125, 75, null, null, false);
         Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -10%", UnitRace.Demonic, 100, 50, null, null, false);
