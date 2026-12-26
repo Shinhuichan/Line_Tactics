@@ -2407,7 +2407,8 @@ public partial class UnitController : MonoBehaviour
 
     void AttemptAttack(GameObject target)
     {
-        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir || unitType == UnitType.Ark) return; // 🛑 공격 불가
+        if (unitType == UnitType.Ark) { MarkArkTarget(target); return; } // 방주는 쏘지 않고 빛날개에게 대상을 알린다.
+        if (unitType == UnitType.FlagBearer || unitType == UnitType.Choir) return; // 🛑 공격 불가
         if (unitType == UnitType.Shielder) return;
 
         if (!target.activeInHierarchy) return;
