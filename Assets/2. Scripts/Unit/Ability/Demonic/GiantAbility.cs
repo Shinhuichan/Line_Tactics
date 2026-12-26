@@ -149,6 +149,7 @@ public class GiantAbility : UnitAbility
                 }
                 else if (hit.GetComponent<BaseController>() != null)
                 {
+                    Lab.Actor = owner;
                     hit.GetComponent<BaseController>().TakeDamage(owner.attackDamage);
                     hitAnything = true;
                 }

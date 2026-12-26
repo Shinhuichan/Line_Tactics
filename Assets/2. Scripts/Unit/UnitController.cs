@@ -1066,18 +1066,21 @@ public partial class UnitController : MonoBehaviour
     // =========================================================
     // 🗿 석화 (Petrify) 시스템 - 메두사 전용 (오브젝트 없이 구현)
     // =========================================================
-    public void ApplyPetrify(float durationBeforeBreak = 1.5f)
+    public void ApplyPetrify(float durationBeforeBreak = 1.5f, UnitController by = null)
     {
         if (sheltered) return;
         if (Immune) return;
         if (isDead || isPetrified) return; // 이미 죽었거나 돌이면 무시
 
-        StartCoroutine(PetrifyRoutine(durationBeforeBreak));
+        StartCoroutine(PetrifyRoutine(durationBeforeBreak, by));
     }
 
-    private IEnumerator PetrifyRoutine(float duration)
+    private IEnumerator PetrifyRoutine(float duration, UnitController by)
     {
         isPetrified = true; // 제어권 박탈
+        // 부서지기 전에 메두사가 죽을 수 있어 편과 종류를 미리 적어 둔다.
+        string stonedBy = by != null ? by.tag : null;
+        UnitType stonedType = by != null ? by.unitType : default;
 
         // 1. 시각 효과: 회색으로 변색 (돌 느낌)
         SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
@@ -1111,6 +1114,14 @@ public partial class UnitController : MonoBehaviour
         // 6. 사망 처리 (부서짐)
         // FinishDeath를 호출하여 깔끔하게 제거
         // Die()를 거치지 않으므로 일꾼은 기지 명부에서 직접 빼 준다.
+ 
+        // 유닛 실험실: 부서질 때 남아 있던 체력+보호막을 돌로 만든 유닛의 피해로 센다.
+        if (Lab.Active && stonedBy != null)
+        {
+            float lost = Mathf.Max(0f, currentHP) + Mathf.Max(0f, currentShield);
+            MatchStats.Damage(tag, lost);
+            Lab.Hit(stonedBy, stonedType, tag, lost, true);
+        }
         if (myAbility is WorkerAbility) myAbility.OnDie();
         FinishDeath(); 
     }

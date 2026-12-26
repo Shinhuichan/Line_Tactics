@@ -85,12 +85,14 @@ public class BomberAbility : UnitAbility
 
         // 닿아서 터진 상대는 반드시 맞도록 폭발 범위가 닿는 거리보다 좁지 않게 한다.
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, Mathf.Max(explosionRadius, TouchRange + 0.05f));
+        var actor = Lab.Actor; // 죽으면서 터지면 때린 유닛의 차례라 기록 주인을 바꿨다 되돌린다
         foreach (var hit in hits)
         {
             // 아군 오폭 방지
             if (hit.gameObject == owner.gameObject) continue;
             if (hit.CompareTag(owner.tag) || hit.CompareTag(owner.myBaseTag)) continue;
 
+            Lab.Actor = owner;
             // 1. 유닛 피격 처리
             UnitController targetUnit = hit.GetComponent<UnitController>();
             if (targetUnit != null)
@@ -120,6 +122,7 @@ public class BomberAbility : UnitAbility
                 targetBase.TakeDamage(explosionDamage * UnitKinds.MACHINE_BONUS); // 본진과 거점도 기계
             }
         }
+        Lab.Actor = actor;
     }
 
     private void SpawnExplosionEffect()

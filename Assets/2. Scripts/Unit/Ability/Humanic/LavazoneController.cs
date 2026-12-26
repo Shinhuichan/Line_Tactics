@@ -61,6 +61,7 @@ public class LavaZoneController : MonoBehaviour
             }
             foreach (var baseCtrl in new List<BaseController>(baseVictims))
             {
+                Lab.Actor = by;
                 if (baseCtrl != null) baseCtrl.TakeDamage(damagePerTick);
             }
         }

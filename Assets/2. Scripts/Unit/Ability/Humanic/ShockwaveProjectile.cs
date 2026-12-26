@@ -77,6 +77,7 @@ public class ShockwaveProjectile : MonoBehaviour
             else
             {
                 BaseController baseCtrl = other.GetComponent<BaseController>();
+                Lab.Actor = by;
                 if (baseCtrl != null) baseCtrl.TakeDamage(damage);
             }
         }

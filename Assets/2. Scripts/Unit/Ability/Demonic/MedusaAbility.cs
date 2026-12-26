@@ -33,7 +33,7 @@ public class MedusaAbility : UnitAbility
             {
                 // 🗿 생명체 -> 즉사 (석화)
                 // 데미지 계산 없이 바로 상태이상으로 보내버림
-                enemyUnit.ApplyPetrify(stoneDuration);
+                enemyUnit.ApplyPetrify(stoneDuration, owner);
             }
         }
         else

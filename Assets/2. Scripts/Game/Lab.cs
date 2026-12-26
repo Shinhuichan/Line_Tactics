@@ -345,9 +345,25 @@ public static class Lab
     // UnitController.TakeDamage에서. 지속 피해처럼 때린 쪽을 알 수 없는 것은 세지 않는다.
     public static void Hit(UnitController victim, float amount, bool killed)
     {
-        var by = Actor;
-        if (by == null || victim == null || by.CompareTag(victim.tag)) return;
-        var row = RowOf(by.CompareTag("Enemy") ? 1 : 0, by.unitType);
+        if (victim != null) Count(Actor, victim.tag, amount, killed);
+    }
+
+    // 본진과 거점을 친 피해. 처치 수에는 넣지 않는다.
+    public static void Hit(BaseController building, float amount)
+    {
+        if (building != null) Count(Actor, building.tag, amount, false);
+    }
+
+    private static void Count(UnitController by, string victimTag, float amount, bool killed)
+    {
+        if (by != null) Hit(by.tag, by.unitType, victimTag, amount, killed);
+    }
+
+    // 때린 유닛이 먼저 사라져도 셀 수 있게 편과 종류만 받는다.
+    public static void Hit(string byTag, UnitType byType, string victimTag, float amount, bool killed)
+    {
+        if (byTag == victimTag) return;
+        var row = RowOf(byTag == "Enemy" ? 1 : 0, byType);
         row.damage += Mathf.Max(0f, amount);
         if (killed) row.kills++;
     }
