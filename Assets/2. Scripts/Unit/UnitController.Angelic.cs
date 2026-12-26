@@ -253,7 +253,7 @@ public partial class UnitController
         foreach (var u in activeUnits)
             if (u != null && u != this && !u.isDead && u.CompareTag(tag) &&
                 Vector3.Distance(u.transform.position, transform.position) <= radius)
-                u.ApplyTemporaryAttackSpeedBuff(0.4f, lasting);
+                u.ApplyTemporaryAttackSpeedBuff(0.5f, lasting);
     }
 
     private void ShieldAllies(float radius, float amount)
