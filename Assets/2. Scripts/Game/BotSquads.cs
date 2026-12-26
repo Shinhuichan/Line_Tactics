@@ -19,6 +19,14 @@ public static class BotSquads
         public bool hunting; // 일꾼 사냥: 일꾼이 많은 거점을 치고 일꾼부터 쫓는다
     }
 
+    // ───── 후반 본진 노리기 ─────
+    // 20분이 지나 본진이 받는 피해가 커지면, 공격할 때 거점 대신 적 본진을 치고 병력의 넷에 하나는 내 본진에 남긴다.
+    // 새/옛 BOT 대전으로 더 강한 것이 확인되기 전까지 꺼 둔다. 1 = 내 편, 2 = 적
+    public static int SiegeTeams = 0;
+    public static readonly int[] Sieges = new int[2]; // 모의 시험 확인용
+    private const float SIEGE_FROM = 1200f;
+    private const int SIEGE_ARMY = 12;
+
     private const float KEEP_LANE = 2f;
     private static readonly int[] keptLane = { -1, -1 }; // 마지막으로 주력을 둔 갈래
     private static readonly Squad[,] squads = Make();
@@ -98,14 +106,25 @@ public static class BotSquads
         if (state != TacticalState.Attack) keptLane[team] = holdLane;
 
         BaseController threatened = BotHelpers.FindThreatenedBase(tag);
+        BaseController castle = null, prize = null;
+        if ((SiegeTeams & (1 << team)) != 0 && state == TacticalState.Attack && !retreating && army >= SIEGE_ARMY &&
+            SpawnManager.I != null && SpawnManager.I.MatchSeconds >= SIEGE_FROM)
+        {
+            castle = Castle(tag, attackLane);
+            prize = Castle(team == 1 ? "Player" : "Enemy", attackLane);
+        }
+        bool siege = castle != null && prize != null;
+        if (siege) Sieges[team]++;
         for (int i = 0; i < COUNT; i++)
         {
             var squad = squads[team, i];
-            bool apart = i == FLANK && (flankReady || guardBoth);
+            bool apart = i == FLANK && !siege && (flankReady || guardBoth);
             squad.lane = apart ? 1 - holdLane : holdLane;
             if (retreating) { squad.task = Task.Retreat; squad.target = Front(team, squad.lane); }
-            else if (threatened != null && (state != TacticalState.Attack || (i == FLANK && flankReady)))
+            else if (threatened != null && (state != TacticalState.Attack || (i == FLANK && (flankReady || siege))))
             { squad.task = Task.Defend; squad.target = threatened; }
+            else if (siege && i == FLANK) { squad.task = Task.Hold; squad.target = castle; squad.lane = LaneMap.LaneOf(castle.transform.position.x); }
+            else if (siege) { squad.task = Task.Attack; squad.target = prize; squad.lane = LaneMap.LaneOf(prize.transform.position.x); }
             // 공격을 나가도 병력이 넉넉하면 별동대는 남아서 중앙 거점을 지킨다.
             else if (state == TacticalState.Attack && i == FLANK && flankReady && army >= 16 && Rich(team) != null)
             { squad.task = Task.Hold; squad.target = Rich(team); squad.lane = LaneMap.LaneOf(squad.target.transform.position.x); }
@@ -114,16 +133,17 @@ public static class BotSquads
             squad.size = 0;
             squad.hunting = hunting;
             // 병력이 적을 때는 깊이 들어가지 않고 가까운 목표부터 친다.
-            if (hunting && squad.task == Task.Attack && army >= 16) squad.target = Workers(team) ?? squad.target;
+            if (hunting && !siege && squad.task == Task.Attack && army >= 16) squad.target = Workers(team) ?? squad.target;
         }
 
         if (guardBoth && !flankReady) PickGuards(tag, army / 3, squads[team, FLANK].target);
+        else if (siege) PickGuards(tag, army / 4, castle);
         foreach (var u in Army(tag))
         {
             int role = Role(u);
-            if (role == FLANK && !flankReady) role = VAN;
+            if (role == FLANK && (!flankReady || siege)) role = VAN;
             // 별동대가 없으면 셋 중 하나를 떼어 다른 갈래의 거점을 지키게 한다.
-            if (guardBoth && !flankReady && guards.Contains(u)) role = FLANK;
+            if ((guardBoth && !flankReady || siege) && guards.Contains(u)) role = FLANK;
             u.botSquad = role;
             var target = squads[team, role].target;
             int lane = hunting && squads[team, role].task == Task.Attack && target != null ? LaneMap.LaneOf(target.transform.position.x) : -1;
@@ -132,6 +152,19 @@ public static class BotSquads
         }
         Tower(team, tag, army, retreating || threatened != null, state == TacticalState.Attack);
         if (!retreating && threatened == null && army >= 5) Scout(team, tag);
+    }
+
+    // 그 편의 본진. 2대2는 공격하는 갈래의 것을 먼저 고른다.
+    private static BaseController Castle(string tag, int lane)
+    {
+        BaseController any = null;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b.isOutpost || b.IsDestroyed || !b.CompareTag(tag)) continue;
+            if (LaneMap.LaneOf(b.transform.position.x) == lane) return b;
+            any = b;
+        }
+        return any;
     }
 
     // 다른 갈래를 지킬 병사를 고른다. 이미 지키던 병사를 먼저 두고, 모자라면 그 거점에서 가까운 병사로 채운다.
