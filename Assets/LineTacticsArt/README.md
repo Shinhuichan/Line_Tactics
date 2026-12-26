@@ -83,3 +83,6 @@
 
 ## 팀 색
 내 편 파랑, 상대 빨강(색약 모드 주황). `Runtime/LTTeam.cs`(TeamLook)와 `Resources/LTArt/Team/LTTeam.shader`가 그림의 정해 둔 색상만 바꾼다. 원래 모습은 종족 대표 색(휴머닉 파랑, 엔젤릭 하늘, 데모닉 빨강)과 `team` 색(#2f45ff), 스킨은 `team` 색 부분만. 새 그림은 팀이 드러날 곳을 `team` 색으로 칠할 것.
+
+## 바캉스 스킨, 스킨 굽기
+`Skins.Summer`. 유닛 `ArtSource/skinbake.py bake summer 이름`(xmas, seol 도 같은 방식, 두 번째 동작 포함), 군주 `lordbake.py`, 건물 `summer_bld.py`. 전체 순서는 `bake2.sh`(이어서 굽기). 스킨 유닛 시트는 0.8 배(군주 0.75). 팀 색은 소품에만(`team`).

@@ -4,11 +4,14 @@ from mathutils import Matrix, Vector
 V=lambda *a: np.array(a,float)
 OUT='#15131a'
 STYLE='color'          # 'color' | 'mono'
+RICH=bool(__import__('os').environ.get('RICH'))             # skins: more tones, a rim light and a warm bounce
+TEAM='#2f45ff'         # recoloured per team in the game (LTTeam.shader)
 def lin(h):
     h=h.lstrip('#'); c=[int(h[i:i+2],16)/255 for i in (0,2,4)]
     return [x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4 for x in c]
 # name: (color palette, mono palette)
 PAL={
+ 'team':('#2f45ff','#777777'),
  'white':('#fbf6ea','#fbf8f0'),'limb':('#33303d','#2b2a2e'),'cloth':('#3f78d6','#8d8d90'),'cloth2':('#274f9c','#6b6b6e'),
  'steel':('#c3cedb','#c9c9c9'),'steel2':('#7d8a9c','#8a8a8a'),'gold':('#f0b83c','#a9a9a9'),'leather':('#8f5a34','#77777a'),
  'wood':('#a8713f','#8b8b8b'),'demon':('#6b4a78','#55555a'),'demon2':('#8a5f98','#66666b'),'red':('#d8413a','#d8413a'),
@@ -20,7 +23,7 @@ PAL={
 }
 _m={}
 def mat(name,flat=False,alpha=1.):
-    k=(name,flat,alpha,STYLE)
+    k=(name,flat,alpha,STYLE,RICH)
     if k in _m: return _m[k]
     m=bpy.data.materials.new(str(k)); m.use_nodes=True; n=m.node_tree.nodes; l=m.node_tree.links; n.clear()
     base=np.array(lin(PAL[name][0 if STYLE=='color' else 1]))
@@ -34,8 +37,19 @@ def mat(name,flat=False,alpha=1.):
         sh=base*V(.42,.40,.55) if STYLE=='color' else base*.5
         e[0].color=(*sh,1); e[1].color=(*base,1)
         h=e.new(.93); h.color=(*(base+(1-base)*(.06 if name in('fur','fur2','roof') else .28)),1)
+        if RICH:
+            white=V(1,1,1)
+            e[1].position=.43; e[0].color=(*(base*V(.34,.30,.48)),1); e[1].color=(*base,1)
+            q=e.new(.27); q.color=(*sh,1); q=e.new(.75); q.color=(*(base+(white-base)*.09),1)
+            h.position=.92; h.color=(*(base+(white-base)*.34),1)
         mr=n.new('ShaderNodeMapRange'); mr.inputs[1].default_value=-1; l.new(g.outputs['Normal'],d.inputs[0]); l.new(d.outputs['Value'],mr.inputs[0])
         l.new(mr.outputs[0],r.inputs[0]); l.new(r.outputs[0],em.inputs[0])
+        if RICH:   # a thin bright rim on the lit side lifts the figure off the ground
+            v=n.new('ShaderNodeVectorMath'); v.operation='DOT_PRODUCT'; l.new(g.outputs['Normal'],v.inputs[0]); l.new(g.outputs['Incoming'],v.inputs[1])
+            def step(out,op,t):
+                q=n.new('ShaderNodeMath'); q.operation=op; q.inputs[1].default_value=t; l.new(out,q.inputs[0]); return q.outputs[0]
+            both=n.new('ShaderNodeMath'); both.operation='MULTIPLY'; l.new(step(v.outputs['Value'],'LESS_THAN',.36),both.inputs[0]); l.new(step(d.outputs['Value'],'GREATER_THAN',.25),both.inputs[1])
+            mix=n.new('ShaderNodeMix'); mix.data_type='RGBA'; l.new(both.outputs[0],mix.inputs[0]); l.new(r.outputs[0],mix.inputs[6]); mix.inputs[7].default_value=(*(base+(1-base)*.4),1); l.new(mix.outputs[2],em.inputs[0])
     last=em
     if alpha<1:
         t=n.new('ShaderNodeBsdfTransparent'); x=n.new('ShaderNodeMixShader'); x.inputs[0].default_value=alpha

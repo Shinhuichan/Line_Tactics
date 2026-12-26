@@ -18,7 +18,7 @@ def gat(r):
     h=Part()
     h.add(obj(*lathe([(r*.55,0),(r*1.22,-r*.04),(r*1.22,r*.04),(r*.55,r*.08)],26,False),'sblack'),(0,0,r*1.02))
     h.add(cone(r*.62,r*.48,r*.72,'sblack',n=18),(0,0,r*1.04))
-    h.add(ring(r*.6,r*.07,'sred'),(0,0,r*1.14))
+    h.add(ring(r*.6,r*.13,'team'),(0,0,r*1.14))
     for x in(-1,1):
         for i,z in enumerate((.82,.5,.16,-.2,-.55)): h.add(ball(r*.085,('sred','syellow')[i%2],line=.014,n=8),(x*r*.93,r*.3,r*z))
     return h

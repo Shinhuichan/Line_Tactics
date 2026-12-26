@@ -13,27 +13,29 @@ def low(s,size,ortho,cz,elev=38,samples=12):
     if scale[0]!=1: size=int(round(size*scale[0])); ortho=ortho*scale[0]
     _init(s,size,ortho,cz,elev=ELEV,samples=samples)
 kit.Scene.__init__=low; scale=[1]
-if skin=='xmas': import xmas
-if skin=='seol': import xmas,seol
+if skin!='base': import skinbake, xmas   # applies the skin's costumes
 def maker(n):
     """shot(anim,frame,path), motion list, scene"""
     if n in LORDS:
         import lords
-        scale[0]=K; sc,un=lords.make(n,skin)
+        scale[0]=K
+        if skin!='base': import lordbake; lordbake.setup(n,skin)
+        if skin=='summer': import summer_lords; sc,un=summer_lords.make(n)
+        else: sc,un=lords.make(n,skin)
         def shot(a,f,p): un.apply(a,lords.phase(a,f),pi); sc.shot(p)
         return shot,{a:lords.ANIMS[a] for a in LORD_ANIMS},sc
     if skin=='base':
         scale[0]=K; sc,un=all.make(n)
         def shot(a,f,p): un.apply(a,all.frames(units.ANIM[a],a,f),pi); sc.shot(p)
     else:
-        scale[0]=1; k=xmas.Skin(n); sc=k.sc     # skin scenes already carry the 1.16 margin
+        scale[0]=1; k=skinbake.Skin(n); sc=k.sc     # skin scenes already carry the 1.16 margin
         def shot(a,f,p): k.shot(a,all.frames(units.ANIM[a],a,f),pi,p)
     return shot,{a:units.ANIM[a] for a in UNIT_ANIMS},sc
 def run(mode,names):
-    d=ROOT+{'base':'','xmas':'/Xmas','seol':'/Seol'}[skin]; tiles=[]
+    d=ROOT+{'base':'','xmas':'/Xmas','seol':'/Seol','summer':'/Summer'}[skin]; tiles=[]
     for n in names:
         shot,anims,sc=maker(n); sc.sc.render.threads_mode='FIXED'; sc.sc.render.threads=1
-        z=int(round(sc.sc.render.resolution_x*.625)); p=f'/tmp/fr_{skin}_{n}.png'; clip={}
+        z=int(round(sc.sc.render.resolution_x*(.625 if skin=='base' else .8))); p=f'/tmp/fr_{skin}_{n}.png'; clip={}
         if mode=='test':
             shot('idle',0,p); tiles.append(Image.open(p).convert('RGBA').resize((300,300),Image.LANCZOS)); continue
         os.makedirs(d,exist_ok=True)
