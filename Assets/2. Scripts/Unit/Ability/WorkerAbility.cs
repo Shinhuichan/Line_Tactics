@@ -77,10 +77,6 @@ public class WorkerAbility : UnitAbility
         }
     }
 
-    // 🤖 [신규] 스마트 기능 활성화 여부 (PlayerBot 등에서 강제로 켜고 싶을 때 사용)
-    [Header("AI 설정")]
-    public bool isBotMode = false;
-
     public override void Initialize(UnitController unit)
     {
         base.Initialize(unit);
@@ -92,12 +88,6 @@ public class WorkerAbility : UnitAbility
         EndRoadJob();
         shelter = evacuatedFrom = null;
         currentMaxCapacity = 10; 
-
-        // 태그가 Enemy면 자동으로 봇 모드 활성화 (스마트 이주 기능 사용)
-        if (owner.CompareTag("Enemy"))
-        {
-            isBotMode = !Versus.Human("Enemy");
-        }
 
         FindAndJoinNearestBase();
     }
@@ -618,7 +608,8 @@ public class WorkerAbility : UnitAbility
     void CheckSmartMigrationOrIdle()
     {
         // 봇 모드(EnemyTag 등)일 때만 작동. 플레이어의 수동 조작 유닛은 건드리지 않음.
-        if (isBotMode)
+        // 봇이 부리는 편의 일꾼만 스스로 옮긴다(두 편 같음). 재사용한 일꾼에 값이 남지 않게 그때그때 묻는다.
+        if (!Versus.Human(owner.tag))
         {
             // 원하는 자원을 가진 다른 아군 기지를 검색
             BaseController newHome = BaseController.FindBaseWithResource(targetResourceType, owner.tag);
