@@ -40,6 +40,8 @@ public class SpectatorAids : MonoBehaviour
 
     private void TogglePace()
     {
+        // 다시 보기는 재생기가 배속을 정한다(위쪽 "자동" 단추, F10 과 같은 값).
+        if (Replay.Playing) { Replay.Auto = !Replay.Auto; Paint(); return; }
         pace = !pace;
         PlayerPrefs.SetInt(KEY, pace ? 1 : 0);
         paceRest = 0f;
@@ -49,8 +51,9 @@ public class SpectatorAids : MonoBehaviour
 
     private void Paint()
     {
-        if (paceText != null)
-            paceText.text = (!pace ? "자동 배속" : paceRest > 0f ? "자동 배속 잠시 멈춤" : "자동 배속 켜짐") + Hotkeys.Key("F10");
+        if (paceText == null) return;
+        bool on = Replay.Playing ? Replay.Auto : pace;
+        paceText.text = (!on ? "자동 배속" : !Replay.Playing && paceRest > 0f ? "자동 배속 잠시 멈춤" : "자동 배속 켜짐") + Hotkeys.Key("F10");
     }
 
     // 가장 최근 일부터 하나씩 거슬러 올라간다. 6초 안에 다시 누르면 그 앞의 일.
@@ -131,8 +134,8 @@ public class SpectatorAids : MonoBehaviour
         var game = GameManager.I;
         if (game == null) return;
         bool live = Spectator.Active && game.isGameStarted && !game.IsGameOver;
-        bool arena = live && Arena.Enabled && !Versus.Active && !Replay.Playing; // 배속은 봇 대 봇에서만
-        if (paceButton != null) paceButton.SetActive(arena);
+        bool arena = live && Arena.Enabled && !Versus.Active && !Replay.Playing; // 경기 배속은 봇 대 봇에서만
+        if (paceButton != null) paceButton.SetActive(arena || Spectator.Active && Replay.Playing);
         if (!Spectator.Active) { Restore(); return; }
         if (GameSettings.MenuOpen) return;
 
