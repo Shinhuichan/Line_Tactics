@@ -92,6 +92,7 @@ public partial class UnitController
         go.transform.position = where;
         var unit = go.GetComponent<UnitController>();
         unit.Initialize(data, team);
+        unit.raised = true;
         var ability = go.GetComponent<SkeletonAbility>();
         if (ability != null) ability.independent = true;
     }

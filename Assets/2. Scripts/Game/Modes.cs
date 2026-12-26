@@ -56,22 +56,6 @@ public static class Modes
 
     public static Difficulty.Level StepLevel(int step) => step < 2 ? Difficulty.Level.Easy : step < 4 ? Difficulty.Level.Normal : Difficulty.Level.Hard;
 
-    // 2전과 4전은 둘 중 하나를 고른다.
-    public static int[] Choices(int step) => step == 1 ? new[] { Challenge.TWIN, Challenge.POOR } : step == 3 ? new[] { Challenge.ELITE, Challenge.ROADS } : null;
-
-    public static int StepRule(int step)
-    {
-        var choices = Choices(step);
-        if (choices != null)
-        {
-            int picked = PlayerPrefs.GetInt("lt.exp.rule" + step, choices[0]);
-            return choices.Contains(picked) ? picked : choices[0];
-        }
-        return step == STAGES - 1 ? Challenge.SKY : -1;
-    }
-
-    public static void Choose(int step, int rule) { PlayerPrefs.SetInt("lt.exp.rule" + step, rule); PlayerPrefs.Save(); }
-
     public static int StepEnemy(int step)
     {
         var order = PlayerPrefs.GetString("lt.exp.enemies", "012012");
@@ -90,8 +74,7 @@ public static class Modes
         PlayerPrefs.SetInt("lt.exp.step", 0);
         PlayerPrefs.SetInt("lt.exp.retry", RETRIES);
         PlayerPrefs.SetInt("lt.exp.playing", 0);
-        PlayerPrefs.DeleteKey("lt.exp.rule1");
-        PlayerPrefs.DeleteKey("lt.exp.rule3");
+        Expedition.Reset();
         PlayerPrefs.Save();
     }
 
@@ -107,6 +90,7 @@ public static class Modes
     private static void Lost()
     {
         if (!Running) return;
+        if (Retries > 0) Expedition.AddPenalty();
         if (Retries > 0) PlayerPrefs.SetInt("lt.exp.retry", Retries - 1);
         else PlayerPrefs.SetInt("lt.exp.race", -1);
     }
@@ -134,6 +118,7 @@ public static class Modes
     {
         SettleAbandoned();
         if (!Running) return false;
+        Expedition.Depart();
         playingStep = Step;
         Current = Kind.Expedition;
         PlayerPrefs.SetInt("lt.exp.playing", 1);
@@ -143,9 +128,9 @@ public static class Modes
 
     public static int MyRace => Current == Kind.Daily ? daily.mine : Current == Kind.Protect ? protectRace : Race;
     public static int EnemyRace => !Active ? -1 : Current == Kind.Daily ? daily.enemy : Current == Kind.Protect ? protectEnemy : StepEnemy(playingStep);
-    public static int Rule => !Active || Current == Kind.Protect ? -1 : Current == Kind.Daily ? daily.rule : StepRule(playingStep);
+    public static int Rule => !Active || Current == Kind.Protect ? -1 : Current == Kind.Daily ? daily.rule : -1;
     public static Difficulty.Level Level => Current == Kind.Daily || Current == Kind.Protect ? Difficulty.Level.Normal : StepLevel(playingStep);
-    public static int EnemyPlan => Active && Current == Kind.Daily ? daily.plan : -1;
+    public static int EnemyPlan => !Active ? -1 : Current == Kind.Daily ? daily.plan : Current == Kind.Expedition ? Expedition.EnemyPlan : -1;
 
     public static string Line
     {
@@ -175,6 +160,7 @@ public static class Modes
         {
             if (PlayerPrefs.GetInt("lt.exp.playing", 0) == 0) return; // 이미 반영했다
             PlayerPrefs.SetInt("lt.exp.playing", 0);
+            if (won) Expedition.Settle(true, playingStep);
             if (!won)
             {
                 Lost();

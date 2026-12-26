@@ -19,7 +19,7 @@ public class Challenge : MonoBehaviour
         new Entry("가난한 땅", "모든 광맥과 유전의 매장량이 절반", "내 채취량 30% 감소", "채취량 20% 증가"),
         new Entry("소수 정예", "양쪽 병력 인구 45까지 (일꾼 제외)", "병력 인구 30까지", "병력 인구 60까지"),
         new Entry("중앙 쟁탈", "", "중앙을 4분 지켜야 승리", "2분만 지키면 승리"),
-        new Entry("버티기", "", "15분 생존, 왕성 수리 불가", "3분마다 늘어나는 무료 증원"),
+        new Entry("버티기", "", "15분 생존, 왕성 봉인(수리 불가)", "3분마다 늘어나는 무료 증원"),
         new Entry("속전", "", "12분 안에 왕성 파괴", "목책과 포탑을 갖고 시작"),
         new Entry("길목 장인", "병력 생산 시간 2배, 길목 건물 절반 값", "병력 생산 시간 2배", "길목 건물을 갖고 시작"),
         new Entry("검은 하늘", "적이 비행 병력을 앞세운 전략을 씁니다", "적이 비행 전략 사용", "공격 연구와 비행 병력"),
@@ -73,7 +73,7 @@ public class Challenge : MonoBehaviour
     public static int AttackArmy(int needed) => Rule == ELITE && !Active ? Mathf.Min(needed, ELITE_ATTACK) : needed;
 
     // BOT의 병력 생산 시간에 곱한다. 길목 장인의 2배는 나에게만 걸린다.
-    public static float BotBuildScale => !Active ? 1f : Current == TWIN ? 0.75f : Current == ROADS ? 0.5f : 1f;
+    public static float BotBuildScale => !Active ? Expedition.BotBuildScale : Current == TWIN ? 0.75f : Current == ROADS ? 0.5f : 1f;
     public static bool NoWorks(string team) => Active && Current == FIRST && team == "Player";
     public static bool Sealed(BaseController b) => Active && Current == SURVIVE && !b.isOutpost && b.CompareTag("Player");
 
@@ -81,6 +81,7 @@ public class Challenge : MonoBehaviour
     private static readonly float[] carry = new float[2];
     public static int Gathered(string team, int load)
     {
+        if (!Active && Expedition.Active && team == "Player") return Expedition.Gathered(load);
         if (!Active || Current != POOR) return load;
         int side = team == "Player" ? 0 : 1;
         float amount = load * (side == 0 ? 0.7f : 1.2f) + carry[side];
@@ -139,7 +140,7 @@ public class Challenge : MonoBehaviour
     {
         get
         {
-            if (!Active) return Modes.Line;
+            if (!Active) return Expedition.Active ? Expedition.Line : Modes.Line;
             string head = "도전 · " + Name + "   ";
             if (Current == SURVIVE) return head + "남은 시간 " + Clock(SURVIVE_SECONDS - shownPlayed);
             if (Current == RUSH) return head + "남은 시간 " + Clock(RUSH_SECONDS - shownPlayed);
@@ -175,6 +176,7 @@ public class Challenge : MonoBehaviour
         if (!begun && played >= 1f) Begin();
         if (!begun) return;
 
+        if (Expedition.Active) { Expedition.Tick(passed); return; }
         if (!Active) return;
         if (Current == CENTER) HoldCenter(passed);
         else if (Current == SURVIVE) { Remind(SURVIVE_SECONDS, "버티기"); if (played >= SURVIVE_SECONDS) game.OnGameEnd(true); }
@@ -240,6 +242,7 @@ public class Challenge : MonoBehaviour
     {
         begun = true;
         if (Active) Boon();
+        if (Expedition.Active) Expedition.Begin();
         if (Rule == POOR && !Active)
             foreach (var node in Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
             {

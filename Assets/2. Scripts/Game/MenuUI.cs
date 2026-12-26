@@ -189,7 +189,7 @@ public class MenuUI : MonoBehaviour
     private void DrawCodex()
     {
         if (!tabLoaded) { tabLoaded = true; tab = PlayerPrefs.GetInt("lt.codex.tab", tab); detailed = PlayerPrefs.GetInt("lt.codex.detail", 0) == 1; }
-        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감" };
+        string[] tabs = { "휴머닉", "데모닉", "엔젤릭", "업그레이드", "전략 도감", "상태 이상" };
         if (tab >= tabs.Length) tab = 0;
         for (int i = 0; i < tabs.Length; i++)
         {
@@ -199,6 +199,7 @@ public class MenuUI : MonoBehaviour
         }
         if (tab == 3) { DrawUpgrades(); return; }
         if (tab == 4) { DrawDex(); return; }
+        if (tab == 5) { DrawAilments(); return; }
 
         var entries = Entries((UnitRace)tab);
         if (entries.Count == 0) { Ltk.Text(body, 0f, 70f, 600f, 40f, "자료가 없습니다", 22f, Ltk.Ink); return; }
@@ -232,6 +233,66 @@ public class MenuUI : MonoBehaviour
         else Detail(current, entries);
     }
 
+    // ───────── 상태 이상 ─────────
+    // 수치는 UnitController(Apply*, Handle*)와 각 유닛 능력의 값이다. 바꾸면 여기도 고친다.
+    private static readonly (string name, string effect, string lasts, string from, string cure, string immune)[] Ailments =
+    {
+        ("화상", "1초마다 피해 5. 방어력을 무시합니다. 기계는 3배(15)를 받습니다. 본진과 거점도 기계라 불이 붙습니다.",
+         "3초. 다시 붙으면 시간만 새로 채우고 겹치지 않습니다.", "장궁병(불화살), 마법병(용암지옥: 장판에서 벗어나거나 장판이 사라질 때), 자폭병(폭발)",
+         "치유병(상태 치유), 거점에서 3초 버티기. 본진과 거점의 불은 끌 수 없고 3초 뒤 꺼집니다.", "수비병, 길목 건물, 군주"),
+        ("중독", "1초마다 피해 1(방어력 무시). 받는 모든 피해가 5% 늘어납니다.",
+         "풀 때까지 계속됩니다.", "오물(기본 공격), 암살자(암살), 메두사(독사의 맹독)",
+         "치유병(상태 치유), 거점에서 3초 버티기", "기계, 본진과 거점, 수비병, 군주"),
+        ("감전", "움직이지도 공격하지도 못하고 0.5초마다 피해 1을 받습니다.",
+         "1초", "쇠뇌(감전화살)", "치유병(상태 치유), 거점에서 3초 버티기", "기계, 본진과 거점, 수비병, 군주"),
+        ("기절", "아무것도 하지 못합니다.",
+         "거는 쪽에 따라 0.5~1.5초", "거인병(내려찍기 1초), 자폭병(신풍 1초), 장창병(창 세우기 1.5초), 작살병(그랩당하는 동안)",
+         "치유병(상태 치유), 거점에서 3초 버티기", "기계, 본진과 거점, 수비병, 군주"),
+        ("수면", "아무것도 하지 못합니다. 피해를 받으면 바로 깹니다.",
+         "3초", "몽마병. 수확 연구: 깨는 순간 추가 피해. 악몽 전염 연구: 깨면 곁의 아군이 잠듭니다.",
+         "맞기, 치유병(상태 치유), 거점에서 3초 버티기", "기계, 본진과 거점, 수비병, 군주"),
+        ("석화", "돌이 되어 아무것도 하지 못하고, 잠시 뒤 부서져 쓰러집니다.",
+         "1.5초 뒤 부서짐", "메두사(기본 공격). 돌의 후유증 연구: 부서진 자리 주변이 둔화됩니다.",
+         "부서지기 전에 거점에 들어가면 삽니다. 치유병은 풀지 못합니다.", "기계, 본진과 거점, 수비병, 군주"),
+        ("둔화", "이동 속도가 느린 상태가 됩니다. 센 둔화가 약한 둔화를 덮습니다.",
+         "3초", "오물(20%), 척후병(발목 물기 20%), 메두사(돌의 후유증 30%)",
+         "치유병(상태 치유), 거점에서 3초 버티기", "수비병, 길목 건물, 군주"),
+        ("봉인", "회복·치료·수리를 받지 못합니다.",
+         "5초", "메두사(독사의 맹독): 유닛. 광휘포(성벽 균열): 본진과 거점.",
+         "유닛은 거점에서 3초 버티기. 치유병은 풀지 못합니다.", "수비병, 길목 건물, 군주"),
+        ("넉백", "밀려납니다. 피해는 따로 없습니다.",
+         "순간", "장창병(찌르기, 충격파), 기마병(돌진), 거인병(내려찍기), 자폭병(신풍)",
+         "풀 것이 없습니다.", "수비병, 길목 건물, 군주"),
+        ("그랩", "작살에 걸려 끌려옵니다. 끌려오는 동안 기절합니다.",
+         "0.5초", "작살병. 그랩 연구: 12초마다 뒤쪽의 적을 끌어옵니다.",
+         "풀 것이 없습니다.", "기계, 본진과 거점, 수비병, 군주"),
+        ("그 밖의 약화", "연기: 사거리 -1\n산성: 지상 적 방어력 -10",
+         "연기는 장판을 벗어나면 곧, 산성 자리는 4초", "마법병(자욱한 연기), 자폭병(산성 잔해)",
+         "자리를 벗어나면 풀립니다.", "산성은 공중, 수비병, 군주에게 닿지 않습니다."),
+    };
+    private int ailment;
+
+    private void DrawAilments()
+    {
+        ailment = Mathf.Clamp(ailment, 0, Ailments.Length - 1);
+        for (int i = 0; i < Ailments.Length; i++)
+        {
+            int index = i;
+            Ltk.Button(body, 0f, 60f + i * 62f, 300f, 56f, Ailments[i].name, i == ailment ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                       () => { ailment = index; Draw(); });
+        }
+        var a = Ailments[ailment];
+        var card = Ltk.Box(body, 320f, 60f, 1048f, 680f, Ltk.Card).transform;
+        Ltk.Text(card, 30f, 20f, 980f, 48f, a.name, 34f, Ltk.Ink);
+        var words = Ltk.Text(card, 30f, 84f, 988f, 576f,
+                             $"<b>효과</b>\n{a.effect}\n\n<b>지속</b>\n{a.lasts}\n\n<b>거는 쪽</b>\n{a.from}\n\n<b>푸는 법</b>\n{a.cure}\n\n<b>걸리지 않는 대상</b>\n{a.immune}",
+                             22f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+        words.textWrappingMode = TextWrappingModes.Normal;
+        words.enableAutoSizing = true;
+        words.fontSizeMin = 18f;
+        words.fontSizeMax = 22f;
+    }
+
     private bool showTrait; // 항목 대신 종족 특성을 보여 준다
 
     // 수치는 UnitController(HandleRaceTraits, RegenShield)와 BaseController(HandleRaceTraits, TickShield)의 값이다. 바꾸면 여기도 고친다.
@@ -242,7 +303,7 @@ public class MenuUI : MonoBehaviour
         string text = race == UnitRace.Demonic
             ? "데모닉의 유닛과 건물은 다친 체력이 저절로 차오릅니다.\n\n" +
               "회복량\n유닛과 건물 모두 5초마다 체력 5.\n\n" +
-              "조건\n기다릴 필요 없이 싸우는 중에도 회복합니다. 회복 불가 상태에 걸린 유닛, 광휘포의 성벽 균열에 맞은 거점은 그동안 회복하지 못합니다.\n\n" +
+              "조건\n기다릴 필요 없이 싸우는 중에도 회복합니다. 봉인(회복·치료·수리를 받지 못함)에 걸린 유닛과 거점은 그동안 회복하지 못합니다.\n\n" +
               "장점\n수리하거나 치료할 일꾼, 치유병이 없어도 시간을 두면 낫습니다.\n\n" +
               "단점\n회복이 느려(초당 1) 싸움 한 번 안에서는 차이가 작습니다. 보호막은 없습니다."
             : race == UnitRace.Angelic

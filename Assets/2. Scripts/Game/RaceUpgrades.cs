@@ -51,7 +51,7 @@ public static class RaceUpgrades
         Add(m, "WIDE_JUDGMENT", "넓은 심판", "심판관의 범위 피해: 사거리 1.5에서 2로", UnitRace.Angelic, 125, 50, null, "Arbiter", false);
         Add(m, "DAZZLE", "눈부심", "빛기둥에 맞은 적의 공격 속도 2초간 -15%", UnitRace.Angelic, 100, 100, "WIDE_JUDGMENT", "Arbiter", false);
         Add(m, "CRYSTAL_SIGHT", "수정 조준경", "광휘포 사거리 7.5에서 8.5", UnitRace.Angelic, 150, 75, null, "Luminar", false);
-        Add(m, "RAMPART_CRACK", "성벽 균열", "맞은 거점은 5초간 수리와 회복 불가", UnitRace.Angelic, 100, 100, "CRYSTAL_SIGHT", "Luminar", false);
+        Add(m, "RAMPART_CRACK", "성벽 균열", "맞은 거점은 5초간 봉인(수리·회복을 못 받음)", UnitRace.Angelic, 100, 100, "CRYSTAL_SIGHT", "Luminar", false);
         Add(m, "GRAND_CHORD", "큰 화음", "성가대 효과: 사거리 4 안", UnitRace.Angelic, 75, 50, null, "Choir", false);
         Add(m, "AFTERGLOW", "여운", "범위를 벗어나도 효과 5초 유지", UnitRace.Angelic, 75, 50, "GRAND_CHORD", "Choir", false);
         Add(m, "IRON_VOW", "철벽 서약", "성벽기사 피해 상한 10", UnitRace.Angelic, 125, 50, null, "Bulwark", false);
@@ -85,14 +85,14 @@ public static class RaceUpgrades
         Add(m, "WAR_DRUM", "진군의 북", "기수병 주변 아군 이동 속도 +15%", UnitRace.Humanic, 125, 25, "Upgrade_Protection", "FlagBearer", false);
         Add(m, "BRACE", "창 세우기", "멈춰 있는 장창병이 돌격하는 적을 기절시킴", UnitRace.Humanic, 100, 75, "Upgrade_Shockwave", "Spearman", false);
         Add(m, "SIEGE_BOLT", "공성 볼트", "기계(거점 포함)에 주는 피해 1.5배 추가", UnitRace.Humanic, 150, 100, "Upgrade_ElectricArrow", "Ballista", false);
-        Add(m, "ANKLE_BITE", "발목 물기", "때린 적을 느리게 함", UnitRace.Demonic, 75, 25, "Upgrade_Frenzy", "Skirmisher", false);
+        Add(m, "ANKLE_BITE", "발목 물기", "때린 적을 둔화시킴", UnitRace.Demonic, 75, 25, "Upgrade_Frenzy", "Skirmisher", false);
         Add(m, "ACID", "산성 잔해", "폭발 자리의 지상 적 방어력 -10 (4초)", UnitRace.Demonic, 75, 75, "Upgrade_Kamikaze", "Bomber", false);
         Add(m, "CORPSE_BURST", "부풀어 터지기", "쓰러진 자리에 4초간 독구름", UnitRace.Demonic, 125, 50, "Upgrade_RottenStench", "Corpse", false);
         Add(m, "BONE_SPIT", "뼈 뱉기", "체력이 절반이 되면 한 번, 앞의 적에게 80 피해", UnitRace.Demonic, 125, 25, "Upgrade_Omnivore", "Gluttony", false);
-        Add(m, "HOOK", "끌어당기기", "12초마다 뒤쪽의 적을 끌어옴", UnitRace.Demonic, 100, 100, "Upgrade_EnhancedHarpoon", "Harpooner", false);
+        Add(m, "HOOK", "그랩", "12초마다 뒤쪽의 적을 그랩", UnitRace.Demonic, 100, 100, "Upgrade_EnhancedHarpoon", "Harpooner", false);
         Add(m, "NIGHTMARE", "악몽 전염", "잠든 적이 깨면 곁의 적이 잠듦", UnitRace.Demonic, 75, 125, "Upgrade_Harvest", "Succubus", false);
         Add(m, "SKELETON_ARCHER", "해골 궁수", "해골병의 절반이 궁수가 됨", UnitRace.Demonic, 100, 125, "Upgrade_SkeletonMastery", "Necromancer", false);
-        Add(m, "STONE_AFTERMATH", "돌의 후유증", "석상이 부서지면 주변 적이 느려짐", UnitRace.Demonic, 75, 100, "Upgrade_ViperVenom", "Medusa", false);
+        Add(m, "STONE_AFTERMATH", "돌의 후유증", "석상이 부서지면 주변 적이 둔화", UnitRace.Demonic, 75, 100, "Upgrade_ViperVenom", "Medusa", false);
         Add(m, "DIVE", "급강하", "전투의 첫 공격이 범위에 35 추가 피해", UnitRace.Demonic, 100, 75, "Upgrade_CrystalShatter", "Gargoyle", false);
         Add(m, "CHARGE_HORN", "돌격 나팔", "전진 명령을 받으면 주변 아군 이동 속도 +30% (30초에 한 번)", UnitRace.Demonic, 75, 75, "Upgrade_SlaughterHorn", "Trumpeter", false);
         Add(m, "ROCK_THROW", "바위 던지기", "8초마다 멀리 있는 적에게 60 범위 피해", UnitRace.Demonic, 200, 100, "Upgrade_GiantGrowth_1", "Giant", false);

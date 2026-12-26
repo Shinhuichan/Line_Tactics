@@ -29,7 +29,8 @@ public class UILayout : MonoBehaviour
     private const int COLUMNS = 7;              // 유닛 12종 + 성채 방어 유닛이 두 줄에 들어간다
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
     private const float DASHBOARD_MIN_HEIGHT = 200f;
-    private const float DASHBOARD_WIDTH = SquadPanel.WIDTH; // 아래의 대기 줄과 좌우 폭을 맞춘다
+    private static float DASHBOARD_WIDTH => SquadPanel.Width; // 아래의 대기 줄과 좌우 폭을 맞춘다
+    public const float TACTICAL_END = TACTICAL_X + TACTICAL_WIDTH;
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
     private readonly Dictionary<string, RectTransform> ui = new Dictionary<string, RectTransform>();
@@ -778,9 +779,24 @@ public class UILayout : MonoBehaviour
         var root = (RectTransform)new GameObject("SquadPanel", typeof(RectTransform)).transform;
         root.SetParent(bar.parent, false);
         root.SetSiblingIndex(bar.GetSiblingIndex() + 1);
-        Place(root, MARGIN, 7f, SquadPanel.WIDTH, SquadPanel.HEIGHT, true);
+        Place(root, MARGIN, 7f, SquadPanel.Width, SquadPanel.HEIGHT, true);
         Track(root);
         root.gameObject.AddComponent<SquadPanel>().Build(font);
+    }
+
+    private SquadPanel squadPanel;
+    private float squadWidth;
+
+    // 화면 폭이 바뀌면 분대 창과 그 위의 일꾼 창을 남는 폭에 다시 맞춘다.
+    private void FitSquad()
+    {
+        if (squadPanel == null) squadPanel = FindFirstObjectByType<SquadPanel>();
+        if (squadPanel == null || !(squadPanel.transform.parent is RectTransform screen) || screen.rect.width <= 0f) return;
+        SquadPanel.Measure(screen.rect.width);
+        if (Mathf.Abs(squadWidth - SquadPanel.Width) < 1f) return;
+        squadWidth = SquadPanel.Width;
+        squadPanel.Arrange();
+        if (ui.TryGetValue("Command_Btn", out var command)) command.anchoredPosition = new Vector2(-(MARGIN + DASHBOARD_WIDTH + 10f), command.anchoredPosition.y);
     }
 
     private readonly Dictionary<BaseController, (float hp, float until)> seenHp = new Dictionary<BaseController, (float, float)>();
@@ -824,7 +840,7 @@ public class UILayout : MonoBehaviour
             bool details = b.isConstructed && (b.CompareTag("Player") || Spectator.Active);
             tag.text = BaseNames.Of(b);
             if (!b.isConstructed) tag.text += $" (건설 {Mathf.Clamp(Mathf.FloorToInt(b.currentProgress * 100f), 0, 99)}%)";
-            if (details && b.Cracked) tag.text += Challenge.Sealed(b) ? " · 수리 불가" : " · 균열(수리 불가)";
+            if (details && b.Cracked) tag.text += Challenge.Sealed(b) ? " · 봉인" : " · 균열(봉인)";
             else if (details && Time.time - b.workerRepairAt < 0.5f) tag.text += " · 수리 중";
             int guards = b.CompareTag("Player") || Spectator.Active ? SpawnManager.CastleCount(b) : 0;
             if (guards > 0) tag.text += $" · 수비병 {guards}명";
@@ -960,6 +976,8 @@ public class UILayout : MonoBehaviour
             group.interactable = shown;
         }
 
+        FitSquad();
+
         // 확장 기지가 늘면 일꾼 현황 줄이 창 밖으로 나가므로 창을 위로 키운다.
         if (dashboard != null && workerRows != null)
         {
@@ -969,10 +987,12 @@ public class UILayout : MonoBehaviour
             // 줄이 창 아래로 흘러 대기 줄을 덮었다. 줄 높이를 정해 주고 창을 그만큼 키운다. 거점이 많으면 줄을 낮춘다.
             float screen = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
             float tall = Mathf.Clamp((screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE) / Mathf.Max(1, rows), 56f, 84f);
+            float wide = DASHBOARD_WIDTH - 20f; // 줄은 창의 좌우 폭을 다 쓴다
             for (int i = 0; i < workerRows.childCount; i++)
             {
                 var line = (RectTransform)workerRows.GetChild(i);
-                if (line.gameObject.activeSelf && Mathf.Abs(line.sizeDelta.y - tall) > 0.5f) line.sizeDelta = new Vector2(line.sizeDelta.x, tall);
+                if (line.gameObject.activeSelf && (Mathf.Abs(line.sizeDelta.y - tall) > 0.5f || Mathf.Abs(line.sizeDelta.x - wide) > 0.5f))
+                    line.sizeDelta = new Vector2(wide, tall);
             }
             dashboard.sizeDelta = new Vector2(DASHBOARD_WIDTH, workersOpen ? Mathf.Max(DASHBOARD_MIN_HEIGHT, DASHBOARD_EDGE + rows * tall) : DASHBOARD_FOLDED);
             var list = workerRows.GetComponent<CanvasGroup>();

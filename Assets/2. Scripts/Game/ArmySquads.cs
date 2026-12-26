@@ -57,6 +57,7 @@ public static class ArmySquads
     public static bool IsArmy(UnitController u, string team = "Player")
     {
         return u != null && !u.isDead && !u.isDecoy && u.CompareTag(team) && !u.mate && !u.monarch && !u.royal && !u.IsStaticUnit && !UnitKinds.IsDrone(u.unitType) &&
+               u.unitType != UnitType.Skeleton && // 해골병은 대기열과 분대에 들어오지 않는다
                !UnitKinds.IsWorker(u.unitType);
     }
 

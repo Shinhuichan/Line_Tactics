@@ -59,11 +59,24 @@ public class LavaZoneController : MonoBehaviour
                     UnityEngine.Debug.Log("용암 지옥!");
                 }
             }
+            FindBases();
             foreach (var baseCtrl in new List<BaseController>(baseVictims))
             {
                 Lab.Actor = by;
                 if (baseCtrl != null) baseCtrl.TakeDamage(damagePerTick);
             }
+        }
+    }
+
+    // 본진과 거점은 Rigidbody2D 가 없어 장판(역시 없음)과는 충돌 알림이 오지 않는다. 그래서 직접 찾는다.
+    private void FindBases()
+    {
+        baseVictims.Clear();
+        foreach (var hit in Physics2D.OverlapBoxAll(transform.position, transform.localScale, transform.eulerAngles.z))
+        {
+            if (!hit.CompareTag(targetBaseTag) && !hit.CompareTag(targetTag)) continue;
+            var baseCtrl = hit.GetComponent<BaseController>();
+            if (baseCtrl != null) baseVictims.Add(baseCtrl);
         }
     }
 
@@ -73,10 +86,6 @@ public class LavaZoneController : MonoBehaviour
         {
             UnitController unit = other.GetComponent<UnitController>();
             if (unit != null) victims.Add(unit);
-            else {
-                BaseController baseCtrl = other.GetComponent<BaseController>();
-                if (baseCtrl != null) baseVictims.Add(baseCtrl);
-            }
         }
     }
 
@@ -90,10 +99,6 @@ public class LavaZoneController : MonoBehaviour
                 victims.Remove(unit);
                 if (unit.currentHP > 0) unit.ApplyBurn(); // 나갈 때 화상
             }
-            else {
-                BaseController baseCtrl = other.GetComponent<BaseController>();
-                if (baseCtrl != null) baseVictims.Remove(baseCtrl);
-            }
         }
     }
 
@@ -106,5 +111,7 @@ public class LavaZoneController : MonoBehaviour
                 unit.ApplyBurn();
             }
         }
+        foreach (var baseCtrl in baseVictims)
+            if (baseCtrl != null) baseCtrl.ApplyBurn();
     }
 }

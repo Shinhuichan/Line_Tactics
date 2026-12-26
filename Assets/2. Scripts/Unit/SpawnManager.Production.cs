@@ -62,7 +62,7 @@ public partial class SpawnManager
         int cap = GameRules.BASE_POPULATION;
         foreach (var b in BaseController.activeBases)
             if (b != null && b.isOutpost && !TeamMate.Owns(b) && b.CompareTag(teamTag)) cap += GameRules.OUTPOST_POPULATION;
-        return Mathf.Min(cap, GameRules.MAX_POPULATION);
+        return Mathf.Min(cap, GameRules.MAX_POPULATION) + (teamTag == "Player" ? Expedition.Population : 0);
     }
 
     // 살아 있거나 안에 들어가 있거나 예약 중인 전투 병력의 인구
@@ -109,6 +109,7 @@ public partial class SpawnManager
 
         float seconds = GameRules.BuildSeconds(data.type);
         if (!isPlayer && !UnitKinds.IsWorker(data.type)) seconds *= Challenge.BotBuildScale;
+        if (isPlayer) seconds *= Expedition.BuildScale(data);
         if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
         if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });

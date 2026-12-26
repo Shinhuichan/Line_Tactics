@@ -9,11 +9,14 @@ using UnityEngine.UI;
 // 분대 칸을 누르면 그곳을 비추고, 오른쪽 클릭하면 분대를 푼다.
 public class SquadPanel : MonoBehaviour
 {
-    public const float WIDTH = 746f, HEIGHT = 205f;
-    private const float CARD = 182f, GAP = 6f;
+    public const float MIN_WIDTH = 746f, MAX_WIDTH = 1100f, HEIGHT = 214f;
+    // 하단 바의 전술 창 오른쪽에 남는 폭을 다 쓴다. 일꾼 관리 창도 같은 폭이다.
+    public static float Width { get; private set; } = MIN_WIDTH;
+    private const float GAP = 6f, MODE = 112f;
+    private float card => (Width - GAP * (ArmySquads.COUNT - 1)) / ArmySquads.COUNT;
     private const int CHIPS = 8, RESERVE = 12;
     // 대기 줄: 누가 기다리는지 알아볼 수 있게 크게 둔다. 종류가 많으면 칸을 줄여 모두 보인다.
-    private const float STRIP = 72f, RESERVE_CHIP = 66f, RESERVE_STEP = 69f, RESERVE_ROOM = 576f;
+    private const float STRIP = 72f, RESERVE_STEP = 69f, RESERVE_LEFT = 78f;
     private static readonly Color Ink = new Color32(36, 34, 44, 255);
     private static readonly Color Alert = new Color32(190, 30, 20, 255);
 
@@ -31,6 +34,8 @@ public class SquadPanel : MonoBehaviour
         public GameObject tower;
         public Image back;
         public RectTransform health; // 분대의 남은 체력
+        public RectTransform root, turn, watch;
+        public readonly RectTransform[] orders = new RectTransform[3];
         public int size;
         public readonly Chip[] chips = new Chip[CHIPS];
     }
@@ -40,6 +45,7 @@ public class SquadPanel : MonoBehaviour
     private readonly SortedDictionary<UnitType, int> counts = new SortedDictionary<UnitType, int>();
     private TMP_FontAsset font;
     private TextMeshProUGUI reserveTitle, stance;
+    private RectTransform strip, mode;
     private UnitType? picked;   // 눌러서 고른 대기 병력
     private static SquadPanel current;
     private bool pickedAll;     // 고른 일꾼을 전부 옮기는가
@@ -78,17 +84,24 @@ public class SquadPanel : MonoBehaviour
         }
     }
 
+    // 남는 폭. canvas는 화면 전체의 폭이라 휴대폰의 가장자리(안전 영역 밖)를 뺀다.
+    public static void Measure(float canvas)
+    {
+        float safe = Screen.width > 0 ? canvas * ScreenFit.Safe.width / Screen.width : canvas;
+        Width = Mathf.Clamp(Mathf.Floor(safe - UILayout.TACTICAL_END - 20f), MIN_WIDTH, MAX_WIDTH);
+    }
+
     public void Build(TMP_FontAsset useFont)
     {
         font = useFont;
 
         // 대기 병력 줄은 분대 창 바로 위에 놓는다.
-        var strip = Box("Reserve", transform, 0f, HEIGHT + 9f, WIDTH, STRIP, true);
-        reserveTitle = Text(strip, 0f, 0f, 68f, STRIP, 20f);
+        strip = Box("Reserve", transform, 0f, HEIGHT + 9f, Width, STRIP, true);
+        reserveTitle = Text(strip, 2f, 0f, RESERVE_LEFT - 4f, STRIP, 23f);
         strip.gameObject.AddComponent<ReserveDrop>().panel = this; // 거점의 일꾼을 여기에 놓으면 대기로 돌아온다
         for (int i = 0; i < RESERVE; i++)
         {
-            reserve[i] = MakeChip(strip, 70f + i * RESERVE_STEP, 3f, RESERVE_CHIP);
+            reserve[i] = MakeChip(strip, RESERVE_LEFT + i * RESERVE_STEP, 3f, RESERVE_STEP - 3f);
             var source = reserve[i].root.AddComponent<Source>();
             source.panel = this;
             source.chip = reserve[i];
@@ -97,32 +110,33 @@ public class SquadPanel : MonoBehaviour
         }
 
         // 대기 줄 오른쪽: 교전 방식(자동 → 집중 → 분산)
-        var mode = Box("SquadCommand", strip, WIDTH - 98f, 3f, 94f, STRIP - 6f, true);
+        mode = Box("SquadCommand", strip, 0f, 3f, MODE, STRIP - 6f, true);
         mode.gameObject.AddComponent<Button>().onClick.AddListener(() => { NextStance(); Refresh(); });
-        stance = Text(mode, 2f, 0f, 90f, STRIP - 6f, 19f);
+        stance = Text(mode, 3f, 2f, MODE - 6f, STRIP - 10f, 24f);
 
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {
             int index = i;
-            var card = cards[i] = new Card();
-            var root = Box("Squad" + i, transform, i * (CARD + GAP), 0f, CARD, HEIGHT, true);
+            var view = cards[i] = new Card();
+            var root = view.root = Box("Squad" + i, transform, 0f, 0f, 182f, HEIGHT, true);
             var target = root.gameObject.AddComponent<Target>();
             target.panel = this;
             target.index = i;
 
-            card.back = root.GetComponent<Image>();
-            var bar = Box("SquadHealthFill", root, 8f, HEIGHT - 36f, 0f, 5f, true);
+            view.back = root.GetComponent<Image>();
+            var bar = Box("SquadHealthFill", root, 8f, HEIGHT - 39f, 0f, 6f, true);
             bar.GetComponent<Image>().color = new Color32(70, 170, 80, 255);
-            card.health = bar;
+            view.health = bar;
 
-            card.title = Text(root, 4f, HEIGHT - 30f, CARD - 70f, 26f, 20f);
-            var turn = Box("SquadCommand", root, CARD - 62f, HEIGHT - 31f, 56f, 28f, true);
+            view.title = Text(root, 6f, HEIGHT - 32f, 100f, 30f, 24f);
+            view.title.alignment = TextAlignmentOptions.Left;
+            var turn = view.turn = Box("SquadCommand", root, 0f, HEIGHT - 32f, 66f, 30f, true);
             turn.gameObject.AddComponent<Button>().onClick.AddListener(() => { ArmySquads.SwitchLane(index); Refresh(); });
             Finger(turn, 6f, 8f);
-            card.lane = Text(turn, 0f, 0f, 56f, 28f, 18f);
+            view.lane = Text(turn, 1f, 0f, 64f, 30f, 21f);
             for (int c = 0; c < CHIPS; c++)
             {
-                var chip = card.chips[c] = MakeChip(root, 6f + (c % 4) * 43f, 114f - (c / 4) * 43f, 41f);
+                var chip = view.chips[c] = MakeChip(root, 0f, 0f, 41f);
                 var held = chip.root.AddComponent<Source>();
                 held.panel = this;
                 held.chip = chip;
@@ -133,17 +147,62 @@ public class SquadPanel : MonoBehaviour
                     else ArmySquads.RemoveOne(index, chip.type);
                 });
             }
-            card.status = Text(root, 4f, 43f, CARD - 8f, 24f, 15f);
+            view.status = Text(root, 4f, 46f, 170f, 28f, 21f);
             // 감시탑 단추는 연결 길이 열렸을 때만 상태 줄 오른쪽에 나온다.
-            var watch = Box("SquadCommand", root, CARD - 66f, 41f, 62f, 28f, true);
+            var watch = view.watch = Box("SquadCommand", root, 0f, 45f, 68f, 30f, true);
             watch.gameObject.AddComponent<Button>().onClick.AddListener(() => { ArmySquads.SetOrder(index, ArmySquads.Order.Watch); Refresh(); });
-            Text(watch, 0f, 0f, 62f, 28f, 17f).text = "감시탑";
-            card.tower = watch.gameObject;
-            Command(root, 4f, "전진", () => ArmySquads.SetOrder(index, ArmySquads.Order.Advance));
-            Command(root, 63f, "후퇴", () => ArmySquads.SetOrder(index, ArmySquads.Order.Retreat));
-            Command(root, 122f, "버티기", () => ArmySquads.SetOrder(index, ArmySquads.Order.Hold));
+            Text(watch, 1f, 0f, 66f, 30f, 20f).text = "감시탑";
+            view.tower = watch.gameObject;
+            view.orders[0] = Command(root, "전진", () => ArmySquads.SetOrder(index, ArmySquads.Order.Advance));
+            view.orders[1] = Command(root, "후퇴", () => ArmySquads.SetOrder(index, ArmySquads.Order.Retreat));
+            view.orders[2] = Command(root, "버티기", () => ArmySquads.SetOrder(index, ArmySquads.Order.Hold));
+        }
+        Arrange();
+        Refresh();
+    }
+
+    // 폭이 정해지면 카드, 조각, 단추를 그 폭에 맞춰 다시 놓는다.
+    public void Arrange()
+    {
+        ((RectTransform)transform).sizeDelta = new Vector2(Width, HEIGHT);
+        strip.sizeDelta = new Vector2(Width, STRIP);
+        mode.anchoredPosition = new Vector2(Width - MODE - 4f, 3f);
+        float w = card;
+        float chip = Mathf.Floor(Mathf.Min(48f, (w - 12f - 6f) / 4f));
+        float inset = (w - chip * 4f - 6f) * 0.5f;
+        float order = (w - 8f - 6f) / 3f;
+        for (int i = 0; i < ArmySquads.COUNT; i++)
+        {
+            var view = cards[i];
+            Set(view.root, i * (w + GAP), 0f, w, HEIGHT);
+            Set((RectTransform)view.title.transform, 7f, HEIGHT - 32f, w - 80f, 30f);
+            view.turn.anchoredPosition = new Vector2(w - 70f, HEIGHT - 32f);
+            for (int c = 0; c < CHIPS; c++)
+                Resize(view.chips[c], inset + (c % 4) * (chip + 2f), 76f + (1 - c / 4) * (chip + 2f), chip);
+            view.watch.anchoredPosition = new Vector2(w - 72f, 45f);
+            for (int k = 0; k < 3; k++)
+            {
+                var button = view.orders[k];
+                float high = button.sizeDelta.y;
+                Set(button, 4f + k * (order + 3f), 4f, order, high);
+                Set((RectTransform)button.GetChild(0), 0f, 0f, order, high);
+            }
         }
         Refresh();
+    }
+
+    private static void Set(RectTransform rect, float x, float y, float width, float height)
+    {
+        rect.anchoredPosition = new Vector2(x, y);
+        rect.sizeDelta = new Vector2(width, height);
+    }
+
+    private static void Resize(Chip chip, float x, float y, float size)
+    {
+        Set((RectTransform)chip.root.transform, x, y, size, size);
+        ((RectTransform)chip.icon.transform).sizeDelta = new Vector2(size - 4f, size - 4f);
+        ((RectTransform)chip.count.transform).sizeDelta = new Vector2(size - 2f, 22f);
+        chip.count.fontSizeMax = 20f;
     }
 
     public static void NextStance()
@@ -353,47 +412,49 @@ public class SquadPanel : MonoBehaviour
 
         for (int i = 0; i < ArmySquads.COUNT; i++)
         {
-            var card = cards[i];
+            var view = cards[i];
             ArmySquads.CountByType(i, counts);
             int total = 0;
             foreach (var n in counts.Values) total += n;
-            Fill(card.chips, false);
+            Fill(view.chips, false);
 
             // 전멸하면 명령도 지운다. 그러지 않으면 새로 넣은 유닛이 옛 명령을 따라 나간다.
             if (total == 0 && !Versus.Puppet && ArmySquads.Get(i).order != ArmySquads.Order.None) ArmySquads.SetOrder(i, ArmySquads.Order.None);
-            if (total == 0 && card.size > 1) { if (UIManager.I != null) UIManager.I.ShowToast($"분대 {i + 1}이 전멸했습니다"); }
-            card.size = total;
+            if (total == 0 && view.size > 1) { if (UIManager.I != null) UIManager.I.ShowToast($"분대 {i + 1}이 전멸했습니다"); }
+            view.size = total;
 
             float hp = 0f, max = 0f;
             int held = 0, antiAir = 0;
             bool fighting = false;
             foreach (var u in ArmySquads.All())
                 if (ArmySquads.IsMember(u) && u.squadSlot == i) { hp += u.currentHP; max += u.maxHP; if (u.holding) held++; if (u.RecentlyHit) fighting = true; if (u.HitsAir) antiAir++; }
-            card.health.sizeDelta = new Vector2(max > 0f ? (CARD - 16f) * Mathf.Clamp01(hp / max) : 0f, 5f);
+            view.health.sizeDelta = new Vector2(max > 0f ? (card - 16f) * Mathf.Clamp01(hp / max) : 0f, 6f);
             float ratio = max > 0f ? hp / max : 1f; // 체력이 줄수록 초록 → 노랑 → 빨강
-            card.health.GetComponent<Image>().color = ratio > 0.6f ? new Color32(70, 170, 80, 255) : ratio > 0.35f ? new Color32(225, 165, 30, 255) : new Color32(200, 45, 35, 255);
+            view.health.GetComponent<Image>().color = ratio > 0.6f ? new Color32(70, 170, 80, 255) : ratio > 0.35f ? new Color32(225, 165, 30, 255) : new Color32(200, 45, 35, 255);
             // 끌거나 고른 것이 있으면 놓을 수 있는 칸을 밝힌다.
-            card.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);
-            card.title.text = total > 0 ? $"분대 {i + 1} · {total}명" : $"분대 {i + 1}";
+            view.back.color = picked.HasValue ? new Color(1f, 0.93f, 0.62f) : new Color(0.95f, 0.92f, 0.85f, 0.96f);
+            view.title.text = total > 0 ? $"분대 {i + 1} · {total}명" : $"분대 {i + 1}";
 
             var slot = ArmySquads.Get(i);
-            card.lane.text = ArmySquads.Lane(i) == LaneMap.LEFT ? "▲ 위" : "▼ 아래";
-            string status = slot.viaHome ? $"{LaneMap.Name(slot.lane)} 갈래로 (본진 경유)"
-                          : slot.order == ArmySquads.Order.Advance ? "전진: " + ArmySquads.PointName(slot.lane, slot.step)
-                          : slot.order == ArmySquads.Order.Retreat ? "후퇴: " + ArmySquads.PointName(slot.lane, slot.step)
+            view.lane.text = ArmySquads.Lane(i) == LaneMap.LEFT ? "▲ 위" : "▼ 아래";
+            // 갈래는 위의 단추에 있으므로 상태 줄에는 자리만 적는다.
+            string point = ArmySquads.PointName(slot.lane, slot.step).Replace(LaneMap.Name(slot.lane) + " ", "");
+            string status = slot.viaHome ? "본진 거쳐 이동"
+                          : slot.order == ArmySquads.Order.Advance ? "전진 → " + point
+                          : slot.order == ArmySquads.Order.Retreat ? "후퇴 → " + point
                           : slot.order == ArmySquads.Order.Hold ? "버티는 중"
                           : slot.order == ArmySquads.Order.Watch ? (AtTower(i) ? "감시탑 지킴" : "감시탑 가는 중")
-                          : total > 0 ? "전군 명령 따름" : "여기에 끌어 놓기";
+                          : total > 0 ? "전군 명령" : "여기에 끌기";
             if (held > 0 && slot.order != ArmySquads.Order.Hold) status = held == total ? "버티는 중" : $"버티는 중 {held}명";
             int joining = UnitController.Joining(i);
             if (joining > 0) status += $" (합류 {joining})";
-            if (fighting) card.title.text += " · 교전";
+            if (fighting) view.title.text += " · 교전";
             // 공중을 칠 수 있는 인원. 상태 줄이 비어 있을 때만 적는다.
             if (total > 0 && slot.order == ArmySquads.Order.None && held == 0 && joining == 0) status = antiAir > 0 ? $"대공 {antiAir} · 전군 명령" : "대공 0 · 전군 명령";
-            card.status.text = status;
-            card.tower.SetActive(open);
-            card.status.rectTransform.sizeDelta = new Vector2(open ? CARD - 74f : CARD - 8f, 24f);
-            card.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
+            view.status.text = status;
+            view.tower.SetActive(open);
+            view.status.rectTransform.sizeDelta = new Vector2(open ? card - 80f : card - 8f, 28f);
+            view.status.color = slot.order == ArmySquads.Order.Hold || slot.order == ArmySquads.Order.Retreat ? Alert : Ink;
         }
     }
 
@@ -431,17 +492,9 @@ public class SquadPanel : MonoBehaviour
 
     private void FitReserve(int shown)
     {
-        float step = Mathf.Min(RESERVE_STEP, RESERVE_ROOM / Mathf.Max(1, shown)), size = step - 3f;
-        for (int i = 0; i < shown; i++)
-        {
-            var root = (RectTransform)reserve[i].root.transform;
-            root.anchoredPosition = new Vector2(70f + i * step, (STRIP - size) * 0.5f);
-            root.sizeDelta = new Vector2(size, size);
-            ((RectTransform)reserve[i].icon.transform).sizeDelta = new Vector2(size - 4f, size - 4f);
-            var count = (RectTransform)reserve[i].count.transform;
-            count.sizeDelta = new Vector2(size - 2f, 22f);
-            reserve[i].count.fontSizeMax = 20f;
-        }
+        float room = Width - RESERVE_LEFT - MODE - 10f;
+        float step = Mathf.Min(RESERVE_STEP, room / Mathf.Max(1, shown)), size = step - 3f;
+        for (int i = 0; i < shown; i++) Resize(reserve[i], RESERVE_LEFT + i * step, (STRIP - size) * 0.5f, size);
     }
 
     private RectTransform Box(string name, Transform parent, float x, float y, float width, float height, bool visible)
@@ -477,22 +530,24 @@ public class SquadPanel : MonoBehaviour
         var text = rect.gameObject.AddComponent<TextMeshProUGUI>();
         if (font != null) text.font = font;
         text.color = Ink;
+        text.fontStyle = FontStyles.Bold;
         text.alignment = TextAlignmentOptions.Center;
         text.enableAutoSizing = true;
-        text.fontSizeMin = 11f;
+        text.fontSizeMin = 14f;
         text.fontSizeMax = size;
         text.overflowMode = TextOverflowModes.Ellipsis;
         text.raycastTarget = false;
         return text;
     }
 
-    private void Command(Transform parent, float x, string label, UnityEngine.Events.UnityAction action)
+    private RectTransform Command(Transform parent, string label, UnityEngine.Events.UnityAction action)
     {
-        float high = ScreenFit.Phone ? 38f : 34f;
-        var rect = Box("SquadCommand", parent, x, ScreenFit.Phone ? 3f : 5f, 56f, high, true);
+        float high = ScreenFit.Phone ? 40f : 37f;
+        var rect = Box("SquadCommand", parent, 0f, 4f, 56f, high, true);
         rect.gameObject.AddComponent<Button>().onClick.AddListener(action);
-        Finger(rect, 1f, 5f);
-        Text(rect, 0f, 0f, 56f, high, 20f).text = label;
+        Finger(rect, 1f, 3f);
+        Text(rect, 0f, 0f, 56f, high, 24f).text = label;
+        return rect;
     }
 
     // 휴대폰: 보이는 크기보다 넓게 눌리게 한다(이웃 단추와는 겹치지 않을 만큼).

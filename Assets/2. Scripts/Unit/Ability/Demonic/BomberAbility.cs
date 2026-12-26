@@ -120,6 +120,7 @@ public class BomberAbility : UnitAbility
             if (targetBase != null)
             {
                 targetBase.TakeDamage(explosionDamage * UnitKinds.MACHINE_BONUS); // 본진과 거점도 기계
+                targetBase.ApplyBurn();
             }
         }
         Lab.Actor = actor;

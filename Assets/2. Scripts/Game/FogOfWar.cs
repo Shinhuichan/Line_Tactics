@@ -93,11 +93,13 @@ public static class FogOfWar
         for (int t = 0; t < 2; t++) System.Array.Clear(seen[t], 0, seen[t].Length);
 
         for (int i = 0; i < Watchtower.COUNT; i++)
-            if (Watchtower.Owner[i] != Watchtower.NONE) Light(Watchtower.Owner[i], Watchtower.At(i), Watchtower.SIGHT);
+            if (Watchtower.Owner[i] != Watchtower.NONE) Light(Watchtower.Owner[i], Watchtower.At(i), Watchtower.SIGHT * (Expedition.Event == Expedition.NIGHT && Expedition.Active ? 1.4f : 1f));
+        if (Expedition.Has(Expedition.WATCH))
+            for (int i = 0; i < Watchtower.COUNT; i++) Light(0, Watchtower.At(i), Watchtower.SIGHT);
         foreach (var b in BaseController.activeBases)
-            if (b != null) Light(Team(b.tag), b.transform.position, b.isConstructed || !b.isOutpost ? BASE_SIGHT : BUILDING_SIGHT);
+            if (b != null) Light(Team(b.tag), b.transform.position, (b.isConstructed || !b.isOutpost ? BASE_SIGHT : BUILDING_SIGHT) * Expedition.SightScale(b.tag));
         foreach (var u in UnitController.activeUnits)
-            if (u != null && !u.isDead) Light(Team(u.tag), u.transform.position, Sight(u));
+            if (u != null && !u.isDead) Light(Team(u.tag), u.transform.position, Sight(u) * Expedition.SightScale(u.tag));
 
         foreach (var u in UnitController.activeUnits)
         {
