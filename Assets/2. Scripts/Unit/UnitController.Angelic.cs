@@ -168,7 +168,7 @@ public partial class UnitController
             case UnitType.Warden: if (!monarch) TickBlink(); break; // 천신은 멀리서 싸운다.
             case UnitType.Phantom: TickPhantom(); break;
             case UnitType.Choir: TickChoir(); break;
-            case UnitType.Guardian: ShieldAllies(3f, 8f * Time.deltaTime); break;
+            case UnitType.Guardian: ShieldAllies(3f, 16f * Time.deltaTime); break;
             case UnitType.Ark: TickWings(); break;
         }
         return false;
@@ -253,7 +253,7 @@ public partial class UnitController
         foreach (var u in activeUnits)
             if (u != null && u != this && !u.isDead && u.CompareTag(tag) &&
                 Vector3.Distance(u.transform.position, transform.position) <= radius)
-                u.ApplyTemporaryAttackSpeedBuff(0.2f, lasting);
+                u.ApplyTemporaryAttackSpeedBuff(0.4f, lasting);
     }
 
     private void ShieldAllies(float radius, float amount)

@@ -27,15 +27,15 @@ MonoBehaviour:
   isFlyingUnit: 0
   isMechanical: 0
   constructionTime: 10
-  ironCost: 75
+  ironCost: 60
   oilCost: 30
-  hp: 110
+  hp: 150
   shield: 0
   defense: 0
   moveSpeed: 2
   attackRange: 2.5
   detectRange: 6
-  attackDamage: 10
+  attackDamage: 18
   attackCooldown: 2
   explosionRadius: 0
   defendDistance: 2.25

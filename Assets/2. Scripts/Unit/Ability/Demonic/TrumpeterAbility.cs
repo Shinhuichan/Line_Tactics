@@ -3,7 +3,7 @@ using UnityEngine;
 public class TrumpeterAbility : UnitAbility
 {
     [Header("나팔병 버프 설정")]
-    public float buffAmount = 0.1f; // 공격력 증가량 (기본 10%)
+    public float buffAmount = 0.5f; // 공격력 증가량 (기본 50%)
     public float buffDuration = 3.0f;
     
     [Header("업그레이드: 살육의 나팔")]
